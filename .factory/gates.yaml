@@ -44,12 +44,14 @@ scope:
     - "app/assets/**"
   approval_paths:
     - "**/package.json"
+    - ".factory/**"
     - ".no-mistakes.yaml"
     - ".github/**"
     - "CODEOWNERS"
     - "data/experts.json"
     - "data/credits.json"
     - "relay/wrangler.toml"
+    - "tools/verify-review-gate/**"
 
 security:
   fail_severities:
