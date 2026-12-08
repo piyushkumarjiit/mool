@@ -22,6 +22,7 @@ Requires Node.js 22 LTS (`>=22 <23`) and npm.
 npm ci
 make format
 make check
+node tools/verify-review-gate/bin/verify-review-gate.mjs
 ```
 
 Repository quality-gate configuration lives in `.no-mistakes.yaml` and `.factory/gates.yaml`.
