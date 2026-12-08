@@ -75,7 +75,13 @@ export function parseFrequencyList(raw: string): FrequencyItem[] {
 
 export function buildSeedList(options: BuildSeedOptions): SeedWordEntry[] {
   const totalCount = options.totalCount ?? 3000;
-  const tier1Count = Math.min(options.tier1Count ?? 1000, totalCount);
+  const tier1Count = options.tier1Count ?? Math.min(1000, totalCount);
+  if (!Number.isInteger(totalCount) || totalCount < 0)
+    throw new Error(`Invalid totalCount (${totalCount}): expected a non-negative integer`);
+  if (!Number.isInteger(tier1Count) || tier1Count < 0)
+    throw new Error(`Invalid tier1Count (${tier1Count}): expected a non-negative integer`);
+  if (tier1Count > totalCount)
+    throw new Error(`Invalid tier1Count (${tier1Count}): exceeds totalCount (${totalCount})`);
   const stopSet = new Set(options.stoplist.map(normalizeHeadword));
   const rankByNorm = new Map<string, FrequencyItem>();
   for (const item of options.frequencyList) {
@@ -102,6 +108,8 @@ export function buildSeedList(options: BuildSeedOptions): SeedWordEntry[] {
     const freq = rankByNorm.get(norm);
     push(tier1, norm, 1, freq ? freq.rank : null, true, freq ? options.branch : "curated");
   }
+  if (tier1.length > tier1Count)
+    throw new Error(`Curated word count (${tier1.length}) exceeds tier1Count (${tier1Count})`);
   const candidates = [...rankByNorm.values()].filter(
     (i) => !seen.has(i.headword) && !stopSet.has(i.headword),
   );
@@ -131,10 +139,14 @@ interface RawKaikkiLine {
   translations?: Array<{ code?: string; lang_code?: string; word?: string }>;
 }
 
-export function extractKaikkiHints(seedWords: SeedWordEntry[], kaikkiJsonl: string): KaikkiHint[] {
+export function extractKaikkiHints(
+  seedWords: SeedWordEntry[],
+  kaikkiJsonl: string | Iterable<string>,
+): KaikkiHint[] {
   const seedSet = new Set(seedWords.map((w) => w.headword_norm));
   const byWord = new Map<string, { glosses: Set<string>; hindi: Set<string> }>();
-  for (const line of kaikkiJsonl.split(/\r?\n/)) {
+  const lines = typeof kaikkiJsonl === "string" ? kaikkiJsonl.split(/\r?\n/) : kaikkiJsonl;
+  for (const line of lines) {
     if (!line.trim()) continue;
     const entry = JSON.parse(line) as RawKaikkiLine;
     if (entry.lang_code && entry.lang_code !== "en") continue;

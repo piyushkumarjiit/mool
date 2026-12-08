@@ -1,8 +1,11 @@
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { closeSync, mkdirSync, openSync, readFileSync, readSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
+import { StringDecoder } from "node:string_decoder";
 import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 import {
+  assertSha256,
   renderLicenceAudit,
   selectFrequencyBranch,
   verifySha256,
@@ -65,9 +68,31 @@ export function runSeedCli(opts: SeedCliOptions) {
   let kaikkiHintsPath: string | null = null;
   let kaikkiHints = 0;
   if (opts.kaikkiPath) {
-    const kaikkiRaw = readFileSync(opts.kaikkiPath, "utf8");
-    verifySha256(kaikkiRaw, manifest.sources.kaikki_en_wiktionary?.sha256 ?? null, "kaikki");
-    const hints = extractKaikkiHints(seedWords, kaikkiRaw);
+    const expectedSha = manifest.sources.kaikki_en_wiktionary?.sha256 ?? null;
+    const hash = expectedSha !== null ? createHash("sha256") : null;
+    const fd = openSync(opts.kaikkiPath, "r");
+    const buf = Buffer.allocUnsafe(64 * 1024);
+    const decoder = new StringDecoder("utf8");
+    let leftover = "";
+    function* iterKaikkiLines(): Generator<string> {
+      try {
+        let bytesRead: number;
+        while ((bytesRead = readSync(fd, buf, 0, buf.length, null)) > 0) {
+          const chunk = buf.subarray(0, bytesRead);
+          hash?.update(chunk);
+          const text = leftover + decoder.write(chunk);
+          const parts = text.split(/\r?\n/);
+          leftover = parts.pop() ?? "";
+          for (const line of parts) yield line;
+        }
+        const tail = leftover + decoder.end();
+        if (tail.length > 0) yield tail;
+      } finally {
+        closeSync(fd);
+      }
+    }
+    const hints = extractKaikkiHints(seedWords, iterKaikkiLines());
+    if (hash) assertSha256(hash.digest("hex"), expectedSha, "kaikki");
     kaikkiHints = hints.length;
     kaikkiHintsPath = resolve(opts.outDir, "kaikki-hints-v1.jsonl");
     writeFileSync(kaikkiHintsPath, toJsonl(hints), "utf8");
@@ -95,10 +120,21 @@ export function runSeedCli(opts: SeedCliOptions) {
   };
 }
 
+function parseNonNegativeInt(raw: string, flag: string): number {
+  const trimmed = raw.trim();
+  if (!/^\d+$/.test(trimmed))
+    throw new Error(`Invalid --${flag} value "${raw}": expected a non-negative integer`);
+  const n = Number(trimmed);
+  if (!Number.isSafeInteger(n))
+    throw new Error(`Invalid --${flag} value "${raw}": integer out of range`);
+  return n;
+}
+
 export function parseCliArgs(argv: string[]): SeedCliOptions {
   const s = { type: "string" } as const;
   const { values: v } = parseArgs({
     args: argv,
+    allowNegative: true,
     options: {
       sources: { ...s, default: "tools/seed/sources.json" },
       curated: { ...s, default: "tools/seed/curated-everyday-terms.txt" },
@@ -113,13 +149,17 @@ export function parseCliArgs(argv: string[]): SeedCliOptions {
       audit: { type: "boolean", default: true },
     },
   });
+  const totalCount = parseNonNegativeInt(v.total, "total");
+  const tier1Count = parseNonNegativeInt(v.tier1, "tier1");
+  if (tier1Count > totalCount)
+    throw new Error(`Invalid --tier1 (${tier1Count}): exceeds --total (${totalCount})`);
   const opts: SeedCliOptions = {
     sourcesPath: resolve(v.sources),
     curatedPath: resolve(v.curated),
     stoplistPath: resolve(v.stoplist),
     outDir: resolve(v["out-dir"]),
-    totalCount: Number(v.total),
-    tier1Count: Number(v.tier1),
+    totalCount,
+    tier1Count,
     writeAudit: v.audit,
   };
   if (v.ngsl) opts.ngslPath = resolve(v.ngsl);

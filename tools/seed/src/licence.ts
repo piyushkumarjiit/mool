@@ -25,17 +25,21 @@ const CC_BY_SA_RE =
 const CC_BY_RE =
   /(?:creative\s+commons\s+attribution(?!\s*[- ]*(?:noncommercial|noderivs|nc|nd))|cc[- ]by(?!\s*[- ]*(?:nc|nd)))\s*(?:version\s*)?(1\.0|2\.0|2\.5|3\.0|4\.0)/i;
 const DISALLOWED_RE =
-  /(?:noncommercial|nc-|noderivs|nd-|gpl|agpl|lgpl|proprietary|all rights reserved)/i;
+  /\b(?:by[- ]nc|by[- ]nd|nc[- ]sa|non[- ]?commercial|no[- ]?deriv(?:ative)?s?|a?gpl|lgpl|proprietary|all rights reserved)\b/i;
 
 export function sha256Hex(data: string | Buffer): string {
   return createHash("sha256").update(data).digest("hex");
 }
 
-export function verifySha256(data: string | Buffer, expected: string | null, label: string): void {
+export function assertSha256(actual: string, expected: string | null, label: string): void {
   if (expected === null) return;
-  const actual = sha256Hex(data);
   if (actual !== expected.toLowerCase())
     throw new Error(`SHA-256 mismatch for ${label}: expected ${expected}, got ${actual}`);
+}
+
+export function verifySha256(data: string | Buffer, expected: string | null, label: string): void {
+  if (expected === null) return;
+  assertSha256(sha256Hex(data), expected, label);
 }
 
 export function verifyNgslLicence(
@@ -58,11 +62,13 @@ export function verifyNgslLicence(
   if (DISALLOWED_RE.test(licenceText))
     return { allowed: false, detectedLicence: null, reason: "NGSL LICENSE disallowed" };
   const sa = licenceText.match(CC_BY_SA_RE);
-  if (sa?.[1])
-    return { allowed: true, detectedLicence: `CC-BY-SA-${sa[1]}`, reason: `CC-BY-SA-${sa[1]}` };
-  const by = licenceText.match(CC_BY_RE);
-  if (by?.[1])
-    return { allowed: true, detectedLicence: `CC-BY-${by[1]}`, reason: `CC-BY-${by[1]}` };
+  const by = sa ? null : licenceText.match(CC_BY_RE);
+  const detected = sa?.[1] ? `CC-BY-SA-${sa[1]}` : by?.[1] ? `CC-BY-${by[1]}` : null;
+  if (detected) {
+    return allowedLicences.includes(detected)
+      ? { allowed: true, detectedLicence: detected, reason: detected }
+      : { allowed: false, detectedLicence: detected, reason: `disallowed ${detected}` };
+  }
   return { allowed: false, detectedLicence: null, reason: "NGSL LICENSE unverified" };
 }
 

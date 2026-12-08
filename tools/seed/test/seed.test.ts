@@ -33,18 +33,34 @@ describe("tools/seed", () => {
     );
     expect(verifyNgslLicence("CC-BY-SA 3.0", manifest.sources.ngsl, allowed).allowed).toBe(true);
     expect(selectFrequencyBranch(manifest, ccBy4, true).branch).toBe("ngsl");
-    for (const bad of ["GPL-3.0", "CC BY-NC 4.0", null]) {
+    for (const bad of [
+      "GPL-3.0",
+      "CC BY-NC 4.0",
+      "CC BY 4.0 and CC BY-NC 4.0",
+      "CC-BY-SA 2.0",
+      null,
+    ]) {
       expect(verifyNgslLicence(bad, manifest.sources.ngsl, allowed).allowed).toBe(false);
       expect(selectFrequencyBranch(manifest, bad, true).branch).toBe("wordfreq");
     }
+    expect(
+      verifyNgslLicence(
+        "Creative Commons Attribution 4.0 for stand-alone, end-user, second-hand use",
+        manifest.sources.ngsl,
+        allowed,
+      ).allowed,
+    ).toBe(true);
     expect(selectFrequencyBranch(manifest, ccBy4, false).branch).toBe("wordfreq");
   });
 
-  it("verifies sha256 and throws on mismatch", () => {
-    const p = "receipt\nwater\n";
-    expect(() => verifySha256(p, sha256Hex(p), "ok")).not.toThrow();
-    expect(() => verifySha256(p, null, "unpinned")).not.toThrow();
-    expect(() => verifySha256(p, "0".repeat(64), "bad")).toThrow(/SHA-256 mismatch/);
+  it("verifies sha256 against FIPS 180-4 vectors and throws on mismatch", () => {
+    const emptyDigest = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855";
+    const abcDigest = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad";
+    expect(sha256Hex("")).toBe(emptyDigest);
+    expect(sha256Hex("abc")).toBe(abcDigest);
+    expect(() => verifySha256("abc", abcDigest, "ok")).not.toThrow();
+    expect(() => verifySha256("abc", null, "unpinned")).not.toThrow();
+    expect(() => verifySha256("abc", "0".repeat(64), "bad")).toThrow(/SHA-256 mismatch/);
   });
 
   it("prioritizes curated terms, applies stoplist exceptions, deduplicates, and tiers", () => {
@@ -154,13 +170,28 @@ describe("tools/seed", () => {
         "400",
         "--tier1",
         "300",
+        "--no-audit",
       ]);
+      expect(p.writeAudit).toBe(false);
       expect(runSeedCli(p)).toMatchObject({
         branch: "wordfreq",
         totalWords: 400,
         tier1Words: 300,
         tier2Words: 100,
+        auditPath: null,
       });
+      expect(() => parseCliArgs(["--total", "abc"])).toThrow(/Invalid --total/);
+      expect(() => parseCliArgs(["--total", "100", "--tier1", "200"])).toThrow(/Invalid --tier1/);
+      expect(() =>
+        buildSeedList({
+          curated: ["a", "b", "c"],
+          stoplist: [],
+          frequencyList: [],
+          branch: "wordfreq",
+          totalCount: 10,
+          tier1Count: 2,
+        }),
+      ).toThrow(/Curated word count/);
       expect(toJsonl([{ a: 1 }])).toBe('{"a":1}\n');
       const sel = {
         branch: "wordfreq" as const,
