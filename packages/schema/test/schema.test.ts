@@ -1,0 +1,430 @@
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { describe, expect, it } from "vitest";
+import {
+  canonicalJson,
+  computePayloadSha256,
+  normalizeNfc,
+  normalizeNfcString,
+  validateCreditsRegistry,
+  validateDraft,
+  validateEntry,
+  validateEntryPayload,
+  validateExpertsRegistry,
+  validateMoolAcceptV1,
+  validateProvenanceItem,
+  type Draft,
+  type Entry,
+  type EntryPayload,
+} from "../src/index.js";
+
+const repoRoot = resolve(import.meta.dirname, "../../..");
+
+describe("@mool/schema smoke", () => {
+  it("normalizes NFC, canonicalizes JSON, and validates repo registries", () => {
+    expect(normalizeNfcString("\u0928\u093c")).toBe("\u0929");
+    expect(canonicalJson({ b: 1, a: 2 })).toBe('{"a":2,"b":1}');
+    expect(
+      validateExpertsRegistry(
+        JSON.parse(readFileSync(resolve(repoRoot, "data/experts.json"), "utf8")),
+      ).ok,
+    ).toBe(true);
+    expect(
+      validateCreditsRegistry(
+        JSON.parse(readFileSync(resolve(repoRoot, "data/credits.json"), "utf8")),
+      ).ok,
+    ).toBe(true);
+  });
+});
+
+function makePayload(englishGloss = "water"): EntryPayload {
+  return {
+    schema_version: 1,
+    headword: "water",
+    senses: [
+      {
+        sense_id: "s1",
+        sense_order: 1,
+        pos: "noun",
+        english_gloss: englishGloss,
+        formal_hindi: { devanagari: "जल", transliteration_simple: "jal", gender: "m" },
+        alt_formal_hindi: [],
+        also_heard: [],
+        example: {
+          hindi_devanagari: "जल ही जीवन है।",
+          hindi_transliteration_simple: "jal hi jivan hai.",
+          english: "Water is life.",
+        },
+        usage_note: "",
+      },
+    ],
+  };
+}
+
+function makeEntry(overrides?: Partial<Entry>): Entry {
+  const payload = makePayload();
+  return {
+    schema_version: 1,
+    entry_id: "en_water",
+    headword: "water",
+    headword_norm: "water",
+    tier: 1,
+    freq_rank: 100,
+    is_archived: false,
+    published_revision: {
+      revision_id: "rev_1",
+      revision_number: 1,
+      parent_revision_id: null,
+      content_sha256: computePayloadSha256(payload),
+      licence_spdx: "CC-BY-SA-4.0",
+      author_type: "human",
+      author_handle: "expert_1",
+      author_model: null,
+      reviewer_handle: "reviewer_1",
+      self_approval_basis: null,
+      review_status: "approved",
+      change_summary: "",
+      review_notes: "",
+      created_at: "2026-01-01T00:00:00Z",
+      reviewed_at: "2026-01-01T01:00:00Z",
+      provenance: [
+        {
+          source_type: "human_original",
+          source_ref: "human:expert_1",
+          dump_date: null,
+          licence_spdx: "CC-BY-SA-4.0",
+        },
+      ],
+      payload,
+    },
+    revision_history: [],
+    ...overrides,
+  };
+}
+
+function makeDraft(overrides?: Partial<Draft>): Draft {
+  const payload = makePayload();
+  return {
+    schema_version: 1,
+    entry_id: "en_water",
+    headword: "water",
+    headword_norm: "water",
+    tier: 1,
+    freq_rank: 100,
+    draft_revision: {
+      revision_id: "rev_d1",
+      revision_number: 1,
+      parent_revision_id: null,
+      content_sha256: computePayloadSha256(payload),
+      licence_spdx: "CC-BY-SA-4.0",
+      author_type: "ai_seed",
+      author_handle: null,
+      author_model: "gemini-2.5",
+      reviewer_handle: null,
+      self_approval_basis: null,
+      review_status: "draft",
+      change_summary: "",
+      review_notes: null,
+      created_at: "2026-01-01T00:00:00Z",
+      reviewed_at: null,
+      provenance: [
+        {
+          source_type: "ai_seed",
+          source_ref: "seed:1",
+          dump_date: null,
+          licence_spdx: "CC-BY-SA-4.0",
+        },
+      ],
+      payload,
+    },
+    draft_meta: {
+      draft_confidence: "high",
+      reviewer_flag: null,
+      lint_warnings: [],
+      needs_second_opinion: false,
+    },
+    ...overrides,
+  };
+}
+
+describe("validateEntry and validateDraft edge cases", () => {
+  it("accepts valid entry and draft with empty review_notes", () => {
+    expect(validateEntry(makeEntry())).toEqual({ ok: true, value: makeEntry() });
+    expect(validateDraft(makeDraft())).toEqual({ ok: true, value: makeDraft() });
+  });
+
+  it("rejects whitespace-only nullable identifier and timestamp fields", () => {
+    const entry = makeEntry();
+    entry.published_revision.reviewer_handle = "   ";
+    entry.published_revision.reviewed_at = " ";
+    entry.published_revision.author_handle = "";
+    const entryRes = validateEntry(entry);
+    expect(entryRes.ok).toBe(false);
+    if (!entryRes.ok) {
+      expect(entryRes.errors).toContain("published_revision.reviewer_handle: must be non-empty");
+      expect(entryRes.errors).toContain("published_revision.reviewed_at: must be non-empty");
+      expect(entryRes.errors).toContain("published_revision.author_handle: must be non-empty");
+    }
+
+    const draft = makeDraft();
+    draft.draft_revision.author_model = " \t ";
+    const draftRes = validateDraft(draft);
+    expect(draftRes.ok).toBe(false);
+    if (!draftRes.ok) {
+      expect(draftRes.errors).toContain("draft_revision.author_model: must be non-empty");
+    }
+  });
+
+  it("returns validation errors instead of throwing on non-string reviewer_handle or author_model", () => {
+    const entry = makeEntry();
+    (entry.published_revision as unknown as Record<string, unknown>)["reviewer_handle"] = 123;
+    const entryRes = validateEntry(entry);
+    expect(entryRes.ok).toBe(false);
+    if (!entryRes.ok) {
+      expect(entryRes.errors).toContain("published_revision.reviewer_handle: expected string");
+    }
+
+    const draft = makeDraft();
+    (draft.draft_revision as unknown as Record<string, unknown>)["author_model"] = 123;
+    const draftRes = validateDraft(draft);
+    expect(draftRes.ok).toBe(false);
+    if (!draftRes.ok) {
+      expect(draftRes.errors).toContain("draft_revision.author_model: expected string");
+    }
+  });
+
+  it("rejects mismatched content_sha256 in Entry and Draft revisions", () => {
+    const entry = makeEntry();
+    entry.published_revision.content_sha256 = "0".repeat(64);
+    const entryRes = validateEntry(entry);
+    expect(entryRes.ok).toBe(false);
+    if (!entryRes.ok) {
+      expect(entryRes.errors).toContain("published_revision.content_sha256: mismatch");
+    }
+
+    const draft = makeDraft();
+    draft.draft_revision.content_sha256 = "0".repeat(64);
+    const draftRes = validateDraft(draft);
+    expect(draftRes.ok).toBe(false);
+    if (!draftRes.ok) {
+      expect(draftRes.errors).toContain("draft_revision.content_sha256: mismatch");
+    }
+  });
+
+  it("reports payload byte-size error even when prior fields have errors", () => {
+    const entry = makeEntry({ entry_id: "" });
+    entry.published_revision.payload = makePayload("x".repeat(17000));
+    const res = validateEntry(entry);
+    expect(res.ok).toBe(false);
+    if (!res.ok) {
+      expect(res.errors).toContain("entry_id: must be non-empty");
+      expect(res.errors).toContain("published_revision.payload: exceeds 16384 bytes");
+    }
+  });
+});
+
+describe("canonical hashing, payload, provenance, registry, and mool-accept-v1 contracts", () => {
+  it("produces identical NFC canonical JSON and SHA-256 across key order and NFD/NFC variants", () => {
+    const nfcPayload = makePayload("water");
+    const nfdPayload: EntryPayload = {
+      senses: [
+        {
+          usage_note: "",
+          example: {
+            english: "Water is life.",
+            hindi_transliteration_simple: "jal hi jivan hai.",
+            hindi_devanagari: "जल ही जीवन है।",
+          },
+          also_heard: [],
+          alt_formal_hindi: [],
+          formal_hindi: {
+            gender: "m",
+            transliteration_simple: "jal",
+            devanagari: "जल",
+          },
+          english_gloss: "water",
+          pos: "noun",
+          sense_order: 1,
+          sense_id: "s1",
+        },
+      ],
+      headword: "water",
+      schema_version: 1,
+    };
+    // NFD decomposed Devanagari nukta (U+0928 + U+093C) vs NFC (U+0929)
+    nfcPayload.senses[0]!.formal_hindi.devanagari = "\u0929";
+    nfdPayload.senses[0]!.formal_hindi.devanagari = "\u0928\u093c";
+
+    const normalized = normalizeNfc(nfdPayload);
+    expect(normalized.senses[0]!.formal_hindi.devanagari).toBe("\u0929");
+
+    const canonNfc = canonicalJson(nfcPayload);
+    const canonNfd = canonicalJson(nfdPayload);
+    expect(canonNfd).toBe(canonNfc);
+
+    const expectedSha = createHash("sha256").update(canonNfc, "utf8").digest("hex");
+    expect(computePayloadSha256(nfcPayload)).toBe(expectedSha);
+    expect(computePayloadSha256(nfdPayload)).toBe(expectedSha);
+  });
+
+  it("enforces EntryPayload noun gender, sense count, and 500-char text limits", () => {
+    const missingGender = makePayload();
+    missingGender.senses[0]!.formal_hindi.gender = null;
+    const genderRes = validateEntryPayload(missingGender);
+    expect(genderRes.ok).toBe(false);
+    if (!genderRes.ok) {
+      expect(genderRes.errors).toContain(
+        "payload.senses[0].formal_hindi.gender: required for noun",
+      );
+    }
+
+    const tooManySenses = makePayload();
+    const baseSense = tooManySenses.senses[0]!;
+    tooManySenses.senses = Array.from({ length: 9 }, (_, i) => ({
+      ...baseSense,
+      sense_id: `s${i + 1}`,
+      sense_order: i + 1,
+    }));
+    const countRes = validateEntryPayload(tooManySenses);
+    expect(countRes.ok).toBe(false);
+    if (!countRes.ok) {
+      expect(countRes.errors).toContain("payload.senses: max 8 senses");
+    }
+
+    const longNote = makePayload();
+    longNote.senses[0]!.usage_note = "a".repeat(501);
+    const noteRes = validateEntryPayload(longNote);
+    expect(noteRes.ok).toBe(false);
+    if (!noteRes.ok) {
+      expect(noteRes.errors).toContain("payload.senses[0].usage_note: exceeds max 500");
+    }
+  });
+
+  it("enforces Entry and Draft lifecycle guards", () => {
+    const entryWithDraftMeta = makeEntry() as unknown as Record<string, unknown>;
+    entryWithDraftMeta["draft_meta"] = {
+      draft_confidence: "high",
+      reviewer_flag: null,
+      lint_warnings: [],
+      needs_second_opinion: false,
+    };
+    const entryMetaRes = validateEntry(entryWithDraftMeta);
+    expect(entryMetaRes.ok).toBe(false);
+    if (!entryMetaRes.ok) {
+      expect(entryMetaRes.errors).toContain("entry: draft fields not allowed");
+    }
+
+    const unapprovedEntry = makeEntry();
+    unapprovedEntry.published_revision.review_status = "submitted";
+    const unapprovedRes = validateEntry(unapprovedEntry);
+    expect(unapprovedRes.ok).toBe(false);
+    if (!unapprovedRes.ok) {
+      expect(unapprovedRes.errors).toContain("published_revision.review_status: must be approved");
+    }
+
+    const badDraft = makeDraft();
+    (badDraft.draft_revision as unknown as Record<string, unknown>)["author_type"] = "human";
+    (badDraft.draft_revision as unknown as Record<string, unknown>)["reviewer_handle"] = "rev_1";
+    const badDraftRes = validateDraft(badDraft);
+    expect(badDraftRes.ok).toBe(false);
+    if (!badDraftRes.ok) {
+      expect(badDraftRes.errors).toContain("draft_revision: invalid draft metadata");
+    }
+  });
+
+  it("enforces Provenance, ExpertsRegistry, and CreditsRegistry constraints", () => {
+    expect(
+      validateProvenanceItem({
+        source_type: "reader_feedback",
+        source_ref: "feedback:fb_123",
+        licence_spdx: "CC0-1.0",
+      }).ok,
+    ).toBe(true);
+
+    const badProv = validateProvenanceItem({
+      source_type: "reader_feedback",
+      source_ref: "issue:123",
+      licence_spdx: "CC0-1.0",
+    });
+    expect(badProv.ok).toBe(false);
+    if (!badProv.ok) {
+      expect(badProv.errors).toContain("provenance.source_ref: must match feedback:<opaque_id>");
+    }
+
+    const badExperts = validateExpertsRegistry({
+      schema_version: 1,
+      experts: [
+        {
+          handle: "exp_1",
+          display_name: "https://example.com",
+          github_username: "exp1",
+          role: "expert_editor",
+          is_hindi_expert: true,
+          bio: "b".repeat(301),
+          status: "active",
+          anonymize_attribution: false,
+          contributor_terms_version: "1",
+          contributor_terms_accepted_at: "2026-01-01T00:00:00Z",
+          created_at: "2026-01-01T00:00:00Z",
+        },
+      ],
+    });
+    expect(badExperts.ok).toBe(false);
+    if (!badExperts.ok) {
+      expect(badExperts.errors).toContain("experts[0].display_name: URLs not allowed");
+      expect(badExperts.errors).toContain("experts[0].bio: exceeds max 300");
+    }
+
+    const badCredits = validateCreditsRegistry({
+      schema_version: 1,
+      credits: {
+        bad_key: { name: "x".repeat(51), status: "active" },
+      },
+    });
+    expect(badCredits.ok).toBe(false);
+    if (!badCredits.ok) {
+      expect(badCredits.errors).toContain("credits[bad_key]: invalid key");
+      expect(badCredits.errors).toContain("credits[bad_key].name: exceeds max 50");
+    }
+  });
+
+  it("validates mool-accept-v1 accept and accept_new_word payloads and rejects invalid ones", () => {
+    const acceptEdit = validateMoolAcceptV1({
+      v: 1,
+      schema: "mool-accept-v1",
+      action: "accept",
+      feedback_id: "feedback:fb_42",
+      entry_id: "en_water",
+      base_revision_id: "rev_1",
+      sense_id: "s1",
+      patched_payload: makePayload("drinking water"),
+      credit_name: "Asha",
+    });
+    expect(acceptEdit.ok).toBe(true);
+
+    const acceptNewWord = validateMoolAcceptV1({
+      v: 1,
+      schema: "mool-accept-v1",
+      action: "accept_new_word",
+      feedback_id: "feedback:fb_43",
+      headword: "river",
+      credit_name: null,
+    });
+    expect(acceptNewWord.ok).toBe(true);
+
+    const badAccept = validateMoolAcceptV1({
+      v: 1,
+      schema: "mool-accept-v1",
+      action: "reject",
+      feedback_id: "fb_43",
+      credit_name: "www.example.com",
+    });
+    expect(badAccept.ok).toBe(false);
+    if (!badAccept.ok) {
+      expect(badAccept.errors).toContain("feedback_id: must match feedback:<opaque_id>");
+      expect(badAccept.errors).toContain("credit_name: URLs not allowed");
+      expect(badAccept.errors).toContain("action: expected accept or accept_new_word");
+    }
+  });
+});
