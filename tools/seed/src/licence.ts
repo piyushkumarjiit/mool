@@ -21,9 +21,9 @@ export interface BranchSelection {
 }
 
 const CC_BY_SA_RE =
-  /(?:creative\s+commons\s+attribution[- ]share\s*alike|cc[- ]by[- ]sa)\s*(?:version\s*)?(1\.0|2\.0|2\.5|3\.0|4\.0)/i;
+  /(?:creative\s+commons\s+attribution[- ]share\s*alike|cc[- ]by[- ]sa)[\s-]*(?:version\s*)?(1\.0|2\.0|2\.5|3\.0|4\.0)/i;
 const CC_BY_RE =
-  /(?:creative\s+commons\s+attribution(?!\s*[- ]*(?:noncommercial|noderivs|nc|nd))|cc[- ]by(?!\s*[- ]*(?:nc|nd)))\s*(?:version\s*)?(1\.0|2\.0|2\.5|3\.0|4\.0)/i;
+  /(?:creative\s+commons\s+attribution(?!\s*[- ]*(?:noncommercial|noderivs|nc|nd))|cc[- ]by(?!\s*[- ]*(?:nc|nd)))[\s-]*(?:version\s*)?(1\.0|2\.0|2\.5|3\.0|4\.0)/i;
 const DISALLOWED_RE =
   /\b(?:by[- ]nc|by[- ]nd|nc[- ]sa|non[- ]?commercial|no[- ]?deriv(?:ative)?s?|a?gpl|lgpl|proprietary|all rights reserved)\b/i;
 

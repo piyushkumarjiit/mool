@@ -32,6 +32,13 @@ describe("tools/seed", () => {
       "CC-BY-4.0",
     );
     expect(verifyNgslLicence("CC-BY-SA 3.0", manifest.sources.ngsl, allowed).allowed).toBe(true);
+    expect(
+      verifyNgslLicence("SPDX-License-Identifier: CC-BY-SA-4.0", manifest.sources.ngsl, allowed),
+    ).toMatchObject({ allowed: true, detectedLicence: "CC-BY-SA-4.0" });
+    expect(verifyNgslLicence("CC-BY-4.0", manifest.sources.ngsl, allowed)).toMatchObject({
+      allowed: true,
+      detectedLicence: "CC-BY-4.0",
+    });
     expect(selectFrequencyBranch(manifest, ccBy4, true).branch).toBe("ngsl");
     for (const bad of [
       "GPL-3.0",
