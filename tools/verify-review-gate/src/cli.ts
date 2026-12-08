@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { existsSync, lstatSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { verifyReviewGate } from "./gate.js";
 
@@ -14,9 +14,16 @@ function runGit(cwd: string, args: string[], trim = true): string {
 
 function readJsonDirWalk(cwd: string, relDir: string, out: Record<string, unknown>): void {
   const abs = join(cwd, relDir);
-  if (!existsSync(abs)) return;
+  const stat = lstatSync(abs, { throwIfNoEntry: false });
+  if (!stat) return;
+  if (stat.isSymbolicLink()) {
+    throw new Error(`Symbolic links are not allowed: ${relDir}`);
+  }
   for (const e of readdirSync(abs, { withFileTypes: true })) {
     const rel = `${relDir}/${e.name}`;
+    if (e.isSymbolicLink()) {
+      throw new Error(`Symbolic links are not allowed: ${rel}`);
+    }
     if (e.isDirectory()) {
       readJsonDirWalk(cwd, rel, out);
     } else if (e.isFile() && e.name.endsWith(".json")) {

@@ -87,19 +87,25 @@ function getCodeownersForPath(text: string, target: string): Set<string> {
   return handles;
 }
 
-function findRemovedAiSeedDraft(
-  id: string,
+function claimRemovedAiSeedDraft(
+  ids: string[],
+  headwordNorm: string,
   base: Record<string, unknown>,
   head: Record<string, unknown>,
+  claimedKeys: Set<string>,
+  expectedSha256?: string,
 ): Draft | null {
   for (const [key, raw] of Object.entries(base)) {
-    if (key in head) continue;
+    if (key in head || claimedKeys.has(key)) continue;
     const v = validateDraft(raw);
     if (
       v.ok &&
-      v.value.draft_revision.revision_id === id &&
-      v.value.draft_revision.author_type === "ai_seed"
+      v.value.headword_norm === headwordNorm &&
+      ids.includes(v.value.draft_revision.revision_id) &&
+      v.value.draft_revision.author_type === "ai_seed" &&
+      (expectedSha256 === undefined || v.value.draft_revision.content_sha256 === expectedSha256)
     ) {
+      claimedKeys.add(key);
       return v.value;
     }
   }
@@ -160,12 +166,16 @@ function checkTransition(
   base: Entry | null,
   experts: Map<string, Expert>,
   input: GateInput,
+  claimedDraftKeys: Set<string>,
   out: GateViolation[],
 ): void {
   const fail = (rule: GateRule, message: string) => out.push({ rule, path, message });
   const rev = head.published_revision;
 
   if (base !== null) {
+    if (head.entry_id !== base.entry_id) {
+      fail("F1", "entry_id is immutable");
+    }
     if (head.revision_history.length < base.revision_history.length) {
       fail("F1", "revision_history cannot be truncated");
     } else {
@@ -176,8 +186,11 @@ function checkTransition(
       }
     }
     if (canonicalJson(rev) === canonicalJson(base.published_revision)) {
-      if (head.revision_history.length !== base.revision_history.length)
+      if (head.revision_history.length !== base.revision_history.length) {
         fail("F1", "Unexpected revision_history growth");
+      } else if (canonicalJson(head) !== canonicalJson(base)) {
+        fail("F1", "Entry metadata cannot change without a new reviewed revision");
+      }
       return;
     }
   }
@@ -239,7 +252,13 @@ function checkTransition(
     } else if (rev.self_approval_basis === "ai_seed_edit") {
       if (
         !rev.parent_revision_id ||
-        !findRemovedAiSeedDraft(rev.parent_revision_id, input.baseDrafts, input.headDrafts)
+        !claimRemovedAiSeedDraft(
+          [rev.parent_revision_id],
+          head.headword_norm,
+          input.baseDrafts,
+          input.headDrafts,
+          claimedDraftKeys,
+        )
       ) {
         fail(
           "F2",
@@ -283,12 +302,18 @@ function checkTransition(
     if (rev.author_handle !== null || !rev.author_model?.trim()) {
       fail("F2", "ai_seed revision requires null author_handle and non-empty author_model");
     }
-    const draft =
-      findRemovedAiSeedDraft(rev.revision_id, input.baseDrafts, input.headDrafts) ??
-      (rev.parent_revision_id
-        ? findRemovedAiSeedDraft(rev.parent_revision_id, input.baseDrafts, input.headDrafts)
-        : null);
-    if (!draft || draft.draft_revision.content_sha256 !== rev.content_sha256) {
+    const draftIds = rev.parent_revision_id
+      ? [rev.revision_id, rev.parent_revision_id]
+      : [rev.revision_id];
+    const draft = claimRemovedAiSeedDraft(
+      draftIds,
+      head.headword_norm,
+      input.baseDrafts,
+      input.headDrafts,
+      claimedDraftKeys,
+      rev.content_sha256,
+    );
+    if (!draft) {
       fail(
         "F2",
         "ai_seed revision requires a removed ai_seed draft with matching revision_id/parent_revision_id and content_sha256",
@@ -336,6 +361,7 @@ export function verifyReviewGate(input: GateInput): GateResult {
       out.push({ rule: "F1", path: basePath, message: "Live entry cannot be deleted" });
   }
 
+  const claimedDraftKeys = new Set<string>();
   for (const [path, rawHead] of Object.entries(input.headEntries)) {
     if (rawHead !== null && typeof rawHead === "object" && "draft_meta" in rawHead) {
       out.push({ rule: "F1", path, message: "draft_meta is forbidden in data/entries/" });
@@ -361,7 +387,7 @@ export function verifyReviewGate(input: GateInput): GateResult {
       }
       base = baseRes.value;
     }
-    checkTransition(path, head, base, experts, input, out);
+    checkTransition(path, head, base, experts, input, claimedDraftKeys, out);
   }
 
   return { ok: out.length === 0, violations: out };

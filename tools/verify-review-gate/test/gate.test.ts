@@ -1,5 +1,5 @@
 import { execFileSync } from "node:child_process";
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { computePayloadSha256, type Entry } from "@mool/schema";
@@ -327,6 +327,62 @@ describe("verifyReviewGate", () => {
       ),
     ).toBe(true);
   });
+
+  it("rejects top-level entry metadata mutations without a new revision and entry_id changes (F1)", () => {
+    const archived = structuredClone(baseEntry);
+    archived.is_archived = true;
+    expect(firstRule({ headEntries: { [K]: archived } })).toBe("F1");
+
+    const retiered = structuredClone(baseEntry);
+    retiered.tier = 2;
+    expect(firstRule({ headEntries: { [K]: retiered } })).toBe("F1");
+
+    const idChangedSameRev = structuredClone(baseEntry);
+    idChangedSameRev.entry_id = "01J00000000000000000000099";
+    expect(firstRule({ headEntries: { [K]: idChangedSameRev } })).toBe("F1");
+
+    const idChangedNewRev = v2Entry();
+    idChangedNewRev.entry_id = "01J00000000000000000000099";
+    expect(firstRule({ headEntries: { [K]: idChangedNewRev } })).toBe("F1");
+  });
+
+  it("binds removed ai_seed drafts to headword_norm and prevents reuse across entries (F2)", () => {
+    const baseDrafts = { [DK]: structuredClone(draftFixture) };
+
+    const wrongHeadword = structuredClone(baseEntry);
+    wrongHeadword.headword = "clinic";
+    wrongHeadword.headword_norm = "clinic";
+    Object.assign(wrongHeadword.published_revision, {
+      author_handle: "rev_user",
+      self_approval_basis: "ai_seed_edit",
+      parent_revision_id: draftFixture.draft_revision.revision_id,
+    });
+    expect(
+      firstRule({
+        baseEntries: {},
+        headEntries: { "data/entries/clinic.json": wrongHeadword },
+        baseDrafts,
+        headDrafts: {},
+      }),
+    ).toBe("F2");
+
+    const first = structuredClone(baseEntry);
+    Object.assign(first.published_revision, {
+      author_handle: "rev_user",
+      self_approval_basis: "ai_seed_edit",
+      parent_revision_id: draftFixture.draft_revision.revision_id,
+    });
+    const second = structuredClone(first);
+    second.entry_id = "01J00000000000000000000088";
+    expect(
+      firstRule({
+        baseEntries: {},
+        headEntries: { [K]: first, "data/entries/hospital-dup.json": second },
+        baseDrafts,
+        headDrafts: {},
+      }),
+    ).toBe("F2");
+  });
 });
 
 describe("runCli", () => {
@@ -352,6 +408,11 @@ describe("runCli", () => {
       const badEntry = structuredClone(baseEntry);
       badEntry.published_revision.author_handle = "rev_user";
       writeFileSync(join(dir, "data/entries/sub/hospital.json"), JSON.stringify(badEntry));
+      expect(runCli(["--cwd", dir, "--base", "HEAD"])).toBe(1);
+
+      rmSync(join(dir, "data/entries/sub/hospital.json"));
+      writeFileSync(join(dir, "outside.json"), JSON.stringify(baseEntry));
+      symlinkSync(join(dir, "outside.json"), join(dir, "data/entries/sub/link.json"));
       expect(runCli(["--cwd", dir, "--base", "HEAD"])).toBe(1);
     } finally {
       rmSync(dir, { recursive: true, force: true });
