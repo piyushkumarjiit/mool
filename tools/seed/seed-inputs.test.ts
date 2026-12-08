@@ -22,6 +22,7 @@ interface SourcesManifest {
 const seedDir = import.meta.dirname;
 const HEADWORD_RE = /^[a-z]+(?:-[a-z]+)*$/;
 const SHA256_RE = /^[0-9a-f]{64}$/;
+const COMPATIBLE_DATA_LICENCES = ["CC-BY-4.0", "CC-BY-3.0", "CC-BY-SA-4.0", "CC-BY-SA-3.0"];
 
 function loadWordList(filename: string): string[] {
   const raw = readFileSync(resolve(seedDir, filename), "utf8");
@@ -43,18 +44,25 @@ describe("seed inputs (PR 5a)", () => {
     const raw = readFileSync(resolve(seedDir, "sources.json"), "utf8");
     const manifest = JSON.parse(raw) as SourcesManifest;
     expect(manifest.schema_version).toBe(1);
+    expect(manifest.allowed_data_licences.length).toBeGreaterThan(0);
+    for (const licence of manifest.allowed_data_licences) {
+      expect(COMPATIBLE_DATA_LICENCES, `unsupported licence ${licence}`).toContain(licence);
+    }
     expect(manifest.allowed_data_licences).toEqual(
       expect.arrayContaining(["CC-BY-4.0", "CC-BY-SA-4.0"]),
     );
     expect(manifest.excluded_sources).toEqual(
       expect.arrayContaining(["shabdanjali", "freedict", "tatoeba", "cstt", "iitb_hindi_wordnet"]),
     );
+    const excludedSet = new Set(manifest.excluded_sources);
     expect(Object.keys(manifest.sources)).toEqual(
       expect.arrayContaining(["ngsl", "wordfreq", "kaikki_en_wiktionary"]),
     );
     for (const [key, src] of Object.entries(manifest.sources)) {
+      expect(excludedSet.has(key), `${key} must not be in excluded_sources`).toBe(false);
       expect(src.url, `${key} url`).toMatch(/^https:\/\//);
       expect(src.version, `${key} version`).toBeTruthy();
+      expect(COMPATIBLE_DATA_LICENCES, `${key} compatible licence`).toContain(src.licence_spdx);
       expect(manifest.allowed_data_licences, `${key} licence`).toContain(src.licence_spdx);
       if (src.sha256 !== null) {
         expect(src.sha256, `${key} sha256`).toMatch(SHA256_RE);
@@ -85,10 +93,29 @@ describe("seed inputs (PR 5a)", () => {
         "password",
         "hospital",
         "privacy",
+        "ticket",
+        "wallet",
+        "warranty",
+        "wifi",
       ]),
     );
     expect(stoplist).toEqual(
-      expect.arrayContaining(["the", "a", "an", "of", "to", "in", "is", "are"]),
+      expect.arrayContaining([
+        "the",
+        "a",
+        "an",
+        "of",
+        "to",
+        "in",
+        "is",
+        "are",
+        "that",
+        "this",
+        "they",
+        "was",
+        "with",
+        "you",
+      ]),
     );
   });
 });
