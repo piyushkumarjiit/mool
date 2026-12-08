@@ -274,7 +274,9 @@ describe("canonical hashing, payload, provenance, registry, and mool-accept-v1 c
     const genderRes = validateEntryPayload(missingGender);
     expect(genderRes.ok).toBe(false);
     if (!genderRes.ok) {
-      expect(genderRes.errors).toContain("payload.senses[0].formal_hindi.gender: required for noun");
+      expect(genderRes.errors).toContain(
+        "payload.senses[0].formal_hindi.gender: required for noun",
+      );
     }
 
     const tooManySenses = makePayload();
