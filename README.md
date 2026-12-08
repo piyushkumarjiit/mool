@@ -1,4 +1,5 @@
 # mool
+
 English to Hindi common word lookup
 
 Offline-first English to Hindi dictionary app with human-reviewed entries.
@@ -15,5 +16,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the review process and Contributor Te
 
 ## Build & Checks
 
-The monorepo toolchain (`make format`, `make check`, and CI workflows) is added in PR 2.
-Until then, repository quality-gate configuration lives in `.no-mistakes.yaml` and `.factory/gates.yaml`.
+Requires Node.js 22 LTS (`>=22 <23`) and npm.
+
+```sh
+npm ci
+make format
+make check
+```
+
+Repository quality-gate configuration lives in `.no-mistakes.yaml` and `.factory/gates.yaml`.
