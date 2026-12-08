@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "allowed_data_licences": ["CC-BY-4.0", "CC-BY-3.0", "CC-BY-SA-4.0", "CC-BY-SA-3.0"],
+  "excluded_sources": [
+    "shabdanjali",
+    "freedict",
+    "tatoeba",
+    "cstt",
+    "iitb_hindi_wordnet",
+    "coca",
+    "bnc",
+    "subtlex"
+  ],
+  "sources": {
+    "ngsl": {
+      "role": "primary_frequency",
+      "name": "New General Service List (NGSL)",
+      "version": "1.2",
+      "url": "https://www.newgeneralservicelist.com/word-lists",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "licence_verified": false,
+      "sha256": null
+    },
+    "wordfreq": {
+      "role": "fallback_frequency",
+      "name": "wordfreq",
+      "version": "3.1.1",
+      "url": "https://files.pythonhosted.org/packages/24/61/62835c475d69872d30689f284497853fe33fe1d6dd18f57346d13305861d/wordfreq-3.1.1-py3-none-any.whl",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "code_licence_spdx": "Apache-2.0",
+      "sha256": "4b1c6ecffc6198be3396d5cf871c4423ca71c907c231348d352dd54d62b97473",
+      "top_n": 6000,
+      "lemmatizer": "spacy:en_core_web_sm"
+    },
+    "kaikki_en_wiktionary": {
+      "role": "enrichment",
+      "name": "Kaikki English Wiktionary JSONL",
+      "version": "2026-10-30",
+      "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "etag": "\"6ae52381-cc8420b6\"",
+      "sha256": null,
+      "requires_source_ref": true
+    }
+  }
+}
