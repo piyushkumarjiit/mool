@@ -122,11 +122,14 @@ describe("verifyReviewGate", () => {
     expect(hasRule({ baseEntries: {}, experts: badExperts }, "F8")).toBe(true);
   });
 
-  it("enforces admin CODEOWNERS approval on registry changes and blocks suspended experts (F7)", () => {
+  it("enforces structural CODEOWNERS active-admin invariant and blocks suspended experts (F7)", () => {
+    expect(check({ changedFiles: ["data/experts.json"] }).ok).toBe(true);
     expect(
-      check({ changedFiles: ["data/experts.json"], prApproverLogins: ["piyushkumarjiit"] }).ok,
-    ).toBe(true);
-    expect(firstRule({ changedFiles: ["CODEOWNERS"], prApproverLogins: ["rev-gh"] })).toBe("F7");
+      firstRule({
+        changedFiles: ["CODEOWNERS"],
+        codeownersText: "/CODEOWNERS @rev-gh\n/data/experts.json @piyushkumarjiit\n",
+      }),
+    ).toBe("F7");
     const susp = structuredClone(baseEntry);
     susp.published_revision.reviewer_handle = "susp_user";
     expect(firstRule({ headEntries: { [K]: susp } })).toBe("F7");
@@ -230,60 +233,26 @@ describe("verifyReviewGate", () => {
     expect(res.violations.some((v) => v.rule === "F2")).toBe(true);
   });
 
-  it("authorizes registry changes against base experts/CODEOWNERS with last-match and comment stripping (F7)", () => {
-    const headExperts = structuredClone(expertsFixture);
-    headExperts.experts.push({
-      ...structuredClone(expertsFixture.experts[0]!),
-      handle: "attacker",
-      github_username: "attacker-gh",
-    });
-    const headCodeowners =
-      "/CODEOWNERS @piyushkumarjiit @attacker-gh\n/data/experts.json @piyushkumarjiit @attacker-gh\n";
-    expect(
-      hasRule(
-        {
-          changedFiles: ["data/experts.json", "CODEOWNERS"],
-          experts: headExperts,
-          baseExperts: structuredClone(expertsFixture),
-          codeownersText: headCodeowners,
-          baseCodeownersText: "/CODEOWNERS @piyushkumarjiit\n/data/experts.json @piyushkumarjiit\n",
-          prApproverLogins: ["attacker-gh"],
-        },
-        "F7",
-      ),
-    ).toBe(true);
-
-    const twoAdmins = structuredClone(expertsFixture);
-    twoAdmins.experts.push({
-      ...structuredClone(expertsFixture.experts[0]!),
-      handle: "other_admin",
-      github_username: "other-admin",
-    });
+  it("enforces CODEOWNERS last-match and comment stripping for active-admin retention (F7)", () => {
     const overriddenCodeowners =
-      "* @other-admin\n/data/experts.json @piyushkumarjiit # @other-admin\n";
+      "* @piyushkumarjiit\n/data/experts.json @rev-gh # @piyushkumarjiit\n";
     expect(
       hasRule(
         {
           changedFiles: ["data/experts.json"],
-          experts: twoAdmins,
-          baseExperts: twoAdmins,
           codeownersText: overriddenCodeowners,
-          baseCodeownersText: overriddenCodeowners,
-          prApproverLogins: ["other-admin"],
         },
         "F7",
       ),
     ).toBe(true);
 
+    const suspendedAdmin = structuredClone(expertsFixture);
+    suspendedAdmin.experts[0]!.status = "suspended";
     expect(
       hasRule(
         {
-          changedFiles: ["CODEOWNERS"],
-          experts: structuredClone(expertsFixture),
-          baseExperts: structuredClone(expertsFixture),
-          codeownersText: "/CODEOWNERS @rev-gh\n/data/experts.json @piyushkumarjiit\n",
-          baseCodeownersText: "/CODEOWNERS @piyushkumarjiit\n/data/experts.json @piyushkumarjiit\n",
-          prApproverLogins: ["piyushkumarjiit"],
+          changedFiles: ["data/experts.json"],
+          experts: suspendedAdmin,
         },
         "F7",
       ),
@@ -385,6 +354,64 @@ describe("runCli", () => {
       writeFileSync(join(dir, "data/entries/sub/hospital.json"), JSON.stringify(badEntry));
       expect(runCli(["--cwd", dir, "--base", "HEAD"])).toBe(1);
     } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  it("extracts PR author from GITHUB_EVENT_PATH and fails closed when unavailable in PR context", () => {
+    const dir = mkdtempSync(join(tmpdir(), "mool-gate-cli-pr-"));
+    const prevEventName = process.env["GITHUB_EVENT_NAME"];
+    const prevEventPath = process.env["GITHUB_EVENT_PATH"];
+    const prevBaseRef = process.env["GITHUB_BASE_REF"];
+    try {
+      const git = (args: string[]) =>
+        execFileSync("git", args, { cwd: dir, encoding: "utf8", stdio: "pipe" });
+      git(["init"]);
+      git(["config", "user.email", "test@example.com"]);
+      git(["config", "user.name", "Test"]);
+      mkdirSync(join(dir, "data/entries"), { recursive: true });
+      writeFileSync(join(dir, "data/experts.json"), JSON.stringify(expertsFixture));
+      writeFileSync(
+        join(dir, "CODEOWNERS"),
+        "/CODEOWNERS @piyushkumarjiit\n/data/experts.json @piyushkumarjiit\n",
+      );
+      git(["add", "."]);
+      git(["commit", "-m", "init"]);
+
+      writeFileSync(join(dir, "data/entries/hospital.json"), JSON.stringify(baseEntry));
+
+      const eventPath = join(dir, "event.json");
+      process.env["GITHUB_EVENT_NAME"] = "pull_request";
+      delete process.env["GITHUB_BASE_REF"];
+
+      writeFileSync(eventPath, JSON.stringify({ pull_request: { user: { login: "rev-gh" } } }));
+      process.env["GITHUB_EVENT_PATH"] = eventPath;
+      expect(runCli(["--cwd", dir, "--base", "HEAD"])).toBe(1);
+
+      writeFileSync(eventPath, JSON.stringify({ pull_request: { user: { login: "ed-gh" } } }));
+      expect(runCli(["--cwd", dir, "--base", "HEAD"])).toBe(0);
+
+      expect(runCli(["--cwd", dir, "--base", "HEAD", "--pr-author", "rev-gh"])).toBe(1);
+
+      delete process.env["GITHUB_EVENT_PATH"];
+      expect(runCli(["--cwd", dir, "--base", "HEAD"])).toBe(1);
+
+      process.env["GITHUB_EVENT_PATH"] = join(dir, "missing.json");
+      expect(runCli(["--cwd", dir, "--base", "HEAD"])).toBe(1);
+
+      writeFileSync(eventPath, "{not-json");
+      process.env["GITHUB_EVENT_PATH"] = eventPath;
+      expect(runCli(["--cwd", dir, "--base", "HEAD"])).toBe(1);
+
+      writeFileSync(eventPath, JSON.stringify({ pull_request: { user: {} } }));
+      expect(runCli(["--cwd", dir, "--base", "HEAD"])).toBe(1);
+    } finally {
+      if (prevEventName === undefined) delete process.env["GITHUB_EVENT_NAME"];
+      else process.env["GITHUB_EVENT_NAME"] = prevEventName;
+      if (prevEventPath === undefined) delete process.env["GITHUB_EVENT_PATH"];
+      else process.env["GITHUB_EVENT_PATH"] = prevEventPath;
+      if (prevBaseRef === undefined) delete process.env["GITHUB_BASE_REF"];
+      else process.env["GITHUB_BASE_REF"] = prevBaseRef;
       rmSync(dir, { recursive: true, force: true });
     }
   });

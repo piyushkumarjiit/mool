@@ -49,6 +49,39 @@ function readText(cwd: string, rel: string, ref: string | null): string {
   return existsSync(abs) ? readFileSync(abs, "utf8") : "";
 }
 
+function resolvePrAuthorLogin(explicit: string | undefined, env: NodeJS.ProcessEnv): string | null {
+  if (explicit !== undefined) {
+    const trimmed = explicit.trim();
+    if (!trimmed) throw new Error("--pr-author must be non-empty");
+    return trimmed;
+  }
+  const isPrContext =
+    env["GITHUB_EVENT_NAME"] === "pull_request" || Boolean(env["GITHUB_BASE_REF"]);
+  if (!isPrContext) return null;
+
+  const eventPath = env["GITHUB_EVENT_PATH"];
+  if (!eventPath) {
+    throw new Error("GITHUB_EVENT_PATH is required in pull_request context to resolve PR author");
+  }
+  const parsed: unknown = JSON.parse(readFileSync(eventPath, "utf8"));
+  const pr =
+    parsed !== null && typeof parsed === "object" && "pull_request" in parsed
+      ? (parsed as Record<string, unknown>)["pull_request"]
+      : null;
+  const user =
+    pr !== null && typeof pr === "object" && "user" in pr
+      ? (pr as Record<string, unknown>)["user"]
+      : null;
+  const login =
+    user !== null && typeof user === "object" && "login" in user
+      ? (user as Record<string, unknown>)["login"]
+      : null;
+  if (typeof login !== "string" || login.trim().length === 0) {
+    throw new Error("GITHUB_EVENT_PATH is missing pull_request.user.login");
+  }
+  return login.trim();
+}
+
 /** Run the review gate CLI against git base/head or working tree. */
 export function runCli(argv: string[]): number {
   try {
@@ -56,7 +89,10 @@ export function runCli(argv: string[]): number {
     for (let i = 0; i < argv.length; i++) {
       const k = argv[i];
       const v = argv[i + 1];
-      if (v && (k === "--base" || k === "--head" || k === "--cwd")) {
+      if (
+        v !== undefined &&
+        (k === "--base" || k === "--head" || k === "--cwd" || k === "--pr-author")
+      ) {
         opts[k.slice(2)] = v;
         i++;
       }
@@ -65,6 +101,7 @@ export function runCli(argv: string[]): number {
     const ghBase = process.env["GITHUB_BASE_REF"];
     const baseRef = opts["base"] ?? (ghBase ? `origin/${ghBase}` : "HEAD");
     const headRef = opts["head"] ?? null;
+    const prAuthorLogin = resolvePrAuthorLogin(opts["pr-author"], process.env);
 
     runGit(cwd, ["rev-parse", "--verify", baseRef]);
     if (headRef) runGit(cwd, ["rev-parse", "--verify", headRef]);
@@ -83,7 +120,7 @@ export function runCli(argv: string[]): number {
       baseExperts: JSON.parse(readText(cwd, "data/experts.json", baseRef) || "{}"),
       changedFiles: diffOut ? diffOut.split(/\r?\n/).filter(Boolean) : [],
       codeownersText: readText(cwd, "CODEOWNERS", headRef),
-      baseCodeownersText: readText(cwd, "CODEOWNERS", baseRef),
+      prAuthorLogin,
     });
     if (result.ok) {
       console.log(

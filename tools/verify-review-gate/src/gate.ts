@@ -29,8 +29,6 @@ export interface GateInput {
   baseExperts?: unknown;
   changedFiles: string[];
   codeownersText?: string;
-  baseCodeownersText?: string;
-  prApproverLogins?: string[];
   prAuthorLogin?: string | null;
 }
 
@@ -129,23 +127,8 @@ function checkRegistry(
   const changedProtected = PROTECTED_FILES.filter((f) => input.changedFiles.includes(f));
   if (changedProtected.length === 0) return;
 
-  const baseCodeowners = input.baseCodeownersText ?? input.codeownersText ?? "";
+  // Live PR approval by a CODEOWNERS admin is enforced by GitHub Ruleset 2 (review-required, spec v3.1 §4.5).
   const headCodeowners = input.codeownersText ?? "";
-
-  if (input.prApproverLogins !== undefined) {
-    const approvers = new Set(input.prApproverLogins.map((l) => l.toLowerCase()));
-    for (const file of changedProtected) {
-      const baseAdmins = activeCodeownersAdmins(baseReg, baseCodeowners, file);
-      if (!baseAdmins.some((a) => approvers.has(a.github_username.toLowerCase()))) {
-        out.push({
-          rule: "F7",
-          path: file,
-          message: `Changes to ${file} require approval by an active base CODEOWNERS admin`,
-        });
-      }
-    }
-  }
-
   if (headReg.experts.length > 0 || baseReg.experts.length > 0) {
     for (const file of PROTECTED_FILES) {
       const headAdmins = activeCodeownersAdmins(headReg, headCodeowners, file);
