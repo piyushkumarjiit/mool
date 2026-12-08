@@ -1,10 +1,10 @@
 .PHONY: format check
 
 format:
-	npx prettier --write .
+	npm run format
 
 check:
-	npx prettier --check .
-	npx eslint .
-	npx tsc --noEmit
-	npx vitest run
+	npm run format:check
+	npm run lint
+	npm run typecheck
+	npm run test
