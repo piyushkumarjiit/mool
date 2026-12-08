@@ -16,4 +16,4 @@ This document owns the canonical schemas, Unicode normalization, and payload has
 
 - `normalizeNfc` / `normalizeNfcString` normalize all strings to Unicode NFC.
 - `canonicalJson` normalizes to NFC and recursively sorts object keys with compact JSON output.
-- `computePayloadSha256` computes lowercase hex SHA-256 of `canonicalJson(payload)`, stable across key-order permutations and NFD/NFC variants.
+- `computePayloadSha256` computes lowercase hex SHA-256 of `canonicalJson(payload)`, stable across key-order permutations and NFD/NFC variants; revision validation verifies `content_sha256` matches `computePayloadSha256(payload)`.
