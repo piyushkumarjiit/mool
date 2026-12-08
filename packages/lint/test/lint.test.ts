@@ -61,7 +61,12 @@ describe("@mool/lint F12 rules", () => {
       also_heard: [{ devanagari: "कप", roman: "cup", kind: "english_loan" as const, note: "" }],
     };
 
-    for (const hindi of ["प्याला(कप) मेज पर है।", "प्याला,कप मेज पर हैं।"]) {
+    for (const hindi of [
+      "प्याला(कप) मेज पर है।",
+      "प्याला,कप मेज पर हैं।",
+      "प्याला -कप- मेज पर है।",
+      "चाय-कप मेज पर है।",
+    ]) {
       const res = lintPayload(
         makePayload(undefined, {
           ...baseSense,
@@ -87,5 +92,19 @@ describe("@mool/lint F12 rules", () => {
       }),
     );
     expect(okRes.errors.some((e) => e.rule === "example-loanword-ban")).toBe(false);
+
+    const hyphenLoanRes = lintPayload(
+      makePayload(undefined, {
+        formal_hindi: { devanagari: "कुल्फी", transliteration_simple: "kulfi", gender: "f" as const },
+        also_heard: [{ devanagari: "आइस-क्रीम", roman: "ice-cream", kind: "english_loan" as const, note: "" }],
+        example: {
+          hindi_devanagari: "कुल्फी और आइस-क्रीम ठंडी हैं।",
+          hindi_transliteration_simple: "kulfi aur ice-cream thandi hain.",
+          english: "Kulfi and ice-cream are cold.",
+        },
+      }),
+    );
+    expect(hyphenLoanRes.ok).toBe(false);
+    expect(hyphenLoanRes.errors.some((e) => e.rule === "example-loanword-ban")).toBe(true);
   });
 });

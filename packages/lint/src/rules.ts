@@ -44,10 +44,10 @@ function checkHygiene(issues: LintIssue[], path: string, value: string): void {
 }
 
 function containsLoanword(exampleNfc: string, loanNfc: string): boolean {
-  const needle = loanNfc.replace(/\s+/g, " ").trim();
+  const needle = loanNfc.replace(/[\s-]+/g, " ").trim();
   if (!needle) return false;
   const normalized = exampleNfc
-    .replace(/[,.?!;:"'()\u0964\u0965]+/g, " ")
+    .replace(/[,.?!;:"'()\u0964\u0965-]+/g, " ")
     .replace(/\s+/g, " ")
     .trim();
   return ` ${normalized} `.includes(` ${needle} `);
