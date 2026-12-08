@@ -1,0 +1,183 @@
+import type { FrequencyBranch } from "./licence.js";
+
+export interface FrequencyItem {
+  headword: string;
+  rank: number;
+  pos?: string | undefined;
+}
+export interface SeedWordEntry {
+  headword: string;
+  headword_norm: string;
+  tier: 1 | 2;
+  freq_rank: number | null;
+  curated: boolean;
+  source: FrequencyBranch | "curated";
+}
+export interface KaikkiHint {
+  headword: string;
+  headword_norm: string;
+  source_ref: string;
+  licence_spdx: "CC-BY-SA-4.0";
+  glosses: string[];
+  hindi_candidates: string[];
+}
+export interface BuildSeedOptions {
+  curated: string[];
+  stoplist: string[];
+  frequencyList: FrequencyItem[];
+  branch: FrequencyBranch;
+  totalCount?: number;
+  tier1Count?: number;
+}
+
+const HEADWORD_RE = /^[a-z]+(?:-[a-z]+)*$/;
+const TIER1_POS = new Set(["noun", "verb", "adjective"]);
+const DEVANAGARI_RE = /[\u0900-\u097F]/;
+
+export function normalizeHeadword(word: string): string {
+  return word.normalize("NFC").trim().toLowerCase();
+}
+
+export function parseWordList(raw: string): string[] {
+  return raw
+    .split(/\r?\n/)
+    .map(normalizeHeadword)
+    .filter((w) => w.length > 0 && !w.startsWith("#") && HEADWORD_RE.test(w));
+}
+
+type RawFreqEntry = string | { word?: string; headword?: string; rank?: number; pos?: string };
+
+export function parseFrequencyList(raw: string): FrequencyItem[] {
+  const trimmed = raw.trim();
+  if (!trimmed) return [];
+  const lines = trimmed
+    .split(/\r?\n/)
+    .filter((l) => l.trim().length > 0 && !l.trim().startsWith("#"));
+  const entries: RawFreqEntry[] = trimmed.startsWith("[")
+    ? (JSON.parse(trimmed) as RawFreqEntry[])
+    : lines[0]?.trim().startsWith("{")
+      ? lines.map((l) => JSON.parse(l) as RawFreqEntry)
+      : lines.map((l) => l.split(/[\t,]/)[0] ?? "");
+  const items: FrequencyItem[] = [];
+  for (let i = 0; i < entries.length; i++) {
+    const e = entries[i];
+    const hw = normalizeHeadword(typeof e === "string" ? e : (e?.headword ?? e?.word ?? ""));
+    if (!HEADWORD_RE.test(hw)) continue;
+    const rank = typeof e === "object" && typeof e.rank === "number" ? e.rank : i + 1;
+    const pos =
+      typeof e === "object" && typeof e.pos === "string" ? e.pos.toLowerCase() : undefined;
+    items.push({ headword: hw, rank, pos });
+  }
+  return items.sort(
+    (a, b) => a.rank - b.rank || (a.headword < b.headword ? -1 : a.headword > b.headword ? 1 : 0),
+  );
+}
+
+export function buildSeedList(options: BuildSeedOptions): SeedWordEntry[] {
+  const totalCount = options.totalCount ?? 3000;
+  const tier1Count = options.tier1Count ?? Math.min(1000, totalCount);
+  if (!Number.isInteger(totalCount) || totalCount < 0)
+    throw new Error(`Invalid totalCount (${totalCount}): expected a non-negative integer`);
+  if (!Number.isInteger(tier1Count) || tier1Count < 0)
+    throw new Error(`Invalid tier1Count (${tier1Count}): expected a non-negative integer`);
+  if (tier1Count > totalCount)
+    throw new Error(`Invalid tier1Count (${tier1Count}): exceeds totalCount (${totalCount})`);
+  const stopSet = new Set(options.stoplist.map(normalizeHeadword));
+  const rankByNorm = new Map<string, FrequencyItem>();
+  for (const item of options.frequencyList) {
+    const norm = normalizeHeadword(item.headword);
+    if (HEADWORD_RE.test(norm) && !rankByNorm.has(norm))
+      rankByNorm.set(norm, { ...item, headword: norm });
+  }
+  const seen = new Set<string>();
+  const tier1: SeedWordEntry[] = [];
+  const push = (
+    t: SeedWordEntry[],
+    w: string,
+    tier: 1 | 2,
+    rank: number | null,
+    curated: boolean,
+    src: SeedWordEntry["source"],
+  ) => {
+    seen.add(w);
+    t.push({ headword: w, headword_norm: w, tier, freq_rank: rank, curated, source: src });
+  };
+  for (const rawWord of options.curated) {
+    const norm = normalizeHeadword(rawWord);
+    if (!HEADWORD_RE.test(norm) || seen.has(norm)) continue;
+    const freq = rankByNorm.get(norm);
+    push(tier1, norm, 1, freq ? freq.rank : null, true, freq ? options.branch : "curated");
+  }
+  if (tier1.length > tier1Count)
+    throw new Error(`Curated word count (${tier1.length}) exceeds tier1Count (${tier1Count})`);
+  const candidates = [...rankByNorm.values()].filter(
+    (i) => !seen.has(i.headword) && !stopSet.has(i.headword),
+  );
+  const deferred: FrequencyItem[] = [];
+  for (const item of candidates) {
+    if (tier1.length >= tier1Count) break;
+    if (!item.pos || TIER1_POS.has(item.pos))
+      push(tier1, item.headword, 1, item.rank, false, options.branch);
+    else deferred.push(item);
+  }
+  for (const item of deferred) {
+    if (tier1.length >= tier1Count) break;
+    push(tier1, item.headword, 1, item.rank, false, options.branch);
+  }
+  const tier2: SeedWordEntry[] = [];
+  for (const item of candidates) {
+    if (tier1.length + tier2.length >= totalCount) break;
+    if (!seen.has(item.headword)) push(tier2, item.headword, 2, item.rank, false, options.branch);
+  }
+  return [...tier1, ...tier2];
+}
+
+interface RawKaikkiLine {
+  word?: string;
+  lang_code?: string;
+  senses?: Array<{ glosses?: string[] }>;
+  translations?: Array<{ code?: string; lang_code?: string; word?: string }>;
+}
+
+export function extractKaikkiHints(
+  seedWords: SeedWordEntry[],
+  kaikkiJsonl: string | Iterable<string>,
+): KaikkiHint[] {
+  const seedSet = new Set(seedWords.map((w) => w.headword_norm));
+  const byWord = new Map<string, { glosses: Set<string>; hindi: Set<string> }>();
+  const lines = typeof kaikkiJsonl === "string" ? kaikkiJsonl.split(/\r?\n/) : kaikkiJsonl;
+  for (const line of lines) {
+    if (!line.trim()) continue;
+    const entry = JSON.parse(line) as RawKaikkiLine;
+    if (entry.lang_code && entry.lang_code !== "en") continue;
+    const norm = entry.word ? normalizeHeadword(entry.word) : "";
+    if (!norm || !seedSet.has(norm)) continue;
+    const b = byWord.get(norm) ?? { glosses: new Set<string>(), hindi: new Set<string>() };
+    byWord.set(norm, b);
+    for (const s of entry.senses ?? [])
+      for (const g of s.glosses ?? []) if (g.trim()) b.glosses.add(g.normalize("NFC").trim());
+    for (const tr of entry.translations ?? []) {
+      if ((tr.lang_code ?? tr.code) === "hi" && tr.word && DEVANAGARI_RE.test(tr.word))
+        b.hindi.add(tr.word.normalize("NFC").trim());
+    }
+  }
+  return seedWords.flatMap((s) => {
+    const b = byWord.get(s.headword_norm);
+    return b
+      ? [
+          {
+            headword: s.headword,
+            headword_norm: s.headword_norm,
+            source_ref: `https://en.wiktionary.org/wiki/${encodeURIComponent(s.headword)}`,
+            licence_spdx: "CC-BY-SA-4.0" as const,
+            glosses: [...b.glosses],
+            hindi_candidates: [...b.hindi],
+          },
+        ]
+      : [];
+  });
+}
+
+export function toJsonl(rows: readonly unknown[]): string {
+  return rows.length === 0 ? "" : rows.map((r) => JSON.stringify(r)).join("\n") + "\n";
+}
