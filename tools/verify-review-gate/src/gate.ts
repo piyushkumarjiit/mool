@@ -25,26 +25,64 @@ export interface GateInput {
   baseDrafts: Record<string, unknown>;
   headDrafts: Record<string, unknown>;
   experts: unknown;
+  baseExperts?: unknown;
   changedFiles: string[];
   codeownersText?: string;
+  baseCodeownersText?: string;
   prApproverLogins?: string[];
   prAuthorLogin?: string | null;
 }
 
-const PROTECTED = new Set([
-  "/data/experts.json",
-  "data/experts.json",
-  "/CODEOWNERS",
-  "CODEOWNERS",
-  "*",
-]);
+const PROTECTED_FILES = ["data/experts.json", "CODEOWNERS"] as const;
+const FB_REF_RE = /^feedback:[^\s]+$/;
 
-function parseCodeownersHandles(text: string): Set<string> {
-  const handles = new Set<string>();
+function globToRegex(glob: string): string {
+  let out = "";
+  for (let i = 0; i < glob.length; i++) {
+    if (glob[i] === "*" && glob[i + 1] === "*") {
+      if (glob[i + 2] === "/") {
+        out += "(?:.*/)?";
+        i += 2;
+      } else {
+        out += ".*";
+        i += 1;
+      }
+    } else if (glob[i] === "*") {
+      out += "[^/]*";
+    } else if (glob[i] === "?") {
+      out += "[^/]";
+    } else {
+      out += glob[i]!.replace(/[.+^${}()|[\]\\]/g, "\\$&");
+    }
+  }
+  return out;
+}
+
+function codeownersPatternMatches(pattern: string, target: string): boolean {
+  const isDir = pattern.endsWith("/");
+  const stripped = isDir ? pattern.slice(0, -1) : pattern;
+  const hasLeadingSlash = stripped.startsWith("/");
+  const body = hasLeadingSlash ? stripped.slice(1) : stripped;
+  if (!body) return false;
+  const anchored = hasLeadingSlash || body.includes("/");
+  const re = globToRegex(body);
+  if (isDir) {
+    return new RegExp(anchored ? `^${re}/.+` : `(?:^|/)${re}/.+`).test(target);
+  }
+  return new RegExp(anchored ? `^${re}$` : `(?:^|/)${re}$`).test(target);
+}
+
+function getCodeownersForPath(text: string, target: string): Set<string> {
+  let handles = new Set<string>();
   for (const raw of text.split(/\r?\n/)) {
-    const [pattern = "", ...owners] = raw.trim().split(/\s+/);
-    if (pattern && !pattern.startsWith("#") && PROTECTED.has(pattern)) {
-      for (const t of owners) if (t.startsWith("@")) handles.add(t.slice(1).toLowerCase());
+    const line = raw.replace(/#.*$/, "").trim();
+    if (!line) continue;
+    const [pattern = "", ...owners] = line.split(/\s+/);
+    if (pattern && codeownersPatternMatches(pattern, target)) {
+      handles = new Set<string>();
+      for (const t of owners) {
+        if (t.startsWith("@") && t.length > 1) handles.add(t.slice(1).toLowerCase());
+      }
     }
   }
   return handles;
@@ -66,28 +104,66 @@ function hasRemovedAiSeedDraft(
   });
 }
 
-function checkRegistry(input: GateInput, reg: ExpertsRegistry, out: GateViolation[]): void {
-  if (!input.changedFiles.some((f) => f === "data/experts.json" || f === "CODEOWNERS")) return;
-  const owners = parseCodeownersHandles(input.codeownersText ?? "");
-  const admins = reg.experts.filter(
+function activeCodeownersAdmins(
+  reg: ExpertsRegistry,
+  codeownersText: string,
+  target: string,
+): Expert[] {
+  const owners = getCodeownersForPath(codeownersText, target);
+  return reg.experts.filter(
     (e) =>
       e.status === "active" && e.role === "admin" && owners.has(e.github_username.toLowerCase()),
   );
+}
+
+function checkRegistry(
+  input: GateInput,
+  headReg: ExpertsRegistry,
+  baseReg: ExpertsRegistry,
+  out: GateViolation[],
+): void {
+  const changedProtected = PROTECTED_FILES.filter((f) => input.changedFiles.includes(f));
+  if (changedProtected.length === 0) return;
+
+  const baseCodeowners = input.baseCodeownersText ?? input.codeownersText ?? "";
+  const headCodeowners = input.codeownersText ?? "";
+
   if (input.prApproverLogins !== undefined) {
     const approvers = new Set(input.prApproverLogins.map((l) => l.toLowerCase()));
-    if (!admins.some((a) => approvers.has(a.github_username.toLowerCase()))) {
-      out.push({
-        rule: "F7",
-        path: "data/experts.json",
-        message: "Requires approval by an active CODEOWNERS admin",
-      });
+    for (const file of changedProtected) {
+      const baseAdmins = activeCodeownersAdmins(baseReg, baseCodeowners, file);
+      if (!baseAdmins.some((a) => approvers.has(a.github_username.toLowerCase()))) {
+        out.push({
+          rule: "F7",
+          path: file,
+          message: `Changes to ${file} require approval by an active base CODEOWNERS admin`,
+        });
+      }
     }
-  } else if (reg.experts.length > 0 && admins.length === 0) {
-    out.push({
-      rule: "F7",
-      path: "CODEOWNERS",
-      message: "CODEOWNERS must list an active admin from experts.json",
-    });
+  }
+
+  if (headReg.experts.length > 0) {
+    for (const file of PROTECTED_FILES) {
+      const headAdmins = activeCodeownersAdmins(headReg, headCodeowners, file);
+      if (headAdmins.length === 0) {
+        out.push({
+          rule: "F7",
+          path: "CODEOWNERS",
+          message: `CODEOWNERS must retain an active admin from experts.json for ${file}`,
+        });
+      }
+    }
+  }
+}
+
+function checkActiveAuthor(
+  authorHandle: string,
+  experts: Map<string, Expert>,
+  fail: (rule: GateRule, message: string) => void,
+): void {
+  const author = experts.get(authorHandle);
+  if (!author || author.status !== "active" || author.contributor_terms_version !== "v1") {
+    fail("F8", `author_handle '${authorHandle}' must be active with contributor_terms_version v1`);
   }
 }
 
@@ -95,7 +171,6 @@ function checkTransition(
   path: string,
   head: Entry,
   base: Entry | null,
-  reviewer: Expert | undefined,
   experts: Map<string, Expert>,
   input: GateInput,
   out: GateViolation[],
@@ -118,6 +193,31 @@ function checkTransition(
         fail("F1", "Unexpected revision_history growth");
       return;
     }
+  }
+
+  const rh = rev.reviewer_handle;
+  const reviewer = rh ? experts.get(rh) : undefined;
+  if (
+    !reviewer ||
+    reviewer.status !== "active" ||
+    (reviewer.role !== "reviewer" && reviewer.role !== "admin")
+  ) {
+    fail(
+      reviewer && reviewer.status !== "active" ? "F7" : "F1",
+      `reviewer_handle '${rh ?? "null"}' must be an active reviewer or admin`,
+    );
+  } else if (reviewer.contributor_terms_version !== "v1") {
+    fail("F8", `reviewer_handle '${rh}' must have contributor_terms_version v1`);
+  }
+
+  if (base === null) {
+    if (head.revision_history.length !== 0) {
+      fail("F1", "New entry must have empty revision_history");
+    }
+    if (rev.revision_number !== 1) {
+      fail("F1", "New entry must have revision_number 1");
+    }
+  } else {
     if (rev.parent_revision_id !== base.published_revision.revision_id)
       fail("F6", "Stale parent_revision_id");
     if (rev.revision_number !== base.published_revision.revision_number + 1)
@@ -131,43 +231,65 @@ function checkTransition(
     }
   }
 
-  if (rev.author_type === "human" && rev.self_approval_basis === null) {
-    if (!rev.author_handle || rev.author_handle === rev.reviewer_handle) {
-      fail("F2", "Human edit requires author_handle !== reviewer_handle");
-    } else {
-      const author = experts.get(rev.author_handle);
-      if (!author || author.status !== "active" || author.contributor_terms_version !== "v1") {
+  if (rev.author_handle !== null) {
+    checkActiveAuthor(rev.author_handle, experts, fail);
+  }
+
+  if (rev.author_type === "human") {
+    if (!rev.author_handle) {
+      fail("F2", "Human edit requires non-null author_handle");
+    }
+    if (rev.self_approval_basis === null) {
+      if (rev.author_handle && rev.author_handle === rev.reviewer_handle) {
+        fail("F2", "Human edit requires author_handle !== reviewer_handle");
+      }
+      if (
+        input.prAuthorLogin &&
+        reviewer?.github_username.toLowerCase() === input.prAuthorLogin.toLowerCase()
+      ) {
+        fail("F2", "PR author cannot review their own human edit");
+      }
+    } else if (rev.self_approval_basis === "ai_seed_edit") {
+      if (
+        !rev.parent_revision_id ||
+        !hasRemovedAiSeedDraft(rev.parent_revision_id, input.baseDrafts, input.headDrafts)
+      ) {
         fail(
-          "F8",
-          `author_handle '${rev.author_handle}' must be active with contributor_terms_version v1`,
+          "F2",
+          "ai_seed_edit requires parent_revision_id from an ai_seed draft removed in same PR",
+        );
+      }
+    } else if (rev.self_approval_basis === "reader_feedback") {
+      const hasFeedbackProv = rev.provenance.some(
+        (p) => p.source_type === "reader_feedback" && FB_REF_RE.test(p.source_ref),
+      );
+      if (!hasFeedbackProv) {
+        fail(
+          "F2",
+          "reader_feedback self-approval requires reader_feedback provenance with feedback:<opaque_id>",
         );
       }
     }
-    if (
-      input.prAuthorLogin &&
-      reviewer?.github_username.toLowerCase() === input.prAuthorLogin.toLowerCase()
-    ) {
-      fail("F2", "PR author cannot review their own human edit");
-    }
-  } else if (rev.self_approval_basis === "ai_seed_edit") {
-    if (
-      !rev.parent_revision_id ||
-      !hasRemovedAiSeedDraft(rev.parent_revision_id, input.baseDrafts, input.headDrafts)
-    ) {
-      fail(
-        "F2",
-        "ai_seed_edit requires parent_revision_id from an ai_seed draft removed in same PR",
-      );
-    }
   } else if (rev.author_type === "revert") {
-    const ok = head.revision_history.some(
-      (h) =>
-        (h.review_status === "superseded" || h.review_status === "approved") &&
-        h.content_sha256 === rev.content_sha256,
-    );
-    if (!ok) fail("F2", "Revert content_sha256 must match an earlier approved/superseded revision");
-  } else if (rev.author_type === "ai_seed" && rev.self_approval_basis !== null) {
-    fail("F2", "ai_seed revision cannot set self_approval_basis");
+    if (rev.self_approval_basis !== null) {
+      fail("F2", "revert revision cannot set self_approval_basis");
+    }
+    if (base === null) {
+      fail("F2", "New entry cannot have author_type revert");
+    } else {
+      const historical = [...base.revision_history, base.published_revision];
+      const ok = historical.some(
+        (h) =>
+          (h.review_status === "superseded" || h.review_status === "approved") &&
+          h.content_sha256 === rev.content_sha256,
+      );
+      if (!ok)
+        fail("F2", "Revert content_sha256 must match an earlier approved/superseded revision");
+    }
+  } else if (rev.author_type === "ai_seed") {
+    if (rev.self_approval_basis !== null) {
+      fail("F2", "ai_seed revision cannot set self_approval_basis");
+    }
   }
 }
 
@@ -186,8 +308,24 @@ export function verifyReviewGate(input: GateInput): GateResult {
     };
   }
 
+  let baseExpertsReg = expertsRes.value;
+  if (input.baseExperts !== undefined) {
+    const baseExpertsRes = validateExpertsRegistry(input.baseExperts);
+    if (!baseExpertsRes.ok) {
+      return {
+        ok: false,
+        violations: baseExpertsRes.errors.map((m) => ({
+          rule: "F1",
+          path: "data/experts.json",
+          message: `base experts.json: ${m}`,
+        })),
+      };
+    }
+    baseExpertsReg = baseExpertsRes.value;
+  }
+
   const experts = new Map(expertsRes.value.experts.map((e) => [e.handle, e]));
-  checkRegistry(input, expertsRes.value, out);
+  checkRegistry(input, expertsRes.value, baseExpertsReg, out);
 
   for (const basePath of Object.keys(input.baseEntries)) {
     if (!(basePath in input.headEntries))
@@ -210,16 +348,6 @@ export function verifyReviewGate(input: GateInput): GateResult {
     }
 
     const head = headRes.value;
-    const rh = head.published_revision.reviewer_handle;
-    const rev = rh ? experts.get(rh) : undefined;
-    if (!rev || rev.status !== "active" || (rev.role !== "reviewer" && rev.role !== "admin")) {
-      out.push({
-        rule: rev && rev.status !== "active" ? "F7" : "F1",
-        path,
-        message: `reviewer_handle '${rh ?? "null"}' must be an active reviewer or admin`,
-      });
-    }
-
     let base: Entry | null = null;
     if (path in input.baseEntries) {
       const baseRes = validateEntry(input.baseEntries[path]);
@@ -229,7 +357,7 @@ export function verifyReviewGate(input: GateInput): GateResult {
       }
       base = baseRes.value;
     }
-    checkTransition(path, head, base, rev, experts, input, out);
+    checkTransition(path, head, base, experts, input, out);
   }
 
   return { ok: out.length === 0, violations: out };

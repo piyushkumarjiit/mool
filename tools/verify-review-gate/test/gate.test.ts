@@ -1,5 +1,10 @@
+import { execFileSync } from "node:child_process";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { computePayloadSha256, type Entry } from "@mool/schema";
 import { describe, expect, it } from "vitest";
+import { runCli } from "../src/cli.js";
 import { verifyReviewGate, type GateInput } from "../src/gate.js";
 import {
   baseEntry,
@@ -125,5 +130,204 @@ describe("verifyReviewGate", () => {
     const susp = structuredClone(baseEntry);
     susp.published_revision.reviewer_handle = "susp_user";
     expect(firstRule({ headEntries: { [K]: susp } })).toBe("F7");
+  });
+
+  it("enforces reader_feedback provenance and author_type dispatch before self_approval_basis (F2)", () => {
+    const rfBad = structuredClone(baseEntry);
+    Object.assign(rfBad.published_revision, {
+      author_handle: "rev_user",
+      self_approval_basis: "reader_feedback",
+    });
+    expect(hasRule({ baseEntries: {}, headEntries: { [K]: rfBad } }, "F2")).toBe(true);
+
+    const rfGood = structuredClone(rfBad);
+    rfGood.published_revision.provenance = [
+      {
+        source_type: "reader_feedback",
+        source_ref: "feedback:fb_123",
+        licence_spdx: "CC-BY-SA-4.0",
+      },
+    ];
+    expect(check({ baseEntries: {}, headEntries: { [K]: rfGood } }).ok).toBe(true);
+
+    const baseDrafts = { [DK]: structuredClone(draftFixture) };
+    const aiSeedWithBasis = structuredClone(baseEntry);
+    Object.assign(aiSeedWithBasis.published_revision, {
+      author_type: "ai_seed",
+      author_handle: null,
+      author_model: "fake-model",
+      self_approval_basis: "ai_seed_edit",
+      parent_revision_id: draftFixture.draft_revision.revision_id,
+    });
+    expect(
+      hasRule(
+        { baseEntries: {}, headEntries: { [K]: aiSeedWithBasis }, baseDrafts, headDrafts: {} },
+        "F2",
+      ),
+    ).toBe(true);
+
+    const v2 = v2Entry();
+    const badRevertWithBasis = structuredClone(v2);
+    badRevertWithBasis.revision_history.push({
+      ...structuredClone(v2.published_revision),
+      review_status: "superseded",
+    });
+    Object.assign(badRevertWithBasis.published_revision, {
+      revision_id: "01J00000000000000000000005",
+      revision_number: 3,
+      parent_revision_id: v2.published_revision.revision_id,
+      author_type: "revert",
+      author_handle: "rev_user",
+      self_approval_basis: "ai_seed_edit",
+      payload: { ...basePayload, headword: "clinic" },
+      content_sha256: computePayloadSha256({ ...basePayload, headword: "clinic" }),
+    });
+    expect(
+      hasRule({ baseEntries: { [K]: v2 }, headEntries: { [K]: badRevertWithBasis } }, "F2"),
+    ).toBe(true);
+  });
+
+  it("enforces F8 contributor_terms_version v1 on reviewer and all non-null authors", () => {
+    const badReviewerExperts = structuredClone(expertsFixture);
+    badReviewerExperts.experts[1]!.contributor_terms_version = "v0";
+    expect(hasRule({ baseEntries: {}, experts: badReviewerExperts }, "F8")).toBe(true);
+
+    const aiEdit = structuredClone(baseEntry);
+    Object.assign(aiEdit.published_revision, {
+      author_handle: "ed_user",
+      self_approval_basis: "ai_seed_edit",
+      parent_revision_id: draftFixture.draft_revision.revision_id,
+    });
+    const badAuthorExperts = structuredClone(expertsFixture);
+    badAuthorExperts.experts[2]!.contributor_terms_version = "v0";
+    expect(
+      hasRule(
+        {
+          baseEntries: {},
+          headEntries: { [K]: aiEdit },
+          baseDrafts: { [DK]: structuredClone(draftFixture) },
+          headDrafts: {},
+          experts: badAuthorExperts,
+        },
+        "F8",
+      ),
+    ).toBe(true);
+  });
+
+  it("rejects fabricated revision_history, revision_number !== 1, and revert on new entries", () => {
+    const fabricated = structuredClone(baseEntry);
+    fabricated.revision_history = [
+      { ...structuredClone(baseEntry.published_revision), review_status: "superseded" },
+    ];
+    Object.assign(fabricated.published_revision, {
+      revision_number: 2,
+      author_type: "revert",
+      author_handle: "rev_user",
+    });
+    const res = check({ baseEntries: {}, headEntries: { [K]: fabricated } });
+    expect(res.ok).toBe(false);
+    expect(res.violations.some((v) => v.rule === "F1")).toBe(true);
+    expect(res.violations.some((v) => v.rule === "F2")).toBe(true);
+  });
+
+  it("authorizes registry changes against base experts/CODEOWNERS with last-match and comment stripping (F7)", () => {
+    const headExperts = structuredClone(expertsFixture);
+    headExperts.experts.push({
+      ...structuredClone(expertsFixture.experts[0]!),
+      handle: "attacker",
+      github_username: "attacker-gh",
+    });
+    const headCodeowners =
+      "/CODEOWNERS @piyushkumarjiit @attacker-gh\n/data/experts.json @piyushkumarjiit @attacker-gh\n";
+    expect(
+      hasRule(
+        {
+          changedFiles: ["data/experts.json", "CODEOWNERS"],
+          experts: headExperts,
+          baseExperts: structuredClone(expertsFixture),
+          codeownersText: headCodeowners,
+          baseCodeownersText: "/CODEOWNERS @piyushkumarjiit\n/data/experts.json @piyushkumarjiit\n",
+          prApproverLogins: ["attacker-gh"],
+        },
+        "F7",
+      ),
+    ).toBe(true);
+
+    const twoAdmins = structuredClone(expertsFixture);
+    twoAdmins.experts.push({
+      ...structuredClone(expertsFixture.experts[0]!),
+      handle: "other_admin",
+      github_username: "other-admin",
+    });
+    const overriddenCodeowners =
+      "* @other-admin\n/data/experts.json @piyushkumarjiit # @other-admin\n";
+    expect(
+      hasRule(
+        {
+          changedFiles: ["data/experts.json"],
+          experts: twoAdmins,
+          baseExperts: twoAdmins,
+          codeownersText: overriddenCodeowners,
+          baseCodeownersText: overriddenCodeowners,
+          prApproverLogins: ["other-admin"],
+        },
+        "F7",
+      ),
+    ).toBe(true);
+
+    expect(
+      hasRule(
+        {
+          changedFiles: ["CODEOWNERS"],
+          experts: structuredClone(expertsFixture),
+          baseExperts: structuredClone(expertsFixture),
+          codeownersText: "/CODEOWNERS @rev-gh\n/data/experts.json @piyushkumarjiit\n",
+          baseCodeownersText: "/CODEOWNERS @piyushkumarjiit\n/data/experts.json @piyushkumarjiit\n",
+          prApproverLogins: ["piyushkumarjiit"],
+        },
+        "F7",
+      ),
+    ).toBe(true);
+  });
+
+  it("does not fail unchanged historical entries when a past reviewer is suspended", () => {
+    const historical = structuredClone(baseEntry);
+    historical.published_revision.reviewer_handle = "susp_user";
+    expect(
+      check({
+        baseEntries: { [K]: historical },
+        headEntries: { [K]: structuredClone(historical) },
+      }).ok,
+    ).toBe(true);
+  });
+});
+
+describe("runCli", () => {
+  it("fails closed on invalid base ref and traverses nested working-tree entry dirs", () => {
+    const dir = mkdtempSync(join(tmpdir(), "mool-gate-cli-"));
+    try {
+      const git = (args: string[]) =>
+        execFileSync("git", args, { cwd: dir, encoding: "utf8", stdio: "pipe" });
+      git(["init"]);
+      git(["config", "user.email", "test@example.com"]);
+      git(["config", "user.name", "Test"]);
+      mkdirSync(join(dir, "data/entries/sub"), { recursive: true });
+      writeFileSync(join(dir, "data/experts.json"), JSON.stringify(expertsFixture));
+      writeFileSync(
+        join(dir, "CODEOWNERS"),
+        "/CODEOWNERS @piyushkumarjiit\n/data/experts.json @piyushkumarjiit\n",
+      );
+      git(["add", "."]);
+      git(["commit", "-m", "init"]);
+
+      expect(runCli(["--cwd", dir, "--base", "refs/heads/does-not-exist"])).toBe(1);
+
+      const badEntry = structuredClone(baseEntry);
+      badEntry.published_revision.author_handle = "rev_user";
+      writeFileSync(join(dir, "data/entries/sub/hospital.json"), JSON.stringify(badEntry));
+      expect(runCli(["--cwd", dir, "--base", "HEAD"])).toBe(1);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
   });
 });
