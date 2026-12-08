@@ -122,7 +122,9 @@ export function parseSeedContent(raw: string): SeedInput[] {
         freqRank !== null &&
         (typeof freqRank !== "number" || !Number.isInteger(freqRank) || freqRank < 1)
       ) {
-        throw new Error(`Invalid seed freq_rank on line ${lineNo}: expected positive integer or null`);
+        throw new Error(
+          `Invalid seed freq_rank on line ${lineNo}: expected positive integer or null`,
+        );
       }
       seeds.push(parsed as unknown as SeedInput);
     } else {

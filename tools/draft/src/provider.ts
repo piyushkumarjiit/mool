@@ -82,7 +82,12 @@ export class HttpChatDraftProvider implements DraftProvider {
     const content = body.choices?.[0]?.message?.content;
     if (!content) throw new Error("Provider response missing message content");
     const parsed = JSON.parse(content) as Partial<DraftProviderResponse>;
-    if (!parsed || typeof parsed !== "object" || !parsed.payload || typeof parsed.payload !== "object") {
+    if (
+      !parsed ||
+      typeof parsed !== "object" ||
+      !parsed.payload ||
+      typeof parsed.payload !== "object"
+    ) {
       throw new Error("Provider response missing payload");
     }
     return {
