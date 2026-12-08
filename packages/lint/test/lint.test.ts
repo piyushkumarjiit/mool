@@ -107,4 +107,68 @@ describe("@mool/lint F12 rules", () => {
     expect(hyphenLoanRes.ok).toBe(false);
     expect(hyphenLoanRes.errors.some((e) => e.rule === "example-loanword-ban")).toBe(true);
   });
+
+  it("provenance-hygiene: rejects HTML tags and URLs in revision metadata and payload headword", () => {
+    const validPayload = makePayload();
+    const entryWithHtmlSummary = makeEntry(validPayload);
+    entryWithHtmlSummary.published_revision.change_summary = "Updated <script>alert(1)</script>";
+    const htmlSummaryRes = lintEntry(entryWithHtmlSummary);
+    expect(htmlSummaryRes.ok).toBe(false);
+    expect(htmlSummaryRes.errors.some((e) => e.rule === "provenance-hygiene" && e.path === "published_revision.change_summary")).toBe(true);
+
+    const draftWithUrlNotes = makeDraft(validPayload);
+    draftWithUrlNotes.draft_revision.review_notes = "Check https://evil.example/ref";
+    const urlNotesRes = lintDraft(draftWithUrlNotes);
+    expect(urlNotesRes.ok).toBe(false);
+    expect(urlNotesRes.errors.some((e) => e.rule === "provenance-hygiene" && e.path === "draft_revision.review_notes")).toBe(true);
+
+    const htmlHeadwordRes = lintPayload(makePayload({ headword: "<b>water</b>" }));
+    expect(htmlHeadwordRes.ok).toBe(false);
+    expect(htmlHeadwordRes.errors.some((e) => e.rule === "provenance-hygiene" && e.path === "payload.headword")).toBe(true);
+  });
+
+  it("noun-gender & also-heard: enforces alt_formal_hindi null gender on non-nouns and catches NFD/padded duplicates", () => {
+    const badAltGender = lintPayload(
+      makePayload(
+        { headword: "walk" },
+        {
+          pos: "verb",
+          english_gloss: "to walk",
+          formal_hindi: { devanagari: "चलना", transliteration_simple: "chalna", gender: null },
+          alt_formal_hindi: [{ devanagari: "टहलना", transliteration_simple: "tahalna", gender: "m" }],
+          example: {
+            hindi_devanagari: "सुबह चलना अच्छा है।",
+            hindi_transliteration_simple: "subah chalna achha hai.",
+            english: "Walking in the morning is good.",
+          },
+        },
+      ),
+    );
+    expect(badAltGender.ok).toBe(false);
+    expect(
+      badAltGender.errors.some(
+        (e) => e.rule === "noun-gender" && e.path === "payload.senses[0].alt_formal_hindi[0].gender",
+      ),
+    ).toBe(true);
+
+    const nfdDuplicate = lintPayload(
+      makePayload(
+        { headword: "new" },
+        {
+          pos: "adjective",
+          english_gloss: "new",
+          formal_hindi: { devanagari: "\u0929या", transliteration_simple: "naya", gender: null },
+          also_heard: [{ devanagari: " \u0928\u093cया ", roman: "naya", kind: "everyday", note: "" }],
+          example: {
+            hindi_devanagari: "यह \u0929या घर है।",
+            hindi_transliteration_simple: "yah naya ghar hai.",
+            english: "This is a new house.",
+          },
+        },
+      ),
+    );
+    expect(nfdDuplicate.ok).toBe(false);
+    expect(nfdDuplicate.errors.some((e) => e.rule === "schema-nfc")).toBe(true);
+    expect(nfdDuplicate.errors.some((e) => e.rule === "also-heard")).toBe(true);
+  });
 });
