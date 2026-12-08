@@ -1,0 +1,214 @@
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, resolve } from "node:path";
+import { describe, expect, it } from "vitest";
+import { parseCliArgs, runSeedCli } from "../src/cli.js";
+import {
+  renderLicenceAudit,
+  selectFrequencyBranch,
+  sha256Hex,
+  verifyNgslLicence,
+  verifySha256,
+  type SourcesManifest,
+} from "../src/licence.js";
+import {
+  buildSeedList,
+  extractKaikkiHints,
+  parseFrequencyList,
+  parseWordList,
+  toJsonl,
+} from "../src/tiering.js";
+
+const seedDir = resolve(import.meta.dirname, "..");
+const manifest = JSON.parse(
+  readFileSync(resolve(seedDir, "sources.json"), "utf8"),
+) as SourcesManifest;
+const allowed = manifest.allowed_data_licences;
+
+describe("tools/seed", () => {
+  it("accepts NGSL CC BY / CC BY-SA <= 4.0 and falls back to wordfreq otherwise", () => {
+    const ccBy4 = "Creative Commons Attribution 4.0 International (CC BY 4.0)";
+    expect(verifyNgslLicence(ccBy4, manifest.sources.ngsl, allowed).detectedLicence).toBe(
+      "CC-BY-4.0",
+    );
+    expect(verifyNgslLicence("CC-BY-SA 3.0", manifest.sources.ngsl, allowed).allowed).toBe(true);
+    expect(
+      verifyNgslLicence("SPDX-License-Identifier: CC-BY-SA-4.0", manifest.sources.ngsl, allowed),
+    ).toMatchObject({ allowed: true, detectedLicence: "CC-BY-SA-4.0" });
+    expect(verifyNgslLicence("CC-BY-4.0", manifest.sources.ngsl, allowed)).toMatchObject({
+      allowed: true,
+      detectedLicence: "CC-BY-4.0",
+    });
+    expect(selectFrequencyBranch(manifest, ccBy4, true).branch).toBe("ngsl");
+    for (const bad of [
+      "GPL-3.0",
+      "CC BY-NC 4.0",
+      "CC BY 4.0 and CC BY-NC 4.0",
+      "CC-BY-SA 2.0",
+      null,
+    ]) {
+      expect(verifyNgslLicence(bad, manifest.sources.ngsl, allowed).allowed).toBe(false);
+      expect(selectFrequencyBranch(manifest, bad, true).branch).toBe("wordfreq");
+    }
+    expect(
+      verifyNgslLicence(
+        "Creative Commons Attribution 4.0 for stand-alone, end-user, second-hand use",
+        manifest.sources.ngsl,
+        allowed,
+      ).allowed,
+    ).toBe(true);
+    expect(selectFrequencyBranch(manifest, ccBy4, false).branch).toBe("wordfreq");
+  });
+
+  it("verifies sha256 against FIPS 180-4 vectors and throws on mismatch", () => {
+    const emptyDigest = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855";
+    const abcDigest = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad";
+    expect(sha256Hex("")).toBe(emptyDigest);
+    expect(sha256Hex("abc")).toBe(abcDigest);
+    expect(() => verifySha256("abc", abcDigest, "ok")).not.toThrow();
+    expect(() => verifySha256("abc", null, "unpinned")).not.toThrow();
+    expect(() => verifySha256("abc", "0".repeat(64), "bad")).toThrow(/SHA-256 mismatch/);
+  });
+
+  it("prioritizes curated terms, applies stoplist exceptions, deduplicates, and tiers", () => {
+    const raw = [
+      '{"headword":"the","rank":1,"pos":"article"}',
+      '{"headword":"and","rank":2,"pos":"conjunction"}',
+      '{"headword":"Water","rank":3,"pos":"noun"}',
+      '{"headword":"quickly","rank":4,"pos":"adverb"}',
+      '{"headword":"run","rank":5,"pos":"verb"}',
+      '{"headword":"receipt","rank":6,"pos":"noun"}',
+      '{"headword":"water","rank":7,"pos":"noun"}',
+      '{"headword":"good","rank":8,"pos":"adjective"}',
+    ].join("\n");
+    const res = buildSeedList({
+      curated: ["receipt", "the", "hospital", "custom-term"],
+      stoplist: ["the", "and", "of"],
+      frequencyList: parseFrequencyList(raw),
+      branch: "wordfreq",
+      totalCount: 8,
+      tier1Count: 6,
+    });
+    const byTier = (t: 1 | 2) =>
+      res
+        .filter((w) => w.tier === t)
+        .map((w) => w.headword_norm)
+        .join(",");
+    expect(byTier(1)).toBe("receipt,the,hospital,custom-term,water,run");
+    expect(byTier(2)).toBe("quickly,good");
+    expect(res.find((w) => w.headword_norm === "receipt")?.freq_rank).toBe(6);
+    expect(res.find((w) => w.headword_norm === "custom-term")?.freq_rank).toBeNull();
+  });
+
+  it("extracts Kaikki hints with source_ref and NFC Hindi candidates", () => {
+    const seed = buildSeedList({
+      curated: ["water", "receipt"],
+      stoplist: [],
+      frequencyList: [],
+      branch: "wordfreq",
+    });
+    const k =
+      '{"word":"water","lang_code":"en","senses":[{"glosses":["Clear liquid"]}],"translations":[{"lang_code":"hi","word":"पानी"},{"lang_code":"fr","word":"eau"}]}';
+    expect(extractKaikkiHints(seed, k)).toEqual([
+      {
+        headword: "water",
+        headword_norm: "water",
+        source_ref: "https://en.wiktionary.org/wiki/water",
+        licence_spdx: "CC-BY-SA-4.0",
+        glosses: ["Clear liquid"],
+        hindi_candidates: ["पानी"],
+      },
+    ]);
+  });
+
+  it("reproduces byte-identical outputs across repeated CLI runs on fixtures", () => {
+    const tmp = mkdtempSync(join(tmpdir(), "mool-seed-test-"));
+    try {
+      const curated = parseWordList(
+        readFileSync(resolve(seedDir, "curated-everyday-terms.txt"), "utf8"),
+      );
+      const [wf, ngsl, ngslLic, k] = ["wf.txt", "ngsl.txt", "LIC", "k.jsonl"].map((f) =>
+        join(tmp, f),
+      );
+      const ch = (n: number) => String.fromCharCode(97 + (n % 26));
+      const words = Array.from(
+        { length: 1200 },
+        (_, i) => `term-${ch(i / 676)}${ch(i / 26)}${ch(i)}`,
+      );
+      writeFileSync(wf!, words.join("\n") + "\n");
+      writeFileSync(ngsl!, words.slice(0, 100).join("\n") + "\n");
+      writeFileSync(ngslLic!, "All rights reserved.");
+      writeFileSync(
+        k!,
+        '{"word":"receipt","lang_code":"en","senses":[{"glosses":["Ack"]}],"translations":[{"lang_code":"hi","word":"रसीद"}]}\n',
+      );
+      const base = {
+        sourcesPath: resolve(seedDir, "sources.json"),
+        curatedPath: resolve(seedDir, "curated-everyday-terms.txt"),
+        stoplistPath: resolve(seedDir, "stoplist-function-words.txt"),
+        ngslPath: ngsl!,
+        ngslLicencePath: ngslLic!,
+        wordfreqPath: wf!,
+        kaikkiPath: k!,
+        totalCount: 1200,
+        tier1Count: 500,
+        writeAudit: true,
+      };
+      const [o1, o2] = [join(tmp, "o1"), join(tmp, "o2")];
+      const [s1, s2] = [runSeedCli({ ...base, outDir: o1 }), runSeedCli({ ...base, outDir: o2 })];
+      expect(s1).toMatchObject({
+        branch: "wordfreq",
+        totalWords: 1200,
+        tier1Words: 500,
+        tier2Words: 700,
+        kaikkiHints: 1,
+      });
+      expect(s2.totalWords).toBe(s1.totalWords);
+      expect(curated.length).toBeGreaterThan(250);
+      for (const f of ["seed-words-v1.jsonl", "kaikki-hints-v1.jsonl", "LICENCE-AUDIT.md"]) {
+        expect(readFileSync(join(o1, f), "utf8")).toBe(readFileSync(join(o2, f), "utf8"));
+      }
+      const p = parseCliArgs([
+        "--wordfreq",
+        wf!,
+        "--out-dir",
+        join(tmp, "o3"),
+        "--total",
+        "400",
+        "--tier1",
+        "300",
+        "--no-audit",
+      ]);
+      expect(p.writeAudit).toBe(false);
+      expect(runSeedCli(p)).toMatchObject({
+        branch: "wordfreq",
+        totalWords: 400,
+        tier1Words: 300,
+        tier2Words: 100,
+        auditPath: null,
+      });
+      expect(() => parseCliArgs(["--total", "abc"])).toThrow(/Invalid --total/);
+      expect(() => parseCliArgs(["--total", "100", "--tier1", "200"])).toThrow(/Invalid --tier1/);
+      expect(() =>
+        buildSeedList({
+          curated: ["a", "b", "c"],
+          stoplist: [],
+          frequencyList: [],
+          branch: "wordfreq",
+          totalCount: 10,
+          tier1Count: 2,
+        }),
+      ).toThrow(/Curated word count/);
+      expect(toJsonl([{ a: 1 }])).toBe('{"a":1}\n');
+      const sel = {
+        branch: "wordfreq" as const,
+        sourceName: "wordfreq",
+        licenceSpdx: "CC-BY-SA-4.0",
+        reason: "ok",
+      };
+      expect(renderLicenceAudit(manifest, sel, 3000, 1000)).toContain("Total headwords: 3000");
+    } finally {
+      rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+});
