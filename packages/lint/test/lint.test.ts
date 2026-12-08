@@ -96,7 +96,9 @@ describe("@mool/lint F12 rules", () => {
     const hyphenLoanRes = lintPayload(
       makePayload(undefined, {
         formal_hindi: { devanagari: "कुल्फी", transliteration_simple: "kulfi", gender: "f" as const },
-        also_heard: [{ devanagari: "आइस-क्रीम", roman: "ice-cream", kind: "english_loan" as const, note: "" }],
+        also_heard: [
+          { devanagari: "आइस-क्रीम", roman: "ice-cream", kind: "english_loan" as const, note: "" },
+        ],
         example: {
           hindi_devanagari: "कुल्फी और आइस-क्रीम ठंडी हैं।",
           hindi_transliteration_simple: "kulfi aur ice-cream thandi hain.",
@@ -114,17 +116,29 @@ describe("@mool/lint F12 rules", () => {
     entryWithHtmlSummary.published_revision.change_summary = "Updated <script>alert(1)</script>";
     const htmlSummaryRes = lintEntry(entryWithHtmlSummary);
     expect(htmlSummaryRes.ok).toBe(false);
-    expect(htmlSummaryRes.errors.some((e) => e.rule === "provenance-hygiene" && e.path === "published_revision.change_summary")).toBe(true);
+    expect(
+      htmlSummaryRes.errors.some(
+        (e) => e.rule === "provenance-hygiene" && e.path === "published_revision.change_summary",
+      ),
+    ).toBe(true);
 
     const draftWithUrlNotes = makeDraft(validPayload);
     draftWithUrlNotes.draft_revision.review_notes = "Check https://evil.example/ref";
     const urlNotesRes = lintDraft(draftWithUrlNotes);
     expect(urlNotesRes.ok).toBe(false);
-    expect(urlNotesRes.errors.some((e) => e.rule === "provenance-hygiene" && e.path === "draft_revision.review_notes")).toBe(true);
+    expect(
+      urlNotesRes.errors.some(
+        (e) => e.rule === "provenance-hygiene" && e.path === "draft_revision.review_notes",
+      ),
+    ).toBe(true);
 
     const htmlHeadwordRes = lintPayload(makePayload({ headword: "<b>water</b>" }));
     expect(htmlHeadwordRes.ok).toBe(false);
-    expect(htmlHeadwordRes.errors.some((e) => e.rule === "provenance-hygiene" && e.path === "payload.headword")).toBe(true);
+    expect(
+      htmlHeadwordRes.errors.some(
+        (e) => e.rule === "provenance-hygiene" && e.path === "payload.headword",
+      ),
+    ).toBe(true);
   });
 
   it("noun-gender & also-heard: enforces alt_formal_hindi null gender on non-nouns and catches NFD/padded duplicates", () => {
@@ -135,7 +149,9 @@ describe("@mool/lint F12 rules", () => {
           pos: "verb",
           english_gloss: "to walk",
           formal_hindi: { devanagari: "चलना", transliteration_simple: "chalna", gender: null },
-          alt_formal_hindi: [{ devanagari: "टहलना", transliteration_simple: "tahalna", gender: "m" }],
+          alt_formal_hindi: [
+            { devanagari: "टहलना", transliteration_simple: "tahalna", gender: "m" },
+          ],
           example: {
             hindi_devanagari: "सुबह चलना अच्छा है।",
             hindi_transliteration_simple: "subah chalna achha hai.",
@@ -147,7 +163,8 @@ describe("@mool/lint F12 rules", () => {
     expect(badAltGender.ok).toBe(false);
     expect(
       badAltGender.errors.some(
-        (e) => e.rule === "noun-gender" && e.path === "payload.senses[0].alt_formal_hindi[0].gender",
+        (e) =>
+          e.rule === "noun-gender" && e.path === "payload.senses[0].alt_formal_hindi[0].gender",
       ),
     ).toBe(true);
 
@@ -158,7 +175,9 @@ describe("@mool/lint F12 rules", () => {
           pos: "adjective",
           english_gloss: "new",
           formal_hindi: { devanagari: "\u0929या", transliteration_simple: "naya", gender: null },
-          also_heard: [{ devanagari: " \u0928\u093cया ", roman: "naya", kind: "everyday", note: "" }],
+          also_heard: [
+            { devanagari: " \u0928\u093cया ", roman: "naya", kind: "everyday", note: "" },
+          ],
           example: {
             hindi_devanagari: "यह \u0929या घर है।",
             hindi_transliteration_simple: "yah naya ghar hai.",
