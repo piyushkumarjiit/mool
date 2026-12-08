@@ -55,9 +55,16 @@ function str(
 
 const strs = (e: string[], p: string, o: Obj, keys: readonly string[], max?: number) =>
   keys.forEach((k) => str(e, `${p}.${k}`, o[k], true, max));
-const optStrs = (e: string[], p: string, o: Obj, keys: readonly string[], max?: number) =>
+const optStrs = (
+  e: string[],
+  p: string,
+  o: Obj,
+  keys: readonly string[],
+  max?: number,
+  req = true,
+) =>
   keys.forEach((k) => {
-    if (o[k] !== null) str(e, `${p}.${k}`, o[k], false, max);
+    if (o[k] !== null) str(e, `${p}.${k}`, o[k], req, max);
   });
 const bools = (e: string[], p: string, o: Obj, keys: readonly string[]) =>
   keys.forEach((k) => {
@@ -86,6 +93,7 @@ function checkFormalHindi(e: string[], p: string, v: unknown, reqGender: boolean
 
 function checkPayload(e: string[], p: string, v: unknown): void {
   if (!isObj(v)) return void e.push(`${p}: expected object`);
+  const startErrors = e.length;
   if (v["schema_version"] !== 1) e.push(`${p}.schema_version: expected 1`);
   str(e, `${p}.headword`, v["headword"]);
   arr(
@@ -121,7 +129,7 @@ function checkPayload(e: string[], p: string, v: unknown): void {
     true,
   );
   if (Array.isArray(v["senses"]) && v["senses"].length > 8) e.push(`${p}.senses: max 8 senses`);
-  if (e.length === 0 && Buffer.byteLength(canonicalJson(v), "utf8") > 16384)
+  if (e.length === startErrors && Buffer.byteLength(canonicalJson(v), "utf8") > 16384)
     e.push(`${p}: exceeds 16384 bytes`);
 }
 
@@ -157,8 +165,14 @@ function checkRev(e: string[], p: string, v: unknown): v is Revision {
     e.push(`${p}.self_approval_basis: invalid`);
   if (!isEnum(v["review_status"], REVIEW_STATUSES)) e.push(`${p}.review_status: invalid`);
   str(e, `${p}.change_summary`, v["change_summary"], false, 500);
-  optStrs(e, p, v, ["parent_revision_id", "author_handle", "author_model", "reviewer_handle"]);
-  optStrs(e, p, v, ["review_notes", "reviewed_at"], 500);
+  optStrs(e, p, v, [
+    "parent_revision_id",
+    "author_handle",
+    "author_model",
+    "reviewer_handle",
+    "reviewed_at",
+  ]);
+  if (v["review_notes"] !== null) str(e, `${p}.review_notes`, v["review_notes"], false, 500);
   arr(e, `${p}.provenance`, v["provenance"], (item, ip) => checkProv(e, ip, item), true);
   checkPayload(e, `${p}.payload`, v["payload"]);
   return true;
@@ -191,7 +205,7 @@ export function validateEntry(d: unknown): ValidationResult<Entry> {
   if (checkRev(e, "published_revision", d["published_revision"])) {
     if (d["published_revision"].review_status !== "approved")
       e.push("published_revision.review_status: must be approved");
-    if (!d["published_revision"].reviewer_handle)
+    if (!d["published_revision"].reviewer_handle?.trim())
       e.push("published_revision.reviewer_handle: must be non-null");
   }
   arr(e, "revision_history", d["revision_history"], (r, rp) => {
@@ -213,7 +227,7 @@ export function validateDraft(d: unknown): ValidationResult<Draft> {
     if (
       dr.author_type !== "ai_seed" ||
       dr.author_handle !== null ||
-      !dr.author_model ||
+      !dr.author_model?.trim() ||
       dr.reviewer_handle !== null ||
       dr.review_status !== "draft"
     ) {
