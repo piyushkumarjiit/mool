@@ -21,8 +21,9 @@ document:
     makes a requirement's Implemented-by citation stale, report it as a finding instead.
 
     Product documentation ownership (ADAPT per repository; one owner per fact):
-      README.md        owns: what Mool is, build/run commands, and repository layout.
-      CONTRIBUTING.md  owns: contribution and review process, and Contributor Terms v1.
+      README.md           owns: what Mool is, build/run commands, and repository layout.
+      CONTRIBUTING.md     owns: contribution and review process, and Contributor Terms v1.
+      docs/data-model.md  owns: Entry, Draft, Expert, Provenance, Credits, and mool-accept-v1 schemas, NFC normalization, and canonical payload hashing.
     When this change alters behavior that an owner document describes, update that document in
     the same change. When a paragraph documents a user-facing requirement, keep or add an HTML
     comment with its ID next to it, e.g. <!-- REQ-UPL-003 -->.
