@@ -23,7 +23,6 @@ const EXAMPLE_DEVANAGARI_RE = /^[\u0900-\u097F \u002D,.?!;:"'()\u0964\u0965]+$/;
 const HTML_TAG_RE = /<\/?[a-zA-Z][^>]*>/;
 const URL_RE = /https?:\/\/|www\./i;
 const TRAILING_MATRA_RE = /[\u093E\u0940\u0947\u094B]$/;
-const EDGE_PUNCT_RE = /^[,.?!;:"'()\u0964\u0965-]+|[,.?!;:"'()\u0964\u0965-]+$/g;
 
 function err(issues: LintIssue[], rule: LintRuleId, path: string, message: string): void {
   issues.push({ rule, severity: "error", path, message });
@@ -45,20 +44,13 @@ function checkHygiene(issues: LintIssue[], path: string, value: string): void {
 }
 
 function containsLoanword(exampleNfc: string, loanNfc: string): boolean {
-  if (!loanNfc) return false;
-  if (loanNfc.includes(" ")) {
-    const normalized = exampleNfc
-      .replace(/[,.?!;:"'()\u0964\u0965]+/g, " ")
-      .replace(/\s+/g, " ")
-      .trim();
-    const padded = ` ${normalized} `;
-    return padded.includes(` ${loanNfc.replace(/\s+/g, " ").trim()} `);
-  }
-  const tokens = exampleNfc
-    .split(/\s+/)
-    .map((t) => t.replace(EDGE_PUNCT_RE, ""))
-    .filter(Boolean);
-  return tokens.includes(loanNfc);
+  const needle = loanNfc.replace(/\s+/g, " ").trim();
+  if (!needle) return false;
+  const normalized = exampleNfc
+    .replace(/[,.?!;:"'()\u0964\u0965]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  return ` ${normalized} `.includes(` ${needle} `);
 }
 
 /** Run all F12 deterministic rules on a single Sense. */

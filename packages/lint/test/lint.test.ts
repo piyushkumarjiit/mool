@@ -54,4 +54,38 @@ describe("@mool/lint F12 rules", () => {
 
     expect(lintPayload({ schema_version: 2 }).errors[0]?.rule).toBe("schema-nfc");
   });
+
+  it("example-loanword-ban: catches single-word loanwords adjacent to punctuation without spaces", () => {
+    const baseSense = {
+      formal_hindi: { devanagari: "प्याला", transliteration_simple: "pyala", gender: "m" as const },
+      also_heard: [{ devanagari: "कप", roman: "cup", kind: "english_loan" as const, note: "" }],
+    };
+
+    for (const hindi of ["प्याला(कप) मेज पर है।", "प्याला,कप मेज पर हैं।"]) {
+      const res = lintPayload(
+        makePayload(undefined, {
+          ...baseSense,
+          example: {
+            hindi_devanagari: hindi,
+            hindi_transliteration_simple: "pyala cup mej par hai.",
+            english: "The cup is on the table.",
+          },
+        }),
+      );
+      expect(res.ok).toBe(false);
+      expect(res.errors.some((e) => e.rule === "example-loanword-ban")).toBe(true);
+    }
+
+    const okRes = lintPayload(
+      makePayload(undefined, {
+        ...baseSense,
+        example: {
+          hindi_devanagari: "प्याला और कपड़ा मेज पर हैं।",
+          hindi_transliteration_simple: "pyala aur kapda mej par hain.",
+          english: "The cup and cloth are on the table.",
+        },
+      }),
+    );
+    expect(okRes.errors.some((e) => e.rule === "example-loanword-ban")).toBe(false);
+  });
 });
