@@ -1,0 +1,62 @@
+version: 1
+repo_id: mool
+default_branch: main
+components:
+  - name: root
+    path: "."
+    stack: node
+    tool: npm
+    source_globs:
+      - "packages/**"
+      - "tools/**"
+      - "relay/**"
+      - "app/src/**"
+    test_globs:
+      - "**/*.test.ts"
+      - "**/*.test.tsx"
+    lint: "true"
+
+requirements: {}
+
+changelog:
+  fragments_dir: changelog.d
+  file: CHANGELOG.md
+  required_when_changed:
+    - "packages/**"
+    - "tools/**"
+    - "relay/**"
+    - "app/src/**"
+  exempt_globs:
+    - "**/*.test.ts"
+    - "**/*.test.tsx"
+
+scope:
+  diff_cap_lines: 600
+  diff_cap_exclude:
+    - "**/package-lock.json"
+    - "LICENSE"
+    - "LICENCE-DATA.txt"
+    - "tools/seed/*.jsonl"
+    - "data/drafts/**"
+    - "data/entries/**"
+    - "data/rejected/**"
+    - "changelog.d/**"
+    - "app/assets/**"
+  approval_paths:
+    - "**/package.json"
+    - ".factory/**"
+    - ".no-mistakes.yaml"
+    - ".github/**"
+    - "CODEOWNERS"
+    - "data/experts.json"
+    - "data/credits.json"
+    - "relay/wrangler.toml"
+    - "tools/verify-review-gate/**"
+
+security:
+  fail_severities:
+    - HIGH
+    - CRITICAL
+  accepted_risks: .factory/accepted-risks.yaml
+  db_warn_age_days: 3
+  db_max_age_days: 14
