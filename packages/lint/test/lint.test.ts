@@ -1,0 +1,57 @@
+import { describe, expect, it } from "vitest";
+import { lintDraft, lintEntry, lintPayload, type LintRuleId } from "../src/index.js";
+import { makeDraft, makeEntry, makePayload, RULE_FIXTURES } from "./fixtures.js";
+
+describe("@mool/lint F12 rules", () => {
+  const hardRules: LintRuleId[] = [
+    "schema-nfc",
+    "allowed-chars",
+    "noun-gender",
+    "also-heard",
+    "example-loanword-ban",
+    "provenance-hygiene",
+  ];
+
+  for (const rule of hardRules) {
+    it(`${rule}: passes valid fixture and hard-fails invalid fixture`, () => {
+      const pair = RULE_FIXTURES[rule];
+      const passRes = lintPayload(pair.pass);
+      expect(passRes.ok).toBe(true);
+      expect(passRes.errors).toEqual([]);
+      expect(passRes.warnings).toEqual([]);
+
+      const failRes = lintPayload(pair.fail);
+      expect(failRes.ok).toBe(false);
+      expect(failRes.errors.some((e) => e.rule === rule)).toBe(true);
+    });
+  }
+
+  it("stem-check: passes when stem present and soft-warns without failing when missing", () => {
+    const pair = RULE_FIXTURES["stem-check"];
+    const passRes = lintPayload(pair.pass);
+    expect(passRes.ok).toBe(true);
+    expect(passRes.errors).toEqual([]);
+    expect(passRes.warnings).toEqual([]);
+
+    const warnRes = lintPayload(pair.fail);
+    expect(warnRes.ok).toBe(true);
+    expect(warnRes.errors).toEqual([]);
+    expect(warnRes.warnings.some((w) => w.rule === "stem-check")).toBe(true);
+  });
+
+  it("lintEntry and lintDraft enforce schema, provenance licence_spdx, and payload rules", () => {
+    const validPayload = makePayload();
+    expect(lintEntry(makeEntry(validPayload)).ok).toBe(true);
+    expect(lintDraft(makeDraft(validPayload)).ok).toBe(true);
+
+    const badEntry = lintEntry(makeEntry(validPayload, "MIT"));
+    expect(badEntry.ok).toBe(false);
+    expect(badEntry.errors.some((e) => e.rule === "provenance-hygiene")).toBe(true);
+
+    const badDraft = lintDraft(makeDraft(validPayload, "MIT"));
+    expect(badDraft.ok).toBe(false);
+    expect(badDraft.errors.some((e) => e.rule === "provenance-hygiene")).toBe(true);
+
+    expect(lintPayload({ schema_version: 2 }).errors[0]?.rule).toBe("schema-nfc");
+  });
+});
