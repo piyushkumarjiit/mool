@@ -1,0 +1,163 @@
+import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { lintDraft } from "@mool/lint";
+import { validateDraft } from "@mool/schema";
+import { afterEach, describe, expect, it } from "vitest";
+import {
+  createProviderFromEnv,
+  FakeDraftProvider,
+  HttpChatDraftProvider,
+  parseSeedContent,
+  runDraftPipeline,
+} from "../src/index.js";
+
+const WORDS_25 =
+  "water,book,house,school,friend,family,market,doctor,teacher,train,road,garden,river,mountain,village,city,food,milk,bread,chair,table,window,door,letter,music".split(
+    ",",
+  );
+
+const tempDirs: string[] = [];
+const makeTempDir = () => {
+  const dir = mkdtempSync(join(tmpdir(), "mool-draft-test-"));
+  tempDirs.push(dir);
+  return dir;
+};
+
+afterEach(() => {
+  while (tempDirs.length > 0) rmSync(tempDirs.pop()!, { recursive: true, force: true });
+});
+
+describe("@mool/draft", () => {
+  it("runs 25 words with fake provider, passes lint, and is idempotent", async () => {
+    const outDir = makeTempDir();
+    const seeds = WORDS_25.map((headword, i) => ({ headword, tier: 1 as const, freq_rank: i + 1 }));
+    const provider = new FakeDraftProvider();
+    const now = () => "2026-12-08T00:00:00Z";
+
+    expect(await runDraftPipeline(seeds, provider, { outDir, now })).toMatchObject({
+      total: 25,
+      created: 25,
+      skipped: 0,
+      failed: 0,
+    });
+
+    const files = readdirSync(outDir).sort();
+    expect(files).toHaveLength(25);
+    const before = new Map<string, string>();
+    for (const file of files) {
+      const raw = readFileSync(join(outDir, file), "utf8");
+      before.set(file, raw);
+      const parsed: unknown = JSON.parse(raw);
+      expect(validateDraft(parsed).ok).toBe(true);
+      expect(lintDraft(parsed)).toMatchObject({ ok: true, errors: [] });
+    }
+
+    expect(await runDraftPipeline(seeds, provider, { outDir, now })).toMatchObject({
+      total: 25,
+      created: 0,
+      skipped: 25,
+      failed: 0,
+    });
+    for (const file of files) {
+      expect(readFileSync(join(outDir, file), "utf8")).toBe(before.get(file));
+    }
+  });
+
+  it("supports --dry-run without writing files", async () => {
+    const outDir = join(makeTempDir(), "nested-drafts");
+    const seeds = WORDS_25.slice(0, 5).map((headword) => ({ headword, tier: 1 as const }));
+    const res = await runDraftPipeline(seeds, new FakeDraftProvider(), { outDir, dryRun: true });
+    expect(res).toMatchObject({ dryRun: 5, created: 0, failed: 0 });
+    expect(() => readdirSync(outDir)).toThrow();
+  });
+
+  it("retries on lint failure up to maxRetries and succeeds when fixed", async () => {
+    const seenErrors: string[][] = [];
+    const flaky = new FakeDraftProvider((req, base) => {
+      seenErrors.push(req.lintErrors);
+      if (req.attempt !== 1) return base;
+      const s0 = base.payload.senses[0]!;
+      return {
+        ...base,
+        payload: {
+          ...base.payload,
+          senses: [
+            {
+              ...s0,
+              formal_hindi: { devanagari: "ग्रंथ", transliteration_simple: "granth", gender: "m" },
+              also_heard: [
+                { devanagari: "शब्द", roman: "shabd", kind: "english_loan", note: "loan" },
+              ],
+            },
+          ],
+        },
+      };
+    });
+
+    const res = await runDraftPipeline([{ headword: "apple", tier: 1 }], flaky, {
+      outDir: makeTempDir(),
+      maxRetries: 2,
+    });
+    expect(res).toMatchObject({ created: 1, failed: 0 });
+    expect(res.results[0]?.attempts).toBe(2);
+    expect(seenErrors[0]).toEqual([]);
+    expect(seenErrors[1]?.some((e) => e.includes("example-loanword-ban"))).toBe(true);
+  });
+
+  it("fails cleanly without writing when lint errors persist past maxRetries", async () => {
+    const outDir = makeTempDir();
+    const bad = new FakeDraftProvider((_req, base) => ({
+      ...base,
+      payload: {
+        ...base.payload,
+        senses: [{ ...base.payload.senses[0]!, usage_note: "Contains <script>alert(1)</script>" }],
+      },
+    }));
+    const res = await runDraftPipeline([{ headword: "broken", tier: 1 }], bad, {
+      outDir,
+      maxRetries: 2,
+    });
+    expect(res).toMatchObject({ created: 0, failed: 1 });
+    expect(res.results[0]?.attempts).toBe(3);
+    expect(readdirSync(outDir)).toHaveLength(0);
+  });
+
+  it("configures provider-agnostic HTTP client from env and uses injected fetch", async () => {
+    expect(() => createProviderFromEnv({ MOOL_DRAFT_PROVIDER: "http" })).toThrow(/required/);
+    expect(createProviderFromEnv({})).toBeInstanceOf(FakeDraftProvider);
+
+    const sample = await new FakeDraftProvider().generate({
+      headword: "river",
+      attempt: 1,
+      lintErrors: [],
+    });
+    let calledUrl = "";
+    const http = new HttpChatDraftProvider({
+      apiUrl: "https://example.invalid/v1/chat/completions",
+      model: "test-model",
+      apiKey: "test-placeholder-token",
+      fetchFn: async (input) => {
+        calledUrl = String(input);
+        return new Response(
+          JSON.stringify({ choices: [{ message: { content: JSON.stringify(sample) } }] }),
+          {
+            status: 200,
+          },
+        );
+      },
+    });
+    const res = await runDraftPipeline([{ headword: "river", tier: 1 }], http, {
+      outDir: makeTempDir(),
+    });
+    expect(calledUrl).toBe("https://example.invalid/v1/chat/completions");
+    expect(res).toMatchObject({ created: 1, failed: 0 });
+  });
+
+  it("parses JSONL and plain-text seed inputs", () => {
+    expect(parseSeedContent('# c\n\nwater\n{"headword":"book","tier":2,"freq_rank":42}')).toEqual([
+      { headword: "water", tier: 1, freq_rank: null },
+      { headword: "book", tier: 2, freq_rank: 42 },
+    ]);
+  });
+});
