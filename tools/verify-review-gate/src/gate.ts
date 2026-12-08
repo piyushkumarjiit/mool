@@ -4,6 +4,7 @@ import {
   validateDraft,
   validateEntry,
   validateExpertsRegistry,
+  type Draft,
   type Entry,
   type Expert,
   type ExpertsRegistry,
@@ -88,20 +89,23 @@ function getCodeownersForPath(text: string, target: string): Set<string> {
   return handles;
 }
 
-function hasRemovedAiSeedDraft(
+function findRemovedAiSeedDraft(
   id: string,
   base: Record<string, unknown>,
   head: Record<string, unknown>,
-): boolean {
-  return Object.entries(base).some(([key, raw]) => {
-    if (key in head) return false;
+): Draft | null {
+  for (const [key, raw] of Object.entries(base)) {
+    if (key in head) continue;
     const v = validateDraft(raw);
-    return (
+    if (
       v.ok &&
       v.value.draft_revision.revision_id === id &&
       v.value.draft_revision.author_type === "ai_seed"
-    );
-  });
+    ) {
+      return v.value;
+    }
+  }
+  return null;
 }
 
 function activeCodeownersAdmins(
@@ -142,7 +146,7 @@ function checkRegistry(
     }
   }
 
-  if (headReg.experts.length > 0) {
+  if (headReg.experts.length > 0 || baseReg.experts.length > 0) {
     for (const file of PROTECTED_FILES) {
       const headAdmins = activeCodeownersAdmins(headReg, headCodeowners, file);
       if (headAdmins.length === 0) {
@@ -252,7 +256,7 @@ function checkTransition(
     } else if (rev.self_approval_basis === "ai_seed_edit") {
       if (
         !rev.parent_revision_id ||
-        !hasRemovedAiSeedDraft(rev.parent_revision_id, input.baseDrafts, input.headDrafts)
+        !findRemovedAiSeedDraft(rev.parent_revision_id, input.baseDrafts, input.headDrafts)
       ) {
         fail(
           "F2",
@@ -289,6 +293,23 @@ function checkTransition(
   } else if (rev.author_type === "ai_seed") {
     if (rev.self_approval_basis !== null) {
       fail("F2", "ai_seed revision cannot set self_approval_basis");
+    }
+    if (base !== null) {
+      fail("F2", "ai_seed revision is only valid for new entries");
+    }
+    if (rev.author_handle !== null || !rev.author_model?.trim()) {
+      fail("F2", "ai_seed revision requires null author_handle and non-empty author_model");
+    }
+    const draft =
+      findRemovedAiSeedDraft(rev.revision_id, input.baseDrafts, input.headDrafts) ??
+      (rev.parent_revision_id
+        ? findRemovedAiSeedDraft(rev.parent_revision_id, input.baseDrafts, input.headDrafts)
+        : null);
+    if (!draft || draft.draft_revision.content_sha256 !== rev.content_sha256) {
+      fail(
+        "F2",
+        "ai_seed revision requires a removed ai_seed draft with matching revision_id/parent_revision_id and content_sha256",
+      );
     }
   }
 }

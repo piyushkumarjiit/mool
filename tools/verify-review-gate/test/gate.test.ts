@@ -300,6 +300,64 @@ describe("verifyReviewGate", () => {
       }).ok,
     ).toBe(true);
   });
+
+  it("restricts ai_seed promotion to unmodified removed ai_seed drafts on new entries (F2)", () => {
+    const baseDrafts = { [DK]: structuredClone(draftFixture) };
+    const promoted = structuredClone(baseEntry);
+    Object.assign(promoted.published_revision, {
+      revision_id: draftFixture.draft_revision.revision_id,
+      author_type: "ai_seed",
+      author_handle: null,
+      author_model: "fake-model",
+      self_approval_basis: null,
+      content_sha256: draftFixture.draft_revision.content_sha256,
+      payload: structuredClone(draftFixture.draft_revision.payload),
+    });
+    expect(
+      check({ baseEntries: {}, headEntries: { [K]: promoted }, baseDrafts, headDrafts: {} }).ok,
+    ).toBe(true);
+
+    expect(
+      hasRule(
+        { baseEntries: {}, headEntries: { [K]: promoted }, baseDrafts: {}, headDrafts: {} },
+        "F2",
+      ),
+    ).toBe(true);
+
+    const tampered = structuredClone(promoted);
+    tampered.published_revision.payload = updatedPayload;
+    tampered.published_revision.content_sha256 = computePayloadSha256(updatedPayload);
+    expect(
+      hasRule(
+        { baseEntries: {}, headEntries: { [K]: tampered }, baseDrafts, headDrafts: {} },
+        "F2",
+      ),
+    ).toBe(true);
+
+    const existingUpdate = v2Entry();
+    Object.assign(existingUpdate.published_revision, {
+      author_type: "ai_seed",
+      author_handle: null,
+      author_model: "fake-model",
+      self_approval_basis: null,
+    });
+    expect(
+      hasRule({ headEntries: { [K]: existingUpdate }, baseDrafts, headDrafts: {} }, "F2"),
+    ).toBe(true);
+  });
+
+  it("rejects wiping a populated experts.json registry to empty (F7)", () => {
+    expect(
+      hasRule(
+        {
+          changedFiles: ["data/experts.json"],
+          baseExperts: structuredClone(expertsFixture),
+          experts: { schema_version: 1, experts: [] },
+        },
+        "F7",
+      ),
+    ).toBe(true);
+  });
 });
 
 describe("runCli", () => {
