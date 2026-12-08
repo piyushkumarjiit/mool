@@ -15,15 +15,35 @@ function parseArgs(argv: string[]) {
     maxRetries: 2,
   };
   for (let i = 0; i < argv.length; i++) {
-    const arg = argv[i];
-    const next = argv[i + 1];
-    if (arg === "--dry-run") opts.dryRun = true;
-    else if (next === undefined) continue;
-    else if (arg === "--input") opts.input = (i++, next);
-    else if (arg === "--words") opts.words = (i++, next);
-    else if (arg === "--out-dir") opts.outDir = (i++, next);
-    else if (arg === "--provider") opts.provider = (i++, next);
-    else if (arg === "--max-retries") opts.maxRetries = (i++, Number(next));
+    const arg = argv[i]!;
+    if (arg === "--dry-run") {
+      opts.dryRun = true;
+      continue;
+    }
+    if (
+      arg === "--input" ||
+      arg === "--words" ||
+      arg === "--out-dir" ||
+      arg === "--provider" ||
+      arg === "--max-retries"
+    ) {
+      const next = argv[i + 1];
+      if (next === undefined) throw new Error(`Missing value for ${arg}`);
+      i++;
+      if (arg === "--input") opts.input = next;
+      else if (arg === "--words") opts.words = next;
+      else if (arg === "--out-dir") opts.outDir = next;
+      else if (arg === "--provider") opts.provider = next;
+      else {
+        const n = Number(next);
+        if (next.trim() === "" || !Number.isInteger(n) || n < 0) {
+          throw new Error(`Invalid --max-retries value: ${next}`);
+        }
+        opts.maxRetries = n;
+      }
+      continue;
+    }
+    throw new Error(`Unknown argument: ${arg}`);
   }
   return opts;
 }

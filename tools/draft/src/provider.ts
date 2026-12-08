@@ -63,7 +63,7 @@ export class HttpChatDraftProvider implements DraftProvider {
     const retry = req.lintErrors.length
       ? `\nFix lint errors:\n- ${req.lintErrors.join("\n- ")}`
       : "";
-    const prompt = `Generate JSON EntryPayload (schema_version: 1) for "${req.headword}" with standard Hindi, noun gender, clean example.${retry}`;
+    const prompt = `Generate a JSON object with keys "payload" (EntryPayload with schema_version: 1 for "${req.headword}", standard Hindi, noun gender, clean example), "draftConfidence" ("high" | "medium" | "low"), and "reviewerFlag" (string or null).${retry}`;
     const res = await (this.cfg.fetchFn ?? fetch)(this.cfg.apiUrl, {
       method: "POST",
       headers: { "content-type": "application/json", authorization: `Bearer ${this.cfg.apiKey}` },
@@ -82,7 +82,9 @@ export class HttpChatDraftProvider implements DraftProvider {
     const content = body.choices?.[0]?.message?.content;
     if (!content) throw new Error("Provider response missing message content");
     const parsed = JSON.parse(content) as Partial<DraftProviderResponse>;
-    if (!parsed.payload) throw new Error("Provider response missing payload");
+    if (!parsed || typeof parsed !== "object" || !parsed.payload || typeof parsed.payload !== "object") {
+      throw new Error("Provider response missing payload");
+    }
     return {
       payload: parsed.payload,
       draftConfidence: parsed.draftConfidence ?? "medium",

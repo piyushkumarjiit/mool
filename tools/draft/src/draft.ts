@@ -73,33 +73,58 @@ export async function draftWord(
 ): Promise<
   { ok: true; draft: Draft; attempts: number } | { ok: false; errors: string[]; attempts: number }
 > {
-  const maxAttempts = 1 + Math.max(0, options.maxRetries ?? 2);
+  const retries = options.maxRetries ?? 2;
+  if (!Number.isInteger(retries) || retries < 0) {
+    throw new Error(`Invalid maxRetries: ${String(retries)}`);
+  }
+  const maxAttempts = 1 + retries;
   const now = options.now ?? (() => new Date().toISOString());
   let lintErrors: string[] = [];
 
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
-    const response = await provider.generate({ headword: seed.headword, attempt, lintErrors });
-    const draft = buildDraft(seed, response, now());
-    const lint = lintDraft(draft);
-    if (lint.ok) {
-      draft.draft_meta.lint_warnings = lint.warnings.map(
-        (w) => `${w.rule}: ${w.path}: ${w.message}`,
-      );
-      return { ok: true, draft, attempts: attempt };
+    try {
+      const response = await provider.generate({ headword: seed.headword, attempt, lintErrors });
+      const draft = buildDraft(seed, response, now());
+      const lint = lintDraft(draft);
+      if (lint.ok) {
+        draft.draft_meta.lint_warnings = lint.warnings.map(
+          (w) => `${w.rule}: ${w.path}: ${w.message}`,
+        );
+        return { ok: true, draft, attempts: attempt };
+      }
+      lintErrors = lint.errors.map((e) => `${e.rule}: ${e.path}: ${e.message}`);
+    } catch (err) {
+      lintErrors = [err instanceof Error ? err.message : String(err)];
     }
-    lintErrors = lint.errors.map((e) => `${e.rule}: ${e.path}: ${e.message}`);
   }
   return { ok: false, errors: lintErrors, attempts: maxAttempts };
 }
 
 export function parseSeedContent(raw: string): SeedInput[] {
   const seeds: SeedInput[] = [];
-  for (const rawLine of raw.split(/\r?\n/)) {
-    const line = rawLine.trim();
+  const lines = raw.split(/\r?\n/);
+  for (let idx = 0; idx < lines.length; idx++) {
+    const line = lines[idx]!.trim();
     if (!line || line.startsWith("#")) continue;
     if (line.startsWith("{")) {
-      const parsed = JSON.parse(line) as SeedInput;
-      if (parsed.headword?.trim()) seeds.push(parsed);
+      const lineNo = idx + 1;
+      const parsed = JSON.parse(line) as Record<string, unknown>;
+      if (typeof parsed["headword"] !== "string" || !parsed["headword"].trim()) {
+        throw new Error(`Invalid seed headword on line ${lineNo}`);
+      }
+      const tier = parsed["tier"];
+      if (tier !== undefined && tier !== 1 && tier !== 2) {
+        throw new Error(`Invalid seed tier on line ${lineNo}: expected 1 or 2`);
+      }
+      const freqRank = parsed["freq_rank"];
+      if (
+        freqRank !== undefined &&
+        freqRank !== null &&
+        (typeof freqRank !== "number" || !Number.isInteger(freqRank) || freqRank < 1)
+      ) {
+        throw new Error(`Invalid seed freq_rank on line ${lineNo}: expected positive integer or null`);
+      }
+      seeds.push(parsed as unknown as SeedInput);
     } else {
       seeds.push({ headword: line, tier: 1, freq_rank: null });
     }

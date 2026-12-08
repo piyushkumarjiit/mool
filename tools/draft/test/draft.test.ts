@@ -4,6 +4,7 @@ import { join } from "node:path";
 import { lintDraft } from "@mool/lint";
 import { validateDraft } from "@mool/schema";
 import { afterEach, describe, expect, it } from "vitest";
+import { runCli } from "../src/cli.js";
 import {
   createProviderFromEnv,
   FakeDraftProvider,
@@ -133,14 +134,31 @@ describe("@mool/draft", () => {
       lintErrors: [],
     });
     let calledUrl = "";
+    let userPrompt = "";
     const http = new HttpChatDraftProvider({
       apiUrl: "https://example.invalid/v1/chat/completions",
       model: "test-model",
       apiKey: "test-placeholder-token",
-      fetchFn: async (input) => {
+      fetchFn: async (input, init) => {
         calledUrl = String(input);
+        const reqBody = JSON.parse(String(init?.body)) as {
+          messages: Array<{ role: string; content: string }>;
+        };
+        userPrompt = reqBody.messages.find((m) => m.role === "user")?.content ?? "";
         return new Response(
-          JSON.stringify({ choices: [{ message: { content: JSON.stringify(sample) } }] }),
+          JSON.stringify({
+            choices: [
+              {
+                message: {
+                  content: JSON.stringify({
+                    payload: sample.payload,
+                    draftConfidence: sample.draftConfidence,
+                    reviewerFlag: sample.reviewerFlag,
+                  }),
+                },
+              },
+            ],
+          }),
           {
             status: 200,
           },
@@ -151,13 +169,58 @@ describe("@mool/draft", () => {
       outDir: makeTempDir(),
     });
     expect(calledUrl).toBe("https://example.invalid/v1/chat/completions");
+    expect(userPrompt).toContain('"payload"');
+    expect(userPrompt).toContain('"draftConfidence"');
+    expect(userPrompt).toContain('"reviewerFlag"');
     expect(res).toMatchObject({ created: 1, failed: 0 });
   });
 
-  it("parses JSONL and plain-text seed inputs", () => {
+  it("retries transient provider errors and isolates persistent word failures", async () => {
+    const outDir = makeTempDir();
+    let callsForFlaky = 0;
+    const provider = new FakeDraftProvider((req, base) => {
+      if (req.headword === "broken") throw new Error("Provider HTTP 500");
+      if (req.headword === "flaky") {
+        callsForFlaky++;
+        if (callsForFlaky === 1) throw new Error("Unexpected end of JSON input");
+      }
+      return base;
+    });
+
+    const res = await runDraftPipeline(
+      [{ headword: "broken" }, { headword: "flaky" }, { headword: "water" }],
+      provider,
+      { outDir, maxRetries: 1 },
+    );
+    expect(res).toMatchObject({ total: 3, created: 2, failed: 1 });
+    expect(res.results[0]).toMatchObject({
+      headword: "broken",
+      status: "failed",
+      attempts: 2,
+      errors: ["Provider HTTP 500"],
+    });
+    expect(res.results[1]).toMatchObject({ headword: "flaky", status: "created", attempts: 2 });
+    expect(res.results[2]).toMatchObject({ headword: "water", status: "created", attempts: 1 });
+  });
+
+  it("parses JSONL and plain-text seed inputs and rejects invalid records", () => {
     expect(parseSeedContent('# c\n\nwater\n{"headword":"book","tier":2,"freq_rank":42}')).toEqual([
       { headword: "water", tier: 1, freq_rank: null },
       { headword: "book", tier: 2, freq_rank: 42 },
     ]);
+    expect(() => parseSeedContent('{"headword":123}')).toThrow(/headword/i);
+    expect(() => parseSeedContent('{"headword":"book","tier":3}')).toThrow(/tier/i);
+    expect(() => parseSeedContent('{"headword":"book","freq_rank":0}')).toThrow(/freq_rank/i);
+  });
+
+  it("validates CLI flags and --max-retries", async () => {
+    await expect(runCli(["--dryrun", "--words", "water"])).rejects.toThrow(/Unknown argument/);
+    await expect(runCli(["--words", "water", "--input"])).rejects.toThrow(/Missing value/);
+    await expect(runCli(["--words", "water", "--max-retries", "abc"])).rejects.toThrow(
+      /Invalid --max-retries/,
+    );
+    await expect(runCli(["--words", "water", "--max-retries", "-1"])).rejects.toThrow(
+      /Invalid --max-retries/,
+    );
   });
 });
