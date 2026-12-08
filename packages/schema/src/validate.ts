@@ -205,7 +205,8 @@ export function validateEntry(d: unknown): ValidationResult<Entry> {
   if (checkRev(e, "published_revision", d["published_revision"])) {
     if (d["published_revision"].review_status !== "approved")
       e.push("published_revision.review_status: must be approved");
-    if (!d["published_revision"].reviewer_handle?.trim())
+    const rh: unknown = d["published_revision"].reviewer_handle;
+    if (typeof rh !== "string" || !rh.trim())
       e.push("published_revision.reviewer_handle: must be non-null");
   }
   arr(e, "revision_history", d["revision_history"], (r, rp) => {
@@ -227,7 +228,8 @@ export function validateDraft(d: unknown): ValidationResult<Draft> {
     if (
       dr.author_type !== "ai_seed" ||
       dr.author_handle !== null ||
-      !dr.author_model?.trim() ||
+      typeof dr.author_model !== "string" ||
+      !dr.author_model.trim() ||
       dr.reviewer_handle !== null ||
       dr.review_status !== "draft"
     ) {

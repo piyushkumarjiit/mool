@@ -168,6 +168,24 @@ describe("validateEntry and validateDraft edge cases", () => {
     }
   });
 
+  it("returns validation errors instead of throwing on non-string reviewer_handle or author_model", () => {
+    const entry = makeEntry();
+    (entry.published_revision as unknown as Record<string, unknown>)["reviewer_handle"] = 123;
+    const entryRes = validateEntry(entry);
+    expect(entryRes.ok).toBe(false);
+    if (!entryRes.ok) {
+      expect(entryRes.errors).toContain("published_revision.reviewer_handle: expected string");
+    }
+
+    const draft = makeDraft();
+    (draft.draft_revision as unknown as Record<string, unknown>)["author_model"] = 123;
+    const draftRes = validateDraft(draft);
+    expect(draftRes.ok).toBe(false);
+    if (!draftRes.ok) {
+      expect(draftRes.errors).toContain("draft_revision.author_model: expected string");
+    }
+  });
+
   it("reports payload byte-size error even when prior fields have errors", () => {
     const entry = makeEntry({ entry_id: "" });
     entry.published_revision.payload = makePayload("x".repeat(17000));
