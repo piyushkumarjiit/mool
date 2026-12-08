@@ -1,4 +1,4 @@
-import { canonicalJson } from "./canonical.js";
+import { canonicalJson, computePayloadSha256 } from "./canonical.js";
 import {
   ALSO_HEARD_KINDS,
   AUTHOR_TYPES,
@@ -174,7 +174,16 @@ function checkRev(e: string[], p: string, v: unknown): v is Revision {
   ]);
   if (v["review_notes"] !== null) str(e, `${p}.review_notes`, v["review_notes"], false, 500);
   arr(e, `${p}.provenance`, v["provenance"], (item, ip) => checkProv(e, ip, item), true);
+  const payloadStartErrors = e.length;
   checkPayload(e, `${p}.payload`, v["payload"]);
+  if (
+    e.length === payloadStartErrors &&
+    typeof v["content_sha256"] === "string" &&
+    SHA256_RE.test(v["content_sha256"]) &&
+    v["content_sha256"] !== computePayloadSha256(v["payload"] as EntryPayload)
+  ) {
+    e.push(`${p}.content_sha256: mismatch`);
+  }
   return true;
 }
 

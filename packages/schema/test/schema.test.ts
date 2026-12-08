@@ -3,6 +3,7 @@ import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   canonicalJson,
+  computePayloadSha256,
   normalizeNfcString,
   validateCreditsRegistry,
   validateDraft,
@@ -57,6 +58,7 @@ function makePayload(englishGloss = "water"): EntryPayload {
 }
 
 function makeEntry(overrides?: Partial<Entry>): Entry {
+  const payload = makePayload();
   return {
     schema_version: 1,
     entry_id: "en_water",
@@ -69,7 +71,7 @@ function makeEntry(overrides?: Partial<Entry>): Entry {
       revision_id: "rev_1",
       revision_number: 1,
       parent_revision_id: null,
-      content_sha256: "a".repeat(64),
+      content_sha256: computePayloadSha256(payload),
       licence_spdx: "CC-BY-SA-4.0",
       author_type: "human",
       author_handle: "expert_1",
@@ -89,7 +91,7 @@ function makeEntry(overrides?: Partial<Entry>): Entry {
           licence_spdx: "CC-BY-SA-4.0",
         },
       ],
-      payload: makePayload(),
+      payload,
     },
     revision_history: [],
     ...overrides,
@@ -97,6 +99,7 @@ function makeEntry(overrides?: Partial<Entry>): Entry {
 }
 
 function makeDraft(overrides?: Partial<Draft>): Draft {
+  const payload = makePayload();
   return {
     schema_version: 1,
     entry_id: "en_water",
@@ -108,7 +111,7 @@ function makeDraft(overrides?: Partial<Draft>): Draft {
       revision_id: "rev_d1",
       revision_number: 1,
       parent_revision_id: null,
-      content_sha256: "b".repeat(64),
+      content_sha256: computePayloadSha256(payload),
       licence_spdx: "CC-BY-SA-4.0",
       author_type: "ai_seed",
       author_handle: null,
@@ -128,7 +131,7 @@ function makeDraft(overrides?: Partial<Draft>): Draft {
           licence_spdx: "CC-BY-SA-4.0",
         },
       ],
-      payload: makePayload(),
+      payload,
     },
     draft_meta: {
       draft_confidence: "high",
@@ -183,6 +186,24 @@ describe("validateEntry and validateDraft edge cases", () => {
     expect(draftRes.ok).toBe(false);
     if (!draftRes.ok) {
       expect(draftRes.errors).toContain("draft_revision.author_model: expected string");
+    }
+  });
+
+  it("rejects mismatched content_sha256 in Entry and Draft revisions", () => {
+    const entry = makeEntry();
+    entry.published_revision.content_sha256 = "0".repeat(64);
+    const entryRes = validateEntry(entry);
+    expect(entryRes.ok).toBe(false);
+    if (!entryRes.ok) {
+      expect(entryRes.errors).toContain("published_revision.content_sha256: mismatch");
+    }
+
+    const draft = makeDraft();
+    draft.draft_revision.content_sha256 = "0".repeat(64);
+    const draftRes = validateDraft(draft);
+    expect(draftRes.ok).toBe(false);
+    if (!draftRes.ok) {
+      expect(draftRes.errors).toContain("draft_revision.content_sha256: mismatch");
     }
   });
 
