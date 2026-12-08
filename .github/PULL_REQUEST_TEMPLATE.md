@@ -5,7 +5,7 @@
 ## Checklist
 
 - [ ] Changes are focused on a single concern.
-- [ ] Local checks pass (`make check` once available).
+- [ ] Local checks pass (`make check`).
 - [ ] Changelog fragment added in `changelog.d/` (if modifying `packages/`, `tools/`, `relay/`, or `app/src/`).
 - [ ] **Contributor Terms v1** (required for any dictionary data change):
   - I license my contribution under CC BY-SA 4.0.
