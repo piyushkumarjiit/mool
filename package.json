@@ -17,7 +17,8 @@
     "format:check": "prettier --check .",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "review": "node tools/review-ui/bin/review-ui.mjs"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
