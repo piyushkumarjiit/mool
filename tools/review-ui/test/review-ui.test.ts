@@ -435,7 +435,7 @@ async function mountReviewUi(url: string) {
       { devanagari: "अधिकोष", transliteration_simple: "adhikosh", gender: "m" },
     ];
     s0.also_heard = [
-      { devanagari: "बैंक", roman: "baink", kind: "loanword_variant", note: "everyday" },
+      { devanagari: "बैंक", roman: "baink", kind: "english_loan", note: "everyday" },
     ];
     const s1 = structuredClone(s0);
     s1.sense_id = "SENSE_BANK_2";
