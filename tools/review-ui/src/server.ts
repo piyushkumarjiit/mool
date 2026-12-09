@@ -41,7 +41,12 @@ export function createReviewServer(rootDir: string, now?: () => string): Server 
       return send(res, 200, "application/javascript; charset=utf-8", REVIEW_JS);
     if (req.method === "GET" && url === "/api/queue") {
       try {
-        return send(res, 200, "application/json; charset=utf-8", JSON.stringify(loadQueue(rootDir)));
+        return send(
+          res,
+          200,
+          "application/json; charset=utf-8",
+          JSON.stringify(loadQueue(rootDir)),
+        );
       } catch (err) {
         return send(
           res,
@@ -54,10 +59,15 @@ export function createReviewServer(rootDir: string, now?: () => string): Server 
     if (req.method === "POST" && url === "/api/review") {
       const host = req.headers.host;
       if (host && !/^(127\.0\.0\.1|localhost|\[::1\])(:\d+)?$/i.test(host))
-        return send(res, 403, "application/json; charset=utf-8", JSON.stringify({ error: "Forbidden host" }));
+        return send(
+          res,
+          403,
+          "application/json; charset=utf-8",
+          JSON.stringify({ error: "Forbidden host" }),
+        );
       const origin = req.headers.origin;
       if (origin !== undefined) {
-        let okOrigin = false;
+        let okOrigin: boolean;
         try {
           const u = new URL(origin);
           okOrigin =
@@ -68,7 +78,12 @@ export function createReviewServer(rootDir: string, now?: () => string): Server 
           okOrigin = false;
         }
         if (!okOrigin)
-          return send(res, 403, "application/json; charset=utf-8", JSON.stringify({ error: "Forbidden origin" }));
+          return send(
+            res,
+            403,
+            "application/json; charset=utf-8",
+            JSON.stringify({ error: "Forbidden origin" }),
+          );
       }
       const ct = (req.headers["content-type"] ?? "").split(";")[0]?.trim().toLowerCase();
       if (ct !== "application/json")

@@ -135,7 +135,12 @@ export function applyReviewDecision(
     d.action !== "reject"
   )
     return { ok: false, error: "Invalid review action", status: 400 };
-  if (typeof d.filename !== "string" || !d.filename || /[/\\]/.test(d.filename) || !d.filename.endsWith(".json"))
+  if (
+    typeof d.filename !== "string" ||
+    !d.filename ||
+    /[/\\]/.test(d.filename) ||
+    !d.filename.endsWith(".json")
+  )
     return { ok: false, error: "Invalid draft filename", status: 400 };
   if (typeof d.reviewerHandle !== "string")
     return { ok: false, error: "Select an active reviewer handle", status: 400 };

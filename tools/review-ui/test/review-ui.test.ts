@@ -240,134 +240,137 @@ describe("tools/review-ui", () => {
     });
   });
 
-type StubEl = {
-  tagName: string;
-  id: string;
-  className: string;
-  textContent: string;
-  children: StubEl[];
-  dataset: Record<string, string>;
-  value: string;
-  checked: boolean;
-  disabled: boolean;
-  type: string;
-  lang: string;
-  placeholder: string;
-  onclick: (() => void) | null;
-  onchange: (() => void) | null;
-  oninput: (() => void) | null;
-  click: () => void;
-  appendChild: (c: StubEl) => StubEl;
-  append: (...cs: StubEl[]) => void;
-  replaceChildren: (...cs: StubEl[]) => void;
-};
+  type StubEl = {
+    tagName: string;
+    id: string;
+    className: string;
+    textContent: string;
+    children: StubEl[];
+    dataset: Record<string, string>;
+    value: string;
+    checked: boolean;
+    disabled: boolean;
+    type: string;
+    lang: string;
+    placeholder: string;
+    onclick: (() => void) | null;
+    onchange: (() => void) | null;
+    oninput: (() => void) | null;
+    click: () => void;
+    appendChild: (c: StubEl) => StubEl;
+    append: (...cs: StubEl[]) => void;
+    replaceChildren: (...cs: StubEl[]) => void;
+  };
 
-async function mountReviewUi(url: string) {
-  const createdTags: string[] = [];
-  const byId = new Map<string, StubEl>();
-  const listeners = new Map<string, (e: unknown) => void>();
-  let renderResolve: (() => void) | null = null;
-  const nextRender = () => new Promise<void>((r) => { renderResolve = r; });
+  async function mountReviewUi(url: string) {
+    const createdTags: string[] = [];
+    const byId = new Map<string, StubEl>();
+    const listeners = new Map<string, (e: unknown) => void>();
+    let renderResolve: (() => void) | null = null;
+    const nextRender = () =>
+      new Promise<void>((r) => {
+        renderResolve = r;
+      });
 
-  const makeEl = (tag: string, id = ""): StubEl => {
-    const el: StubEl = {
-      tagName: tag.toUpperCase(),
-      id: "",
-      className: "",
-      textContent: "",
-      children: [],
-      dataset: {},
-      value: "",
-      checked: false,
-      disabled: false,
-      type: "",
-      lang: "",
-      placeholder: "",
-      onclick: null,
-      onchange: null,
-      oninput: null,
-      click() {
-        if (!this.disabled && this.onclick) this.onclick();
-      },
-      appendChild(c) {
-        this.children.push(c);
-        if (this.id === "rv-reviewer" && !this.value && c.value) this.value = c.value;
-        return c;
-      },
-      append(...cs) {
-        this.children.push(...cs);
-      },
-      replaceChildren(...cs) {
-        this.children = cs;
-        if (this.id === "rv-reviewer") this.value = "";
-        if (this.id === "rv-main" && renderResolve) {
-          const r = renderResolve;
-          renderResolve = null;
-          r();
-        }
-      },
-    };
-    Object.defineProperty(el, "id", {
-      get: () => id,
-      set: (v: string) => {
-        id = v;
-        if (v) byId.set(v, el);
-      },
-    });
-    for (const sink of ["innerHTML", "outerHTML", "insertAdjacentHTML", "setHTML"]) {
-      Object.defineProperty(el, sink, {
-        get: () => {
-          throw new Error(`Forbidden HTML sink accessed: ${sink}`);
+    const makeEl = (tag: string, id = ""): StubEl => {
+      const el: StubEl = {
+        tagName: tag.toUpperCase(),
+        id: "",
+        className: "",
+        textContent: "",
+        children: [],
+        dataset: {},
+        value: "",
+        checked: false,
+        disabled: false,
+        type: "",
+        lang: "",
+        placeholder: "",
+        onclick: null,
+        onchange: null,
+        oninput: null,
+        click() {
+          if (!this.disabled && this.onclick) this.onclick();
         },
-        set: () => {
-          throw new Error(`Forbidden HTML sink written: ${sink}`);
+        appendChild(c) {
+          this.children.push(c);
+          if (this.id === "rv-reviewer" && !this.value && c.value) this.value = c.value;
+          return c;
+        },
+        append(...cs) {
+          this.children.push(...cs);
+        },
+        replaceChildren(...cs) {
+          this.children = cs;
+          if (this.id === "rv-reviewer") this.value = "";
+          if (this.id === "rv-main" && renderResolve) {
+            const r = renderResolve;
+            renderResolve = null;
+            r();
+          }
+        },
+      };
+      Object.defineProperty(el, "id", {
+        get: () => id,
+        set: (v: string) => {
+          id = v;
+          if (v) byId.set(v, el);
         },
       });
+      for (const sink of ["innerHTML", "outerHTML", "insertAdjacentHTML", "setHTML"]) {
+        Object.defineProperty(el, sink, {
+          get: () => {
+            throw new Error(`Forbidden HTML sink accessed: ${sink}`);
+          },
+          set: () => {
+            throw new Error(`Forbidden HTML sink written: ${sink}`);
+          },
+        });
+      }
+      if (id) byId.set(id, el);
+      return el;
+    };
+
+    for (const id of ["rv-root", "rv-counter", "rv-reviewer", "rv-theme", "rv-main", "rv-queue"]) {
+      makeEl("div", id);
     }
-    if (id) byId.set(id, el);
-    return el;
-  };
 
-  for (const id of ["rv-root", "rv-counter", "rv-reviewer", "rv-theme", "rv-main", "rv-queue"]) {
-    makeEl("div", id);
+    const documentStub = {
+      getElementById: (id: string) => byId.get(id) ?? null,
+      createElement: (tag: string) => {
+        createdTags.push(tag.toUpperCase());
+        return makeEl(tag);
+      },
+      createTextNode: (text: string) => {
+        const n = makeEl("#text");
+        n.textContent = text;
+        return n;
+      },
+      addEventListener: (ev: string, fn: (e: unknown) => void) => listeners.set(ev, fn),
+      write: () => {
+        throw new Error("Forbidden document.write");
+      },
+    };
+
+    const rendered = nextRender();
+    vm.runInNewContext(REVIEW_JS, {
+      document: documentStub,
+      structuredClone,
+      fetch: (path: string, init?: RequestInit) => fetch(`${url}${path}`, init),
+    });
+    await rendered;
+
+    const collectText = (n: StubEl): string[] => [
+      ...(n.textContent ? [n.textContent] : []),
+      ...n.children.flatMap(collectText),
+    ];
+    const findAll = (n: StubEl, pred: (x: StubEl) => boolean): StubEl[] => [
+      ...(pred(n) ? [n] : []),
+      ...n.children.flatMap((c) => findAll(c, pred)),
+    ];
+
+    return { createdTags, byId, listeners, nextRender, collectText, findAll };
   }
-
-  const documentStub = {
-    getElementById: (id: string) => byId.get(id) ?? null,
-    createElement: (tag: string) => {
-      createdTags.push(tag.toUpperCase());
-      return makeEl(tag);
-    },
-    createTextNode: (text: string) => {
-      const n = makeEl("#text");
-      n.textContent = text;
-      return n;
-    },
-    addEventListener: (ev: string, fn: (e: unknown) => void) => listeners.set(ev, fn),
-    write: () => {
-      throw new Error("Forbidden document.write");
-    },
-  };
-
-  const rendered = nextRender();
-  vm.runInNewContext(REVIEW_JS, {
-    document: documentStub,
-    structuredClone,
-    fetch: (path: string, init?: RequestInit) => fetch(`${url}${path}`, init),
-  });
-  await rendered;
-
-  const collectText = (n: StubEl): string[] => [
-    ...(n.textContent ? [n.textContent] : []),
-    ...n.children.flatMap(collectText),
-  ];
-  const findAll = (n: StubEl, pred: (x: StubEl) => boolean): StubEl[] => [
-    ...(pred(n) ? [n] : []),
-    ...n.children.flatMap((c) => findAll(c, pred)),
-  ];
-
-  return { createdTags, byId, listeners, nextRender, collectText, findAll };
-}
 
   it("executes REVIEW_JS to render <script> inert in text nodes without HTML sinks", async () => {
     const xss = `<script>alert(1)</script><img src=x onerror=alert(2)>`;
@@ -434,9 +437,7 @@ async function mountReviewUi(url: string) {
     s0.alt_formal_hindi = [
       { devanagari: "अधिकोष", transliteration_simple: "adhikosh", gender: "m" },
     ];
-    s0.also_heard = [
-      { devanagari: "बैंक", roman: "baink", kind: "english_loan", note: "everyday" },
-    ];
+    s0.also_heard = [{ devanagari: "बैंक", roman: "baink", kind: "english_loan", note: "everyday" }];
     const s1 = structuredClone(s0);
     s1.sense_id = "SENSE_BANK_2";
     s1.sense_order = 2;
