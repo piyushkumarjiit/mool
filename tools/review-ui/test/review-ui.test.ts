@@ -185,6 +185,15 @@ describe("tools/review-ui", () => {
       ).toBe(400);
       expect(
         await post({
+          filename: "hospital.json",
+          action: "reject",
+          reviewerHandle: "rev_user",
+          nonCopyingConfirmed: false,
+          notes: "x".repeat(501),
+        }),
+      ).toBe(400);
+      expect(
+        await post({
           filename: "water.json",
           action: "approve",
           reviewerHandle: "rev_user",
@@ -233,7 +242,7 @@ describe("tools/review-ui", () => {
 
   it("executes REVIEW_JS to render <script> inert in text nodes without HTML sinks", async () => {
     const xss = `<script>alert(1)</script><img src=x onerror=alert(2)>`;
-    const d1 = makeDraft("hospital", 1, 50, xss);
+    const d1 = makeDraft("hospital", 1, 5, xss);
     d1.draft_revision.change_summary = xss;
     d1.draft_meta.reviewer_flag = xss;
     const d2 = makeDraft("water", 1, 12, "liquid");
@@ -383,6 +392,21 @@ describe("tools/review-ui", () => {
       const cbNext = findAll(main, (x) => x.tagName === "INPUT" && x.type === "checkbox")[0]!;
       expect(cbNext.checked).toBe(false);
       expect(byId.get("rv-approve")!.disabled).toBe(true);
+
+      const editRendered = nextRender();
+      listeners.get("keydown")?.({ key: "e", target: null });
+      await editRendered;
+      const inputs = findAll(main, (x) => x.tagName === "INPUT" && x.type !== "checkbox");
+      inputs[0]!.value = "clear liquid";
+      inputs[0]!.oninput?.();
+      const cbEdit = findAll(main, (x) => x.tagName === "INPUT" && x.type === "checkbox")[0]!;
+      cbEdit.checked = true;
+      cbEdit.onchange?.();
+      const submitRendered = nextRender();
+      listeners.get("keydown")?.({ key: "a", target: null });
+      await submitRendered;
+      expect(existsSync(join(dir, "data", "entries", "water.json"))).toBe(true);
+      expect(existsSync(join(dir, "data", "drafts", "water.json"))).toBe(false);
     });
   });
 });

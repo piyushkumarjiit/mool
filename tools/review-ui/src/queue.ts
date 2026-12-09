@@ -172,20 +172,21 @@ export function applyReviewDecision(
     const outPath = join(dir, d.filename);
     if (isSymlink(outPath))
       return { ok: false, error: `Refusing to overwrite symlink: ${d.filename}`, status: 409 };
+    const reviewNotes = notes ?? "Rejected in review.";
+    if (reviewNotes.length > 500)
+      return { ok: false, error: "review_notes must be at most 500 characters", status: 400 };
     const updatedDraft = {
       ...draft,
       draft_revision: {
         ...rev,
         reviewer_handle: reviewer.handle,
         review_status: "rejected" as const,
-        review_notes: notes ?? "Rejected in review.",
+        review_notes: reviewNotes,
         reviewed_at: nowIso,
       },
     };
-    const vDraft = validateDraft(updatedDraft);
-    if (!vDraft.ok) return { ok: false, error: vDraft.errors.join("; "), status: 400 };
     mkdirSync(dir, { recursive: true });
-    writeJson(outPath, vDraft.value);
+    writeJson(outPath, updatedDraft);
     unlinkSync(draftPath);
     return { ok: true, outPath };
   }
