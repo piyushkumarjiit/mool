@@ -57,12 +57,29 @@ async function load(){
 }
 function diffTable(item,edited){
   const t=el("div","rv-ftable"),base=s.editing?item.draft.draft_revision.payload:item.existingPayload,next=edited||item.draft.draft_revision.payload;
-  const a=base?base.senses[0]:null,b=next.senses[0];
-  const rows=[["POS",a?a.pos:null,b.pos,false],["Gloss",a?a.english_gloss:null,b.english_gloss,false],["Formal Hindi",a?a.formal_hindi.devanagari:null,b.formal_hindi.devanagari,true],["Translit.",a?a.formal_hindi.transliteration_simple:null,b.formal_hindi.transliteration_simple,false],["Gender",a?(a.formal_hindi.gender||"—"):null,b.formal_hindi.gender||"—",false],["Example (HI)",a?a.example.hindi_devanagari:null,b.example.hindi_devanagari,true],["Example (EN)",a?a.example.english:null,b.example.english,false],["Usage note",a?a.usage_note:null,b.usage_note,false]].map(([l,bf,af,hi])=>({label:l,before:bf,after:af,isHindi:hi,changed:bf!==null&&bf!==af}));
-  for(const r of rows){
-    const row=el("div","rv-frow");row.appendChild(el("div","rv-fk",r.label));const v=el("div","rv-fv");
-    if(r.changed&&r.before!==null){const o=el("div","rv-old"+(r.isHindi?" rv-hi":""),r.before),n=el("div","rv-new"+(r.isHindi?" rv-hi":""),r.after);if(r.isHindi){o.lang="hi";n.lang="hi";}v.append(o,n);}
-    else{const d=el("div","rv-unch"+(r.isHindi?" rv-hi":""),r.after);if(r.isHindi)d.lang="hi";v.appendChild(d);}
+  const fmtAlt=xs=>(xs||[]).map(x=>x.devanagari+" ("+x.transliteration_simple+(x.gender?", "+x.gender:"")+")").join("; ")||"—";
+  const fmtAh=xs=>(xs||[]).map(x=>x.devanagari+" ("+x.roman+", "+x.kind+(x.note?": "+x.note:"")+")").join("; ")||"—";
+  const rows=[];
+  next.senses.forEach((b,si)=>{
+    const a=base&&base.senses[si]?base.senses[si]:null,p=next.senses.length>1?"S"+(si+1)+" ":"";
+    rows.push(
+      [p+"POS",a?a.pos:null,b.pos,false],
+      [p+"Gloss",a?a.english_gloss:null,b.english_gloss,false],
+      [p+"Formal Hindi",a?a.formal_hindi.devanagari:null,b.formal_hindi.devanagari,true],
+      [p+"Translit.",a?a.formal_hindi.transliteration_simple:null,b.formal_hindi.transliteration_simple,false],
+      [p+"Gender",a?(a.formal_hindi.gender||"—"):null,b.formal_hindi.gender||"—",false],
+      [p+"Alt. Hindi",a?fmtAlt(a.alt_formal_hindi):null,fmtAlt(b.alt_formal_hindi),true],
+      [p+"Also heard",a?fmtAh(a.also_heard):null,fmtAh(b.also_heard),true],
+      [p+"Example (HI)",a?a.example.hindi_devanagari:null,b.example.hindi_devanagari,true],
+      [p+"Example (Tr.)",a?a.example.hindi_transliteration_simple:null,b.example.hindi_transliteration_simple,false],
+      [p+"Example (EN)",a?a.example.english:null,b.example.english,false],
+      [p+"Usage note",a?a.usage_note:null,b.usage_note,false]
+    );
+  });
+  for(const [l,bf,af,hi] of rows){
+    const changed=bf!==null&&bf!==af,row=el("div","rv-frow");row.appendChild(el("div","rv-fk",l));const v=el("div","rv-fv");
+    if(changed&&bf!==null){const o=el("div","rv-old"+(hi?" rv-hi":""),bf),n=el("div","rv-new"+(hi?" rv-hi":""),af);if(hi){o.lang="hi";n.lang="hi";}v.append(o,n);}
+    else{const d=el("div","rv-unch"+(hi?" rv-hi":""),af);if(hi)d.lang="hi";v.appendChild(d);}
     row.appendChild(v);t.appendChild(row);
   }
   return t;
@@ -89,11 +106,16 @@ function render(){
   dc.append(el("div","rv-sec","Entry & diff"),dw,el("div","rv-lint"+(item.lintOk?"":" rv-bad"),item.lintOk?"Passes the dictionary checks":item.lintErrors.map(e=>e.rule+": "+e.message).join("; ")));main.appendChild(dc);
   let sumIn=null;
   if(s.editing){
-    const ec=el("section","rv-card"),s0=edited.senses[0];ec.appendChild(el("div","rv-sec","Edit sense 1 before accepting"));
+    const ec=el("section","rv-card");
     const add=(l,v,fn)=>{const lb=el("label","rv-small rv-muted",l),ip=el("input","rv-input");ip.value=v;ip.oninput=()=>{fn(ip.value);dw.replaceChildren(diffTable(item,edited));};lb.appendChild(ip);ec.appendChild(lb);};
-    add("English gloss",s0.english_gloss,v=>{s0.english_gloss=v;});add("Formal Hindi",s0.formal_hindi.devanagari,v=>{s0.formal_hindi.devanagari=v;});
-    add("Transliteration",s0.formal_hindi.transliteration_simple,v=>{s0.formal_hindi.transliteration_simple=v;});add("Gender (m/f/mf)",s0.formal_hindi.gender||"",v=>{s0.formal_hindi.gender=v.trim()||null;});
-    add("Example (HI)",s0.example.hindi_devanagari,v=>{s0.example.hindi_devanagari=v;});add("Example (EN)",s0.example.english,v=>{s0.example.english=v;});add("Usage note",s0.usage_note,v=>{s0.usage_note=v;});
+    edited.senses.forEach((sn,si)=>{
+      ec.appendChild(el("div","rv-sec","Edit sense "+(si+1)+" before accepting"));
+      add("English gloss",sn.english_gloss,v=>{sn.english_gloss=v;});add("Formal Hindi",sn.formal_hindi.devanagari,v=>{sn.formal_hindi.devanagari=v;});
+      add("Transliteration",sn.formal_hindi.transliteration_simple,v=>{sn.formal_hindi.transliteration_simple=v;});add("Gender (m/f/mf)",sn.formal_hindi.gender||"",v=>{sn.formal_hindi.gender=v.trim()||null;});
+      (sn.alt_formal_hindi||[]).forEach((af,ai)=>{add("Alt. Hindi "+(ai+1),af.devanagari,v=>{af.devanagari=v;});add("Alt. Translit. "+(ai+1),af.transliteration_simple,v=>{af.transliteration_simple=v;});add("Alt. Gender "+(ai+1),af.gender||"",v=>{af.gender=v.trim()||null;});});
+      (sn.also_heard||[]).forEach((ah,ai)=>{add("Also heard "+(ai+1),ah.devanagari,v=>{ah.devanagari=v;});add("Also heard roman "+(ai+1),ah.roman,v=>{ah.roman=v;});add("Also heard kind "+(ai+1),ah.kind,v=>{ah.kind=v;});add("Also heard note "+(ai+1),ah.note,v=>{ah.note=v;});});
+      add("Example (HI)",sn.example.hindi_devanagari,v=>{sn.example.hindi_devanagari=v;});add("Example (Translit.)",sn.example.hindi_transliteration_simple,v=>{sn.example.hindi_transliteration_simple=v;});add("Example (EN)",sn.example.english,v=>{sn.example.english=v;});add("Usage note",sn.usage_note,v=>{sn.usage_note=v;});
+    });
     const sl=el("label","rv-small rv-muted","Change summary");sumIn=el("input","rv-input");sumIn.value="Edited and approved AI seed draft.";sl.appendChild(sumIn);ec.appendChild(sl);main.appendChild(ec);
   }
   const ncL=el("label","rv-noncopy"),ncB=el("input");ncB.type="checkbox";ncB.checked=s.nc;ncL.append(ncB,document.createTextNode("Not copied from a proprietary dictionary (Contributor Terms v1)"));main.appendChild(ncL);
