@@ -23,6 +23,7 @@ npm ci
 make format
 make check
 node tools/verify-review-gate/bin/verify-review-gate.mjs
+npm run review
 ```
 
 Repository quality-gate configuration lives in `.no-mistakes.yaml` and `.factory/gates.yaml`.
