@@ -1,0 +1,75 @@
+name: Suggest dictionary entry
+description: Propose a new English-to-Hindi entry or update (invited experts only)
+title: "[Suggest]: "
+labels: ["entry-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: "Invited experts listed in `data/experts.json` only. Converted into a PR for reviewer approval."
+  - type: input
+    id: headword
+    attributes: { label: Headword, placeholder: water }
+    validations: { required: true }
+  - type: dropdown
+    id: pos
+    attributes:
+      label: Part of speech
+      options:
+        [noun, verb, adjective, adverb, pronoun, preposition, conjunction, interjection, phrase]
+    validations: { required: true }
+  - type: input
+    id: english_gloss
+    attributes: { label: English gloss, placeholder: clear liquid essential for life }
+    validations: { required: true }
+  - type: input
+    id: formal_hindi_devanagari
+    attributes: { label: Formal Hindi (Devanagari), placeholder: पानी }
+    validations: { required: true }
+  - type: input
+    id: formal_hindi_transliteration
+    attributes: { label: Formal Hindi (transliteration), placeholder: paani }
+    validations: { required: true }
+  - type: dropdown
+    id: gender
+    attributes: { label: Gender, options: [none, m, f, mf], default: 0 }
+    validations: { required: true }
+  - type: textarea
+    id: also_heard
+    attributes:
+      label: Also heard (optional)
+      description: "One per line: devanagari | roman | everyday|english_loan | optional note"
+      placeholder: जल | jal | everyday | formal synonym
+    validations: { required: false }
+  - type: input
+    id: example_hindi_devanagari
+    attributes:
+      { label: Example sentence (Hindi Devanagari), placeholder: कृपया एक गिलास पानी दीजिए। }
+    validations: { required: true }
+  - type: input
+    id: example_hindi_transliteration
+    attributes:
+      { label: Example sentence (transliteration), placeholder: kripaya ek gilaas paani dijiye. }
+    validations: { required: true }
+  - type: input
+    id: example_english
+    attributes: { label: Example sentence (English), placeholder: Please give me a glass of water. }
+    validations: { required: true }
+  - type: textarea
+    id: usage_note
+    attributes: { label: Usage note (optional) }
+    validations: { required: false }
+  - type: input
+    id: change_summary
+    attributes: { label: Change summary, placeholder: Add initial entry for water (original work) }
+    validations: { required: true }
+  - type: checkboxes
+    id: contributor_terms
+    attributes:
+      label: Contributor Terms v1
+      options:
+        - label: I license my contribution under CC BY-SA 4.0.
+          required: true
+        - label: It is my own work or from a CC BY-SA-compatible source I name in the change summary.
+          required: true
+        - label: It is not copied from copyrighted dictionaries (e.g., Shabdkosh, Oxford, Bahri, CSTT).
+          required: true
