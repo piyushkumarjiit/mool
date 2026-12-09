@@ -1,0 +1,28 @@
+import { resolve } from "node:path";
+import { parseArgs } from "node:util";
+import { buildSnapshot } from "./builder.js";
+
+function main(): void {
+  const { values } = parseArgs({
+    options: {
+      version: { type: "string", default: "1" },
+      out: { type: "string", default: "dist/snapshot" },
+      root: { type: "string", default: process.cwd() },
+      "built-at": { type: "string" },
+    },
+  });
+
+  const version = Number.parseInt(values.version, 10);
+  const res = buildSnapshot({
+    rootDir: resolve(values.root),
+    outDir: resolve(values.out),
+    version,
+    ...(values["built-at"] ? { builtAt: values["built-at"] } : {}),
+  });
+
+  console.log(
+    `snapshot v${res.manifest.version}: ${res.manifest.entry_count} entries -> ${res.outDir}`,
+  );
+}
+
+main();

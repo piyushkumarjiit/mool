@@ -1,0 +1,18 @@
+{
+  "name": "@mool/snapshot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "mool-snapshot": "./bin/snapshot.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "@mool/schema": "*"
+  }
+}
