@@ -5,21 +5,19 @@ export interface SnapshotOptions {
   outDir: string;
   version: number;
   builtAt?: string;
-}
-
-export interface ArtifactInfo {
-  filename: string;
-  sha256: string;
-  bytes: number;
+  releaseBaseUrl?: string;
 }
 
 export interface SnapshotManifest {
   schema_version: 1;
-  version: number;
-  built_at: string;
+  latest_version: number;
+  published_at: string;
   entry_count: number;
-  licence_spdx: "CC-BY-SA-4.0";
-  artifacts: Record<string, ArtifactInfo>;
+  snapshot: {
+    jsonl_gz_url: string;
+    jsonl_gz_sha256: string;
+    jsonl_gz_bytes: number;
+  };
 }
 
 export interface SnapshotExpert {

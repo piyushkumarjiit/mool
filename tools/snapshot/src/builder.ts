@@ -21,7 +21,6 @@ import {
 } from "@mool/schema";
 import { buildCsv, buildSqliteBuffer, collectContributors } from "./formats.js";
 import type {
-  ArtifactInfo,
   ExpertsSnapshot,
   SnapshotManifest,
   SnapshotOptions,
@@ -29,6 +28,7 @@ import type {
 } from "./types.js";
 
 const FORMER = "Former Contributor";
+const DEFAULT_RELEASE_BASE_URL = "https://github.com/piyushkumarjiit/mool/releases/download";
 type ReadReg<T> = { ok: true; value: T } | { ok: false; errors: string[] };
 
 function readReg<T>(p: string, fn: (d: unknown) => ReadReg<T>, fallback: T): T {
@@ -121,10 +121,10 @@ function buildAttributionMd(
   ].join("\n");
 }
 
-function writeArtifact(outDir: string, filename: string, content: Buffer | string): ArtifactInfo {
+function writeArtifact(outDir: string, filename: string, content: Buffer | string): Buffer {
   const buf = typeof content === "string" ? Buffer.from(content, "utf8") : content;
   writeFileSync(join(outDir, filename), buf);
-  return { filename, sha256: createHash("sha256").update(buf).digest("hex"), bytes: buf.length };
+  return buf;
 }
 
 /** Build all approved-only snapshot artifacts from `data/entries/`, `data/experts.json`, and `data/credits.json`. */
@@ -172,46 +172,41 @@ export function buildSnapshot(opts: SnapshotOptions): SnapshotResult {
   const licenceSrc = join(opts.rootDir, "LICENCE-DATA.txt");
   if (!existsSync(licenceSrc)) throw new Error(`Missing LICENCE-DATA.txt at ${licenceSrc}`);
   copyFileSync(licenceSrc, join(opts.outDir, "LICENCE-DATA.txt"));
-  const licenceBuf = readFileSync(join(opts.outDir, "LICENCE-DATA.txt"));
 
   const v = opts.version;
+  const jsonlFilename = `dictionary-v${v}.jsonl.gz`;
+  const jsonlBuf = writeArtifact(
+    opts.outDir,
+    jsonlFilename,
+    gzipSync(Buffer.from(jsonl ? `${jsonl}\n` : "")),
+  );
+  writeArtifact(opts.outDir, `experts-v${v}.json`, `${JSON.stringify(expertsSnap, null, 2)}\n`);
+  writeArtifact(
+    opts.outDir,
+    `dictionary-v${v}.csv.gz`,
+    gzipSync(Buffer.from(buildCsv(entries, anon))),
+  );
+  writeArtifact(
+    opts.outDir,
+    `dictionary-v${v}.sqlite.gz`,
+    gzipSync(buildSqliteBuffer(entries, v, builtAt, anon)),
+  );
+  writeArtifact(
+    opts.outDir,
+    "ATTRIBUTION.md",
+    buildAttributionMd(expertsSnap, credits, entries, anon, v, builtAt),
+  );
+
+  const baseUrl = (opts.releaseBaseUrl ?? DEFAULT_RELEASE_BASE_URL).replace(/\/+$/, "");
   const manifest: SnapshotManifest = {
     schema_version: 1,
-    version: v,
-    built_at: builtAt,
+    latest_version: v,
+    published_at: builtAt,
     entry_count: entries.length,
-    licence_spdx: "CC-BY-SA-4.0",
-    artifacts: {
-      jsonl: writeArtifact(
-        opts.outDir,
-        `dictionary-v${v}.jsonl.gz`,
-        gzipSync(Buffer.from(jsonl ? `${jsonl}\n` : "")),
-      ),
-      experts: writeArtifact(
-        opts.outDir,
-        `experts-v${v}.json`,
-        `${JSON.stringify(expertsSnap, null, 2)}\n`,
-      ),
-      csv: writeArtifact(
-        opts.outDir,
-        `dictionary-v${v}.csv.gz`,
-        gzipSync(Buffer.from(buildCsv(entries, anon))),
-      ),
-      sqlite: writeArtifact(
-        opts.outDir,
-        `dictionary-v${v}.sqlite.gz`,
-        gzipSync(buildSqliteBuffer(entries, v, builtAt, anon)),
-      ),
-      attribution: writeArtifact(
-        opts.outDir,
-        "ATTRIBUTION.md",
-        buildAttributionMd(expertsSnap, credits, entries, anon, v, builtAt),
-      ),
-      licence: {
-        filename: "LICENCE-DATA.txt",
-        sha256: createHash("sha256").update(licenceBuf).digest("hex"),
-        bytes: licenceBuf.length,
-      },
+    snapshot: {
+      jsonl_gz_url: `${baseUrl}/data-v${v}/${jsonlFilename}`,
+      jsonl_gz_sha256: createHash("sha256").update(jsonlBuf).digest("hex"),
+      jsonl_gz_bytes: jsonlBuf.length,
     },
   };
   writeFileSync(join(opts.outDir, "manifest.json"), `${JSON.stringify(manifest, null, 2)}\n`);

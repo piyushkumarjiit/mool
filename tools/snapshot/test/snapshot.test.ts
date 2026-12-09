@@ -160,14 +160,43 @@ describe("buildSnapshot", () => {
     const manifest = JSON.parse(
       readFileSync(join(outDir, "manifest.json"), "utf8"),
     ) as SnapshotManifest;
-    for (const info of Object.values(manifest.artifacts)) {
-      expect(
-        createHash("sha256")
-          .update(readFileSync(join(outDir, info.filename)))
-          .digest("hex"),
-      ).toBe(info.sha256);
-    }
+    const jsonlBuf = readFileSync(join(outDir, "dictionary-v2.jsonl.gz"));
+    expect(Object.keys(manifest).sort()).toEqual([
+      "entry_count",
+      "latest_version",
+      "published_at",
+      "schema_version",
+      "snapshot",
+    ]);
+    expect(manifest).toEqual({
+      schema_version: 1,
+      latest_version: 2,
+      published_at: "2026-12-09T00:00:00Z",
+      entry_count: 1,
+      snapshot: {
+        jsonl_gz_url:
+          "https://github.com/piyushkumarjiit/mool/releases/download/data-v2/dictionary-v2.jsonl.gz",
+        jsonl_gz_sha256: createHash("sha256").update(jsonlBuf).digest("hex"),
+        jsonl_gz_bytes: jsonlBuf.length,
+      },
+    });
     expect(existsSync(join(outDir, "LICENCE-DATA.txt"))).toBe(true);
+  });
+
+  it("supports custom releaseBaseUrl in manifest.json", () => {
+    const { rootDir, outDir } = makeTempRoot();
+    writeJson(join(rootDir, "data", "entries", "water.json"), makeEntry("water"));
+
+    const res = buildSnapshot({
+      rootDir,
+      outDir,
+      version: 1,
+      builtAt: "2026-12-09T00:00:00Z",
+      releaseBaseUrl: "https://example.com/releases/",
+    });
+    expect(res.manifest.snapshot.jsonl_gz_url).toBe(
+      "https://example.com/releases/data-v1/dictionary-v1.jsonl.gz",
+    );
   });
 
   it("includes entry contributors in ATTRIBUTION.md even when absent from experts.json", () => {

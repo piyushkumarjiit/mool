@@ -9,6 +9,7 @@ function main(): void {
       out: { type: "string", default: "dist/snapshot" },
       root: { type: "string", default: process.cwd() },
       "built-at": { type: "string" },
+      "release-base-url": { type: "string" },
     },
   });
 
@@ -18,10 +19,11 @@ function main(): void {
     outDir: resolve(values.out),
     version,
     ...(values["built-at"] ? { builtAt: values["built-at"] } : {}),
+    ...(values["release-base-url"] ? { releaseBaseUrl: values["release-base-url"] } : {}),
   });
 
   console.log(
-    `snapshot v${res.manifest.version}: ${res.manifest.entry_count} entries -> ${res.outDir}`,
+    `snapshot v${res.manifest.latest_version}: ${res.manifest.entry_count} entries -> ${res.outDir}`,
   );
 }
 
