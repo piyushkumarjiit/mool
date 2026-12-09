@@ -73,10 +73,11 @@ async function submit(action,extra={}){
   const body=await res.json();if(!res.ok){s.err=body.error||"Action failed";render();return;}
   s.editing=false;s.nc=false;await load();
 }
+function goTo(i){s.idx=i;s.editing=false;s.nc=false;s.err="";render();}
 function render(){
   const main=$("rv-main"),q=$("rv-queue");main.replaceChildren();q.replaceChildren();
   $("rv-counter").textContent=s.items.length?(s.idx+1)+" of "+s.items.length:"0 of 0";
-  s.items.forEach((it,i)=>{const b=el("button","rv-li"+(i===s.idx?" rv-current":""));b.type="button";const m=el("span","rv-li-main");m.append(el("strong","",it.draft.headword),el("span","rv-small rv-muted"," — Tier "+it.draft.tier+" · "+it.draft.draft_meta.draft_confidence+(it.draft.draft_meta.needs_second_opinion?" · 2nd opinion":"")));b.appendChild(m);b.onclick=()=>{s.idx=i;s.editing=false;s.err="";render();};q.appendChild(b);});
+  s.items.forEach((it,i)=>{const b=el("button","rv-li"+(i===s.idx?" rv-current":""));b.type="button";const m=el("span","rv-li-main");m.append(el("strong","",it.draft.headword),el("span","rv-small rv-muted"," — Tier "+it.draft.tier+" · "+it.draft.draft_meta.draft_confidence+(it.draft.draft_meta.needs_second_opinion?" · 2nd opinion":"")));b.appendChild(m);b.onclick=()=>goTo(i);q.appendChild(b);});
   const item=s.items[s.idx];if(!item){main.appendChild(el("div","rv-card","No drafts waiting in data/drafts/."));return;}
   const d=item.draft,rev=d.draft_revision,hc=el("section","rv-card"),hr=el("div","rv-head-row");
   hr.append(el("h1","rv-word",d.headword),el("span","rv-chip","Tier "+d.tier),el("span","rv-chip"+(d.draft_meta.draft_confidence==="low"?" rv-warn":""),d.draft_meta.draft_confidence));
@@ -98,17 +99,17 @@ function render(){
   const ncL=el("label","rv-noncopy"),ncB=el("input");ncB.type="checkbox";ncB.checked=s.nc;ncL.append(ncB,document.createTextNode("Not copied from a proprietary dictionary (Contributor Terms v1)"));main.appendChild(ncL);
   const nL=el("label","rv-small rv-muted","Review notes (optional)"),nIn=el("input","rv-input");nIn.placeholder="Reason or note...";nL.appendChild(nIn);main.appendChild(nL);
   const acts=el("div","rv-actions"),rej=el("button","rv-btn rv-btn-reject","Reject"),app=el("button","rv-btn rv-btn-primary",s.editing?"Save & Approve":"Approve");
-  rej.type="button";app.type="button";app.disabled=!s.nc;ncB.onchange=()=>{s.nc=ncB.checked;app.disabled=!s.nc;};
+  rej.id="rv-reject";app.id="rv-approve";rej.type="button";app.type="button";app.disabled=!s.nc;ncB.onchange=()=>{s.nc=ncB.checked;app.disabled=!s.nc;};
   rej.onclick=()=>submit("reject",{notes:nIn.value});
   app.onclick=()=>s.editing?submit("edit",{editedPayload:edited,changeSummary:sumIn.value,notes:nIn.value}):submit("approve",{notes:nIn.value});
   acts.append(rej,app);main.appendChild(acts);
   const sub=el("div","rv-subactions"),ed=el("button","rv-btn rv-btn-ghost rv-btn-sm",s.editing?"Cancel edit":"Edit before accepting"),sec=el("button","rv-btn rv-btn-secondary rv-btn-sm","Flag for 2nd opinion"),sk=el("button","rv-btn rv-btn-ghost rv-btn-sm","Skip");
-  ed.type="button";sec.type="button";sk.type="button";ed.onclick=()=>{s.editing=!s.editing;render();};sec.onclick=()=>submit("second_opinion",{notes:nIn.value});
-  sk.onclick=()=>{if(s.items.length>1){s.idx=(s.idx+1)%s.items.length;s.editing=false;render();}};
+  sec.id="rv-second";ed.type="button";sec.type="button";sk.type="button";ed.onclick=()=>{s.editing=!s.editing;render();};sec.onclick=()=>submit("second_opinion",{notes:nIn.value});
+  sk.onclick=()=>{if(s.items.length>1)goTo((s.idx+1)%s.items.length);};
   sub.append(ed,sec,sk);main.appendChild(sub);if(s.err)main.appendChild(el("div","rv-err",s.err));
 }
 $("rv-theme").onclick=()=>{const r=$("rv-root");r.dataset.theme=r.dataset.theme==="dark"?"light":"dark";};
 document.addEventListener("keydown",e=>{if(e.target&&["INPUT","SELECT","TEXTAREA"].includes(e.target.tagName))return;const k=e.key.toLowerCase();
-  if(k==="j"&&s.items.length>1){s.idx=(s.idx+1)%s.items.length;render();}else if(k==="k"&&s.items.length>1){s.idx=(s.idx-1+s.items.length)%s.items.length;render();}
-  else if(k==="e"){s.editing=!s.editing;render();}else if(k==="a"&&s.nc)submit("approve");else if(k==="s")submit("second_opinion");else if(k==="r")submit("reject");});
+  if(k==="j"&&s.items.length>1)goTo((s.idx+1)%s.items.length);else if(k==="k"&&s.items.length>1)goTo((s.idx-1+s.items.length)%s.items.length);
+  else if(k==="e"){s.editing=!s.editing;render();}else if(k==="a"&&s.nc)$("rv-approve")?.click();else if(k==="s")$("rv-second")?.click();else if(k==="r")$("rv-reject")?.click();});
 load();})();`;

@@ -39,9 +39,45 @@ export function createReviewServer(rootDir: string, now?: () => string): Server 
       return send(res, 200, "text/css; charset=utf-8", REVIEW_CSS);
     if (req.method === "GET" && url === "/app.js")
       return send(res, 200, "application/javascript; charset=utf-8", REVIEW_JS);
-    if (req.method === "GET" && url === "/api/queue")
-      return send(res, 200, "application/json; charset=utf-8", JSON.stringify(loadQueue(rootDir)));
+    if (req.method === "GET" && url === "/api/queue") {
+      try {
+        return send(res, 200, "application/json; charset=utf-8", JSON.stringify(loadQueue(rootDir)));
+      } catch (err) {
+        return send(
+          res,
+          500,
+          "application/json; charset=utf-8",
+          JSON.stringify({ error: err instanceof Error ? err.message : "Failed to load queue" }),
+        );
+      }
+    }
     if (req.method === "POST" && url === "/api/review") {
+      const host = req.headers.host;
+      if (host && !/^(127\.0\.0\.1|localhost|\[::1\])(:\d+)?$/i.test(host))
+        return send(res, 403, "application/json; charset=utf-8", JSON.stringify({ error: "Forbidden host" }));
+      const origin = req.headers.origin;
+      if (origin !== undefined) {
+        let okOrigin = false;
+        try {
+          const u = new URL(origin);
+          okOrigin =
+            u.protocol === "http:" &&
+            (u.hostname === "127.0.0.1" || u.hostname === "localhost" || u.hostname === "[::1]") &&
+            (!host || u.host.toLowerCase() === host.toLowerCase());
+        } catch {
+          okOrigin = false;
+        }
+        if (!okOrigin)
+          return send(res, 403, "application/json; charset=utf-8", JSON.stringify({ error: "Forbidden origin" }));
+      }
+      const ct = (req.headers["content-type"] ?? "").split(";")[0]?.trim().toLowerCase();
+      if (ct !== "application/json")
+        return send(
+          res,
+          415,
+          "application/json; charset=utf-8",
+          JSON.stringify({ error: "Content-Type must be application/json" }),
+        );
       try {
         const decision = JSON.parse(await readBody(req)) as ReviewDecision;
         const r = applyReviewDecision(rootDir, decision, now);

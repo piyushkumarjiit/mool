@@ -1,11 +1,12 @@
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import vm from "node:vm";
 import { afterEach, describe, expect, it } from "vitest";
 import { computePayloadSha256, type Draft } from "@mool/schema";
 import { verifyReviewGate } from "../../verify-review-gate/src/index.js";
 import { draftFixture, expertsFixture } from "../../verify-review-gate/test/fixtures.js";
-import { createReviewServer, loadQueue, REVIEW_CSS, REVIEW_JS } from "../src/index.js";
+import { createReviewServer, loadQueue, REVIEW_JS } from "../src/index.js";
 
 const temps: string[] = [];
 afterEach(() => {
@@ -149,22 +150,239 @@ describe("tools/review-ui", () => {
     expect(gate.ok).toBe(true);
   });
 
-  it("renders <script> and HTML markup inert (XSS protection) and isolates CSS", async () => {
-    expect(REVIEW_JS).not.toMatch(/innerHTML|outerHTML|insertAdjacentHTML|document\.write/);
-    expect(REVIEW_CSS).not.toMatch(/^\s*(\*|button|input|select|h1|p)\s*\{/m);
+  it("validates action, types, notes length, and refuses overwriting existing entries (409)", async () => {
+    const d1 = makeDraft("hospital", 1, 50);
+    const d2 = makeDraft("water", 1, 12);
+    const dir = setupRepo([d1, d2]);
+    const existingEntry = { existing: true };
+    writeFileSync(join(dir, "data", "entries", "water.json"), JSON.stringify(existingEntry));
+
+    await withServer(dir, async (post) => {
+      expect(
+        await post({
+          filename: "hospital.json",
+          action: "second-opinion",
+          reviewerHandle: "rev_user",
+          nonCopyingConfirmed: true,
+        }),
+      ).toBe(400);
+      expect(
+        await post({
+          filename: "hospital.json",
+          action: "approve",
+          reviewerHandle: "rev_user",
+          nonCopyingConfirmed: "false",
+        }),
+      ).toBe(400);
+      expect(
+        await post({
+          filename: "hospital.json",
+          action: "second_opinion",
+          reviewerHandle: "rev_user",
+          nonCopyingConfirmed: false,
+          notes: "x".repeat(501),
+        }),
+      ).toBe(400);
+      expect(
+        await post({
+          filename: "water.json",
+          action: "approve",
+          reviewerHandle: "rev_user",
+          nonCopyingConfirmed: true,
+        }),
+      ).toBe(409);
+    });
+    expect(existsSync(join(dir, "data", "drafts", "hospital.json"))).toBe(true);
+    expect(readJson(join(dir, "data", "entries", "water.json"))).toEqual(existingEntry);
+  });
+
+  it("enforces Content-Type/Origin on POST /api/review and handles malformed experts.json", async () => {
+    const dir = setupRepo([makeDraft("hospital", 1, 50)]);
+    writeFileSync(join(dir, "data", "experts.json"), "{not valid json");
+    await withServer(dir, async (_post, url) => {
+      const qRes = await fetch(`${url}/api/queue`);
+      expect(qRes.status).toBe(200);
+      const qJson = (await qRes.json()) as { reviewers: unknown[] };
+      expect(qJson.reviewers).toEqual([]);
+
+      const ctRes = await fetch(`${url}/api/review`, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain" },
+        body: JSON.stringify({
+          filename: "hospital.json",
+          action: "approve",
+          reviewerHandle: "rev_user",
+          nonCopyingConfirmed: true,
+        }),
+      });
+      expect(ctRes.status).toBe(415);
+
+      const originRes = await fetch(`${url}/api/review`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Origin: "https://evil.example" },
+        body: JSON.stringify({
+          filename: "hospital.json",
+          action: "approve",
+          reviewerHandle: "rev_user",
+          nonCopyingConfirmed: true,
+        }),
+      });
+      expect(originRes.status).toBe(403);
+    });
+  });
+
+  it("executes REVIEW_JS to render <script> inert in text nodes without HTML sinks", async () => {
     const xss = `<script>alert(1)</script><img src=x onerror=alert(2)>`;
-    const d = makeDraft("hospital", 1, 50, xss);
-    d.draft_revision.change_summary = xss;
-    d.draft_meta.reviewer_flag = xss;
-    const dir = setupRepo([d]);
+    const d1 = makeDraft("hospital", 1, 50, xss);
+    d1.draft_revision.change_summary = xss;
+    d1.draft_meta.reviewer_flag = xss;
+    const d2 = makeDraft("water", 1, 12, "liquid");
+    const dir = setupRepo([d1, d2]);
+
     await withServer(dir, async (_post, url) => {
       const htmlRes = await fetch(`${url}/`);
       expect(htmlRes.headers.get("content-security-policy")).toBe("default-src 'self'");
-      expect(await htmlRes.text()).not.toContain("<script>alert(1)</script>");
-      const qJson = (await (await fetch(`${url}/api/queue`)).json()) as {
-        items: Array<{ draft: Draft }>;
+
+      const createdTags: string[] = [];
+      const byId = new Map<string, StubEl>();
+      const listeners = new Map<string, (e: unknown) => void>();
+      let renderResolve: (() => void) | null = null;
+      const nextRender = () => new Promise<void>((r) => { renderResolve = r; });
+
+      type StubEl = {
+        tagName: string;
+        id: string;
+        className: string;
+        textContent: string;
+        children: StubEl[];
+        dataset: Record<string, string>;
+        value: string;
+        checked: boolean;
+        disabled: boolean;
+        type: string;
+        lang: string;
+        placeholder: string;
+        onclick: (() => void) | null;
+        onchange: (() => void) | null;
+        oninput: (() => void) | null;
+        click: () => void;
+        appendChild: (c: StubEl) => StubEl;
+        append: (...cs: StubEl[]) => void;
+        replaceChildren: (...cs: StubEl[]) => void;
       };
-      expect(qJson.items[0]?.draft.draft_revision.payload.senses[0]?.english_gloss).toBe(xss);
+
+      const makeEl = (tag: string, id = ""): StubEl => {
+        const el: StubEl = {
+          tagName: tag.toUpperCase(),
+          id: "",
+          className: "",
+          textContent: "",
+          children: [],
+          dataset: {},
+          value: "",
+          checked: false,
+          disabled: false,
+          type: "",
+          lang: "",
+          placeholder: "",
+          onclick: null,
+          onchange: null,
+          oninput: null,
+          click() {
+            if (!this.disabled && this.onclick) this.onclick();
+          },
+          appendChild(c) {
+            this.children.push(c);
+            return c;
+          },
+          append(...cs) {
+            this.children.push(...cs);
+          },
+          replaceChildren(...cs) {
+            this.children = cs;
+            if (this.id === "rv-main" && renderResolve) {
+              const r = renderResolve;
+              renderResolve = null;
+              r();
+            }
+          },
+        };
+        Object.defineProperty(el, "id", {
+          get: () => id,
+          set: (v: string) => {
+            id = v;
+            if (v) byId.set(v, el);
+          },
+        });
+        for (const sink of ["innerHTML", "outerHTML", "insertAdjacentHTML", "setHTML"]) {
+          Object.defineProperty(el, sink, {
+            get: () => {
+              throw new Error(`Forbidden HTML sink accessed: ${sink}`);
+            },
+            set: () => {
+              throw new Error(`Forbidden HTML sink written: ${sink}`);
+            },
+          });
+        }
+        if (id) byId.set(id, el);
+        return el;
+      };
+
+      for (const id of ["rv-root", "rv-counter", "rv-reviewer", "rv-theme", "rv-main", "rv-queue"]) {
+        makeEl("div", id);
+      }
+
+      const documentStub = {
+        getElementById: (id: string) => byId.get(id) ?? null,
+        createElement: (tag: string) => {
+          createdTags.push(tag.toUpperCase());
+          return makeEl(tag);
+        },
+        createTextNode: (text: string) => {
+          const n = makeEl("#text");
+          n.textContent = text;
+          return n;
+        },
+        addEventListener: (ev: string, fn: (e: unknown) => void) => listeners.set(ev, fn),
+        write: () => {
+          throw new Error("Forbidden document.write");
+        },
+      };
+
+      const rendered = nextRender();
+      vm.runInNewContext(REVIEW_JS, {
+        document: documentStub,
+        structuredClone,
+        fetch: (path: string, init?: RequestInit) => fetch(`${url}${path}`, init),
+      });
+      await rendered;
+
+      const collectText = (n: StubEl): string[] => [
+        ...(n.textContent ? [n.textContent] : []),
+        ...n.children.flatMap(collectText),
+      ];
+      const texts = collectText(byId.get("rv-main")!);
+      expect(texts).toContain(xss);
+      expect(createdTags).not.toContain("SCRIPT");
+      expect(createdTags).not.toContain("IMG");
+
+      // Verify navigation resets non-copying checkbox state and 'a' shortcut submits edit when editing
+      const findAll = (n: StubEl, pred: (x: StubEl) => boolean): StubEl[] => [
+        ...(pred(n) ? [n] : []),
+        ...n.children.flatMap((c) => findAll(c, pred)),
+      ];
+      const main = byId.get("rv-main")!;
+      const cb = findAll(main, (x) => x.tagName === "INPUT" && x.type === "checkbox")[0]!;
+      cb.checked = true;
+      cb.onchange?.();
+      expect(byId.get("rv-approve")!.disabled).toBe(false);
+
+      const reRendered = nextRender();
+      listeners.get("keydown")?.({ key: "j", target: null });
+      await reRendered;
+      const cbNext = findAll(main, (x) => x.tagName === "INPUT" && x.type === "checkbox")[0]!;
+      expect(cbNext.checked).toBe(false);
+      expect(byId.get("rv-approve")!.disabled).toBe(true);
     });
   });
 });

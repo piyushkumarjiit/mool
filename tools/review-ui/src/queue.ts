@@ -36,20 +36,39 @@ export type ReviewDecision = {
 const readJson = (p: string): unknown => JSON.parse(readFileSync(p, "utf8")) as unknown;
 const writeJson = (p: string, d: unknown) =>
   writeFileSync(p, `${JSON.stringify(d, null, 2)}\n`, "utf8");
+const existsOrSymlink = (p: string): boolean => {
+  try {
+    lstatSync(p);
+    return true;
+  } catch {
+    return false;
+  }
+};
+const isSymlink = (p: string): boolean => {
+  try {
+    return lstatSync(p).isSymbolicLink();
+  } catch {
+    return false;
+  }
+};
 
 /** Load active reviewers/admins from data/experts.json. */
 export function loadReviewers(rootDir: string) {
   const p = join(rootDir, "data", "experts.json");
   if (!existsSync(p)) return [];
-  const res = validateExpertsRegistry(readJson(p));
-  return res.ok
-    ? res.value.experts.filter(
-        (e) =>
-          e.status === "active" &&
-          (e.role === "reviewer" || e.role === "admin") &&
-          e.contributor_terms_version === "v1",
-      )
-    : [];
+  try {
+    const res = validateExpertsRegistry(readJson(p));
+    return res.ok
+      ? res.value.experts.filter(
+          (e) =>
+            e.status === "active" &&
+            (e.role === "reviewer" || e.role === "admin") &&
+            e.contributor_terms_version === "v1",
+        )
+      : [];
+  } catch {
+    return [];
+  }
 }
 
 /** Load and sort the Tier 1 -> Tier 2 review queue from data/drafts/. */
@@ -107,8 +126,24 @@ export function applyReviewDecision(
   d: ReviewDecision,
   now: () => string = () => new Date().toISOString(),
 ): { ok: true; outPath: string } | { ok: false; error: string; status?: number } {
-  if (!d.filename || /[/\\]/.test(d.filename) || !d.filename.endsWith(".json"))
+  if (!d || typeof d !== "object" || Array.isArray(d))
+    return { ok: false, error: "Invalid review decision", status: 400 };
+  if (
+    d.action !== "approve" &&
+    d.action !== "edit" &&
+    d.action !== "second_opinion" &&
+    d.action !== "reject"
+  )
+    return { ok: false, error: "Invalid review action", status: 400 };
+  if (typeof d.filename !== "string" || !d.filename || /[/\\]/.test(d.filename) || !d.filename.endsWith(".json"))
     return { ok: false, error: "Invalid draft filename", status: 400 };
+  if (typeof d.reviewerHandle !== "string")
+    return { ok: false, error: "Select an active reviewer handle", status: 400 };
+  if (d.notes !== undefined && typeof d.notes !== "string")
+    return { ok: false, error: "Invalid notes", status: 400 };
+  if (d.changeSummary !== undefined && typeof d.changeSummary !== "string")
+    return { ok: false, error: "Invalid change summary", status: 400 };
+
   const draftPath = join(rootDir, "data", "drafts", d.filename);
   if (!existsSync(draftPath) || lstatSync(draftPath).isSymbolicLink())
     return { ok: false, error: `Draft not found: ${d.filename}`, status: 404 };
@@ -122,32 +157,45 @@ export function applyReviewDecision(
   const notes = d.notes?.trim() ? normalizeNfc(d.notes.trim()) : null;
   const rev = draft.draft_revision;
   if (d.action === "second_opinion") {
-    writeJson(draftPath, {
+    const updatedDraft = {
       ...draft,
       draft_revision: { ...rev, review_notes: notes ?? rev.review_notes },
       draft_meta: { ...draft.draft_meta, needs_second_opinion: true },
-    });
+    };
+    const vDraft = validateDraft(updatedDraft);
+    if (!vDraft.ok) return { ok: false, error: vDraft.errors.join("; "), status: 400 };
+    writeJson(draftPath, vDraft.value);
     return { ok: true, outPath: draftPath };
   }
   if (d.action === "reject") {
     const dir = join(rootDir, "data", "rejected");
-    mkdirSync(dir, { recursive: true });
     const outPath = join(dir, d.filename);
-    writeJson(outPath, {
+    if (isSymlink(outPath))
+      return { ok: false, error: `Refusing to overwrite symlink: ${d.filename}`, status: 409 };
+    const updatedDraft = {
       ...draft,
       draft_revision: {
         ...rev,
         reviewer_handle: reviewer.handle,
-        review_status: "rejected",
+        review_status: "rejected" as const,
         review_notes: notes ?? "Rejected in review.",
         reviewed_at: nowIso,
       },
-    });
+    };
+    const vDraft = validateDraft(updatedDraft);
+    if (!vDraft.ok) return { ok: false, error: vDraft.errors.join("; "), status: 400 };
+    mkdirSync(dir, { recursive: true });
+    writeJson(outPath, vDraft.value);
     unlinkSync(draftPath);
     return { ok: true, outPath };
   }
-  if (!d.nonCopyingConfirmed)
+  if (d.nonCopyingConfirmed !== true)
     return { ok: false, error: "Non-copying confirmation required.", status: 400 };
+
+  const dir = join(rootDir, "data", "entries");
+  const outPath = join(dir, d.filename);
+  if (existsOrSymlink(outPath))
+    return { ok: false, error: `Entry already exists: ${d.filename}`, status: 409 };
 
   const payload = normalizeNfc(
     d.action === "edit" && d.editedPayload ? d.editedPayload : rev.payload,
@@ -209,9 +257,7 @@ export function applyReviewDecision(
       status: 400,
     };
 
-  const dir = join(rootDir, "data", "entries");
   mkdirSync(dir, { recursive: true });
-  const outPath = join(dir, d.filename);
   writeJson(outPath, entry);
   unlinkSync(draftPath);
   return { ok: true, outPath };
