@@ -12,7 +12,7 @@ function main(): void {
     },
   });
 
-  const version = Number.parseInt(values.version, 10);
+  const version = /^\d+$/.test(values.version) ? Number(values.version) : Number.NaN;
   const res = buildSnapshot({
     rootDir: resolve(values.root),
     outDir: resolve(values.out),

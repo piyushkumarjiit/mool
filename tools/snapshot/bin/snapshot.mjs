@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import { registerHooks } from "node:module";
 
 registerHooks({

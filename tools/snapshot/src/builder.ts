@@ -19,7 +19,7 @@ import {
   type ExpertsRegistry,
   type Revision,
 } from "@mool/schema";
-import { buildCsv, buildSqliteBuffer } from "./formats.js";
+import { buildCsv, buildSqliteBuffer, collectContributors } from "./formats.js";
 import type {
   ArtifactInfo,
   ExpertsSnapshot,
@@ -95,10 +95,17 @@ function buildExpertsSnapshot(
 function buildAttributionMd(
   experts: ExpertsSnapshot,
   credits: CreditsRegistry,
+  entries: Entry[],
+  anon: (h: string | null) => string | null,
   version: number,
   builtAt: string,
 ): string {
-  const contributors = [...new Set(experts.experts.map((e) => e.handle))].sort();
+  const contributors = [
+    ...new Set([
+      ...experts.experts.map((e) => e.handle),
+      ...entries.flatMap((e) => collectContributors(e, anon)),
+    ]),
+  ].sort();
   const readers = Object.entries(credits.credits)
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([, c]) => (c.status === "anonymized" ? "a reader" : c.name));
@@ -198,7 +205,7 @@ export function buildSnapshot(opts: SnapshotOptions): SnapshotResult {
       attribution: writeArtifact(
         opts.outDir,
         "ATTRIBUTION.md",
-        buildAttributionMd(expertsSnap, credits, v, builtAt),
+        buildAttributionMd(expertsSnap, credits, entries, anon, v, builtAt),
       ),
       licence: {
         filename: "LICENCE-DATA.txt",

@@ -1,8 +1,10 @@
+import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { DatabaseSync } from "node:sqlite";
+import { fileURLToPath } from "node:url";
 import { gunzipSync } from "node:zlib";
 import { afterEach, describe, expect, it } from "vitest";
 import { computePayloadSha256, type Entry, type Expert } from "@mool/schema";
@@ -166,5 +168,42 @@ describe("buildSnapshot", () => {
       ).toBe(info.sha256);
     }
     expect(existsSync(join(outDir, "LICENCE-DATA.txt"))).toBe(true);
+  });
+
+  it("includes entry contributors in ATTRIBUTION.md even when absent from experts.json", () => {
+    const { rootDir, outDir } = makeTempRoot();
+    writeJson(join(rootDir, "data", "entries", "water.json"), makeEntry("water"));
+
+    buildSnapshot({ rootDir, outDir, version: 1, builtAt: "2026-12-09T00:00:00Z" });
+    const attr = readFileSync(join(outDir, "ATTRIBUTION.md"), "utf8");
+    expect(attr).toContain("- ed_alice");
+    expect(attr).toContain("- rev_bob");
+    expect(attr).not.toContain("## Contributors\n- (none yet)");
+  });
+
+  it("executes bin/snapshot.mjs directly and rejects malformed --version values", () => {
+    const { rootDir, outDir } = makeTempRoot();
+    writeJson(join(rootDir, "data", "entries", "water.json"), makeEntry("water"));
+    const binPath = resolve(dirname(fileURLToPath(import.meta.url)), "../bin/snapshot.mjs");
+
+    const stdout = execFileSync(binPath, [
+      "--root",
+      rootDir,
+      "--out",
+      outDir,
+      "--version",
+      "3",
+      "--built-at",
+      "2026-12-09T00:00:00Z",
+    ]).toString("utf8");
+    expect(stdout).toContain("snapshot v3: 1 entries");
+
+    for (const badVersion of ["1.5", "2beta", "0"]) {
+      expect(() =>
+        execFileSync(binPath, ["--root", rootDir, "--out", outDir, "--version", badVersion], {
+          stdio: "pipe",
+        }),
+      ).toThrow();
+    }
   });
 });
