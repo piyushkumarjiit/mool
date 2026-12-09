@@ -1,0 +1,52 @@
+name: Publish Snapshot
+
+on:
+  push:
+    branches: [main]
+    paths: ["data/entries/**", "data/experts.json", "data/credits.json", "LICENCE-DATA.txt"]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Build snapshot artifacts without publishing a GitHub Release"
+        type: boolean
+        default: true
+
+concurrency:
+  group: publish-snapshot
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - run: npm ci
+      - id: build
+        run: |
+          set -euo pipefail
+          max_ver="$(git tag -l 'data-v*' | sed -n 's/^data-v\([0-9][0-9]*\)$/\1/p' | sort -n | tail -n 1)"
+          next_ver="$(( ${max_ver:-0} + 1 ))"
+          echo "next_version=${next_ver}" >> "$GITHUB_OUTPUT"
+          node tools/snapshot/bin/snapshot.mjs --version "${next_ver}" --out dist/snapshot --root . --release-base-url "https://github.com/${GITHUB_REPOSITORY}/releases/download"
+          ls -la dist/snapshot
+          cat dist/snapshot/manifest.json
+      - if: ${{ github.event_name != 'workflow_dispatch' || inputs.dry_run != true }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEXT_VERSION: ${{ steps.build.outputs.next_version }}
+        run: |
+          set -euo pipefail
+          gh release create "data-v${NEXT_VERSION}" dist/snapshot/* --title "Dictionary snapshot v${NEXT_VERSION}" --notes "Automated dictionary snapshot v${NEXT_VERSION}."
+          gh release view latest-data >/dev/null 2>&1 || gh release create latest-data --title "Latest dictionary snapshot" --notes "Rolling mirror of the latest dictionary snapshot."
+          gh release upload latest-data dist/snapshot/* --clobber

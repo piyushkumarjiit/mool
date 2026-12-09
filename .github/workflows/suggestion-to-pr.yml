@@ -1,0 +1,42 @@
+name: Suggestion to PR
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: read
+
+jobs:
+  convert:
+    if: ${{ contains(github.event.issue.labels.*.name, 'entry-suggestion') }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - run: npm ci
+      - id: parse
+        run: |
+          set -euo pipefail
+          node tools/suggestion-to-pr/bin/suggestion-to-pr.mjs --root . --pr-body-out "${RUNNER_TEMP}/pr-body.md"
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH_NAME: ${{ steps.parse.outputs.branch }}
+          ENTRY_PATH: ${{ steps.parse.outputs.entry_path }}
+          HEADWORD_NORM: ${{ steps.parse.outputs.headword_norm }}
+          PR_BODY_FILE: ${{ runner.temp }}/pr-body.md
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH_NAME"
+          git add -- "$ENTRY_PATH"
+          git commit -m "Suggest entry: ${HEADWORD_NORM}"
+          git push -u origin "$BRANCH_NAME" --force-with-lease
+          gh pr create --base main --head "$BRANCH_NAME" --title "Suggest entry: ${HEADWORD_NORM}" --body-file "$PR_BODY_FILE"
