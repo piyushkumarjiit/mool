@@ -122,4 +122,44 @@ describe("suggestion-to-pr parser", () => {
       }).ok,
     ).toBe(false);
   });
+
+  it("rejects mismatched event sender and invalid change_summary (HTML, URL, >500 chars)", () => {
+    const rootDir = makeTempRoot();
+    expect(
+      processSuggestionEvent({
+        event: {
+          issue: { number: 11, user: { login: "asha-hindi" }, body: VALID_BODY },
+          sender: { login: "ASHA-HINDI" },
+        },
+        rootDir,
+      }).ok,
+    ).toBe(true);
+    expect(
+      processSuggestionEvent({
+        event: {
+          issue: { number: 11, user: { login: "asha-hindi" }, body: VALID_BODY },
+          sender: { login: "other-editor" },
+        },
+        rootDir,
+      }).ok,
+    ).toBe(false);
+    for (const badSummary of [
+      "Updated <script>alert(1)</script>",
+      "See https://example.com for details",
+      "a".repeat(501),
+    ]) {
+      expect(
+        processSuggestionEvent({
+          event: {
+            issue: {
+              number: 12,
+              user: { login: "asha-hindi" },
+              body: VALID_BODY.replace("Add initial entry for water (original work)", badSummary),
+            },
+          },
+          rootDir,
+        }).ok,
+      ).toBe(false);
+    }
+  });
 });

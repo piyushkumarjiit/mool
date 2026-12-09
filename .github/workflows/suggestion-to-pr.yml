@@ -4,12 +4,16 @@ on:
   issues:
     types: [opened, edited]
 
+concurrency:
+  group: suggestion-to-pr-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
 permissions:
   contents: read
 
 jobs:
   convert:
-    if: ${{ contains(github.event.issue.labels.*.name, 'entry-suggestion') }}
+    if: ${{ contains(github.event.issue.labels.*.name, 'entry-suggestion') && github.actor == github.event.issue.user.login }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -35,8 +39,14 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin "$BRANCH_NAME:refs/remotes/origin/$BRANCH_NAME" || true
           git checkout -B "$BRANCH_NAME"
           git add -- "$ENTRY_PATH"
           git commit -m "Suggest entry: ${HEADWORD_NORM}"
           git push -u origin "$BRANCH_NAME" --force-with-lease
-          gh pr create --base main --head "$BRANCH_NAME" --title "Suggest entry: ${HEADWORD_NORM}" --body-file "$PR_BODY_FILE"
+          existing_pr="$(gh pr list --head "$BRANCH_NAME" --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$existing_pr" ]; then
+            gh pr edit "$existing_pr" --title "Suggest entry: ${HEADWORD_NORM}" --body-file "$PR_BODY_FILE"
+          else
+            gh pr create --base main --head "$BRANCH_NAME" --title "Suggest entry: ${HEADWORD_NORM}" --body-file "$PR_BODY_FILE"
+          fi

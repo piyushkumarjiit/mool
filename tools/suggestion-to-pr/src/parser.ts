@@ -1,7 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { parseArgs } from "node:util";
-import { lintPayload } from "@mool/lint";
+import { lintPayload, lintRevisionMeta, type LintIssue } from "@mool/lint";
 import {
   ALSO_HEARD_KINDS,
   computePayloadSha256,
@@ -18,10 +18,12 @@ import {
   type Expert,
   type Gender,
   type PartOfSpeech,
+  type Revision,
 } from "@mool/schema";
 
 export interface SuggestionEvent {
   issue: { number: number; user?: { login?: string | null } | null; body?: string | null };
+  sender?: { login?: string | null } | null;
 }
 export type ParseResult<T> = { ok: true; value: T } | { ok: false; error: string };
 
@@ -105,6 +107,9 @@ export function parseIssueFormBody(body: string) {
   if (genderRaw !== "none" && !(GENDER_VALUES as readonly string[]).includes(genderRaw!)) {
     return { ok: false as const, error: `Invalid gender: ${genderRaw}` };
   }
+  if (change_summary!.length > 500) {
+    return { ok: false as const, error: "Change summary must be at most 500 characters" };
+  }
   const also = parseAlsoHeard(val(s, "Also heard (optional)"));
   if (!also.ok) return also;
   return {
@@ -156,7 +161,14 @@ export function processSuggestionEvent(opts: {
   const expertsData = JSON.parse(
     readFileSync(join(opts.rootDir, "data/experts.json"), "utf8"),
   ) as unknown;
-  const expertRes = findActiveExpert(expertsData, opts.event.issue.user?.login ?? "");
+  const issueLogin = opts.event.issue.user?.login ?? "";
+  if (
+    opts.event.sender != null &&
+    (opts.event.sender.login ?? "").trim().toLowerCase() !== issueLogin.trim().toLowerCase()
+  ) {
+    return { ok: false, error: "Event sender does not match issue author" };
+  }
+  const expertRes = findActiveExpert(expertsData, issueLogin);
   if (!expertRes.ok) return expertRes;
   const parsedRes = parseIssueFormBody(opts.event.issue.body ?? "");
   if (!parsedRes.ok) return parsedRes;
@@ -195,6 +207,38 @@ export function processSuggestionEvent(opts: {
     return { ok: false, error: lint.errors.map((e) => `${e.rule}: ${e.message}`).join("; ") };
 
   const revNum = existing ? existing.published_revision.revision_number + 1 : 1;
+  const publishedRevision: Revision = {
+    revision_id: makeId("rev", `${headwordNorm}:${revNum}:${opts.event.issue.number}`),
+    revision_number: revNum,
+    parent_revision_id: existing?.published_revision.revision_id ?? null,
+    content_sha256: computePayloadSha256(payload),
+    licence_spdx: "CC-BY-SA-4.0",
+    author_type: "human",
+    author_handle: expertRes.value.handle,
+    author_model: null,
+    reviewer_handle: null,
+    self_approval_basis: null,
+    review_status: "submitted",
+    change_summary: p.change_summary,
+    review_notes: null,
+    created_at: opts.nowIso ?? new Date().toISOString(),
+    reviewed_at: null,
+    provenance: [
+      {
+        source_type: "human_original",
+        source_ref: `issue:${opts.event.issue.number}`,
+        dump_date: null,
+        licence_spdx: "CC-BY-SA-4.0",
+      },
+    ],
+    payload,
+  };
+  const metaIssues: LintIssue[] = [];
+  lintRevisionMeta(publishedRevision, "published_revision", metaIssues);
+  const metaErrors = metaIssues.filter((i) => i.severity === "error");
+  if (metaErrors.length > 0) {
+    return { ok: false, error: metaErrors.map((e) => `${e.rule}: ${e.message}`).join("; ") };
+  }
   const entry: Record<string, unknown> = {
     schema_version: 1,
     entry_id: existing?.entry_id ?? makeId("entry", headwordNorm),
@@ -203,32 +247,7 @@ export function processSuggestionEvent(opts: {
     tier: existing?.tier ?? 2,
     freq_rank: existing?.freq_rank ?? null,
     is_archived: existing?.is_archived ?? false,
-    published_revision: {
-      revision_id: makeId("rev", `${headwordNorm}:${revNum}:${opts.event.issue.number}`),
-      revision_number: revNum,
-      parent_revision_id: existing?.published_revision.revision_id ?? null,
-      content_sha256: computePayloadSha256(payload),
-      licence_spdx: "CC-BY-SA-4.0",
-      author_type: "human",
-      author_handle: expertRes.value.handle,
-      author_model: null,
-      reviewer_handle: null,
-      self_approval_basis: null,
-      review_status: "submitted",
-      change_summary: p.change_summary,
-      review_notes: null,
-      created_at: opts.nowIso ?? new Date().toISOString(),
-      reviewed_at: null,
-      provenance: [
-        {
-          source_type: "human_original",
-          source_ref: `issue:${opts.event.issue.number}`,
-          dump_date: null,
-          licence_spdx: "CC-BY-SA-4.0",
-        },
-      ],
-      payload,
-    },
+    published_revision: publishedRevision,
     revision_history: existing
       ? [
           ...existing.revision_history,
