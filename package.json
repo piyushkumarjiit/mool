@@ -9,6 +9,7 @@
     "node": ">=22 <23"
   },
   "workspaces": [
+    "app",
     "packages/*",
     "tools/*"
   ],
@@ -16,7 +17,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && npm --workspace=app run typecheck",
     "test": "vitest run",
     "bench": "node packages/search-core/bin/bench.mjs",
     "review": "node tools/review-ui/bin/review-ui.mjs"

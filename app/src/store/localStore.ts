@@ -1,0 +1,88 @@
+import AsyncStorage from "@react-native-async-storage/async-storage";
+import type { ThemePreference } from "../theme/tokens";
+
+export interface KeyValueStorage {
+  getItem(key: string): Promise<string | null>;
+  setItem(key: string, value: string): Promise<void>;
+  removeItem(key: string): Promise<void>;
+}
+
+const KEYS = {
+  saved: "mool:saved:v1",
+  recents: "mool:recents:v1",
+  theme: "mool:theme:v1",
+} as const;
+const MAX_RECENTS = 50;
+
+/** In-memory KeyValueStorage for unit tests and non-RN environments. */
+export class MemoryStorage implements KeyValueStorage {
+  private readonly map = new Map<string, string>();
+  getItem = async (key: string) => this.map.get(key) ?? null;
+  setItem = async (key: string, value: string) => {
+    this.map.set(key, value);
+  };
+  removeItem = async (key: string) => {
+    this.map.delete(key);
+  };
+}
+
+async function readList(storage: KeyValueStorage, key: string): Promise<string[]> {
+  const raw = await storage.getItem(key);
+  if (!raw) return [];
+  try {
+    const parsed: unknown = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === "string") : [];
+  } catch {
+    return [];
+  }
+}
+
+export interface LocalStore {
+  getSavedIds(): Promise<string[]>;
+  isSaved(entryId: string): Promise<boolean>;
+  saveWord(entryId: string): Promise<string[]>;
+  removeSavedWord(entryId: string): Promise<string[]>;
+  getRecents(): Promise<string[]>;
+  addRecent(entryId: string): Promise<string[]>;
+  clearRecents(): Promise<void>;
+  getThemePreference(): Promise<ThemePreference>;
+  setThemePreference(pref: ThemePreference): Promise<void>;
+}
+
+/** Create a local store backed by AsyncStorage (or an injected KeyValueStorage). */
+export function createLocalStore(storage: KeyValueStorage = AsyncStorage): LocalStore {
+  return {
+    getSavedIds: () => readList(storage, KEYS.saved),
+    isSaved: async (entryId) => (await readList(storage, KEYS.saved)).includes(entryId),
+    saveWord: async (entryId) => {
+      const next = [
+        entryId,
+        ...(await readList(storage, KEYS.saved)).filter((id) => id !== entryId),
+      ];
+      await storage.setItem(KEYS.saved, JSON.stringify(next));
+      return next;
+    },
+    removeSavedWord: async (entryId) => {
+      const next = (await readList(storage, KEYS.saved)).filter((id) => id !== entryId);
+      await storage.setItem(KEYS.saved, JSON.stringify(next));
+      return next;
+    },
+    getRecents: () => readList(storage, KEYS.recents),
+    addRecent: async (entryId) => {
+      const next = [
+        entryId,
+        ...(await readList(storage, KEYS.recents)).filter((id) => id !== entryId),
+      ].slice(0, MAX_RECENTS);
+      await storage.setItem(KEYS.recents, JSON.stringify(next));
+      return next;
+    },
+    clearRecents: () => storage.removeItem(KEYS.recents),
+    getThemePreference: async () => {
+      const raw = await storage.getItem(KEYS.theme);
+      return raw === "light" || raw === "dark" || raw === "system" ? raw : "system";
+    },
+    setThemePreference: (pref) => storage.setItem(KEYS.theme, pref),
+  };
+}
+
+export const localStore = createLocalStore();
