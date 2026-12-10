@@ -1,6 +1,6 @@
 import { createElement, type ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 const pushMock = vi.fn();
 const backMock = vi.fn();
@@ -64,7 +64,7 @@ vi.mock("react-native", () => ({
 import AllWordsScreen from "../src/app/all-words.js";
 import WordPlaceholderScreen from "../src/app/word/[id].js";
 import { SearchScreen } from "../src/components/SearchScreen.js";
-import { getReverseSubtitle } from "../src/search/searchModel.js";
+import { getReverseSubtitle, pickWordOfTheDay } from "../src/search/searchModel.js";
 import { SnapshotProvider } from "../src/snapshot/SnapshotContext.js";
 import { loadBundledSnapshot } from "../src/snapshot/loader.js";
 
@@ -80,7 +80,13 @@ describe("Search & browse screens (PR 13)", () => {
     pressables.length = 0;
   });
 
+  afterEach(() => {
+    vi.useRealTimers();
+  });
+
   it("renders M4 idle state with Word of the day and All words A-Z, without Administrative terms", () => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date(2026, 11, 10, 12));
     const html = render(createElement(SearchScreen));
     expect(html).toContain("Mool");
     expect(html).toContain("Word of the day");
@@ -155,5 +161,24 @@ describe("Search & browse screens (PR 13)", () => {
     };
     expect(getReverseSubtitle(entry, "नीर")).toBe("नीर neer");
     expect(getReverseSubtitle(entry, "neer")).toBe("नीर neer");
+  });
+
+  it("rotates the Word of the day by local date across active entries", () => {
+    const entries = loadBundledSnapshot().entries;
+    const hospital = entries.find((e) => e.headword === "hospital")!;
+    const water = entries.find((e) => e.headword === "water")!;
+    expect(pickWordOfTheDay(entries, new Date(2026, 11, 10, 9))?.headword).toBe("water");
+    expect(pickWordOfTheDay(entries, new Date(2026, 11, 10, 23))?.headword).toBe("water");
+    expect(pickWordOfTheDay(entries, new Date(2026, 11, 11, 9))?.headword).toBe("hospital");
+    const archivedWater = { ...water, is_archived: true };
+    expect(pickWordOfTheDay([archivedWater, hospital], new Date(2026, 11, 10))?.headword).toBe(
+      "hospital",
+    );
+    expect(pickWordOfTheDay([archivedWater], new Date(2026, 11, 10))).toBeUndefined();
+  });
+
+  it("resolves the word route by entry_id only", () => {
+    routeParams = { id: "hospital" };
+    expect(render(createElement(WordPlaceholderScreen))).toContain("Word not found");
   });
 });

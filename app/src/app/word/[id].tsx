@@ -9,7 +9,7 @@ export default function WordPlaceholderScreen() {
   const router = useRouter();
   const theme = getTheme(resolveThemeMode("system", useColorScheme()));
   const { entries } = useSnapshot();
-  const entry = entries.find((item) => item.entry_id === id || item.headword === id);
+  const entry = entries.find((item) => item.entry_id === id && !item.is_archived);
 
   return (
     <View style={[s.root, { backgroundColor: theme.colors.bg }]}>

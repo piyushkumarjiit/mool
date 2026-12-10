@@ -69,8 +69,15 @@ export function buildAllWordsSections(entries: readonly Entry[]): WordSection[] 
   return Array.from(groups.entries()).map(([title, data]) => ({ title, data }));
 }
 
-/** Pick a deterministic Word of the Day entry from the snapshot. */
-export function pickWordOfTheDay(entries: readonly Entry[]): Entry | undefined {
-  const active = entries.filter((e) => !e.is_archived);
-  return active.find((e) => e.headword.toLowerCase() === "water") ?? active[0];
+/** Pick the Word of the Day: local day number since epoch mod the active entries ordered by entry_id. */
+export function pickWordOfTheDay(
+  entries: readonly Entry[],
+  date: Date = new Date(),
+): Entry | undefined {
+  const active = entries
+    .filter((e) => !e.is_archived)
+    .sort((a, b) => (a.entry_id < b.entry_id ? -1 : a.entry_id > b.entry_id ? 1 : 0));
+  if (active.length === 0) return undefined;
+  const day = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86_400_000;
+  return active[day % active.length];
 }
