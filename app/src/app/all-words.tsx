@@ -14,6 +14,11 @@ export default function AllWordsScreen() {
   const sections = buildAllWordsSections(useSnapshot().entries);
   const total = sections.reduce((sum, sec) => sum + sec.data.length, 0);
   const listRef = useRef<SectionList<Entry, WordSection>>(null);
+  const pendingJump = useRef<number | null>(null);
+  const jumpTo = (sectionIndex: number) => {
+    pendingJump.current = sectionIndex;
+    listRef.current?.scrollToLocation({ sectionIndex, itemIndex: 0, animated: false });
+  };
   const hiStyle = {
     color: c.hindi,
     fontFamily: theme.fonts.semiBold,
@@ -48,6 +53,14 @@ export default function AllWordsScreen() {
           sections={sections}
           keyExtractor={(item) => item.entry_id}
           contentContainerStyle={{ paddingBottom: 24 }}
+          onScrollToIndexFailed={({ index, averageItemLength }) => {
+            const sectionIndex = pendingJump.current;
+            pendingJump.current = null;
+            listRef.current
+              ?.getScrollResponder()
+              ?.scrollTo({ y: index * averageItemLength, animated: false });
+            if (sectionIndex !== null) setTimeout(() => jumpTo(sectionIndex), 50);
+          }}
           renderSectionHeader={({ section }) => (
             <Text
               style={{
@@ -81,9 +94,7 @@ export default function AllWordsScreen() {
             <Pressable
               key={sec.title}
               accessibilityLabel={`Jump to ${sec.title}`}
-              onPress={() =>
-                listRef.current?.scrollToLocation({ sectionIndex, itemIndex: 0, animated: false })
-              }
+              onPress={() => jumpTo(sectionIndex)}
               style={{ paddingHorizontal: 4, paddingVertical: 2 }}
             >
               <Text style={{ color: c.primary, fontSize: 11, fontWeight: "700" }}>{sec.title}</Text>

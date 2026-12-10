@@ -40,12 +40,13 @@ export function getReverseSubtitle(entry: Entry, query: string): string | null {
         return `${ah.devanagari} ${ah.roman}${ah.note ? ` · ${ah.note}` : ""}`;
       }
     }
-    const fh = sense.formal_hindi;
-    if (
-      fh.devanagari.normalize("NFC").toLowerCase().includes(q) ||
-      fh.transliteration_simple.toLowerCase().includes(q)
-    ) {
-      return `${fh.devanagari} ${fh.transliteration_simple}`;
+    for (const fh of [sense.formal_hindi, ...sense.alt_formal_hindi]) {
+      if (
+        fh.devanagari.normalize("NFC").toLowerCase().includes(q) ||
+        fh.transliteration_simple.toLowerCase().includes(q)
+      ) {
+        return `${fh.devanagari} ${fh.transliteration_simple}`;
+      }
     }
   }
   return null;

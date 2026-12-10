@@ -64,7 +64,9 @@ vi.mock("react-native", () => ({
 import AllWordsScreen from "../src/app/all-words.js";
 import WordPlaceholderScreen from "../src/app/word/[id].js";
 import { SearchScreen } from "../src/components/SearchScreen.js";
+import { getReverseSubtitle } from "../src/search/searchModel.js";
 import { SnapshotProvider } from "../src/snapshot/SnapshotContext.js";
+import { loadBundledSnapshot } from "../src/snapshot/loader.js";
 
 const render = (node: ReactNode) =>
   renderToStaticMarkup(createElement(SnapshotProvider, null, node));
@@ -129,5 +131,29 @@ describe("Search & browse screens (PR 13)", () => {
   it("renders the minimal word placeholder route with the headword", () => {
     routeParams = { id: "01J00000000000000000000001" };
     expect(render(createElement(WordPlaceholderScreen))).toContain("hospital");
+  });
+
+  it("shows an alternate formal Hindi word as the reverse subtitle when only it matches", () => {
+    const water = loadBundledSnapshot().entries.find((e) => e.headword === "water")!;
+    const [sense] = water.published_revision.payload.senses;
+    const entry = {
+      ...water,
+      published_revision: {
+        ...water.published_revision,
+        payload: {
+          ...water.published_revision.payload,
+          senses: [
+            {
+              ...sense!,
+              alt_formal_hindi: [
+                { devanagari: "नीर", transliteration_simple: "neer", gender: "m" as const },
+              ],
+            },
+          ],
+        },
+      },
+    };
+    expect(getReverseSubtitle(entry, "नीर")).toBe("नीर neer");
+    expect(getReverseSubtitle(entry, "neer")).toBe("नीर neer");
   });
 });
