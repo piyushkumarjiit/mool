@@ -18,6 +18,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
+    "bench": "node packages/search-core/bin/bench.mjs",
     "review": "node tools/review-ui/bin/review-ui.mjs"
   },
   "devDependencies": {

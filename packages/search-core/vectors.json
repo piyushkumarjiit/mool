@@ -1,0 +1,129 @@
+{
+  "entries": [
+    {
+      "headword": "hospital",
+      "tier": 1,
+      "freq_rank": 412,
+      "english_gloss": "Institution providing medical treatment",
+      "formal_hindi": {
+        "devanagari": "चिकित्सालय",
+        "transliteration_simple": "chikitsaalay",
+        "gender": "m"
+      },
+      "alt_formal_hindi": [
+        { "devanagari": "रुग्णालय", "transliteration_simple": "rugnaalay", "gender": "m" }
+      ],
+      "also_heard": [
+        {
+          "devanagari": "अस्पताल",
+          "roman": "aspataal",
+          "kind": "everyday",
+          "note": "Everyday Hindi"
+        },
+        {
+          "devanagari": "हॉस्पिटल",
+          "roman": "hospital",
+          "kind": "english_loan",
+          "note": "English loanword"
+        }
+      ]
+    },
+    {
+      "headword": "walk",
+      "tier": 1,
+      "freq_rank": 200,
+      "english_gloss": "Move at a regular pace by lifting and setting down each foot",
+      "formal_hindi": { "devanagari": "चलना", "transliteration_simple": "chalna", "gender": null },
+      "alt_formal_hindi": [],
+      "also_heard": []
+    },
+    {
+      "headword": "water",
+      "tier": 1,
+      "freq_rank": 100,
+      "english_gloss": "water",
+      "formal_hindi": { "devanagari": "जल", "transliteration_simple": "jal", "gender": "m" },
+      "alt_formal_hindi": [],
+      "also_heard": []
+    },
+    {
+      "headword": "hotel",
+      "tier": 1,
+      "freq_rank": 800,
+      "english_gloss": "Establishment providing lodging",
+      "formal_hindi": { "devanagari": "होटल", "transliteration_simple": "hotal", "gender": "m" },
+      "alt_formal_hindi": [],
+      "also_heard": []
+    },
+    {
+      "headword": "house",
+      "tier": 2,
+      "freq_rank": 50,
+      "english_gloss": "Building for human habitation",
+      "formal_hindi": { "devanagari": "घर", "transliteration_simple": "ghar", "gender": "m" },
+      "alt_formal_hindi": [],
+      "also_heard": []
+    },
+    {
+      "headword": "host",
+      "tier": 2,
+      "freq_rank": 800,
+      "english_gloss": "Person who receives guests",
+      "formal_hindi": { "devanagari": "मेज़बान", "transliteration_simple": "mezbaan", "gender": "m" },
+      "alt_formal_hindi": [],
+      "also_heard": []
+    },
+    {
+      "headword": "hoist",
+      "tier": 2,
+      "freq_rank": 800,
+      "english_gloss": "Raise by means of ropes",
+      "formal_hindi": {
+        "devanagari": "उठाना",
+        "transliteration_simple": "uthaana",
+        "gender": null
+      },
+      "alt_formal_hindi": [],
+      "also_heard": []
+    },
+    {
+      "headword": "pen",
+      "tier": 1,
+      "freq_rank": 300,
+      "english_gloss": "Instrument for writing with ink",
+      "formal_hindi": { "devanagari": "क़लम", "transliteration_simple": "qalam", "gender": "f" },
+      "alt_formal_hindi": [],
+      "also_heard": []
+    }
+  ],
+  "cases": [
+    { "name": "exact_match", "query": "hospital", "expected": ["hospital"] },
+    { "name": "exact_case_fold", "query": "Hospital", "expected": ["hospital"] },
+    {
+      "name": "prefix_tier_rank_tie",
+      "query": "ho",
+      "expected": ["hospital", "hotel", "house", "hoist", "host"]
+    },
+    {
+      "name": "prefix_tier_beats_rank",
+      "query": "h",
+      "expected": ["hospital", "hotel", "house", "hoist", "host"]
+    },
+    { "name": "prefix_water_walk", "query": "wa", "expected": ["water", "walk"] },
+    { "name": "reverse_formal_devanagari", "query": "चिकित्सालय", "expected": ["hospital"] },
+    { "name": "reverse_also_heard_devanagari", "query": "अस्पताल", "expected": ["hospital"] },
+    { "name": "reverse_water_devanagari", "query": "जल", "expected": ["water"] },
+    { "name": "translit_formal", "query": "chikitsaalay", "expected": ["hospital"] },
+    { "name": "translit_also_heard", "query": "aspataal", "expected": ["hospital"] },
+    { "name": "translit_case_fold", "query": "CHALNA", "expected": ["walk"] },
+    { "name": "gloss_single_token", "query": "medical", "expected": ["hospital"] },
+    { "name": "gloss_multi_token", "query": "regular pace", "expected": ["walk"] },
+    { "name": "fuzzy_transposition", "query": "hsopital", "expected": ["hospital"] },
+    { "name": "fuzzy_deletion", "query": "watr", "expected": ["water", "walk"] },
+    { "name": "nfc_variant_nfd_query", "query": "क\u093cलम", "expected": ["pen"] },
+    { "name": "nfc_variant_nfc_query", "query": "\u0958लम", "expected": ["pen"] },
+    { "name": "empty_query", "query": "", "expected": [] },
+    { "name": "whitespace_query", "query": "   \t\n ", "expected": [] },
+    { "name": "no_result", "query": "zzzzqqqq", "expected": [] }
+  ]
+}
