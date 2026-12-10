@@ -21,7 +21,9 @@ export default function RootLayout() {
   return (
     <SnapshotProvider>
       <StatusBar style={theme.mode === "dark" ? "light" : "dark"} />
-      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: theme.colors.bg } }}>
+      <Stack
+        screenOptions={{ headerShown: false, contentStyle: { backgroundColor: theme.colors.bg } }}
+      >
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="all-words" />
         <Stack.Screen name="word/[id]" />
