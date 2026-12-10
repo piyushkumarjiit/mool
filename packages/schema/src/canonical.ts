@@ -56,7 +56,7 @@ export function utf8Bytes(input: string): Uint8Array {
 export function sha256Hex(input: string): string {
   const msg = utf8Bytes(input);
   const bitLen = msg.length * 8;
-  const padded = new Uint8Array((((msg.length + 9 + 63) >> 6) << 6));
+  const padded = new Uint8Array(((msg.length + 9 + 63) >> 6) << 6);
   padded.set(msg);
   padded[msg.length] = 0x80;
   const view = new DataView(padded.buffer);
