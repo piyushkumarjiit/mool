@@ -1,0 +1,230 @@
+import { useRouter } from "expo-router";
+import { useState } from "react";
+import {
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  TextInput,
+  View,
+  useColorScheme,
+} from "react-native";
+import {
+  getReverseSubtitle,
+  pickWordOfTheDay,
+  resolveSearchState,
+  splitMatchedPrefix,
+} from "../search/searchModel";
+import { useSnapshot } from "../snapshot/SnapshotContext";
+import { getTheme, resolveThemeMode } from "../theme/tokens";
+
+export interface SearchScreenProps {
+  initialQuery?: string;
+}
+
+/** Search tab: M4 idle, typing, reverse Hindi search, and M11 no-result states. */
+export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
+  const router = useRouter();
+  const theme = getTheme(resolveThemeMode("system", useColorScheme()));
+  const { entries, index } = useSnapshot();
+  const [query, setQuery] = useState(initialQuery);
+  const c = theme.colors;
+  const hits = query.trim() ? index.search(query) : [];
+  const state = resolveSearchState(query, hits);
+  const wotd = pickWordOfTheDay(entries);
+  const wotdSense = wotd?.published_revision.payload.senses[0];
+  const openWord = (id: string) => router.push({ pathname: "/word/[id]", params: { id } });
+  const box = [s.box, { backgroundColor: c.surface, borderColor: c.hairline }];
+  const hi = (sz: number) => ({
+    color: c.hindi,
+    fontFamily: theme.fonts.semiBold,
+    fontSize: sz,
+    lineHeight: theme.devanagariLineHeight(sz),
+  });
+
+  return (
+    <View style={[s.f1, { backgroundColor: c.bg }]}>
+      {state === "idle" && (
+        <View style={[s.row, s.appbar]}>
+          <View style={[s.logo, { backgroundColor: c.primary }]}>
+            <Text style={{ color: c.onPrimary, fontFamily: theme.fonts.bold, fontSize: 16 }}>
+              मू
+            </Text>
+          </View>
+          <Text style={[s.b7, { color: c.text, fontSize: 18 }]}>Mool</Text>
+          <Text style={{ color: c.text2, fontSize: 13 }}>English → Hindi</Text>
+        </View>
+      )}
+      <View
+        style={[
+          s.row,
+          s.bar,
+          { backgroundColor: c.surface, borderColor: state === "idle" ? c.fieldBorder : c.primary },
+        ]}
+      >
+        {state !== "idle" && (
+          <Pressable accessibilityLabel="Back" onPress={() => setQuery("")} style={s.ib}>
+            <Text style={[s.b6, { color: c.text, fontSize: 16 }]}>←</Text>
+          </Pressable>
+        )}
+        <TextInput
+          value={query}
+          onChangeText={setQuery}
+          onSubmitEditing={() => hits[0] && openWord(hits[0].entry.entry_id)}
+          placeholder="Search English or Hindi"
+          placeholderTextColor={c.text3}
+          returnKeyType="search"
+          autoCapitalize="none"
+          autoCorrect={false}
+          accessibilityLabel="Search English or Hindi"
+          style={[s.f1, { color: c.text, fontSize: 16, paddingVertical: 8 }]}
+        />
+        {query.length > 0 && (
+          <Pressable accessibilityLabel="Clear search" onPress={() => setQuery("")} style={s.ib}>
+            <Text style={[s.b6, { color: c.text2, fontSize: 16 }]}>✕</Text>
+          </Pressable>
+        )}
+      </View>
+      <ScrollView contentContainerStyle={s.content}>
+        {state === "idle" && (
+          <>
+            {wotd && wotdSense && (
+              <>
+                <Text style={[s.sec, { color: c.text2 }]}>Word of the day</Text>
+                <View style={[...box, { padding: 16 }]}>
+                  <Text style={{ color: c.text2, fontSize: 13 }}>{wotd.headword}</Text>
+                  <Text accessibilityLanguage="hi-IN" style={[hi(28), { marginTop: 4 }]}>
+                    {wotdSense.formal_hindi.devanagari}
+                  </Text>
+                  <Text style={{ color: c.text2, fontSize: 14, fontStyle: "italic", marginTop: 2 }}>
+                    {wotdSense.formal_hindi.transliteration_simple}
+                  </Text>
+                  <Pressable
+                    onPress={() => openWord(wotd.entry_id)}
+                    style={{ marginTop: 10, alignSelf: "flex-start" }}
+                  >
+                    <Text style={[s.b6, { color: c.primary, fontSize: 14 }]}>Open entry</Text>
+                  </Pressable>
+                </View>
+              </>
+            )}
+            <Text style={[s.sec, { color: c.text2 }]}>Browse</Text>
+            <View style={box}>
+              <Pressable onPress={() => router.push("/all-words")} style={s.lr}>
+                <View style={s.rm}>
+                  <Text style={[s.rt, { color: c.text }]}>All words, A–Z</Text>
+                  <Text style={{ color: c.text2, fontSize: 13, marginTop: 2 }}>
+                    {index.size} words
+                  </Text>
+                </View>
+                <Text style={[s.b6, { color: c.text3, fontSize: 20 }]}>›</Text>
+              </Pressable>
+            </View>
+          </>
+        )}
+        {(state === "typing" || state === "reverse") && (
+          <>
+            {state === "reverse" && (
+              <Text style={[s.sec, { color: c.text2 }]}>From Hindi you may hear</Text>
+            )}
+            <View style={box}>
+              {hits.map((hit, idx) => {
+                const { prefix, rest } = splitMatchedPrefix(hit.entry.headword, query);
+                const sub = state === "reverse" ? getReverseSubtitle(hit.entry, query) : null;
+                const hiWord =
+                  hit.entry.published_revision.payload.senses[0]?.formal_hindi.devanagari ?? "";
+                return (
+                  <Pressable
+                    key={hit.entry.entry_id}
+                    onPress={() => openWord(hit.entry.entry_id)}
+                    style={[
+                      s.lr,
+                      idx > 0 && { borderTopWidth: 1, borderTopColor: c.hairline },
+                      idx === 0 && { backgroundColor: c.surface2 },
+                    ]}
+                  >
+                    <View style={s.rm}>
+                      <Text style={[s.rt, { color: c.text }]}>
+                        {prefix ? <Text style={{ fontWeight: "800" }}>{prefix}</Text> : null}
+                        {rest}
+                      </Text>
+                      {sub && (
+                        <Text style={{ color: c.text2, fontSize: 13, marginTop: 2 }}>{sub}</Text>
+                      )}
+                    </View>
+                    <Text accessibilityLanguage="hi-IN" style={hi(17)}>
+                      {hiWord}
+                    </Text>
+                  </Pressable>
+                );
+              })}
+            </View>
+            <Text style={{ color: c.text2, fontSize: 13, marginTop: 4 }}>
+              {state === "reverse"
+                ? "Type English, Hindi in देवनागरी, or Hindi in roman letters."
+                : `Return opens ${hits[0]?.entry.headword ?? ""}.`}
+            </Text>
+          </>
+        )}
+        {state === "no-result" && (
+          <View style={s.empty}>
+            <Text
+              style={[s.b7, { color: c.text, fontSize: 20, textAlign: "center" }]}
+            >{`No entry for “${query.trim()}”`}</Text>
+            <Text style={{ color: c.text2, fontSize: 14, textAlign: "center", lineHeight: 20 }}>
+              Mool covers about 3,000 of the most common English words. Check the spelling, or
+              browse what is here.
+            </Text>
+            <Pressable
+              onPress={() => router.push("/all-words")}
+              style={[s.btn, { backgroundColor: c.primary }]}
+            >
+              <Text style={[s.b6, { color: c.onPrimary, fontSize: 16 }]}>Browse all words</Text>
+            </Pressable>
+          </View>
+        )}
+      </ScrollView>
+    </View>
+  );
+}
+
+const s = StyleSheet.create({
+  f1: { flex: 1 },
+  b6: { fontWeight: "600" },
+  b7: { fontWeight: "700" },
+  row: { flexDirection: "row", alignItems: "center" },
+  appbar: { gap: 8, paddingHorizontal: 16, paddingTop: 14, paddingBottom: 6 },
+  logo: { width: 28, height: 28, borderRadius: 8, alignItems: "center", justifyContent: "center" },
+  bar: {
+    margin: 16,
+    marginTop: 8,
+    marginBottom: 4,
+    borderWidth: 1.5,
+    borderRadius: 12,
+    paddingHorizontal: 12,
+    minHeight: 46,
+  },
+  ib: { padding: 6 },
+  content: { padding: 16, gap: 12 },
+  sec: { fontSize: 13, fontWeight: "600", marginTop: 4 },
+  box: { borderWidth: 1, borderRadius: 12, overflow: "hidden" },
+  lr: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    padding: 14,
+    minHeight: 48,
+    gap: 12,
+  },
+  rm: { flex: 1, minWidth: 0 },
+  rt: { fontSize: 16, fontWeight: "600" },
+  empty: { alignItems: "center", padding: 20, gap: 12 },
+  btn: {
+    width: "100%",
+    minHeight: 48,
+    borderRadius: 12,
+    alignItems: "center",
+    justifyContent: "center",
+    marginTop: 4,
+  },
+});
