@@ -59,7 +59,12 @@ export default function AllWordsScreen() {
             listRef.current
               ?.getScrollResponder()
               ?.scrollTo({ y: index * averageItemLength, animated: false });
-            if (sectionIndex !== null) setTimeout(() => jumpTo(sectionIndex), 50);
+            if (sectionIndex === null) return;
+            setTimeout(
+              () =>
+                listRef.current?.scrollToLocation({ sectionIndex, itemIndex: 0, animated: false }),
+              50,
+            );
           }}
           renderSectionHeader={({ section }) => (
             <Text
