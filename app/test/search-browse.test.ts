@@ -1,0 +1,231 @@
+import { createElement, type ReactNode } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+
+const pushMock = vi.fn();
+const backMock = vi.fn();
+let routeParams: Record<string, string> = {};
+let lastInput: { onSubmitEditing?: () => void } | null = null;
+const pressables: Array<{ label: string; onPress?: () => void }> = [];
+
+function textOf(node: ReactNode): string {
+  if (typeof node === "string" || typeof node === "number") return String(node);
+  if (Array.isArray(node)) return node.map(textOf).join("");
+  if (node && typeof node === "object" && "props" in node) {
+    return textOf((node as { props?: { children?: ReactNode } }).props?.children);
+  }
+  return "";
+}
+
+vi.mock("expo-router", () => ({
+  useRouter: () => ({ push: pushMock, back: backMock }),
+  useLocalSearchParams: () => routeParams,
+}));
+
+vi.mock("react-native", () => ({
+  View: (p: { children?: ReactNode }) => createElement("div", null, p.children),
+  ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
+  Text: (p: { children?: ReactNode; accessibilityLanguage?: string }) =>
+    createElement("span", { lang: p.accessibilityLanguage }, p.children),
+  TextInput: (p: { value?: string; placeholder?: string; onSubmitEditing?: () => void }) => {
+    lastInput = p;
+    return createElement("input", { value: p.value, placeholder: p.placeholder, readOnly: true });
+  },
+  Pressable: (p: { children?: ReactNode; accessibilityLabel?: string; onPress?: () => void }) => {
+    pressables.push({
+      label: p.accessibilityLabel ?? textOf(p.children),
+      ...(p.onPress ? { onPress: p.onPress } : {}),
+    });
+    return createElement("button", { "aria-label": p.accessibilityLabel }, p.children);
+  },
+  SectionList: <T, S extends { title: string; data: T[] }>(p: {
+    sections: S[];
+    renderSectionHeader: (i: { section: S }) => ReactNode;
+    renderItem: (i: { item: T; index: number; section: S }) => ReactNode;
+  }) =>
+    createElement(
+      "div",
+      null,
+      p.sections.map((section) =>
+        createElement(
+          "section",
+          { key: section.title },
+          p.renderSectionHeader({ section }),
+          section.data.map((item, index) =>
+            createElement("div", { key: index }, p.renderItem({ item, index, section })),
+          ),
+        ),
+      ),
+    ),
+  StyleSheet: { create: <T extends Record<string, unknown>>(s: T) => s },
+  useColorScheme: () => "light",
+}));
+
+let stripAlsoHeard = false;
+vi.mock("../src/snapshot/loader.js", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("../src/snapshot/loader.js")>();
+  return {
+    ...actual,
+    loadBundledSnapshot: () => {
+      const snapshot = actual.loadBundledSnapshot();
+      if (!stripAlsoHeard) return snapshot;
+      return {
+        ...snapshot,
+        entries: snapshot.entries.map((e) => ({
+          ...e,
+          published_revision: {
+            ...e.published_revision,
+            payload: {
+              ...e.published_revision.payload,
+              senses: e.published_revision.payload.senses.map((sense) => ({
+                ...sense,
+                also_heard: [],
+              })),
+            },
+          },
+        })),
+      };
+    },
+  };
+});
+
+import AllWordsScreen from "../src/app/all-words.js";
+import WordPlaceholderScreen from "../src/app/word/[id].js";
+import { SearchScreen } from "../src/components/SearchScreen.js";
+import { getReverseSubtitle, pickWordOfTheDay } from "../src/search/searchModel.js";
+import { SnapshotProvider } from "../src/snapshot/SnapshotContext.js";
+import { loadBundledSnapshot } from "../src/snapshot/loader.js";
+
+const render = (node: ReactNode) =>
+  renderToStaticMarkup(createElement(SnapshotProvider, null, node));
+
+describe("Search & browse screens (PR 13)", () => {
+  beforeEach(() => {
+    pushMock.mockReset();
+    backMock.mockReset();
+    routeParams = {};
+    stripAlsoHeard = false;
+    lastInput = null;
+    pressables.length = 0;
+  });
+
+  afterEach(() => {
+    vi.useRealTimers();
+  });
+
+  it("renders M4 idle state with Word of the day and All words A-Z, without Administrative terms", () => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date(2026, 11, 10, 12));
+    const html = render(createElement(SearchScreen));
+    expect(html).toContain("Mool");
+    expect(html).toContain("Word of the day");
+    expect(html).toContain("water");
+    expect(html).toContain("जल");
+    expect(html).toContain("All words, A–Z");
+    expect(html).not.toContain("Administrative terms");
+  });
+
+  it("renders M4 typing state for English query and opens top match on Return", () => {
+    const html = render(createElement(SearchScreen, { initialQuery: "hosp" }));
+    expect(html).toContain("hospital");
+    expect(html).toContain("चिकित्सालय");
+    expect(html).toContain("Return opens ");
+    lastInput?.onSubmitEditing?.();
+    expect(pushMock).toHaveBeenCalledWith({
+      pathname: "/word/[id]",
+      params: { id: "01J00000000000000000000001" },
+    });
+  });
+
+  it("renders M4 reverse Hindi search state for Devanagari queries", () => {
+    const hospitalHtml = render(createElement(SearchScreen, { initialQuery: "अस्पताल" }));
+    expect(hospitalHtml).toContain("From Hindi you may hear");
+    expect(hospitalHtml).toContain("hospital");
+    expect(hospitalHtml).toContain("चिकित्सालय");
+    const waterHtml = render(createElement(SearchScreen, { initialQuery: "जल" }));
+    expect(waterHtml).toContain("From Hindi you may hear");
+    expect(waterHtml).toContain("water");
+  });
+
+  it("renders M11 no-result copy and navigates to all-words on Browse all words", () => {
+    const html = render(createElement(SearchScreen, { initialQuery: "xylophone" }));
+    expect(html).toContain("No entry for “xylophone”");
+    expect(html).toContain("Mool covers about 3,000 of the most common English words.");
+    pressables.find((p) => p.label.includes("Browse all words"))?.onPress?.();
+    expect(pushMock).toHaveBeenCalledWith("/all-words");
+  });
+
+  it("renders All words, A-Z sorted alphabetically with section index", () => {
+    const html = render(createElement(AllWordsScreen));
+    expect(html).toContain("All words, A–Z");
+    expect(html).toContain("Jump to H");
+    expect(html).toContain("Jump to W");
+    expect(html.indexOf("hospital")).toBeLessThan(html.indexOf("water"));
+  });
+
+  it("renders the minimal word placeholder route with the headword", () => {
+    routeParams = { id: "01J00000000000000000000001" };
+    expect(render(createElement(WordPlaceholderScreen))).toContain("hospital");
+  });
+
+  it("shows an alternate formal Hindi word as the reverse subtitle when only it matches", () => {
+    const water = loadBundledSnapshot().entries.find((e) => e.headword === "water")!;
+    const [sense] = water.published_revision.payload.senses;
+    const entry = {
+      ...water,
+      published_revision: {
+        ...water.published_revision,
+        payload: {
+          ...water.published_revision.payload,
+          senses: [
+            {
+              ...sense!,
+              alt_formal_hindi: [
+                { devanagari: "नीर", transliteration_simple: "neer", gender: "m" as const },
+              ],
+            },
+          ],
+        },
+      },
+    };
+    expect(getReverseSubtitle(entry, "नीर")).toBe("नीर neer");
+    expect(getReverseSubtitle(entry, "neer")).toBe("नीर neer");
+  });
+
+  it("rotates the Word of the day by local date across active entries", () => {
+    const entries = loadBundledSnapshot().entries;
+    const hospital = entries.find((e) => e.headword === "hospital")!;
+    const water = entries.find((e) => e.headword === "water")!;
+    expect(pickWordOfTheDay(entries, new Date(2026, 11, 10, 9))?.headword).toBe("water");
+    expect(pickWordOfTheDay(entries, new Date(2026, 11, 10, 23))?.headword).toBe("water");
+    expect(pickWordOfTheDay(entries, new Date(2026, 11, 11, 9))?.headword).toBe("hospital");
+    const archivedWater = { ...water, is_archived: true };
+    expect(pickWordOfTheDay([archivedWater, hospital], new Date(2026, 11, 10))?.headword).toBe(
+      "hospital",
+    );
+    expect(pickWordOfTheDay([archivedWater], new Date(2026, 11, 10))).toBeUndefined();
+  });
+
+  it("resolves the word route by entry_id only", () => {
+    routeParams = { id: "hospital" };
+    expect(render(createElement(WordPlaceholderScreen))).toContain("Word not found");
+  });
+
+  it("shows the everyday Hindi word under the Word of the day transliteration", () => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date(2026, 11, 10, 12));
+    const html = render(createElement(SearchScreen));
+    expect(html).toContain("jal");
+    expect(html).toContain('The formal word for everyday <span lang="hi-IN">पानी</span>.');
+  });
+
+  it("omits the everyday line on the Word of the day card when the entry has no also_heard word", () => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date(2026, 11, 10, 12));
+    stripAlsoHeard = true;
+    const html = render(createElement(SearchScreen));
+    expect(html).toContain("जल");
+    expect(html).not.toContain("The formal word for everyday");
+    expect(html).not.toContain("पानी");
+  });
+});

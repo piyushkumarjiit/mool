@@ -1,12 +1,12 @@
 import { StyleSheet, Text, View, useColorScheme } from "react-native";
-import { getTheme, resolveThemeMode } from "../theme/tokens";
+import { getTheme, resolveThemeMode } from "../../theme/tokens";
 
-export default function SavedTab() {
+export default function SettingsTab() {
   const theme = getTheme(resolveThemeMode("system", useColorScheme()));
   return (
     <View style={[styles.container, { backgroundColor: theme.colors.bg }]}>
-      <Text style={[styles.title, { color: theme.colors.text }]}>Saved</Text>
-      <Text style={[styles.sub, { color: theme.colors.text2 }]}>Saved words placeholder</Text>
+      <Text style={[styles.title, { color: theme.colors.text }]}>Settings</Text>
+      <Text style={[styles.sub, { color: theme.colors.text2 }]}>Settings placeholder</Text>
     </View>
   );
 }
