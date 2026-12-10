@@ -1,3 +1,3 @@
-type: added
+type: internal
 
-Added the `@mool/search-core` package implementing the in-memory dictionary search engine with exact, prefix, reverse Devanagari, transliteration, gloss, and fuzzy matching, along with shared test vectors and a 3k/30k latency benchmark.
+Add `packages/search-core` (`@mool/search-core`) in-memory search engine (exact, prefix, reverse Devanagari, transliteration, gloss, and fuzzy matching) with `vectors.json` ranking contract and a 3k/30k p95 benchmark (`npm run bench`).
