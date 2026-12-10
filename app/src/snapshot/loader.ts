@@ -8,6 +8,12 @@ export interface BundledSnapshotFixture {
   jsonl: string;
 }
 
+export interface BundledSnapshot {
+  version: number;
+  entries: Entry[];
+  index: SearchIndex;
+}
+
 /** Parse and validate `tools/snapshot` JSONL output into Entry records. */
 export function parseSnapshotJsonl(jsonl: string): Entry[] {
   const entries: Entry[] = [];
@@ -19,20 +25,13 @@ export function parseSnapshotJsonl(jsonl: string): Entry[] {
     if (!res.ok) {
       throw new Error(`Invalid snapshot entry: ${res.errors.join("; ")}`);
     }
-    if (!res.value.is_archived && res.value.published_revision.review_status === "approved") {
-      entries.push(res.value);
-    }
+    entries.push(res.value);
   }
   return entries;
 }
 
-/** Hydrate a `@mool/search-core` SearchIndex from snapshot JSONL text. */
-export function hydrateSearchIndex(jsonl: string): SearchIndex {
-  return createSearchIndex(parseSnapshotJsonl(jsonl));
-}
-
 /** Load and hydrate the bundled offline fixture snapshot. */
-export function loadBundledSnapshot(): { version: number; entries: Entry[]; index: SearchIndex } {
+export function loadBundledSnapshot(): BundledSnapshot {
   const fixture = bundledFixture as BundledSnapshotFixture;
   const entries = parseSnapshotJsonl(fixture.jsonl);
   return {

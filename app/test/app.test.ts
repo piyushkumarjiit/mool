@@ -1,4 +1,7 @@
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
+import { SnapshotProvider, useSnapshot } from "../src/snapshot/SnapshotContext.js";
 import { loadBundledSnapshot, parseSnapshotJsonl } from "../src/snapshot/loader.js";
 import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
 import {
@@ -87,6 +90,27 @@ describe("snapshot loader", () => {
 
   it("rejects malformed snapshot entries", () => {
     expect(() => parseSnapshotJsonl('{"invalid":true}\n')).toThrow(/Invalid snapshot entry/);
+  });
+});
+
+describe("SnapshotProvider", () => {
+  function Probe() {
+    const { index } = useSnapshot();
+    const top = index.search("hospital")[0]?.entry;
+    return createElement(
+      "p",
+      null,
+      `${index.size}|${top?.headword}|${top?.published_revision.payload.senses[0]?.formal_hindi.devanagari}`,
+    );
+  }
+
+  it("hydrates the bundled fixture for screens rendered inside it", () => {
+    const html = renderToStaticMarkup(createElement(SnapshotProvider, null, createElement(Probe)));
+    expect(html).toBe("<p>2|hospital|चिकित्सालय</p>");
+  });
+
+  it("refuses to serve a snapshot outside the provider", () => {
+    expect(() => renderToStaticMarkup(createElement(Probe))).toThrow(/inside SnapshotProvider/);
   });
 });
 

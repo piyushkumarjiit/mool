@@ -1,11 +1,18 @@
 import { StyleSheet, Text, View, useColorScheme } from "react-native";
+import { useSnapshot } from "../snapshot/SnapshotContext";
 import { getTheme, resolveThemeMode } from "../theme/tokens";
+
+const SAMPLE_QUERY = "hospital";
 
 export default function SearchTab() {
   const theme = getTheme(resolveThemeMode("system", useColorScheme()));
+  const { index } = useSnapshot();
+  const top = index.search(SAMPLE_QUERY)[0]?.entry;
   return (
     <View style={[styles.container, { backgroundColor: theme.colors.bg }]}>
-      <Text style={[styles.title, { color: theme.colors.text }]}>Mool</Text>
+      <Text style={[styles.title, { color: theme.colors.text }]}>
+        {top?.headword ?? "No match"}
+      </Text>
       <Text
         style={[
           styles.hindi,
@@ -16,9 +23,11 @@ export default function SearchTab() {
           },
         ]}
       >
-        चिकित्सालय
+        {top?.published_revision.payload.senses[0]?.formal_hindi.devanagari ?? ""}
       </Text>
-      <Text style={[styles.sub, { color: theme.colors.text2 }]}>Search placeholder</Text>
+      <Text style={[styles.sub, { color: theme.colors.text2 }]}>
+        {index.size} words available offline
+      </Text>
     </View>
   );
 }

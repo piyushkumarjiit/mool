@@ -1,17 +1,17 @@
-import { Ionicons } from "@expo/vector-icons";
 import { useFonts } from "expo-font";
-import { Tabs } from "expo-router";
+import { NativeTabs } from "expo-router/native-tabs";
 import { StatusBar } from "expo-status-bar";
 import { useColorScheme } from "react-native";
 import boldFont from "../../assets/fonts/NotoSansDevanagari-Bold.ttf";
 import regularFont from "../../assets/fonts/NotoSansDevanagari-Regular.ttf";
 import semiBoldFont from "../../assets/fonts/NotoSansDevanagari-SemiBold.ttf";
+import { SnapshotProvider } from "../snapshot/SnapshotContext";
 import { FONT_FAMILIES, getTheme, resolveThemeMode } from "../theme/tokens";
 
 const TABS = [
-  { name: "index", title: "Search", icon: "search" },
-  { name: "saved", title: "Saved", icon: "bookmark" },
-  { name: "settings", title: "Settings", icon: "settings" },
+  { name: "index", title: "Search", sf: "magnifyingglass", md: "search" },
+  { name: "saved", title: "Saved", sf: "bookmark", md: "bookmark" },
+  { name: "settings", title: "Settings", sf: "gearshape", md: "settings" },
 ] as const;
 
 export default function RootLayout() {
@@ -25,38 +25,24 @@ export default function RootLayout() {
   if (!fontsLoaded && !fontError) return null;
 
   return (
-    <>
+    <SnapshotProvider>
       <StatusBar style={theme.mode === "dark" ? "light" : "dark"} />
-      <Tabs
-        screenOptions={{
-          headerStyle: { backgroundColor: theme.colors.bg },
-          headerTintColor: theme.colors.text,
-          headerShadowVisible: false,
-          tabBarStyle: {
-            backgroundColor: theme.colors.surface,
-            borderTopColor: theme.colors.hairline,
-          },
-          tabBarActiveTintColor: theme.colors.primary,
-          tabBarInactiveTintColor: theme.colors.text3,
+      <NativeTabs
+        backgroundColor={theme.colors.surface}
+        tintColor={theme.colors.primary}
+        iconColor={{ default: theme.colors.text3, selected: theme.colors.primary }}
+        labelStyle={{
+          default: { color: theme.colors.text3 },
+          selected: { color: theme.colors.primary },
         }}
       >
         {TABS.map((t) => (
-          <Tabs.Screen
-            key={t.name}
-            name={t.name}
-            options={{
-              title: t.title,
-              tabBarIcon: ({ color, size }) => (
-                <Ionicons
-                  name={t.icon}
-                  size={size}
-                  color={typeof color === "string" ? color : theme.colors.text3}
-                />
-              ),
-            }}
-          />
+          <NativeTabs.Trigger key={t.name} name={t.name}>
+            <NativeTabs.Trigger.Icon sf={t.sf} md={t.md} />
+            <NativeTabs.Trigger.Label>{t.title}</NativeTabs.Trigger.Label>
+          </NativeTabs.Trigger>
         ))}
-      </Tabs>
-    </>
+      </NativeTabs>
+    </SnapshotProvider>
   );
 }
