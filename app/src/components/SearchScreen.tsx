@@ -99,6 +99,15 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
                   <Text style={{ color: c.text2, fontSize: 14, fontStyle: "italic", marginTop: 2 }}>
                     {wotdSense.formal_hindi.transliteration_simple}
                   </Text>
+                  {wotdSense.also_heard[0] && (
+                    <Text style={{ color: c.text2, fontSize: 13, marginTop: 8 }}>
+                      The formal word for everyday{" "}
+                      <Text accessibilityLanguage="hi-IN">
+                        {wotdSense.also_heard[0].devanagari}
+                      </Text>
+                      .
+                    </Text>
+                  )}
                   <Pressable
                     onPress={() => openWord(wotd.entry_id)}
                     style={{ marginTop: 10, alignSelf: "flex-start" }}

@@ -61,6 +61,34 @@ vi.mock("react-native", () => ({
   useColorScheme: () => "light",
 }));
 
+let stripAlsoHeard = false;
+vi.mock("../src/snapshot/loader.js", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("../src/snapshot/loader.js")>();
+  return {
+    ...actual,
+    loadBundledSnapshot: () => {
+      const snapshot = actual.loadBundledSnapshot();
+      if (!stripAlsoHeard) return snapshot;
+      return {
+        ...snapshot,
+        entries: snapshot.entries.map((e) => ({
+          ...e,
+          published_revision: {
+            ...e.published_revision,
+            payload: {
+              ...e.published_revision.payload,
+              senses: e.published_revision.payload.senses.map((sense) => ({
+                ...sense,
+                also_heard: [],
+              })),
+            },
+          },
+        })),
+      };
+    },
+  };
+});
+
 import AllWordsScreen from "../src/app/all-words.js";
 import WordPlaceholderScreen from "../src/app/word/[id].js";
 import { SearchScreen } from "../src/components/SearchScreen.js";
@@ -76,6 +104,7 @@ describe("Search & browse screens (PR 13)", () => {
     pushMock.mockReset();
     backMock.mockReset();
     routeParams = {};
+    stripAlsoHeard = false;
     lastInput = null;
     pressables.length = 0;
   });
@@ -180,5 +209,23 @@ describe("Search & browse screens (PR 13)", () => {
   it("resolves the word route by entry_id only", () => {
     routeParams = { id: "hospital" };
     expect(render(createElement(WordPlaceholderScreen))).toContain("Word not found");
+  });
+
+  it("shows the everyday Hindi word under the Word of the day transliteration", () => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date(2026, 11, 10, 12));
+    const html = render(createElement(SearchScreen));
+    expect(html).toContain("jal");
+    expect(html).toContain('The formal word for everyday <span lang="hi-IN">पानी</span>.');
+  });
+
+  it("omits the everyday line on the Word of the day card when the entry has no also_heard word", () => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date(2026, 11, 10, 12));
+    stripAlsoHeard = true;
+    const html = render(createElement(SearchScreen));
+    expect(html).toContain("जल");
+    expect(html).not.toContain("The formal word for everyday");
+    expect(html).not.toContain("पानी");
   });
 });
