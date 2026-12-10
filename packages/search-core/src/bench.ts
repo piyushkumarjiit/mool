@@ -64,6 +64,8 @@ export function runBenchmark(size: number, iterations = 200): { p50: number; p95
   const index = createSearchIndex(entries);
   const queries = [
     `word${Math.floor(size / 2).toString(36)}_${Math.floor(size / 2)}`,
+    "w",
+    "wo",
     "word1",
     `शब्द${Math.floor(size / 3)}`,
     `shabd${Math.floor(size / 4)}`,
