@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Mool",
+    "slug": "mool",
+    "version": "0.1.0",
+    "scheme": "mool",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "org.mool.dictionary"
+    },
+    "android": {
+      "package": "org.mool.dictionary"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/NotoSansDevanagari-Regular.ttf",
+            "./assets/fonts/NotoSansDevanagari-SemiBold.ttf",
+            "./assets/fonts/NotoSansDevanagari-Bold.ttf"
+          ]
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

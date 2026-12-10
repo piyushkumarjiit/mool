@@ -1,4 +1,4 @@
-import { canonicalJson, computePayloadSha256 } from "./canonical.js";
+import { canonicalJson, computePayloadSha256, utf8Bytes } from "./canonical.js";
 import {
   ALSO_HEARD_KINDS,
   AUTHOR_TYPES,
@@ -129,7 +129,7 @@ function checkPayload(e: string[], p: string, v: unknown): void {
     true,
   );
   if (Array.isArray(v["senses"]) && v["senses"].length > 8) e.push(`${p}.senses: max 8 senses`);
-  if (e.length === startErrors && Buffer.byteLength(canonicalJson(v), "utf8") > 16384)
+  if (e.length === startErrors && utf8Bytes(canonicalJson(v)).length > 16384)
     e.push(`${p}: exceeds 16384 bytes`);
 }
 
