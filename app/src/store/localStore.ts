@@ -11,6 +11,7 @@ const KEYS = {
   saved: "mool:saved:v1",
   recents: "mool:recents:v1",
   theme: "mool:theme:v1",
+  legendTipSeen: "mool:legendTipSeen:v1",
 } as const;
 const MAX_RECENTS = 50;
 
@@ -47,6 +48,8 @@ export interface LocalStore {
   clearRecents(): Promise<void>;
   getThemePreference(): Promise<ThemePreference>;
   setThemePreference(pref: ThemePreference): Promise<void>;
+  hasSeenLegendTip(): Promise<boolean>;
+  markLegendTipSeen(): Promise<void>;
 }
 
 /** Create a local store backed by AsyncStorage (or an injected KeyValueStorage). */
@@ -82,6 +85,8 @@ export function createLocalStore(storage: KeyValueStorage = AsyncStorage): Local
       return raw === "light" || raw === "dark" || raw === "system" ? raw : "system";
     },
     setThemePreference: (pref) => storage.setItem(KEYS.theme, pref),
+    hasSeenLegendTip: async () => (await storage.getItem(KEYS.legendTipSeen)) === "1",
+    markLegendTipSeen: () => storage.setItem(KEYS.legendTipSeen, "1"),
   };
 }
 

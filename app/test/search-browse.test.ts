@@ -21,6 +21,14 @@ vi.mock("expo-router", () => ({
   useRouter: () => ({ push: pushMock, back: backMock }),
   useLocalSearchParams: () => routeParams,
 }));
+vi.mock("expo-clipboard", () => ({ setStringAsync: async () => true }));
+vi.mock("expo-haptics", () => ({
+  impactAsync: async () => {},
+  ImpactFeedbackStyle: { Light: "light" },
+}));
+vi.mock("@react-native-async-storage/async-storage", () => ({
+  default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
+}));
 
 vi.mock("react-native", () => ({
   View: (p: { children?: ReactNode }) => createElement("div", null, p.children),
