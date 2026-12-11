@@ -14,7 +14,6 @@ const KEYS = {
   legendTipSeen: "mool:legendTipSeen:v1",
   hindiVoiceNoticeSeen: "mool:hindiVoiceNoticeSeen:v1",
   keepHistory: "mool:keepHistory:v1",
-  showTranslit: "mool:showTranslit:v1",
   profile: "mool:profile:v1",
 } as const;
 const MAX_RECENTS = 50;
@@ -72,8 +71,6 @@ export interface LocalStore {
   clearRecents(): Promise<void>;
   getKeepHistory(): Promise<boolean>;
   setKeepHistory(keep: boolean): Promise<void>;
-  getShowTranslit(): Promise<boolean>;
-  setShowTranslit(show: boolean): Promise<void>;
   getProfile(): Promise<LocalProfile>;
   setProfile(profile: LocalProfile): Promise<void>;
   clearProfile(): Promise<void>;
@@ -115,8 +112,6 @@ export function createLocalStore(storage: KeyValueStorage = AsyncStorage): Local
     clearRecents: () => storage.removeItem(KEYS.recents),
     getKeepHistory,
     setKeepHistory: (keep) => storage.setItem(KEYS.keepHistory, keep ? "1" : "0"),
-    getShowTranslit: async () => (await storage.getItem(KEYS.showTranslit)) !== "0",
-    setShowTranslit: (show) => storage.setItem(KEYS.showTranslit, show ? "1" : "0"),
     getProfile: async () => {
       const raw = await storage.getItem(KEYS.profile);
       if (!raw) return { name: "", email: "" };
