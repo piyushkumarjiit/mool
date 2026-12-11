@@ -325,23 +325,17 @@ describe("Word page (PR 14)", () => {
     expect(speakMock).toHaveBeenNthCalledWith(3, exampleText, { language: "hi-IN" });
   });
 
-  it("hides Play buttons and shows the Hindi voice notice once when no Hindi voice exists", async () => {
+  it("hides Play buttons without showing the Settings-owned Hindi voice notice", async () => {
     voicesMock.mockResolvedValue([
       { identifier: "en", name: "Sam", quality: "Default", language: "en-US" },
     ]);
     const store = createLocalStore(new MemoryStorage());
     render(createElement(WordScreen, { entryId: ID_HOSP, store }));
     await flush();
-    const html1 = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
-    expect(html1).toContain("Hindi voice: not installed — open phone settings");
+    const html = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    expect(html).not.toContain("Hindi voice: not installed — open phone settings");
     expect(pressables.some((p) => p.label.startsWith("Play "))).toBe(false);
-    expect(await store.hasSeenHindiVoiceNotice()).toBe(true);
-
-    slots.length = 0;
-    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
-    await flush();
-    const html2 = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
-    expect(html2).not.toContain("Hindi voice: not installed — open phone settings");
+    expect(await store.hasSeenHindiVoiceNotice()).toBe(false);
   });
 
   it("treats a voice lookup error as unknown: no notice, not marked, no Play buttons", async () => {
@@ -370,23 +364,6 @@ describe("Word page (PR 14)", () => {
     expect(html).not.toContain("Hindi voice: not installed");
     expect(pressables.some((p) => p.label === "Play चिकित्सालय")).toBe(true);
     expect(await store.hasSeenHindiVoiceNotice()).toBe(false);
-  });
-
-  it("shows and marks the Hindi voice notice only after the re-probe is also empty", async () => {
-    vi.useFakeTimers();
-    voicesMock.mockResolvedValue([]);
-    const store = createLocalStore(new MemoryStorage());
-    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
-    await vi.advanceTimersByTimeAsync(0);
-    expect(await store.hasSeenHindiVoiceNotice()).toBe(false);
-    expect(render(createElement(WordScreen, { entryId: ID_HOSP, store }))).not.toContain(
-      "Hindi voice: not installed",
-    );
-    await vi.advanceTimersByTimeAsync(2000);
-    const html = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
-    expect(html).toContain("Hindi voice: not installed — open phone settings");
-    expect(pressables.some((p) => p.label.startsWith("Play "))).toBe(false);
-    expect(await store.hasSeenHindiVoiceNotice()).toBe(true);
   });
 
   it("renders contributor card for entries with contributor data and hides it without", async () => {

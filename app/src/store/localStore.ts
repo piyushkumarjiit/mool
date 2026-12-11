@@ -12,10 +12,32 @@ const KEYS = {
   recents: "mool:recents:v1",
   theme: "mool:theme:v1",
   legendTipSeen: "mool:legendTipSeen:v1",
-  // Settings takes over the one-time Hindi voice notice in PR 15.
   hindiVoiceNoticeSeen: "mool:hindiVoiceNoticeSeen:v1",
+  keepHistory: "mool:keepHistory:v1",
+  showTranslit: "mool:showTranslit:v1",
+  profile: "mool:profile:v1",
 } as const;
 const MAX_RECENTS = 50;
+
+export interface LocalProfile {
+  name: string;
+  email: string;
+}
+
+const URL_RE = /https?:\/\/|www\./i;
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+/** Validate optional profile name: <= 50 chars and no URLs. */
+export function isValidProfileName(name: string): boolean {
+  const trimmed = name.trim();
+  return trimmed.length <= 50 && !URL_RE.test(trimmed);
+}
+
+/** Validate optional profile email: empty or basic user@domain.tld format. */
+export function isValidProfileEmail(email: string): boolean {
+  const trimmed = email.trim();
+  return trimmed.length === 0 || EMAIL_RE.test(trimmed);
+}
 
 /** In-memory KeyValueStorage for unit tests and non-RN environments. */
 export class MemoryStorage implements KeyValueStorage {
@@ -48,6 +70,13 @@ export interface LocalStore {
   getRecents(): Promise<string[]>;
   addRecent(entryId: string): Promise<string[]>;
   clearRecents(): Promise<void>;
+  getKeepHistory(): Promise<boolean>;
+  setKeepHistory(keep: boolean): Promise<void>;
+  getShowTranslit(): Promise<boolean>;
+  setShowTranslit(show: boolean): Promise<void>;
+  getProfile(): Promise<LocalProfile>;
+  setProfile(profile: LocalProfile): Promise<void>;
+  clearProfile(): Promise<void>;
   getThemePreference(): Promise<ThemePreference>;
   setThemePreference(pref: ThemePreference): Promise<void>;
   hasSeenLegendTip(): Promise<boolean>;
@@ -58,6 +87,7 @@ export interface LocalStore {
 
 /** Create a local store backed by AsyncStorage (or an injected KeyValueStorage). */
 export function createLocalStore(storage: KeyValueStorage = AsyncStorage): LocalStore {
+  const getKeepHistory = async () => (await storage.getItem(KEYS.keepHistory)) !== "0";
   return {
     getSavedIds: () => readList(storage, KEYS.saved),
     isSaved: async (entryId) => (await readList(storage, KEYS.saved)).includes(entryId),
@@ -76,14 +106,36 @@ export function createLocalStore(storage: KeyValueStorage = AsyncStorage): Local
     },
     getRecents: () => readList(storage, KEYS.recents),
     addRecent: async (entryId) => {
-      const next = [
-        entryId,
-        ...(await readList(storage, KEYS.recents)).filter((id) => id !== entryId),
-      ].slice(0, MAX_RECENTS);
+      const current = await readList(storage, KEYS.recents);
+      if (!(await getKeepHistory())) return current;
+      const next = [entryId, ...current.filter((id) => id !== entryId)].slice(0, MAX_RECENTS);
       await storage.setItem(KEYS.recents, JSON.stringify(next));
       return next;
     },
     clearRecents: () => storage.removeItem(KEYS.recents),
+    getKeepHistory,
+    setKeepHistory: (keep) => storage.setItem(KEYS.keepHistory, keep ? "1" : "0"),
+    getShowTranslit: async () => (await storage.getItem(KEYS.showTranslit)) !== "0",
+    setShowTranslit: (show) => storage.setItem(KEYS.showTranslit, show ? "1" : "0"),
+    getProfile: async () => {
+      const raw = await storage.getItem(KEYS.profile);
+      if (!raw) return { name: "", email: "" };
+      try {
+        const p = JSON.parse(raw) as Partial<LocalProfile>;
+        return {
+          name: typeof p.name === "string" ? p.name : "",
+          email: typeof p.email === "string" ? p.email : "",
+        };
+      } catch {
+        return { name: "", email: "" };
+      }
+    },
+    setProfile: (profile) =>
+      storage.setItem(
+        KEYS.profile,
+        JSON.stringify({ name: profile.name.trim(), email: profile.email.trim() }),
+      ),
+    clearProfile: () => storage.removeItem(KEYS.profile),
     getThemePreference: async () => {
       const raw = await storage.getItem(KEYS.theme);
       return raw === "light" || raw === "dark" || raw === "system" ? raw : "system";

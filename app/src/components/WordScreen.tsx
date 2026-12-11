@@ -61,7 +61,6 @@ export function WordScreen({
   const [saved, setSaved] = useState(false);
   const [showTip, setShowTip] = useState(false);
   const [ttsAvailable, setTtsAvailable] = useState(false);
-  const [voiceNotice, setVoiceNotice] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const savedTouchedRef = useRef(false);
@@ -86,14 +85,7 @@ export function WordScreen({
           if (hasHindi) return;
           if (voices.length === 0 && !retried) {
             retryTimer = setTimeout(() => probeVoices(true), VOICE_RETRY_MS);
-            return;
           }
-          // Settings takes over this one-time Hindi voice notice in PR 15.
-          void store.hasSeenHindiVoiceNotice().then((seen) => {
-            if (!active || seen) return;
-            setVoiceNotice(true);
-            void store.markHindiVoiceNoticeSeen();
-          });
         },
         () => {
           if (active) setTtsAvailable(false);
@@ -280,17 +272,6 @@ export function WordScreen({
               >
                 <Text style={[s.b6, { color: c.primary, fontSize: 13 }]}>Got it</Text>
               </Pressable>
-            </View>
-          )}
-
-          {voiceNotice && (
-            <View
-              accessibilityLiveRegion="polite"
-              style={[s.tip, { backgroundColor: c.warnSoft, borderColor: c.warn }]}
-            >
-              <Text style={{ color: c.text, fontSize: 13, flex: 1 }}>
-                Hindi voice: not installed — open phone settings
-              </Text>
             </View>
           )}
 
