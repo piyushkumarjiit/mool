@@ -2,6 +2,7 @@ import type { Entry, FormalHindi, Sense } from "@mool/schema";
 import * as Clipboard from "expo-clipboard";
 import * as Haptics from "expo-haptics";
 import { useRouter } from "expo-router";
+import * as Speech from "expo-speech";
 import { useEffect, useRef, useState } from "react";
 import {
   AccessibilityInfo,
@@ -19,10 +20,29 @@ import { localStore, type LocalStore } from "../store/localStore";
 import { getTheme, resolveThemeMode } from "../theme/tokens";
 
 const GENDER: Record<string, string> = { m: "masculine", f: "feminine", mf: "m/f" };
+const SOURCE_LABELS: Record<string, string> = {
+  wiktionary_kaikki: "Wiktionary",
+  ai_seed: "AI seed",
+  reader_feedback: "Reader feedback",
+  expert_original: "Expert original",
+  monier_williams: "Monier-Williams",
+};
+const VOICE_RETRY_MS = 1500;
 const sortSenses = (e: Entry): Sense[] =>
   [...e.published_revision.payload.senses].sort((a, b) => a.sense_order - b.sense_order);
 
-/** Word detail screen: M3 sense chips, M7 chrome, copy/toast/haptic, M9 a11y, M10 tip. */
+function buildContributorParts(entry: Entry): string[] {
+  const rev = entry.published_revision;
+  const parts: string[] = [];
+  if (rev.reviewer_handle?.trim()) parts.push(`Reviewed by ${rev.reviewer_handle.trim()}`);
+  if (rev.author_handle?.trim()) parts.push(`Edited by ${rev.author_handle.trim()}`);
+  const src = rev.provenance[0]?.source_type;
+  if (src) parts.push(`Source: ${SOURCE_LABELS[src] ?? src.replace(/_/g, " ")}`);
+  if (parts.length > 0 && rev.licence_spdx) parts.push(rev.licence_spdx);
+  return parts;
+}
+
+/** Word screen: M2 TTS, M3 chips, M7 chrome, copy/toast/haptic, M9 a11y, M10 tip, credits card. */
 export function WordScreen({
   entryId,
   store = localStore,
@@ -40,6 +60,8 @@ export function WordScreen({
   const [senseIdx, setSenseIdx] = useState(0);
   const [saved, setSaved] = useState(false);
   const [showTip, setShowTip] = useState(false);
+  const [ttsAvailable, setTtsAvailable] = useState(false);
+  const [voiceNotice, setVoiceNotice] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const savedTouchedRef = useRef(false);
@@ -54,8 +76,34 @@ export function WordScreen({
       void store.addRecent(entry.entry_id);
     }
     void store.hasSeenLegendTip().then((seen) => active && setShowTip(!seen));
+    let retryTimer: ReturnType<typeof setTimeout> | null = null;
+    const probeVoices = (retried: boolean) => {
+      Speech.getAvailableVoicesAsync().then(
+        (voices) => {
+          if (!active) return;
+          const hasHindi = voices.some((v) => v.language.toLowerCase().startsWith("hi"));
+          setTtsAvailable(hasHindi);
+          if (hasHindi) return;
+          if (voices.length === 0 && !retried) {
+            retryTimer = setTimeout(() => probeVoices(true), VOICE_RETRY_MS);
+            return;
+          }
+          // Settings takes over this one-time Hindi voice notice in PR 15.
+          void store.hasSeenHindiVoiceNotice().then((seen) => {
+            if (!active || seen) return;
+            setVoiceNotice(true);
+            void store.markHindiVoiceNoticeSeen();
+          });
+        },
+        () => {
+          if (active) setTtsAvailable(false);
+        },
+      );
+    };
+    probeVoices(false);
     return () => {
       active = false;
+      if (retryTimer) clearTimeout(retryTimer);
       if (timerRef.current) clearTimeout(timerRef.current);
     };
   }, [entry?.entry_id, store]);
@@ -92,7 +140,19 @@ export function WordScreen({
   };
 
   const sense = senses[senseIdx] ?? senses[0];
+  const contributorParts = entry ? buildContributorParts(entry) : [];
   const card = [s.card, { backgroundColor: c.surface, borderColor: c.hairline }];
+  const speakBtn = (text: string) =>
+    ttsAvailable ? (
+      <Pressable
+        accessibilityRole="button"
+        accessibilityLabel={`Play ${text}`}
+        onPress={() => Speech.speak(text, { language: "hi-IN" })}
+        style={[s.btn, s.copyBtn, { borderColor: c.fieldBorder, backgroundColor: c.surface2 }]}
+      >
+        <Text style={[s.b6, { color: c.primary, fontSize: 15 }]}>🔊</Text>
+      </Pressable>
+    ) : null;
   const copyBtn = (text: string, label: string) => (
     <Pressable
       accessibilityRole="button"
@@ -114,7 +174,10 @@ export function WordScreen({
           {item.gender ? ` · ${GENDER[item.gender]}` : ""}
         </Text>
       </View>
-      {copyBtn(item.devanagari, `Copy ${item.devanagari}`)}
+      <View style={s.row}>
+        {speakBtn(item.devanagari)}
+        {copyBtn(item.devanagari, `Copy ${item.devanagari}`)}
+      </View>
     </View>
   );
 
@@ -220,6 +283,17 @@ export function WordScreen({
             </View>
           )}
 
+          {voiceNotice && (
+            <View
+              accessibilityLiveRegion="polite"
+              style={[s.tip, { backgroundColor: c.warnSoft, borderColor: c.warn }]}
+            >
+              <Text style={{ color: c.text, fontSize: 13, flex: 1 }}>
+                Hindi voice: not installed — open phone settings
+              </Text>
+            </View>
+          )}
+
           <View style={card}>
             <Text style={[s.eyebrow, { color: c.text2 }]}>FORMAL HINDI</Text>
             {hindiRow(sense.formal_hindi, 28, true)}
@@ -262,7 +336,8 @@ export function WordScreen({
             <Text style={{ color: c.text, fontSize: 14, marginTop: 4 }}>
               {sense.example.english}
             </Text>
-            <View style={{ marginTop: 10, alignSelf: "flex-start" }}>
+            <View style={[s.row, { marginTop: 10, alignSelf: "flex-start" }]}>
+              {speakBtn(sense.example.hindi_devanagari)}
               {copyBtn(sense.example.hindi_devanagari, "Copy example")}
             </View>
           </View>
@@ -273,6 +348,15 @@ export function WordScreen({
               <Text style={{ color: c.text, fontSize: 14, marginTop: 4 }}>{sense.usage_note}</Text>
             </View>
           ) : null}
+
+          {contributorParts.length > 0 && (
+            <View style={card}>
+              <Text style={[s.sec, { color: c.text2 }]}>Contributor</Text>
+              <Text style={{ color: c.text2, fontSize: 13, marginTop: 2 }}>
+                {contributorParts.join(" · ")}
+              </Text>
+            </View>
+          )}
         </ScrollView>
       )}
 

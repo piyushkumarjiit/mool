@@ -26,6 +26,10 @@ vi.mock("expo-haptics", () => ({
   impactAsync: async () => {},
   ImpactFeedbackStyle: { Light: "light" },
 }));
+vi.mock("expo-speech", () => ({
+  speak: vi.fn(),
+  getAvailableVoicesAsync: async () => [],
+}));
 vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
 }));
