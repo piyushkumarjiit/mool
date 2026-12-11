@@ -1,6 +1,6 @@
 import { createElement, type ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
 
 const slots: unknown[] = [];
@@ -172,6 +172,9 @@ describe("Word page (PR 14)", () => {
     lastInput = null;
     extraMultiSense = false;
   });
+  afterEach(() => {
+    vi.useRealTimers();
+  });
 
   it("renders single-sense and multi-sense entries, switching content on sense chips", async () => {
     render(createElement(WordScreen, { entryId: ID_HOSP }));
@@ -339,6 +342,51 @@ describe("Word page (PR 14)", () => {
     await flush();
     const html2 = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
     expect(html2).not.toContain("Hindi voice: not installed — open phone settings");
+  });
+
+  it("treats a voice lookup error as unknown: no notice, not marked, no Play buttons", async () => {
+    vi.useFakeTimers();
+    voicesMock.mockRejectedValue(new Error("TTS engine unavailable"));
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    await vi.advanceTimersByTimeAsync(5000);
+    const html = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    await vi.advanceTimersByTimeAsync(5000);
+    expect(html).not.toContain("Hindi voice: not installed");
+    expect(pressables.some((p) => p.label.startsWith("Play "))).toBe(false);
+    expect(await store.hasSeenHindiVoiceNotice()).toBe(false);
+  });
+
+  it("re-probes an empty voice list and shows Play buttons when the Hindi voice appears", async () => {
+    vi.useFakeTimers();
+    voicesMock.mockResolvedValueOnce([]);
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    await vi.advanceTimersByTimeAsync(0);
+    expect(voicesMock).toHaveBeenCalledTimes(1);
+    await vi.advanceTimersByTimeAsync(2000);
+    expect(voicesMock).toHaveBeenCalledTimes(2);
+    const html = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    expect(html).not.toContain("Hindi voice: not installed");
+    expect(pressables.some((p) => p.label === "Play चिकित्सालय")).toBe(true);
+    expect(await store.hasSeenHindiVoiceNotice()).toBe(false);
+  });
+
+  it("shows and marks the Hindi voice notice only after the re-probe is also empty", async () => {
+    vi.useFakeTimers();
+    voicesMock.mockResolvedValue([]);
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    await vi.advanceTimersByTimeAsync(0);
+    expect(await store.hasSeenHindiVoiceNotice()).toBe(false);
+    expect(render(createElement(WordScreen, { entryId: ID_HOSP, store }))).not.toContain(
+      "Hindi voice: not installed",
+    );
+    await vi.advanceTimersByTimeAsync(2000);
+    const html = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    expect(html).toContain("Hindi voice: not installed — open phone settings");
+    expect(pressables.some((p) => p.label.startsWith("Play "))).toBe(false);
+    expect(await store.hasSeenHindiVoiceNotice()).toBe(true);
   });
 
   it("renders contributor card for entries with contributor data and hides it without", async () => {

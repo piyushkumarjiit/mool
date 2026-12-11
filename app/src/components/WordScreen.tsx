@@ -27,6 +27,7 @@ const SOURCE_LABELS: Record<string, string> = {
   expert_original: "Expert original",
   monier_williams: "Monier-Williams",
 };
+const VOICE_RETRY_MS = 1500;
 const sortSenses = (e: Entry): Sense[] =>
   [...e.published_revision.payload.senses].sort((a, b) => a.sense_order - b.sense_order);
 
@@ -75,22 +76,34 @@ export function WordScreen({
       void store.addRecent(entry.entry_id);
     }
     void store.hasSeenLegendTip().then((seen) => active && setShowTip(!seen));
-    void Speech.getAvailableVoicesAsync()
-      .catch(() => [] as Speech.Voice[])
-      .then((voices) => {
-        if (!active) return;
-        const hasHindi = voices.some((v) => v.language.toLowerCase().startsWith("hi"));
-        setTtsAvailable(hasHindi);
-        if (hasHindi) return;
-        // Settings takes over this one-time Hindi voice notice in PR 15.
-        void store.hasSeenHindiVoiceNotice().then((seen) => {
-          if (!active || seen) return;
-          setVoiceNotice(true);
-          void store.markHindiVoiceNoticeSeen();
-        });
-      });
+    let retryTimer: ReturnType<typeof setTimeout> | null = null;
+    const probeVoices = (retried: boolean) => {
+      Speech.getAvailableVoicesAsync().then(
+        (voices) => {
+          if (!active) return;
+          const hasHindi = voices.some((v) => v.language.toLowerCase().startsWith("hi"));
+          setTtsAvailable(hasHindi);
+          if (hasHindi) return;
+          if (voices.length === 0 && !retried) {
+            retryTimer = setTimeout(() => probeVoices(true), VOICE_RETRY_MS);
+            return;
+          }
+          // Settings takes over this one-time Hindi voice notice in PR 15.
+          void store.hasSeenHindiVoiceNotice().then((seen) => {
+            if (!active || seen) return;
+            setVoiceNotice(true);
+            void store.markHindiVoiceNoticeSeen();
+          });
+        },
+        () => {
+          if (active) setTtsAvailable(false);
+        },
+      );
+    };
+    probeVoices(false);
     return () => {
       active = false;
+      if (retryTimer) clearTimeout(retryTimer);
       if (timerRef.current) clearTimeout(timerRef.current);
     };
   }, [entry?.entry_id, store]);
