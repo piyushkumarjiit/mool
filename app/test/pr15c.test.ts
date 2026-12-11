@@ -341,4 +341,38 @@ describe("PR 15c Theme & show roman transliteration", () => {
     expect(prefs?.showTransliteration).toBe(false);
     expect(await store.getThemePreference()).toBe("light");
   });
+
+  it("finishes hydration with defaults when preference storage fails", async () => {
+    const failing = {
+      getItem: async () => {
+        throw new Error("disk full");
+      },
+      setItem: async () => {
+        throw new Error("disk full");
+      },
+      removeItem: async () => {},
+    };
+    const store = createLocalStore(failing);
+    colorScheme.current = "dark";
+
+    let prefs: PreferencesValue | undefined;
+    const Probe = () => {
+      prefs = usePreferences();
+      return null;
+    };
+    renderWith(store, createElement(Probe));
+    expect(prefs?.hydrated).toBe(false);
+    await flush();
+
+    renderWith(store, createElement(Probe));
+    expect(prefs?.hydrated).toBe(true);
+    expect(prefs?.themePreference).toBe("system");
+    expect(prefs?.theme.colors.bg).toBe(DARK_COLORS.bg);
+    expect(prefs?.showTransliteration).toBe(true);
+
+    prefs?.setShowTransliteration(false);
+    await flush();
+    renderWith(store, createElement(Probe));
+    expect(prefs?.showTransliteration).toBe(false);
+  });
 });

@@ -30,14 +30,16 @@ export function PreferencesProvider({
 
   useEffect(() => {
     let active = true;
-    void Promise.all([store.getThemePreference(), store.getShowTransliteration()]).then(
-      ([p, s]) => {
+    void Promise.all([store.getThemePreference(), store.getShowTransliteration()])
+      .then(([p, s]) => {
         if (!active) return;
         if (!userSet.current.theme) setThemePrefState(p);
         if (!userSet.current.translit) setShowTranslitState(s);
-        setHydrated(true);
-      },
-    );
+      })
+      .catch(() => {})
+      .finally(() => {
+        if (active) setHydrated(true);
+      });
     return () => {
       active = false;
     };
@@ -51,12 +53,12 @@ export function PreferencesProvider({
     setThemePreference: (pref) => {
       userSet.current.theme = true;
       setThemePrefState(pref);
-      void store.setThemePreference(pref);
+      store.setThemePreference(pref).catch(() => {});
     },
     setShowTransliteration: (show) => {
       userSet.current.translit = true;
       setShowTranslitState(show);
-      void store.setShowTransliteration(show);
+      store.setShowTransliteration(show).catch(() => {});
     },
   };
 
