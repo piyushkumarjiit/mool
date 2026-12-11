@@ -42,7 +42,7 @@ function buildContributorParts(entry: Entry): string[] {
   return parts;
 }
 
-/** Word detail screen: M3 sense chips, M7 chrome, copy/toast/haptic, M9 a11y, M10 tip. */
+/** Word screen: M2 TTS, M3 chips, M7 chrome, copy/toast/haptic, M9 a11y, M10 tip, credits card. */
 export function WordScreen({
   entryId,
   store = localStore,
