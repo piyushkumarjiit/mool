@@ -12,6 +12,8 @@ const KEYS = {
   recents: "mool:recents:v1",
   theme: "mool:theme:v1",
   legendTipSeen: "mool:legendTipSeen:v1",
+  // Settings takes over the one-time Hindi voice notice in PR 15.
+  hindiVoiceNoticeSeen: "mool:hindiVoiceNoticeSeen:v1",
 } as const;
 const MAX_RECENTS = 50;
 
@@ -50,6 +52,8 @@ export interface LocalStore {
   setThemePreference(pref: ThemePreference): Promise<void>;
   hasSeenLegendTip(): Promise<boolean>;
   markLegendTipSeen(): Promise<void>;
+  hasSeenHindiVoiceNotice(): Promise<boolean>;
+  markHindiVoiceNoticeSeen(): Promise<void>;
 }
 
 /** Create a local store backed by AsyncStorage (or an injected KeyValueStorage). */
@@ -87,6 +91,8 @@ export function createLocalStore(storage: KeyValueStorage = AsyncStorage): Local
     setThemePreference: (pref) => storage.setItem(KEYS.theme, pref),
     hasSeenLegendTip: async () => (await storage.getItem(KEYS.legendTipSeen)) === "1",
     markLegendTipSeen: () => storage.setItem(KEYS.legendTipSeen, "1"),
+    hasSeenHindiVoiceNotice: async () => (await storage.getItem(KEYS.hindiVoiceNoticeSeen)) === "1",
+    markHindiVoiceNoticeSeen: () => storage.setItem(KEYS.hindiVoiceNoticeSeen, "1"),
   };
 }
 

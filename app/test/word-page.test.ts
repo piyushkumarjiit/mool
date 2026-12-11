@@ -24,16 +24,28 @@ vi.mock("react", async (importOriginal) => {
   };
 });
 
-const { pushMock, setStringMock, impactMock, announceMock } = vi.hoisted(() => ({
-  pushMock: vi.fn(),
-  setStringMock: vi.fn<(text: string) => Promise<boolean>>(async () => true),
-  impactMock: vi.fn(async () => {}),
-  announceMock: vi.fn(),
-}));
-const pressables: Array<{ label: string; onPress?: (() => void) | undefined }> = [];
+const { pushMock, setStringMock, impactMock, announceMock, speakMock, voicesMock } = vi.hoisted(
+  () => ({
+    pushMock: vi.fn(),
+    setStringMock: vi.fn<(text: string) => Promise<boolean>>(async () => true),
+    impactMock: vi.fn(async () => {}),
+    announceMock: vi.fn(),
+    speakMock: vi.fn(),
+    voicesMock: vi.fn(async () => [
+      { identifier: "hi-in", name: "Lekha", quality: "Default", language: "hi-IN" },
+    ]),
+  }),
+);
+const pressables: Array<{ label: string; onPress?: (() => void) | undefined; style?: unknown }> =
+  [];
 let routeParams: Record<string, string> = {};
 let lastInput: { onSubmitEditing?: () => void } | null = null;
 let extraMultiSense = false;
+
+vi.mock("expo-speech", () => ({
+  speak: speakMock,
+  getAvailableVoicesAsync: voicesMock,
+}));
 
 vi.mock("expo-router", () => ({
   useRouter: () => ({ push: pushMock, back: vi.fn() }),
@@ -58,8 +70,13 @@ vi.mock("react-native", () => ({
     lastInput = p;
     return createElement("input", { value: p.value, readOnly: true });
   },
-  Pressable: (p: { children?: ReactNode; accessibilityLabel?: string; onPress?: () => void }) => {
-    pressables.push({ label: p.accessibilityLabel ?? "", onPress: p.onPress });
+  Pressable: (p: {
+    children?: ReactNode;
+    accessibilityLabel?: string;
+    onPress?: () => void;
+    style?: unknown;
+  }) => {
+    pressables.push({ label: p.accessibilityLabel ?? "", onPress: p.onPress, style: p.style });
     return createElement("button", { "aria-label": p.accessibilityLabel }, p.children);
   },
   Share: { share: vi.fn(async () => ({ action: "sharedAction" })) },
@@ -88,6 +105,9 @@ vi.mock("../src/snapshot/loader.js", async (importOriginal) => {
             transliteration_simple: "adhikosh",
             gender: "m" as const,
           },
+          alt_formal_hindi: [
+            { devanagari: "बैंक", transliteration_simple: "baink", gender: "m" as const },
+          ],
         },
         {
           ...s0,
@@ -113,6 +133,9 @@ vi.mock("../src/snapshot/loader.js", async (importOriginal) => {
             headword_norm: "bank",
             published_revision: {
               ...base.published_revision,
+              author_handle: null,
+              reviewer_handle: null,
+              provenance: [],
               payload: { schema_version: 1 as const, headword: "bank", senses },
             },
           },
@@ -142,6 +165,9 @@ describe("Word page (PR 14)", () => {
     slots.length = 0;
     cursor = 0;
     vi.clearAllMocks();
+    voicesMock.mockResolvedValue([
+      { identifier: "hi-in", name: "Lekha", quality: "Default", language: "hi-IN" },
+    ]);
     routeParams = {};
     lastInput = null;
     extraMultiSense = false;
@@ -267,5 +293,65 @@ describe("Word page (PR 14)", () => {
     expect(impactMock).not.toHaveBeenCalled();
     expect(announceMock).not.toHaveBeenCalled();
     expect(render(createElement(WordScreen, { entryId: ID_HOSP, store }))).not.toContain("Copied");
+  });
+
+  it("renders 44px Play <word> buttons for formal, alt formal, and example, and speaks hi-IN", async () => {
+    extraMultiSense = true;
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(WordScreen, { entryId: ID_MULTI, store }));
+    await flush();
+    render(createElement(WordScreen, { entryId: ID_MULTI, store }));
+    const exampleText = "रोगी को तुरंत चिकित्सालय ले जाया गया।";
+    const expectedLabels = ["Play अधिकोष", "Play बैंक", `Play ${exampleText}`];
+    for (const label of expectedLabels) {
+      const btn = pressables.find((p) => p.label === label);
+      expect(btn).toBeDefined();
+      const styles = (Array.isArray(btn?.style) ? btn.style : [btn?.style]).filter(
+        Boolean,
+      ) as Array<{
+        minWidth?: number;
+        minHeight?: number;
+      }>;
+      expect(styles.some((st) => (st.minWidth ?? 0) >= 44 && (st.minHeight ?? 0) >= 44)).toBe(true);
+    }
+    press("Play अधिकोष");
+    press("Play बैंक");
+    press(`Play ${exampleText}`);
+    expect(speakMock).toHaveBeenNthCalledWith(1, "अधिकोष", { language: "hi-IN" });
+    expect(speakMock).toHaveBeenNthCalledWith(2, "बैंक", { language: "hi-IN" });
+    expect(speakMock).toHaveBeenNthCalledWith(3, exampleText, { language: "hi-IN" });
+  });
+
+  it("hides Play buttons and shows the Hindi voice notice once when no Hindi voice exists", async () => {
+    voicesMock.mockResolvedValue([
+      { identifier: "en", name: "Sam", quality: "Default", language: "en-US" },
+    ]);
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    await flush();
+    const html1 = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    expect(html1).toContain("Hindi voice: not installed — open phone settings");
+    expect(pressables.some((p) => p.label.startsWith("Play "))).toBe(false);
+    expect(await store.hasSeenHindiVoiceNotice()).toBe(true);
+
+    slots.length = 0;
+    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    await flush();
+    const html2 = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    expect(html2).not.toContain("Hindi voice: not installed — open phone settings");
+  });
+
+  it("renders contributor card for entries with contributor data and hides it without", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    const hospHtml = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    expect(hospHtml).toContain("Contributor");
+    expect(hospHtml).toContain("Reviewed by rev_bob");
+    expect(hospHtml).toContain("Edited by ed_alice");
+    expect(hospHtml).toContain("Source: Wiktionary");
+
+    slots.length = 0;
+    extraMultiSense = true;
+    const noContribHtml = render(createElement(WordScreen, { entryId: ID_MULTI, store }));
+    expect(noContribHtml).not.toContain("Contributor");
   });
 });
