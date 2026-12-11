@@ -26,7 +26,7 @@ vi.mock("react", async (importOriginal) => {
 
 const { pushMock, setStringMock, impactMock, announceMock } = vi.hoisted(() => ({
   pushMock: vi.fn(),
-  setStringMock: vi.fn(async (_text: string) => true),
+  setStringMock: vi.fn<(text: string) => Promise<boolean>>(async () => true),
   impactMock: vi.fn(async () => {}),
   announceMock: vi.fn(),
 }));
