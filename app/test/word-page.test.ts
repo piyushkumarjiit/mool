@@ -18,13 +18,17 @@ vi.mock("react", async (importOriginal) => {
           (slots[i] = typeof n === "function" ? (n as (p: unknown) => unknown)(slots[i]) : n),
       ];
     },
+    useEffect: (effect: () => unknown) => {
+      effect();
+    },
   };
 });
 
-const { pushMock, setStringMock, impactMock } = vi.hoisted(() => ({
+const { pushMock, setStringMock, impactMock, announceMock } = vi.hoisted(() => ({
   pushMock: vi.fn(),
-  setStringMock: vi.fn(async () => true),
+  setStringMock: vi.fn(async (_text: string) => true),
   impactMock: vi.fn(async () => {}),
+  announceMock: vi.fn(),
 }));
 const pressables: Array<{ label: string; onPress?: (() => void) | undefined }> = [];
 let routeParams: Record<string, string> = {};
@@ -44,6 +48,7 @@ vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
 }));
 vi.mock("react-native", () => ({
+  AccessibilityInfo: { announceForAccessibility: announceMock },
   View: (p: { children?: ReactNode; accessibilityLiveRegion?: string }) =>
     createElement("div", { "aria-live": p.accessibilityLiveRegion }, p.children),
   ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
@@ -130,6 +135,7 @@ const render = (node: ReactNode) => {
   return renderToStaticMarkup(createElement(SnapshotProvider, null, node));
 };
 const press = (lbl: string) => pressables.find((p) => p.label === lbl)?.onPress?.();
+const flush = () => new Promise((r) => setTimeout(r, 0));
 
 describe("Word page (PR 14)", () => {
   beforeEach(() => {
@@ -141,7 +147,9 @@ describe("Word page (PR 14)", () => {
     extraMultiSense = false;
   });
 
-  it("renders single-sense and multi-sense entries, switching content on sense chips", () => {
+  it("renders single-sense and multi-sense entries, switching content on sense chips", async () => {
+    render(createElement(WordScreen, { entryId: ID_HOSP }));
+    await flush();
     const html = render(createElement(WordScreen, { entryId: ID_HOSP }));
     for (const s of [
       "hospital",
@@ -173,10 +181,10 @@ describe("Word page (PR 14)", () => {
   });
 
   it("copies with haptic/toast, toggles saved state, dismisses tip, and opens from search", async () => {
-    const flush = () => new Promise((r) => setTimeout(r, 0));
     const store = createLocalStore(new MemoryStorage());
     render(createElement(WordScreen, { entryId: ID_HOSP, store }));
     press("Copy चिकित्सालय");
+    await flush();
     expect(setStringMock).toHaveBeenCalledWith("चिकित्सालय");
     expect(impactMock).toHaveBeenCalledWith("light");
     expect(render(createElement(WordScreen, { entryId: ID_HOSP, store }))).toContain(
@@ -211,5 +219,53 @@ describe("Word page (PR 14)", () => {
     const wordHtml = render(createElement(WordRoute));
     expect(wordHtml).toContain("water");
     expect(wordHtml).toContain("जल");
+  });
+
+  it("keeps the legend tip hidden for returning users and shows it for new users only after load", async () => {
+    const seenStore = createLocalStore(new MemoryStorage());
+    await seenStore.markLegendTipSeen();
+    expect(render(createElement(WordScreen, { entryId: ID_HOSP, store: seenStore }))).not.toContain(
+      "Formal Hindi is standard written",
+    );
+    await flush();
+    expect(render(createElement(WordScreen, { entryId: ID_HOSP, store: seenStore }))).not.toContain(
+      "Formal Hindi is standard written",
+    );
+
+    slots.length = 0;
+    const newStore = createLocalStore(new MemoryStorage());
+    render(createElement(WordScreen, { entryId: ID_HOSP, store: newStore }));
+    await flush();
+    expect(render(createElement(WordScreen, { entryId: ID_HOSP, store: newStore }))).toContain(
+      "Formal Hindi is standard written",
+    );
+  });
+
+  it("keeps a Save tapped before the saved-state read resolves", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    press("Save word");
+    await flush();
+    expect(await store.isSaved(ID_HOSP)).toBe(true);
+    expect(render(createElement(WordScreen, { entryId: ID_HOSP, store }))).toContain("Saved ★");
+  });
+
+  it("announces a successful copy and gives no confirmation when the clipboard write fails", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    press("Copy चिकित्सालय");
+    await flush();
+    expect(announceMock).toHaveBeenCalledWith("Copied चिकित्सालय");
+
+    slots.length = 0;
+    vi.clearAllMocks();
+    setStringMock.mockRejectedValueOnce(new Error("clipboard unavailable"));
+    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    press("Copy चिकित्सालय");
+    await flush();
+    expect(setStringMock).toHaveBeenCalledWith("चिकित्सालय");
+    expect(impactMock).not.toHaveBeenCalled();
+    expect(announceMock).not.toHaveBeenCalled();
+    expect(render(createElement(WordScreen, { entryId: ID_HOSP, store }))).not.toContain("Copied");
   });
 });

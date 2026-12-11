@@ -4,6 +4,7 @@ import * as Haptics from "expo-haptics";
 import { useRouter } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import {
+  AccessibilityInfo,
   Pressable,
   ScrollView,
   Share,
@@ -38,17 +39,21 @@ export function WordScreen({
   const senses = entry ? sortSenses(entry) : [];
   const [senseIdx, setSenseIdx] = useState(0);
   const [saved, setSaved] = useState(false);
-  const [showTip, setShowTip] = useState(true);
+  const [showTip, setShowTip] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const savedTouchedRef = useRef(false);
 
   useEffect(() => {
     let active = true;
+    savedTouchedRef.current = false;
     if (entry) {
-      void store.isSaved(entry.entry_id).then((v) => active && setSaved(v));
+      void store
+        .isSaved(entry.entry_id)
+        .then((v) => active && !savedTouchedRef.current && setSaved(v));
       void store.addRecent(entry.entry_id);
     }
-    void store.hasSeenLegendTip().then((seen) => active && seen && setShowTip(false));
+    void store.hasSeenLegendTip().then((seen) => active && setShowTip(!seen));
     return () => {
       active = false;
       if (timerRef.current) clearTimeout(timerRef.current);
@@ -64,16 +69,23 @@ export function WordScreen({
   });
 
   const copy = (text: string) => {
-    void Clipboard.setStringAsync(text);
-    void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
-    setToast(`Copied ${text}`);
-    if (timerRef.current) clearTimeout(timerRef.current);
-    timerRef.current = setTimeout(() => setToast(null), 2000);
+    Clipboard.setStringAsync(text)
+      .then((ok) => {
+        if (!ok) return;
+        const message = `Copied ${text}`;
+        void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
+        AccessibilityInfo.announceForAccessibility(message);
+        setToast(message);
+        if (timerRef.current) clearTimeout(timerRef.current);
+        timerRef.current = setTimeout(() => setToast(null), 2000);
+      })
+      .catch(() => {});
   };
 
   const toggleSave = () => {
     if (!entry) return;
     const next = !saved;
+    savedTouchedRef.current = true;
     setSaved(next);
     void (next ? store.saveWord(entry.entry_id) : store.removeSavedWord(entry.entry_id));
     void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
@@ -265,10 +277,7 @@ export function WordScreen({
       )}
 
       {toast && (
-        <View
-          accessibilityLiveRegion="polite"
-          style={[s.toast, { backgroundColor: c.text, borderColor: c.border }]}
-        >
+        <View style={[s.toast, { backgroundColor: c.text, borderColor: c.border }]}>
           <Text style={[s.b6, { color: c.bg, fontSize: 13 }]}>{toast}</Text>
         </View>
       )}
