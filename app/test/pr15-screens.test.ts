@@ -29,7 +29,7 @@ const { pushMock, backMock, openSettingsMock, sendIntentMock, platform, voicesMo
     pushMock: vi.fn(),
     backMock: vi.fn(),
     openSettingsMock: vi.fn(async () => {}),
-    sendIntentMock: vi.fn(async (_action: string) => {}),
+    sendIntentMock: vi.fn<(action: string) => Promise<void>>(async () => {}),
     platform: { OS: "android" as "android" | "ios" },
     voicesMock: vi.fn(async () => [{ identifier: "hi", name: "Lekha", language: "hi-IN" }]),
     alertMock: vi.fn(),
