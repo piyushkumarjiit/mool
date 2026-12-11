@@ -1,15 +1,15 @@
 import type { Entry } from "@mool/schema";
 import { useRouter } from "expo-router";
 import { useRef } from "react";
-import { Pressable, SectionList, StyleSheet, Text, View, useColorScheme } from "react-native";
+import { Pressable, SectionList, StyleSheet, Text, View } from "react-native";
 import { buildAllWordsSections, type WordSection } from "../search/searchModel";
 import { useSnapshot } from "../snapshot/SnapshotContext";
-import { getTheme, resolveThemeMode } from "../theme/tokens";
+import { usePreferences } from "../theme/PreferencesContext";
 
 /** All words, A–Z screen with alphabetical section index from the offline snapshot. */
 export default function AllWordsScreen() {
   const router = useRouter();
-  const theme = getTheme(resolveThemeMode("system", useColorScheme()));
+  const { theme } = usePreferences();
   const c = theme.colors;
   const sections = buildAllWordsSections(useSnapshot().entries);
   const total = sections.reduce((sum, sec) => sum + sec.data.length, 0);

@@ -12,12 +12,11 @@ import {
   StyleSheet,
   Text,
   View,
-  useColorScheme,
   type TextStyle,
 } from "react-native";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { localStore, type LocalStore } from "../store/localStore";
-import { getTheme, resolveThemeMode } from "../theme/tokens";
+import { usePreferences } from "../theme/PreferencesContext";
 
 const GENDER: Record<string, string> = { m: "masculine", f: "feminine", mf: "m/f" };
 const SOURCE_LABELS: Record<string, string> = {
@@ -51,7 +50,7 @@ export function WordScreen({
   store?: LocalStore;
 }) {
   const router = useRouter();
-  const theme = getTheme(resolveThemeMode("system", useColorScheme()));
+  const { theme, showTransliteration } = usePreferences();
   const c = theme.colors;
   const entry = useSnapshot().entries.find(
     (item) => item.entry_id === entryId && !item.is_archived,
@@ -155,23 +154,28 @@ export function WordScreen({
       <Text style={[s.b6, { color: c.primary, fontSize: 13 }]}>Copy</Text>
     </Pressable>
   );
-  const hindiRow = (item: FormalHindi, sz: number, bold = false) => (
-    <View key={item.devanagari} style={s.answerRow}>
-      <View style={s.wordCol}>
-        <Text accessibilityLanguage="hi-IN" style={hi(sz, bold)}>
-          {item.devanagari}
-        </Text>
-        <Text style={[s.it, { color: c.text2 }]}>
-          {item.transliteration_simple}
-          {item.gender ? ` · ${GENDER[item.gender]}` : ""}
-        </Text>
+  const hindiRow = (item: FormalHindi, sz: number, bold = false) => {
+    const meta = [
+      showTransliteration ? item.transliteration_simple : "",
+      item.gender ? GENDER[item.gender] : "",
+    ]
+      .filter(Boolean)
+      .join(" · ");
+    return (
+      <View key={item.devanagari} style={s.answerRow}>
+        <View style={s.wordCol}>
+          <Text accessibilityLanguage="hi-IN" style={hi(sz, bold)}>
+            {item.devanagari}
+          </Text>
+          {meta ? <Text style={[s.it, { color: c.text2 }]}>{meta}</Text> : null}
+        </View>
+        <View style={s.row}>
+          {speakBtn(item.devanagari)}
+          {copyBtn(item.devanagari, `Copy ${item.devanagari}`)}
+        </View>
       </View>
-      <View style={s.row}>
-        {speakBtn(item.devanagari)}
-        {copyBtn(item.devanagari, `Copy ${item.devanagari}`)}
-      </View>
-    </View>
-  );
+    );
+  };
 
   return (
     <View style={[s.f1, { backgroundColor: c.bg }]}>
@@ -191,7 +195,9 @@ export function WordScreen({
               accessibilityLabel={`Share ${entry.headword}`}
               onPress={() =>
                 void Share.share({
-                  message: `${entry.headword} — ${sense.formal_hindi.devanagari} (${sense.formal_hindi.transliteration_simple})`,
+                  message: showTransliteration
+                    ? `${entry.headword} — ${sense.formal_hindi.devanagari} (${sense.formal_hindi.transliteration_simple})`
+                    : `${entry.headword} — ${sense.formal_hindi.devanagari}`,
                 }).catch(() => {})
               }
               style={[s.btn, s.px10]}
@@ -296,7 +302,8 @@ export function WordScreen({
                     {item.devanagari}
                   </Text>
                   <Text style={{ color: c.text2, fontSize: 14 }}>
-                    {item.roman} · {item.kind === "english_loan" ? "English loan" : "Everyday"}
+                    {showTransliteration ? `${item.roman} · ` : ""}
+                    {item.kind === "english_loan" ? "English loan" : "Everyday"}
                   </Text>
                   {item.note ? (
                     <Text style={{ color: c.text2, fontSize: 13 }}>{item.note}</Text>
@@ -311,9 +318,11 @@ export function WordScreen({
             <Text accessibilityLanguage="hi-IN" style={hi(18)}>
               {sense.example.hindi_devanagari}
             </Text>
-            <Text style={[s.it, { color: c.text2 }]}>
-              {sense.example.hindi_transliteration_simple}
-            </Text>
+            {showTransliteration && (
+              <Text style={[s.it, { color: c.text2 }]}>
+                {sense.example.hindi_transliteration_simple}
+              </Text>
+            )}
             <Text style={{ color: c.text, fontSize: 14, marginTop: 4 }}>
               {sense.example.english}
             </Text>

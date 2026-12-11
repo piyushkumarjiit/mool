@@ -29,7 +29,11 @@ export function splitMatchedPrefix(
 }
 
 /** Return a reverse-lookup subtitle (heard Hindi or formal Hindi) for a hit. */
-export function getReverseSubtitle(entry: Entry, query: string): string | null {
+export function getReverseSubtitle(
+  entry: Entry,
+  query: string,
+  showTransliteration = true,
+): string | null {
   const q = query.trim().normalize("NFC").toLowerCase();
   for (const sense of entry.published_revision.payload.senses) {
     for (const ah of sense.also_heard) {
@@ -37,7 +41,7 @@ export function getReverseSubtitle(entry: Entry, query: string): string | null {
         ah.devanagari.normalize("NFC").toLowerCase().includes(q) ||
         ah.roman.toLowerCase().includes(q)
       ) {
-        return `${ah.devanagari} ${ah.roman}${ah.note ? ` · ${ah.note}` : ""}`;
+        return `${ah.devanagari}${showTransliteration ? ` ${ah.roman}` : ""}${ah.note ? ` · ${ah.note}` : ""}`;
       }
     }
     for (const fh of [sense.formal_hindi, ...sense.alt_formal_hindi]) {
@@ -45,7 +49,7 @@ export function getReverseSubtitle(entry: Entry, query: string): string | null {
         fh.devanagari.normalize("NFC").toLowerCase().includes(q) ||
         fh.transliteration_simple.toLowerCase().includes(q)
       ) {
-        return `${fh.devanagari} ${fh.transliteration_simple}`;
+        return `${fh.devanagari}${showTransliteration ? ` ${fh.transliteration_simple}` : ""}`;
       }
     }
   }
