@@ -84,12 +84,10 @@ export interface LocalStore {
   isSaved(entryId: string): Promise<boolean>;
   saveWord(entryId: string): Promise<string[]>;
   removeSavedWord(entryId: string): Promise<string[]>;
-  setSavedIds(ids: string[]): Promise<void>;
   restoreSavedWord(entryId: string, index: number): Promise<string[]>;
   getRecents(): Promise<string[]>;
   addRecent(entryId: string): Promise<string[]>;
   removeRecent(entryId: string): Promise<string[]>;
-  setRecents(ids: string[]): Promise<void>;
   restoreRecent(entryId: string, index: number): Promise<string[]>;
   clearRecents(): Promise<void>;
   getKeepHistory(): Promise<boolean>;
@@ -124,7 +122,6 @@ export function createLocalStore(storage: KeyValueStorage = AsyncStorage): Local
       await writeList(storage, KEYS.saved, next);
       return next;
     },
-    setSavedIds: (ids) => writeList(storage, KEYS.saved, ids),
     restoreSavedWord: (entryId, index) => insertAt(storage, KEYS.saved, entryId, index),
     getRecents: () => readList(storage, KEYS.recents),
     addRecent: async (entryId) => {
@@ -139,7 +136,6 @@ export function createLocalStore(storage: KeyValueStorage = AsyncStorage): Local
       await writeList(storage, KEYS.recents, next);
       return next;
     },
-    setRecents: (ids) => writeList(storage, KEYS.recents, ids),
     restoreRecent: (entryId, index) => insertAt(storage, KEYS.recents, entryId, index, MAX_RECENTS),
     clearRecents: () => storage.removeItem(KEYS.recents),
     getKeepHistory,

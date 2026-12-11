@@ -133,7 +133,8 @@ describe("PR 15b Saved, Recent, and N3 gestures", () => {
     expect(empty).toContain("works offline");
 
     const ordered = [e0!, e1!].sort((a, b) => b.headword.localeCompare(a.headword));
-    await store.setSavedIds(ordered.map((e) => e.entry_id));
+    await store.saveWord(ordered[1]!.entry_id);
+    await store.saveWord(ordered[0]!.entry_id);
     slots.length = 0;
     render(createElement(SavedScreen, { store }));
     await flush();
@@ -150,7 +151,8 @@ describe("PR 15b Saved, Recent, and N3 gestures", () => {
 
   it("defers swipe removal past release, allows swiping next row, and Undo restores", async () => {
     const store = createLocalStore(new MemoryStorage());
-    await store.setSavedIds([e0!.entry_id, e1!.entry_id]);
+    await store.saveWord(e1!.entry_id);
+    await store.saveWord(e0!.entry_id);
     render(createElement(SavedScreen, { store }));
     await flush();
     render(createElement(SavedScreen, { store }));
@@ -176,7 +178,7 @@ describe("PR 15b Saved, Recent, and N3 gestures", () => {
 
   it("Undo keeps words saved elsewhere after the list was loaded", async () => {
     const store = createLocalStore(new MemoryStorage());
-    await store.setSavedIds([e0!.entry_id]);
+    await store.saveWord(e0!.entry_id);
     render(createElement(SavedScreen, { store }));
     await flush();
     render(createElement(SavedScreen, { store }));
@@ -201,7 +203,7 @@ describe("PR 15b Saved, Recent, and N3 gestures", () => {
     expect(render(createElement(RecentScreen, { store }))).toContain("Search history is paused");
 
     await store.setKeepHistory(true);
-    await store.setRecents([e0!.entry_id]);
+    await store.addRecent(e0!.entry_id);
     slots.length = 0;
     render(createElement(RecentScreen, { store }));
     await flush();
