@@ -1,6 +1,6 @@
 import type { Entry } from "@mool/schema";
-import { useRouter } from "expo-router";
-import { useEffect, useRef, useState } from "react";
+import { useFocusEffect, useRouter } from "expo-router";
+import { useCallback, useEffect, useRef, useState } from "react";
 import {
   Animated,
   PanResponder,
@@ -114,18 +114,25 @@ function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: Local
   const [keepHistory, setKeepHistory] = useState(true);
   const [filter, setFilter] = useState("");
   const [sort, setSort] = useState<SortMode>("recent");
-  const [undo, setUndo] = useState<{ headword: string; prev: string[] } | null>(null);
+  const [undo, setUndo] = useState<{ entry: Entry; index: number } | null>(null);
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  useEffect(() => {
-    let active = true;
-    void (isSaved ? store.getSavedIds() : store.getRecents()).then((v) => active && setIds(v));
-    if (!isSaved) void store.getKeepHistory().then((k) => active && setKeepHistory(k));
-    return () => {
-      active = false;
+  useFocusEffect(
+    useCallback(() => {
+      let active = true;
+      void (isSaved ? store.getSavedIds() : store.getRecents()).then((v) => active && setIds(v));
+      if (!isSaved) void store.getKeepHistory().then((k) => active && setKeepHistory(k));
+      return () => {
+        active = false;
+      };
+    }, [isSaved, store]),
+  );
+  useEffect(
+    () => () => {
       if (timerRef.current) clearTimeout(timerRef.current);
-    };
-  }, [isSaved, store]);
+    },
+    [],
+  );
 
   const byId = new Map(entries.filter((e) => !e.is_archived).map((e) => [e.entry_id, e]));
   const items = ids.map((id) => byId.get(id)).filter((e): e is Entry => Boolean(e));
@@ -135,14 +142,18 @@ function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: Local
   const remove = (entry: Entry) => {
     setIds(ids.filter((id) => id !== entry.entry_id));
     void (isSaved ? store.removeSavedWord(entry.entry_id) : store.removeRecent(entry.entry_id));
-    setUndo({ headword: entry.headword, prev: ids });
+    setUndo({ entry, index: ids.indexOf(entry.entry_id) });
     resetTimer();
     timerRef.current = setTimeout(() => setUndo(null), 4000);
   };
   const restore = () => {
     if (!undo) return;
-    setIds(undo.prev);
-    void (isSaved ? store.setSavedIds(undo.prev) : store.setRecents(undo.prev));
+    const { entry_id } = undo.entry;
+    void (
+      isSaved
+        ? store.restoreSavedWord(entry_id, undo.index)
+        : store.restoreRecent(entry_id, undo.index)
+    ).then(setIds);
     setUndo(null);
     resetTimer();
   };
@@ -258,10 +269,12 @@ function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: Local
           accessibilityLiveRegion="polite"
           style={[s.undo, { backgroundColor: c.text, borderColor: c.border }]}
         >
-          <Text style={{ color: c.bg, fontSize: 13, flex: 1 }}>Removed “{undo.headword}”</Text>
+          <Text style={{ color: c.bg, fontSize: 13, flex: 1 }}>
+            Removed “{undo.entry.headword}”
+          </Text>
           <Pressable
             accessibilityRole="button"
-            accessibilityLabel={`Undo remove ${undo.headword}`}
+            accessibilityLabel={`Undo remove ${undo.entry.headword}`}
             onPress={restore}
           >
             <Text style={[s.b7, { color: c.primarySoft, fontSize: 13, paddingHorizontal: 8 }]}>

@@ -38,7 +38,10 @@ const { pushMock, backMock, timingDone, pans, pressables, inputs } = vi.hoisted(
   inputs: [] as Array<{ label: string; onChangeText?: ((t: string) => void) | undefined }>,
 }));
 
-vi.mock("expo-router", () => ({ useRouter: () => ({ push: pushMock, back: backMock }) }));
+vi.mock("expo-router", () => ({
+  useRouter: () => ({ push: pushMock, back: backMock }),
+  useFocusEffect: (effect: () => unknown) => effect(),
+}));
 vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
 }));
@@ -169,6 +172,25 @@ describe("PR 15b Saved, Recent, and N3 gestures", () => {
     await flush();
     expect(await store.getSavedIds()).toEqual([e1!.entry_id]);
     expect(fetchSpy).not.toHaveBeenCalled();
+  });
+
+  it("Undo keeps words saved elsewhere after the list was loaded", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    await store.setSavedIds([e0!.entry_id]);
+    render(createElement(SavedScreen, { store }));
+    await flush();
+    render(createElement(SavedScreen, { store }));
+
+    await store.saveWord(e1!.entry_id);
+    pans[0]!.onPanResponderRelease?.({}, { dx: -100, dy: 0 });
+    timingDone.shift()?.({ finished: true });
+    await flush();
+    expect(await store.getSavedIds()).toEqual([e1!.entry_id]);
+
+    render(createElement(SavedScreen, { store }));
+    pressables.find((p) => p.label.startsWith("Undo remove"))?.onPress?.();
+    await flush();
+    expect(await store.getSavedIds()).toEqual([e0!.entry_id, e1!.entry_id]);
   });
 
   it("Recent respects keepHistory pause state and supports remove + Undo", async () => {

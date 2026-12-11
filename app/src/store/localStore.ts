@@ -65,16 +65,32 @@ async function writeList(storage: KeyValueStorage, key: string, ids: string[]): 
   await storage.setItem(key, JSON.stringify(ids));
 }
 
+async function insertAt(
+  storage: KeyValueStorage,
+  key: string,
+  entryId: string,
+  index: number,
+  max = Infinity,
+): Promise<string[]> {
+  const rest = (await readList(storage, key)).filter((id) => id !== entryId);
+  rest.splice(Math.min(Math.max(index, 0), rest.length), 0, entryId);
+  const next = rest.slice(0, max);
+  await writeList(storage, key, next);
+  return next;
+}
+
 export interface LocalStore {
   getSavedIds(): Promise<string[]>;
   isSaved(entryId: string): Promise<boolean>;
   saveWord(entryId: string): Promise<string[]>;
   removeSavedWord(entryId: string): Promise<string[]>;
   setSavedIds(ids: string[]): Promise<void>;
+  restoreSavedWord(entryId: string, index: number): Promise<string[]>;
   getRecents(): Promise<string[]>;
   addRecent(entryId: string): Promise<string[]>;
   removeRecent(entryId: string): Promise<string[]>;
   setRecents(ids: string[]): Promise<void>;
+  restoreRecent(entryId: string, index: number): Promise<string[]>;
   clearRecents(): Promise<void>;
   getKeepHistory(): Promise<boolean>;
   setKeepHistory(keep: boolean): Promise<void>;
@@ -109,6 +125,7 @@ export function createLocalStore(storage: KeyValueStorage = AsyncStorage): Local
       return next;
     },
     setSavedIds: (ids) => writeList(storage, KEYS.saved, ids),
+    restoreSavedWord: (entryId, index) => insertAt(storage, KEYS.saved, entryId, index),
     getRecents: () => readList(storage, KEYS.recents),
     addRecent: async (entryId) => {
       const current = await readList(storage, KEYS.recents);
@@ -123,6 +140,7 @@ export function createLocalStore(storage: KeyValueStorage = AsyncStorage): Local
       return next;
     },
     setRecents: (ids) => writeList(storage, KEYS.recents, ids),
+    restoreRecent: (entryId, index) => insertAt(storage, KEYS.recents, entryId, index, MAX_RECENTS),
     clearRecents: () => storage.removeItem(KEYS.recents),
     getKeepHistory,
     setKeepHistory: (keep) => storage.setItem(KEYS.keepHistory, keep ? "1" : "0"),
