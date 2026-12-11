@@ -128,6 +128,15 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
                 </View>
                 <Text style={[s.b6, { color: c.text3, fontSize: 20 }]}>›</Text>
               </Pressable>
+              <Pressable
+                onPress={() => router.push("/recent")}
+                style={[s.lr, { borderTopWidth: 1, borderTopColor: c.hairline }]}
+              >
+                <View style={s.rm}>
+                  <Text style={[s.rt, { color: c.text }]}>Recent searches</Text>
+                </View>
+                <Text style={[s.b6, { color: c.text3, fontSize: 20 }]}>›</Text>
+              </Pressable>
             </View>
           </>
         )}

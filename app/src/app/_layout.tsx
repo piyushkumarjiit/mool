@@ -26,6 +26,7 @@ export default function RootLayout() {
       >
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="all-words" />
+        <Stack.Screen name="recent" />
         <Stack.Screen name="word/[id]" />
       </Stack>
     </SnapshotProvider>
