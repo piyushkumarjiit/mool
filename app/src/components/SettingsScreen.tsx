@@ -1,0 +1,290 @@
+import * as Speech from "expo-speech";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  Alert,
+  Linking,
+  Platform,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Switch,
+  Text,
+  TextInput,
+  View,
+  useColorScheme,
+} from "react-native";
+import { useSnapshot } from "../snapshot/SnapshotContext";
+import {
+  isValidProfileEmail,
+  isValidProfileName,
+  localStore,
+  type LocalStore,
+} from "../store/localStore";
+import { getTheme, resolveThemeMode } from "../theme/tokens";
+
+type RowProps = {
+  title: string;
+  sub?: string;
+  onPress?: () => void;
+  tone?: "danger" | "primary";
+  end?: ReactNode;
+  top?: boolean;
+  c: Colors;
+};
+
+type Colors = ReturnType<typeof getTheme>["colors"];
+
+function Row({ title, sub, onPress, tone, end, top, c }: RowProps) {
+  const color = tone === "danger" ? c.danger : tone === "primary" ? c.primary : c.text;
+  const style = [s.row, top && { borderTopWidth: 1, borderTopColor: c.hairline }];
+  const body = (
+    <>
+      <View style={s.f1}>
+        <Text style={[s.rt, { color }]}>{title}</Text>
+        {sub ? <Text style={[s.sub, { color: c.text2 }]}>{sub}</Text> : null}
+      </View>
+      {end}
+    </>
+  );
+  return onPress ? (
+    <Pressable onPress={onPress} style={style}>
+      {body}
+    </Pressable>
+  ) : (
+    <View style={style}>{body}</View>
+  );
+}
+
+/** Settings tab: reading/Hindi voice notice, dictionary offline state, history, local profile. */
+export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
+  const sys = useColorScheme();
+  const c = getTheme(resolveThemeMode("system", sys)).colors;
+  const { version, entries } = useSnapshot();
+  const [keepHistory, setKeepHistory] = useState(true);
+  const [voiceNotice, setVoiceNotice] = useState(false);
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const nameRef = useRef<{ focus: () => void } | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    void store.getKeepHistory().then((v) => active && setKeepHistory(v));
+    void store.getProfile().then((p) => {
+      if (!active) return;
+      setName(p.name);
+      setEmail(p.email);
+    });
+    let timer: ReturnType<typeof setTimeout> | null = null;
+    const probe = (retried: boolean) => {
+      Speech.getAvailableVoicesAsync().then(
+        (voices) => {
+          if (!active || voices.some((v) => v.language.toLowerCase().startsWith("hi"))) return;
+          if (voices.length === 0 && !retried) {
+            timer = setTimeout(() => probe(true), 2000);
+            return;
+          }
+          void store.hasSeenHindiVoiceNotice().then((seen) => {
+            if (!active || seen) return;
+            setVoiceNotice(true);
+            void store.markHindiVoiceNoticeSeen();
+          });
+        },
+        () => {},
+      );
+    };
+    probe(false);
+    return () => {
+      active = false;
+      if (timer) clearTimeout(timer);
+    };
+  }, [store]);
+
+  const updateProfile = (nextName: string, nextEmail: string) => {
+    setName(nextName);
+    setEmail(nextEmail);
+    void store.setProfile({
+      name: isValidProfileName(nextName) ? nextName : "",
+      email: isValidProfileEmail(nextEmail) ? nextEmail : "",
+    });
+  };
+  const profileErrs = [
+    !isValidProfileName(name) && "Name must be 50 characters or fewer without URLs.",
+    !isValidProfileEmail(email) && "Enter a valid email address or leave it blank.",
+  ].filter((e): e is string => Boolean(e));
+
+  const box = [s.box, { backgroundColor: c.surface, borderColor: c.hairline }];
+  const div = { borderTopWidth: 1, borderTopColor: c.hairline };
+  const chevron = <Text style={{ color: c.text3, fontSize: 18 }}>›</Text>;
+  const isIOS = Platform.OS === "ios";
+  const onOpenVoiceSettings = () => {
+    if (Platform.OS === "android")
+      void Linking.sendIntent("com.android.settings.TTS_SETTINGS").catch(() =>
+        Linking.openSettings(),
+      );
+    else void Linking.openSettings();
+  };
+  return (
+    <View style={[s.f1, { backgroundColor: c.bg }]}>
+      <View style={s.hdr}>
+        <Text accessibilityRole="header" style={[s.title, { color: c.text }]}>
+          Settings
+        </Text>
+      </View>
+      <ScrollView contentContainerStyle={s.content}>
+        <Text style={[s.sec, { color: c.text2 }]}>Reading</Text>
+        <View style={box}>
+          <Row c={c} title="Text size" sub="Follows your phone’s text size" />
+          <Row
+            c={c}
+            top
+            title="Hindi voice"
+            sub={
+              isIOS
+                ? "Add one in Settings › Accessibility › Spoken Content › Voices"
+                : "Uses your phone’s Hindi voice · works offline"
+            }
+            onPress={onOpenVoiceSettings}
+            end={chevron}
+          />
+        </View>
+        {voiceNotice && (
+          <Pressable
+            accessibilityLiveRegion="polite"
+            onPress={onOpenVoiceSettings}
+            style={[s.notice, { backgroundColor: c.warnSoft, borderColor: c.warn }]}
+          >
+            <Text style={{ color: c.text, fontSize: 13 }}>
+              {isIOS
+                ? "Hindi voice: not installed — open Settings › Accessibility › Spoken Content"
+                : "Hindi voice: not installed — open phone settings"}
+            </Text>
+          </Pressable>
+        )}
+
+        <Text style={[s.sec, { color: c.text2 }]}>Dictionary</Text>
+        <View style={box}>
+          <Row
+            c={c}
+            title={`Version ${version} · ${entries.length} words`}
+            sub="Offline dictionary ready. Everything works offline."
+          />
+        </View>
+
+        <Text style={[s.sec, { color: c.text2 }]}>History &amp; saved words</Text>
+        <View style={box}>
+          <Row
+            c={c}
+            title="Keep search history"
+            end={
+              <Switch
+                accessibilityLabel="Keep search history"
+                value={keepHistory}
+                onValueChange={(v) => (setKeepHistory(v), void store.setKeepHistory(v))}
+              />
+            }
+          />
+          <Row
+            c={c}
+            top
+            tone="danger"
+            title="Clear search history"
+            onPress={() =>
+              Alert.alert(
+                "Clear search history?",
+                "This removes recent searches from this phone.",
+                [
+                  { text: "Cancel", style: "cancel" },
+                  { text: "Clear", style: "destructive", onPress: () => void store.clearRecents() },
+                ],
+              )
+            }
+          />
+        </View>
+
+        <Text style={[s.sec, { color: c.text2 }]}>Your profile (optional)</Text>
+        <View style={box}>
+          <View style={s.field}>
+            <Text style={[s.rt, { color: c.text }]}>Name</Text>
+            <TextInput
+              ref={(r) => {
+                nameRef.current = r;
+              }}
+              value={name}
+              onChangeText={(v) => updateProfile(v, email)}
+              placeholder="Shown as credit if a change is accepted"
+              placeholderTextColor={c.text3}
+              textContentType="name"
+              autoComplete="name"
+              maxLength={50}
+              accessibilityLabel="Name"
+              style={[s.input, { color: c.text, borderColor: c.fieldBorder }]}
+            />
+          </View>
+          <View style={[s.field, div]}>
+            <Text style={[s.rt, { color: c.text }]}>Email</Text>
+            <TextInput
+              value={email}
+              onChangeText={(v) => updateProfile(name, v)}
+              placeholder="Never published"
+              placeholderTextColor={c.text3}
+              textContentType="emailAddress"
+              autoComplete="email"
+              keyboardType="email-address"
+              autoCapitalize="none"
+              accessibilityLabel="Email"
+              style={[s.input, { color: c.text, borderColor: c.fieldBorder }]}
+            />
+          </View>
+          <Row
+            c={c}
+            top
+            tone="primary"
+            title="Fill from my phone"
+            onPress={() => nameRef.current?.focus()}
+          />
+          {(name.length > 0 || email.length > 0) && (
+            <Row
+              c={c}
+              top
+              tone="danger"
+              title="Clear profile"
+              onPress={() => (setName(""), setEmail(""), void store.clearProfile())}
+            />
+          )}
+        </View>
+        {profileErrs.map((e) => (
+          <Text key={e} style={{ color: c.danger, fontSize: 13 }}>
+            {e}
+          </Text>
+        ))}
+        <Text style={{ color: c.text2, fontSize: 13 }}>
+          Stays on this phone. Sent only with feedback you choose to send.
+        </Text>
+
+        <Text style={[s.sec, { color: c.text2 }]}>About</Text>
+        <View style={box}>
+          <Row c={c} title="About Mool & attribution" sub="v0.1 · open source" />
+          <Row c={c} top title="Licences" sub="CC BY-SA 4.0 · Apache-2.0" />
+        </View>
+        <Text style={{ color: c.text2, fontSize: 13, textAlign: "center", marginTop: 6 }}>
+          No account. No ads. No tracking.
+        </Text>
+      </ScrollView>
+    </View>
+  );
+}
+
+const s = StyleSheet.create({
+  f1: { flex: 1 },
+  hdr: { paddingHorizontal: 16, paddingTop: 14, paddingBottom: 8 },
+  title: { fontSize: 28, fontWeight: "700" },
+  content: { padding: 16, paddingTop: 4, gap: 10 },
+  sec: { fontSize: 13, fontWeight: "600", marginTop: 6 },
+  box: { borderWidth: 1, borderRadius: 12, overflow: "hidden" },
+  row: { flexDirection: "row", alignItems: "center", padding: 14, minHeight: 48, gap: 12 },
+  rt: { fontSize: 15, fontWeight: "600" },
+  sub: { fontSize: 13, marginTop: 2 },
+  field: { padding: 14, gap: 6 },
+  input: { borderWidth: 1, borderRadius: 8, paddingHorizontal: 10, minHeight: 40, fontSize: 15 },
+  notice: { borderWidth: 1, borderRadius: 12, padding: 12 },
+});

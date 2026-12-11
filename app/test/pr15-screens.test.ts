@@ -1,0 +1,232 @@
+import { createElement, type ReactNode } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
+
+const slots: unknown[] = [];
+let cursor = 0;
+vi.mock("react", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("react")>();
+  return {
+    ...actual,
+    useState: (init: unknown) => {
+      const i = cursor++;
+      if (!(i in slots)) slots[i] = typeof init === "function" ? (init as () => unknown)() : init;
+      return [
+        slots[i],
+        (n: unknown) =>
+          (slots[i] = typeof n === "function" ? (n as (p: unknown) => unknown)(slots[i]) : n),
+      ];
+    },
+    useEffect: (effect: () => unknown) => {
+      effect();
+    },
+  };
+});
+
+const { pushMock, backMock, openSettingsMock, sendIntentMock, platform, voicesMock, alertMock } =
+  vi.hoisted(() => ({
+    pushMock: vi.fn(),
+    backMock: vi.fn(),
+    openSettingsMock: vi.fn(async () => {}),
+    sendIntentMock: vi.fn<(action: string) => Promise<void>>(async () => {}),
+    platform: { OS: "android" as "android" | "ios" },
+    voicesMock: vi.fn(async () => [{ identifier: "hi", name: "Lekha", language: "hi-IN" }]),
+    alertMock: vi.fn(),
+  }));
+const pressables: Array<{ label: string; text: string; onPress?: (() => void) | undefined }> = [];
+const inputs: Array<{
+  label: string;
+  value?: string | undefined;
+  onChangeText?: ((t: string) => void) | undefined;
+  textContentType?: string | undefined;
+  autoComplete?: string | undefined;
+}> = [];
+
+vi.mock("expo-speech", () => ({ getAvailableVoicesAsync: voicesMock }));
+vi.mock("expo-router", () => ({ useRouter: () => ({ push: pushMock, back: backMock }) }));
+vi.mock("@react-native-async-storage/async-storage", () => ({
+  default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
+}));
+vi.mock("react-native", () => ({
+  Alert: { alert: alertMock },
+  Linking: { openSettings: openSettingsMock, sendIntent: sendIntentMock },
+  Platform: platform,
+  StyleSheet: { create: <T>(x: T) => x },
+  useColorScheme: () => "light",
+  View: (p: { children?: ReactNode }) => createElement("div", null, p.children),
+  ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
+  Text: (p: { children?: ReactNode }) => createElement("span", null, p.children),
+  Switch: (p: { accessibilityLabel?: string; value?: boolean }) =>
+    createElement("input", {
+      type: "checkbox",
+      "aria-label": p.accessibilityLabel,
+      checked: p.value,
+      readOnly: true,
+    }),
+  TextInput: (p: {
+    accessibilityLabel?: string;
+    value?: string;
+    onChangeText?: (t: string) => void;
+    textContentType?: string;
+    autoComplete?: string;
+  }) => {
+    inputs.push({
+      label: p.accessibilityLabel ?? "",
+      value: p.value,
+      onChangeText: p.onChangeText,
+      textContentType: p.textContentType,
+      autoComplete: p.autoComplete,
+    });
+    return createElement("input", {
+      "aria-label": p.accessibilityLabel,
+      value: p.value,
+      readOnly: true,
+    });
+  },
+  Pressable: (p: { children?: ReactNode; accessibilityLabel?: string; onPress?: () => void }) => {
+    const html = renderToStaticMarkup(createElement("span", null, p.children));
+    const text = html.replace(/<[^>]+>/g, "");
+    pressables.push({ label: p.accessibilityLabel ?? "", text, onPress: p.onPress });
+    return createElement("button", { "aria-label": p.accessibilityLabel || text }, p.children);
+  },
+}));
+
+import { SettingsScreen } from "../src/components/SettingsScreen.js";
+import { SnapshotProvider } from "../src/snapshot/SnapshotContext.js";
+
+const flush = () => new Promise((r) => setTimeout(r, 0));
+const render = (el: ReactNode) => {
+  cursor = 0;
+  pressables.length = 0;
+  inputs.length = 0;
+  return renderToStaticMarkup(createElement(SnapshotProvider, null, el));
+};
+
+describe("PR 15 Settings & About", () => {
+  const origFetch = globalThis.fetch;
+  const fetchSpy = vi.fn();
+
+  beforeEach(() => {
+    slots.length = 0;
+    fetchSpy.mockReset();
+    globalThis.fetch = fetchSpy as unknown as typeof fetch;
+    voicesMock.mockResolvedValue([{ identifier: "hi", name: "Lekha", language: "hi-IN" }]);
+    platform.OS = "android";
+    openSettingsMock.mockClear();
+    sendIntentMock.mockReset();
+    sendIntentMock.mockResolvedValue(undefined);
+  });
+
+  afterEach(() => {
+    globalThis.fetch = origFetch;
+    vi.useRealTimers();
+  });
+
+  it("shows Hindi voice notice once in Settings, keeps profile on phone, and never calls fetch", async () => {
+    voicesMock.mockResolvedValue([{ identifier: "en", name: "Sam", language: "en-US" }]);
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(SettingsScreen, { store }));
+    await flush();
+    const html1 = render(createElement(SettingsScreen, { store }));
+    expect(html1).toContain("Hindi voice: not installed — open phone settings");
+    expect(html1).toContain("Offline dictionary ready.");
+    expect(html1).not.toContain("Clear profile");
+
+    inputs.find((i) => i.label === "Name")?.onChangeText?.("Ravi K.");
+    render(createElement(SettingsScreen, { store }));
+    inputs.find((i) => i.label === "Email")?.onChangeText?.("ravi@example.com");
+    const htmlWithProfile = render(createElement(SettingsScreen, { store }));
+    expect(htmlWithProfile).toContain("Clear profile");
+    expect(inputs.find((i) => i.label === "Name")?.textContentType).toBe("name");
+    expect(inputs.find((i) => i.label === "Email")?.textContentType).toBe("emailAddress");
+    await flush();
+    expect(await store.getProfile()).toEqual({ name: "Ravi K.", email: "ravi@example.com" });
+
+    pressables.find((p) => p.text === "Clear profile")?.onPress?.();
+    await flush();
+    expect(await store.getProfile()).toEqual({ name: "", email: "" });
+    expect(fetchSpy).not.toHaveBeenCalled();
+
+    slots.length = 0;
+    render(createElement(SettingsScreen, { store }));
+    await flush();
+    expect(render(createElement(SettingsScreen, { store }))).not.toContain(
+      "Hindi voice: not installed — open phone settings",
+    );
+  });
+
+  it("shows and marks the Hindi voice notice only after the re-probe is also empty", async () => {
+    vi.useFakeTimers();
+    voicesMock.mockResolvedValue([]);
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(SettingsScreen, { store }));
+    await vi.advanceTimersByTimeAsync(0);
+    expect(await store.hasSeenHindiVoiceNotice()).toBe(false);
+    expect(render(createElement(SettingsScreen, { store }))).not.toContain(
+      "Hindi voice: not installed",
+    );
+    await vi.advanceTimersByTimeAsync(2000);
+    const html = render(createElement(SettingsScreen, { store }));
+    expect(html).toContain("Hindi voice: not installed — open phone settings");
+    expect(await store.hasSeenHindiVoiceNotice()).toBe(true);
+  });
+
+  it("treats a voice lookup error as unknown: no notice and not marked", async () => {
+    voicesMock.mockRejectedValue(new Error("tts unavailable"));
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(SettingsScreen, { store }));
+    await flush();
+    const html = render(createElement(SettingsScreen, { store }));
+    expect(html).not.toContain("Hindi voice: not installed");
+    expect(await store.hasSeenHindiVoiceNotice()).toBe(false);
+  });
+
+  it("opens Android text-to-speech settings, falling back to app settings", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(SettingsScreen, { store }));
+    pressables.find((p) => p.text.startsWith("Hindi voice"))?.onPress?.();
+    await flush();
+    expect(sendIntentMock).toHaveBeenCalledWith("com.android.settings.TTS_SETTINGS");
+    expect(openSettingsMock).not.toHaveBeenCalled();
+
+    sendIntentMock.mockRejectedValueOnce(new Error("no activity"));
+    pressables.find((p) => p.text.startsWith("Hindi voice"))?.onPress?.();
+    await flush();
+    expect(openSettingsMock).toHaveBeenCalledTimes(1);
+  });
+
+  it("on iOS opens Settings and names the Spoken Content path in the notice", async () => {
+    platform.OS = "ios";
+    voicesMock.mockResolvedValue([{ identifier: "en", name: "Sam", language: "en-US" }]);
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(SettingsScreen, { store }));
+    await flush();
+    const html = render(createElement(SettingsScreen, { store }));
+    expect(html).toContain("Settings › Accessibility › Spoken Content");
+    pressables.find((p) => p.text.startsWith("Hindi voice: not installed"))?.onPress?.();
+    await flush();
+    expect(sendIntentMock).not.toHaveBeenCalled();
+    expect(openSettingsMock).toHaveBeenCalledTimes(1);
+  });
+
+  it("saves each valid profile field and drops a replaced value the user made invalid", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    await store.setProfile({ name: "Ravi", email: "old@example.com" });
+    render(createElement(SettingsScreen, { store }));
+    await flush();
+    render(createElement(SettingsScreen, { store }));
+    await flush();
+    inputs.find((i) => i.label === "Email")?.onChangeText?.("new@x");
+    const html = render(createElement(SettingsScreen, { store }));
+    expect(html).toContain("Enter a valid email address or leave it blank.");
+    await flush();
+    expect(await store.getProfile()).toEqual({ name: "Ravi", email: "" });
+
+    inputs.find((i) => i.label === "Name")?.onChangeText?.("Asha");
+    render(createElement(SettingsScreen, { store }));
+    await flush();
+    expect(await store.getProfile()).toEqual({ name: "Asha", email: "" });
+    expect(fetchSpy).not.toHaveBeenCalled();
+  });
+});

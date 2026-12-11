@@ -1,0 +1,20 @@
+# Mool Privacy Policy
+
+Mool is an offline-first English → Hindi dictionary with no reader account, no ads, no analytics, and no tracking.
+
+## What stays on your phone
+
+- **Saved words** and **search history (Recent)** never leave your device.
+- **Settings and reading preferences** (theme, transliteration, history toggle) stay on your device.
+- **Your optional profile** (`name` and `email`) is stored only on your phone, never overwritten by dictionary updates, and can be cleared at any time with **Clear profile** in Settings or by uninstalling the app.
+
+## What leaves your phone, and when
+
+- **Dictionary updates:** When online, the app checks GitHub Releases (`manifest.json`) at most once per hour with no personal identifiers.
+- **Feedback you choose to send:** Only when you explicitly submit a word suggestion or correction in the app does the app send the entry ID, headword, sense ID, reason, optional fix text, and app/snapshot version to the Mool feedback relay.
+  - **Optional name:** Sent only if you filled it in and did not toggle anonymous mode. Used only for public attribution in `data/credits.json` if your suggestion is accepted.
+  - **Optional email:** Sent only if you filled it in and did not toggle anonymous mode. Used solely so a reviewer can ask a clarifying question, stored only in the relay's contact table (never in GitHub Issues, PRs, or snapshots), and automatically deleted when the feedback is closed or after 30 days.
+
+## Never collected
+
+Mool never collects saved words, search history, device or advertising IDs, location, crash reports, or usage analytics.
