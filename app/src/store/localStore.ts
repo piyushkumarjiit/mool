@@ -66,8 +66,6 @@ export interface LocalStore {
   isSaved(entryId: string): Promise<boolean>;
   saveWord(entryId: string): Promise<string[]>;
   removeSavedWord(entryId: string): Promise<string[]>;
-  /** Undo a removal: put the word back at its previous position in the saved list. */
-  restoreSavedWord(entryId: string, index: number): Promise<string[]>;
   getRecents(): Promise<string[]>;
   addRecent(entryId: string): Promise<string[]>;
   clearRecents(): Promise<void>;
@@ -100,12 +98,6 @@ export function createLocalStore(storage: KeyValueStorage = AsyncStorage): Local
     },
     removeSavedWord: async (entryId) => {
       const next = (await readList(storage, KEYS.saved)).filter((id) => id !== entryId);
-      await storage.setItem(KEYS.saved, JSON.stringify(next));
-      return next;
-    },
-    restoreSavedWord: async (entryId, index) => {
-      const next = (await readList(storage, KEYS.saved)).filter((id) => id !== entryId);
-      next.splice(Math.max(0, Math.min(index, next.length)), 0, entryId);
       await storage.setItem(KEYS.saved, JSON.stringify(next));
       return next;
     },
