@@ -28,7 +28,31 @@ type RowProps = {
   tone?: "danger" | "primary";
   end?: ReactNode;
   top?: boolean;
+  c: Colors;
 };
+
+type Colors = ReturnType<typeof getTheme>["colors"];
+
+function Row({ title, sub, onPress, tone, end, top, c }: RowProps) {
+  const color = tone === "danger" ? c.danger : tone === "primary" ? c.primary : c.text;
+  const style = [s.row, top && { borderTopWidth: 1, borderTopColor: c.hairline }];
+  const body = (
+    <>
+      <View style={s.f1}>
+        <Text style={[s.rt, { color }]}>{title}</Text>
+        {sub ? <Text style={[s.sub, { color: c.text2 }]}>{sub}</Text> : null}
+      </View>
+      {end}
+    </>
+  );
+  return onPress ? (
+    <Pressable onPress={onPress} style={style}>
+      {body}
+    </Pressable>
+  ) : (
+    <View style={style}>{body}</View>
+  );
+}
 
 /** Settings tab: theme, reading/Hindi voice notice, dictionary offline state, history, local profile. */
 export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
@@ -95,26 +119,6 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
 
   const box = [s.box, { backgroundColor: c.surface, borderColor: c.hairline }];
   const div = { borderTopWidth: 1, borderTopColor: c.hairline };
-  const Row = ({ title, sub, onPress, tone, end, top }: RowProps) => {
-    const color = tone === "danger" ? c.danger : tone === "primary" ? c.primary : c.text;
-    const body = (
-      <>
-        <View style={s.f1}>
-          <Text style={[s.rt, { color }]}>{title}</Text>
-          {sub ? <Text style={[s.sub, { color: c.text2 }]}>{sub}</Text> : null}
-        </View>
-        {end}
-      </>
-    );
-    return onPress ? (
-      <Pressable onPress={onPress} style={[s.row, top && div]}>
-        {body}
-      </Pressable>
-    ) : (
-      <View style={[s.row, top && div]}>{body}</View>
-    );
-  };
-
   const chevron = <Text style={{ color: c.text3, fontSize: 18 }}>›</Text>;
   const onOpenSettings = () => void Linking.openSettings();
   return (
@@ -157,6 +161,7 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
         <Text style={[s.sec, { color: c.text2 }]}>Reading</Text>
         <View style={box}>
           <Row
+            c={c}
             title="Show roman transliteration"
             sub="e.g. chikitsaalay under चिकित्सालय"
             end={
@@ -167,8 +172,9 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
               />
             }
           />
-          <Row top title="Text size" sub="Follows your phone’s text size" />
+          <Row c={c} top title="Text size" sub="Follows your phone’s text size" />
           <Row
+            c={c}
             top
             title="Hindi voice"
             sub="Uses your phone’s Hindi voice · works offline"
@@ -190,8 +196,9 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
 
         <Text style={[s.sec, { color: c.text2 }]}>Dictionary</Text>
         <View style={box}>
-          <Row title={`Version ${version} · ${entries.length} words`} sub={offlineMsg} />
+          <Row c={c} title={`Version ${version} · ${entries.length} words`} sub={offlineMsg} />
           <Row
+            c={c}
             top
             tone="primary"
             title="Check for updates"
@@ -204,6 +211,7 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
         <Text style={[s.sec, { color: c.text2 }]}>History &amp; saved words</Text>
         <View style={box}>
           <Row
+            c={c}
             title="Keep search history"
             end={
               <Switch
@@ -214,6 +222,7 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
             }
           />
           <Row
+            c={c}
             top
             tone="danger"
             title="Clear search history"
@@ -265,6 +274,7 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
             />
           </View>
           <Row
+            c={c}
             top
             tone="primary"
             title="Fill from my phone"
@@ -272,6 +282,8 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
           />
           {(name.length > 0 || email.length > 0) && (
             <Row
+              c={c}
+              c={c}
               top
               tone="danger"
               title="Clear profile"
@@ -291,8 +303,8 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
 
         <Text style={[s.sec, { color: c.text2 }]}>About</Text>
         <View style={box}>
-          <Row title="About Mool & attribution" sub="v0.1 · open source" />
-          <Row top title="Licences" sub="CC BY-SA 4.0 · Apache-2.0" />
+          <Row c={c} title="About Mool & attribution" sub="v0.1 · open source" />
+          <Row c={c} top title="Licences" sub="CC BY-SA 4.0 · Apache-2.0" />
         </View>
         <Text style={{ color: c.text2, fontSize: 13, textAlign: "center", marginTop: 6 }}>
           No account. No ads. No tracking.
