@@ -1,3 +1,3 @@
 type: added
 
-Add the word detail page replacing the PR 13 placeholder: single and multi-sense M3 chips, M7 chrome (back, share, save), inline copy with toast and haptic, one-time legend tip, and M9 dynamic type and screen-reader labels (TTS and contributor card moved to PR 15 (approved)).
+Opening a word now shows a full word page with each of its meanings, plus Back, Share, and Save buttons. Copy buttons next to each Hindi word and example confirm the copy on screen and with a haptic tap, and a one-time tip explains the Formal Hindi and Also heard labels. The page follows your system text size and works with screen readers.
