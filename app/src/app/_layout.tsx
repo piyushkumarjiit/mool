@@ -9,7 +9,8 @@ import { PreferencesProvider, usePreferences } from "../theme/PreferencesContext
 import { FONT_FAMILIES } from "../theme/tokens";
 
 function RootStack() {
-  const { theme } = usePreferences();
+  const { theme, hydrated } = usePreferences();
+  if (!hydrated) return null;
   return (
     <>
       <StatusBar style={theme.mode === "dark" ? "light" : "dark"} />

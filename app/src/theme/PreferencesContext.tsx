@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { useColorScheme } from "react-native";
 import { localStore, type LocalStore } from "../store/localStore";
 import { getTheme, resolveThemeMode, type MoolTheme, type ThemePreference } from "./tokens";
@@ -7,6 +7,7 @@ export interface PreferencesValue {
   theme: MoolTheme;
   themePreference: ThemePreference;
   showTransliteration: boolean;
+  hydrated: boolean;
   setThemePreference: (pref: ThemePreference) => void;
   setShowTransliteration: (show: boolean) => void;
 }
@@ -24,11 +25,19 @@ export function PreferencesProvider({
   const sys = useColorScheme();
   const [themePreference, setThemePrefState] = useState<ThemePreference>("system");
   const [showTransliteration, setShowTranslitState] = useState(true);
+  const [hydrated, setHydrated] = useState(false);
+  const userSet = useRef({ theme: false, translit: false });
 
   useEffect(() => {
     let active = true;
-    void store.getThemePreference().then((p) => active && setThemePrefState(p));
-    void store.getShowTransliteration().then((s) => active && setShowTranslitState(s));
+    void Promise.all([store.getThemePreference(), store.getShowTransliteration()]).then(
+      ([p, s]) => {
+        if (!active) return;
+        if (!userSet.current.theme) setThemePrefState(p);
+        if (!userSet.current.translit) setShowTranslitState(s);
+        setHydrated(true);
+      },
+    );
     return () => {
       active = false;
     };
@@ -38,11 +47,14 @@ export function PreferencesProvider({
     theme: getTheme(resolveThemeMode(themePreference, sys)),
     themePreference,
     showTransliteration,
+    hydrated,
     setThemePreference: (pref) => {
+      userSet.current.theme = true;
       setThemePrefState(pref);
       void store.setThemePreference(pref);
     },
     setShowTransliteration: (show) => {
+      userSet.current.translit = true;
       setShowTranslitState(show);
       void store.setShowTransliteration(show);
     },
@@ -62,6 +74,7 @@ export function usePreferences(): PreferencesValue {
     theme: getTheme(resolveThemeMode("system", sys)),
     themePreference: "system",
     showTransliteration: true,
+    hydrated: true,
     setThemePreference: noop,
     setShowTransliteration: noop,
   };
