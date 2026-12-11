@@ -1,0 +1,329 @@
+import type { Entry, FormalHindi, Sense } from "@mool/schema";
+import * as Clipboard from "expo-clipboard";
+import * as Haptics from "expo-haptics";
+import { useRouter } from "expo-router";
+import { useEffect, useRef, useState } from "react";
+import {
+  Pressable,
+  ScrollView,
+  Share,
+  StyleSheet,
+  Text,
+  View,
+  useColorScheme,
+  type TextStyle,
+} from "react-native";
+import { useSnapshot } from "../snapshot/SnapshotContext";
+import { localStore, type LocalStore } from "../store/localStore";
+import { getTheme, resolveThemeMode } from "../theme/tokens";
+
+const GENDER: Record<string, string> = { m: "masculine", f: "feminine", mf: "m/f" };
+const sortSenses = (e: Entry): Sense[] =>
+  [...e.published_revision.payload.senses].sort((a, b) => a.sense_order - b.sense_order);
+
+/** Word detail screen: M3 sense chips, M7 chrome, copy/toast/haptic, M9 a11y, M10 tip. */
+export function WordScreen({
+  entryId,
+  store = localStore,
+}: {
+  entryId?: string | undefined;
+  store?: LocalStore;
+}) {
+  const router = useRouter();
+  const theme = getTheme(resolveThemeMode("system", useColorScheme()));
+  const c = theme.colors;
+  const entry = useSnapshot().entries.find(
+    (item) => item.entry_id === entryId && !item.is_archived,
+  );
+  const senses = entry ? sortSenses(entry) : [];
+  const [senseIdx, setSenseIdx] = useState(0);
+  const [saved, setSaved] = useState(false);
+  const [showTip, setShowTip] = useState(true);
+  const [toast, setToast] = useState<string | null>(null);
+  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    if (entry) {
+      void store.isSaved(entry.entry_id).then((v) => active && setSaved(v));
+      void store.addRecent(entry.entry_id);
+    }
+    void store.hasSeenLegendTip().then((seen) => active && seen && setShowTip(false));
+    return () => {
+      active = false;
+      if (timerRef.current) clearTimeout(timerRef.current);
+    };
+  }, [entry?.entry_id, store]);
+
+  const hi = (sz: number, bold = false): TextStyle => ({
+    color: c.hindi,
+    fontFamily: bold ? theme.fonts.bold : theme.fonts.semiBold,
+    fontSize: sz,
+    lineHeight: theme.devanagariLineHeight(sz),
+    includeFontPadding: true,
+  });
+
+  const copy = (text: string) => {
+    void Clipboard.setStringAsync(text);
+    void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
+    setToast(`Copied ${text}`);
+    if (timerRef.current) clearTimeout(timerRef.current);
+    timerRef.current = setTimeout(() => setToast(null), 2000);
+  };
+
+  const toggleSave = () => {
+    if (!entry) return;
+    const next = !saved;
+    setSaved(next);
+    void (next ? store.saveWord(entry.entry_id) : store.removeSavedWord(entry.entry_id));
+    void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
+  };
+
+  const sense = senses[senseIdx] ?? senses[0];
+  const card = [s.card, { backgroundColor: c.surface, borderColor: c.hairline }];
+  const copyBtn = (text: string, label: string) => (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      onPress={() => copy(text)}
+      style={[s.btn, s.copyBtn, { borderColor: c.fieldBorder, backgroundColor: c.surface2 }]}
+    >
+      <Text style={[s.b6, { color: c.primary, fontSize: 13 }]}>Copy</Text>
+    </Pressable>
+  );
+  const hindiRow = (item: FormalHindi, sz: number, bold = false) => (
+    <View key={item.devanagari} style={s.answerRow}>
+      <View style={s.wordCol}>
+        <Text accessibilityLanguage="hi-IN" style={hi(sz, bold)}>
+          {item.devanagari}
+        </Text>
+        <Text style={[s.it, { color: c.text2 }]}>
+          {item.transliteration_simple}
+          {item.gender ? ` · ${GENDER[item.gender]}` : ""}
+        </Text>
+      </View>
+      {copyBtn(item.devanagari, `Copy ${item.devanagari}`)}
+    </View>
+  );
+
+  return (
+    <View style={[s.f1, { backgroundColor: c.bg }]}>
+      <View style={[s.topbar, { borderBottomColor: c.hairline }]}>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="Back"
+          onPress={() => router.back()}
+          style={[s.btn, s.px10]}
+        >
+          <Text style={[s.b6, { color: c.text, fontSize: 18 }]}>←</Text>
+        </Pressable>
+        {entry && sense && (
+          <View style={s.row}>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={`Share ${entry.headword}`}
+              onPress={() =>
+                void Share.share({
+                  message: `${entry.headword} — ${sense.formal_hindi.devanagari} (${sense.formal_hindi.transliteration_simple})`,
+                }).catch(() => {})
+              }
+              style={[s.btn, s.px10]}
+            >
+              <Text style={[s.b6, { color: c.text, fontSize: 15 }]}>Share</Text>
+            </Pressable>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={saved ? "Remove from saved" : "Save word"}
+              accessibilityState={{ selected: saved }}
+              onPress={toggleSave}
+              style={[s.btn, s.px10]}
+            >
+              <Text style={[s.b6, { color: saved ? c.primary : c.text, fontSize: 15 }]}>
+                {saved ? "Saved ★" : "Save ☆"}
+              </Text>
+            </Pressable>
+          </View>
+        )}
+      </View>
+
+      {!entry || !sense ? (
+        <View style={s.center}>
+          <Text accessibilityRole="header" style={[s.b7, { color: c.text, fontSize: 22 }]}>
+            Word not found
+          </Text>
+        </View>
+      ) : (
+        <ScrollView contentContainerStyle={s.content}>
+          <Text accessibilityRole="header" style={[s.b7, { color: c.text, fontSize: 28 }]}>
+            {entry.headword}
+          </Text>
+          {senses.length > 1 ? (
+            <View style={s.chipRow}>
+              {senses.map((item, idx) => {
+                const sel = idx === senseIdx;
+                return (
+                  <Pressable
+                    key={item.sense_id}
+                    accessibilityRole="button"
+                    accessibilityLabel={`Sense ${idx + 1}: ${item.pos}`}
+                    accessibilityState={{ selected: sel }}
+                    onPress={() => setSenseIdx(idx)}
+                    style={[
+                      s.btn,
+                      s.chip,
+                      {
+                        borderColor: sel ? c.primary : c.fieldBorder,
+                        backgroundColor: sel ? c.primarySoft : c.surface,
+                      },
+                    ]}
+                  >
+                    <Text style={[s.b6, { color: sel ? c.primary : c.text, fontSize: 13 }]}>
+                      {idx + 1}. {item.pos}
+                    </Text>
+                  </Pressable>
+                );
+              })}
+            </View>
+          ) : (
+            <Text style={{ color: c.text2, fontSize: 14, marginTop: 4 }}>{sense.pos}</Text>
+          )}
+          <Text style={{ color: c.text, fontSize: 16, marginTop: 8 }}>{sense.english_gloss}</Text>
+
+          {showTip && (
+            <View style={[s.tip, { backgroundColor: c.primarySoft, borderColor: c.primary }]}>
+              <Text style={{ color: c.text, fontSize: 13, flex: 1 }}>
+                Formal Hindi is standard written & official Hindi; Also heard is everyday speech.
+              </Text>
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="Dismiss tip"
+                onPress={() => {
+                  setShowTip(false);
+                  void store.markLegendTipSeen();
+                }}
+                style={[s.btn, s.px10]}
+              >
+                <Text style={[s.b6, { color: c.primary, fontSize: 13 }]}>Got it</Text>
+              </Pressable>
+            </View>
+          )}
+
+          <View style={card}>
+            <Text style={[s.eyebrow, { color: c.text2 }]}>FORMAL HINDI</Text>
+            {hindiRow(sense.formal_hindi, 28, true)}
+          </View>
+
+          {sense.alt_formal_hindi.length > 0 && (
+            <View style={card}>
+              <Text style={[s.sec, { color: c.text2 }]}>Also formal</Text>
+              {sense.alt_formal_hindi.map((alt) => hindiRow(alt, 20))}
+            </View>
+          )}
+
+          {sense.also_heard.length > 0 && (
+            <View style={card}>
+              <Text style={[s.sec, { color: c.text2 }]}>Also heard</Text>
+              {sense.also_heard.map((item) => (
+                <View key={item.devanagari} style={{ marginTop: 6, gap: 2 }}>
+                  <Text accessibilityLanguage="hi-IN" style={hi(20)}>
+                    {item.devanagari}
+                  </Text>
+                  <Text style={{ color: c.text2, fontSize: 14 }}>
+                    {item.roman} · {item.kind === "english_loan" ? "English loan" : "Everyday"}
+                  </Text>
+                  {item.note ? (
+                    <Text style={{ color: c.text2, fontSize: 13 }}>{item.note}</Text>
+                  ) : null}
+                </View>
+              ))}
+            </View>
+          )}
+
+          <View style={card}>
+            <Text style={[s.sec, { color: c.text2 }]}>Example</Text>
+            <Text accessibilityLanguage="hi-IN" style={hi(18)}>
+              {sense.example.hindi_devanagari}
+            </Text>
+            <Text style={[s.it, { color: c.text2 }]}>
+              {sense.example.hindi_transliteration_simple}
+            </Text>
+            <Text style={{ color: c.text, fontSize: 14, marginTop: 4 }}>
+              {sense.example.english}
+            </Text>
+            <View style={{ marginTop: 10, alignSelf: "flex-start" }}>
+              {copyBtn(sense.example.hindi_devanagari, "Copy example")}
+            </View>
+          </View>
+
+          {sense.usage_note ? (
+            <View style={card}>
+              <Text style={[s.sec, { color: c.text2 }]}>Usage note</Text>
+              <Text style={{ color: c.text, fontSize: 14, marginTop: 4 }}>{sense.usage_note}</Text>
+            </View>
+          ) : null}
+        </ScrollView>
+      )}
+
+      {toast && (
+        <View
+          accessibilityLiveRegion="polite"
+          style={[s.toast, { backgroundColor: c.text, borderColor: c.border }]}
+        >
+          <Text style={[s.b6, { color: c.bg, fontSize: 13 }]}>{toast}</Text>
+        </View>
+      )}
+    </View>
+  );
+}
+
+const s = StyleSheet.create({
+  f1: { flex: 1 },
+  b6: { fontWeight: "600" },
+  b7: { fontWeight: "700" },
+  it: { fontSize: 14, fontStyle: "italic", marginTop: 2 },
+  row: { flexDirection: "row", alignItems: "center", gap: 4 },
+  px10: { paddingHorizontal: 10 },
+  center: { flex: 1, alignItems: "center", justifyContent: "center", padding: 20 },
+  topbar: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    borderBottomWidth: 1,
+  },
+  btn: { minWidth: 44, minHeight: 44, alignItems: "center", justifyContent: "center" },
+  content: { padding: 16, gap: 12, paddingBottom: 48 },
+  chipRow: { flexDirection: "row", flexWrap: "wrap", gap: 8, marginTop: 8 },
+  chip: { paddingHorizontal: 14, borderRadius: 999, borderWidth: 1 },
+  tip: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 10,
+    padding: 12,
+    borderRadius: 12,
+    borderWidth: 1,
+  },
+  card: { borderRadius: 12, borderWidth: 1, padding: 16 },
+  eyebrow: { fontSize: 11, fontWeight: "600", letterSpacing: 0.8 },
+  sec: { fontSize: 13, fontWeight: "600", marginBottom: 4 },
+  answerRow: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 12,
+    marginTop: 6,
+  },
+  wordCol: { flexShrink: 1, minWidth: 160 },
+  copyBtn: { paddingHorizontal: 12, borderRadius: 8, borderWidth: 1 },
+  toast: {
+    position: "absolute",
+    bottom: 20,
+    alignSelf: "center",
+    paddingHorizontal: 16,
+    paddingVertical: 10,
+    borderRadius: 999,
+    borderWidth: 1,
+  },
+});
