@@ -283,7 +283,6 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
           {(name.length > 0 || email.length > 0) && (
             <Row
               c={c}
-              c={c}
               top
               tone="danger"
               title="Clear profile"
