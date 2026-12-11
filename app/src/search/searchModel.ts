@@ -69,6 +69,33 @@ export function buildAllWordsSections(entries: readonly Entry[]): WordSection[] 
   return Array.from(groups.entries()).map(([title, data]) => ({ title, data }));
 }
 
+export type SavedSort = "az" | "newest";
+
+/**
+ * Saved list (N3): resolve stored ids (newest first) to entries, apply the filter text
+ * to the headword or formal Hindi, then group A–Z or keep newest-first order.
+ */
+export function buildSavedSections(
+  savedIds: readonly string[],
+  entries: readonly Entry[],
+  filter: string,
+  sort: SavedSort,
+): WordSection[] {
+  const byId = new Map(entries.map((e) => [e.entry_id, e]));
+  const q = filter.trim().toLowerCase();
+  const data = savedIds
+    .map((id) => byId.get(id))
+    .filter((e): e is Entry => !!e && !e.is_archived)
+    .filter(
+      (e) =>
+        !q ||
+        e.headword.toLowerCase().includes(q) ||
+        e.published_revision.payload.senses.some((sn) => sn.formal_hindi.devanagari.includes(q)),
+    );
+  if (sort === "az") return buildAllWordsSections(data);
+  return data.length ? [{ title: "Newest", data }] : [];
+}
+
 /** Pick the Word of the Day: local day number since epoch mod the active entries ordered by entry_id. */
 export function pickWordOfTheDay(
   entries: readonly Entry[],
