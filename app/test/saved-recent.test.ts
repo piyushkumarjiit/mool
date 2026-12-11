@@ -26,13 +26,13 @@ vi.mock("react", async (importOriginal) => {
   };
 });
 
-type Gesture = { dx: number; dy: number };
+type Gesture = { dx: number; dy: number; moveX: number; x0: number };
 type PanConfig = { onPanResponderRelease?: (e: unknown, g: Gesture) => void };
 const { pushMock, backMock, alertMock, panConfigs } = vi.hoisted(() => ({
   pushMock: vi.fn(),
   backMock: vi.fn(),
   alertMock: vi.fn(),
-  panConfigs: [] as Array<{ onPanResponderRelease?: (e: unknown, g: { dx: number; dy: number }) => void }>,
+  panConfigs: [] as PanConfig[],
 }));
 type Press = {
   label: string;
@@ -173,7 +173,7 @@ describe("Saved tab", () => {
     render(createElement(SavedScreen, { store }));
     await flush();
     // Rows render A–Z (hospital, water), one PanResponder per row in that order.
-    panConfigs[1]?.onPanResponderRelease?.({}, { dx: -120, dy: 0 });
+    panConfigs[1]?.onPanResponderRelease?.({}, { dx: -120, dy: 0, moveX: 200, x0: 320 });
     await flush();
     expect(await store.getSavedIds()).toEqual([HOSPITAL]);
     let html = text(render(createElement(SavedScreen, { store })));
@@ -194,11 +194,25 @@ describe("Saved tab", () => {
     render(createElement(SavedScreen, { store }));
     await flush();
     render(createElement(SavedScreen, { store }));
-    panConfigs[0]?.onPanResponderRelease?.({}, { dx: -30, dy: 0 });
+    panConfigs[0]?.onPanResponderRelease?.({}, { dx: -30, dy: 0, moveX: 290, x0: 320 });
     await flush();
     expect(await store.getSavedIds()).toEqual([HOSPITAL]);
 
     row("hospital")?.onAccessibilityAction?.({ nativeEvent: { actionName: "remove" } });
+    await flush();
+    expect(await store.getSavedIds()).toEqual([]);
+  });
+
+  it("a full left swipe removes even when PanResponder's accumulated dx is stale", async () => {
+    // Web regression: Chrome can deliver the previous swipe's last touchmove late, so
+    // react-native-web's PanResponder adds +133 px into dx for the whole next drag. The finger
+    // still travelled 120 px left of where the drag was granted (moveX − x0), so it must remove.
+    const store = createLocalStore(new MemoryStorage());
+    await store.saveWord(HOSPITAL);
+    render(createElement(SavedScreen, { store }));
+    await flush();
+    render(createElement(SavedScreen, { store }));
+    panConfigs[0]?.onPanResponderRelease?.({}, { dx: 13, dy: 0, moveX: 203, x0: 323 });
     await flush();
     expect(await store.getSavedIds()).toEqual([]);
   });

@@ -39,9 +39,11 @@ function SwipeRow({ entry, c, hindiStyle, onOpen, onRemove }: SwipeRowProps) {
   const pan = useRef(
     PanResponder.create({
       onMoveShouldSetPanResponder: (_e, g) => Math.abs(g.dx) > 10 && Math.abs(g.dx) > Math.abs(g.dy),
-      onPanResponderMove: (_e, g) => dx.setValue(Math.min(0, g.dx)),
+      // Offset from where the drag was granted. Not g.dx: on web, Chrome can deliver the previous
+      // swipe's last touchmove late, and PanResponder adds it into g.dx for the whole next drag.
+      onPanResponderMove: (_e, g) => dx.setValue(Math.min(0, g.moveX - g.x0)),
       onPanResponderRelease: (_e, g) => {
-        if (g.dx <= -SWIPE_REMOVE_PX) removeRef.current();
+        if (g.moveX - g.x0 <= -SWIPE_REMOVE_PX) removeRef.current();
         Animated.spring(dx, { toValue: 0, useNativeDriver: true }).start();
       },
       onPanResponderTerminate: () =>
