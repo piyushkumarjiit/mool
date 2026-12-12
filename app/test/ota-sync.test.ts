@@ -1,0 +1,195 @@
+import { createHash } from "node:crypto";
+import { gzipSync } from "node:zlib";
+import { describe, expect, it, vi } from "vitest";
+import fixture from "../assets/snapshot/fixture.json" with { type: "json" };
+import { loadBundledSnapshot } from "../src/snapshot/loader.js";
+import {
+  DEFAULT_MANIFEST_URL,
+  SYNC_INTERVAL_MS,
+  checkForSnapshotUpdate,
+  loadStoredSnapshot,
+  validateManifest,
+  type SnapshotManifest,
+} from "../src/snapshot/otaSync.js";
+import { computePayloadSha256, sha256Hex, type Entry } from "@mool/schema";
+import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
+
+vi.mock("@react-native-async-storage/async-storage", () => ({
+  default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
+}));
+
+function buildV2Payload(overrideUsageNote = "Updated in v2.") {
+  const lines = fixture.jsonl.trim().split("\n");
+  const entry0 = JSON.parse(lines[0]!) as Entry;
+  entry0.published_revision.payload.senses[0]!.usage_note = overrideUsageNote;
+  entry0.published_revision.content_sha256 = computePayloadSha256(
+    entry0.published_revision.payload,
+  );
+  const jsonl = [JSON.stringify(entry0), ...lines.slice(1)].join("\n") + "\n";
+  const gz = new Uint8Array(gzipSync(Buffer.from(jsonl, "utf8")));
+  const sha = createHash("sha256").update(gz).digest("hex");
+  const manifest: SnapshotManifest = {
+    schema_version: 1,
+    latest_version: 2,
+    published_at: "2026-12-11T12:00:00Z",
+    entry_count: lines.length,
+    snapshot: {
+      jsonl_gz_url:
+        "https://github.com/piyushkumarjiit/mool/releases/download/data-v2/dictionary-v2.jsonl.gz",
+      jsonl_gz_sha256: sha,
+      jsonl_gz_bytes: gz.byteLength,
+    },
+  };
+  return { jsonl, gz, sha, manifest };
+}
+
+const jsonRes = (body: unknown, status = 200, etag?: string) =>
+  new Response(JSON.stringify(body), {
+    status,
+    headers: { "content-type": "application/json", ...(etag ? { etag } : {}) },
+  });
+
+describe("sha256Hex", () => {
+  it("matches node:crypto sha256 for empty, ASCII, and binary gzipped inputs", () => {
+    const { gz } = buildV2Payload();
+    for (const input of [new Uint8Array(), new TextEncoder().encode("mool-ota"), gz]) {
+      expect(sha256Hex(input)).toBe(createHash("sha256").update(input).digest("hex"));
+    }
+  });
+});
+
+describe("OTA sync (PR 16)", () => {
+  it("v2 E2E gate 2: offline check fails silently, keeps bundled snapshot and user data", async () => {
+    const storage = new MemoryStorage();
+    const store = createLocalStore(storage);
+    await store.saveWord("01J00000000000000000000001");
+    await store.addRecent("01J00000000000000000000003");
+    await store.setProfile({ name: "Asha", email: "asha@example.com" });
+
+    const fetchFn = vi.fn(async () => {
+      throw new TypeError("Network request failed");
+    }) as unknown as typeof fetch;
+
+    const res = await checkForSnapshotUpdate({ storage, fetchFn, currentVersion: 1 });
+    expect(res.status).toBe("offline");
+    expect(await loadStoredSnapshot(storage)).toBeNull();
+    expect(await store.getSavedIds()).toEqual(["01J00000000000000000000001"]);
+    expect(await store.getRecents()).toEqual(["01J00000000000000000000003"]);
+    expect(await store.getProfile()).toEqual({ name: "Asha", email: "asha@example.com" });
+
+    const bundled = loadBundledSnapshot();
+    expect(bundled.index.search("hospital")[0]?.entry.headword).toBe("hospital");
+  });
+
+  it("v2 E2E gate 4: downloads, verifies SHA-256, atomically swaps, and preserves user data", async () => {
+    const storage = new MemoryStorage();
+    const store = createLocalStore(storage);
+    await store.saveWord("01J00000000000000000000001");
+    const { gz, manifest } = buildV2Payload("Verified v2 note");
+
+    const fetchFn = vi.fn(async (url: string | URL | Request) => {
+      if (String(url) === DEFAULT_MANIFEST_URL) return jsonRes(manifest, 200, '"etag-v2"');
+      if (String(url) === manifest.snapshot.jsonl_gz_url) return new Response(gz, { status: 200 });
+      throw new Error(`Unexpected URL: ${String(url)}`);
+    }) as unknown as typeof fetch;
+
+    const res = await checkForSnapshotUpdate({ storage, fetchFn, currentVersion: 1 });
+    expect(res.status).toBe("updated");
+    if (res.status !== "updated") throw new Error("expected updated");
+    expect(res.version).toBe(2);
+    expect(res.entryCount).toBe(2);
+    expect(await storage.getItem("mool:snapshot:staging:v1")).toBeNull();
+    expect(await storage.getItem("mool:snapshot:etag:v1")).toBe('"etag-v2"');
+
+    const stored = await loadStoredSnapshot(storage);
+    expect(stored?.version).toBe(2);
+    expect(
+      stored?.index.search("hospital")[0]?.entry.published_revision.payload.senses[0]?.usage_note,
+    ).toBe("Verified v2 note");
+    expect(await store.getSavedIds()).toEqual(["01J00000000000000000000001"]);
+  });
+
+  it("hash mismatch: rejects corrupted download without swapping or updating ETag", async () => {
+    const storage = new MemoryStorage();
+    await storage.setItem("mool:snapshot:etag:v1", '"etag-v1"');
+    const { gz, manifest } = buildV2Payload();
+    const corrupted = new Uint8Array(gz);
+    const last = corrupted.length - 1;
+    corrupted[last] = (corrupted[last] ?? 0) ^ 0xff;
+
+    const fetchFn = vi.fn(async (url: string | URL | Request) => {
+      if (String(url) === DEFAULT_MANIFEST_URL) return jsonRes(manifest, 200, '"etag-v2"');
+      return new Response(corrupted, { status: 200 });
+    }) as unknown as typeof fetch;
+
+    const res = await checkForSnapshotUpdate({ storage, fetchFn, currentVersion: 1 });
+    expect(res).toMatchObject({ status: "failed", reason: "hash-mismatch" });
+    expect(await loadStoredSnapshot(storage)).toBeNull();
+    expect(await storage.getItem("mool:snapshot:etag:v1")).toBe('"etag-v1"');
+    expect(await storage.getItem("mool:snapshot:staging:v1")).toBeNull();
+  });
+
+  it("unchanged ETag (304): sends If-None-Match and never downloads snapshot", async () => {
+    const storage = new MemoryStorage();
+    await storage.setItem("mool:snapshot:etag:v1", '"etag-v1"');
+    const now = 1_700_000_000_000;
+
+    const fetchFn = vi.fn(async (_url: string | URL | Request, init?: RequestInit) => {
+      expect((init?.headers as Record<string, string>)?.["If-None-Match"]).toBe('"etag-v1"');
+      return new Response(null, { status: 304 });
+    }) as unknown as typeof fetch;
+
+    const res = await checkForSnapshotUpdate({
+      storage,
+      fetchFn,
+      currentVersion: 1,
+      now: () => now,
+    });
+    expect(res).toEqual({ status: "up-to-date", version: 1, notModified: true });
+    expect(fetchFn).toHaveBeenCalledTimes(1);
+
+    const throttled = await checkForSnapshotUpdate({
+      storage,
+      fetchFn,
+      currentVersion: 1,
+      now: () => now + SYNC_INTERVAL_MS - 1,
+    });
+    expect(throttled).toEqual({ status: "skipped", reason: "throttled" });
+    expect(fetchFn).toHaveBeenCalledTimes(1);
+
+    const forced = await checkForSnapshotUpdate({
+      storage,
+      fetchFn,
+      currentVersion: 1,
+      force: true,
+      now: () => now + 1000,
+    });
+    expect(forced).toEqual({ status: "up-to-date", version: 1, notModified: true });
+    expect(fetchFn).toHaveBeenCalledTimes(2);
+
+    const afterHour = await checkForSnapshotUpdate({
+      storage,
+      fetchFn,
+      currentVersion: 1,
+      now: () => now + 1000 + SYNC_INTERVAL_MS,
+    });
+    expect(afterHour).toEqual({ status: "up-to-date", version: 1, notModified: true });
+    expect(fetchFn).toHaveBeenCalledTimes(3);
+  });
+
+  it("rejects invalid manifest and entry_count mismatch without swapping", async () => {
+    expect(validateManifest({ schema_version: 2 })).toBeNull();
+    const { gz, manifest } = buildV2Payload();
+    manifest.entry_count = 999;
+
+    const storage = new MemoryStorage();
+    const fetchFn = vi.fn(async (url: string | URL | Request) => {
+      if (String(url) === DEFAULT_MANIFEST_URL) return jsonRes(manifest, 200, '"etag-bad"');
+      return new Response(gz, { status: 200 });
+    }) as unknown as typeof fetch;
+
+    const res = await checkForSnapshotUpdate({ storage, fetchFn, currentVersion: 1 });
+    expect(res).toMatchObject({ status: "failed", reason: "invalid-snapshot" });
+    expect(await loadStoredSnapshot(storage)).toBeNull();
+  });
+});

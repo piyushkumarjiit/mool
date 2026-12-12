@@ -1,0 +1,235 @@
+import AsyncStorage from "@react-native-async-storage/async-storage";
+import { createSearchIndex } from "@mool/search-core";
+import type { KeyValueStorage } from "../store/localStore";
+import { parseSnapshotJsonl, type BundledSnapshot } from "./loader";
+import { sha256Hex } from "@mool/schema";
+
+export const DEFAULT_MANIFEST_URL =
+  "https://github.com/piyushkumarjiit/mool/releases/download/latest-data/manifest.json";
+export const SYNC_INTERVAL_MS = 60 * 60 * 1000;
+
+const SYNC_KEYS = {
+  etag: "mool:snapshot:etag:v1",
+  lastCheckAt: "mool:snapshot:lastCheckAt:v1",
+  active: "mool:snapshot:active:v1",
+  staging: "mool:snapshot:staging:v1",
+} as const;
+
+export interface SnapshotManifest {
+  schema_version: 1;
+  latest_version: number;
+  published_at: string;
+  entry_count: number;
+  snapshot: {
+    jsonl_gz_url: string;
+    jsonl_gz_sha256: string;
+    jsonl_gz_bytes: number;
+  };
+}
+
+interface StoredSnapshotRecord {
+  version: number;
+  jsonl: string;
+  publishedAt: string;
+  entryCount: number;
+  sha256: string;
+}
+
+export type SyncResult =
+  | { status: "skipped"; reason: "throttled" }
+  | { status: "up-to-date"; version: number; notModified: boolean }
+  | { status: "updated"; snapshot: BundledSnapshot; version: number; entryCount: number }
+  | { status: "offline"; error: string }
+  | {
+      status: "failed";
+      reason:
+        "bad-manifest" | "hash-mismatch" | "invalid-snapshot" | "http-error" | "decompress-error";
+      error: string;
+    };
+
+export interface SyncOptions {
+  storage?: KeyValueStorage;
+  fetchFn?: typeof fetch;
+  manifestUrl?: string;
+  now?: () => number;
+  force?: boolean;
+  currentVersion: number;
+  decompressGzip?: (bytes: Uint8Array) => Promise<string>;
+}
+
+const isRecord = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null;
+
+/** Validate a downloaded `manifest.json` payload. */
+export function validateManifest(raw: unknown): SnapshotManifest | null {
+  if (!isRecord(raw) || raw.schema_version !== 1) return null;
+  if (
+    typeof raw.latest_version !== "number" ||
+    !Number.isInteger(raw.latest_version) ||
+    raw.latest_version < 1
+  )
+    return null;
+  if (typeof raw.published_at !== "string") return null;
+  if (
+    typeof raw.entry_count !== "number" ||
+    !Number.isInteger(raw.entry_count) ||
+    raw.entry_count < 0
+  )
+    return null;
+  if (!isRecord(raw.snapshot)) return null;
+  const { jsonl_gz_url, jsonl_gz_sha256, jsonl_gz_bytes } = raw.snapshot;
+  if (typeof jsonl_gz_url !== "string" || !jsonl_gz_url.startsWith("https://")) return null;
+  if (typeof jsonl_gz_sha256 !== "string" || !/^[0-9a-f]{64}$/i.test(jsonl_gz_sha256)) return null;
+  if (typeof jsonl_gz_bytes !== "number" || !Number.isInteger(jsonl_gz_bytes) || jsonl_gz_bytes < 0)
+    return null;
+  return {
+    schema_version: 1,
+    latest_version: raw.latest_version,
+    published_at: raw.published_at,
+    entry_count: raw.entry_count,
+    snapshot: { jsonl_gz_url, jsonl_gz_sha256: jsonl_gz_sha256.toLowerCase(), jsonl_gz_bytes },
+  };
+}
+
+/** Load and validate a previously swapped OTA snapshot from local storage, if any. */
+export async function loadStoredSnapshot(
+  storage: KeyValueStorage = AsyncStorage,
+): Promise<BundledSnapshot | null> {
+  const raw = await storage.getItem(SYNC_KEYS.active);
+  if (!raw) return null;
+  try {
+    const rec = JSON.parse(raw) as Partial<StoredSnapshotRecord>;
+    if (typeof rec.version !== "number" || typeof rec.jsonl !== "string") return null;
+    const entries = parseSnapshotJsonl(rec.jsonl);
+    if (typeof rec.entryCount === "number" && entries.length !== rec.entryCount) return null;
+    return { version: rec.version, entries, index: createSearchIndex(entries) };
+  } catch {
+    return null;
+  }
+}
+
+async function defaultDecompressGzip(bytes: Uint8Array): Promise<string> {
+  if (typeof DecompressionStream !== "function") {
+    throw new Error("Gzip decompression is not supported on this runtime");
+  }
+  const stream = new Blob([new Uint8Array(bytes)])
+    .stream()
+    .pipeThrough(new DecompressionStream("gzip"));
+  return new Response(stream).text();
+}
+
+const msg = (err: unknown) => (err instanceof Error ? err.message : String(err));
+
+/** Check GitHub Releases for a newer snapshot, verify SHA-256, and atomically swap on success. */
+export async function checkForSnapshotUpdate(opts: SyncOptions): Promise<SyncResult> {
+  const storage = opts.storage ?? AsyncStorage;
+  const fetchFn = opts.fetchFn ?? globalThis.fetch;
+  const manifestUrl = opts.manifestUrl ?? DEFAULT_MANIFEST_URL;
+  const now = (opts.now ?? Date.now)();
+  const decompress = opts.decompressGzip ?? defaultDecompressGzip;
+
+  if (!opts.force) {
+    const lastRaw = await storage.getItem(SYNC_KEYS.lastCheckAt);
+    const lastAt = lastRaw ? Number(lastRaw) : NaN;
+    if (Number.isFinite(lastAt) && now - lastAt < SYNC_INTERVAL_MS) {
+      return { status: "skipped", reason: "throttled" };
+    }
+  }
+
+  const prevEtag = await storage.getItem(SYNC_KEYS.etag);
+  const headers: Record<string, string> = {};
+  if (prevEtag) headers["If-None-Match"] = prevEtag;
+
+  let manifestRes: Response;
+  try {
+    manifestRes = await fetchFn(manifestUrl, { method: "GET", headers });
+  } catch (err) {
+    return { status: "offline", error: msg(err) };
+  }
+
+  if (manifestRes.status === 304) {
+    await storage.setItem(SYNC_KEYS.lastCheckAt, String(now));
+    return { status: "up-to-date", version: opts.currentVersion, notModified: true };
+  }
+  if (!manifestRes.ok) {
+    return { status: "failed", reason: "http-error", error: `Manifest HTTP ${manifestRes.status}` };
+  }
+
+  let manifest: SnapshotManifest | null;
+  try {
+    manifest = validateManifest(await manifestRes.json());
+  } catch (err) {
+    return { status: "failed", reason: "bad-manifest", error: msg(err) };
+  }
+  if (!manifest) {
+    return { status: "failed", reason: "bad-manifest", error: "Invalid snapshot manifest" };
+  }
+
+  const nextEtag = manifestRes.headers.get("etag");
+  await storage.setItem(SYNC_KEYS.lastCheckAt, String(now));
+
+  if (manifest.latest_version <= opts.currentVersion) {
+    if (nextEtag) await storage.setItem(SYNC_KEYS.etag, nextEtag);
+    return { status: "up-to-date", version: opts.currentVersion, notModified: false };
+  }
+
+  let gzRes: Response;
+  try {
+    gzRes = await fetchFn(manifest.snapshot.jsonl_gz_url, { method: "GET" });
+  } catch (err) {
+    return { status: "offline", error: msg(err) };
+  }
+  if (!gzRes.ok) {
+    return { status: "failed", reason: "http-error", error: `Snapshot HTTP ${gzRes.status}` };
+  }
+
+  const bytes = new Uint8Array(await gzRes.arrayBuffer());
+  const actualSha = sha256Hex(bytes);
+  if (actualSha !== manifest.snapshot.jsonl_gz_sha256) {
+    return {
+      status: "failed",
+      reason: "hash-mismatch",
+      error: `Expected ${manifest.snapshot.jsonl_gz_sha256}, got ${actualSha}`,
+    };
+  }
+
+  let jsonl: string;
+  try {
+    jsonl = await decompress(bytes);
+  } catch (err) {
+    return { status: "failed", reason: "decompress-error", error: msg(err) };
+  }
+
+  let entries;
+  try {
+    entries = parseSnapshotJsonl(jsonl);
+  } catch (err) {
+    return { status: "failed", reason: "invalid-snapshot", error: msg(err) };
+  }
+  if (entries.length !== manifest.entry_count) {
+    return {
+      status: "failed",
+      reason: "invalid-snapshot",
+      error: `Expected ${manifest.entry_count} entries, got ${entries.length}`,
+    };
+  }
+
+  const record: StoredSnapshotRecord = {
+    version: manifest.latest_version,
+    jsonl,
+    publishedAt: manifest.published_at,
+    entryCount: entries.length,
+    sha256: actualSha,
+  };
+  const serialized = JSON.stringify(record);
+  await storage.setItem(SYNC_KEYS.staging, serialized);
+  await storage.setItem(SYNC_KEYS.active, serialized);
+  if (nextEtag) await storage.setItem(SYNC_KEYS.etag, nextEtag);
+  await storage.removeItem(SYNC_KEYS.staging);
+
+  const snapshot: BundledSnapshot = {
+    version: manifest.latest_version,
+    entries,
+    index: createSearchIndex(entries),
+  };
+  return { status: "updated", snapshot, version: snapshot.version, entryCount: entries.length };
+}

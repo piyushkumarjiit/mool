@@ -1,15 +1,62 @@
-import { createContext, useContext, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useRef, useState, type ReactNode } from "react";
+import type { KeyValueStorage } from "../store/localStore";
 import { loadBundledSnapshot, type BundledSnapshot } from "./loader";
+import { checkForSnapshotUpdate, loadStoredSnapshot, type SyncResult } from "./otaSync";
 
-const SnapshotContext = createContext<BundledSnapshot | null>(null);
-
-/** Hydrates the bundled offline snapshot once and shares it with every screen. */
-export function SnapshotProvider({ children }: { children: ReactNode }) {
-  const [snapshot] = useState(loadBundledSnapshot);
-  return <SnapshotContext.Provider value={snapshot}>{children}</SnapshotContext.Provider>;
+export interface SnapshotContextValue extends BundledSnapshot {
+  checkForUpdates: () => Promise<SyncResult>;
+  checkForUpdatesIfDue: () => Promise<SyncResult>;
 }
 
-export function useSnapshot(): BundledSnapshot {
+const SnapshotContext = createContext<SnapshotContextValue | null>(null);
+
+export interface SnapshotProviderProps {
+  children: ReactNode;
+  storage?: KeyValueStorage;
+  fetchFn?: typeof fetch;
+}
+
+/** Hydrates the bundled snapshot immediately and swaps in verified OTA updates atomically. */
+export function SnapshotProvider({ children, storage, fetchFn }: SnapshotProviderProps) {
+  const [snapshot, setSnapshot] = useState(loadBundledSnapshot);
+  const versionRef = useRef(snapshot.version);
+  versionRef.current = snapshot.version;
+
+  const runSync = useCallback(
+    async (force: boolean): Promise<SyncResult> => {
+      if (!force) {
+        const stored = await loadStoredSnapshot(storage);
+        if (stored && stored.version > versionRef.current) {
+          versionRef.current = stored.version;
+          setSnapshot(stored);
+        }
+      }
+      const res = await checkForSnapshotUpdate({
+        ...(storage ? { storage } : {}),
+        ...(fetchFn ? { fetchFn } : {}),
+        force,
+        currentVersion: versionRef.current,
+      });
+      if (res.status === "updated") {
+        versionRef.current = res.snapshot.version;
+        setSnapshot(res.snapshot);
+      }
+      return res;
+    },
+    [storage, fetchFn],
+  );
+
+  const checkForUpdates = useCallback(() => runSync(true), [runSync]);
+  const checkForUpdatesIfDue = useCallback(() => runSync(false), [runSync]);
+
+  return (
+    <SnapshotContext.Provider value={{ ...snapshot, checkForUpdates, checkForUpdatesIfDue }}>
+      {children}
+    </SnapshotContext.Provider>
+  );
+}
+
+export function useSnapshot(): SnapshotContextValue {
   const snapshot = useContext(SnapshotContext);
   if (!snapshot) throw new Error("useSnapshot must be used inside SnapshotProvider");
   return snapshot;

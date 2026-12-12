@@ -53,8 +53,8 @@ export function utf8Bytes(input: string): Uint8Array {
   return new TextEncoder().encode(input);
 }
 
-export function sha256Hex(input: string): string {
-  const msg = utf8Bytes(input);
+export function sha256Hex(input: string | Uint8Array): string {
+  const msg = typeof input === "string" ? utf8Bytes(input) : input;
   const bitLen = msg.length * 8;
   const padded = new Uint8Array(((msg.length + 9 + 63) >> 6) << 6);
   padded.set(msg);

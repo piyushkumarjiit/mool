@@ -71,7 +71,9 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
     setShowTransliteration,
   } = usePreferences();
   const c = theme.colors;
-  const { version, entries } = useSnapshot();
+  const { version, entries, checkForUpdates } = useSnapshot();
+  const [updateStatus, setUpdateStatus] = useState<string | null>(null);
+  const [checkingUpdate, setCheckingUpdate] = useState(false);
   const [keepHistory, setKeepHistory] = useState(true);
   const [voiceNotice, setVoiceNotice] = useState(false);
   const [name, setName] = useState("");
@@ -134,6 +136,19 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
         Linking.openSettings(),
       );
     else void Linking.openSettings();
+  };
+  const onCheckUpdates = () => {
+    if (checkingUpdate) return;
+    setCheckingUpdate(true);
+    setUpdateStatus("Checking…");
+    void checkForUpdates().then((r) => {
+      setCheckingUpdate(false);
+      if (r.status === "updated")
+        setUpdateStatus(`Updated to version ${r.version} (${r.entryCount} words).`);
+      else if (r.status === "up-to-date") setUpdateStatus(`Up to date (version ${r.version}).`);
+      else if (r.status === "offline") setUpdateStatus("Offline — couldn’t check for updates.");
+      else if (r.status === "failed") setUpdateStatus("Update check failed. Try again later.");
+    });
   };
   return (
     <View style={[s.f1, { backgroundColor: c.bg }]}>
@@ -215,6 +230,14 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
             c={c}
             title={`Version ${version} · ${entries.length} words`}
             sub="Offline dictionary ready. Everything works offline."
+          />
+          <Row
+            c={c}
+            top
+            tone="primary"
+            title="Check for updates"
+            sub={updateStatus ?? "Checks GitHub Releases for new words"}
+            onPress={onCheckUpdates}
           />
         </View>
 
