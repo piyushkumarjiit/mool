@@ -1,5 +1,7 @@
 import { createHash } from "node:crypto";
 import { gzipSync } from "node:zlib";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import fixture from "../assets/snapshot/fixture.json" with { type: "json" };
 import { loadBundledSnapshot } from "../src/snapshot/loader.js";
@@ -11,6 +13,11 @@ import {
   validateManifest,
   type SnapshotManifest,
 } from "../src/snapshot/otaSync.js";
+import {
+  SnapshotProvider,
+  useSnapshot,
+  type SnapshotContextValue,
+} from "../src/snapshot/SnapshotContext.js";
 import { computePayloadSha256, sha256Hex, type Entry } from "@mool/schema";
 import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
 import { files, fsFaults } from "./fakeFileSystem.js";
@@ -279,5 +286,39 @@ describe("OTA sync (PR 16)", () => {
     const res = await checkForSnapshotUpdate({ storage, fetchFn, currentVersion: 1, force: true });
     expect(res).toMatchObject({ status: "updated", version: 2 });
     expect((await loadStoredSnapshot())?.version).toBe(2);
+  });
+
+  it("overlapping provider checks run one at a time after hydrating the stored snapshot", async () => {
+    const storage = new MemoryStorage();
+    const { gz, manifest } = buildV2Payload();
+    const seed = vi.fn(async (url: string | URL | Request) =>
+      String(url) === DEFAULT_MANIFEST_URL
+        ? jsonRes(manifest, 200, '"etag-v2"')
+        : new Response(gz, { status: 200 }),
+    ) as unknown as typeof fetch;
+    await checkForSnapshotUpdate({ storage, fetchFn: seed, currentVersion: 1 });
+    await storage.removeItem("mool:snapshot:lastCheckAt:v1");
+
+    const fetchFn = vi.fn(async (url: string | URL | Request, init?: RequestInit) => {
+      if (String(url) !== DEFAULT_MANIFEST_URL) return new Response(gz, { status: 200 });
+      const sent = (init?.headers as Record<string, string>)?.["If-None-Match"];
+      return sent === '"etag-v2"'
+        ? new Response(null, { status: 304 })
+        : jsonRes(manifest, 200, '"etag-v2"');
+    }) as unknown as typeof fetch;
+    let ctx: SnapshotContextValue | undefined;
+    const Capture = () => {
+      ctx = useSnapshot();
+      return null;
+    };
+    renderToStaticMarkup(
+      createElement(SnapshotProvider, { storage, fetchFn, children: createElement(Capture) }),
+    );
+
+    const [due, forced] = await Promise.all([ctx!.checkForUpdatesIfDue(), ctx!.checkForUpdates()]);
+    expect(due).toEqual({ status: "up-to-date", version: 2, notModified: true });
+    expect(forced).toEqual({ status: "up-to-date", version: 2, notModified: true });
+    expect(fetchFn).toHaveBeenCalledTimes(2);
+    expect(fetchFn).not.toHaveBeenCalledWith(manifest.snapshot.jsonl_gz_url, expect.anything());
   });
 });

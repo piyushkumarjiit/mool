@@ -22,8 +22,9 @@ export function SnapshotProvider({ children, storage, fetchFn }: SnapshotProvide
   const versionRef = useRef(snapshot.version);
   versionRef.current = snapshot.version;
   const hydratedRef = useRef(false);
+  const queueRef = useRef<Promise<unknown>>(Promise.resolve());
 
-  const runSync = useCallback(
+  const syncOnce = useCallback(
     async (force: boolean): Promise<SyncResult> => {
       if (!hydratedRef.current) {
         hydratedRef.current = true;
@@ -46,6 +47,16 @@ export function SnapshotProvider({ children, storage, fetchFn }: SnapshotProvide
       return res;
     },
     [storage, fetchFn],
+  );
+
+  const runSync = useCallback(
+    (force: boolean): Promise<SyncResult> => {
+      const run = () => syncOnce(force);
+      const next = queueRef.current.then(run, run);
+      queueRef.current = next;
+      return next;
+    },
+    [syncOnce],
   );
 
   const checkForUpdates = useCallback(() => runSync(true), [runSync]);
