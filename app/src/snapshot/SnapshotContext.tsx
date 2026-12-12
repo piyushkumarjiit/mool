@@ -21,10 +21,12 @@ export function SnapshotProvider({ children, storage, fetchFn }: SnapshotProvide
   const [snapshot, setSnapshot] = useState(loadBundledSnapshot);
   const versionRef = useRef(snapshot.version);
   versionRef.current = snapshot.version;
+  const hydratedRef = useRef(false);
 
   const runSync = useCallback(
     async (force: boolean): Promise<SyncResult> => {
-      if (!force) {
+      if (!hydratedRef.current) {
+        hydratedRef.current = true;
         const stored = await loadStoredSnapshot(storage);
         if (stored && stored.version > versionRef.current) {
           versionRef.current = stored.version;

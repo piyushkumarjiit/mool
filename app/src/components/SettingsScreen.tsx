@@ -141,14 +141,16 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
     if (checkingUpdate) return;
     setCheckingUpdate(true);
     setUpdateStatus("Checking…");
-    void checkForUpdates().then((r) => {
-      setCheckingUpdate(false);
-      if (r.status === "updated")
-        setUpdateStatus(`Updated to version ${r.version} (${r.entryCount} words).`);
-      else if (r.status === "up-to-date") setUpdateStatus(`Up to date (version ${r.version}).`);
-      else if (r.status === "offline") setUpdateStatus("Offline — couldn’t check for updates.");
-      else if (r.status === "failed") setUpdateStatus("Update check failed. Try again later.");
-    });
+    void checkForUpdates()
+      .then((r) => {
+        if (r.status === "updated")
+          setUpdateStatus(`Updated to version ${r.version} (${r.entryCount} words).`);
+        else if (r.status === "up-to-date") setUpdateStatus(`Up to date (version ${r.version}).`);
+        else if (r.status === "offline") setUpdateStatus("Offline — couldn’t check for updates.");
+        else if (r.status === "failed") setUpdateStatus("Update check failed. Try again later.");
+      })
+      .catch(() => setUpdateStatus("Update check failed. Try again later."))
+      .finally(() => setCheckingUpdate(false));
   };
   return (
     <View style={[s.f1, { backgroundColor: c.bg }]}>

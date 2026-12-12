@@ -192,4 +192,64 @@ describe("OTA sync (PR 16)", () => {
     expect(res).toMatchObject({ status: "failed", reason: "invalid-snapshot" });
     expect(await loadStoredSnapshot(storage)).toBeNull();
   });
+
+  it("mid-download drop and storage errors resolve to results instead of rejecting", async () => {
+    const { manifest } = buildV2Payload();
+    const dropping = vi.fn(async (url: string | URL | Request) => {
+      if (String(url) === DEFAULT_MANIFEST_URL) return jsonRes(manifest, 200, '"etag-v2"');
+      return {
+        ok: true,
+        status: 200,
+        arrayBuffer: async () => {
+          throw new TypeError("Network request failed");
+        },
+      } as unknown as Response;
+    }) as unknown as typeof fetch;
+    const storage = new MemoryStorage();
+    await expect(
+      checkForSnapshotUpdate({ storage, fetchFn: dropping, currentVersion: 1 }),
+    ).resolves.toMatchObject({ status: "offline" });
+    expect(await loadStoredSnapshot(storage)).toBeNull();
+
+    const broken = {
+      getItem: async () => {
+        throw new Error("disk I/O error");
+      },
+      setItem: async () => {
+        throw new Error("disk I/O error");
+      },
+      removeItem: async () => {
+        throw new Error("disk I/O error");
+      },
+    };
+    await expect(
+      checkForSnapshotUpdate({ storage: broken, fetchFn: dropping, currentVersion: 1 }),
+    ).resolves.toMatchObject({ status: "failed", reason: "storage-error" });
+    await expect(loadStoredSnapshot(broken)).resolves.toBeNull();
+  });
+
+  it("unloadable stored snapshot drops its ETag so the next check re-downloads", async () => {
+    const storage = new MemoryStorage();
+    const { gz, manifest } = buildV2Payload("Recovered note");
+    await storage.setItem("mool:snapshot:etag:v1", '"etag-v2"');
+    await storage.setItem(
+      "mool:snapshot:active:v1",
+      JSON.stringify({ version: 2, jsonl: "{not json\n", entryCount: 2 }),
+    );
+
+    expect(await loadStoredSnapshot(storage)).toBeNull();
+
+    const fetchFn = vi.fn(async (url: string | URL | Request, init?: RequestInit) => {
+      if (String(url) === DEFAULT_MANIFEST_URL) {
+        if ((init?.headers as Record<string, string>)?.["If-None-Match"] === '"etag-v2"')
+          return new Response(null, { status: 304 });
+        return jsonRes(manifest, 200, '"etag-v2"');
+      }
+      return new Response(gz, { status: 200 });
+    }) as unknown as typeof fetch;
+
+    const res = await checkForSnapshotUpdate({ storage, fetchFn, currentVersion: 1, force: true });
+    expect(res).toMatchObject({ status: "updated", version: 2 });
+    expect((await loadStoredSnapshot(storage))?.version).toBe(2);
+  });
 });

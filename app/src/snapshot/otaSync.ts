@@ -43,7 +43,12 @@ export type SyncResult =
   | {
       status: "failed";
       reason:
-        "bad-manifest" | "hash-mismatch" | "invalid-snapshot" | "http-error" | "decompress-error";
+        | "bad-manifest"
+        | "hash-mismatch"
+        | "invalid-snapshot"
+        | "http-error"
+        | "decompress-error"
+        | "storage-error";
       error: string;
     };
 
@@ -90,18 +95,32 @@ export function validateManifest(raw: unknown): SnapshotManifest | null {
   };
 }
 
-/** Load and validate a previously swapped OTA snapshot from local storage, if any. */
-export async function loadStoredSnapshot(
-  storage: KeyValueStorage = AsyncStorage,
-): Promise<BundledSnapshot | null> {
-  const raw = await storage.getItem(SYNC_KEYS.active);
-  if (!raw) return null;
+function parseStoredRecord(raw: string): BundledSnapshot | null {
   try {
     const rec = JSON.parse(raw) as Partial<StoredSnapshotRecord>;
     if (typeof rec.version !== "number" || typeof rec.jsonl !== "string") return null;
     const entries = parseSnapshotJsonl(rec.jsonl);
     if (typeof rec.entryCount === "number" && entries.length !== rec.entryCount) return null;
     return { version: rec.version, entries, index: createSearchIndex(entries) };
+  } catch {
+    return null;
+  }
+}
+
+/** Load and validate a previously swapped OTA snapshot from local storage, if any.
+ * An unloadable record is discarded together with its ETag so the next check re-downloads. */
+export async function loadStoredSnapshot(
+  storage: KeyValueStorage = AsyncStorage,
+): Promise<BundledSnapshot | null> {
+  try {
+    const raw = await storage.getItem(SYNC_KEYS.active);
+    if (!raw) return null;
+    const snapshot = parseStoredRecord(raw);
+    if (!snapshot) {
+      await storage.removeItem(SYNC_KEYS.active);
+      await storage.removeItem(SYNC_KEYS.etag);
+    }
+    return snapshot;
   } catch {
     return null;
   }
@@ -119,8 +138,17 @@ async function defaultDecompressGzip(bytes: Uint8Array): Promise<string> {
 
 const msg = (err: unknown) => (err instanceof Error ? err.message : String(err));
 
-/** Check GitHub Releases for a newer snapshot, verify SHA-256, and atomically swap on success. */
+/** Check GitHub Releases for a newer snapshot, verify SHA-256, and atomically swap on success.
+ * Never rejects: network and storage errors resolve to `offline` / `failed` results. */
 export async function checkForSnapshotUpdate(opts: SyncOptions): Promise<SyncResult> {
+  try {
+    return await runCheck(opts);
+  } catch (err) {
+    return { status: "failed", reason: "storage-error", error: msg(err) };
+  }
+}
+
+async function runCheck(opts: SyncOptions): Promise<SyncResult> {
   const storage = opts.storage ?? AsyncStorage;
   const fetchFn = opts.fetchFn ?? globalThis.fetch;
   const manifestUrl = opts.manifestUrl ?? DEFAULT_MANIFEST_URL;
@@ -182,7 +210,12 @@ export async function checkForSnapshotUpdate(opts: SyncOptions): Promise<SyncRes
     return { status: "failed", reason: "http-error", error: `Snapshot HTTP ${gzRes.status}` };
   }
 
-  const bytes = new Uint8Array(await gzRes.arrayBuffer());
+  let bytes: Uint8Array;
+  try {
+    bytes = new Uint8Array(await gzRes.arrayBuffer());
+  } catch (err) {
+    return { status: "offline", error: msg(err) };
+  }
   const actualSha = sha256Hex(bytes);
   if (actualSha !== manifest.snapshot.jsonl_gz_sha256) {
     return {
