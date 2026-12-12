@@ -10,7 +10,7 @@ Mool is an offline-first English → Hindi dictionary with no reader account, no
 
 ## What leaves your phone, and when
 
-- **Dictionary updates:** When online, the app checks GitHub Releases (`manifest.json`) at most once per hour with no personal identifiers.
+- **Dictionary updates:** When online, the app checks GitHub Releases (`manifest.json`) at most once per hour, or when you tap **Check for updates** in Settings, with no personal identifiers. If a newer dictionary is published, the app downloads that snapshot file from GitHub Releases and keeps it on your phone.
 - **Feedback you choose to send:** Only when you explicitly submit a word suggestion or correction in the app does the app send the entry ID, headword, sense ID, reason, optional fix text, and app/snapshot version to the Mool feedback relay.
   - **Optional name:** Sent only if you filled it in and did not toggle anonymous mode. Used only for public attribution in `data/credits.json` if your suggestion is accepted.
   - **Optional email:** Sent only if you filled it in and did not toggle anonymous mode. Used solely so a reviewer can ask a clarifying question, stored only in the relay's contact table (never in GitHub Issues, PRs, or snapshots), and automatically deleted when the feedback is closed or after 30 days.

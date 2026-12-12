@@ -1,6 +1,13 @@
+import { fileURLToPath } from "node:url";
 import { defineConfig } from "vitest/config";
 
 export default defineConfig({
+  resolve: {
+    alias: {
+      // The native expo-file-system module cannot load under Node; tests use the in-memory fake.
+      "expo-file-system": fileURLToPath(new URL("./app/test/fakeFileSystem.ts", import.meta.url)),
+    },
+  },
   test: {
     include: ["**/*.test.ts", "**/*.test.tsx"],
     exclude: ["node_modules", "dist", "build", "coverage"],

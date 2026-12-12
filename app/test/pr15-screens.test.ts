@@ -48,6 +48,7 @@ vi.mock("expo-router", () => ({ useRouter: () => ({ push: pushMock, back: backMo
 vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
 }));
+vi.mock("expo-file-system", () => import("./fakeFileSystem.js"));
 vi.mock("react-native", () => ({
   Alert: { alert: alertMock },
   Linking: { openSettings: openSettingsMock, sendIntent: sendIntentMock },
@@ -228,5 +229,22 @@ describe("PR 15 Settings & About", () => {
     await flush();
     expect(await store.getProfile()).toEqual({ name: "Asha", email: "" });
     expect(fetchSpy).not.toHaveBeenCalled();
+  });
+
+  it("Check for updates row runs real check on demand and shows the result", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    fetchSpy.mockResolvedValueOnce(new Response(null, { status: 304 }));
+    render(createElement(SettingsScreen, { store }));
+    pressables.find((p) => p.text.startsWith("Check for updates"))?.onPress?.();
+    await flush();
+    expect(fetchSpy).toHaveBeenCalledTimes(1);
+    expect(render(createElement(SettingsScreen, { store }))).toContain("Up to date (version 1).");
+
+    fetchSpy.mockRejectedValueOnce(new TypeError("Network request failed"));
+    pressables.find((p) => p.text.startsWith("Check for updates"))?.onPress?.();
+    await flush();
+    expect(render(createElement(SettingsScreen, { store }))).toContain(
+      "Offline — couldn’t check for updates.",
+    );
   });
 });

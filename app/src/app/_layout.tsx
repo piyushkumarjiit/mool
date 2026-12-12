@@ -1,15 +1,25 @@
 import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
+import { useEffect } from "react";
+import { AppState } from "react-native";
 import boldFont from "../../assets/fonts/NotoSansDevanagari-Bold.ttf";
 import regularFont from "../../assets/fonts/NotoSansDevanagari-Regular.ttf";
 import semiBoldFont from "../../assets/fonts/NotoSansDevanagari-SemiBold.ttf";
-import { SnapshotProvider } from "../snapshot/SnapshotContext";
+import { SnapshotProvider, useSnapshot } from "../snapshot/SnapshotContext";
 import { PreferencesProvider, usePreferences } from "../theme/PreferencesContext";
 import { FONT_FAMILIES } from "../theme/tokens";
 
 function RootStack() {
   const { theme, hydrated } = usePreferences();
+  const { checkForUpdatesIfDue } = useSnapshot();
+  useEffect(() => {
+    void checkForUpdatesIfDue();
+    const sub = AppState.addEventListener("change", (state) => {
+      if (state === "active") void checkForUpdatesIfDue();
+    });
+    return () => sub.remove();
+  }, [checkForUpdatesIfDue]);
   if (!hydrated) return null;
   return (
     <>
