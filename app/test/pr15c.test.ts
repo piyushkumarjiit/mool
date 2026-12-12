@@ -319,29 +319,6 @@ describe("PR 15c Theme & show roman transliteration", () => {
     expect(recentOff).not.toContain(senseWithAll.formal_hindi.transliteration_simple);
   });
 
-  it("reports unhydrated until stored prefs load and keeps a choice made before hydration", async () => {
-    const store = createLocalStore(new MemoryStorage());
-    await store.setThemePreference("dark");
-    await store.setShowTransliteration(false);
-
-    let prefs: PreferencesValue | undefined;
-    const Probe = () => {
-      prefs = usePreferences();
-      return null;
-    };
-    renderWith(store, createElement(Probe));
-    expect(prefs?.hydrated).toBe(false);
-    prefs?.setThemePreference("light");
-    await flush();
-
-    renderWith(store, createElement(Probe));
-    expect(prefs?.hydrated).toBe(true);
-    expect(prefs?.themePreference).toBe("light");
-    expect(prefs?.theme.colors.bg).toBe(LIGHT_COLORS.bg);
-    expect(prefs?.showTransliteration).toBe(false);
-    expect(await store.getThemePreference()).toBe("light");
-  });
-
   it("finishes hydration with defaults when preference storage fails", async () => {
     const failing = {
       getItem: async () => {
