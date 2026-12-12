@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { gzipSync } from "node:zlib";
-import { describe, expect, it, vi } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 import fixture from "../assets/snapshot/fixture.json" with { type: "json" };
 import { loadBundledSnapshot } from "../src/snapshot/loader.js";
 import {
@@ -13,10 +13,22 @@ import {
 } from "../src/snapshot/otaSync.js";
 import { computePayloadSha256, sha256Hex, type Entry } from "@mool/schema";
 import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
+import { files, fsFaults } from "./fakeFileSystem.js";
 
 vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
 }));
+vi.mock("expo-file-system", () => import("./fakeFileSystem.js"));
+
+const ACTIVE_FILE = "file:///document/mool-snapshot-active.json";
+const STAGING_FILE = "file:///document/mool-snapshot-staging.json";
+const etagRecord = (etag: string, version: number) => JSON.stringify({ etag, version });
+
+beforeEach(() => {
+  files.clear();
+  fsFaults.failWrites = false;
+  vi.unstubAllGlobals();
+});
 
 function buildV2Payload(overrideUsageNote = "Updated in v2.") {
   const lines = fixture.jsonl.trim().split("\n");
@@ -72,7 +84,7 @@ describe("OTA sync (PR 16)", () => {
 
     const res = await checkForSnapshotUpdate({ storage, fetchFn, currentVersion: 1 });
     expect(res.status).toBe("offline");
-    expect(await loadStoredSnapshot(storage)).toBeNull();
+    expect(await loadStoredSnapshot()).toBeNull();
     expect(await store.getSavedIds()).toEqual(["01J00000000000000000000001"]);
     expect(await store.getRecents()).toEqual(["01J00000000000000000000003"]);
     expect(await store.getProfile()).toEqual({ name: "Asha", email: "asha@example.com" });
@@ -93,15 +105,17 @@ describe("OTA sync (PR 16)", () => {
       throw new Error(`Unexpected URL: ${String(url)}`);
     }) as unknown as typeof fetch;
 
+    vi.stubGlobal("DecompressionStream", undefined);
     const res = await checkForSnapshotUpdate({ storage, fetchFn, currentVersion: 1 });
     expect(res.status).toBe("updated");
     if (res.status !== "updated") throw new Error("expected updated");
     expect(res.version).toBe(2);
     expect(res.entryCount).toBe(2);
-    expect(await storage.getItem("mool:snapshot:staging:v1")).toBeNull();
-    expect(await storage.getItem("mool:snapshot:etag:v1")).toBe('"etag-v2"');
+    expect(files.has(STAGING_FILE)).toBe(false);
+    expect(files.has(ACTIVE_FILE)).toBe(true);
+    expect(await storage.getItem("mool:snapshot:etag:v1")).toBe(etagRecord('"etag-v2"', 2));
 
-    const stored = await loadStoredSnapshot(storage);
+    const stored = await loadStoredSnapshot();
     expect(stored?.version).toBe(2);
     expect(
       stored?.index.search("hospital")[0]?.entry.published_revision.payload.senses[0]?.usage_note,
@@ -111,7 +125,7 @@ describe("OTA sync (PR 16)", () => {
 
   it("hash mismatch: rejects corrupted download without swapping or updating ETag", async () => {
     const storage = new MemoryStorage();
-    await storage.setItem("mool:snapshot:etag:v1", '"etag-v1"');
+    await storage.setItem("mool:snapshot:etag:v1", etagRecord('"etag-v1"', 1));
     const { gz, manifest } = buildV2Payload();
     const corrupted = new Uint8Array(gz);
     const last = corrupted.length - 1;
@@ -124,14 +138,14 @@ describe("OTA sync (PR 16)", () => {
 
     const res = await checkForSnapshotUpdate({ storage, fetchFn, currentVersion: 1 });
     expect(res).toMatchObject({ status: "failed", reason: "hash-mismatch" });
-    expect(await loadStoredSnapshot(storage)).toBeNull();
-    expect(await storage.getItem("mool:snapshot:etag:v1")).toBe('"etag-v1"');
-    expect(await storage.getItem("mool:snapshot:staging:v1")).toBeNull();
+    expect(await loadStoredSnapshot()).toBeNull();
+    expect(await storage.getItem("mool:snapshot:etag:v1")).toBe(etagRecord('"etag-v1"', 1));
+    expect(files.has(STAGING_FILE)).toBe(false);
   });
 
   it("unchanged ETag (304): sends If-None-Match and never downloads snapshot", async () => {
     const storage = new MemoryStorage();
-    await storage.setItem("mool:snapshot:etag:v1", '"etag-v1"');
+    await storage.setItem("mool:snapshot:etag:v1", etagRecord('"etag-v1"', 1));
     const now = 1_700_000_000_000;
 
     const fetchFn = vi.fn(async (_url: string | URL | Request, init?: RequestInit) => {
@@ -190,7 +204,7 @@ describe("OTA sync (PR 16)", () => {
 
     const res = await checkForSnapshotUpdate({ storage, fetchFn, currentVersion: 1 });
     expect(res).toMatchObject({ status: "failed", reason: "invalid-snapshot" });
-    expect(await loadStoredSnapshot(storage)).toBeNull();
+    expect(await loadStoredSnapshot()).toBeNull();
   });
 
   it("mid-download drop and storage errors resolve to results instead of rejecting", async () => {
@@ -209,7 +223,7 @@ describe("OTA sync (PR 16)", () => {
     await expect(
       checkForSnapshotUpdate({ storage, fetchFn: dropping, currentVersion: 1 }),
     ).resolves.toMatchObject({ status: "offline" });
-    expect(await loadStoredSnapshot(storage)).toBeNull();
+    expect(await loadStoredSnapshot()).toBeNull();
 
     const broken = {
       getItem: async () => {
@@ -225,19 +239,33 @@ describe("OTA sync (PR 16)", () => {
     await expect(
       checkForSnapshotUpdate({ storage: broken, fetchFn: dropping, currentVersion: 1 }),
     ).resolves.toMatchObject({ status: "failed", reason: "storage-error" });
-    await expect(loadStoredSnapshot(broken)).resolves.toBeNull();
   });
 
-  it("unloadable stored snapshot drops its ETag so the next check re-downloads", async () => {
+  it("snapshot file write failure reports storage-error and keeps the previous state", async () => {
+    const storage = new MemoryStorage();
+    await storage.setItem("mool:snapshot:etag:v1", etagRecord('"etag-v1"', 1));
+    const { gz, manifest } = buildV2Payload();
+    const fetchFn = vi.fn(async (url: string | URL | Request) => {
+      if (String(url) === DEFAULT_MANIFEST_URL) return jsonRes(manifest, 200, '"etag-v2"');
+      return new Response(gz, { status: 200 });
+    }) as unknown as typeof fetch;
+
+    fsFaults.failWrites = true;
+    await expect(
+      checkForSnapshotUpdate({ storage, fetchFn, currentVersion: 1 }),
+    ).resolves.toMatchObject({ status: "failed", reason: "storage-error" });
+    expect(files.has(ACTIVE_FILE)).toBe(false);
+    expect(await loadStoredSnapshot()).toBeNull();
+    expect(await storage.getItem("mool:snapshot:etag:v1")).toBe(etagRecord('"etag-v1"', 1));
+  });
+
+  it("ETag for a version newer than the loaded snapshot is not sent, so it re-downloads", async () => {
     const storage = new MemoryStorage();
     const { gz, manifest } = buildV2Payload("Recovered note");
-    await storage.setItem("mool:snapshot:etag:v1", '"etag-v2"');
-    await storage.setItem(
-      "mool:snapshot:active:v1",
-      JSON.stringify({ version: 2, jsonl: "{not json\n", entryCount: 2 }),
-    );
+    await storage.setItem("mool:snapshot:etag:v1", etagRecord('"etag-v2"', 2));
+    files.set(ACTIVE_FILE, JSON.stringify({ version: 2, jsonl: "{not json\n", entryCount: 2 }));
 
-    expect(await loadStoredSnapshot(storage)).toBeNull();
+    expect(await loadStoredSnapshot()).toBeNull();
 
     const fetchFn = vi.fn(async (url: string | URL | Request, init?: RequestInit) => {
       if (String(url) === DEFAULT_MANIFEST_URL) {
@@ -250,6 +278,6 @@ describe("OTA sync (PR 16)", () => {
 
     const res = await checkForSnapshotUpdate({ storage, fetchFn, currentVersion: 1, force: true });
     expect(res).toMatchObject({ status: "updated", version: 2 });
-    expect((await loadStoredSnapshot(storage))?.version).toBe(2);
+    expect((await loadStoredSnapshot())?.version).toBe(2);
   });
 });

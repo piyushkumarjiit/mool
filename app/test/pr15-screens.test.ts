@@ -48,6 +48,7 @@ vi.mock("expo-router", () => ({ useRouter: () => ({ push: pushMock, back: backMo
 vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
 }));
+vi.mock("expo-file-system", () => import("./fakeFileSystem.js"));
 vi.mock("react-native", () => ({
   Alert: { alert: alertMock },
   Linking: { openSettings: openSettingsMock, sendIntent: sendIntentMock },

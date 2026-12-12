@@ -1,4 +1,6 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import { File, Paths } from "expo-file-system";
+import { gunzipSync, strFromU8 } from "fflate";
 import { createSearchIndex } from "@mool/search-core";
 import type { KeyValueStorage } from "../store/localStore";
 import { parseSnapshotJsonl, type BundledSnapshot } from "./loader";
@@ -11,8 +13,11 @@ export const SYNC_INTERVAL_MS = 60 * 60 * 1000;
 const SYNC_KEYS = {
   etag: "mool:snapshot:etag:v1",
   lastCheckAt: "mool:snapshot:lastCheckAt:v1",
-  active: "mool:snapshot:active:v1",
-  staging: "mool:snapshot:staging:v1",
+} as const;
+
+const SNAPSHOT_FILES = {
+  active: "mool-snapshot-active.json",
+  staging: "mool-snapshot-staging.json",
 } as const;
 
 export interface SnapshotManifest {
@@ -59,7 +64,11 @@ export interface SyncOptions {
   now?: () => number;
   force?: boolean;
   currentVersion: number;
-  decompressGzip?: (bytes: Uint8Array) => Promise<string>;
+}
+
+interface StoredEtag {
+  etag: string;
+  version: number;
 }
 
 const isRecord = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null;
@@ -107,34 +116,37 @@ function parseStoredRecord(raw: string): BundledSnapshot | null {
   }
 }
 
-/** Load and validate a previously swapped OTA snapshot from local storage, if any.
- * An unloadable record is discarded together with its ETag so the next check re-downloads. */
-export async function loadStoredSnapshot(
-  storage: KeyValueStorage = AsyncStorage,
-): Promise<BundledSnapshot | null> {
+/** Load and validate the previously swapped OTA snapshot file, if any. */
+export async function loadStoredSnapshot(): Promise<BundledSnapshot | null> {
   try {
-    const raw = await storage.getItem(SYNC_KEYS.active);
-    if (!raw) return null;
-    const snapshot = parseStoredRecord(raw);
-    if (!snapshot) {
-      await storage.removeItem(SYNC_KEYS.active);
-      await storage.removeItem(SYNC_KEYS.etag);
-    }
-    return snapshot;
+    const file = new File(Paths.document, SNAPSHOT_FILES.active);
+    return file.exists ? parseStoredRecord(await file.text()) : null;
   } catch {
     return null;
   }
 }
 
-async function defaultDecompressGzip(bytes: Uint8Array): Promise<string> {
-  if (typeof DecompressionStream !== "function") {
-    throw new Error("Gzip decompression is not supported on this runtime");
-  }
-  const stream = new Blob([new Uint8Array(bytes)])
-    .stream()
-    .pipeThrough(new DecompressionStream("gzip"));
-  return new Response(stream).text();
+/** Write the record to a staging file, then move it over the active file in one step. */
+async function swapInSnapshotFile(serialized: string): Promise<void> {
+  const staging = new File(Paths.document, SNAPSHOT_FILES.staging);
+  staging.create({ overwrite: true });
+  await staging.write(serialized);
+  await staging.move(new File(Paths.document, SNAPSHOT_FILES.active), { overwrite: true });
 }
+
+function parseStoredEtag(raw: string | null): StoredEtag | null {
+  try {
+    const rec = raw ? (JSON.parse(raw) as Partial<StoredEtag>) : null;
+    return typeof rec?.etag === "string" && typeof rec.version === "number"
+      ? { etag: rec.etag, version: rec.version }
+      : null;
+  } catch {
+    return null;
+  }
+}
+
+const saveEtag = (storage: KeyValueStorage, etag: string | null, version: number) =>
+  etag ? storage.setItem(SYNC_KEYS.etag, JSON.stringify({ etag, version })) : Promise.resolve();
 
 const msg = (err: unknown) => (err instanceof Error ? err.message : String(err));
 
@@ -153,7 +165,6 @@ async function runCheck(opts: SyncOptions): Promise<SyncResult> {
   const fetchFn = opts.fetchFn ?? globalThis.fetch;
   const manifestUrl = opts.manifestUrl ?? DEFAULT_MANIFEST_URL;
   const now = (opts.now ?? Date.now)();
-  const decompress = opts.decompressGzip ?? defaultDecompressGzip;
 
   if (!opts.force) {
     const lastRaw = await storage.getItem(SYNC_KEYS.lastCheckAt);
@@ -163,9 +174,9 @@ async function runCheck(opts: SyncOptions): Promise<SyncResult> {
     }
   }
 
-  const prevEtag = await storage.getItem(SYNC_KEYS.etag);
+  const prevEtag = parseStoredEtag(await storage.getItem(SYNC_KEYS.etag));
   const headers: Record<string, string> = {};
-  if (prevEtag) headers["If-None-Match"] = prevEtag;
+  if (prevEtag && prevEtag.version <= opts.currentVersion) headers["If-None-Match"] = prevEtag.etag;
 
   let manifestRes: Response;
   try {
@@ -196,7 +207,7 @@ async function runCheck(opts: SyncOptions): Promise<SyncResult> {
   await storage.setItem(SYNC_KEYS.lastCheckAt, String(now));
 
   if (manifest.latest_version <= opts.currentVersion) {
-    if (nextEtag) await storage.setItem(SYNC_KEYS.etag, nextEtag);
+    await saveEtag(storage, nextEtag, manifest.latest_version);
     return { status: "up-to-date", version: opts.currentVersion, notModified: false };
   }
 
@@ -227,7 +238,7 @@ async function runCheck(opts: SyncOptions): Promise<SyncResult> {
 
   let jsonl: string;
   try {
-    jsonl = await decompress(bytes);
+    jsonl = strFromU8(gunzipSync(bytes));
   } catch (err) {
     return { status: "failed", reason: "decompress-error", error: msg(err) };
   }
@@ -253,11 +264,8 @@ async function runCheck(opts: SyncOptions): Promise<SyncResult> {
     entryCount: entries.length,
     sha256: actualSha,
   };
-  const serialized = JSON.stringify(record);
-  await storage.setItem(SYNC_KEYS.staging, serialized);
-  await storage.setItem(SYNC_KEYS.active, serialized);
-  if (nextEtag) await storage.setItem(SYNC_KEYS.etag, nextEtag);
-  await storage.removeItem(SYNC_KEYS.staging);
+  await swapInSnapshotFile(JSON.stringify(record));
+  await saveEtag(storage, nextEtag, manifest.latest_version);
 
   const snapshot: BundledSnapshot = {
     version: manifest.latest_version,

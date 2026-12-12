@@ -27,7 +27,7 @@ export function SnapshotProvider({ children, storage, fetchFn }: SnapshotProvide
     async (force: boolean): Promise<SyncResult> => {
       if (!hydratedRef.current) {
         hydratedRef.current = true;
-        const stored = await loadStoredSnapshot(storage);
+        const stored = await loadStoredSnapshot();
         if (stored && stored.version > versionRef.current) {
           versionRef.current = stored.version;
           setSnapshot(stored);
