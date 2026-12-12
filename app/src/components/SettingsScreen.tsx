@@ -11,7 +11,6 @@ import {
   Text,
   TextInput,
   View,
-  useColorScheme,
 } from "react-native";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import {
@@ -20,7 +19,14 @@ import {
   localStore,
   type LocalStore,
 } from "../store/localStore";
-import { getTheme, resolveThemeMode } from "../theme/tokens";
+import { usePreferences } from "../theme/PreferencesContext";
+import type { MoolTheme, ThemePreference } from "../theme/tokens";
+
+const THEME_OPTIONS: readonly { value: ThemePreference; label: string }[] = [
+  { value: "system", label: "System" },
+  { value: "light", label: "Light" },
+  { value: "dark", label: "Dark" },
+];
 
 type RowProps = {
   title: string;
@@ -32,7 +38,7 @@ type RowProps = {
   c: Colors;
 };
 
-type Colors = ReturnType<typeof getTheme>["colors"];
+type Colors = MoolTheme["colors"];
 
 function Row({ title, sub, onPress, tone, end, top, c }: RowProps) {
   const color = tone === "danger" ? c.danger : tone === "primary" ? c.primary : c.text;
@@ -55,10 +61,16 @@ function Row({ title, sub, onPress, tone, end, top, c }: RowProps) {
   );
 }
 
-/** Settings tab: reading/Hindi voice notice, dictionary offline state, history, local profile. */
+/** Settings tab: theme, reading/Hindi voice notice, dictionary offline state, history, profile. */
 export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
-  const sys = useColorScheme();
-  const c = getTheme(resolveThemeMode("system", sys)).colors;
+  const {
+    theme,
+    themePreference,
+    showTransliteration,
+    setThemePreference,
+    setShowTransliteration,
+  } = usePreferences();
+  const c = theme.colors;
   const { version, entries } = useSnapshot();
   const [keepHistory, setKeepHistory] = useState(true);
   const [voiceNotice, setVoiceNotice] = useState(false);
@@ -131,9 +143,45 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
         </Text>
       </View>
       <ScrollView contentContainerStyle={s.content}>
+        <Text style={[s.sec, { color: c.text2 }]}>Appearance</Text>
+        <View
+          accessibilityLabel="Theme"
+          style={[s.seg, { borderColor: c.fieldBorder, backgroundColor: c.surface }]}
+        >
+          {THEME_OPTIONS.map(({ value, label }) => {
+            const selected = themePreference === value;
+            return (
+              <Pressable
+                key={value}
+                accessibilityRole="button"
+                accessibilityLabel={label}
+                accessibilityState={{ selected }}
+                onPress={() => setThemePreference(value)}
+                style={[s.segBtn, selected && { backgroundColor: c.primarySoft }]}
+              >
+                <Text style={[s.rt, { color: selected ? c.primary : c.text2, fontSize: 13 }]}>
+                  {label}
+                </Text>
+              </Pressable>
+            );
+          })}
+        </View>
+
         <Text style={[s.sec, { color: c.text2 }]}>Reading</Text>
         <View style={box}>
-          <Row c={c} title="Text size" sub="Follows your phone’s text size" />
+          <Row
+            c={c}
+            title="Show roman transliteration"
+            sub="e.g. chikitsaalay under चिकित्सालय"
+            end={
+              <Switch
+                accessibilityLabel="Show roman transliteration"
+                value={showTransliteration}
+                onValueChange={setShowTransliteration}
+              />
+            }
+          />
+          <Row c={c} top title="Text size" sub="Follows your phone’s text size" />
           <Row
             c={c}
             top
@@ -281,6 +329,8 @@ const s = StyleSheet.create({
   content: { padding: 16, paddingTop: 4, gap: 10 },
   sec: { fontSize: 13, fontWeight: "600", marginTop: 6 },
   box: { borderWidth: 1, borderRadius: 12, overflow: "hidden" },
+  seg: { flexDirection: "row", borderWidth: 1, borderRadius: 10, alignSelf: "flex-start" },
+  segBtn: { paddingHorizontal: 14, paddingVertical: 8 },
   row: { flexDirection: "row", alignItems: "center", padding: 14, minHeight: 48, gap: 12 },
   rt: { fontSize: 15, fontWeight: "600" },
   sub: { fontSize: 13, marginTop: 2 },

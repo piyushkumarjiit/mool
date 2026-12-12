@@ -1,14 +1,6 @@
 import { useRouter } from "expo-router";
 import { useState } from "react";
-import {
-  Pressable,
-  ScrollView,
-  StyleSheet,
-  Text,
-  TextInput,
-  View,
-  useColorScheme,
-} from "react-native";
+import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import {
   getReverseSubtitle,
   pickWordOfTheDay,
@@ -16,7 +8,7 @@ import {
   splitMatchedPrefix,
 } from "../search/searchModel";
 import { useSnapshot } from "../snapshot/SnapshotContext";
-import { getTheme, resolveThemeMode } from "../theme/tokens";
+import { usePreferences } from "../theme/PreferencesContext";
 
 export interface SearchScreenProps {
   initialQuery?: string;
@@ -25,7 +17,7 @@ export interface SearchScreenProps {
 /** Search tab: M4 idle, typing, reverse Hindi search, and M11 no-result states. */
 export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
   const router = useRouter();
-  const theme = getTheme(resolveThemeMode("system", useColorScheme()));
+  const { theme, showTransliteration } = usePreferences();
   const { entries, index } = useSnapshot();
   const [query, setQuery] = useState(initialQuery);
   const c = theme.colors;
@@ -96,9 +88,13 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
                   <Text accessibilityLanguage="hi-IN" style={[hi(28), { marginTop: 4 }]}>
                     {wotdSense.formal_hindi.devanagari}
                   </Text>
-                  <Text style={{ color: c.text2, fontSize: 14, fontStyle: "italic", marginTop: 2 }}>
-                    {wotdSense.formal_hindi.transliteration_simple}
-                  </Text>
+                  {showTransliteration && (
+                    <Text
+                      style={{ color: c.text2, fontSize: 14, fontStyle: "italic", marginTop: 2 }}
+                    >
+                      {wotdSense.formal_hindi.transliteration_simple}
+                    </Text>
+                  )}
                   {wotdSense.also_heard[0] && (
                     <Text style={{ color: c.text2, fontSize: 13, marginTop: 8 }}>
                       The formal word for everyday{" "}
@@ -148,7 +144,10 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
             <View style={box}>
               {hits.map((hit, idx) => {
                 const { prefix, rest } = splitMatchedPrefix(hit.entry.headword, query);
-                const sub = state === "reverse" ? getReverseSubtitle(hit.entry, query) : null;
+                const sub =
+                  state === "reverse"
+                    ? getReverseSubtitle(hit.entry, query, showTransliteration)
+                    : null;
                 const hiWord =
                   hit.entry.published_revision.payload.senses[0]?.formal_hindi.devanagari ?? "";
                 return (

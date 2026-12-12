@@ -10,11 +10,11 @@ import {
   Text,
   TextInput,
   View,
-  useColorScheme,
 } from "react-native";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { localStore, type LocalStore } from "../store/localStore";
-import { getTheme, resolveThemeMode, type MoolTheme } from "../theme/tokens";
+import { usePreferences } from "../theme/PreferencesContext";
+import type { MoolTheme } from "../theme/tokens";
 
 type SortMode = "recent" | "az";
 
@@ -31,6 +31,7 @@ function matches(entry: Entry, query: string): boolean {
 function SwipeRow({
   entry,
   theme,
+  showTransliteration,
   removeLabel,
   top,
   onPress,
@@ -38,6 +39,7 @@ function SwipeRow({
 }: {
   entry: Entry;
   theme: MoolTheme;
+  showTransliteration: boolean;
   removeLabel: string;
   top: boolean;
   onPress: () => void;
@@ -80,7 +82,7 @@ function SwipeRow({
         >
           <View style={s.f1}>
             <Text style={[s.b6, { color: c.text, fontSize: 16 }]}>{entry.headword}</Text>
-            {f?.transliteration_simple ? (
+            {showTransliteration && f?.transliteration_simple ? (
               <Text style={{ color: c.text2, fontSize: 13, fontStyle: "italic" }}>
                 {f.transliteration_simple}
               </Text>
@@ -106,7 +108,7 @@ const hiStyle = (color: string, t: MoolTheme) => ({
 /** Shared Saved/Recent list with N3 filter, sort, deferred swipe-to-remove, Undo, and M10 states. */
 function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: LocalStore }) {
   const router = useRouter();
-  const theme = getTheme(resolveThemeMode("system", useColorScheme()));
+  const { theme, showTransliteration } = usePreferences();
   const c = theme.colors;
   const { entries } = useSnapshot();
   const isSaved = mode === "saved";
@@ -253,6 +255,7 @@ function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: Local
                 key={entry.entry_id}
                 entry={entry}
                 theme={theme}
+                showTransliteration={showTransliteration}
                 top={idx > 0}
                 removeLabel={`Remove ${entry.headword} from ${mode}`}
                 onPress={() =>

@@ -11,6 +11,7 @@ const KEYS = {
   saved: "mool:saved:v1",
   recents: "mool:recents:v1",
   theme: "mool:theme:v1",
+  showTransliteration: "mool:showTransliteration:v1",
   legendTipSeen: "mool:legendTipSeen:v1",
   hindiVoiceNoticeSeen: "mool:hindiVoiceNoticeSeen:v1",
   keepHistory: "mool:keepHistory:v1",
@@ -97,6 +98,8 @@ export interface LocalStore {
   clearProfile(): Promise<void>;
   getThemePreference(): Promise<ThemePreference>;
   setThemePreference(pref: ThemePreference): Promise<void>;
+  getShowTransliteration(): Promise<boolean>;
+  setShowTransliteration(show: boolean): Promise<void>;
   hasSeenLegendTip(): Promise<boolean>;
   markLegendTipSeen(): Promise<void>;
   hasSeenHindiVoiceNotice(): Promise<boolean>;
@@ -164,6 +167,8 @@ export function createLocalStore(storage: KeyValueStorage = AsyncStorage): Local
       return raw === "light" || raw === "dark" || raw === "system" ? raw : "system";
     },
     setThemePreference: (pref) => storage.setItem(KEYS.theme, pref),
+    getShowTransliteration: async () => (await storage.getItem(KEYS.showTransliteration)) !== "0",
+    setShowTransliteration: (show) => storage.setItem(KEYS.showTransliteration, show ? "1" : "0"),
     hasSeenLegendTip: async () => (await storage.getItem(KEYS.legendTipSeen)) === "1",
     markLegendTipSeen: () => storage.setItem(KEYS.legendTipSeen, "1"),
     hasSeenHindiVoiceNotice: async () => (await storage.getItem(KEYS.hindiVoiceNoticeSeen)) === "1",

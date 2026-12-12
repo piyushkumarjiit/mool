@@ -1,6 +1,5 @@
 import { NativeTabs } from "expo-router/native-tabs";
-import { useColorScheme } from "react-native";
-import { getTheme, resolveThemeMode } from "../../theme/tokens";
+import { usePreferences } from "../../theme/PreferencesContext";
 
 const TABS = [
   { name: "index", title: "Search", sf: "magnifyingglass", md: "search" },
@@ -9,7 +8,7 @@ const TABS = [
 ] as const;
 
 export default function TabsLayout() {
-  const theme = getTheme(resolveThemeMode("system", useColorScheme()));
+  const { theme } = usePreferences();
 
   return (
     <NativeTabs
