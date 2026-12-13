@@ -163,6 +163,30 @@ describe("tools/feedback-accept", () => {
     expect(gate).toEqual({ ok: true, violations: [] });
   });
 
+  it("accepts an entry-edit attestation in the relay's markdown-inert comment encoding", () => {
+    // Wire contract of relay/src/feedback.ts `inertJson`: JSON.stringify, then every
+    // markdown-active char @#![]<>`*_|~&. becomes \uXXXX and / becomes \/, applied
+    // to the whole body (so the structural [ ] of arrays are escaped too).
+    const base = makeAiDraft();
+    const c = sign(
+      edit(
+        base,
+        patch((p) => {
+          p.senses[0]!.usage_note = "Updated. See a/b.";
+        }),
+      ),
+    );
+    const relayBody = c.body!.replace(/[@#![\]<>`*_|~&./]/g, (ch) =>
+      ch === "/" ? "\\/" : `\\u${ch.charCodeAt(0).toString(16).padStart(4, "0")}`,
+    );
+    expect(relayBody).toContain('"senses":\\u005b{');
+    const res = processAccept(baseIn([{ ...c, body: relayBody }], base));
+    expect(res.ok).toBe(true);
+    if (!res.ok || res.action !== "accept") return;
+    expect(res.entry.published_revision.payload.senses[0]!.usage_note).toBe("Updated. See a/b.");
+    expect(res.entry.published_revision.review_status).toBe("approved");
+  });
+
   it("drops cstt/iitb_hindi_wordnet provenance when formal_hindi.devanagari changes", () => {
     const base = makeAiDraft();
     const res = runEdit(

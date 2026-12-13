@@ -80,6 +80,36 @@ function safeHexEqual(a: string, b: string): boolean {
   return x.length === 32 && y.length === 32 && timingSafeEqual(x, y);
 }
 
+/**
+ * The relay posts comments via `inertJson`, which escapes markdown-active
+ * characters (`[`, `]`, `.`, `/`, ...) as `\uXXXX` / `\/` everywhere, including
+ * outside JSON strings (e.g. `"senses":[{`). Decode those escapes outside
+ * strings so the body parses; escapes inside strings are already valid JSON.
+ * Plain JSON never has a backslash outside a string, so this is a no-op for it.
+ */
+function decodeRelayInert(s: string): string {
+  let out = "";
+  let inStr = false;
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i]!;
+    if (inStr) {
+      out += c;
+      if (c === "\\") out += s[++i] ?? "";
+      else if (c === '"') inStr = false;
+    } else if (c === "\\" && s[i + 1] === "/") {
+      out += "/";
+      i++;
+    } else if (c === "\\" && s[i + 1] === "u" && /^[0-9a-fA-F]{4}$/.test(s.slice(i + 2, i + 6))) {
+      out += String.fromCharCode(parseInt(s.slice(i + 2, i + 6), 16));
+      i += 5;
+    } else {
+      if (c === '"') inStr = true;
+      out += c;
+    }
+  }
+  return out;
+}
+
 export function verifyAttestedComment(o: {
   actor: string;
   botLogin?: string | undefined;
@@ -94,7 +124,7 @@ export function verifyAttestedComment(o: {
   if (!o.secret) return fail("secret", "Missing RELAY_ATTEST_SECRET");
   const parseJson = (s: string): Record<string, unknown> | null => {
     try {
-      const p: unknown = JSON.parse(s);
+      const p: unknown = JSON.parse(decodeRelayInert(s));
       return p && typeof p === "object" ? (p as Record<string, unknown>) : null;
     } catch {
       return null;
