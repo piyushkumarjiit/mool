@@ -108,6 +108,9 @@ export class MoolBotClient {
     if (labels.length) q.set("labels", labels.join(","));
     return this.req<GitHubIssue[]>("GET", `/repos/${this.cfg.repo}/issues?${q}`);
   }
+  getIssue(issue: number) {
+    return this.req<GitHubIssue>("GET", `/repos/${this.cfg.repo}/issues/${issue}`);
+  }
   createComment(issue: number, body: string) {
     return this.req<{ id: number }>("POST", `/repos/${this.cfg.repo}/issues/${issue}/comments`, {
       body,
