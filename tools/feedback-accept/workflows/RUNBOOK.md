@@ -22,8 +22,6 @@ Copy `accept.yml` and `close-redact.yml` into the private `mool-feedback` reposi
 3. Calls `tools/feedback-accept/bin/feedback-accept.mjs --entries-dir mool/data/entries` to verify actor, HMAC-SHA256 attestation, `issue_number`, `<=15 min` timestamp, `data/experts.json` reviewer role, and `base_revision_id` before reading any entry file.
 4. Writes the resulting entry/`data/credits.json` (or `tools/seed/requested-words.txt`), opens a Mool Bot PR on `mool`, enables auto-merge, and comments the PR link on the `mool-feedback` issue, leaving it open.
 
-Accept runs share the `mool-accept` concurrency group, so they run one at a time.
-
 ## Rulesets on `piyushkumarjiit/mool`
 
 1. **Ruleset 1 (`ci-required`, bypass list EMPTY):** Requires `ci.yml` (`make check` + `verify-review-gate`). Mool Bot cannot bypass CI.
