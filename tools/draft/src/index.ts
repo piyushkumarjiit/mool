@@ -1,3 +1,4 @@
+export * from "./attestation.js";
 export {
   buildDraft,
   buildEntry,
@@ -9,6 +10,7 @@ export {
 export {
   createProviderFromEnv,
   FakeDraftProvider,
+  formatOfficialCandidatesBlock,
   HttpChatDraftProvider,
   isLoopbackUrl,
   normalizeChatCompletionsUrl,
@@ -17,6 +19,8 @@ export {
   type HttpProviderConfig,
 } from "./provider.js";
 export type {
+  AttestationCounts,
+  AttestationMatch,
   DraftMode,
   DraftPipelineOptions,
   DraftProvider,
@@ -24,6 +28,11 @@ export type {
   DraftProviderResponse,
   DraftRunSummary,
   DraftWordResult,
+  EntryReviewSignal,
   JsonMode,
+  KaikkiHintRecord,
+  OfficialCandidate,
+  OfficialHintRecord,
   SeedInput,
+  UnattestedRecord,
 } from "./types.js";

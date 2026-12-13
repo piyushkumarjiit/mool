@@ -1,6 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
+import { loadKaikkiHints, loadOfficialHints } from "./attestation.js";
 import { parseSeedContent, runDraftPipeline } from "./draft.js";
 import { createProviderFromEnv } from "./provider.js";
 import type { DraftMode, DraftRunSummary, SeedInput } from "./types.js";
@@ -25,12 +26,20 @@ function parseArgs(argv: string[]) {
     concurrency: 5,
     offset: 0,
     limit: undefined as number | undefined,
+    hints: "",
+    officialHints: "",
     failedOut: "",
+    unattestedOut: "",
+    attestationRetry: true,
   };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i]!;
     if (arg === "--dry-run") {
       opts.dryRun = true;
+      continue;
+    }
+    if (arg === "--no-attestation-retry") {
+      opts.attestationRetry = false;
       continue;
     }
     if (
@@ -43,7 +52,10 @@ function parseArgs(argv: string[]) {
       arg === "--concurrency" ||
       arg === "--offset" ||
       arg === "--limit" ||
-      arg === "--failed-out"
+      arg === "--hints" ||
+      arg === "--official-hints" ||
+      arg === "--failed-out" ||
+      arg === "--unattested-out"
     ) {
       const next = argv[i + 1];
       if (next === undefined) throw new Error(`Missing value for ${arg}`);
@@ -59,7 +71,10 @@ function parseArgs(argv: string[]) {
       else if (arg === "--concurrency") opts.concurrency = parseNonNegInt(arg, next, 1, 10);
       else if (arg === "--offset") opts.offset = parseNonNegInt(arg, next, 0);
       else if (arg === "--limit") opts.limit = parseNonNegInt(arg, next, 1);
-      else opts.failedOut = next;
+      else if (arg === "--hints") opts.hints = next;
+      else if (arg === "--official-hints") opts.officialHints = next;
+      else if (arg === "--failed-out") opts.failedOut = next;
+      else opts.unattestedOut = next;
       continue;
     }
     throw new Error(`Unknown argument: ${arg}`);
@@ -90,18 +105,27 @@ export async function runCli(argv: string[]): Promise<DraftRunSummary> {
       ? allSeeds.slice(opts.offset, opts.offset + opts.limit)
       : allSeeds.slice(opts.offset);
 
+  const hints = opts.hints ? loadKaikkiHints(resolve(opts.hints)) : undefined;
+  const officialHints = opts.officialHints
+    ? loadOfficialHints(resolve(opts.officialHints))
+    : undefined;
+
   const summary = await runDraftPipeline(seeds, createProviderFromEnv(process.env, opts.provider), {
     outDir: resolve(opts.outDir || (opts.mode === "entry" ? "data/entries" : "data/drafts")),
     mode: opts.mode,
     dryRun: opts.dryRun,
     maxRetries: opts.maxRetries,
     concurrency: opts.concurrency,
+    attestationRetry: opts.attestationRetry,
+    ...(hints ? { hints } : {}),
+    ...(officialHints ? { officialHints } : {}),
   });
 
   if (opts.failedOut) {
     const failedSeeds = seeds.filter((_s, i) => summary.results[i]?.status === "failed");
     writeJsonl(opts.failedOut, failedSeeds);
   }
+  if (opts.unattestedOut) writeJsonl(opts.unattestedOut, summary.unattested ?? []);
   for (const { headword, review } of summary.results) {
     if (review) console.error(`flagged ${JSON.stringify({ headword, ...review })}`);
   }
@@ -127,6 +151,7 @@ export function main(): void {
           dryRun: s.dryRun,
           failed: s.failed,
           flagged: s.flagged,
+          ...(s.attestation ? { attestation: s.attestation } : {}),
         }),
       ),
     )
