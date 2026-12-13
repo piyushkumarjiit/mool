@@ -12,11 +12,24 @@ interface SourceEntry {
   requires_source_ref?: boolean;
 }
 
+interface ReferenceSourceEntry {
+  role: string;
+  name: string;
+  organization: string;
+  url: string;
+  licence_spdx: string;
+  blessing_date: string;
+  blessing_channel: string;
+  conditions_stated: string;
+  redistribution_mode: string;
+}
+
 interface SourcesManifest {
   schema_version: number;
   allowed_data_licences: string[];
   excluded_sources: string[];
   sources: Record<string, SourceEntry>;
+  reference_sources?: Record<string, ReferenceSourceEntry>;
 }
 
 const seedDir = import.meta.dirname;
@@ -52,9 +65,23 @@ describe("seed inputs (PR 5a)", () => {
       expect.arrayContaining(["CC-BY-4.0", "CC-BY-SA-4.0"]),
     );
     expect(manifest.excluded_sources).toEqual(
-      expect.arrayContaining(["shabdanjali", "freedict", "tatoeba", "cstt", "iitb_hindi_wordnet"]),
+      expect.arrayContaining(["shabdanjali", "freedict", "tatoeba", "coca", "bnc", "subtlex"]),
     );
+    expect(manifest.excluded_sources).not.toContain("cstt");
+    expect(manifest.excluded_sources).not.toContain("iitb_hindi_wordnet");
     const excludedSet = new Set(manifest.excluded_sources);
+    expect(Object.keys(manifest.reference_sources ?? {})).toEqual(
+      expect.arrayContaining(["cstt", "iitb_hindi_wordnet"]),
+    );
+    for (const [key, ref] of Object.entries(manifest.reference_sources ?? {})) {
+      expect(excludedSet.has(key), `${key} must not be in excluded_sources`).toBe(false);
+      expect(ref.url, `${key} url`).toMatch(/^https:\/\//);
+      expect(ref.blessing_date, `${key} blessing_date`).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(ref.redistribution_mode, `${key} redistribution_mode`).toBe(
+        "lookup_filter_only_no_bulk_copy",
+      );
+      expect(ref.licence_spdx, `${key} licence_spdx`).toMatch(/^LicenseRef-/);
+    }
     expect(Object.keys(manifest.sources)).toEqual(
       expect.arrayContaining(["ngsl", "wordfreq", "kaikki_en_wiktionary"]),
     );

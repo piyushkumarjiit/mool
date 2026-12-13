@@ -8,9 +8,21 @@ export interface SourceConfig {
   licence_verified?: boolean;
   sha256: string | null;
 }
+export interface ReferenceSourceConfig {
+  role: string;
+  name: string;
+  organization: string;
+  url: string;
+  licence_spdx: string;
+  blessing_date: string;
+  blessing_channel: string;
+  conditions_stated: string;
+  redistribution_mode: string;
+}
 export interface SourcesManifest {
   allowed_data_licences: string[];
   sources: Record<string, SourceConfig>;
+  reference_sources?: Record<string, ReferenceSourceConfig>;
 }
 export type FrequencyBranch = "ngsl" | "wordfreq";
 export interface BranchSelection {
@@ -115,5 +127,15 @@ export function renderLicenceAudit(
       const s = manifest.sources[k]!;
       return `- **${k}** (${s.version}): ${s.url} | \`${s.licence_spdx}\` | sha256=\`${s.sha256 ?? "unpinned"}\``;
     });
-  return `# Seed Licence Audit\n\n- Selected frequency branch: \`${sel.branch}\` (${sel.sourceName})\n- Branch licence: \`${sel.licenceSpdx}\`\n- Reason: ${sel.reason}\n- Total headwords: ${wordCount} (Tier 1: ${tier1Count}, Tier 2: ${wordCount - tier1Count})\n\n## Pinned Sources\n\n${sources.join("\n")}\n`;
+  const refEntries = Object.keys(manifest.reference_sources ?? {})
+    .sort()
+    .map((k) => {
+      const r = manifest.reference_sources![k]!;
+      return `- **${k}** (${r.name}) — ${r.organization} | ${r.url} | \`${r.licence_spdx}\` | Blessing date: ${r.blessing_date} | Channel: ${r.blessing_channel} | Conditions stated: ${r.conditions_stated} | Redistribution: \`${r.redistribution_mode}\``;
+    });
+  const refSection =
+    refEntries.length > 0
+      ? `\n## Reference Lexicon Blessings (Non-Redistributed Helpers)\n\n${refEntries.join("\n")}\n`
+      : "";
+  return `# Seed Licence Audit\n\n- Selected frequency branch: \`${sel.branch}\` (${sel.sourceName})\n- Branch licence: \`${sel.licenceSpdx}\`\n- Reason: ${sel.reason}\n- Total headwords: ${wordCount} (Tier 1: ${tier1Count}, Tier 2: ${wordCount - tier1Count})\n\n## Pinned Sources\n\n${sources.join("\n")}\n${refSection}`;
 }

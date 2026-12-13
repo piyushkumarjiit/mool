@@ -211,4 +211,28 @@ describe("tools/seed", () => {
       rmSync(tmp, { recursive: true, force: true });
     }
   });
+
+  it("renders Reference Lexicon Blessings section in licence audit", () => {
+    const sel = {
+      branch: "wordfreq" as const,
+      sourceName: "wordfreq",
+      licenceSpdx: "CC-BY-SA-4.0",
+      reason: "ok",
+    };
+    const audit = renderLicenceAudit(manifest, sel, 3000, 1000);
+    expect(audit).toContain("## Reference Lexicon Blessings (Non-Redistributed Helpers)");
+    expect(audit).toContain("**cstt**");
+    expect(audit).toContain("**iitb_hindi_wordnet**");
+    expect(audit).toContain("Blessing date: 2026-12-13");
+    expect(audit).toContain("Conditions stated: None stated");
+    expect(audit).toContain("lookup_filter_only_no_bulk_copy");
+
+    const withoutRefs: SourcesManifest = {
+      allowed_data_licences: manifest.allowed_data_licences,
+      sources: manifest.sources,
+    };
+    expect(renderLicenceAudit(withoutRefs, sel, 3000, 1000)).not.toContain(
+      "Reference Lexicon Blessings",
+    );
+  });
 });
