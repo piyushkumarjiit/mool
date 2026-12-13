@@ -15,6 +15,7 @@ import type {
   DraftProviderResponse,
   DraftRunSummary,
   DraftWordResult,
+  EntryReviewSignal,
   SeedInput,
 } from "./types.js";
 
@@ -114,7 +115,7 @@ export async function draftWord(
   provider: DraftProvider,
   options: Pick<DraftPipelineOptions, "mode" | "maxRetries" | "now"> = {},
 ): Promise<
-  | { ok: true; draft?: Draft; entry?: Entry; attempts: number }
+  | { ok: true; draft?: Draft; entry?: Entry; review?: EntryReviewSignal; attempts: number }
   | { ok: false; errors: string[]; attempts: number }
 > {
   const retries = options.maxRetries ?? 2;
@@ -137,7 +138,13 @@ export async function draftWord(
           continue;
         }
         const lint = lintEntry(entry);
-        if (lint.ok) return { ok: true, entry, attempts: attempt };
+        if (lint.ok) {
+          const warnings = lint.warnings.map((w) => `${w.rule}: ${w.path}: ${w.message}`);
+          const { reviewerFlag: flag, draftConfidence: confidence } = response;
+          const flagged = flag !== null || confidence === "low" || warnings.length > 0;
+          const review = flagged ? { flag, confidence, warnings } : undefined;
+          return { ok: true, entry, attempts: attempt, ...(review ? { review } : {}) };
+        }
         lintErrors = lint.errors.map((e) => `${e.rule}: ${e.path}: ${e.message}`);
         continue;
       }
@@ -229,6 +236,7 @@ export async function runDraftPipeline(
       const extra = {
         ...(res.draft ? { draft: res.draft } : {}),
         ...(res.entry ? { entry: res.entry } : {}),
+        ...(res.review ? { review: res.review } : {}),
       };
       if (dryRun) {
         results[idx] = { ...base, status: "dry_run", attempts: res.attempts, ...extra };
@@ -246,11 +254,12 @@ export async function runDraftPipeline(
     skipped = 0,
     dryRunCount = 0,
     failed = 0;
+  const flagged = results.filter((r) => r.review).length;
   for (const r of results) {
     if (r.status === "created") created++;
     else if (r.status === "skipped") skipped++;
     else if (r.status === "dry_run") dryRunCount++;
     else failed++;
   }
-  return { total: seeds.length, created, skipped, dryRun: dryRunCount, failed, results };
+  return { total: seeds.length, created, skipped, dryRun: dryRunCount, failed, flagged, results };
 }

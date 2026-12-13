@@ -17,7 +17,7 @@ function parseArgs(argv: string[]) {
   const opts = {
     input: "",
     words: "",
-    outDir: "data/drafts",
+    outDir: "",
     mode: "draft" as DraftMode,
     provider: undefined as string | undefined,
     dryRun: false,
@@ -91,7 +91,7 @@ export async function runCli(argv: string[]): Promise<DraftRunSummary> {
       : allSeeds.slice(opts.offset);
 
   const summary = await runDraftPipeline(seeds, createProviderFromEnv(process.env, opts.provider), {
-    outDir: resolve(opts.outDir),
+    outDir: resolve(opts.outDir || (opts.mode === "entry" ? "data/entries" : "data/drafts")),
     mode: opts.mode,
     dryRun: opts.dryRun,
     maxRetries: opts.maxRetries,
@@ -101,6 +101,9 @@ export async function runCli(argv: string[]): Promise<DraftRunSummary> {
   if (opts.failedOut) {
     const failedSeeds = seeds.filter((_s, i) => summary.results[i]?.status === "failed");
     writeJsonl(opts.failedOut, failedSeeds);
+  }
+  for (const { headword, review } of summary.results) {
+    if (review) console.error(`flagged ${JSON.stringify({ headword, ...review })}`);
   }
   if (summary.failed > 0) {
     for (const r of summary.results) {
@@ -123,6 +126,7 @@ export function main(): void {
           skipped: s.skipped,
           dryRun: s.dryRun,
           failed: s.failed,
+          flagged: s.flagged,
         }),
       ),
     )

@@ -1,4 +1,4 @@
-import { mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { lintDraft, lintEntry } from "@mool/lint";
@@ -385,6 +385,45 @@ describe("@mool/draft", () => {
     }
     expect(readFileSync(failedPath, "utf8")).toBe('{"headword":"broken","tier":2,"freq_rank":7}\n');
     expect(readdirSync(join(dir, "out")).sort()).toEqual(["house.json", "water.json"]);
+  });
+
+  it("defaults --mode entry to data/entries and reports flagged words on stderr", async () => {
+    const dir = makeTempDir();
+    vi.spyOn(process, "cwd").mockReturnValue(dir);
+    const errLines: string[] = [];
+    vi.spyOn(console, "error").mockImplementation((line: string) => errLines.push(line));
+    mkdirSync(join(dir, "data", "drafts"), { recursive: true });
+    writeFileSync(join(dir, "data", "drafts", "book.json"), "{}");
+    vi.stubGlobal("fetch", async (_url: unknown, init?: RequestInit) => {
+      const headword = /headword \\"(\w+)\\"/.exec(String(init?.body))![1]!;
+      const sample = await new FakeDraftProvider().generate({
+        headword,
+        attempt: 1,
+        lintErrors: [],
+      });
+      const flagged = headword === "book";
+      const content = JSON.stringify({
+        payload: sample.payload,
+        draftConfidence: flagged ? "low" : "high",
+        reviewerFlag: flagged ? "ambiguous sense" : null,
+      });
+      return new Response(JSON.stringify({ choices: [{ message: { content } }] }));
+    });
+    vi.stubEnv("MOOL_DRAFT_PROVIDER", "http");
+    vi.stubEnv("MOOL_DRAFT_API_URL", "http://127.0.0.1:9/v1/chat/completions");
+    vi.stubEnv("MOOL_DRAFT_MODEL", "m");
+    try {
+      const s = await runCli(["--mode", "entry", "--words", "water,book"]);
+      expect(s).toMatchObject({ total: 2, created: 2, skipped: 0, flagged: 1 });
+    } finally {
+      vi.unstubAllEnvs();
+      vi.restoreAllMocks();
+    }
+    expect(readdirSync(join(dir, "data", "entries")).sort()).toEqual(["book.json", "water.json"]);
+    expect(readdirSync(join(dir, "data", "drafts"))).toEqual(["book.json"]);
+    expect(errLines).toEqual([
+      `flagged ${JSON.stringify({ headword: "book", flag: "ambiguous sense", confidence: "low", warnings: [] })}`,
+    ]);
   });
 
   it("drafts each headword_norm once under concurrency", async () => {

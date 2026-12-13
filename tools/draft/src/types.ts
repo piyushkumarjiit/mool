@@ -45,6 +45,13 @@ export interface DraftWordResult {
   draft?: Draft;
   entry?: Entry;
   errors?: string[];
+  review?: EntryReviewSignal;
+}
+
+export interface EntryReviewSignal {
+  flag: string | null;
+  confidence: DraftConfidence;
+  warnings: string[];
 }
 
 export interface DraftRunSummary {
@@ -53,5 +60,6 @@ export interface DraftRunSummary {
   skipped: number;
   dryRun: number;
   failed: number;
+  flagged: number;
   results: DraftWordResult[];
 }
