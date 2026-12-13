@@ -13,6 +13,13 @@ import { purgeExpiredRows } from "./db.js";
 import { ExpertsCache } from "./experts.js";
 import { handleFeedbackContactDelete, handleFeedbackPost } from "./feedback.js";
 import { MoolBotClient } from "./github.js";
+import {
+  handleFeedbackContactGet,
+  handleReviewAccept,
+  handleReviewQueue,
+  handleReviewReject,
+  type ReviewDeps,
+} from "./review.js";
 
 export interface Env {
   DB: D1Database;
@@ -23,6 +30,7 @@ export interface Env {
   CLOSE_HOOK_SECRET: string;
   IP_HASH_SALT: string;
   TOKEN_PEPPER: string;
+  RELAY_ATTEST_SECRET: string;
   ADMIN_BOOTSTRAP_SECRET?: string;
 }
 
@@ -51,6 +59,23 @@ function authDeps(env: Env): AuthDeps {
   };
 }
 
+function hasBotConfig(env: Env): boolean {
+  return Boolean(
+    env.MOOL_BOT_APP_ID &&
+    env.MOOL_BOT_PRIVATE_KEY &&
+    env.MOOL_BOT_INSTALLATION_ID &&
+    env.MOOL_FEEDBACK_REPO,
+  );
+}
+
+function reviewDeps(env: Env): ReviewDeps {
+  return {
+    ...authDeps(env),
+    github: botClient(env),
+    relayAttestSecret: env.RELAY_ATTEST_SECRET,
+  };
+}
+
 const CONTACT_RE = /^\/v1\/feedback\/([^/]+)\/contact$/;
 const INVITE_REVOKE_RE = /^\/v1\/admin\/invites\/([^/]+)\/revoke$/;
 const DEVICE_REVOKE_RE = /^\/v1\/admin\/devices\/([^/]+)\/revoke$/;
@@ -64,23 +89,40 @@ export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     const { pathname } = new URL(req.url);
     if (req.method === "POST" && pathname === "/v1/feedback") {
-      if (
-        !env.MOOL_BOT_APP_ID ||
-        !env.MOOL_BOT_PRIVATE_KEY ||
-        !env.MOOL_BOT_INSTALLATION_ID ||
-        !env.MOOL_FEEDBACK_REPO
-      )
-        return unavail();
+      if (!hasBotConfig(env)) return unavail();
       const github = botClient(env);
       const { DB: db, IP_HASH_SALT: ipHashSalt, CLOSE_HOOK_SECRET: closeHookSecret } = env;
       return handleFeedbackPost(req, { db, github, ipHashSalt, closeHookSecret });
     }
     const m = CONTACT_RE.exec(pathname);
-    if (req.method === "DELETE" && m?.[1])
-      return handleFeedbackContactDelete(req, m[1], {
-        db: env.DB,
-        closeHookSecret: env.CLOSE_HOOK_SECRET,
-      });
+    if (m?.[1]) {
+      if (req.method === "DELETE")
+        return handleFeedbackContactDelete(req, m[1], {
+          db: env.DB,
+          closeHookSecret: env.CLOSE_HOOK_SECRET,
+        });
+      if (req.method === "GET") {
+        if (!env.TOKEN_PEPPER || !env.IP_HASH_SALT || env.IP_HASH_SALT.length < 16)
+          return unavail();
+        return handleFeedbackContactGet(req, m[1], authDeps(env));
+      }
+    }
+    if (pathname.startsWith("/v1/review/")) {
+      if (
+        !env.TOKEN_PEPPER ||
+        !env.IP_HASH_SALT ||
+        env.IP_HASH_SALT.length < 16 ||
+        !hasBotConfig(env)
+      )
+        return unavail();
+      const deps = reviewDeps(env);
+      if (req.method === "GET" && pathname === "/v1/review/queue")
+        return handleReviewQueue(req, deps);
+      if (req.method === "POST" && pathname === "/v1/review/accept")
+        return handleReviewAccept(req, deps);
+      if (req.method === "POST" && pathname === "/v1/review/reject")
+        return handleReviewReject(req, deps);
+    }
     if (pathname.startsWith("/v1/auth/") || pathname.startsWith("/v1/admin/")) {
       if (!env.TOKEN_PEPPER || !env.IP_HASH_SALT || env.IP_HASH_SALT.length < 16) return unavail();
       const deps = authDeps(env);

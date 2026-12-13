@@ -1,12 +1,14 @@
 # Mool relay
 
-Cloudflare Worker that accepts anonymous dictionary feedback and files it as GitHub issues through the Mool Bot GitHub App. It also signs in invited reviewers with owner-issued invite codes.
+Cloudflare Worker that accepts anonymous dictionary feedback and files it as GitHub issues through the Mool Bot GitHub App. It also signs in invited reviewers with owner-issued invite codes and proxies their review actions to the feedback repository. Deployment steps are in [RUNBOOK.md](RUNBOOK.md).
 
 ## Required secrets
 
 `MOOL_BOT_APP_ID`, `MOOL_BOT_PRIVATE_KEY` (PKCS#1 or PKCS#8 PEM), `MOOL_BOT_INSTALLATION_ID`, `CLOSE_HOOK_SECRET`, and `IP_HASH_SALT` (at least 16 characters). `MOOL_FEEDBACK_REPO` is a plain var in `wrangler.toml`. If any of these is missing, `POST /v1/feedback` answers `503` without writing anything.
 
 The `/v1/auth/*` and `/v1/admin/*` endpoints also need `TOKEN_PEPPER` and answer `503` without it. `ADMIN_BOOTSTRAP_SECRET` is optional; while it is unset, `POST /v1/auth/admin-bootstrap` answers `403`.
+
+The `/v1/review/*` endpoints need `TOKEN_PEPPER`, `IP_HASH_SALT`, and the Mool Bot configuration; `POST /v1/review/accept` also needs `RELAY_ATTEST_SECRET`. Each answers `503` while a requirement is missing.
 
 ## `POST /v1/feedback`
 
@@ -24,6 +26,19 @@ The issue body is a single JSON object. The characters ``@ # ! [ ] < > ` * _ | ~
 ## `DELETE /v1/feedback/:id/contact`
 
 Requires `X-Mool-Close-Secret: <CLOSE_HOOK_SECRET>`. Returns `200`, `400` (malformed id), `401`, or `404`.
+
+## Review endpoints
+
+All require `Authorization: Bearer <device_token>` of an eligible reviewer or admin and share a limit of 60 requests per device per minute (`429` with `Retry-After`).
+
+| Endpoint                       | Purpose                                                                                                                                                                                                                                                                                                                                   |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `GET /v1/review/queue`         | Returns `{items: [{issue_number, created_at, feedback}]}` for the 50 oldest open `feedback` issues, skipping any labeled `accepted` or `rejected`. `feedback` never contains the email, only `has_email`.                                                                                                                                 |
+| `POST /v1/review/accept`       | Body `{issue_number, accept}` where `accept` is a [`mool-accept-v1`](../docs/data-model.md) payload. Posts a signed `mool-accept-attested-v1` comment and only then adds the `accepted` label. `409` when the issue is not an open, unreviewed `feedback` issue or its `feedback_id` differs; `502` when the comment or label call fails. |
+| `POST /v1/review/reject`       | Body `{issue_number, feedback_id}`. Deletes the contact email first, then posts a `mool-reject-v1` audit comment, adds the `rejected` label, and closes the issue. Retrying after a partial failure finishes closing an already-`rejected` open issue. Same `409`/`502` rules as accept.                                                  |
+| `GET /v1/feedback/:id/contact` | Returns `{email}` for feedback whose reader left a contact email that has not expired, otherwise `404`.                                                                                                                                                                                                                                   |
+
+Comments posted by the relay use the same inert JSON escaping as feedback issue bodies.
 
 ## Reviewer sign-in and admin endpoints
 
