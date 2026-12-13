@@ -248,19 +248,47 @@ describe("relay feedback core", () => {
     expect(r1.status).toBe(503);
     expect(await r1.json()).toEqual({ error: "Unavailable" });
     expect(s.prepare("SELECT COUNT(*) AS n FROM idempotency_keys").get()).toEqual({ n: 0 });
+    expect(s.prepare("SELECT COUNT(*) AS n FROM contact_emails").get()).toEqual({ n: 0 });
+    const counts = () => s.prepare("SELECT SUM(count) AS c FROM rate_limits").get();
+    expect(counts()).toEqual({ c: 0 });
     const good = gh();
     const [a, b] = await Promise.all([
       handleFeedbackPost(post(base()), deps(good.client)),
       handleFeedbackPost(post(base()), deps(good.client)),
     ]);
-    const ids = [await a.json(), await b.json()];
-    expect([a.status, b.status]).toEqual([202, 202]);
-    expect(ids[0]).toEqual(ids[1]);
+    const [ok, busy] = a.status === 202 ? [a, b] : [b, a];
+    expect([ok.status, busy.status]).toEqual([202, 409]);
+    expect(busy.headers.get("Retry-After")).not.toBeNull();
+    const id = await ok.json();
     expect(good.calls.filter((c) => c.url.endsWith("/issues"))).toHaveLength(1);
     const again = await handleFeedbackPost(post(base()), deps(good.client));
-    expect(await again.json()).toEqual(ids[0]);
-    const hr = s.prepare("SELECT count FROM rate_limits WHERE bucket_key LIKE 'fb:global:%'").get();
-    expect(hr).toEqual({ count: 2 });
+    expect(again.status).toBe(202);
+    expect(await again.json()).toEqual(id);
+    expect(counts()).toEqual({ c: 3 });
+    const glob = s
+      .prepare("SELECT count FROM rate_limits WHERE bucket_key LIKE 'fb:global:%'")
+      .get();
+    expect(glob).toEqual({ count: 1 });
+  });
+
+  it("reclaims a stale in-flight client_ref instead of acknowledging a missing issue", async () => {
+    const { db, s } = d1();
+    const { client, calls } = gh();
+    s.prepare("INSERT INTO idempotency_keys VALUES (?,?,?,?)").run(
+      ref(1),
+      "pending:feedback:dead",
+      NOW,
+      NOW + 120,
+    );
+    const deps = { db, github: client, ipHashSalt: SALT, closeHookSecret: "k" };
+    const at = (t: number) =>
+      handleFeedbackPost(post(base()), { ...deps, nowSec: () => t, generateId: () => "live" });
+    expect((await at(NOW + 10)).status).toBe(409);
+    expect(calls.filter((c) => c.url.endsWith("/issues"))).toHaveLength(0);
+    const res = await at(NOW + 121);
+    expect(res.status).toBe(202);
+    expect(await res.json()).toEqual({ id: "feedback:live" });
+    expect(calls.filter((c) => c.url.endsWith("/issues"))).toHaveLength(1);
   });
 
   it("reuses the Mool Bot installation token across Worker fetch calls", async () => {

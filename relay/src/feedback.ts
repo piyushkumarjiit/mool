@@ -127,28 +127,30 @@ export async function handleFeedbackPost(req: Request, deps: FeedbackDeps) {
   const now = (deps.nowSec ?? (() => Math.floor(Date.now() / 1000)))();
   const id = `feedback:${(deps.generateId ?? (() => crypto.randomUUID()))()}`;
   const { email, client_ref: ref, ...pub } = d;
-  const owner = await db.reserveIdempotency(deps.db, ref, id, now);
-  if (owner === null) return json({ error: "Unavailable" }, 503);
-  if (owner !== id) return json({ id: owner }, 202);
-  let created = false;
+  const res = await db.reserveIdempotency(deps.db, ref, id, now).catch(() => null);
+  if (res === null) return json({ error: "Unavailable" }, 503);
+  if (res.kind === "done") return json({ id: res.id }, 202);
+  if (res.kind === "pending") return json({ error: "In progress" }, 409, { "Retry-After": "30" });
+  let charged: string[] = [];
   try {
     const ip = req.headers.get("CF-Connecting-IP") ?? "unknown";
     const lim = await db.checkFeedbackLimits(deps.db, ip, now, deps.ipHashSalt);
     if (!lim.allowed) {
-      await db.releaseIdempotency(deps.db, ref, id);
+      await db.abandonFeedback(deps.db, ref, id, []).catch(() => undefined);
       return json({ error: "Rate limited" }, 429, { "Retry-After": String(lim.retryAfterSec) });
     }
+    charged = lim.keys;
+    if (email !== null) await db.storeContactEmail(deps.db, id, email, now);
     await deps.github.createIssue({
       title: `[${d.reason}] ${d.headword}`,
       body: JSON.stringify({ ...pub, feedback_id: id, has_email: email !== null }),
       labels: ["feedback", `reason:${d.reason}`],
     });
-    created = true;
-    if (email !== null) await db.storeContactEmail(deps.db, id, email, now);
   } catch {
-    if (!created) await db.releaseIdempotency(deps.db, ref, id);
+    await db.abandonFeedback(deps.db, ref, id, charged).catch(() => undefined);
     return json({ error: "Unavailable" }, 503);
   }
+  await db.finalizeIdempotency(deps.db, ref, id, now).catch(() => undefined);
   return json({ id }, 202);
 }
 
