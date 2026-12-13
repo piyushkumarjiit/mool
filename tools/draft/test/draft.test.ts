@@ -8,11 +8,14 @@ import { runCli } from "../src/cli.js";
 import {
   createProviderFromEnv,
   FakeDraftProvider,
+  formatOfficialCandidatesBlock,
   HttpChatDraftProvider,
+  loadOfficialHints,
   normalizeChatCompletionsUrl,
   parseSeedContent,
   runDraftPipeline,
   stripJsonFences,
+  type OfficialHintRecord,
 } from "../src/index.js";
 
 const WORDS_25 =
@@ -230,10 +233,20 @@ describe("@mool/draft", () => {
   it("writes canonical ai_draft entries in entry mode and skips existing files", async () => {
     const outDir = makeTempDir();
     const provider = new FakeDraftProvider();
+    const hints = new Map([
+      [
+        "hospital",
+        {
+          headword: "hospital",
+          source_ref: "https://en.wiktionary.org/wiki/hospital",
+          dump_date: "2026-10-30",
+        },
+      ],
+    ]);
     const res = await runDraftPipeline(
       [{ headword: "hospital", tier: 1, freq_rank: 10 }],
       provider,
-      { outDir, mode: "entry", now: () => "2026-12-13T00:00:00Z" },
+      { outDir, mode: "entry", hints, now: () => "2026-12-13T00:00:00Z" },
     );
     expect(res).toMatchObject({ total: 1, created: 1, skipped: 0, failed: 0 });
     const entry = JSON.parse(readFileSync(join(outDir, "hospital.json"), "utf8")) as Record<
@@ -244,15 +257,17 @@ describe("@mool/draft", () => {
     expect(entry["draft_revision"]).toBeUndefined();
     expect(validateEntry(entry).ok).toBe(true);
     expect(lintEntry(entry).ok).toBe(true);
-    expect((entry["published_revision"] as { review_status: string }).review_status).toBe(
-      "ai_draft",
-    );
-    expect(
-      await runDraftPipeline([{ headword: "hospital", tier: 1 }], provider, {
-        outDir,
-        mode: "entry",
-      }),
-    ).toMatchObject({ total: 1, created: 0, skipped: 1, failed: 0 });
+    const pub = entry["published_revision"] as {
+      review_status: string;
+      provenance: Array<{ source_type: string }>;
+    };
+    expect(pub.review_status).toBe("ai_draft");
+    expect(pub.provenance.map((p) => p.source_type)).toEqual(["ai_seed", "wiktionary_kaikki"]);
+    const res2 = await runDraftPipeline([{ headword: "hospital", tier: 1 }], provider, {
+      outDir,
+      mode: "entry",
+    });
+    expect(res2).toMatchObject({ total: 1, created: 0, skipped: 1, failed: 0 });
   });
 
   it("supports LiteLLM env fallback, loopback key, URL norm, fences, 400 fallback, and 429 backoff", async () => {
@@ -283,9 +298,23 @@ describe("@mool/draft", () => {
       attempt: 1,
       lintErrors: [],
     });
+    const officialHint: OfficialHintRecord = {
+      headword: "hospital",
+      headword_norm: "hospital",
+      candidates: [
+        { devanagari: "चिकित्सालय", sources: ["cstt", "iitb_hindi_wordnet"] },
+        { devanagari: "रुग्णालय", sources: ["cstt"] },
+        { devanagari: "अस्पताल", sources: ["iitb_hindi_wordnet"] },
+      ],
+    };
+    const block = formatOfficialCandidatesBlock(officialHint);
+    expect(block).toContain("Both CSTT & IITB Hindi WordNet: चिकित्सालय");
+    expect(block).toContain("CSTT only: रुग्णालय");
+    expect(block).toContain("IITB Hindi WordNet only: अस्पताल");
     let call = 0;
     const sleeps: number[] = [];
     const sawFormat: boolean[] = [];
+    let sentPrompt = "";
     const http = new HttpChatDraftProvider({
       apiUrl: "http://127.0.0.1:4000/v1/chat/completions",
       model: "gemini-4-hydrogen",
@@ -294,8 +323,12 @@ describe("@mool/draft", () => {
       },
       fetchFn: async (_url, init) => {
         call++;
-        const reqBody = JSON.parse(String(init?.body)) as { response_format?: unknown };
+        const reqBody = JSON.parse(String(init?.body)) as {
+          response_format?: unknown;
+          messages: Array<{ role: string; content: string }>;
+        };
         sawFormat.push(Boolean(reqBody.response_format));
+        sentPrompt = reqBody.messages.find((m) => m.role === "user")?.content ?? "";
         if (call === 1)
           return new Response("rate limited", { status: 429, headers: { "retry-after": "0" } });
         if (call === 2) return new Response("response_format unsupported", { status: 400 });
@@ -313,18 +346,117 @@ describe("@mool/draft", () => {
         );
       },
     });
-    const out = await http.generate({ headword: "hospital", attempt: 1, lintErrors: [] });
+    const out = await http.generate({
+      headword: "hospital",
+      attempt: 1,
+      lintErrors: [],
+      officialHint,
+    });
     expect(call).toBe(3);
     expect(sleeps).toEqual([0]);
     expect(sawFormat).toEqual([true, true, false]);
-    expect(out.authorModel).toBe("gemini-4-hydrogen@draft-v2");
+    expect(sentPrompt).toContain("OFFICIAL REFERENCE CANDIDATES:");
+    expect(out.authorModel).toBe("gemini-4-hydrogen@draft-v3");
   });
 
-  it("supports CLI --offset, --limit, --failed-out, and --concurrency", async () => {
+  it("attests official candidates with nukta matching, guided retry, and unattested triage", async () => {
+    const outDir = makeTempDir();
+    const hintsPath = join(outDir, "official.jsonl");
+    const row = (headword: string, devanagari: string, sources: string[]) =>
+      JSON.stringify({ headword, headword_norm: headword, candidates: [{ devanagari, sources }] });
+    writeFileSync(
+      hintsPath,
+      [
+        row("office", "दफ़्तर", ["cstt", "iitb_hindi_wordnet"]),
+        row("hospital", "चिकित्सालय", ["cstt"]),
+        row("stubborn", "हठी", ["iitb_hindi_wordnet"]),
+      ].join("\n"),
+    );
+    const officialHints = loadOfficialHints(hintsPath);
+    const notesSeen = new Map<string, string>();
+    const words: Record<string, string> = { office: "दफ्तर", stubborn: "अड़ियल", wifi: "बेतार" };
+    const provider = new FakeDraftProvider((req, base) => {
+      if (req.attestationNote) notesSeen.set(req.headword, req.attestationNote);
+      const s0 = base.payload.senses[0]!;
+      const word =
+        req.headword === "hospital"
+          ? req.attestationNote
+            ? "चिकित्सालय"
+            : "हॉस्पिटल"
+          : (words[req.headword] ?? "शब्द");
+      return {
+        ...base,
+        payload: {
+          ...base.payload,
+          senses: [{ ...s0, formal_hindi: { ...s0.formal_hindi, devanagari: word } }],
+        },
+      };
+    });
+    const res = await runDraftPipeline(
+      [
+        { headword: "office", tier: 1 },
+        { headword: "hospital", tier: 1 },
+        { headword: "stubborn", tier: 2 },
+        { headword: "wifi", tier: 1 },
+      ],
+      provider,
+      {
+        outDir: join(outDir, "entries"),
+        mode: "entry",
+        officialHints,
+        now: () => "2026-12-13T00:00:00Z",
+      },
+    );
+    expect(res.attestation).toEqual({
+      both: 1,
+      csttOnly: 1,
+      hwnOnly: 0,
+      unattestedWithCandidates: 1,
+      unattestedNoCandidates: 1,
+    });
+    expect(notesSeen.get("hospital")).toContain("Attestation check: sense s1");
+    expect(notesSeen.get("office")).toBeUndefined();
+    const officeProv = res.results[0]!.entry!.published_revision.provenance;
+    expect(officeProv.map((p) => p.source_type)).toEqual(["ai_seed", "cstt", "iitb_hindi_wordnet"]);
+    expect(officeProv[1]).toMatchObject({
+      source_ref: "cstt:shabd:office#s1",
+      licence_spdx: "LicenseRef-CSTT-Permission",
+    });
+    expect(res.results[1]!.entry!.published_revision.provenance.map((p) => p.source_type)).toEqual([
+      "ai_seed",
+      "cstt",
+    ]);
+    expect(res.results[2]!.entry!.published_revision.provenance.map((p) => p.source_type)).toEqual([
+      "ai_seed",
+    ]);
+    expect(res.unattested).toMatchObject([
+      { headword: "stubborn", reason: "not_in_candidates", available_hwn: ["हठी"] },
+      {
+        headword: "wifi",
+        reason: "no_candidates_in_sources",
+        available_cstt: [],
+        available_hwn: [],
+      },
+    ]);
+    const draftRes = await runDraftPipeline([{ headword: "stubborn", tier: 1 }], provider, {
+      outDir: join(outDir, "drafts"),
+      mode: "draft",
+      officialHints,
+      attestationRetry: false,
+    });
+    expect(draftRes.results[0]!.attempts).toBe(1);
+    expect(draftRes.results[0]!.draft!.draft_meta.reviewer_flag).toBe("unattested_formal_hindi");
+    expect(draftRes.results[0]!.draft!.draft_meta.lint_warnings.join(" ")).toContain("unattested");
+  });
+
+  it("supports CLI --offset, --limit, --failed-out, --unattested-out, and --concurrency", async () => {
     const dir = makeTempDir();
     const seedPath = join(dir, "seeds.jsonl");
     writeFileSync(seedPath, "water\nbook\nhouse\n");
+    const hintsPath = join(dir, "official.jsonl");
+    writeFileSync(hintsPath, "");
     const failedPath = join(dir, "failed.jsonl");
+    const unattestedPath = join(dir, "unattested.jsonl");
     const s = await runCli([
       "--input",
       seedPath,
@@ -336,14 +468,19 @@ describe("@mool/draft", () => {
       "2",
       "--mode",
       "entry",
+      "--official-hints",
+      hintsPath,
       "--failed-out",
       failedPath,
+      "--unattested-out",
+      unattestedPath,
       "--out-dir",
       join(dir, "out"),
     ]);
     expect(s).toMatchObject({ total: 2, created: 2, failed: 0 });
     expect(readdirSync(join(dir, "out")).sort()).toEqual(["book.json", "house.json"]);
     expect(readFileSync(failedPath, "utf8")).toBe("");
+    expect(readFileSync(unattestedPath, "utf8").trim().split("\n")).toHaveLength(2);
   });
 
   it("writes exactly the failed seeds to --failed-out", async () => {

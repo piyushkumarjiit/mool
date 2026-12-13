@@ -8,15 +8,28 @@ import {
   validateEntry,
   type Draft,
   type Entry,
+  type ProvenanceItem,
 } from "@mool/schema";
+import {
+  buildAttestationNote,
+  buildProvenance,
+  buildUnattestedRecords,
+  checkAttestation,
+  countAttestation,
+  formatEntryChangeSummary,
+} from "./attestation.js";
 import type {
+  AttestationCounts,
+  AttestationMatch,
   DraftPipelineOptions,
   DraftProvider,
+  DraftProviderRequest,
   DraftProviderResponse,
   DraftRunSummary,
   DraftWordResult,
   EntryReviewSignal,
   SeedInput,
+  UnattestedRecord,
 } from "./types.js";
 
 export function normalizeHeadword(headword: string): string {
@@ -38,6 +51,7 @@ function buildRevisionBase(
   res: DraftProviderResponse,
   payload: Entry["published_revision"]["payload"],
   createdAt: string,
+  provenance?: ProvenanceItem[],
 ) {
   return {
     revision_id: makeId("rev", headwordNorm),
@@ -53,7 +67,7 @@ function buildRevisionBase(
     review_notes: null,
     created_at: createdAt,
     reviewed_at: null,
-    provenance: [
+    provenance: provenance ?? [
       {
         source_type: "ai_seed" as const,
         source_ref: res.authorModel,
@@ -64,7 +78,12 @@ function buildRevisionBase(
   };
 }
 
-export function buildDraft(seed: SeedInput, res: DraftProviderResponse, createdAt: string): Draft {
+export function buildDraft(
+  seed: SeedInput,
+  res: DraftProviderResponse,
+  createdAt: string,
+  provenance?: ProvenanceItem[],
+): Draft {
   const headword = seed.headword.normalize("NFC").trim();
   const headwordNorm = normalizeHeadword(headword);
   const payload = normalizeNfc({ ...res.payload, headword });
@@ -76,7 +95,7 @@ export function buildDraft(seed: SeedInput, res: DraftProviderResponse, createdA
     tier: seed.tier ?? 1,
     freq_rank: seed.freq_rank ?? null,
     draft_revision: {
-      ...buildRevisionBase(headwordNorm, res, payload, createdAt),
+      ...buildRevisionBase(headwordNorm, res, payload, createdAt, provenance),
       review_status: "draft",
       change_summary: "Initial AI seed draft.",
     },
@@ -89,7 +108,13 @@ export function buildDraft(seed: SeedInput, res: DraftProviderResponse, createdA
   };
 }
 
-export function buildEntry(seed: SeedInput, res: DraftProviderResponse, createdAt: string): Entry {
+export function buildEntry(
+  seed: SeedInput,
+  res: DraftProviderResponse,
+  createdAt: string,
+  provenance?: ProvenanceItem[],
+  changeSummary = "Initial AI-drafted seed entry (lint-verified, unreviewed).",
+): Entry {
   const headword = seed.headword.normalize("NFC").trim();
   const headwordNorm = normalizeHeadword(headword);
   const payload = normalizeNfc({ ...res.payload, headword });
@@ -102,22 +127,34 @@ export function buildEntry(seed: SeedInput, res: DraftProviderResponse, createdA
     freq_rank: seed.freq_rank ?? null,
     is_archived: false,
     published_revision: {
-      ...buildRevisionBase(headwordNorm, res, payload, createdAt),
+      ...buildRevisionBase(headwordNorm, res, payload, createdAt, provenance),
       review_status: "ai_draft",
-      change_summary: "Initial AI-drafted seed entry (lint-verified, unreviewed).",
+      change_summary: changeSummary,
     },
     revision_history: [],
   };
 }
 
+type DraftWordOutcome =
+  | {
+      ok: true;
+      draft?: Draft;
+      entry?: Entry;
+      review?: EntryReviewSignal;
+      attestation?: AttestationMatch;
+      unattestedRecords?: UnattestedRecord[];
+      attempts: number;
+    }
+  | { ok: false; errors: string[]; attempts: number };
+
 export async function draftWord(
   seed: SeedInput,
   provider: DraftProvider,
-  options: Pick<DraftPipelineOptions, "mode" | "maxRetries" | "now"> = {},
-): Promise<
-  | { ok: true; draft?: Draft; entry?: Entry; review?: EntryReviewSignal; attempts: number }
-  | { ok: false; errors: string[]; attempts: number }
-> {
+  options: Pick<
+    DraftPipelineOptions,
+    "mode" | "maxRetries" | "now" | "hints" | "officialHints" | "attestationRetry" | "dumpDate"
+  > = {},
+): Promise<DraftWordOutcome> {
   const retries = options.maxRetries ?? 2;
   if (!Number.isInteger(retries) || retries < 0) {
     throw new Error(`Invalid maxRetries: ${String(retries)}`);
@@ -125,38 +162,107 @@ export async function draftWord(
   const mode = options.mode ?? "draft";
   const maxAttempts = 1 + retries;
   const now = options.now ?? (() => new Date().toISOString());
+  const headwordNorm = normalizeHeadword(seed.headword);
+  const hintKey = seed.headword.normalize("NFC").trim().toLowerCase();
+  const kaikkiHint = options.hints?.get(hintKey);
+  const officialHint = options.officialHints?.get(hintKey);
+  const dumpDate = options.dumpDate ?? now().slice(0, 10);
   let lintErrors: string[] = [];
+
+  const buildAndCheck = (res: DraftProviderResponse) => {
+    const createdAt = now();
+    const att = options.officialHints ? checkAttestation(res.payload, officialHint) : undefined;
+    const prov =
+      kaikkiHint || officialHint || att
+        ? buildProvenance(headwordNorm, res.authorModel, att, kaikkiHint, officialHint, dumpDate)
+        : undefined;
+    const fmt = (list: Array<{ rule: string; path: string; message: string }>) =>
+      list.map((e) => `${e.rule}: ${e.path}: ${e.message}`);
+    if (mode === "entry") {
+      const entry = buildEntry(seed, res, createdAt, prov, formatEntryChangeSummary(att));
+      const schema = validateEntry(entry);
+      if (!schema.ok) return { ok: false as const, errors: schema.errors };
+      const lint = lintEntry(entry);
+      if (!lint.ok) return { ok: false as const, errors: fmt(lint.errors) };
+      const warnings = fmt(lint.warnings);
+      const { reviewerFlag: flag, draftConfidence: confidence } = res;
+      const review =
+        flag !== null || confidence === "low" || warnings.length
+          ? { flag, confidence, warnings }
+          : undefined;
+      return { ok: true as const, entry, att, review };
+    }
+    const draft = buildDraft(seed, res, createdAt, prov);
+    const lint = lintDraft(draft);
+    if (!lint.ok) return { ok: false as const, errors: fmt(lint.errors) };
+    draft.draft_meta.lint_warnings = fmt(lint.warnings);
+    if (att?.unattestedSenses.length) {
+      draft.draft_meta.reviewer_flag = "unattested_formal_hindi";
+      draft.draft_meta.lint_warnings.push(
+        `attestation: ${att.unattestedSenses.map((u) => u.senseId).join(",")} unattested in CSTT/IITB Hindi WordNet`,
+      );
+    }
+    return { ok: true as const, draft, att, review: undefined };
+  };
 
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     try {
-      const response = await provider.generate({ headword: seed.headword, attempt, lintErrors });
-      if (mode === "entry") {
-        const entry = buildEntry(seed, response, now());
-        const schema = validateEntry(entry);
-        if (!schema.ok) {
-          lintErrors = schema.errors;
-          continue;
-        }
-        const lint = lintEntry(entry);
-        if (lint.ok) {
-          const warnings = lint.warnings.map((w) => `${w.rule}: ${w.path}: ${w.message}`);
-          const { reviewerFlag: flag, draftConfidence: confidence } = response;
-          const flagged = flag !== null || confidence === "low" || warnings.length > 0;
-          const review = flagged ? { flag, confidence, warnings } : undefined;
-          return { ok: true, entry, attempts: attempt, ...(review ? { review } : {}) };
-        }
-        lintErrors = lint.errors.map((e) => `${e.rule}: ${e.path}: ${e.message}`);
+      const req: DraftProviderRequest = {
+        headword: seed.headword,
+        attempt,
+        lintErrors,
+        ...(kaikkiHint ? { kaikkiHint } : {}),
+        ...(officialHint ? { officialHint } : {}),
+      };
+      let checked = buildAndCheck(await provider.generate(req));
+      if (!checked.ok) {
+        lintErrors = checked.errors;
         continue;
       }
-      const draft = buildDraft(seed, response, now());
-      const lint = lintDraft(draft);
-      if (lint.ok) {
-        draft.draft_meta.lint_warnings = lint.warnings.map(
-          (w) => `${w.rule}: ${w.path}: ${w.message}`,
-        );
-        return { ok: true, draft, attempts: attempt };
+      const sense1 = (
+        checked.entry?.published_revision.payload ?? checked.draft?.draft_revision.payload
+      )?.senses[0];
+      const sense1Unattested = Boolean(
+        sense1 && checked.att?.unattestedSenses.some((u) => u.senseId === sense1.sense_id),
+      );
+      let usedAttempts = attempt;
+      if (
+        options.attestationRetry !== false &&
+        officialHint?.candidates.length &&
+        sense1 &&
+        sense1Unattested
+      ) {
+        usedAttempts++;
+        try {
+          const retryNote = buildAttestationNote(
+            sense1.sense_id,
+            sense1.formal_hindi.devanagari,
+            officialHint,
+          );
+          const retryRes = await provider.generate({
+            ...req,
+            attempt: usedAttempts,
+            lintErrors: [],
+            attestationNote: retryNote,
+          });
+          const retryChecked = buildAndCheck(retryRes);
+          if (retryChecked.ok) checked = retryChecked;
+        } catch {
+          // Keep the lint-clean first result if optional attestation retry fails.
+        }
       }
-      lintErrors = lint.errors.map((e) => `${e.rule}: ${e.path}: ${e.message}`);
+      const unattestedRecords = checked.att
+        ? buildUnattestedRecords(seed, headwordNorm, checked.att)
+        : undefined;
+      return {
+        ok: true,
+        attempts: usedAttempts,
+        ...(checked.draft ? { draft: checked.draft } : {}),
+        ...(checked.entry ? { entry: checked.entry } : {}),
+        ...(checked.review ? { review: checked.review } : {}),
+        ...(checked.att ? { attestation: checked.att } : {}),
+        ...(unattestedRecords ? { unattestedRecords } : {}),
+      };
     } catch (err) {
       lintErrors = [err instanceof Error ? err.message : String(err)];
     }
@@ -237,6 +343,8 @@ export async function runDraftPipeline(
         ...(res.draft ? { draft: res.draft } : {}),
         ...(res.entry ? { entry: res.entry } : {}),
         ...(res.review ? { review: res.review } : {}),
+        ...(res.attestation ? { attestation: res.attestation } : {}),
+        ...(res.unattestedRecords ? { unattestedRecords: res.unattestedRecords } : {}),
       };
       if (dryRun) {
         results[idx] = { ...base, status: "dry_run", attempts: res.attempts, ...extra };
@@ -255,11 +363,30 @@ export async function runDraftPipeline(
     dryRunCount = 0,
     failed = 0;
   const flagged = results.filter((r) => r.review).length;
+  const counts: AttestationCounts = {
+    both: 0,
+    csttOnly: 0,
+    hwnOnly: 0,
+    unattestedWithCandidates: 0,
+    unattestedNoCandidates: 0,
+  };
+  const unattested: UnattestedRecord[] = [];
   for (const r of results) {
     if (r.status === "created") created++;
     else if (r.status === "skipped") skipped++;
     else if (r.status === "dry_run") dryRunCount++;
     else failed++;
+    if (r.attestation) countAttestation(counts, r.attestation);
+    if (r.unattestedRecords?.length) unattested.push(...r.unattestedRecords);
   }
-  return { total: seeds.length, created, skipped, dryRun: dryRunCount, failed, flagged, results };
+  return {
+    total: seeds.length,
+    created,
+    skipped,
+    dryRun: dryRunCount,
+    failed,
+    flagged,
+    ...(options.officialHints ? { attestation: counts, unattested } : {}),
+    results,
+  };
 }

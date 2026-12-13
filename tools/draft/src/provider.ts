@@ -4,6 +4,7 @@ import type {
   DraftProviderRequest,
   DraftProviderResponse,
   JsonMode,
+  OfficialHintRecord,
 } from "./types.js";
 
 const SYSTEM_PROMPT = [
@@ -11,6 +12,10 @@ const SYSTEM_PROMPT = [
   'Return strictly a JSON object with keys "payload", "draftConfidence" ("high" | "medium" | "low"), and "reviewerFlag" (string or null).',
   "Schema rules for payload: schema_version: 1, headword, senses (1-3 common everyday senses, sense_id s1..s3, sense_order 1..3, pos, english_gloss, formal_hindi {devanagari, transliteration_simple, gender: 'm'|'f'|'mf' for nouns else null}, alt_formal_hindi, also_heard [{devanagari, roman, kind: 'everyday'|'english_loan', note}], example {hindi_devanagari, hindi_transliteration_simple, english}, usage_note).",
   "Formal Hindi rules: standard Devanagari only (no Latin chars/digits/URLs/HTML), natural formal Hindi example sentence containing zero english_loan forms and zero Latin characters.",
+  "Rule A (Primary guide): For each everyday sense's formal_hindi.devanagari, prefer an attested candidate from the CSTT / IITB Hindi WordNet list whenever one accurately fits that sense (Both > CSTT for formal/official/modern > IITB Hindi WordNet for general everyday).",
+  "Rule B (No Hinglish in formal_hindi): Never put an English loanword transliteration in formal_hindi when an attested Hindi term exists; put everyday spoken equivalents in also_heard[kind='everyday'] and loanwords in also_heard[kind='english_loan'].",
+  "Rule C (No forced wrong-domain match): If reference candidates only contain a hyper-specialized technical/archaic term that does not fit the everyday sense, choose the accurate standard formal Hindi term instead.",
+  "Rule D (Original prose only): Write original english_gloss, example sentences, and usage_note; never copy text from any reference glossary.",
 ].join("\n");
 
 export type FakeProviderHook = (
@@ -61,6 +66,41 @@ export function stripJsonFences(text: string): string {
   const trimmed = text.trim();
   const match = /^```(?:json)?\s*\r?\n([\s\S]*?)\r?\n```\s*$/i.exec(trimmed);
   return match ? match[1]!.trim() : trimmed;
+}
+
+export function formatOfficialCandidatesBlock(hint?: OfficialHintRecord): string {
+  if (!hint?.candidates?.length) return "";
+  const has = (s: OfficialHintRecord["candidates"][number], src: "cstt" | "iitb_hindi_wordnet") =>
+    s.sources.includes(src);
+  const both = hint.candidates.filter((c) => has(c, "cstt") && has(c, "iitb_hindi_wordnet"));
+  const csttOnly = hint.candidates.filter((c) => has(c, "cstt") && !has(c, "iitb_hindi_wordnet"));
+  const hwnOnly = hint.candidates.filter((c) => has(c, "iitb_hindi_wordnet") && !has(c, "cstt"));
+  const lines = ["OFFICIAL REFERENCE CANDIDATES:"];
+  if (both.length)
+    lines.push(`- Both CSTT & IITB Hindi WordNet: ${both.map((c) => c.devanagari).join(", ")}`);
+  if (csttOnly.length) lines.push(`- CSTT only: ${csttOnly.map((c) => c.devanagari).join(", ")}`);
+  if (hwnOnly.length)
+    lines.push(`- IITB Hindi WordNet only: ${hwnOnly.map((c) => c.devanagari).join(", ")}`);
+  return lines.join("\n");
+}
+
+function buildUserPrompt(req: DraftProviderRequest): string {
+  const parts = [
+    `Draft a Mool Entry JSON object with keys "payload" (EntryPayload, schema_version: 1, headword "${req.headword}"), "draftConfidence" ("high" | "medium" | "low"), and "reviewerFlag" (string or null).`,
+  ];
+  const officialBlock = formatOfficialCandidatesBlock(req.officialHint);
+  if (officialBlock) parts.push(officialBlock);
+  const kaikkiCands = req.kaikkiHint?.hindi_candidates ?? req.officialHint?.kaikki_candidates ?? [];
+  if (kaikkiCands.length || req.kaikkiHint?.glosses?.length) {
+    const kLines = ["Secondary Wiktionary/Kaikki hints:"];
+    if (kaikkiCands.length) kLines.push(`- Hindi candidates: ${kaikkiCands.join(", ")}`);
+    if (req.kaikkiHint?.glosses?.length)
+      kLines.push(`- Glosses: ${req.kaikkiHint.glosses.slice(0, 4).join("; ")}`);
+    parts.push(kLines.join("\n"));
+  }
+  if (req.attestationNote) parts.push(req.attestationNote);
+  if (req.lintErrors.length) parts.push(`Fix lint errors:\n- ${req.lintErrors.join("\n- ")}`);
+  return parts.join("\n\n");
 }
 
 function parseRetryAfterMs(header: string | null): number | null {
@@ -138,11 +178,7 @@ export class HttpChatDraftProvider implements DraftProvider {
   }
 
   async generate(req: DraftProviderRequest): Promise<DraftProviderResponse> {
-    const retry = req.lintErrors.length
-      ? `\nFix lint errors:\n- ${req.lintErrors.join("\n- ")}`
-      : "";
-    const prompt = `Draft a Mool Entry JSON object with keys "payload" (EntryPayload, schema_version: 1, headword "${req.headword}"), "draftConfidence" ("high" | "medium" | "low"), and "reviewerFlag" (string or null).${retry}`;
-    const res = await this.postWithBackoff(prompt);
+    const res = await this.postWithBackoff(buildUserPrompt(req));
     const body = (await res.json()) as { choices?: Array<{ message?: { content?: string } }> };
     const content = body.choices?.[0]?.message?.content;
     if (!content) throw new Error("Provider response missing message content");
@@ -152,14 +188,13 @@ export class HttpChatDraftProvider implements DraftProvider {
       typeof parsed !== "object" ||
       !parsed.payload ||
       typeof parsed.payload !== "object"
-    ) {
+    )
       throw new Error("Provider response missing payload");
-    }
     return {
       payload: parsed.payload,
       draftConfidence: parsed.draftConfidence ?? "medium",
       reviewerFlag: parsed.reviewerFlag ?? null,
-      authorModel: `${this.cfg.model}@draft-v2`,
+      authorModel: `${this.cfg.model}@draft-v3`,
     };
   }
 }

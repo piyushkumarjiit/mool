@@ -1,0 +1,1 @@
+- feat(draft): add v3.4 official-reference guidance (`@draft-v3`), CSTT/IITB Hindi WordNet attestation post-check, one-shot guided retry, draft-mode `unattested_formal_hindi` flagging, and `--unattested-out` triage JSONL (#19c-2).
