@@ -140,7 +140,7 @@ export function mergeReferenceLexicons(opts: {
         ...(m.synset_ids.size ? { synset_ids: [...m.synset_ids] } : {}),
       }));
     if (ranked.length) {
-      totalCands += ranked.length;
+      totalCands += all.length;
       const c = all.some((x) => x.sources.has("cstt"));
       const h = all.some((x) => x.sources.has("iitb_hindi_wordnet"));
       if (c && h) both++;

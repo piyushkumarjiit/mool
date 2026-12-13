@@ -110,7 +110,12 @@ describe("tools/reference-lexicon", () => {
       hwnRows: [mk("water", "पानी")],
     });
     expect(res.records[0]!.candidates).toHaveLength(12);
-    expect(res.coverage).toMatchObject({ matched_both: 1, matched_cstt_only: 1, matched_hwn_only: 0 });
+    expect(res.coverage).toMatchObject({
+      matched_both: 1,
+      matched_cstt_only: 1,
+      matched_hwn_only: 0,
+      avg_candidates_per_matched_word: 9,
+    });
     expect(res.records[1]!.candidates.map((c) => c.devanagari)).toEqual(["आगार", "कार्यालय", "आलय"]);
   });
 
