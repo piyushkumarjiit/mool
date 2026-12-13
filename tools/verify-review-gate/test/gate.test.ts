@@ -565,6 +565,54 @@ describe("runCli", () => {
           baseEntries: { [K]: ai },
           headEntries: { [K]: rfV2 },
           prAuthorLogin: bot,
+          changedFiles: [K, "data/credits.json"],
+          baseCredits: credit,
+        },
+        "F2",
+      ),
+    ).toBe(true);
+    expect(
+      check({
+        baseEntries: { [K]: ai },
+        headEntries: { [K]: rfV2 },
+        prAuthorLogin: bot,
+        changedFiles: [K, "data/credits.json"],
+        headCredits: credit,
+      }).ok,
+    ).toBe(true);
+    expect(
+      hasRule(
+        {
+          baseEntries: { [K]: ai },
+          headEntries: { [K]: rfV2 },
+          prAuthorLogin: bot,
+          changedFiles: [K, "data/credits.json"],
+          headCredits: {
+            schema_version: 1,
+            credits: { ...credit.credits, "feedback:fb_10": { name: "Ravi", status: "active" } },
+          },
+        },
+        "F2",
+      ),
+    ).toBe(true);
+    expect(
+      hasRule(
+        {
+          baseEntries: { [K]: ai },
+          headEntries: { [K]: rfV2 },
+          prAuthorLogin: bot,
+          changedFiles: [K, "data/credits.json"],
+          headCredits: { schema_version: 1, credits: "bad" },
+        },
+        "F1",
+      ),
+    ).toBe(true);
+    expect(
+      hasRule(
+        {
+          baseEntries: { [K]: ai },
+          headEntries: { [K]: rfV2 },
+          prAuthorLogin: bot,
           changedFiles: [K, "data/experts.json"],
         },
         "F2",

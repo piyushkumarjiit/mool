@@ -181,8 +181,16 @@ function checkBotScope(input: GateInput, usesReaderFeedback: boolean, out: GateV
         "Bot/reader_feedback PR may only touch 1 entry (+ optional credits.json) or requested-words.txt",
     });
   }
-  if (!hasCredits || input.baseCredits === undefined || input.headCredits === undefined) return;
-  const bRes = validateCreditsRegistry(input.baseCredits);
+  if (!hasCredits) return;
+  if (input.headCredits === undefined) {
+    out.push({
+      rule: "F2",
+      path: "data/credits.json",
+      message: "Bot PR cannot delete credits.json",
+    });
+    return;
+  }
+  const bRes = validateCreditsRegistry(input.baseCredits ?? { schema_version: 1, credits: {} });
   const hRes = validateCreditsRegistry(input.headCredits);
   if (!bRes.ok || !hRes.ok) {
     out.push({ rule: "F1", path: "data/credits.json", message: "Invalid credits.json schema" });
