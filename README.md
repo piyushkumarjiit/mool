@@ -2,7 +2,7 @@
 
 English to Hindi common word lookup
 
-Offline-first English to Hindi dictionary app with human-reviewed entries.
+Offline-first English to Hindi dictionary app with AI-drafted seed entries refined by human reviewers.
 
 ## Licensing
 

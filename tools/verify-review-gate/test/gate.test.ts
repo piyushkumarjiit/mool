@@ -144,14 +144,35 @@ describe("verifyReviewGate", () => {
     expect(hasRule({ baseEntries: {}, headEntries: { [K]: rfBad } }, "F2")).toBe(true);
 
     const rfGood = structuredClone(rfBad);
-    rfGood.published_revision.provenance = [
-      {
-        source_type: "reader_feedback",
-        source_ref: "feedback:fb_123",
-        licence_spdx: "CC-BY-SA-4.0",
-      },
-    ];
-    expect(check({ baseEntries: {}, headEntries: { [K]: rfGood } }).ok).toBe(true);
+    Object.assign(rfGood.published_revision, {
+      author_handle: null,
+      provenance: [
+        {
+          source_type: "reader_feedback",
+          source_ref: "feedback:fb_123",
+          licence_spdx: "CC-BY-SA-4.0",
+        },
+      ],
+    });
+    expect(
+      check({
+        baseEntries: {},
+        headEntries: { [K]: rfGood },
+        prAuthorLogin: "mool-bot[bot]",
+        changedFiles: [K],
+      }).ok,
+    ).toBe(true);
+    expect(
+      hasRule(
+        {
+          baseEntries: {},
+          headEntries: { [K]: rfGood },
+          prAuthorLogin: "ed-gh",
+          changedFiles: [K],
+        },
+        "F2",
+      ),
+    ).toBe(true);
 
     const baseDrafts = { [DK]: structuredClone(draftFixture) };
     const aiSeedWithBasis = structuredClone(baseEntry);
@@ -473,6 +494,118 @@ describe("runCli", () => {
       else process.env["GITHUB_EVENT_PATH"] = prevEventPath;
       if (prevBaseRef === undefined) delete process.env["GITHUB_BASE_REF"];
       else process.env["GITHUB_BASE_REF"] = prevBaseRef;
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  it("enforces ai_draft authorship, promotion, bot scope, and dedupe rules", () => {
+    const ai = structuredClone(baseEntry);
+    const bot = "mool-bot[bot]";
+    const p = (s: string, r: string) => ({
+      source_type: s,
+      source_ref: r,
+      licence_spdx: "CC-BY-SA-4.0",
+    });
+    Object.assign(ai.published_revision, {
+      author_type: "ai_seed",
+      author_handle: null,
+      author_model: "m@draft-v3",
+      reviewer_handle: null,
+      reviewed_at: null,
+      self_approval_basis: null,
+      review_status: "ai_draft",
+      provenance: [p("ai_seed", "m@draft-v3")],
+    });
+    expect(
+      check({ baseEntries: {}, headEntries: { [K]: ai }, prAuthorLogin: "piyushkumarjiit" }).ok,
+    ).toBe(true);
+    expect(
+      hasRule(
+        { baseEntries: {}, headEntries: { [K]: ai }, prAuthorLogin: bot, changedFiles: [K] },
+        "F2",
+      ),
+    ).toBe(true);
+    expect(
+      hasRule({ baseEntries: {}, headEntries: { [K]: ai }, prAuthorLogin: "ed-gh" }, "F7"),
+    ).toBe(true);
+    expect(hasRule({ headEntries: { [K]: ai }, prAuthorLogin: "piyushkumarjiit" }, "F1")).toBe(
+      true,
+    );
+    const rfV2 = structuredClone(baseEntry);
+    rfV2.revision_history = [
+      { ...structuredClone(ai.published_revision), review_status: "superseded" },
+    ];
+    Object.assign(rfV2.published_revision, {
+      revision_id: "01J00000000000000000000009",
+      revision_number: 2,
+      parent_revision_id: ai.published_revision.revision_id,
+      author_type: "human",
+      author_handle: null,
+      reviewer_handle: "rev_user",
+      self_approval_basis: "reader_feedback",
+      provenance: [p("reader_feedback", "feedback:fb_9")],
+    });
+    const credit = {
+      schema_version: 1,
+      credits: { "feedback:fb_9": { name: "Asha", status: "active" } },
+    };
+    expect(
+      check({
+        baseEntries: { [K]: ai },
+        headEntries: { [K]: rfV2 },
+        prAuthorLogin: bot,
+        changedFiles: [K, "data/credits.json"],
+        baseCredits: { schema_version: 1, credits: {} },
+        headCredits: credit,
+      }).ok,
+    ).toBe(true);
+    expect(
+      hasRule(
+        {
+          baseEntries: { [K]: ai },
+          headEntries: { [K]: rfV2 },
+          prAuthorLogin: bot,
+          changedFiles: [K, "data/experts.json"],
+        },
+        "F2",
+      ),
+    ).toBe(true);
+    const editV2 = structuredClone(rfV2);
+    Object.assign(editV2.published_revision, {
+      author_handle: "rev_user",
+      self_approval_basis: "ai_seed_edit",
+    });
+    expect(check({ baseEntries: { [K]: ai }, headEntries: { [K]: editV2 } }).ok).toBe(true);
+    expect(
+      hasRule(
+        {
+          baseEntries: {},
+          headEntries: { [K]: baseEntry, "data/entries/other.json": structuredClone(baseEntry) },
+        },
+        "F1",
+      ),
+    ).toBe(true);
+  });
+
+  it("reads UTF-8 Devanagari entries from a git ref via cat-file --batch", () => {
+    const dir = mkdtempSync(join(tmpdir(), "mool-gate-batch-"));
+    try {
+      const git = (args: string[]) =>
+        execFileSync("git", args, { cwd: dir, encoding: "utf8", stdio: "pipe" });
+      git(["init"]);
+      git(["config", "user.email", "test@example.com"]);
+      git(["config", "user.name", "Test"]);
+      mkdirSync(join(dir, "data/entries"), { recursive: true });
+      writeFileSync(join(dir, "data/entries/hospital.json"), JSON.stringify(baseEntry));
+      writeFileSync(join(dir, "data/experts.json"), JSON.stringify(expertsFixture));
+      writeFileSync(
+        join(dir, "CODEOWNERS"),
+        "/CODEOWNERS @piyushkumarjiit\n/data/experts.json @piyushkumarjiit\n",
+      );
+      git(["add", "."]);
+      git(["commit", "-m", "init"]);
+      expect(runCli(["--cwd", dir, "--base", "HEAD", "--head", "HEAD"])).toBe(0);
+    } finally {
       rmSync(dir, { recursive: true, force: true });
     }
   });

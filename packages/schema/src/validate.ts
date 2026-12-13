@@ -213,11 +213,35 @@ export function validateEntry(d: unknown): ValidationResult<Entry> {
   checkHeader(e, d);
   if (typeof d["is_archived"] !== "boolean") e.push("is_archived: expected boolean");
   if (checkRev(e, "published_revision", d["published_revision"])) {
-    if (d["published_revision"].review_status !== "approved")
-      e.push("published_revision.review_status: must be approved");
-    const rh: unknown = d["published_revision"].reviewer_handle;
-    if (typeof rh !== "string" || !rh.trim())
-      e.push("published_revision.reviewer_handle: must be non-null");
+    const pub = d["published_revision"];
+    if (pub.review_status === "approved") {
+      const rh: unknown = pub.reviewer_handle;
+      if (typeof rh !== "string" || !rh.trim())
+        e.push("published_revision.reviewer_handle: must be non-null");
+    } else if (pub.review_status === "ai_draft") {
+      const hasAiSeed =
+        Array.isArray(pub.provenance) &&
+        pub.provenance.some((p) => isObj(p) && p["source_type"] === "ai_seed");
+      if (
+        pub.author_type !== "ai_seed" ||
+        pub.author_handle !== null ||
+        pub.reviewer_handle !== null ||
+        pub.reviewed_at !== null ||
+        pub.self_approval_basis !== null ||
+        typeof pub.author_model !== "string" ||
+        !pub.author_model.trim() ||
+        pub.revision_number !== 1 ||
+        pub.parent_revision_id !== null ||
+        !hasAiSeed
+      ) {
+        e.push("published_revision: invalid ai_draft metadata");
+      }
+      if (!Array.isArray(d["revision_history"]) || d["revision_history"].length !== 0) {
+        e.push("revision_history: must be empty for ai_draft");
+      }
+    } else {
+      e.push("published_revision.review_status: must be approved or ai_draft");
+    }
   }
   arr(e, "revision_history", d["revision_history"], (r, rp) => {
     if (checkRev(e, rp, r) && r.review_status !== "superseded" && r.review_status !== "approved") {

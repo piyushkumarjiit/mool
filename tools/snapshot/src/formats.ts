@@ -7,7 +7,15 @@ import type { Entry } from "@mool/schema";
 
 const FORMULA_PREFIX = /^[=+\-@\t\r]/;
 const CSV_HEADER =
-  "headword,tier,pos,english_gloss,formal_hindi,transliteration_simple,gender,everyday_hindi,english_loanwords,example_hindi,example_english,licence_spdx,contributors";
+  "headword,tier,pos,english_gloss,formal_hindi,transliteration_simple,gender,everyday_hindi,english_loanwords,example_hindi,example_english,licence_spdx,review_status,attested_sources,contributors";
+
+function attestedSources(entry: Entry): string[] {
+  const out: string[] = [];
+  if (entry.published_revision.provenance.some((p) => p.source_type === "cstt")) out.push("cstt");
+  if (entry.published_revision.provenance.some((p) => p.source_type === "iitb_hindi_wordnet"))
+    out.push("iitb_hindi_wordnet");
+  return out;
+}
 
 /** Neutralize spreadsheet formula triggers and apply RFC 4180 CSV quoting. */
 export function escapeCsvCell(raw: string): string {
@@ -54,6 +62,8 @@ export function buildCsv(entries: Entry[], anon: (h: string | null) => string | 
         s.example.hindi_devanagari,
         s.example.english,
         rev.licence_spdx,
+        rev.review_status,
+        attestedSources(e).join("; "),
         contributors,
       ];
       lines.push(cells.map(escapeCsvCell).join(","));
@@ -74,17 +84,32 @@ export function buildSqliteBuffer(
   try {
     db.exec(
       "CREATE TABLE _meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);" +
-        "CREATE TABLE entries (entry_id TEXT PRIMARY KEY, headword TEXT NOT NULL, headword_norm TEXT NOT NULL, tier INTEGER NOT NULL, freq_rank INTEGER, licence_spdx TEXT NOT NULL, contributors TEXT NOT NULL, payload_json TEXT NOT NULL);" +
+        "CREATE TABLE entries (entry_id TEXT PRIMARY KEY, headword TEXT NOT NULL, headword_norm TEXT NOT NULL, tier INTEGER NOT NULL, freq_rank INTEGER, licence_spdx TEXT NOT NULL, review_status TEXT NOT NULL, contributors TEXT NOT NULL, payload_json TEXT NOT NULL);" +
         "CREATE TABLE senses (entry_id TEXT NOT NULL, sense_id TEXT NOT NULL, sense_order INTEGER NOT NULL, pos TEXT NOT NULL, english_gloss TEXT NOT NULL, formal_hindi TEXT NOT NULL, transliteration_simple TEXT NOT NULL, gender TEXT, example_hindi TEXT NOT NULL, example_english TEXT NOT NULL, PRIMARY KEY (entry_id, sense_id));",
     );
     const insMeta = db.prepare("INSERT INTO _meta (key, value) VALUES (?, ?)");
-    const insEntry = db.prepare("INSERT INTO entries VALUES (?, ?, ?, ?, ?, ?, ?, ?)");
+    const insEntry = db.prepare("INSERT INTO entries VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)");
     const insSense = db.prepare("INSERT INTO senses VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)");
+    let reviewedCount = 0;
+    let aiDraftCount = 0;
+    let csttCount = 0;
+    let hwnCount = 0;
+    for (const e of entries) {
+      if (e.published_revision.review_status === "ai_draft") aiDraftCount++;
+      else reviewedCount++;
+      const att = attestedSources(e);
+      if (att.includes("cstt")) csttCount++;
+      if (att.includes("iitb_hindi_wordnet")) hwnCount++;
+    }
     db.exec("BEGIN");
     insMeta.run("version", String(version));
     insMeta.run("built_at", builtAt);
     insMeta.run("licence_spdx", "CC-BY-SA-4.0");
     insMeta.run("entry_count", String(entries.length));
+    insMeta.run("reviewed_count", String(reviewedCount));
+    insMeta.run("ai_draft_count", String(aiDraftCount));
+    insMeta.run("cstt_attested_count", String(csttCount));
+    insMeta.run("hwn_attested_count", String(hwnCount));
     for (const e of entries) {
       const rev = e.published_revision;
       insEntry.run(
@@ -94,6 +119,7 @@ export function buildSqliteBuffer(
         e.tier,
         e.freq_rank,
         rev.licence_spdx,
+        rev.review_status,
         collectContributors(e, anon).join(", "),
         JSON.stringify(rev.payload),
       );
