@@ -10,7 +10,7 @@ const SCHEMA = readFileSync(
   "utf8",
 );
 const NOW = 1_765_065_600;
-const BOOT = "bootstrap-secret-xyz-0123456789";
+const BOOT = "boot-" + "x".repeat(26);
 const mkE = (handle: string, role: RelayExpert["role"]): RelayExpert => ({
   handle,
   display_name: handle,
@@ -51,8 +51,8 @@ function setup() {
   const deps: A.AuthDeps = {
     db: { prepare: (q: string) => prep(q) } as unknown as D1Database,
     experts,
-    tokenPepper: "test-pepper-0123456789abcdef",
-    ipHashSalt: "test-salt-0123456789",
+    tokenPepper: "pepper-" + "p".repeat(21),
+    ipHashSalt: "salt-" + "s".repeat(15),
     adminBootstrapSecret: BOOT,
     nowSec: () => now,
     generateId: () => `id-${++seq}`,
