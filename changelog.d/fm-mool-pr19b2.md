@@ -1,2 +1,3 @@
-- Add `mool-feedback` workflow templates (`tools/feedback-accept/workflows/accept.yml`, `close-redact.yml`, `RUNBOOK.md`) with PR creation and auto-merge that leaves the issue open until the PR merges, using `RELAY_URL` consistently across workflows and runbooks.
-- Add `--entries-dir` loading in `tools/feedback-accept` so the base entry is resolved by `entry_id` (file name must match `headword_norm`, symlinks skipped) only after HMAC and reviewer verification.
+type: added
+
+Reviewer-accepted feedback now opens a Mool Bot pull request on `mool` with auto-merge, and the feedback issue stays open until that PR merges. Closing a feedback issue now deletes the reporter's optional contact email from the relay.
