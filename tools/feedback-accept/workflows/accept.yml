@@ -124,6 +124,7 @@ jobs:
                   ["pr", "create", "--repo", process.env.MOOL_REPO, "--base", "main", "--head", branch, "--title", res.prTitle, "--body-file", "pr-body.txt"],
                   { encoding: "utf8" },
                 ).trim();
+                writeFileSync("pr-url.txt", prUrl, "utf8");
                 execFileSync("gh", ["pr", "merge", "--repo", process.env.MOOL_REPO, prUrl, "--auto", "--squash"], { stdio: "inherit" });
                 execFileSync("gh", ["issue", "comment", process.env.ISSUE_NUMBER, "--repo", process.env.GITHUB_REPOSITORY, "--body", `Accepted and opened PR: ${prUrl}`], { stdio: "inherit" });
                 execFileSync("gh", ["issue", "close", process.env.ISSUE_NUMBER, "--repo", process.env.GITHUB_REPOSITORY], { stdio: "inherit" });
@@ -137,6 +138,16 @@ jobs:
           github-token: ${{ steps.app_token.outputs.token }}
           script: |
             const fs = require("node:fs"), { owner, repo } = context.repo;
+            if (fs.existsSync("pr-url.txt")) {
+              const prUrl = fs.readFileSync("pr-url.txt", "utf8").trim();
+              await github.rest.issues.createComment({
+                owner,
+                repo,
+                issue_number: context.issue.number,
+                body: `Accepted and opened PR: ${prUrl}, but enabling auto-merge or closing this issue failed; finish manually. Do not re-accept.`,
+              });
+              return;
+            }
             const body = fs.existsSync("accept-result.json")
               ? JSON.parse(fs.readFileSync("accept-result.json", "utf8")).comment || "Feedback accept verification failed."
               : "Feedback accept verification failed.";

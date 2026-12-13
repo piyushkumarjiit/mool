@@ -27,6 +27,10 @@ Copy `accept.yml` and `close-redact.yml` into the private `mool-feedback` reposi
 1. **Ruleset 1 (`ci-required`, bypass list EMPTY):** Requires `ci.yml` (`make check` + `verify-review-gate`). Mool Bot cannot bypass CI.
 2. **Ruleset 2 (`review-required`, bypass list = Mool Bot App only):** Requires 1 approving review + CODEOWNERS for humans; Mool Bot opens and auto-merges verified feedback PRs (1 entry + optional 1 new `credits.json` key, or `tools/seed/requested-words.txt` only).
 
+## Repository Settings on `piyushkumarjiit/mool`
+
+Enable **Settings → General → Pull Requests → Allow auto-merge**. Without it `gh pr merge --auto` fails after the PR is opened; the workflow then comments the PR link on the issue and keeps the `accepted` label so the PR is not duplicated.
+
 ## Post-Install Smoke Test
 
 Verify that adding the `accepted` label via the **Mool Bot** installation token triggers `accept.yml`, while a manual human label click is immediately removed with a comment.

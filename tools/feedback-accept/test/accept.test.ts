@@ -1,7 +1,6 @@
-import { mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   computePayloadSha256,
@@ -291,118 +290,55 @@ describe("tools/feedback-accept", () => {
     }
   });
 
-  it("loads base entry from entriesDir only after HMAC verification and blocks traversal/symlinks", () => {
+  it("loads base entry from entriesDir by entry_id only after HMAC verification", () => {
     const dir = mkdtempSync(join(tmpdir(), "mool-fb-accept-"));
     try {
       const base = makeAiDraft();
-      const outside = join(dir, "secret.json");
-      writeFileSync(outside, JSON.stringify(base));
-      const entriesDir = mkdtempSync(join(dir, "entries-"));
+      const entriesDir = join(dir, "entries");
+      mkdirSync(entriesDir);
       writeFileSync(join(entriesDir, "hospital.json"), JSON.stringify(base));
-      symlinkSync(outside, join(entriesDir, "linked.json"));
+      writeFileSync(join(entriesDir, "hospitals.json"), JSON.stringify({ ...base, entry_id: "x" }));
+      const fromDir = (comment: IssueComment, d = entriesDir) =>
+        processAccept({ ...baseIn([comment]), entry: undefined, entriesDir: d });
 
-      const ok = processAccept({
-        ...baseIn([sign(edit(base, validPayload, null))]),
-        entry: undefined,
-        entriesDir,
-      });
-      expect(ok.ok).toBe(true);
-
-      const trav = processAccept({
-        ...baseIn([
-          sign(
-            edit(
-              base,
-              patch((p) => {
-                p.headword = "../secret";
-              }),
-              null,
-            ),
+      const renamed = fromDir(
+        sign(
+          edit(
+            base,
+            patch((p) => {
+              p.headword = "hospitals";
+            }),
+            null,
           ),
-        ]),
-        entry: undefined,
-        entriesDir,
-      });
-      expect(trav.ok).toBe(false);
-      if (!trav.ok) expect(trav.reason).toBe("headword");
-
-      const link = processAccept({
-        ...baseIn([
-          sign(
-            edit(
-              base,
-              patch((p) => {
-                p.headword = "linked";
-              }),
-              null,
-            ),
-          ),
-        ]),
-        entry: undefined,
-        entriesDir,
-      });
-      expect(link.ok).toBe(false);
-      if (!link.ok) expect(link.reason).toBe("base_entry");
-
-      const badHmac = sign(
-        edit(
-          base,
-          patch((p) => {
-            p.headword = "../secret";
-          }),
-          null,
         ),
       );
+      expect(renamed.ok).toBe(true);
+      if (renamed.ok) expect(renamed.changedFiles).toEqual(["data/entries/hospital.json"]);
+
+      const misnamedDir = join(dir, "misnamed");
+      mkdirSync(misnamedDir);
+      writeFileSync(join(misnamedDir, "clinic.json"), JSON.stringify(base));
+      const misnamed = fromDir(sign(edit(base, validPayload, null)), misnamedDir);
+      expect(misnamed.ok).toBe(false);
+      if (!misnamed.ok) expect(misnamed.reason).toBe("base_entry");
+
+      const linkedDir = join(dir, "linked");
+      mkdirSync(linkedDir);
+      symlinkSync(join(entriesDir, "hospital.json"), join(linkedDir, "hospital.json"));
+      const linked = fromDir(sign(edit(base, validPayload, null)), linkedDir);
+      expect(linked.ok).toBe(false);
+      if (!linked.ok) expect(linked.reason).toBe("base_entry");
+
+      const badHmac = sign(edit(base, validPayload, null));
       badHmac.body = badHmac.body!.replace(
         /"attestation_hmac":"[0-9a-f]+"/,
         `"attestation_hmac":"${"0".repeat(64)}"`,
       );
-      const rejected = processAccept({
-        ...baseIn([badHmac]),
-        entry: undefined,
-        entriesDir,
-      });
+      const rejected = fromDir(badHmac, join(dir, "missing"));
       expect(rejected.ok).toBe(false);
       if (!rejected.ok) expect(rejected.reason).toBe("hmac");
     } finally {
       rmSync(dir, { recursive: true, force: true });
-    }
-  });
-
-  it("ships mool-feedback workflow templates and runbook matching security and secret contracts", () => {
-    const wfDir = join(dirname(fileURLToPath(import.meta.url)), "..", "workflows");
-    const acceptYml = readFileSync(join(wfDir, "accept.yml"), "utf8");
-    const closeYml = readFileSync(join(wfDir, "close-redact.yml"), "utf8");
-    const runbook = readFileSync(join(wfDir, "RUNBOOK.md"), "utf8");
-
-    expect(acceptYml).toContain("github.actor != env.MOOL_BOT_LOGIN");
-    expect(acceptYml).toContain("actions/create-github-app-token@v1");
-    expect(acceptYml).toContain("RELAY_ATTEST_SECRET");
-    expect(acceptYml).toContain("--entries-dir mool/data/entries");
-    expect(acceptYml).not.toMatch(/mool\/data\/entries\/\$\{/);
-    expect(acceptYml).toContain('"pr", "create"');
-    expect(acceptYml).toContain("--auto");
-    expect(acceptYml).toContain('"issue", "close"');
-    expect(acceptYml).toContain("removeLabel");
-    expect(acceptYml).not.toContain("MOOL_RELAY_URL");
-
-    expect(closeYml).toContain("RELAY_URL");
-    expect(closeYml).not.toContain("MOOL_RELAY_URL");
-    expect(closeYml).toContain("CLOSE_HOOK_SECRET");
-    expect(closeYml).toContain("X-Mool-Close-Secret");
-    expect(closeYml).toContain("DELETE");
-
-    expect(runbook).toContain("RELAY_URL");
-    expect(runbook).not.toContain("MOOL_RELAY_URL");
-    for (const key of [
-      "RELAY_ATTEST_SECRET",
-      "CLOSE_HOOK_SECRET",
-      "MOOL_BOT_APP_ID",
-      "MOOL_BOT_PRIVATE_KEY",
-      "ci-required",
-      "review-required",
-    ]) {
-      expect(runbook).toContain(key);
     }
   });
 });

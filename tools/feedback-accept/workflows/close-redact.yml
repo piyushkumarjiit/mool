@@ -15,8 +15,13 @@ jobs:
       - name: Delete D1 contact email via relay
         run: |
           node -e '
-            const body = JSON.parse(process.env.ISSUE_BODY || "{}");
-            const id = typeof body.feedback_id === "string" ? body.feedback_id : "";
+            let body;
+            try {
+              body = JSON.parse(process.env.ISSUE_BODY || "{}");
+            } catch {
+              process.exit(0);
+            }
+            const id = body && typeof body.feedback_id === "string" ? body.feedback_id : "";
             if (!id.startsWith("feedback:")) process.exit(0);
             if (!process.env.RELAY_URL) throw new Error("Missing RELAY_URL");
             const url = `${process.env.RELAY_URL.replace(/\/$/, "")}/v1/feedback/${encodeURIComponent(id)}/contact`;

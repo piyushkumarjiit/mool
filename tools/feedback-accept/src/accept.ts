@@ -1,6 +1,6 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
-import { lstatSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname, relative, resolve } from "node:path";
+import { lstatSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
 import { lintEntry } from "@mool/lint";
 import {
   canonicalJson,
@@ -263,23 +263,32 @@ export function appendRequestedWord(existingText: string, headword: string): str
 
 function loadEntryFromDir(
   entriesDir: string,
-  headword: string,
+  entryId: string,
 ): { ok: true; entry: unknown } | Fail {
-  const norm = normalizeNfcString(headword).trim().toLowerCase();
-  if (!norm || /[\\/\0]|\.\./.test(norm)) return fail("headword", "Invalid entry headword slug");
-  const slug = norm.replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-  if (!HEADWORD_SLUG_RE.test(slug)) return fail("headword", "Invalid entry headword slug");
-  const baseDir = resolve(entriesDir);
-  const entryPath = resolve(baseDir, `${slug}.json`);
-  if (dirname(entryPath) !== baseDir || relative(baseDir, entryPath) !== `${slug}.json`) {
-    return fail("headword", "Entry path escapes entries directory");
-  }
+  let names: string[];
   try {
-    if (!lstatSync(entryPath).isFile()) return fail("base_entry", `Entry not found: ${slug}.json`);
-    return { ok: true, entry: JSON.parse(readFileSync(entryPath, "utf8")) as unknown };
+    names = readdirSync(entriesDir);
   } catch {
-    return fail("base_entry", `Entry not found or unreadable: ${slug}.json`);
+    return fail("base_entry", "Entries directory unreadable");
   }
+  for (const name of names) {
+    if (!name.endsWith(".json")) continue;
+    const path = join(entriesDir, name);
+    let raw: unknown;
+    try {
+      if (!lstatSync(path).isFile()) continue;
+      raw = JSON.parse(readFileSync(path, "utf8")) as unknown;
+    } catch {
+      continue;
+    }
+    const rec = raw && typeof raw === "object" ? (raw as Record<string, unknown>) : null;
+    if (rec?.["entry_id"] !== entryId) continue;
+    if (`${String(rec["headword_norm"])}.json` !== name) {
+      return fail("base_entry", `Entry file name does not match headword_norm: ${name}`);
+    }
+    return { ok: true, entry: raw };
+  }
+  return fail("base_entry", `Entry not found: ${entryId}`);
 }
 
 export function processAccept(input: AcceptInput): AcceptResult {
@@ -322,7 +331,7 @@ export function processAccept(input: AcceptInput): AcceptResult {
   }
   let rawEntry = input.entry;
   if (rawEntry === undefined && input.entriesDir) {
-    const loaded = loadEntryFromDir(input.entriesDir, env.accept.patched_payload.headword);
+    const loaded = loadEntryFromDir(input.entriesDir, env.accept.entry_id);
     if (!loaded.ok) return reject(loaded);
     rawEntry = loaded.entry;
   }
