@@ -136,7 +136,9 @@ export function findActiveExpert(regData: unknown, login: string): ParseResult<E
   if (!reg.ok) return { ok: false, error: `Invalid experts registry: ${reg.errors.join("; ")}` };
   const target = login.trim().toLowerCase();
   const expert = target
-    ? reg.value.experts.find((e) => e.github_username.toLowerCase() === target)
+    ? reg.value.experts.find(
+        (e) => e.github_username !== null && e.github_username.toLowerCase() === target,
+      )
     : undefined;
   if (!expert) return { ok: false, error: `Author '${login}' is not an invited expert` };
   if (expert.status !== "active" || expert.contributor_terms_version !== "v1") {

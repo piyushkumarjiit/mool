@@ -139,7 +139,7 @@ export interface Draft {
 export interface Expert {
   handle: string;
   display_name: string;
-  github_username: string;
+  github_username: string | null;
   role: ExpertRole;
   is_hindi_expert: boolean;
   bio: string;
@@ -181,3 +181,13 @@ export interface MoolAcceptNewWord {
   credit_name: string | null;
 }
 export type MoolAcceptV1 = MoolAcceptEntryEdit | MoolAcceptNewWord;
+export interface MoolAcceptAttestedV1 {
+  v: 1;
+  schema: "mool-accept-attested-v1";
+  issue_number: number;
+  reviewer_handle: string;
+  reviewer_device_id: string;
+  attested_at: string;
+  accept: MoolAcceptV1;
+  attestation_hmac: string;
+}

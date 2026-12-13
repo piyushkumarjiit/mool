@@ -12,6 +12,7 @@ import {
   validateEntry,
   validateEntryPayload,
   validateExpertsRegistry,
+  validateMoolAcceptAttestedV1,
   validateMoolAcceptV1,
   validateProvenanceItem,
   type Draft,
@@ -426,5 +427,60 @@ describe("canonical hashing, payload, provenance, registry, and mool-accept-v1 c
       expect(badAccept.errors).toContain("credit_name: URLs not allowed");
       expect(badAccept.errors).toContain("action: expected accept or accept_new_word");
     }
+  });
+
+  it("allows null github_username for reviewers only and validates MoolAcceptAttestedV1", () => {
+    const exp = (role: string, github_username: string | null) => ({
+      schema_version: 1,
+      experts: [
+        {
+          handle: "sunita",
+          display_name: "Sunita K.",
+          github_username,
+          role,
+          is_hindi_expert: true,
+          bio: "",
+          status: "active",
+          anonymize_attribution: false,
+          contributor_terms_version: "v1",
+          contributor_terms_accepted_at: "2026-12-13T00:00:00Z",
+          created_at: "2026-12-13T00:00:00Z",
+        },
+      ],
+    });
+    expect(validateExpertsRegistry(exp("reviewer", null)).ok).toBe(true);
+    const ba = validateExpertsRegistry(exp("admin", null));
+    expect(!ba.ok && ba.errors).toContain("experts[0].github_username: required for admin");
+    const att = {
+      v: 1,
+      schema: "mool-accept-attested-v1",
+      issue_number: 42,
+      reviewer_handle: "sunita",
+      reviewer_device_id: "dev_1",
+      attested_at: "2026-12-13T18:30:00.000Z",
+      accept: {
+        v: 1,
+        schema: "mool-accept-v1",
+        action: "accept_new_word",
+        feedback_id: "feedback:fb_44",
+        headword: "river",
+        credit_name: null,
+      },
+      attestation_hmac: "a".repeat(64),
+    };
+    expect(validateMoolAcceptAttestedV1(att).ok).toBe(true);
+    const bad = validateMoolAcceptAttestedV1({
+      ...att,
+      issue_number: 0,
+      attested_at: "x",
+      attestation_hmac: "z",
+    });
+    expect(!bad.ok && bad.errors).toEqual(
+      expect.arrayContaining([
+        "issue_number: expected positive int",
+        "attested_at: invalid ISO timestamp",
+        "attestation_hmac: expected 64-char lowercase hex",
+      ]),
+    );
   });
 });

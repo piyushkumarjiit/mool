@@ -120,7 +120,10 @@ function activeCodeownersAdmins(
   const owners = getCodeownersForPath(codeownersText, target);
   return reg.experts.filter(
     (e) =>
-      e.status === "active" && e.role === "admin" && owners.has(e.github_username.toLowerCase()),
+      e.status === "active" &&
+      e.role === "admin" &&
+      e.github_username !== null &&
+      owners.has(e.github_username.toLowerCase()),
   );
 }
 
@@ -245,7 +248,8 @@ function checkTransition(
       }
       if (
         input.prAuthorLogin &&
-        reviewer?.github_username.toLowerCase() === input.prAuthorLogin.toLowerCase()
+        reviewer?.github_username != null &&
+        reviewer.github_username.toLowerCase() === input.prAuthorLogin.toLowerCase()
       ) {
         fail("F2", "PR author cannot review their own human edit");
       }

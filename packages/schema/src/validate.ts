@@ -18,6 +18,7 @@ import {
   type Entry,
   type EntryPayload,
   type ExpertsRegistry,
+  type MoolAcceptAttestedV1,
   type MoolAcceptV1,
   type ProvenanceItem,
   type Revision,
@@ -269,11 +270,13 @@ export function validateExpertsRegistry(d: unknown): ValidationResult<ExpertsReg
     if (!isObj(x)) return void e.push(`${p}: expected object`);
     strs(e, p, x, [
       "handle",
-      "github_username",
       "contributor_terms_version",
       "contributor_terms_accepted_at",
       "created_at",
     ]);
+    if (x["github_username"] === null) {
+      if (x["role"] === "admin") e.push(`${p}.github_username: required for admin`);
+    } else str(e, `${p}.github_username`, x["github_username"]);
     str(e, `${p}.display_name`, x["display_name"], true, 50, true);
     str(e, `${p}.bio`, x["bio"], false, 300, true);
     if (!isEnum(x["role"], EXPERT_ROLES)) e.push(`${p}.role: invalid`);
@@ -315,5 +318,21 @@ export function validateMoolAcceptV1(d: unknown): ValidationResult<MoolAcceptV1>
     checkPayload(e, "patched_payload", d["patched_payload"]);
   } else if (d["action"] === "accept_new_word") str(e, "headword", d["headword"]);
   else e.push("action: expected accept or accept_new_word");
+  return res(e, d);
+}
+
+export function validateMoolAcceptAttestedV1(d: unknown): ValidationResult<MoolAcceptAttestedV1> {
+  if (!isObj(d)) return { ok: false, errors: ["mool-accept-attested-v1: expected object"] };
+  const e: string[] = [];
+  if (d["v"] !== 1) e.push("v: expected 1");
+  if (d["schema"] !== "mool-accept-attested-v1") e.push("schema: expected mool-accept-attested-v1");
+  if (!isPosInt(d["issue_number"])) e.push("issue_number: expected positive int");
+  for (const k of ["reviewer_handle", "reviewer_device_id"] as const) str(e, k, d[k]);
+  if (str(e, "attested_at", d["attested_at"]) && Number.isNaN(Date.parse(d["attested_at"])))
+    e.push("attested_at: invalid ISO timestamp");
+  if (typeof d["attestation_hmac"] !== "string" || !SHA256_RE.test(d["attestation_hmac"]))
+    e.push("attestation_hmac: expected 64-char lowercase hex");
+  const inner = validateMoolAcceptV1(d["accept"]);
+  if (!inner.ok) inner.errors.forEach((err) => e.push(`accept.${err}`));
   return res(e, d);
 }
