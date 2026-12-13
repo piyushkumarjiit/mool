@@ -164,7 +164,6 @@ describe("relay review proxy", () => {
       id,
       42,
     ]);
-    expect(R.canonicalJson(unsigned)).toBe(schemaCanonicalJson(unsigned));
     const expected = createHmac("sha256", ATTEST)
       .update(`mool-accept-attested-v1:${schemaCanonicalJson(unsigned)}`)
       .digest("hex");

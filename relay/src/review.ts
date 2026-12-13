@@ -4,8 +4,6 @@ import { inertJson } from "./feedback.js";
 import type { GitHubIssue, MoolBotClient } from "./github.js";
 import { canonicalJson } from "../../packages/schema/src/canonical.js";
 
-export { canonicalJson };
-
 const MINUTE = 60;
 const MAX_BYTES = 16_384;
 const FB_RE = /^feedback:[^\s]+$/;
