@@ -246,4 +246,20 @@ describe("tools/feedback-accept", () => {
       ]);
     }
   });
+
+  it("rejects a multi-line or overlong accept_new_word headword without touching requested-words.txt", () => {
+    for (const headword of ["foo\nbar\nbaz", "foo\rbar", "foo\u2028bar", "x".repeat(101)]) {
+      const req: MoolAcceptV1 = {
+        v: 1,
+        schema: "mool-accept-v1",
+        action: "accept_new_word",
+        feedback_id: "feedback:01JNW002",
+        headword,
+        credit_name: null,
+      };
+      const res = processAccept({ ...baseIn([sign(req)]), requestedWordsText: "bicycle\n" });
+      expect(res.ok).toBe(false);
+      if (!res.ok) expect([res.reason, res.removeLabel]).toEqual(["headword", true]);
+    }
+  });
 });

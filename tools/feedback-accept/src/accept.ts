@@ -20,6 +20,7 @@ import {
 export const DEFAULT_BOT_LOGIN = "mool-bot[bot]";
 const MAX_AGE_MS = 15 * 60_000;
 const MAX_SKEW_MS = 2 * 60_000;
+const MAX_HEADWORD_LEN = 100;
 const OFFICIAL = new Set(["cstt", "iitb_hindi_wordnet"]);
 
 export interface IssueComment {
@@ -250,13 +251,18 @@ export function processAccept(input: AcceptInput): AcceptResult {
   const rev = checkReviewer(input.experts, env.reviewer_handle);
   if (!rev.ok) return reject(rev);
   if (env.accept.action === "accept_new_word") {
+    const headword = normalizeNfcString(env.accept.headword).trim();
+    if (!headword || headword.length > MAX_HEADWORD_LEN || /[\p{Cc}\p{Zl}\p{Zp}]/u.test(headword))
+      return reject(
+        fail("headword", "Invalid new-word headword: must be a single line of 1-100 characters"),
+      );
     return {
       ok: true,
       action: "accept_new_word",
       envelope: env,
-      requestedWordsText: appendRequestedWord(input.requestedWordsText ?? "", env.accept.headword),
+      requestedWordsText: appendRequestedWord(input.requestedWordsText ?? "", headword),
       changedFiles: ["tools/seed/requested-words.txt"],
-      prTitle: `feat(data): request word "${env.accept.headword}"`,
+      prTitle: `feat(data): request word "${headword}"`,
       prBody: `Accepted new-word request (${env.accept.feedback_id}), reviewed by ${env.reviewer_handle}.`,
     };
   }
