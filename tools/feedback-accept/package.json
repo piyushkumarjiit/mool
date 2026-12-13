@@ -1,0 +1,19 @@
+{
+  "name": "@mool/feedback-accept",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "mool-feedback-accept": "./bin/feedback-accept.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/accept.ts",
+      "default": "./src/accept.ts"
+    }
+  },
+  "dependencies": {
+    "@mool/lint": "*",
+    "@mool/schema": "*"
+  }
+}

@@ -1,0 +1,303 @@
+import { createHmac, timingSafeEqual } from "node:crypto";
+import { readFileSync, writeFileSync } from "node:fs";
+import { lintEntry } from "@mool/lint";
+import {
+  canonicalJson,
+  computePayloadSha256,
+  normalizeNfcString,
+  sha256Hex,
+  validateCreditsRegistry,
+  validateEntry,
+  validateExpertsRegistry,
+  validateMoolAcceptAttestedV1,
+  type CreditsRegistry,
+  type Entry,
+  type EntryPayload,
+  type Expert,
+  type MoolAcceptAttestedV1,
+} from "@mool/schema";
+
+export const DEFAULT_BOT_LOGIN = "mool-bot[bot]";
+const MAX_AGE_MS = 15 * 60_000;
+const MAX_SKEW_MS = 2 * 60_000;
+const OFFICIAL = new Set(["cstt", "iitb_hindi_wordnet"]);
+
+export interface IssueComment {
+  body?: string | null;
+  user?: { login?: string | null } | null;
+}
+export interface AcceptInput {
+  actor: string;
+  botLogin?: string;
+  issueNumber: number;
+  comments: IssueComment[];
+  attestSecret: string;
+  experts: unknown;
+  entry?: unknown;
+  credits?: unknown;
+  requestedWordsText?: string;
+  nowMs?: number;
+}
+interface AcceptOkBase {
+  ok: true;
+  envelope: MoolAcceptAttestedV1;
+  changedFiles: string[];
+  prTitle: string;
+  prBody: string;
+}
+export type AcceptResult =
+  | (AcceptOkBase & { action: "accept"; entry: Entry; credits: CreditsRegistry | null })
+  | (AcceptOkBase & { action: "accept_new_word"; requestedWordsText: string })
+  | {
+      ok: false;
+      reason: string;
+      message: string;
+      stale: boolean;
+      removeLabel: true;
+      comment: string;
+    };
+
+type Fail = { ok: false; reason: string; stale?: boolean; message: string };
+const fail = (reason: string, message: string, stale = false): Fail => ({
+  ok: false,
+  reason,
+  stale,
+  message,
+});
+
+export function computeAttestationHmac(
+  unsigned: Omit<MoolAcceptAttestedV1, "attestation_hmac">,
+  secret: string,
+): string {
+  return createHmac("sha256", secret)
+    .update(`mool-accept-attested-v1:${canonicalJson(unsigned)}`)
+    .digest("hex");
+}
+
+function safeHexEqual(a: string, b: string): boolean {
+  const [x, y] = [Buffer.from(a, "hex"), Buffer.from(b, "hex")];
+  return x.length === 32 && y.length === 32 && timingSafeEqual(x, y);
+}
+
+export function verifyAttestedComment(o: {
+  actor: string;
+  botLogin?: string | undefined;
+  issueNumber: number;
+  comments: IssueComment[];
+  secret: string;
+  nowMs: number;
+}): { ok: true; value: MoolAcceptAttestedV1 } | Fail {
+  const bot = (o.botLogin ?? DEFAULT_BOT_LOGIN).toLowerCase();
+  if (o.actor.toLowerCase() !== bot)
+    return fail("actor", `Label actor must be ${o.botLogin ?? DEFAULT_BOT_LOGIN}`);
+  if (!o.secret) return fail("secret", "Missing RELAY_ATTEST_SECRET");
+  const parseJson = (s: string): Record<string, unknown> | null => {
+    try {
+      const p: unknown = JSON.parse(s);
+      return p && typeof p === "object" ? (p as Record<string, unknown>) : null;
+    } catch {
+      return null;
+    }
+  };
+  const raw =
+    [...o.comments]
+      .reverse()
+      .map((c) =>
+        c.user?.login?.toLowerCase() === bot && typeof c.body === "string"
+          ? parseJson(c.body)
+          : null,
+      )
+      .find((p) => p?.schema === "mool-accept-attested-v1") ?? null;
+  if (raw === null) return fail("comment", "No mool-accept-attested-v1 comment from bot");
+  const v = validateMoolAcceptAttestedV1(raw);
+  if (!v.ok) return fail("schema", `Invalid attestation: ${v.errors.join("; ")}`);
+  const { attestation_hmac, ...unsigned } = v.value;
+  if (!safeHexEqual(attestation_hmac, computeAttestationHmac(unsigned, o.secret))) {
+    return fail("hmac", "Attestation HMAC mismatch");
+  }
+  if (v.value.issue_number !== o.issueNumber)
+    return fail("issue_number", "Attestation issue_number mismatch");
+  const age = o.nowMs - Date.parse(v.value.attested_at);
+  if (age > MAX_AGE_MS || age < -MAX_SKEW_MS)
+    return fail("expired", "Attestation timestamp outside allowed window");
+  return { ok: true, value: v.value };
+}
+
+export function checkReviewer(
+  expertsRaw: unknown,
+  handle: string,
+): { ok: true; expert: Expert } | Fail {
+  const reg = validateExpertsRegistry(expertsRaw);
+  if (!reg.ok) return fail("experts", `Invalid experts.json: ${reg.errors.join("; ")}`);
+  const ex = reg.value.experts.find((e) => e.handle === handle);
+  if (
+    !ex ||
+    ex.status !== "active" ||
+    (ex.role !== "reviewer" && ex.role !== "admin") ||
+    ex.contributor_terms_version !== "v1"
+  ) {
+    return fail("reviewer", `Reviewer '${handle}' is not authorized`);
+  }
+  return { ok: true, expert: ex };
+}
+
+const formalUnchanged = (a: EntryPayload, b: EntryPayload): boolean =>
+  a.senses.length === b.senses.length &&
+  a.senses.every(
+    (s, i) =>
+      s.sense_id === b.senses[i]!.sense_id &&
+      normalizeNfcString(s.formal_hindi.devanagari) ===
+        normalizeNfcString(b.senses[i]!.formal_hindi.devanagari),
+  );
+
+export function buildAcceptedEntry(
+  base: Entry,
+  env: MoolAcceptAttestedV1,
+  nowIso: string,
+): { ok: true; entry: Entry } | Fail {
+  if (env.accept.action !== "accept") return fail("action", "Expected accept action");
+  const a = env.accept;
+  if (a.entry_id !== base.entry_id) return fail("entry_id", "entry_id mismatch");
+  const prev = base.published_revision;
+  if (a.base_revision_id !== prev.revision_id) {
+    return fail("stale", "Entry changed since your phone's snapshot; refresh and re-review", true);
+  }
+  const revNum = prev.revision_number + 1;
+  const kept = formalUnchanged(prev.payload, a.patched_payload)
+    ? prev.provenance.filter((p) => OFFICIAL.has(p.source_type))
+    : [];
+  const next: Entry = {
+    ...base,
+    published_revision: {
+      revision_id: sha256Hex(`rev:${base.headword_norm}:${revNum}:${a.feedback_id}`).slice(0, 26),
+      revision_number: revNum,
+      parent_revision_id: prev.revision_id,
+      content_sha256: computePayloadSha256(a.patched_payload),
+      licence_spdx: "CC-BY-SA-4.0",
+      author_type: "human",
+      author_handle: null,
+      author_model: null,
+      reviewer_handle: env.reviewer_handle,
+      self_approval_basis: "reader_feedback",
+      review_status: "approved",
+      change_summary: "Accepted reader feedback edit.",
+      review_notes: null,
+      created_at: nowIso,
+      reviewed_at: nowIso,
+      provenance: [
+        { source_type: "reader_feedback", source_ref: a.feedback_id, licence_spdx: "CC-BY-SA-4.0" },
+        ...kept,
+      ],
+      payload: a.patched_payload,
+    },
+    revision_history: [...base.revision_history, { ...prev, review_status: "superseded" }],
+  };
+  const v = validateEntry(next);
+  if (!v.ok) return fail("schema", `Invalid entry: ${v.errors.join("; ")}`);
+  const lint = lintEntry(v.value);
+  return lint.ok
+    ? { ok: true, entry: v.value }
+    : fail("lint", `Lint failed: ${lint.errors.map((x) => x.rule).join(", ")}`);
+}
+
+export function updateCreditsRegistry(
+  baseRaw: unknown,
+  feedbackId: string,
+  creditName: string | null,
+): CreditsRegistry | null {
+  if (creditName === null) return null;
+  const reg = validateCreditsRegistry(baseRaw ?? { schema_version: 1, credits: {} });
+  if (!reg.ok) throw new Error(`Invalid credits.json: ${reg.errors.join("; ")}`);
+  if (feedbackId in reg.value.credits) return reg.value;
+  const next = validateCreditsRegistry({
+    schema_version: 1,
+    credits: { ...reg.value.credits, [feedbackId]: { name: creditName.trim(), status: "active" } },
+  });
+  if (!next.ok) throw new Error(`Invalid updated credits.json: ${next.errors.join("; ")}`);
+  return next.value;
+}
+
+export function appendRequestedWord(existingText: string, headword: string): string {
+  const clean = normalizeNfcString(headword).trim();
+  const lines = existingText
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter(Boolean);
+  if (!lines.some((l) => l.toLowerCase() === clean.toLowerCase())) lines.push(clean);
+  return `${lines.join("\n")}\n`;
+}
+
+export function processAccept(input: AcceptInput): AcceptResult {
+  const reject = (f: Fail): AcceptResult => ({
+    ok: false,
+    reason: f.reason,
+    message: f.message,
+    stale: Boolean(f.stale),
+    removeLabel: true,
+    comment: f.message,
+  });
+  const nowMs = input.nowMs ?? Date.now();
+  const ver = verifyAttestedComment({
+    actor: input.actor,
+    botLogin: input.botLogin,
+    issueNumber: input.issueNumber,
+    comments: input.comments,
+    secret: input.attestSecret,
+    nowMs,
+  });
+  if (!ver.ok) return reject(ver);
+  const env = ver.value;
+  const rev = checkReviewer(input.experts, env.reviewer_handle);
+  if (!rev.ok) return reject(rev);
+  if (env.accept.action === "accept_new_word") {
+    return {
+      ok: true,
+      action: "accept_new_word",
+      envelope: env,
+      requestedWordsText: appendRequestedWord(input.requestedWordsText ?? "", env.accept.headword),
+      changedFiles: ["tools/seed/requested-words.txt"],
+      prTitle: `feat(data): request word "${env.accept.headword}"`,
+      prBody: `Accepted new-word request (${env.accept.feedback_id}), reviewed by ${env.reviewer_handle}.`,
+    };
+  }
+  const base = validateEntry(input.entry);
+  if (!base.ok) return reject(fail("base_entry", `Invalid base entry: ${base.errors.join("; ")}`));
+  const built = buildAcceptedEntry(base.value, env, new Date(nowMs).toISOString());
+  if (!built.ok) return reject(built);
+  let credits: CreditsRegistry | null;
+  try {
+    credits = updateCreditsRegistry(input.credits, env.accept.feedback_id, env.accept.credit_name);
+  } catch (err) {
+    return reject(fail("credits", err instanceof Error ? err.message : "Invalid credits.json"));
+  }
+  const ep = `data/entries/${built.entry.headword_norm}.json`;
+  return {
+    ok: true,
+    action: "accept",
+    envelope: env,
+    entry: built.entry,
+    credits,
+    changedFiles: credits ? [ep, "data/credits.json"] : [ep],
+    prTitle: `feat(data): apply feedback to ${built.entry.headword}`,
+    prBody: `Accepted reader feedback (${env.accept.feedback_id}) for ${built.entry.headword}, reviewed by ${env.reviewer_handle}.`,
+  };
+}
+
+export function main(argv = process.argv.slice(2)): void {
+  const [inIdx, outIdx] = [argv.indexOf("--input"), argv.indexOf("--out")];
+  if (inIdx === -1 || !argv[inIdx + 1]) {
+    process.stderr.write("Usage: feedback-accept --input <file.json> [--out <result.json>]\n");
+    process.exitCode = 1;
+    return;
+  }
+  const raw = JSON.parse(readFileSync(argv[inIdx + 1]!, "utf8")) as AcceptInput;
+  const out = processAccept({
+    ...raw,
+    attestSecret: raw.attestSecret || process.env.RELAY_ATTEST_SECRET || "",
+    botLogin: raw.botLogin || process.env.MOOL_BOT_LOGIN || DEFAULT_BOT_LOGIN,
+  });
+  const json = `${JSON.stringify(out, null, 2)}\n`;
+  if (outIdx !== -1 && argv[outIdx + 1]) writeFileSync(argv[outIdx + 1]!, json, "utf8");
+  else process.stdout.write(json);
+  if (!out.ok) process.exitCode = 1;
+}
