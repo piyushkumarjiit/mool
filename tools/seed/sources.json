@@ -1,16 +1,31 @@
 {
   "schema_version": 1,
   "allowed_data_licences": ["CC-BY-4.0", "CC-BY-3.0", "CC-BY-SA-4.0", "CC-BY-SA-3.0"],
-  "excluded_sources": [
-    "shabdanjali",
-    "freedict",
-    "tatoeba",
-    "cstt",
-    "iitb_hindi_wordnet",
-    "coca",
-    "bnc",
-    "subtlex"
-  ],
+  "excluded_sources": ["shabdanjali", "freedict", "tatoeba", "coca", "bnc", "subtlex"],
+  "reference_sources": {
+    "cstt": {
+      "role": "reference_attestation",
+      "name": "Commission for Scientific and Technical Terminology (CSTT) / Shabd Portal",
+      "organization": "Ministry of Education, Government of India",
+      "url": "https://shabd.education.gov.in/",
+      "licence_spdx": "LicenseRef-CSTT-Permission",
+      "blessing_date": "2026-12-13",
+      "blessing_channel": "Direct maintainer inquiry (word lookup/dictionary app using CSTT as helper to filter incorrect translations)",
+      "conditions_stated": "None stated; voluntary thank-you acknowledgement included in repo, app, and snapshot ATTRIBUTION.md; raw glossaries not redistributed.",
+      "redistribution_mode": "lookup_filter_only_no_bulk_copy"
+    },
+    "iitb_hindi_wordnet": {
+      "role": "reference_attestation",
+      "name": "Hindi WordNet / IndoWordNet",
+      "organization": "Center for Indian Language Technology (CFILT), IIT Bombay",
+      "url": "https://www.cfilt.iitb.ac.in/wordnet/webhwn/",
+      "licence_spdx": "LicenseRef-IITB-HWN-Permission",
+      "blessing_date": "2026-12-13",
+      "blessing_channel": "Direct maintainer inquiry (word lookup/dictionary app using Hindi WordNet as helper to verify accurate Hindi equivalents)",
+      "conditions_stated": "None stated; voluntary thank-you acknowledgement included in repo, app, and snapshot ATTRIBUTION.md; raw WordNet synsets/glosses/examples not redistributed.",
+      "redistribution_mode": "lookup_filter_only_no_bulk_copy"
+    }
+  },
   "sources": {
     "ngsl": {
       "role": "primary_frequency",

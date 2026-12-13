@@ -10,6 +10,10 @@ Offline-first English to Hindi dictionary app with human-reviewed entries.
 - **Dictionary data:** Creative Commons Attribution-ShareAlike 4.0 International ([LICENCE-DATA.txt](LICENCE-DATA.txt))
 - See [NOTICE](NOTICE) for attribution notices.
 
+## Acknowledgements
+
+With heartfelt thanks to the Commission for Scientific and Technical Terminology (CSTT), Ministry of Education, Government of India, and the Center for Indian Language Technology (CFILT), IIT Bombay (Hindi WordNet / IndoWordNet), for their generous blessing to use their resources as reference helpers. See [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md) for full acknowledgements and upstream resources.
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the review process and Contributor Terms v1.

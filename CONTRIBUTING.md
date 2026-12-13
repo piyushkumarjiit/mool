@@ -28,7 +28,9 @@ are accepted only under **Contributor Terms v1**:
 
 1. "I license my contribution under CC BY-SA 4.0."
 2. "It is my own work or from a CC BY-SA-compatible source I name in the change summary."
-3. "It is not copied from copyrighted dictionaries (e.g., Shabdkosh, Oxford, Bahri, CSTT)."
+3. "It is not copied wholesale from copyrighted dictionaries (e.g., Shabdkosh, Oxford, Bahri) or third-party glossaries."
+
+Checking a single standard term against CSTT or IIT Bombay Hindi WordNet is welcomed with their blessing, while wholesale copying of glosses or definitions remains prohibited.
 
 ## Pull Requests
 
