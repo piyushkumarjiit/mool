@@ -5,6 +5,9 @@ on:
 permissions:
   issues: write
   contents: read
+concurrency:
+  group: mool-accept
+  cancel-in-progress: false
 jobs:
   accept:
     if: github.event.label.name == 'accepted'
@@ -83,7 +86,7 @@ jobs:
             });
           '
           node mool/tools/feedback-accept/bin/feedback-accept.mjs --input accept-input.json --entries-dir mool/data/entries --out accept-result.json
-      - name: Open Mool Bot PR, enable auto-merge, and close issue
+      - name: Open Mool Bot PR and enable auto-merge
         env:
           GH_TOKEN: ${{ steps.app_token.outputs.token }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
@@ -126,8 +129,7 @@ jobs:
                 ).trim();
                 writeFileSync("pr-url.txt", prUrl, "utf8");
                 execFileSync("gh", ["pr", "merge", "--repo", process.env.MOOL_REPO, prUrl, "--auto", "--squash"], { stdio: "inherit" });
-                execFileSync("gh", ["issue", "comment", process.env.ISSUE_NUMBER, "--repo", process.env.GITHUB_REPOSITORY, "--body", `Accepted and opened PR: ${prUrl}`], { stdio: "inherit" });
-                execFileSync("gh", ["issue", "close", process.env.ISSUE_NUMBER, "--repo", process.env.GITHUB_REPOSITORY], { stdio: "inherit" });
+                execFileSync("gh", ["issue", "comment", process.env.ISSUE_NUMBER, "--repo", process.env.GITHUB_REPOSITORY, "--body", `Accepted and opened PR: ${prUrl}. Close this issue once the PR merges.`], { stdio: "inherit" });
               });
             });
           '
@@ -144,7 +146,7 @@ jobs:
                 owner,
                 repo,
                 issue_number: context.issue.number,
-                body: `Accepted and opened PR: ${prUrl}, but enabling auto-merge or closing this issue failed; finish manually. Do not re-accept.`,
+                body: `Accepted and opened PR: ${prUrl}, but enabling auto-merge or commenting failed; finish the PR manually. Do not re-accept.`,
               });
               return;
             }

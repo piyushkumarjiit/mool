@@ -20,7 +20,9 @@ Copy `accept.yml` and `close-redact.yml` into the private `mool-feedback` reposi
 1. Rejects any `accepted` label not applied by `MOOL_BOT_LOGIN` (removes label, comments, fails).
 2. Mints a Mool Bot installation token, checks out `mool`, and fetches issue comments.
 3. Calls `tools/feedback-accept/bin/feedback-accept.mjs --entries-dir mool/data/entries` to verify actor, HMAC-SHA256 attestation, `issue_number`, `<=15 min` timestamp, `data/experts.json` reviewer role, and `base_revision_id` before reading any entry file.
-4. Writes the resulting entry/`data/credits.json` (or `tools/seed/requested-words.txt`), opens a Mool Bot PR on `mool`, enables auto-merge, and closes the `mool-feedback` issue with the PR link.
+4. Writes the resulting entry/`data/credits.json` (or `tools/seed/requested-words.txt`), opens a Mool Bot PR on `mool`, enables auto-merge, and comments the PR link on the `mool-feedback` issue, leaving it open.
+
+Accept runs share the `mool-accept` concurrency group, so they run one at a time.
 
 ## Rulesets on `piyushkumarjiit/mool`
 
@@ -30,6 +32,11 @@ Copy `accept.yml` and `close-redact.yml` into the private `mool-feedback` reposi
 ## Repository Settings on `piyushkumarjiit/mool`
 
 Enable **Settings → General → Pull Requests → Allow auto-merge**. Without it `gh pr merge --auto` fails after the PR is opened; the workflow then comments the PR link on the issue and keeps the `accepted` label so the PR is not duplicated.
+
+## Open Accept PRs
+
+- Close the `mool-feedback` issue once its accept PR merges; closing it also triggers `close-redact.yml`.
+- If an accept PR conflicts (for example two accepts on the same entry or both adding a `credits.json` key), close that PR and re-run the accept for its issue after the earlier PR merges.
 
 ## Post-Install Smoke Test
 

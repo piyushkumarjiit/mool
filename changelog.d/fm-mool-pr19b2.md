@@ -1,2 +1,2 @@
-- Add `mool-feedback` workflow templates (`tools/feedback-accept/workflows/accept.yml`, `close-redact.yml`, `RUNBOOK.md`) with full PR creation, auto-merge, and issue-close flow, using `RELAY_URL` consistently across workflows and runbooks.
+- Add `mool-feedback` workflow templates (`tools/feedback-accept/workflows/accept.yml`, `close-redact.yml`, `RUNBOOK.md`) with serialized PR creation and auto-merge that leaves the issue open until the PR merges, using `RELAY_URL` consistently across workflows and runbooks.
 - Add `--entries-dir` loading in `tools/feedback-accept` so the base entry is resolved by `entry_id` (file name must match `headword_norm`, symlinks skipped) only after HMAC and reviewer verification.
