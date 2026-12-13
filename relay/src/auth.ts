@@ -161,7 +161,7 @@ async function findExp(d: AuthDeps, h: string, force = true) {
 export async function authenticateReviewer(
   req: Request,
   d: AuthDeps,
-  opts?: { requireAdmin?: boolean; forceRefreshExperts?: boolean },
+  opts?: { requireAdmin?: boolean },
 ): Promise<
   { ok: true; device: DeviceRow; expert: RelayExpert } | { ok: false; response: Response }
 > {
@@ -185,7 +185,7 @@ export async function authenticateReviewer(
   if (!tok) return fail();
   const device = await q1<DeviceRow>(d.db, S_GD, await hmacSha256Hex(d.tokenPepper, tok));
   if (!device) return fail();
-  const ex = await findExp(d, device.reviewer_handle, !!opts?.forceRefreshExperts);
+  const ex = await findExp(d, device.reviewer_handle, !!opts?.requireAdmin);
   if (!ex.ok) return ex;
   if (!isEligibleReviewer(ex.expert))
     return { ok: false, response: J({ error: "Reviewer access has ended." }, 403) };
@@ -277,7 +277,7 @@ export async function handleLogout(req: Request, d: AuthDeps): Promise<Response>
   return J({ ok: true }, 200);
 }
 export async function handleAdminReviewers(req: Request, d: AuthDeps): Promise<Response> {
-  const a = await authenticateReviewer(req, d, { requireAdmin: true, forceRefreshExperts: true });
+  const a = await authenticateReviewer(req, d, { requireAdmin: true });
   if (!a.ok) return a.response;
   const list = (await d.experts.load(false)).filter(isEligibleReviewer);
   const devs = await qA<DeviceRow>(d.db, S_DL);
@@ -296,7 +296,7 @@ export async function handleAdminCreateInvite(req: Request, d: AuthDeps): Promis
   if (!a.ok) return a.response;
   const handle = String((await readObj(req))?.reviewer_handle ?? "").trim();
   if (!handle) return J({ error: "Bad request" }, 400);
-  const ex = await findExp(d, handle, true);
+  const ex = await findExp(d, handle, false);
   if (!ex.ok) return ex.response;
   if (!isEligibleReviewer(ex.expert)) return J({ error: "Ineligible handle" }, 403);
   const now = nowOf(d);

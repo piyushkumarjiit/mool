@@ -230,6 +230,28 @@ describe("relay invite-code auth & admin", () => {
     ).toBe(200);
     expect(await st(A.handleAuthMe(req("GET", "/me", undefined, rh), deps))).toBe(401);
   });
+  it("re-checks the caller against a fresh registry on every admin action", async () => {
+    const { deps, enroll, ctl } = setup();
+    const adm = await enroll();
+    const h = { Authorization: `Bearer ${adm.device_token}` };
+    const inv = (await (
+      await A.handleAdminCreateInvite(req("POST", "/i", { reviewer_handle: "sunita" }, h), deps)
+    ).json()) as { id: string };
+    expect(await st(A.handleAuthMe(req("GET", "/me", undefined, h), deps))).toBe(200);
+    ctl.list = ctl.list.map((e) => (e.handle === "piyush" ? { ...e, role: "reviewer" } : e));
+    expect(
+      await st(
+        A.handleAdminCreateInvite(req("POST", "/i", { reviewer_handle: "sunita" }, h), deps),
+      ),
+    ).toBe(403);
+    expect(
+      await st(A.handleAdminRevokeInvite(req("POST", "/ri", undefined, h), inv.id, deps)),
+    ).toBe(403);
+    expect(
+      await st(A.handleAdminRevokeDevice(req("POST", "/d", undefined, h), adm.device_id, deps)),
+    ).toBe(403);
+    expect(await st(A.handleAdminReviewers(req("GET", "/rv", undefined, h), deps))).toBe(403);
+  });
   it("enforces D1 brute-force rate limits", async () => {
     const { deps } = setup();
     const rd = () =>
