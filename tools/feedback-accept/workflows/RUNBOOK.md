@@ -36,7 +36,7 @@ Enable **Settings → General → Pull Requests → Allow auto-merge**. Without 
 ## Open Accept PRs
 
 - Close the `mool-feedback` issue once its accept PR merges; closing it also triggers `close-redact.yml`.
-- If an accept PR conflicts (for example two accepts on the same entry or both adding a `credits.json` key), close that PR and re-run the accept for its issue after the earlier PR merges.
+- If an accept PR conflicts (for example two accepts on the same entry or both adding a `credits.json` key), close that PR, remove the `accepted` label from its issue, and re-accept the issue from the review UI after the earlier PR merges. Do not re-run the workflow: it reuses the old attestation, which expires after 15 minutes and points at the old base revision.
 
 ## Post-Install Smoke Test
 
