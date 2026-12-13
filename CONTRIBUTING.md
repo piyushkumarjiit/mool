@@ -12,10 +12,11 @@ Thank you for helping improve Mool, an offline-first English to Hindi dictionary
 
 ## Editorial Model & Review Process
 
-- **Nothing live unreviewed:** AI drafts and open suggestions never enter
-  `data/entries/` or published snapshots directly. Every dictionary entry change
-  must pass schema/lint validation, the automated review gate
-  (`tools/verify-review-gate`), and human review before merge.
+- **AI-drafted seed entries marked unreviewed:** Lint-clean initial seed entries
+  (`review_status: "ai_draft"`) may enter `data/entries/` only via admin or
+  CODEOWNERS PRs and are clearly marked as unreviewed. All subsequent edits and
+  reader feedback must pass schema/lint validation, the automated review gate
+  (`tools/verify-review-gate`), and active reviewer approval before merge.
 - **Invite-only expert editors and reviewers:** Active editors and reviewers are
   listed in `data/experts.json` after accepting Contributor Terms v1.
 - **Reader feedback:** Any reader may propose corrections from the app; invited

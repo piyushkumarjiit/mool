@@ -1,6 +1,7 @@
 import { lintEntry } from "@mool/lint";
 import {
   canonicalJson,
+  validateCreditsRegistry,
   validateDraft,
   validateEntry,
   validateExpertsRegistry,
@@ -27,13 +28,20 @@ export interface GateInput {
   headDrafts: Record<string, unknown>;
   experts: unknown;
   baseExperts?: unknown;
+  baseCredits?: unknown;
+  headCredits?: unknown;
   changedFiles: string[];
   codeownersText?: string;
   prAuthorLogin?: string | null;
+  botLogin?: string;
 }
 
 const PROTECTED_FILES = ["data/experts.json", "CODEOWNERS"] as const;
+const DEFAULT_BOT_LOGIN = "mool-bot[bot]";
 const FB_REF_RE = /^feedback:[^\s]+$/;
+const isBotLogin = (input: GateInput): boolean =>
+  Boolean(input.prAuthorLogin) &&
+  input.prAuthorLogin!.toLowerCase() === (input.botLogin ?? DEFAULT_BOT_LOGIN).toLowerCase();
 
 function globToRegex(glob: string): string {
   let out = "";
@@ -133,13 +141,18 @@ function checkRegistry(
   baseReg: ExpertsRegistry,
   out: GateViolation[],
 ): void {
-  const changedProtected = PROTECTED_FILES.filter((f) => input.changedFiles.includes(f));
+  const bot = isBotLogin(input);
+  const protectedList = bot ? PROTECTED_FILES : [...PROTECTED_FILES, "data/credits.json"];
+  const changedProtected = protectedList.filter((f) => input.changedFiles.includes(f));
   if (changedProtected.length === 0) return;
 
   // Live PR approval by a CODEOWNERS admin is enforced by GitHub Ruleset 2 (review-required, spec v3.1 §4.5).
   const headCodeowners = input.codeownersText ?? "";
   if (headReg.experts.length > 0 || baseReg.experts.length > 0) {
-    for (const file of PROTECTED_FILES) {
+    const requiredFiles = changedProtected.includes("data/credits.json")
+      ? protectedList
+      : PROTECTED_FILES;
+    for (const file of requiredFiles) {
       const headAdmins = activeCodeownersAdmins(headReg, headCodeowners, file);
       if (headAdmins.length === 0) {
         out.push({
@@ -150,6 +163,55 @@ function checkRegistry(
       }
     }
   }
+}
+
+function checkBotScope(input: GateInput, usesReaderFeedback: boolean, out: GateViolation[]): void {
+  if (!isBotLogin(input) && !usesReaderFeedback) return;
+  const files = input.changedFiles;
+  const hasCredits = files.includes("data/credits.json");
+  const isNewWord = files.length === 1 && files[0] === "tools/seed/requested-words.txt";
+  const isEntry =
+    files.filter((f) => /^data\/entries\/.+\.json$/.test(f)).length === 1 &&
+    files.length === (hasCredits ? 2 : 1);
+  if (!isNewWord && !isEntry) {
+    out.push({
+      rule: "F2",
+      path: files[0] ?? "PR",
+      message:
+        "Bot/reader_feedback PR may only touch 1 entry (+ optional credits.json) or requested-words.txt",
+    });
+  }
+  if (!hasCredits) return;
+  if (input.headCredits === undefined) {
+    out.push({
+      rule: "F2",
+      path: "data/credits.json",
+      message: "Bot PR cannot delete credits.json",
+    });
+    return;
+  }
+  const bRes = validateCreditsRegistry(input.baseCredits ?? { schema_version: 1, credits: {} });
+  const hRes = validateCreditsRegistry(input.headCredits);
+  if (!bRes.ok || !hRes.ok) {
+    out.push({ rule: "F1", path: "data/credits.json", message: "Invalid credits.json schema" });
+    return;
+  }
+  const [bMap, hMap] = [bRes.value.credits, hRes.value.credits];
+  const mutated = Object.entries(bMap).some(
+    ([k, v]) => !(k in hMap) || canonicalJson(hMap[k]) !== canonicalJson(v),
+  );
+  if (mutated)
+    out.push({
+      rule: "F2",
+      path: "data/credits.json",
+      message: "Bot PR cannot edit/delete existing credit key",
+    });
+  else if (Object.keys(hMap).filter((k) => !(k in bMap)).length > 1)
+    out.push({
+      rule: "F2",
+      path: "data/credits.json",
+      message: "Bot PR may add at most 1 new credit key",
+    });
 }
 
 function checkActiveAuthor(
@@ -198,6 +260,28 @@ function checkTransition(
     }
   }
 
+  if (rev.review_status === "ai_draft") {
+    if (base !== null) fail("F1", "ai_draft cannot overwrite or downgrade an existing entry");
+    if (isBotLogin(input)) fail("F2", "Bot cannot add ai_draft entries");
+    if (input.prAuthorLogin) {
+      const login = input.prAuthorLogin.toLowerCase();
+      const isAdmin = [...experts.values()].some(
+        (ex) =>
+          ex.status === "active" &&
+          ex.role === "admin" &&
+          ex.github_username?.toLowerCase() === login,
+      );
+      const isOwner = getCodeownersForPath(input.codeownersText ?? "", path).has(login);
+      if (!isAdmin && !isOwner) {
+        fail(
+          "F7",
+          `PR author '${input.prAuthorLogin}' must be an active admin or CODEOWNERS owner to add ai_draft entries`,
+        );
+      }
+    }
+    return;
+  }
+
   const rh = rev.reviewer_handle;
   const reviewer = rh ? experts.get(rh) : undefined;
   if (
@@ -239,45 +323,56 @@ function checkTransition(
   }
 
   if (rev.author_type === "human") {
-    if (!rev.author_handle) {
-      fail("F2", "Human edit requires non-null author_handle");
-    }
-    if (rev.self_approval_basis === null) {
-      if (rev.author_handle && rev.author_handle === rev.reviewer_handle) {
-        fail("F2", "Human edit requires author_handle !== reviewer_handle");
+    if (rev.self_approval_basis === "reader_feedback") {
+      if (rev.author_handle !== null) {
+        fail("F2", "reader_feedback revision requires null author_handle");
       }
-      if (
-        input.prAuthorLogin &&
-        reviewer?.github_username != null &&
-        reviewer.github_username.toLowerCase() === input.prAuthorLogin.toLowerCase()
-      ) {
-        fail("F2", "PR author cannot review their own human edit");
+      if (!isBotLogin(input)) {
+        fail("F2", "reader_feedback revision requires bot PR author");
       }
-    } else if (rev.self_approval_basis === "ai_seed_edit") {
-      if (
-        !rev.parent_revision_id ||
-        !claimRemovedAiSeedDraft(
-          [rev.parent_revision_id],
-          head.headword_norm,
-          input.baseDrafts,
-          input.headDrafts,
-          claimedDraftKeys,
-        )
-      ) {
+      const rfProv = rev.provenance.filter((p) => p.source_type === "reader_feedback");
+      if (rfProv.length !== 1 || !FB_REF_RE.test(rfProv[0]!.source_ref)) {
         fail(
           "F2",
-          "ai_seed_edit requires parent_revision_id from an ai_seed draft removed in same PR",
+          "reader_feedback self-approval requires exactly 1 reader_feedback provenance item with feedback:<opaque_id>",
         );
       }
-    } else if (rev.self_approval_basis === "reader_feedback") {
-      const hasFeedbackProv = rev.provenance.some(
-        (p) => p.source_type === "reader_feedback" && FB_REF_RE.test(p.source_ref),
-      );
-      if (!hasFeedbackProv) {
-        fail(
-          "F2",
-          "reader_feedback self-approval requires reader_feedback provenance with feedback:<opaque_id>",
-        );
+    } else {
+      if (!rev.author_handle) {
+        fail("F2", "Human edit requires non-null author_handle");
+      }
+      if (rev.self_approval_basis === null) {
+        if (rev.author_handle && rev.author_handle === rev.reviewer_handle) {
+          fail("F2", "Human edit requires author_handle !== reviewer_handle");
+        }
+        if (
+          input.prAuthorLogin &&
+          reviewer?.github_username != null &&
+          reviewer.github_username.toLowerCase() === input.prAuthorLogin.toLowerCase()
+        ) {
+          fail("F2", "PR author cannot review their own human edit");
+        }
+      } else if (rev.self_approval_basis === "ai_seed_edit") {
+        const fromBaseAiDraft =
+          base !== null &&
+          base.published_revision.review_status === "ai_draft" &&
+          base.published_revision.author_type === "ai_seed" &&
+          rev.parent_revision_id === base.published_revision.revision_id;
+        const fromRemovedDraft =
+          rev.parent_revision_id !== null &&
+          claimRemovedAiSeedDraft(
+            [rev.parent_revision_id],
+            head.headword_norm,
+            input.baseDrafts,
+            input.headDrafts,
+            claimedDraftKeys,
+          ) !== null;
+        if (!fromBaseAiDraft && !fromRemovedDraft) {
+          fail(
+            "F2",
+            "ai_seed_edit requires parent_revision_id from an ai_draft entry or an ai_seed draft removed in same PR",
+          );
+        }
       }
     }
   } else if (rev.author_type === "revert") {
@@ -366,6 +461,9 @@ export function verifyReviewGate(input: GateInput): GateResult {
   }
 
   const claimedDraftKeys = new Set<string>();
+  const seenIds = new Set<string>();
+  const seenNorms = new Set<string>();
+  let usesReaderFeedback = false;
   for (const [path, rawHead] of Object.entries(input.headEntries)) {
     if (rawHead !== null && typeof rawHead === "object" && "draft_meta" in rawHead) {
       out.push({ rule: "F1", path, message: "draft_meta is forbidden in data/entries/" });
@@ -391,8 +489,23 @@ export function verifyReviewGate(input: GateInput): GateResult {
       }
       base = baseRes.value;
     }
+    if (
+      head.published_revision.self_approval_basis === "reader_feedback" &&
+      (!base || canonicalJson(head.published_revision) !== canonicalJson(base.published_revision))
+    )
+      usesReaderFeedback = true;
     checkTransition(path, head, base, experts, input, claimedDraftKeys, out);
+    const expectedPath = `data/entries/${head.headword_norm}.json`;
+    if (path !== expectedPath)
+      out.push({ rule: "F1", path, message: `Entry path must equal ${expectedPath}` });
+    if (seenIds.has(head.entry_id))
+      out.push({ rule: "F1", path, message: `Duplicate entry_id '${head.entry_id}'` });
+    else seenIds.add(head.entry_id);
+    if (seenNorms.has(head.headword_norm))
+      out.push({ rule: "F1", path, message: `Duplicate headword_norm '${head.headword_norm}'` });
+    else seenNorms.add(head.headword_norm);
   }
+  checkBotScope(input, usesReaderFeedback, out);
 
   return { ok: out.length === 0, violations: out };
 }

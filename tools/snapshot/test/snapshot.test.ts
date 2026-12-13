@@ -235,4 +235,77 @@ describe("buildSnapshot", () => {
       ).toThrow();
     }
   });
+
+  it("includes ai_draft entries with cstt/hwn attestation in CSV, SQLite, and ATTRIBUTION.md", () => {
+    const { rootDir, outDir } = makeTempRoot();
+    const prov = (
+      source_type: "ai_seed" | "cstt" | "iitb_hindi_wordnet",
+      source_ref: string,
+      licence_spdx: string,
+    ) => ({ source_type, source_ref, licence_spdx });
+    const approved = makeEntry("water");
+    approved.published_revision.provenance.push(
+      prov("cstt", "cstt:shabd:water#s1", "LicenseRef-CSTT-Permission"),
+    );
+    const ai = makeEntry("fire");
+    Object.assign(ai.published_revision, {
+      author_type: "ai_seed",
+      author_handle: null,
+      author_model: "m@draft-v3",
+      reviewer_handle: null,
+      reviewed_at: null,
+      self_approval_basis: null,
+      review_status: "ai_draft",
+      provenance: [
+        prov("ai_seed", "m@draft-v3", "CC-BY-SA-4.0"),
+        prov("cstt", "cstt:shabd:fire#s1", "LicenseRef-CSTT-Permission"),
+        prov("iitb_hindi_wordnet", "iitb-hwn:fire#s1", "LicenseRef-IITB-HWN-Permission"),
+      ],
+    });
+    writeJson(join(rootDir, "data", "entries", "water.json"), approved);
+    writeJson(join(rootDir, "data", "entries", "fire.json"), ai);
+    const res = buildSnapshot({ rootDir, outDir, version: 4, builtAt: "2026-12-13T00:00:00Z" });
+    expect(Object.keys(res.manifest).sort()).toEqual([
+      "entry_count",
+      "latest_version",
+      "published_at",
+      "schema_version",
+      "snapshot",
+    ]);
+    const csv = gunzipSync(readFileSync(join(outDir, "dictionary-v4.csv.gz"))).toString("utf8");
+    expect(csv).toContain("licence_spdx,review_status,attested_sources,contributors");
+    expect(csv).toContain("ai_draft,cstt; iitb_hindi_wordnet,");
+    const attr = readFileSync(join(outDir, "ATTRIBUTION.md"), "utf8");
+    for (const s of [
+      "## Reference Sources & Acknowledgements",
+      "CSTT-attested entries: 2",
+      "IITB Hindi WordNet-attested entries: 1",
+      "Attested by both: 1",
+      "- Approved entries: 1",
+      "- AI draft entries: 1",
+      "m@draft-v3",
+    ])
+      expect(attr).toContain(s);
+    const dbPath = join(outDir, "v4.sqlite");
+    writeFileSync(dbPath, gunzipSync(readFileSync(join(outDir, "dictionary-v4.sqlite.gz"))));
+    const db = new DatabaseSync(dbPath);
+    const meta = Object.fromEntries(
+      (
+        db.prepare("SELECT key, value FROM _meta").all() as Array<{ key: string; value: string }>
+      ).map((r) => [r.key, r.value]),
+    );
+    expect(meta).toMatchObject({
+      reviewed_count: "1",
+      ai_draft_count: "1",
+      cstt_attested_count: "2",
+      hwn_attested_count: "1",
+    });
+    expect(
+      db.prepare("SELECT headword_norm, review_status FROM entries ORDER BY headword_norm").all(),
+    ).toEqual([
+      { headword_norm: "fire", review_status: "ai_draft" },
+      { headword_norm: "water", review_status: "approved" },
+    ]);
+    db.close();
+  });
 });

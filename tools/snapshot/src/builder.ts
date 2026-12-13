@@ -47,8 +47,11 @@ function readEntryFiles(dir: string, out: Entry[] = []): Entry[] {
     else if (name.endsWith(".json")) {
       const res = validateEntry(JSON.parse(readFileSync(full, "utf8")) as unknown);
       if (!res.ok) throw new Error(`Invalid entry ${full}: ${res.errors.join("; ")}`);
-      if (res.value.published_revision.review_status !== "approved")
-        throw new Error(`Entry ${full} is not approved`);
+      if (
+        res.value.published_revision.review_status !== "approved" &&
+        res.value.published_revision.review_status !== "ai_draft"
+      )
+        throw new Error(`Entry ${full} is not approved or ai_draft`);
       if (!res.value.is_archived) out.push(res.value);
     }
   }
@@ -109,10 +112,39 @@ function buildAttributionMd(
   const readers = Object.entries(credits.credits)
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([, c]) => (c.status === "anonymized" ? "a reader" : c.name));
+  let approvedCount = 0;
+  let aiDraftCount = 0;
+  let csttCount = 0;
+  let hwnCount = 0;
+  let bothCount = 0;
+  const models = new Set<string>();
+  for (const e of entries) {
+    const rev = e.published_revision;
+    if (rev.review_status === "ai_draft") {
+      aiDraftCount++;
+      if (rev.author_model) models.add(rev.author_model);
+    } else approvedCount++;
+    const hasCstt = rev.provenance.some((p) => p.source_type === "cstt");
+    const hasHwn = rev.provenance.some((p) => p.source_type === "iitb_hindi_wordnet");
+    if (hasCstt) csttCount++;
+    if (hasHwn) hwnCount++;
+    if (hasCstt && hasHwn) bothCount++;
+  }
+  const modelList = [...models].sort();
   return [
     `# Mool Dictionary Attribution (Snapshot v${version})\n`,
     `Built: ${builtAt}\nData Licence: CC BY-SA 4.0 (see LICENCE-DATA.txt)\n`,
     "## Upstream Sources\n- Wiktionary / Kaikki.org (CC BY-SA 4.0)\n- New General Service List (NGSL) / wordfreq (CC BY-SA 4.0)\n",
+    "## Reference Sources & Acknowledgements",
+    "- **Commission for Scientific and Technical Terminology (CSTT), Ministry of Education, Government of India** — consulted as a reference helper with permission/blessing, not redistributed as-is.",
+    "- **Center for Indian Language Technology (CFILT), IIT Bombay (Hindi WordNet / IndoWordNet)** — consulted as a reference helper with permission/blessing, not redistributed as-is.",
+    `- CSTT-attested entries: ${csttCount}`,
+    `- IITB Hindi WordNet-attested entries: ${hwnCount}`,
+    `- Attested by both: ${bothCount}\n`,
+    "## AI-Drafted Seed Entries",
+    `- Approved entries: ${approvedCount}`,
+    `- AI draft entries: ${aiDraftCount}`,
+    `- Models: ${modelList.length ? modelList.join(", ") : "(none)"}\n`,
     "## Contributors",
     ...(contributors.length ? contributors.map((n) => `- ${n}`) : ["- (none yet)"]),
     "\n## Reader Feedback Credits",

@@ -321,7 +321,9 @@ describe("canonical hashing, payload, provenance, registry, and mool-accept-v1 c
     const unapprovedRes = validateEntry(unapprovedEntry);
     expect(unapprovedRes.ok).toBe(false);
     if (!unapprovedRes.ok) {
-      expect(unapprovedRes.errors).toContain("published_revision.review_status: must be approved");
+      expect(unapprovedRes.errors).toContain(
+        "published_revision.review_status: must be approved or ai_draft",
+      );
     }
 
     const badDraft = makeDraft();
@@ -480,6 +482,40 @@ describe("canonical hashing, payload, provenance, registry, and mool-accept-v1 c
         "issue_number: expected positive int",
         "attested_at: invalid ISO timestamp",
         "attestation_hmac: expected 64-char lowercase hex",
+      ]),
+    );
+  });
+
+  it("validates ai_draft entry invariants and cstt/iitb_hindi_wordnet provenance", () => {
+    const ai = makeEntry();
+    const p = (source_type: string, source_ref: string, licence_spdx: string) => ({
+      source_type,
+      source_ref,
+      licence_spdx,
+    });
+    Object.assign(ai.published_revision, {
+      author_type: "ai_seed",
+      author_handle: null,
+      author_model: "m@draft-v3",
+      reviewer_handle: null,
+      reviewed_at: null,
+      self_approval_basis: null,
+      review_status: "ai_draft",
+      provenance: [
+        p("ai_seed", "m@draft-v3", "CC-BY-SA-4.0"),
+        p("cstt", "cstt:shabd:water#s1", "LicenseRef-CSTT-Permission"),
+        p("iitb_hindi_wordnet", "iitb-hwn:water#s1", "LicenseRef-IITB-HWN-Permission"),
+      ],
+    });
+    expect(validateEntry(ai).ok).toBe(true);
+    const bad = structuredClone(ai);
+    bad.published_revision.author_type = "human";
+    bad.revision_history = [{ ...ai.published_revision, review_status: "superseded" }];
+    const res = validateEntry(bad);
+    expect(!res.ok && res.errors).toEqual(
+      expect.arrayContaining([
+        "published_revision: invalid ai_draft metadata",
+        "revision_history: must be empty for ai_draft",
       ]),
     );
   });

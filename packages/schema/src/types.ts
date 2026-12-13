@@ -20,6 +20,7 @@ export const SELF_APPROVAL_BASES = ["ai_seed_edit", "reader_feedback"] as const;
 export type SelfApprovalBasis = (typeof SELF_APPROVAL_BASES)[number];
 export const REVIEW_STATUSES = [
   "draft",
+  "ai_draft",
   "submitted",
   "approved",
   "superseded",
@@ -33,6 +34,8 @@ export const SOURCE_TYPES = [
   "human_original",
   "ai_seed",
   "reader_feedback",
+  "cstt",
+  "iitb_hindi_wordnet",
 ] as const;
 export type SourceType = (typeof SOURCE_TYPES)[number];
 export const DRAFT_CONFIDENCE_VALUES = ["high", "medium", "low"] as const;

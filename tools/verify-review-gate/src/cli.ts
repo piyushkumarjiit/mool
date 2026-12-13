@@ -36,9 +36,23 @@ function readJsonDir(cwd: string, dir: string, ref: string | null): Record<strin
   const out: Record<string, unknown> = {};
   if (ref) {
     const list = runGit(cwd, ["ls-tree", "-r", "--name-only", ref, "--", dir]);
-    for (const f of list ? list.split(/\r?\n/) : []) {
-      if (f.endsWith(".json")) {
-        out[f] = JSON.parse(runGit(cwd, ["show", `${ref}:${f}`], false));
+    const files = (list ? list.split(/\r?\n/) : []).filter((f) => f.endsWith(".json"));
+    if (files.length === 0) return out;
+    const raw = execFileSync("git", ["cat-file", "--batch"], {
+      cwd,
+      input: files.map((f) => `${ref}:${f}\n`).join(""),
+      maxBuffer: 128 * 1024 * 1024,
+    });
+    let offset = 0;
+    for (const f of files) {
+      const nl = raw.indexOf(0x0a, offset);
+      const header = raw.subarray(offset, nl).toString("utf8");
+      const [, type, sizeStr] = header.split(" ");
+      offset = nl + 1;
+      if (type === "blob") {
+        const size = Number(sizeStr);
+        out[f] = JSON.parse(raw.subarray(offset, offset + size).toString("utf8"));
+        offset += size + 1;
       }
     }
     return out;
@@ -98,7 +112,11 @@ export function runCli(argv: string[]): number {
       const v = argv[i + 1];
       if (
         v !== undefined &&
-        (k === "--base" || k === "--head" || k === "--cwd" || k === "--pr-author")
+        (k === "--base" ||
+          k === "--head" ||
+          k === "--cwd" ||
+          k === "--pr-author" ||
+          k === "--bot-login")
       ) {
         opts[k.slice(2)] = v;
         i++;
@@ -109,6 +127,7 @@ export function runCli(argv: string[]): number {
     const baseRef = opts["base"] ?? (ghBase ? `origin/${ghBase}` : "HEAD");
     const headRef = opts["head"] ?? null;
     const prAuthorLogin = resolvePrAuthorLogin(opts["pr-author"], process.env);
+    const botLogin = opts["bot-login"] ?? process.env["MOOL_BOT_LOGIN"] ?? "mool-bot[bot]";
 
     runGit(cwd, ["rev-parse", "--verify", baseRef]);
     if (headRef) runGit(cwd, ["rev-parse", "--verify", headRef]);
@@ -118,6 +137,8 @@ export function runCli(argv: string[]): number {
       : ["diff", "--name-only", baseRef];
     const diffOut = runGit(cwd, diffCmd);
     const headEntries = readJsonDir(cwd, "data/entries", headRef);
+    const baseCreditsText = readText(cwd, "data/credits.json", baseRef);
+    const headCreditsText = readText(cwd, "data/credits.json", headRef);
     const result = verifyReviewGate({
       headEntries,
       baseEntries: readJsonDir(cwd, "data/entries", baseRef),
@@ -125,9 +146,12 @@ export function runCli(argv: string[]): number {
       headDrafts: readJsonDir(cwd, "data/drafts", headRef),
       experts: JSON.parse(readText(cwd, "data/experts.json", headRef) || "{}"),
       baseExperts: JSON.parse(readText(cwd, "data/experts.json", baseRef) || "{}"),
+      ...(baseCreditsText ? { baseCredits: JSON.parse(baseCreditsText) } : {}),
+      ...(headCreditsText ? { headCredits: JSON.parse(headCreditsText) } : {}),
       changedFiles: diffOut ? diffOut.split(/\r?\n/).filter(Boolean) : [],
       codeownersText: readText(cwd, "CODEOWNERS", headRef),
       prAuthorLogin,
+      botLogin,
     });
     if (result.ok) {
       console.log(
