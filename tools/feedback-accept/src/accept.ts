@@ -1,5 +1,6 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
-import { readFileSync, writeFileSync } from "node:fs";
+import { lstatSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, relative, resolve } from "node:path";
 import { lintEntry } from "@mool/lint";
 import {
   canonicalJson,
@@ -21,6 +22,7 @@ export const DEFAULT_BOT_LOGIN = "mool-bot[bot]";
 const MAX_AGE_MS = 15 * 60_000;
 const MAX_SKEW_MS = 2 * 60_000;
 const MAX_HEADWORD_LEN = 100;
+const HEADWORD_SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const OFFICIAL = new Set(["cstt", "iitb_hindi_wordnet"]);
 
 export interface IssueComment {
@@ -35,6 +37,7 @@ export interface AcceptInput {
   attestSecret: string;
   experts: unknown;
   entry?: unknown;
+  entriesDir?: string;
   credits?: unknown;
   requestedWordsText?: string;
   nowMs?: number;
@@ -258,6 +261,27 @@ export function appendRequestedWord(existingText: string, headword: string): str
   return `${lines.join("\n")}\n`;
 }
 
+function loadEntryFromDir(
+  entriesDir: string,
+  headword: string,
+): { ok: true; entry: unknown } | Fail {
+  const norm = normalizeNfcString(headword).trim().toLowerCase();
+  if (!norm || /[\\/\0]|\.\./.test(norm)) return fail("headword", "Invalid entry headword slug");
+  const slug = norm.replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  if (!HEADWORD_SLUG_RE.test(slug)) return fail("headword", "Invalid entry headword slug");
+  const baseDir = resolve(entriesDir);
+  const entryPath = resolve(baseDir, `${slug}.json`);
+  if (dirname(entryPath) !== baseDir || relative(baseDir, entryPath) !== `${slug}.json`) {
+    return fail("headword", "Entry path escapes entries directory");
+  }
+  try {
+    if (!lstatSync(entryPath).isFile()) return fail("base_entry", `Entry not found: ${slug}.json`);
+    return { ok: true, entry: JSON.parse(readFileSync(entryPath, "utf8")) as unknown };
+  } catch {
+    return fail("base_entry", `Entry not found or unreadable: ${slug}.json`);
+  }
+}
+
 export function processAccept(input: AcceptInput): AcceptResult {
   const reject = (f: Fail): AcceptResult => ({
     ok: false,
@@ -296,8 +320,17 @@ export function processAccept(input: AcceptInput): AcceptResult {
       prBody: `Accepted new-word request (${env.accept.feedback_id}), reviewed by ${env.reviewer_handle}.`,
     };
   }
-  const base = validateEntry(input.entry);
+  let rawEntry = input.entry;
+  if (rawEntry === undefined && input.entriesDir) {
+    const loaded = loadEntryFromDir(input.entriesDir, env.accept.patched_payload.headword);
+    if (!loaded.ok) return reject(loaded);
+    rawEntry = loaded.entry;
+  }
+  const base = validateEntry(rawEntry);
   if (!base.ok) return reject(fail("base_entry", `Invalid base entry: ${base.errors.join("; ")}`));
+  if (!HEADWORD_SLUG_RE.test(base.value.headword_norm)) {
+    return reject(fail("headword", "Invalid entry headword_norm slug"));
+  }
   const built = buildAcceptedEntry(base.value, env, new Date(nowMs).toISOString());
   if (!built.ok) return reject(built);
   let credits: CreditsRegistry | null;
@@ -320,15 +353,23 @@ export function processAccept(input: AcceptInput): AcceptResult {
 }
 
 export function main(argv = process.argv.slice(2)): void {
-  const [inIdx, outIdx] = [argv.indexOf("--input"), argv.indexOf("--out")];
+  const [inIdx, outIdx, dirIdx] = [
+    argv.indexOf("--input"),
+    argv.indexOf("--out"),
+    argv.indexOf("--entries-dir"),
+  ];
   if (inIdx === -1 || !argv[inIdx + 1]) {
-    process.stderr.write("Usage: feedback-accept --input <file.json> [--out <result.json>]\n");
+    process.stderr.write(
+      "Usage: feedback-accept --input <file.json> [--entries-dir <dir>] [--out <result.json>]\n",
+    );
     process.exitCode = 1;
     return;
   }
   const raw = JSON.parse(readFileSync(argv[inIdx + 1]!, "utf8")) as AcceptInput;
+  const entriesDir = dirIdx !== -1 && argv[dirIdx + 1] ? argv[dirIdx + 1] : raw.entriesDir;
   const out = processAccept({
     ...raw,
+    ...(entriesDir ? { entriesDir } : {}),
     attestSecret: raw.attestSecret || process.env.RELAY_ATTEST_SECRET || "",
     botLogin: raw.botLogin || process.env.MOOL_BOT_LOGIN || DEFAULT_BOT_LOGIN,
   });

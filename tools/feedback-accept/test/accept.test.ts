@@ -1,3 +1,7 @@
+import { mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import {
   computePayloadSha256,
@@ -284,6 +288,121 @@ describe("tools/feedback-accept", () => {
       const res = processAccept({ ...baseIn([sign(req)]), requestedWordsText: "bicycle\n" });
       expect(res.ok).toBe(false);
       if (!res.ok) expect([res.reason, res.removeLabel]).toEqual(["headword", true]);
+    }
+  });
+
+  it("loads base entry from entriesDir only after HMAC verification and blocks traversal/symlinks", () => {
+    const dir = mkdtempSync(join(tmpdir(), "mool-fb-accept-"));
+    try {
+      const base = makeAiDraft();
+      const outside = join(dir, "secret.json");
+      writeFileSync(outside, JSON.stringify(base));
+      const entriesDir = mkdtempSync(join(dir, "entries-"));
+      writeFileSync(join(entriesDir, "hospital.json"), JSON.stringify(base));
+      symlinkSync(outside, join(entriesDir, "linked.json"));
+
+      const ok = processAccept({
+        ...baseIn([sign(edit(base, validPayload, null))]),
+        entry: undefined,
+        entriesDir,
+      });
+      expect(ok.ok).toBe(true);
+
+      const trav = processAccept({
+        ...baseIn([
+          sign(
+            edit(
+              base,
+              patch((p) => {
+                p.headword = "../secret";
+              }),
+              null,
+            ),
+          ),
+        ]),
+        entry: undefined,
+        entriesDir,
+      });
+      expect(trav.ok).toBe(false);
+      if (!trav.ok) expect(trav.reason).toBe("headword");
+
+      const link = processAccept({
+        ...baseIn([
+          sign(
+            edit(
+              base,
+              patch((p) => {
+                p.headword = "linked";
+              }),
+              null,
+            ),
+          ),
+        ]),
+        entry: undefined,
+        entriesDir,
+      });
+      expect(link.ok).toBe(false);
+      if (!link.ok) expect(link.reason).toBe("base_entry");
+
+      const badHmac = sign(
+        edit(
+          base,
+          patch((p) => {
+            p.headword = "../secret";
+          }),
+          null,
+        ),
+      );
+      badHmac.body = badHmac.body!.replace(
+        /"attestation_hmac":"[0-9a-f]+"/,
+        `"attestation_hmac":"${"0".repeat(64)}"`,
+      );
+      const rejected = processAccept({
+        ...baseIn([badHmac]),
+        entry: undefined,
+        entriesDir,
+      });
+      expect(rejected.ok).toBe(false);
+      if (!rejected.ok) expect(rejected.reason).toBe("hmac");
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  it("ships mool-feedback workflow templates and runbook matching security and secret contracts", () => {
+    const wfDir = join(dirname(fileURLToPath(import.meta.url)), "..", "workflows");
+    const acceptYml = readFileSync(join(wfDir, "accept.yml"), "utf8");
+    const closeYml = readFileSync(join(wfDir, "close-redact.yml"), "utf8");
+    const runbook = readFileSync(join(wfDir, "RUNBOOK.md"), "utf8");
+
+    expect(acceptYml).toContain("github.actor != env.MOOL_BOT_LOGIN");
+    expect(acceptYml).toContain("actions/create-github-app-token@v1");
+    expect(acceptYml).toContain("RELAY_ATTEST_SECRET");
+    expect(acceptYml).toContain("--entries-dir mool/data/entries");
+    expect(acceptYml).not.toMatch(/mool\/data\/entries\/\$\{/);
+    expect(acceptYml).toContain('"pr", "create"');
+    expect(acceptYml).toContain("--auto");
+    expect(acceptYml).toContain('"issue", "close"');
+    expect(acceptYml).toContain("removeLabel");
+    expect(acceptYml).not.toContain("MOOL_RELAY_URL");
+
+    expect(closeYml).toContain("RELAY_URL");
+    expect(closeYml).not.toContain("MOOL_RELAY_URL");
+    expect(closeYml).toContain("CLOSE_HOOK_SECRET");
+    expect(closeYml).toContain("X-Mool-Close-Secret");
+    expect(closeYml).toContain("DELETE");
+
+    expect(runbook).toContain("RELAY_URL");
+    expect(runbook).not.toContain("MOOL_RELAY_URL");
+    for (const key of [
+      "RELAY_ATTEST_SECRET",
+      "CLOSE_HOOK_SECRET",
+      "MOOL_BOT_APP_ID",
+      "MOOL_BOT_PRIVATE_KEY",
+      "ci-required",
+      "review-required",
+    ]) {
+      expect(runbook).toContain(key);
     }
   });
 });

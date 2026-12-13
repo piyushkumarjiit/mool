@@ -1,0 +1,29 @@
+name: Redact contact email on close
+
+on:
+  issues:
+    types: [closed]
+
+jobs:
+  redact:
+    runs-on: ubuntu-latest
+    env:
+      RELAY_URL: ${{ secrets.RELAY_URL }}
+      CLOSE_HOOK_SECRET: ${{ secrets.CLOSE_HOOK_SECRET }}
+      ISSUE_BODY: ${{ github.event.issue.body }}
+    steps:
+      - name: Delete D1 contact email via relay
+        run: |
+          node -e '
+            const body = JSON.parse(process.env.ISSUE_BODY || "{}");
+            const id = typeof body.feedback_id === "string" ? body.feedback_id : "";
+            if (!id.startsWith("feedback:")) process.exit(0);
+            if (!process.env.RELAY_URL) throw new Error("Missing RELAY_URL");
+            const url = `${process.env.RELAY_URL.replace(/\/$/, "")}/v1/feedback/${encodeURIComponent(id)}/contact`;
+            fetch(url, {
+              method: "DELETE",
+              headers: { "X-Mool-Close-Secret": process.env.CLOSE_HOOK_SECRET },
+            }).then((r) => {
+              if (!r.ok && r.status !== 404) throw new Error(`redact failed: ${r.status}`);
+            });
+          '

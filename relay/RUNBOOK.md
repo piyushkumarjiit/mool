@@ -6,7 +6,7 @@ Never commit real keys, tokens, or secrets to this repository.
 
 1. Create a **private** repo `piyushkumarjiit/mool-feedback` with labels: `feedback`, `accepted`, `rejected`, `reason:wrong_word`, `reason:spelling`, `reason:gender`, `reason:example`, `reason:better_word`, `reason:new_word`, `reason:other`.
 2. Create one GitHub App named **Mool Bot** with `Issues: Read & write` on `mool-feedback` and `Contents: Read & write`, `Pull requests: Read & write` on `mool`. Install it on both repos and note the App ID, Installation ID, and PEM private key.
-3. Set `mool-feedback` Actions secrets: `RELAY_ATTEST_SECRET`, `CLOSE_HOOK_SECRET`, `MOOL_BOT_APP_ID`, `MOOL_BOT_PRIVATE_KEY`, `MOOL_BOT_INSTALLATION_ID`.
+3. Set `mool-feedback` Actions secrets: `RELAY_ATTEST_SECRET`, `CLOSE_HOOK_SECRET`, `RELAY_URL`, `MOOL_BOT_APP_ID`, `MOOL_BOT_PRIVATE_KEY`, `MOOL_BOT_INSTALLATION_ID`.
 4. Set two branch rulesets on `mool`: `ci-required` (`ci.yml` required, empty bypass list) and `review-required` (1 approving review + CODEOWNERS, bypass = Mool Bot only).
 
 ## 2. Cloudflare D1 & Secrets
