@@ -24,15 +24,36 @@ function b64url(v: Uint8Array | string): string {
   return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 }
 
+function derLen(n: number): number[] {
+  if (n < 0x80) return [n];
+  const b: number[] = [];
+  for (let x = n; x > 0; x >>= 8) b.unshift(x & 0xff);
+  return [0x80 | b.length, ...b];
+}
+
+const RSA_ALG_ID = [
+  0x30, 0x0d, 0x06, 0x09, 0x2a, 0x86, 0x48, 0x86, 0xf7, 0x0d, 0x01, 0x01, 0x01, 0x05, 0x00,
+];
+
+function pkcs1ToPkcs8(pkcs1: Uint8Array): Uint8Array {
+  const inner = [0x02, 0x01, 0x00, ...RSA_ALG_ID, 0x04, ...derLen(pkcs1.length)];
+  const head = [0x30, ...derLen(inner.length + pkcs1.length), ...inner];
+  const out = new Uint8Array(head.length + pkcs1.length);
+  out.set(head);
+  out.set(pkcs1, head.length);
+  return out;
+}
+
 export async function createAppJwt(appId: string, pem: string, now: number): Promise<string> {
   const hdr = b64url('{"alg":"RS256","typ":"JWT"}');
   const pay = b64url(JSON.stringify({ iat: now - 60, exp: now + 540, iss: appId }));
   const msg = `${hdr}.${pay}`;
-  const der = Uint8Array.from(atob(pem.replace(/-----[A-Z0-9 ]+-----|\s+/g, "")), (c) =>
+  const raw = Uint8Array.from(atob(pem.replace(/-----[A-Z0-9 ]+-----|\s+/g, "")), (c) =>
     c.charCodeAt(0),
   );
+  const der = pem.includes("BEGIN RSA PRIVATE KEY") ? pkcs1ToPkcs8(raw) : raw;
   const alg = { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" } as const;
-  const key = await crypto.subtle.importKey("pkcs8", der.buffer, alg, false, ["sign"]);
+  const key = await crypto.subtle.importKey("pkcs8", der, alg, false, ["sign"]);
   const sig = await crypto.subtle.sign("RSASSA-PKCS1-v1_5", key, enc.encode(msg));
   return `${msg}.${b64url(new Uint8Array(sig))}`;
 }
@@ -43,7 +64,7 @@ export class MoolBotClient {
   private readonly now: () => number;
 
   constructor(private readonly cfg: MoolBotConfig) {
-    this.f = cfg.fetchFn ?? fetch;
+    this.f = cfg.fetchFn ?? ((input, init) => fetch(input, init));
     this.now = cfg.nowSec ?? (() => Math.floor(Date.now() / 1000));
   }
 

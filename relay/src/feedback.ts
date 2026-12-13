@@ -89,11 +89,32 @@ export interface FeedbackDeps {
   generateId?: () => string;
 }
 
+const MIN_SALT = 16;
+
+async function readCapped(req: Request): Promise<Uint8Array | null> {
+  const out = new Uint8Array(MAX_BYTES);
+  let n = 0;
+  if (!req.body) return out.subarray(0, 0);
+  const reader = req.body.getReader();
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) return out.subarray(0, n);
+    if (n + value.byteLength > MAX_BYTES) {
+      await reader.cancel();
+      return null;
+    }
+    out.set(value, n);
+    n += value.byteLength;
+  }
+}
+
 export async function handleFeedbackPost(req: Request, deps: FeedbackDeps) {
+  if (!deps.ipHashSalt || deps.ipHashSalt.length < MIN_SALT)
+    return json({ error: "Unavailable" }, 503);
   const cl = req.headers.get("Content-Length");
   if (cl !== null && Number(cl) > MAX_BYTES) return json({ error: "Too large" }, 413);
-  const buf = await req.arrayBuffer();
-  if (buf.byteLength > MAX_BYTES) return json({ error: "Too large" }, 413);
+  const buf = await readCapped(req);
+  if (!buf) return json({ error: "Too large" }, 413);
   let parsed: unknown;
   try {
     parsed = JSON.parse(new TextDecoder().decode(buf));
@@ -104,21 +125,30 @@ export async function handleFeedbackPost(req: Request, deps: FeedbackDeps) {
   if (!v.ok) return json({ error: v.error }, 400);
   const d = v.data;
   const now = (deps.nowSec ?? (() => Math.floor(Date.now() / 1000)))();
-  const existing = await db.getIdempotentId(deps.db, d.client_ref, now);
-  if (existing) return json({ id: existing }, 202);
-  const ip = req.headers.get("CF-Connecting-IP") ?? "unknown";
-  const lim = await db.checkFeedbackLimits(deps.db, ip, now, deps.ipHashSalt);
-  if (!lim.allowed)
-    return json({ error: "Rate limited" }, 429, { "Retry-After": String(lim.retryAfterSec) });
   const id = `feedback:${(deps.generateId ?? (() => crypto.randomUUID()))()}`;
   const { email, client_ref: ref, ...pub } = d;
-  await deps.github.createIssue({
-    title: `[${d.reason}] ${d.headword}`,
-    body: JSON.stringify({ ...pub, feedback_id: id, has_email: email !== null }),
-    labels: ["feedback", `reason:${d.reason}`],
-  });
-  if (email !== null) await db.storeContactEmail(deps.db, id, email, now);
-  await db.storeIdempotency(deps.db, ref, id, now);
+  const owner = await db.reserveIdempotency(deps.db, ref, id, now);
+  if (owner === null) return json({ error: "Unavailable" }, 503);
+  if (owner !== id) return json({ id: owner }, 202);
+  let created = false;
+  try {
+    const ip = req.headers.get("CF-Connecting-IP") ?? "unknown";
+    const lim = await db.checkFeedbackLimits(deps.db, ip, now, deps.ipHashSalt);
+    if (!lim.allowed) {
+      await db.releaseIdempotency(deps.db, ref, id);
+      return json({ error: "Rate limited" }, 429, { "Retry-After": String(lim.retryAfterSec) });
+    }
+    await deps.github.createIssue({
+      title: `[${d.reason}] ${d.headword}`,
+      body: JSON.stringify({ ...pub, feedback_id: id, has_email: email !== null }),
+      labels: ["feedback", `reason:${d.reason}`],
+    });
+    created = true;
+    if (email !== null) await db.storeContactEmail(deps.db, id, email, now);
+  } catch {
+    if (!created) await db.releaseIdempotency(deps.db, ref, id);
+    return json({ error: "Unavailable" }, 503);
+  }
   return json({ id }, 202);
 }
 

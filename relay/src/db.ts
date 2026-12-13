@@ -37,18 +37,24 @@ export async function checkFeedbackLimits(db: D1Database, ip: string, now: numbe
   return { allowed: true, retryAfterSec: 0 };
 }
 
-export async function getIdempotentId(db: D1Database, ref: string, now: number) {
-  const q = "SELECT feedback_id FROM idempotency_keys WHERE client_ref=? AND expires_at>?";
-  const r = await db.prepare(q).bind(ref, now).first<{ feedback_id: string }>();
+const SQL_RESERVE =
+  "INSERT INTO idempotency_keys (client_ref,feedback_id,created_at,expires_at) VALUES (?,?,?,?) ON CONFLICT(client_ref) DO UPDATE SET feedback_id=excluded.feedback_id,created_at=excluded.created_at,expires_at=excluded.expires_at WHERE idempotency_keys.expires_at<=excluded.created_at RETURNING feedback_id";
+
+export async function reserveIdempotency(db: D1Database, ref: string, id: string, now: number) {
+  const won = await db
+    .prepare(SQL_RESERVE)
+    .bind(ref, id, now, now + 7 * DAY)
+    .first<{ feedback_id: string }>();
+  if (won) return won.feedback_id;
+  const q = "SELECT feedback_id FROM idempotency_keys WHERE client_ref=?";
+  const r = await db.prepare(q).bind(ref).first<{ feedback_id: string }>();
   return r?.feedback_id ?? null;
 }
 
-export async function storeIdempotency(db: D1Database, ref: string, id: string, now: number) {
-  const q =
-    "INSERT INTO idempotency_keys (client_ref,feedback_id,created_at,expires_at) VALUES (?,?,?,?) ON CONFLICT(client_ref) DO NOTHING";
+export async function releaseIdempotency(db: D1Database, ref: string, id: string) {
   await db
-    .prepare(q)
-    .bind(ref, id, now, now + 7 * DAY)
+    .prepare("DELETE FROM idempotency_keys WHERE client_ref=? AND feedback_id=?")
+    .bind(ref, id)
     .run();
 }
 

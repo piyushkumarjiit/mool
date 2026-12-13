@@ -12,18 +12,27 @@ export interface Env {
   IP_HASH_SALT: string;
 }
 
+let bot: { key: string; client: MoolBotClient } | null = null;
+
+function botClient(env: Env): MoolBotClient {
+  const cfg = {
+    appId: env.MOOL_BOT_APP_ID,
+    privateKeyPem: env.MOOL_BOT_PRIVATE_KEY,
+    installationId: env.MOOL_BOT_INSTALLATION_ID,
+    repo: env.MOOL_FEEDBACK_REPO,
+  };
+  const key = JSON.stringify(cfg);
+  if (bot?.key !== key) bot = { key, client: new MoolBotClient(cfg) };
+  return bot.client;
+}
+
 const CONTACT_RE = /^\/v1\/feedback\/([^/]+)\/contact$/;
 
 export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     const { pathname } = new URL(req.url);
     if (req.method === "POST" && pathname === "/v1/feedback") {
-      const github = new MoolBotClient({
-        appId: env.MOOL_BOT_APP_ID,
-        privateKeyPem: env.MOOL_BOT_PRIVATE_KEY,
-        installationId: env.MOOL_BOT_INSTALLATION_ID,
-        repo: env.MOOL_FEEDBACK_REPO,
-      });
+      const github = botClient(env);
       const { DB: db, IP_HASH_SALT: ipHashSalt, CLOSE_HOOK_SECRET: closeHookSecret } = env;
       return handleFeedbackPost(req, { db, github, ipHashSalt, closeHookSecret });
     }
