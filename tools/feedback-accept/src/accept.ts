@@ -1,5 +1,6 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
-import { readFileSync, writeFileSync } from "node:fs";
+import { lstatSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
 import { lintEntry } from "@mool/lint";
 import {
   canonicalJson,
@@ -21,6 +22,7 @@ export const DEFAULT_BOT_LOGIN = "mool-bot[bot]";
 const MAX_AGE_MS = 15 * 60_000;
 const MAX_SKEW_MS = 2 * 60_000;
 const MAX_HEADWORD_LEN = 100;
+const HEADWORD_SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const OFFICIAL = new Set(["cstt", "iitb_hindi_wordnet"]);
 
 export interface IssueComment {
@@ -35,6 +37,7 @@ export interface AcceptInput {
   attestSecret: string;
   experts: unknown;
   entry?: unknown;
+  entriesDir?: string;
   credits?: unknown;
   requestedWordsText?: string;
   nowMs?: number;
@@ -258,6 +261,36 @@ export function appendRequestedWord(existingText: string, headword: string): str
   return `${lines.join("\n")}\n`;
 }
 
+function loadEntryFromDir(
+  entriesDir: string,
+  entryId: string,
+): { ok: true; entry: unknown } | Fail {
+  let names: string[];
+  try {
+    names = readdirSync(entriesDir);
+  } catch {
+    return fail("base_entry", "Entries directory unreadable");
+  }
+  for (const name of names) {
+    if (!name.endsWith(".json")) continue;
+    const path = join(entriesDir, name);
+    let raw: unknown;
+    try {
+      if (!lstatSync(path).isFile()) continue;
+      raw = JSON.parse(readFileSync(path, "utf8")) as unknown;
+    } catch {
+      continue;
+    }
+    const rec = raw && typeof raw === "object" ? (raw as Record<string, unknown>) : null;
+    if (rec?.["entry_id"] !== entryId) continue;
+    if (`${String(rec["headword_norm"])}.json` !== name) {
+      return fail("base_entry", `Entry file name does not match headword_norm: ${name}`);
+    }
+    return { ok: true, entry: raw };
+  }
+  return fail("base_entry", `Entry not found: ${entryId}`);
+}
+
 export function processAccept(input: AcceptInput): AcceptResult {
   const reject = (f: Fail): AcceptResult => ({
     ok: false,
@@ -296,8 +329,17 @@ export function processAccept(input: AcceptInput): AcceptResult {
       prBody: `Accepted new-word request (${env.accept.feedback_id}), reviewed by ${env.reviewer_handle}.`,
     };
   }
-  const base = validateEntry(input.entry);
+  let rawEntry = input.entry;
+  if (rawEntry === undefined && input.entriesDir) {
+    const loaded = loadEntryFromDir(input.entriesDir, env.accept.entry_id);
+    if (!loaded.ok) return reject(loaded);
+    rawEntry = loaded.entry;
+  }
+  const base = validateEntry(rawEntry);
   if (!base.ok) return reject(fail("base_entry", `Invalid base entry: ${base.errors.join("; ")}`));
+  if (!HEADWORD_SLUG_RE.test(base.value.headword_norm)) {
+    return reject(fail("headword", "Invalid entry headword_norm slug"));
+  }
   const built = buildAcceptedEntry(base.value, env, new Date(nowMs).toISOString());
   if (!built.ok) return reject(built);
   let credits: CreditsRegistry | null;
@@ -320,15 +362,23 @@ export function processAccept(input: AcceptInput): AcceptResult {
 }
 
 export function main(argv = process.argv.slice(2)): void {
-  const [inIdx, outIdx] = [argv.indexOf("--input"), argv.indexOf("--out")];
+  const [inIdx, outIdx, dirIdx] = [
+    argv.indexOf("--input"),
+    argv.indexOf("--out"),
+    argv.indexOf("--entries-dir"),
+  ];
   if (inIdx === -1 || !argv[inIdx + 1]) {
-    process.stderr.write("Usage: feedback-accept --input <file.json> [--out <result.json>]\n");
+    process.stderr.write(
+      "Usage: feedback-accept --input <file.json> [--entries-dir <dir>] [--out <result.json>]\n",
+    );
     process.exitCode = 1;
     return;
   }
   const raw = JSON.parse(readFileSync(argv[inIdx + 1]!, "utf8")) as AcceptInput;
+  const entriesDir = dirIdx !== -1 && argv[dirIdx + 1] ? argv[dirIdx + 1] : raw.entriesDir;
   const out = processAccept({
     ...raw,
+    ...(entriesDir ? { entriesDir } : {}),
     attestSecret: raw.attestSecret || process.env.RELAY_ATTEST_SECRET || "",
     botLogin: raw.botLogin || process.env.MOOL_BOT_LOGIN || DEFAULT_BOT_LOGIN,
   });

@@ -1,0 +1,155 @@
+name: Accept feedback
+on:
+  issues:
+    types: [labeled]
+permissions:
+  issues: write
+  contents: read
+jobs:
+  accept:
+    if: github.event.label.name == 'accepted'
+    runs-on: ubuntu-latest
+    env:
+      MOOL_BOT_LOGIN: ${{ vars.MOOL_BOT_LOGIN || 'mool-bot[bot]' }}
+      MOOL_REPO: ${{ vars.MOOL_REPO || 'piyushkumarjiit/mool' }}
+    steps:
+      - name: Verify Mool Bot actor
+        if: github.actor != env.MOOL_BOT_LOGIN
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            await github.rest.issues.removeLabel({ owner, repo, issue_number: context.issue.number, name: "accepted" });
+            await github.rest.issues.createComment({
+              owner,
+              repo,
+              issue_number: context.issue.number,
+              body: `Rejected: only ${process.env.MOOL_BOT_LOGIN} may accept feedback.`,
+            });
+            core.setFailed("Unauthorized label actor");
+      - name: Mint Mool Bot token
+        id: app_token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ secrets.MOOL_BOT_APP_ID }}
+          private-key: ${{ secrets.MOOL_BOT_PRIVATE_KEY }}
+          repositories: mool,mool-feedback
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ env.MOOL_REPO }}
+          token: ${{ steps.app_token.outputs.token }}
+          path: mool
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Verify attestation and run feedback-accept
+        env:
+          GH_TOKEN: ${{ steps.app_token.outputs.token }}
+          RELAY_ATTEST_SECRET: ${{ secrets.RELAY_ATTEST_SECRET }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          npm --prefix mool ci --ignore-scripts
+          node -e '
+            import("node:fs").then(async ({ readFileSync, writeFileSync, existsSync }) => {
+              const comments = [];
+              let url = `https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/issues/${process.env.ISSUE_NUMBER}/comments?per_page=100`;
+              while (url) {
+                const r = await fetch(url, {
+                  headers: { Authorization: `Bearer ${process.env.GH_TOKEN}`, Accept: "application/vnd.github+json" },
+                });
+                if (!r.ok) throw new Error(`comments fetch failed: ${r.status}`);
+                comments.push(...(await r.json()));
+                const next = (r.headers.get("link") || "").match(/<([^>]+)>;\s*rel="next"/);
+                url = next ? next[1] : "";
+              }
+              const experts = JSON.parse(readFileSync("mool/data/experts.json", "utf8"));
+              const credits = existsSync("mool/data/credits.json")
+                ? JSON.parse(readFileSync("mool/data/credits.json", "utf8"))
+                : { schema_version: 1, credits: {} };
+              const requestedWordsText = existsSync("mool/tools/seed/requested-words.txt")
+                ? readFileSync("mool/tools/seed/requested-words.txt", "utf8")
+                : "";
+              writeFileSync(
+                "accept-input.json",
+                JSON.stringify({
+                  actor: process.env.GITHUB_ACTOR,
+                  issueNumber: Number(process.env.ISSUE_NUMBER),
+                  comments,
+                  experts,
+                  credits,
+                  requestedWordsText,
+                }),
+              );
+            });
+          '
+          node mool/tools/feedback-accept/bin/feedback-accept.mjs --input accept-input.json --entries-dir mool/data/entries --out accept-result.json
+      - name: Open Mool Bot PR and enable auto-merge
+        env:
+          GH_TOKEN: ${{ steps.app_token.outputs.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          node -e '
+            import("node:fs").then(({ readFileSync, writeFileSync }) => {
+              import("node:child_process").then(({ execFileSync }) => {
+                const res = JSON.parse(readFileSync("accept-result.json", "utf8"));
+                if (!res.ok) throw new Error(res.message || "feedback-accept failed");
+                const entryRe = /^data\/entries\/[a-z0-9]+(?:-[a-z0-9]+)*\.json$/;
+                const files = res.changedFiles;
+                if (res.action === "accept") {
+                  if (!Array.isArray(files) || files.length < 1 || files.length > 2 || !entryRe.test(files[0]) || (files[1] && files[1] !== "data/credits.json")) {
+                    throw new Error(`Unexpected changedFiles: ${JSON.stringify(files)}`);
+                  }
+                  writeFileSync(`mool/${files[0]}`, `${JSON.stringify(res.entry, null, 2)}\n`, "utf8");
+                  if (res.credits) writeFileSync("mool/data/credits.json", `${JSON.stringify(res.credits, null, 2)}\n`, "utf8");
+                } else if (res.action === "accept_new_word") {
+                  if (!Array.isArray(files) || files.length !== 1 || files[0] !== "tools/seed/requested-words.txt") {
+                    throw new Error(`Unexpected changedFiles: ${JSON.stringify(files)}`);
+                  }
+                  writeFileSync("mool/tools/seed/requested-words.txt", res.requestedWordsText, "utf8");
+                } else {
+                  throw new Error(`Unexpected action: ${res.action}`);
+                }
+                const branch = `feedback/issue-${process.env.ISSUE_NUMBER}-${process.env.RUN_ID}`;
+                const git = (...args) => execFileSync("git", ["-C", "mool", ...args], { stdio: "inherit" });
+                git("config", "user.name", process.env.MOOL_BOT_LOGIN);
+                git("config", "user.email", `${process.env.MOOL_BOT_LOGIN}@users.noreply.github.com`);
+                git("checkout", "-b", branch);
+                git("add", "--", ...files);
+                git("commit", "-m", res.prTitle);
+                git("push", "origin", branch);
+                writeFileSync("pr-body.txt", `${res.prBody}\n`, "utf8");
+                const prUrl = execFileSync(
+                  "gh",
+                  ["pr", "create", "--repo", process.env.MOOL_REPO, "--base", "main", "--head", branch, "--title", res.prTitle, "--body-file", "pr-body.txt"],
+                  { encoding: "utf8" },
+                ).trim();
+                writeFileSync("pr-url.txt", prUrl, "utf8");
+                execFileSync("gh", ["pr", "merge", "--repo", process.env.MOOL_REPO, prUrl, "--auto", "--squash"], { stdio: "inherit" });
+                execFileSync("gh", ["issue", "comment", process.env.ISSUE_NUMBER, "--repo", process.env.GITHUB_REPOSITORY, "--body", `Accepted and opened PR: ${prUrl}. Close this issue once the PR merges.`], { stdio: "inherit" });
+              });
+            });
+          '
+      - name: Remove label and comment on failure
+        if: failure() && steps.app_token.outcome == 'success'
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ steps.app_token.outputs.token }}
+          script: |
+            const fs = require("node:fs"), { owner, repo } = context.repo;
+            if (fs.existsSync("pr-url.txt")) {
+              const prUrl = fs.readFileSync("pr-url.txt", "utf8").trim();
+              await github.rest.issues.createComment({
+                owner,
+                repo,
+                issue_number: context.issue.number,
+                body: `Accepted and opened PR: ${prUrl}, but enabling auto-merge or commenting failed; finish the PR manually. Do not re-accept.`,
+              });
+              return;
+            }
+            const res = fs.existsSync("accept-result.json") ? JSON.parse(fs.readFileSync("accept-result.json", "utf8")) : null;
+            const body = res?.ok
+              ? "Verified, but opening the PR failed; re-accept from the review UI to retry."
+              : res?.comment || "Feedback accept verification failed.";
+            await github.rest.issues.removeLabel({ owner, repo, issue_number: context.issue.number, name: "accepted" }).catch(() => {});
+            await github.rest.issues.createComment({ owner, repo, issue_number: context.issue.number, body });

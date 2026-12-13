@@ -1,3 +1,6 @@
+import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   computePayloadSha256,
@@ -284,6 +287,58 @@ describe("tools/feedback-accept", () => {
       const res = processAccept({ ...baseIn([sign(req)]), requestedWordsText: "bicycle\n" });
       expect(res.ok).toBe(false);
       if (!res.ok) expect([res.reason, res.removeLabel]).toEqual(["headword", true]);
+    }
+  });
+
+  it("loads base entry from entriesDir by entry_id only after HMAC verification", () => {
+    const dir = mkdtempSync(join(tmpdir(), "mool-fb-accept-"));
+    try {
+      const base = makeAiDraft();
+      const entriesDir = join(dir, "entries");
+      mkdirSync(entriesDir);
+      writeFileSync(join(entriesDir, "hospital.json"), JSON.stringify(base));
+      writeFileSync(join(entriesDir, "hospitals.json"), JSON.stringify({ ...base, entry_id: "x" }));
+      const fromDir = (comment: IssueComment, d = entriesDir) =>
+        processAccept({ ...baseIn([comment]), entry: undefined, entriesDir: d });
+
+      const renamed = fromDir(
+        sign(
+          edit(
+            base,
+            patch((p) => {
+              p.headword = "hospitals";
+            }),
+            null,
+          ),
+        ),
+      );
+      expect(renamed.ok).toBe(true);
+      if (renamed.ok) expect(renamed.changedFiles).toEqual(["data/entries/hospital.json"]);
+
+      const misnamedDir = join(dir, "misnamed");
+      mkdirSync(misnamedDir);
+      writeFileSync(join(misnamedDir, "clinic.json"), JSON.stringify(base));
+      const misnamed = fromDir(sign(edit(base, validPayload, null)), misnamedDir);
+      expect(misnamed.ok).toBe(false);
+      if (!misnamed.ok) expect(misnamed.reason).toBe("base_entry");
+
+      const linkedDir = join(dir, "linked");
+      mkdirSync(linkedDir);
+      symlinkSync(join(entriesDir, "hospital.json"), join(linkedDir, "hospital.json"));
+      const linked = fromDir(sign(edit(base, validPayload, null)), linkedDir);
+      expect(linked.ok).toBe(false);
+      if (!linked.ok) expect(linked.reason).toBe("base_entry");
+
+      const badHmac = sign(edit(base, validPayload, null));
+      badHmac.body = badHmac.body!.replace(
+        /"attestation_hmac":"[0-9a-f]+"/,
+        `"attestation_hmac":"${"0".repeat(64)}"`,
+      );
+      const rejected = fromDir(badHmac, join(dir, "missing"));
+      expect(rejected.ok).toBe(false);
+      if (!rejected.ok) expect(rejected.reason).toBe("hmac");
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
     }
   });
 });
