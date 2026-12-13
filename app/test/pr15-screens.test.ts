@@ -247,4 +247,27 @@ describe("PR 15 Settings & About", () => {
       "Offline — couldn’t check for updates.",
     );
   });
+
+  it("toggles inline About Mool & attribution panel with CSTT, IIT Bombay, and Wiktionary credits while keeping Licences static", () => {
+    const store = createLocalStore(new MemoryStorage());
+    const collapsed = render(createElement(SettingsScreen, { store }));
+    expect(collapsed).toContain("About Mool &amp; attribution");
+    expect(collapsed).toContain("Licences");
+    expect(collapsed).toContain("CC BY-SA 4.0 · Apache-2.0");
+    expect(collapsed).not.toContain("Commission for Scientific and Technical Terminology");
+    expect(collapsed).not.toContain("Initial entries are AI-drafted");
+    expect(pressables.some((p) => p.text.startsWith("Licences"))).toBe(false);
+
+    pressables.find((p) => p.text.startsWith("About Mool"))?.onPress?.();
+    const expanded = render(createElement(SettingsScreen, { store }));
+    expect(expanded).toContain("Initial entries are AI-drafted");
+    expect(expanded).toContain("Commission for Scientific and Technical Terminology (CSTT)");
+    expect(expanded).toContain("Center for Indian Language Technology (CFILT), IIT Bombay");
+    expect(expanded).toContain("Wiktionary / Kaikki.org");
+    expect(expanded).toContain("Neither institution endorses Mool’s entries.");
+
+    pressables.find((p) => p.text.startsWith("About Mool"))?.onPress?.();
+    const recollapsed = render(createElement(SettingsScreen, { store }));
+    expect(recollapsed).not.toContain("Commission for Scientific and Technical Terminology");
+  });
 });

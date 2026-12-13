@@ -135,7 +135,13 @@ vi.mock("../src/snapshot/loader.js", async (importOriginal) => {
               ...base.published_revision,
               author_handle: null,
               reviewer_handle: null,
-              provenance: [],
+              provenance: [
+                {
+                  source_type: "cstt" as const,
+                  source_ref: "cstt:shabd:bank#s1",
+                  licence_spdx: "LicenseRef-CSTT-Permission",
+                },
+              ],
               payload: { schema_version: 1 as const, headword: "bank", senses },
             },
           },
@@ -366,17 +372,32 @@ describe("Word page (PR 14)", () => {
     expect(await store.hasSeenHindiVoiceNotice()).toBe(false);
   });
 
-  it("renders contributor card for entries with contributor data and hides it without", async () => {
+  it("omits any provenance or contributor footer and shows CSTT eyebrow only on CSTT-attested senses", async () => {
     const store = createLocalStore(new MemoryStorage());
     const hospHtml = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
-    expect(hospHtml).toContain("Contributor");
-    expect(hospHtml).toContain("Reviewed by rev_bob");
-    expect(hospHtml).toContain("Edited by ed_alice");
-    expect(hospHtml).toContain("Source: Wiktionary");
+    expect(hospHtml).toContain("FORMAL HINDI");
+    expect(hospHtml).not.toContain("CSTT STANDARD");
+    for (const forbidden of [
+      "Contributor",
+      "Reviewed by",
+      "Edited by",
+      "Source:",
+      "Referenced:",
+      "CC-BY-SA-4.0",
+    ]) {
+      expect(hospHtml).not.toContain(forbidden);
+    }
 
     slots.length = 0;
     extraMultiSense = true;
-    const noContribHtml = render(createElement(WordScreen, { entryId: ID_MULTI, store }));
-    expect(noContribHtml).not.toContain("Contributor");
+    const s1Html = render(createElement(WordScreen, { entryId: ID_MULTI, store }));
+    expect(s1Html).toContain("FORMAL HINDI · CSTT STANDARD");
+    expect(s1Html).not.toContain("Contributor");
+    expect(s1Html).not.toContain("Referenced:");
+
+    press("Sense 2: verb");
+    const s2Html = render(createElement(WordScreen, { entryId: ID_MULTI, store }));
+    expect(s2Html).toContain("FORMAL HINDI");
+    expect(s2Html).not.toContain("CSTT STANDARD");
   });
 });

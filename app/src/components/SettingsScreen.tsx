@@ -35,12 +35,13 @@ type RowProps = {
   tone?: "danger" | "primary";
   end?: ReactNode;
   top?: boolean;
+  accessibilityState?: { expanded?: boolean };
   c: Colors;
 };
 
 type Colors = MoolTheme["colors"];
 
-function Row({ title, sub, onPress, tone, end, top, c }: RowProps) {
+function Row({ title, sub, onPress, tone, end, top, accessibilityState, c }: RowProps) {
   const color = tone === "danger" ? c.danger : tone === "primary" ? c.primary : c.text;
   const style = [s.row, top && { borderTopWidth: 1, borderTopColor: c.hairline }];
   const body = (
@@ -53,7 +54,12 @@ function Row({ title, sub, onPress, tone, end, top, c }: RowProps) {
     </>
   );
   return onPress ? (
-    <Pressable onPress={onPress} style={style}>
+    <Pressable
+      accessibilityRole="button"
+      accessibilityState={accessibilityState}
+      onPress={onPress}
+      style={style}
+    >
       {body}
     </Pressable>
   ) : (
@@ -76,6 +82,7 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
   const [checkingUpdate, setCheckingUpdate] = useState(false);
   const [keepHistory, setKeepHistory] = useState(true);
   const [voiceNotice, setVoiceNotice] = useState(false);
+  const [aboutOpen, setAboutOpen] = useState(false);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const nameRef = useRef<{ focus: () => void } | null>(null);
@@ -336,7 +343,31 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
 
         <Text style={[s.sec, { color: c.text2 }]}>About</Text>
         <View style={box}>
-          <Row c={c} title="About Mool & attribution" sub="v0.1 · open source" />
+          <Row
+            c={c}
+            title="About Mool & attribution"
+            sub="v0.1 · open source"
+            onPress={() => setAboutOpen((open) => !open)}
+            accessibilityState={{ expanded: aboutOpen }}
+            end={<Text style={{ color: c.text3, fontSize: 18 }}>{aboutOpen ? "⌄" : "›"}</Text>}
+          />
+          {aboutOpen && (
+            <View style={[s.aboutPanel, div]}>
+              <Text style={[s.aboutText, { color: c.text2 }]}>
+                Initial entries are AI-drafted and checked automatically for Devanagari formatting
+                and grammar rules. Corrections are reviewed by invited family reviewers and update
+                automatically.
+              </Text>
+              <Text style={[s.aboutText, { color: c.text2 }]}>
+                With heartfelt thanks to the Commission for Scientific and Technical Terminology
+                (CSTT), Ministry of Education, Government of India, and the Center for Indian
+                Language Technology (CFILT), IIT Bombay (Hindi WordNet / IndoWordNet), for their
+                generous blessing to use their terminology as reference helpers to promote accurate
+                Hindi. Neither institution endorses Mool’s entries. Also built with Wiktionary /
+                Kaikki.org and NGSL / wordfreq (CC BY-SA 4.0).
+              </Text>
+            </View>
+          )}
           <Row c={c} top title="Licences" sub="CC BY-SA 4.0 · Apache-2.0" />
         </View>
         <Text style={{ color: c.text2, fontSize: 13, textAlign: "center", marginTop: 6 }}>
@@ -362,4 +393,6 @@ const s = StyleSheet.create({
   field: { padding: 14, gap: 6 },
   input: { borderWidth: 1, borderRadius: 8, paddingHorizontal: 10, minHeight: 40, fontSize: 15 },
   notice: { borderWidth: 1, borderRadius: 12, padding: 12 },
+  aboutPanel: { padding: 14, gap: 8 },
+  aboutText: { fontSize: 13, lineHeight: 19 },
 });
