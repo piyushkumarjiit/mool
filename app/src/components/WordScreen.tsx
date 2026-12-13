@@ -1,4 +1,4 @@
-import type { Entry, FormalHindi, Sense } from "@mool/schema";
+import type { Entry, FormalHindi, ProvenanceItem, Sense, SourceType } from "@mool/schema";
 import * as Clipboard from "expo-clipboard";
 import * as Haptics from "expo-haptics";
 import { useRouter } from "expo-router";
@@ -19,29 +19,29 @@ import { localStore, type LocalStore } from "../store/localStore";
 import { usePreferences } from "../theme/PreferencesContext";
 
 const GENDER: Record<string, string> = { m: "masculine", f: "feminine", mf: "m/f" };
-const SOURCE_LABELS: Record<string, string> = {
-  wiktionary_kaikki: "Wiktionary",
-  ai_seed: "AI seed",
-  reader_feedback: "Reader feedback",
-  expert_original: "Expert original",
-  monier_williams: "Monier-Williams",
-};
 const VOICE_RETRY_MS = 1500;
 const sortSenses = (e: Entry): Sense[] =>
   [...e.published_revision.payload.senses].sort((a, b) => a.sense_order - b.sense_order);
 
-function buildContributorParts(entry: Entry): string[] {
-  const rev = entry.published_revision;
-  const parts: string[] = [];
-  if (rev.reviewer_handle?.trim()) parts.push(`Reviewed by ${rev.reviewer_handle.trim()}`);
-  if (rev.author_handle?.trim()) parts.push(`Edited by ${rev.author_handle.trim()}`);
-  const src = rev.provenance[0]?.source_type;
-  if (src) parts.push(`Source: ${SOURCE_LABELS[src] ?? src.replace(/_/g, " ")}`);
-  if (parts.length > 0 && rev.licence_spdx) parts.push(rev.licence_spdx);
-  return parts;
+function isSenseAttestedBy(
+  provenance: readonly ProvenanceItem[],
+  sourceType: SourceType,
+  senseId: string,
+): boolean {
+  return provenance.some((item) => {
+    if (item.source_type !== sourceType) return false;
+    const hashIdx = item.source_ref.indexOf("#");
+    if (hashIdx === -1) return true;
+    const ids = item.source_ref
+      .slice(hashIdx + 1)
+      .split(",")
+      .map((part) => part.trim())
+      .filter(Boolean);
+    return ids.length === 0 || ids.includes(senseId);
+  });
 }
 
-/** Word screen: M2 TTS, M3 chips, M7 chrome, copy/toast/haptic, M9 a11y, M10 tip, credits card. */
+/** Word screen: M2 TTS, M3 chips, M7 chrome, copy/toast/haptic, M9 a11y, M10 tip, CSTT eyebrow. */
 export function WordScreen({
   entryId,
   store = localStore,
@@ -131,7 +131,11 @@ export function WordScreen({
   };
 
   const sense = senses[senseIdx] ?? senses[0];
-  const contributorParts = entry ? buildContributorParts(entry) : [];
+  const isCsttAttested = Boolean(
+    entry &&
+    sense &&
+    isSenseAttestedBy(entry.published_revision.provenance, "cstt", sense.sense_id),
+  );
   const card = [s.card, { backgroundColor: c.surface, borderColor: c.hairline }];
   const speakBtn = (text: string) =>
     ttsAvailable ? (
@@ -282,7 +286,9 @@ export function WordScreen({
           )}
 
           <View style={card}>
-            <Text style={[s.eyebrow, { color: c.text2 }]}>FORMAL HINDI</Text>
+            <Text style={[s.eyebrow, { color: c.text2 }]}>
+              {isCsttAttested ? "FORMAL HINDI · CSTT STANDARD" : "FORMAL HINDI"}
+            </Text>
             {hindiRow(sense.formal_hindi, 28, true)}
           </View>
 
@@ -338,15 +344,6 @@ export function WordScreen({
               <Text style={{ color: c.text, fontSize: 14, marginTop: 4 }}>{sense.usage_note}</Text>
             </View>
           ) : null}
-
-          {contributorParts.length > 0 && (
-            <View style={card}>
-              <Text style={[s.sec, { color: c.text2 }]}>Contributor</Text>
-              <Text style={{ color: c.text2, fontSize: 13, marginTop: 2 }}>
-                {contributorParts.join(" · ")}
-              </Text>
-            </View>
-          )}
         </ScrollView>
       )}
 
