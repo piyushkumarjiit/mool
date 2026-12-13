@@ -1,10 +1,12 @@
 # Mool relay
 
-Cloudflare Worker that accepts anonymous dictionary feedback and files it as GitHub issues through the Mool Bot GitHub App.
+Cloudflare Worker that accepts anonymous dictionary feedback and files it as GitHub issues through the Mool Bot GitHub App. It also signs in invited reviewers with owner-issued invite codes.
 
 ## Required secrets
 
 `MOOL_BOT_APP_ID`, `MOOL_BOT_PRIVATE_KEY` (PKCS#1 or PKCS#8 PEM), `MOOL_BOT_INSTALLATION_ID`, `CLOSE_HOOK_SECRET`, and `IP_HASH_SALT` (at least 16 characters). `MOOL_FEEDBACK_REPO` is a plain var in `wrangler.toml`. If any of these is missing, `POST /v1/feedback` answers `503` without writing anything.
+
+The `/v1/auth/*` and `/v1/admin/*` endpoints also need `TOKEN_PEPPER` and answer `503` without it. `ADMIN_BOOTSTRAP_SECRET` is optional; while it is unset, `POST /v1/auth/admin-bootstrap` answers `403`.
 
 ## `POST /v1/feedback`
 
@@ -22,3 +24,20 @@ The issue body is a single JSON object. The characters ``@ # ! [ ] < > ` * _ | ~
 ## `DELETE /v1/feedback/:id/contact`
 
 Requires `X-Mool-Close-Secret: <CLOSE_HOOK_SECRET>`. Returns `200`, `400` (malformed id), `401`, or `404`.
+
+## Reviewer sign-in and admin endpoints
+
+Reviewer and admin eligibility comes from `data/experts.json` on `main` of the public `mool` repository: the handle must be `active`, have role `reviewer` or `admin`, and have accepted Contributor Terms `v1`. The relay caches the registry for 5 minutes and refreshes it on invite redemption, admin bootstrap, and every admin action.
+
+| Endpoint                            | Auth                    | Purpose                                                                                                                                                                                                                                                                                                 |
+| ----------------------------------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `POST /v1/auth/redeem`              | none                    | Body `{code, platform: "ios"\|"android", label?}`. Atomically redeems a one-time invite code (`MOOL-XXXX-XXXX-XXXX`, 60-bit Crockford base32, valid 72 hours) and returns `{device_token, device_id, handle, display_name, role}`. Unknown, used, revoked, and expired codes all return the same `401`. |
+| `POST /v1/auth/admin-bootstrap`     | `bootstrap_secret`      | Body `{handle, bootstrap_secret, platform, label?}`. Issues an admin device token for an active admin handle without an invite code.                                                                                                                                                                    |
+| `GET /v1/auth/me`                   | `Bearer <device_token>` | Returns the signed-in device and reviewer. `403` once the reviewer is no longer eligible.                                                                                                                                                                                                               |
+| `POST /v1/auth/logout`              | `Bearer <device_token>` | Revokes the calling device.                                                                                                                                                                                                                                                                             |
+| `GET /v1/admin/reviewers`           | admin bearer            | Lists eligible reviewers with their active devices and pending invites.                                                                                                                                                                                                                                 |
+| `POST /v1/admin/invites`            | admin bearer            | Body `{reviewer_handle}`. Returns `201` with the plaintext `code` once; at most 10 unredeemed invites may be active (`429` otherwise).                                                                                                                                                                  |
+| `POST /v1/admin/invites/:id/revoke` | admin bearer            | Revokes an unredeemed invite.                                                                                                                                                                                                                                                                           |
+| `POST /v1/admin/devices/:id/revoke` | admin bearer            | Revokes a device. Returns `409` instead of revoking the last admin device of an eligible admin.                                                                                                                                                                                                         |
+
+The relay stores only HMAC-SHA256 hashes (keyed with `TOKEN_PEPPER`) of device tokens and invite codes. Rate limits, all returning `429` with `Retry-After`: redeem 5 per IP per hour and 20 per day overall; admin bootstrap 5 per IP per hour and 10 per day overall; 30 failed bearer-token attempts per IP per hour.
