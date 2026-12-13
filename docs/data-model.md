@@ -11,7 +11,8 @@ This document owns the canonical schemas, Unicode normalization, and payload has
 - **Expert Registry (`data/experts.json`)**: `schema_version: 1`, `experts` array (`github_username: string | null`, required non-null for `admin`, `role: "expert_editor" | "reviewer" | "admin"`, `status: "active" | "suspended" | "anonymized"`, `display_name` <= 50 chars, `bio` <= 300 chars, no URLs, zero PII).
 - **Credits Registry (`data/credits.json`)**: `schema_version: 1`, `credits` keyed by `"feedback:<opaque_id>"` to `{ name, status }` (`name` <= 50 chars, no URLs, `status: "active" | "anonymized"`).
 - **Reviewer Accept (`mool-accept-v1`)**: pure-JSON comment on `mool-feedback` with `v: 1`, `schema: "mool-accept-v1"`, `feedback_id`, `credit_name`, and either `action: "accept"` (`entry_id`, `base_revision_id`, `sense_id`, `patched_payload`) or `action: "accept_new_word"` (`headword`).
-- **Attested Accept (`mool-accept-attested-v1`)**: relay-signed envelope wrapping `mool-accept-v1` with `v: 1`, `schema: "mool-accept-attested-v1"`, `issue_number`, `reviewer_handle`, `reviewer_device_id`, `attested_at` (ISO timestamp), `accept`, and `attestation_hmac` (64-char lowercase hex HMAC-SHA256).
+- **Attested Accept (`mool-accept-attested-v1`)**: relay-signed envelope wrapping `mool-accept-v1` with `v: 1`, `schema: "mool-accept-attested-v1"`, `issue_number`, `reviewer_handle`, `reviewer_device_id`, `attested_at` (ISO timestamp), `accept`, and `attestation_hmac` (64-char lowercase hex HMAC-SHA256, keyed with `RELAY_ATTEST_SECRET`, over the string `mool-accept-attested-v1:` followed by `canonicalJson` of the envelope without `attestation_hmac`).
+- **Reject Audit (`mool-reject-v1`)**: relay-posted JSON comment on `mool-feedback` with `v: 1`, `schema: "mool-reject-v1"`, `issue_number`, `feedback_id`, `reviewer_handle`, `reviewer_device_id`, and `attested_at` (ISO timestamp); it is not signed.
 
 ## Unicode NFC & Canonical Hashing
 
