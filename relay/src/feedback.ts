@@ -12,7 +12,7 @@ const REF_RE = /^[0-9a-fA-F-]{8,64}$/;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const URL_RE = /(?::\/\/|www\.|\b[a-z0-9-]+\.(?:com|org|net|io|in|co|dev|app|xyz|me)\b)/i;
 const MD_ACTIVE = /[@#![\]<>`*_|~&./]/g;
-const inertJson = (v: unknown) =>
+export const inertJson = (v: unknown) =>
   JSON.stringify(v).replace(MD_ACTIVE, (c) =>
     c === "/" ? "\\/" : `\\u${c.charCodeAt(0).toString(16).padStart(4, "0")}`,
   );

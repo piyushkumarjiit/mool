@@ -1,6 +1,10 @@
 import { authenticateReviewer, hmacSha256Hex, type AuthDeps } from "./auth.js";
 import { deleteContactEmail } from "./db.js";
+import { inertJson } from "./feedback.js";
 import type { GitHubIssue, MoolBotClient } from "./github.js";
+import { canonicalJson } from "../../packages/schema/src/canonical.js";
+
+export { canonicalJson };
 
 const MINUTE = 60;
 const MAX_BYTES = 16_384;
@@ -21,8 +25,6 @@ const isPos = (v: unknown): v is number => typeof v === "number" && Number.isInt
 const isStr = (v: unknown, max = 500): v is string =>
   typeof v === "string" && v.trim().length > 0 && v.trim().length <= max;
 const hasLbl = (i: GitHubIssue, n: string) => i.labels.some((l) => l.name.toLowerCase() === n);
-const openIss = (i: GitHubIssue) =>
-  i.state === "open" && !hasLbl(i, "accepted") && !hasLbl(i, "rejected");
 const unavail = () => json({ error: "Unavailable" }, 503);
 const badReq = () => json({ error: "Bad request" }, 400);
 
@@ -30,21 +32,6 @@ export interface ReviewDeps extends AuthDeps {
   github: MoolBotClient;
   relayAttestSecret: string;
 }
-
-function canonicalize(v: unknown): unknown {
-  if (typeof v === "string") return v.normalize("NFC");
-  if (Array.isArray(v)) return v.map(canonicalize);
-  if (isObj(v)) {
-    const out: Record<string, unknown> = {};
-    for (const k of Object.keys(v)
-      .map((x) => x.normalize("NFC"))
-      .sort())
-      if (v[k] !== undefined) out[k] = canonicalize(v[k]);
-    return out;
-  }
-  return v;
-}
-export const canonicalJson = (v: unknown): string => JSON.stringify(canonicalize(v));
 
 async function authAndLimit(req: Request, d: AuthDeps) {
   const a = await authenticateReviewer(req, d);
@@ -88,15 +75,33 @@ export function validateAcceptPayload(raw: unknown): raw is Record<string, unkno
   return raw.action === "accept_new_word" && isStr(raw.headword);
 }
 
-async function loadOpen(d: ReviewDeps, n: number) {
+function bodyFeedbackId(i: GitHubIssue): unknown {
   try {
-    const issue = await d.github.getIssue(n);
-    return openIss(issue)
-      ? { ok: true as const }
-      : { ok: false as const, res: json({ error: "Issue is not reviewable" }, 409) };
+    const p: unknown = JSON.parse(i.body ?? "");
+    return isObj(p) ? p.feedback_id : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+async function loadReviewable(d: ReviewDeps, n: number, feedbackId: string, allowRejected = false) {
+  let issue: GitHubIssue;
+  try {
+    issue = await d.github.getIssue(n);
   } catch {
     return { ok: false as const, res: unavail() };
   }
+  const rejected = hasLbl(issue, "rejected");
+  if (
+    issue.state !== "open" ||
+    !hasLbl(issue, "feedback") ||
+    hasLbl(issue, "accepted") ||
+    (rejected && !allowRejected)
+  )
+    return { ok: false as const, res: json({ error: "Issue is not reviewable" }, 409) };
+  if (bodyFeedbackId(issue) !== feedbackId)
+    return { ok: false as const, res: json({ error: "feedback_id does not match issue" }, 409) };
+  return { ok: true as const, rejected };
 }
 
 export async function handleReviewQueue(req: Request, d: ReviewDeps): Promise<Response> {
@@ -146,7 +151,7 @@ export async function handleReviewAccept(req: Request, d: ReviewDeps): Promise<R
   if (!a.ok) return a.response;
   const b = await readObj(req);
   if (!b || !isPos(b.issue_number) || !validateAcceptPayload(b.accept)) return badReq();
-  const c = await loadOpen(d, b.issue_number);
+  const c = await loadReviewable(d, b.issue_number, b.accept.feedback_id as string);
   if (!c.ok) return c.res;
   const unsigned = {
     v: 1 as const,
@@ -161,7 +166,7 @@ export async function handleReviewAccept(req: Request, d: ReviewDeps): Promise<R
   const attestation_hmac = await hmacSha256Hex(d.relayAttestSecret, msg);
   try {
     // Comment MUST succeed before adding the label that triggers accept.yml.
-    await d.github.createComment(b.issue_number, JSON.stringify({ ...unsigned, attestation_hmac }));
+    await d.github.createComment(b.issue_number, inertJson({ ...unsigned, attestation_hmac }));
   } catch {
     return json({ error: "Failed to post attestation comment" }, 502);
   }
@@ -192,7 +197,7 @@ export async function handleReviewReject(req: Request, d: ReviewDeps): Promise<R
     !FB_RE.test(b.feedback_id)
   )
     return badReq();
-  const c = await loadOpen(d, b.issue_number);
+  const c = await loadReviewable(d, b.issue_number, b.feedback_id, true);
   if (!c.ok) return c.res;
   const audit = {
     v: 1 as const,
@@ -204,12 +209,18 @@ export async function handleReviewReject(req: Request, d: ReviewDeps): Promise<R
     attested_at: new Date(nowOf(d) * 1000).toISOString(),
   };
   try {
-    await d.github.createComment(b.issue_number, JSON.stringify(audit));
-    await d.github.addLabels(b.issue_number, ["rejected"]);
+    await deleteContactEmail(d.db, b.feedback_id);
+  } catch {
+    return unavail();
+  }
+  try {
+    if (!c.rejected) {
+      await d.github.createComment(b.issue_number, inertJson(audit));
+      await d.github.addLabels(b.issue_number, ["rejected"]);
+    }
     await d.github.closeIssue(b.issue_number);
   } catch {
     return json({ error: "Failed to reject issue" }, 502);
   }
-  await deleteContactEmail(d.db, b.feedback_id).catch(() => undefined);
   return json({ ok: true, issue_number: b.issue_number, feedback_id: b.feedback_id }, 200);
 }

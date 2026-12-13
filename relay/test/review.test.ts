@@ -242,4 +242,104 @@ describe("relay review proxy", () => {
     const limited = await R.handleReviewQueue(req("GET", "/v1/review/queue", tok), deps);
     expect([limited.status, Boolean(limited.headers.get("Retry-After"))]).toEqual([429, true]);
   });
+  it("refuses accept/reject when feedback_id does not belong to the issue, keeping the other email", async () => {
+    const { deps, s, calls, enroll } = setup();
+    await storeContactEmail(deps.db, "feedback:OTHER", "other@example.com", NOW);
+    const { tok } = await enroll("sunita", "reviewer");
+    const rej = await R.handleReviewReject(
+      req("POST", "/v1/review/reject", tok, { issue_number: 42, feedback_id: "feedback:OTHER" }),
+      deps,
+    );
+    const acc = await R.handleReviewAccept(
+      req("POST", "/v1/review/accept", tok, {
+        issue_number: 42,
+        accept: { ...ACCEPT_V1, feedback_id: "feedback:OTHER" },
+      }),
+      deps,
+    );
+    expect([rej.status, acc.status, calls.map((c) => c.op)]).toEqual([
+      409,
+      409,
+      ["getIssue", "getIssue"],
+    ]);
+    expect(
+      s.prepare("SELECT email FROM contact_emails WHERE feedback_id=?").get("feedback:OTHER"),
+    ).toEqual({ email: "other@example.com" });
+  });
+
+  it("refuses to review open issues without the feedback label", async () => {
+    const { deps, calls, enroll } = setup({ issue: { labels: [{ name: "bug" }] } });
+    const { tok } = await enroll("sunita", "reviewer");
+    const res = await R.handleReviewAccept(
+      req("POST", "/v1/review/accept", tok, { issue_number: 42, accept: ACCEPT_V1 }),
+      deps,
+    );
+    expect([res.status, calls.map((c) => c.op)]).toEqual([409, ["getIssue"]]);
+  });
+
+  it("finishes a half-done reject on retry: closes issue and deletes the email", async () => {
+    const { deps, s, calls, enroll } = setup({
+      issue: { labels: [{ name: "feedback" }, { name: "rejected" }] },
+    });
+    await storeContactEmail(deps.db, "feedback:01JTEST", "reader@example.com", NOW);
+    const { tok } = await enroll("sunita", "reviewer");
+    const res = await R.handleReviewReject(
+      req("POST", "/v1/review/reject", tok, { issue_number: 42, feedback_id: "feedback:01JTEST" }),
+      deps,
+    );
+    expect([res.status, calls.map((c) => c.op)]).toEqual([200, ["getIssue", "closeIssue"]]);
+    expect(
+      s.prepare("SELECT email FROM contact_emails WHERE feedback_id=?").get("feedback:01JTEST"),
+    ).toBeUndefined();
+  });
+
+  it("deletes the contact email even when GitHub fails during reject", async () => {
+    const { deps, s, enroll } = setup({ failComment: true });
+    await storeContactEmail(deps.db, "feedback:01JTEST", "reader@example.com", NOW);
+    const { tok } = await enroll("sunita", "reviewer");
+    const res = await R.handleReviewReject(
+      req("POST", "/v1/review/reject", tok, { issue_number: 42, feedback_id: "feedback:01JTEST" }),
+      deps,
+    );
+    expect(res.status).toBe(502);
+    expect(
+      s.prepare("SELECT email FROM contact_emails WHERE feedback_id=?").get("feedback:01JTEST"),
+    ).toBeUndefined();
+  });
+
+  it("keeps decomposed-Unicode payload keys in the signed canonical form", async () => {
+    const { deps, calls, enroll } = setup();
+    const { tok } = await enroll("sunita", "reviewer");
+    const decomposed = "e\u0301";
+    const accept = { ...ACCEPT_V1, patched_payload: { [decomposed]: "x" } };
+    const res = await R.handleReviewAccept(
+      req("POST", "/v1/review/accept", tok, { issue_number: 42, accept }),
+      deps,
+    );
+    expect(res.status).toBe(200);
+    const { attestation_hmac, ...unsigned } = JSON.parse(calls[1]!.args[1] as string) as Record<
+      string,
+      unknown
+    >;
+    expect(schemaCanonicalJson(unsigned)).toContain(`"\u00e9":"x"`);
+    const expected = createHmac("sha256", ATTEST)
+      .update(`mool-accept-attested-v1:${schemaCanonicalJson(unsigned)}`)
+      .digest("hex");
+    expect(attestation_hmac).toBe(expected);
+  });
+
+  it("posts markdown-inert comments that parse back to the same JSON", async () => {
+    const { deps, calls, enroll } = setup();
+    const { tok } = await enroll("sunita", "reviewer");
+    const accept = { ...ACCEPT_V1, patched_payload: { note: "@octocat see #12 <b>x</b>" } };
+    await R.handleReviewAccept(
+      req("POST", "/v1/review/accept", tok, { issue_number: 42, accept }),
+      deps,
+    );
+    const body = calls[1]!.args[1] as string;
+    expect(/[@#<>]/.test(body)).toBe(false);
+    expect((JSON.parse(body) as { accept: typeof accept }).accept.patched_payload.note).toBe(
+      "@octocat see #12 <b>x</b>",
+    );
+  });
 });
