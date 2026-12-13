@@ -147,8 +147,9 @@ jobs:
               });
               return;
             }
-            const body = fs.existsSync("accept-result.json")
-              ? JSON.parse(fs.readFileSync("accept-result.json", "utf8")).comment || "Feedback accept verification failed."
-              : "Feedback accept verification failed.";
+            const res = fs.existsSync("accept-result.json") ? JSON.parse(fs.readFileSync("accept-result.json", "utf8")) : null;
+            const body = res?.ok
+              ? "Verified, but opening the PR failed; re-accept from the review UI to retry."
+              : res?.comment || "Feedback accept verification failed.";
             await github.rest.issues.removeLabel({ owner, repo, issue_number: context.issue.number, name: "accepted" }).catch(() => {});
             await github.rest.issues.createComment({ owner, repo, issue_number: context.issue.number, body });
