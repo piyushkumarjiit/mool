@@ -1,0 +1,195 @@
+import { readFileSync } from "node:fs";
+import { DatabaseSync } from "node:sqlite";
+import { fileURLToPath } from "node:url";
+import { describe, expect, it } from "vitest";
+import * as A from "../src/auth.js";
+import { ExpertsCache, type RelayExpert } from "../src/experts.js";
+
+const SCHEMA = readFileSync(
+  fileURLToPath(new URL("../migrations/0001_init.sql", import.meta.url)),
+  "utf8",
+);
+const NOW = 1_765_065_600;
+const BOOT = "bootstrap-secret-xyz-0123456789";
+const mkE = (handle: string, role: RelayExpert["role"]): RelayExpert => ({
+  handle,
+  display_name: handle,
+  github_username: role === "admin" ? handle : null,
+  role,
+  status: "active",
+  contributor_terms_version: "v1",
+});
+const req = (m: string, p: string, b?: unknown, h: Record<string, string> = {}) =>
+  new Request(`https://r${p}`, {
+    method: m,
+    headers: { "Content-Type": "application/json", "CF-Connecting-IP": "198.51.100.1", ...h },
+    ...(b !== undefined ? { body: JSON.stringify(b) } : {}),
+  });
+const st = async (p: Promise<Response>) => (await p).status;
+
+function setup() {
+  const s = new DatabaseSync(":memory:");
+  s.exec(SCHEMA);
+  const prep = (q: string, a: unknown[] = []) => ({
+    bind: (...x: unknown[]) => prep(q, x),
+    first: async <T>() => (s.prepare(q).get(...(a as never[])) ?? null) as T | null,
+    all: async <T>() => ({ results: s.prepare(q).all(...(a as never[])) as T[] }),
+    run: async () => ({
+      success: true,
+      meta: { changes: Number(s.prepare(q).run(...(a as never[])).changes) },
+    }),
+  });
+  let [fetches, now, seq] = [0, NOW, 0];
+  const experts = new ExpertsCache("https://example.test/e.json", {
+    fetchFn: async () => {
+      fetches++;
+      const list = [mkE("piyush", "admin"), mkE("sunita", "reviewer"), mkE("ed", "expert_editor")];
+      return new Response(JSON.stringify({ schema_version: 1, experts: list }), { status: 200 });
+    },
+    nowSec: () => now,
+  });
+  const deps: A.AuthDeps = {
+    db: { prepare: (q: string) => prep(q) } as unknown as D1Database,
+    experts,
+    tokenPepper: "test-pepper-0123456789abcdef",
+    ipHashSalt: "test-salt-0123456789",
+    adminBootstrapSecret: BOOT,
+    nowSec: () => now,
+    generateId: () => `id-${++seq}`,
+  };
+  const enroll = async () => {
+    const b = { handle: "piyush", bootstrap_secret: BOOT, platform: "ios" };
+    return (await (await A.handleAdminBootstrap(req("POST", "/a", b), deps)).json()) as {
+      device_token: string;
+      device_id: string;
+    };
+  };
+  return { deps, s, enroll, adv: (sec: number) => (now += sec), getFetches: () => fetches };
+}
+
+describe("relay invite-code auth & admin", () => {
+  it("normalizes Crockford codes and formats 60-bit invites", () => {
+    expect(A.generateInviteCode()).toMatch(/^MOOL(-[0-9A-HJKMNP-TV-Z]{4}){3}$/);
+    expect(A.normalizeInviteCode("mool-oili 2345-6789")).toBe("011123456789");
+    expect(A.normalizeInviteCode("short")).toBeNull();
+  });
+  it("enforces admin bootstrap guards", async () => {
+    const { deps, enroll } = setup();
+    const b = { handle: "piyush", bootstrap_secret: BOOT, platform: "ios" };
+    expect(
+      await st(
+        A.handleAdminBootstrap(req("POST", "/a", b), { ...deps, adminBootstrapSecret: undefined }),
+      ),
+    ).toBe(403);
+    expect(
+      await st(A.handleAdminBootstrap(req("POST", "/a", { ...b, bootstrap_secret: "bad" }), deps)),
+    ).toBe(401);
+    expect(
+      await st(A.handleAdminBootstrap(req("POST", "/a", { ...b, handle: "sunita" }), deps)),
+    ).toBe(403);
+    expect((await enroll()).device_token).toMatch(/^mool_rev_/);
+  });
+  it("redeems atomically once and rejects double-redeem, revoked, and expired codes", async () => {
+    const { deps, s, enroll, adv } = setup();
+    const h = { Authorization: `Bearer ${(await enroll()).device_token}` };
+    const mk = async () =>
+      (await (
+        await A.handleAdminCreateInvite(req("POST", "/i", { reviewer_handle: "sunita" }, h), deps)
+      ).json()) as { id: string; code: string };
+    const [inv, expInv, revInv] = [await mk(), await mk(), await mk()];
+    const row = s.prepare("SELECT code_hash FROM invite_codes WHERE id=?").get(inv.id) as {
+      code_hash: string;
+    };
+    expect(row.code_hash).not.toBe(inv.code);
+    const rd = (code: string, ip: string) =>
+      A.handleRedeem(
+        req("POST", "/r", { code, platform: "android" }, { "CF-Connecting-IP": ip }),
+        deps,
+      );
+    const [r1, r2] = await Promise.all([
+      rd(inv.code.toLowerCase(), "10.0.0.1"),
+      rd(inv.code, "10.0.0.2"),
+    ]);
+    expect([r1.status, r2.status].sort()).toEqual([200, 401]);
+    expect(
+      await st(
+        A.handleAdminRevokeInvite(req("POST", `/i/${revInv.id}/r`, undefined, h), revInv.id, deps),
+      ),
+    ).toBe(200);
+    expect(await st(rd(revInv.code, "10.0.0.3"))).toBe(401);
+    adv(72 * 3600 + 1);
+    expect(await st(rd(expInv.code, "10.0.0.4"))).toBe(401);
+  });
+  it("rejects expert_editor, caps 10 invites, throttles last_used_at, and protects sole admin", async () => {
+    const { deps, s, enroll, adv, getFetches } = setup();
+    const adm = await enroll();
+    const h = { Authorization: `Bearer ${adm.device_token}` };
+    const ci = (rh: string) =>
+      st(A.handleAdminCreateInvite(req("POST", "/i", { reviewer_handle: rh }, h), deps));
+    expect(await ci("ed")).toBe(403);
+    for (let i = 0; i < 10; i++) expect(await ci("sunita")).toBe(201);
+    expect(await ci("sunita")).toBe(429);
+    const f0 = getFetches();
+    expect(await st(A.handleAdminReviewers(req("GET", "/rv", undefined, h), deps))).toBe(200);
+    expect(getFetches()).toBe(f0 + 1);
+    expect(
+      await st(A.handleAdminRevokeDevice(req("POST", "/d", undefined, h), adm.device_id, deps)),
+    ).toBe(409);
+    const lu = () =>
+      (
+        s.prepare("SELECT last_used_at FROM reviewer_devices WHERE id=?").get(adm.device_id) as {
+          last_used_at: number;
+        }
+      ).last_used_at;
+    adv(100);
+    expect(await st(A.handleAuthMe(req("GET", "/me", undefined, h), deps))).toBe(200);
+    expect(lu()).toBe(NOW);
+    adv(201);
+    expect(await st(A.handleAuthMe(req("GET", "/me", undefined, h), deps))).toBe(200);
+    expect(lu()).toBe(NOW + 301);
+    expect(await st(A.handleLogout(req("POST", "/lo", undefined, h), deps))).toBe(200);
+    expect(await st(A.handleAuthMe(req("GET", "/me", undefined, h), deps))).toBe(401);
+  });
+  it("enforces D1 brute-force rate limits", async () => {
+    const { deps } = setup();
+    const rd = () =>
+      A.handleRedeem(
+        req(
+          "POST",
+          "/r",
+          { code: "MOOL-0000-0000-0000", platform: "ios" },
+          { "CF-Connecting-IP": "203.0.113.1" },
+        ),
+        deps,
+      );
+    for (let i = 0; i < 5; i++) expect(await st(rd())).toBe(401);
+    const rl = await rd();
+    expect([rl.status, Number(rl.headers.get("Retry-After")) > 0]).toEqual([429, true]);
+    const bt = () =>
+      st(
+        A.handleAdminBootstrap(
+          req(
+            "POST",
+            "/b",
+            { handle: "piyush", bootstrap_secret: "bad", platform: "ios" },
+            { "CF-Connecting-IP": "203.0.113.2" },
+          ),
+          deps,
+        ),
+      );
+    for (let i = 0; i < 5; i++) expect(await bt()).toBe(401);
+    expect(await bt()).toBe(429);
+    const me = () =>
+      st(
+        A.handleAuthMe(
+          req("GET", "/m", undefined, {
+            Authorization: "Bearer bad",
+            "CF-Connecting-IP": "203.0.113.3",
+          }),
+          deps,
+        ),
+      );
+    for (let i = 0; i < 30; i++) expect(await me()).toBe(401);
+    expect(await me()).toBe(429);
+  });
+});
