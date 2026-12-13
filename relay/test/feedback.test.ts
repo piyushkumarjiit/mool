@@ -91,6 +91,8 @@ describe("relay feedback core", () => {
       { reason: "new_word" },
       { name: "https://a.com" },
       { name: "www.b.org" },
+      { name: "ftp://evil.ru" },
+      { name: "x://y" },
       { email: "bad" },
       { fix: "a".repeat(301) },
     ];
@@ -318,5 +320,48 @@ describe("relay feedback core", () => {
     vi.unstubAllGlobals();
     expect(calls.filter((c) => c.url.includes("/access_tokens"))).toHaveLength(1);
     expect(calls.filter((c) => c.url.endsWith("/issues"))).toHaveLength(3);
+  });
+
+  it("writes a Markdown-inert issue body that JSON.parse restores exactly", async () => {
+    const { db } = d1();
+    const { client, calls } = gh();
+    const fix = "@octocat ![x](https://e.x/i.png) #12 <b>hi</b> `c` *a* _b_ |t| ~s~ & [l](u)";
+    const name = "J.Kumar @org/team";
+    const deps = { db, github: client, ipHashSalt: SALT, closeHookSecret: "k" };
+    const res = await handleFeedbackPost(post(base({ fix, name })), deps);
+    expect(res.status).toBe(202);
+    const { body } = JSON.parse(calls.find((c) => c.url.endsWith("/issues"))!.body) as {
+      body: string;
+    };
+    for (const raw of ["@", "![", "#", "<", ">", "`", "[", "]", "*", "_", "|", "~", "&"])
+      expect(body).not.toContain(raw);
+    expect(JSON.parse(body)).toMatchObject({ fix, name, entry_id: "01J1", sense_id: "s1" });
+  });
+
+  it("returns JSON 400 for a malformed contact id escape", async () => {
+    const deps = { db: d1().db, closeHookSecret: "top" };
+    const res = await handleFeedbackContactDelete(delReq("top"), "%E0", deps);
+    expect(res.status).toBe(400);
+    expect(res.headers.get("Content-Type")).toBe("application/json");
+  });
+
+  it("refuses POST with JSON 503 when a Mool Bot secret is unset", async () => {
+    const { db, s } = d1();
+    const fetchMock = vi.fn<typeof fetch>();
+    vi.stubGlobal("fetch", fetchMock);
+    const env = {
+      DB: db,
+      MOOL_BOT_APP_ID: "1",
+      MOOL_BOT_INSTALLATION_ID: "2",
+      MOOL_FEEDBACK_REPO: "o/r",
+      CLOSE_HOOK_SECRET: "k",
+      IP_HASH_SALT: SALT,
+    } as Env;
+    const res = await worker.fetch(post(base()), env);
+    vi.unstubAllGlobals();
+    expect(res.status).toBe(503);
+    expect(await res.json()).toEqual({ error: "Unavailable" });
+    expect(fetchMock).not.toHaveBeenCalled();
+    expect(s.prepare("SELECT COUNT(*) AS n FROM idempotency_keys").get()).toEqual({ n: 0 });
   });
 });

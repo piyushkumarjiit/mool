@@ -32,6 +32,16 @@ export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     const { pathname } = new URL(req.url);
     if (req.method === "POST" && pathname === "/v1/feedback") {
+      if (
+        !env.MOOL_BOT_APP_ID ||
+        !env.MOOL_BOT_PRIVATE_KEY ||
+        !env.MOOL_BOT_INSTALLATION_ID ||
+        !env.MOOL_FEEDBACK_REPO
+      )
+        return new Response('{"error":"Unavailable"}', {
+          status: 503,
+          headers: { "Content-Type": "application/json" },
+        });
       const github = botClient(env);
       const { DB: db, IP_HASH_SALT: ipHashSalt, CLOSE_HOOK_SECRET: closeHookSecret } = env;
       return handleFeedbackPost(req, { db, github, ipHashSalt, closeHookSecret });

@@ -10,7 +10,13 @@ const ID_RE = /^[0-9A-Za-z_-]{1,64}$/;
 const SENSE_RE = /^[0-9A-Za-z_-]{1,32}$/;
 const REF_RE = /^[0-9a-fA-F-]{8,64}$/;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-const URL_RE = /(?:https?:\/\/|www\.|\b[a-z0-9-]+\.(?:com|org|net|io|in|co|dev|app|xyz|me)\b)/i;
+const URL_RE = /(?::\/\/|www\.|\b[a-z0-9-]+\.(?:com|org|net|io|in|co|dev|app|xyz|me)\b)/i;
+const MD_ACTIVE = /[@#![\]<>`*_|~&]/g;
+const inertJson = (v: unknown) =>
+  JSON.stringify(v).replace(
+    MD_ACTIVE,
+    (c) => `\\u${c.charCodeAt(0).toString(16).padStart(4, "0")}`,
+  );
 const json = (b: unknown, status: number, h?: Record<string, string>) =>
   new Response(JSON.stringify(b), {
     status,
@@ -143,7 +149,7 @@ export async function handleFeedbackPost(req: Request, deps: FeedbackDeps) {
     if (email !== null) await db.storeContactEmail(deps.db, id, email, now);
     await deps.github.createIssue({
       title: `[${d.reason}] ${d.headword}`,
-      body: JSON.stringify({ ...pub, feedback_id: id, has_email: email !== null }),
+      body: inertJson({ ...pub, feedback_id: id, has_email: email !== null }),
       labels: ["feedback", `reason:${d.reason}`],
     });
   } catch {
@@ -162,7 +168,12 @@ export async function handleFeedbackContactDelete(
   const tok = req.headers.get("X-Mool-Close-Secret");
   if (!tok || !deps.closeHookSecret || !(await timingSafeEqualStrings(tok, deps.closeHookSecret)))
     return json({ error: "Unauthorized" }, 401);
-  const dec = decodeURIComponent(rawId);
+  let dec: string;
+  try {
+    dec = decodeURIComponent(rawId);
+  } catch {
+    return json({ error: "Bad id" }, 400);
+  }
   const id = dec.startsWith("feedback:") ? dec : `feedback:${dec}`;
   return (await db.deleteContactEmail(deps.db, id))
     ? json({ deleted: true }, 200)
