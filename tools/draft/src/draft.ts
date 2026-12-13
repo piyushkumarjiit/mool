@@ -205,6 +205,7 @@ export async function runDraftPipeline(
 
   const results = new Array<DraftWordResult>(seeds.length);
   let nextIdx = 0;
+  const claimed = new Set<string>();
 
   const worker = async () => {
     while (true) {
@@ -214,10 +215,11 @@ export async function runDraftPipeline(
       const headwordNorm = normalizeHeadword(seed.headword);
       const outPath = join(options.outDir, `${headwordNorm}.json`);
       const base = { headword: seed.headword, headwordNorm, outPath };
-      if (existsSync(outPath)) {
+      if (claimed.has(headwordNorm) || existsSync(outPath)) {
         results[idx] = { ...base, status: "skipped", attempts: 0 };
         continue;
       }
+      claimed.add(headwordNorm);
 
       const res = await draftWord(seed, provider, options);
       if (!res.ok) {

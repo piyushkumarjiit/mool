@@ -187,18 +187,21 @@ export function createProviderFromEnv(
   const mode = (override ?? env["MOOL_DRAFT_PROVIDER"] ?? "fake").trim().toLowerCase();
   if (mode === "fake") return new FakeDraftProvider();
   if (mode === "http") {
-    const rawUrl = (env["MOOL_DRAFT_API_URL"] ?? env["LITELLM_BASE_URL"])?.trim();
+    const explicitUrl = env["MOOL_DRAFT_API_URL"]?.trim();
+    const gatewayUrl = env["LITELLM_BASE_URL"]?.trim();
+    const apiUrl = explicitUrl || (gatewayUrl ? normalizeChatCompletionsUrl(gatewayUrl) : "");
     const model = env["MOOL_DRAFT_MODEL"]?.trim();
-    const apiKey = (env["MOOL_DRAFT_API_KEY"] ?? env["LITELLM_API_KEY"])?.trim() ?? "";
-    if (!rawUrl || !model) {
+    const apiKey = (explicitUrl ? env["MOOL_DRAFT_API_KEY"] : env["LITELLM_API_KEY"])?.trim() ?? "";
+    if (!apiUrl || !model) {
       throw new Error(
         "MOOL_DRAFT_API_URL (or LITELLM_BASE_URL) and MOOL_DRAFT_MODEL are required for http provider",
       );
     }
-    const apiUrl = normalizeChatCompletionsUrl(rawUrl);
     if (!apiKey && !isLoopbackUrl(apiUrl)) {
       throw new Error(
-        "MOOL_DRAFT_API_KEY (or LITELLM_API_KEY) is required for non-loopback http provider",
+        explicitUrl
+          ? "MOOL_DRAFT_API_KEY is required with non-loopback MOOL_DRAFT_API_URL"
+          : "LITELLM_API_KEY is required with non-loopback LITELLM_BASE_URL",
       );
     }
     const rawJsonMode = (env["MOOL_DRAFT_JSON_MODE"] ?? "auto").trim().toLowerCase();

@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { lintDraft, lintEntry } from "@mool/lint";
 import { validateDraft, validateEntry } from "@mool/schema";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { runCli } from "../src/cli.js";
 import {
   createProviderFromEnv,
@@ -28,6 +28,7 @@ const makeTempDir = () => {
 };
 
 afterEach(() => {
+  vi.unstubAllGlobals();
   while (tempDirs.length > 0) rmSync(tempDirs.pop()!, { recursive: true, force: true });
 });
 
@@ -341,6 +342,126 @@ describe("@mool/draft", () => {
       join(dir, "out"),
     ]);
     expect(s).toMatchObject({ total: 2, created: 2, failed: 0 });
+    expect(readdirSync(join(dir, "out")).sort()).toEqual(["book.json", "house.json"]);
     expect(readFileSync(failedPath, "utf8")).toBe("");
+  });
+
+  it("writes exactly the failed seeds to --failed-out", async () => {
+    const dir = makeTempDir();
+    const seedPath = join(dir, "seeds.jsonl");
+    writeFileSync(seedPath, 'water\n{"headword":"broken","tier":2,"freq_rank":7}\nhouse\n');
+    const failedPath = join(dir, "failed.jsonl");
+    const ok = new Response(JSON.stringify({ choices: [{ message: { content: "not json" } }] }));
+    vi.stubGlobal("fetch", async (_url: unknown, init?: RequestInit) => {
+      const prompt = String(init?.body);
+      if (prompt.includes('headword \\"broken\\"')) return ok.clone();
+      const sample = await new FakeDraftProvider().generate({
+        headword: /headword \\"(\w+)\\"/.exec(prompt)![1]!,
+        attempt: 1,
+        lintErrors: [],
+      });
+      return new Response(
+        JSON.stringify({ choices: [{ message: { content: JSON.stringify(sample) } }] }),
+      );
+    });
+    vi.stubEnv("MOOL_DRAFT_PROVIDER", "http");
+    vi.stubEnv("MOOL_DRAFT_API_URL", "http://127.0.0.1:9/v1/chat/completions");
+    vi.stubEnv("MOOL_DRAFT_MODEL", "m");
+    try {
+      const s = await runCli([
+        "--input",
+        seedPath,
+        "--max-retries",
+        "0",
+        "--failed-out",
+        failedPath,
+        "--out-dir",
+        join(dir, "out"),
+      ]);
+      expect(s).toMatchObject({ total: 3, created: 2, failed: 1 });
+    } finally {
+      vi.unstubAllEnvs();
+      process.exitCode = 0;
+    }
+    expect(readFileSync(failedPath, "utf8")).toBe('{"headword":"broken","tier":2,"freq_rank":7}\n');
+    expect(readdirSync(join(dir, "out")).sort()).toEqual(["house.json", "water.json"]);
+  });
+
+  it("drafts each headword_norm once under concurrency", async () => {
+    const outDir = makeTempDir();
+    const calls: string[] = [];
+    const fake = new FakeDraftProvider();
+    const provider = {
+      name: "slow",
+      generate: async (req: Parameters<FakeDraftProvider["generate"]>[0]) => {
+        calls.push(req.headword);
+        await new Promise((r) => setTimeout(r, 5));
+        return fake.generate(req);
+      },
+    };
+    const res = await runDraftPipeline(
+      [{ headword: "water" }, { headword: "Water" }, { headword: "water" }],
+      provider,
+      { outDir, concurrency: 5 },
+    );
+    expect(res).toMatchObject({ total: 3, created: 1, skipped: 2, failed: 0 });
+    expect(calls).toEqual(["water"]);
+    expect(readdirSync(outDir)).toEqual(["water.json"]);
+  });
+
+  it("pairs the API key with the URL source and keeps explicit URLs verbatim", async () => {
+    const seen: Array<{ url: string; auth: string | null }> = [];
+    const sample = await new FakeDraftProvider().generate({
+      headword: "river",
+      attempt: 1,
+      lintErrors: [],
+    });
+    vi.stubGlobal("fetch", async (url: unknown, init?: RequestInit) => {
+      seen.push({
+        url: String(url),
+        auth: new Headers(init?.headers).get("authorization"),
+      });
+      return new Response(
+        JSON.stringify({ choices: [{ message: { content: JSON.stringify(sample) } }] }),
+      );
+    });
+    const gateway = { LITELLM_BASE_URL: "https://gw.example", LITELLM_API_KEY: "gw-key" };
+    const azure =
+      "https://x.openai.azure.com/openai/deployments/d/chat/completions?api-version=2024-10-21";
+
+    expect(() =>
+      createProviderFromEnv({
+        ...gateway,
+        MOOL_DRAFT_PROVIDER: "http",
+        MOOL_DRAFT_API_URL: "https://other.example/v1/chat/completions",
+        MOOL_DRAFT_MODEL: "m",
+      }),
+    ).toThrow(/MOOL_DRAFT_API_KEY is required/);
+    expect(() =>
+      createProviderFromEnv({
+        LITELLM_BASE_URL: "https://gw.example",
+        MOOL_DRAFT_API_KEY: "own-key",
+        MOOL_DRAFT_PROVIDER: "http",
+        MOOL_DRAFT_MODEL: "m",
+      }),
+    ).toThrow(/LITELLM_API_KEY is required/);
+
+    const req = { headword: "river", attempt: 1, lintErrors: [] };
+    await createProviderFromEnv({
+      ...gateway,
+      MOOL_DRAFT_PROVIDER: "http",
+      MOOL_DRAFT_API_URL: azure,
+      MOOL_DRAFT_API_KEY: "own-key",
+      MOOL_DRAFT_MODEL: "m",
+    }).generate(req);
+    await createProviderFromEnv({
+      ...gateway,
+      MOOL_DRAFT_PROVIDER: "http",
+      MOOL_DRAFT_MODEL: "m",
+    }).generate(req);
+    expect(seen).toEqual([
+      { url: azure, auth: "Bearer own-key" },
+      { url: "https://gw.example/v1/chat/completions", auth: "Bearer gw-key" },
+    ]);
   });
 });
