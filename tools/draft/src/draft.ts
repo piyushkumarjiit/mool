@@ -197,7 +197,10 @@ export async function draftWord(
     if (!lint.ok) return { ok: false as const, errors: fmt(lint.errors) };
     draft.draft_meta.lint_warnings = fmt(lint.warnings);
     if (att?.unattestedSenses.length) {
-      draft.draft_meta.reviewer_flag = "unattested_formal_hindi";
+      const prior = draft.draft_meta.reviewer_flag;
+      draft.draft_meta.reviewer_flag = prior
+        ? `${prior}; unattested_formal_hindi`
+        : "unattested_formal_hindi";
       draft.draft_meta.lint_warnings.push(
         `attestation: ${att.unattestedSenses.map((u) => u.senseId).join(",")} unattested in CSTT/IITB Hindi WordNet`,
       );

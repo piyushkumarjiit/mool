@@ -449,6 +449,39 @@ describe("@mool/draft", () => {
     expect(draftRes.results[0]!.draft!.draft_meta.lint_warnings.join(" ")).toContain("unattested");
   });
 
+  it("keeps the model's reviewer flag when draft mode adds the unattested flag", async () => {
+    const outDir = makeTempDir();
+    const hintsPath = join(outDir, "official.jsonl");
+    writeFileSync(
+      hintsPath,
+      JSON.stringify({
+        headword: "stubborn",
+        headword_norm: "stubborn",
+        candidates: [{ devanagari: "हठी", sources: ["iitb_hindi_wordnet"] }],
+      }),
+    );
+    const provider = new FakeDraftProvider((_req, base) => {
+      const s0 = base.payload.senses[0]!;
+      return {
+        ...base,
+        reviewerFlag: "possible_offensive_sense",
+        payload: {
+          ...base.payload,
+          senses: [{ ...s0, formal_hindi: { ...s0.formal_hindi, devanagari: "अड़ियल" } }],
+        },
+      };
+    });
+    const res = await runDraftPipeline([{ headword: "stubborn", tier: 1 }], provider, {
+      outDir: join(outDir, "drafts"),
+      mode: "draft",
+      officialHints: loadOfficialHints(hintsPath),
+      attestationRetry: false,
+    });
+    expect(res.results[0]!.draft!.draft_meta.reviewer_flag).toBe(
+      "possible_offensive_sense; unattested_formal_hindi",
+    );
+  });
+
   it("supports CLI --offset, --limit, --failed-out, --unattested-out, and --concurrency", async () => {
     const dir = makeTempDir();
     const seedPath = join(dir, "seeds.jsonl");
