@@ -33,4 +33,6 @@ The Expo app lives in `app/` and runs offline on its bundled fixture snapshot:
 npm --workspace=app run ios       # or: run android / run start
 ```
 
+The Cloudflare Worker feedback relay lives in `relay/` (see [relay/README.md](relay/README.md)); `make check` typechecks it and runs its tests.
+
 Repository quality-gate configuration lives in `.no-mistakes.yaml` and `.factory/gates.yaml`.

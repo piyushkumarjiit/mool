@@ -11,13 +11,14 @@
   "workspaces": [
     "app",
     "packages/*",
-    "tools/*"
+    "tools/*",
+    "relay"
   ],
   "scripts": {
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit && npm --workspace=app run typecheck",
+    "typecheck": "tsc --noEmit && npm --workspace=app run typecheck && npm --workspace=relay run typecheck",
     "test": "vitest run",
     "bench": "node packages/search-core/bin/bench.mjs",
     "review": "node tools/review-ui/bin/review-ui.mjs"

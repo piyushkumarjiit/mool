@@ -1,0 +1,14 @@
+name = "mool-relay"
+main = "src/index.ts"
+compatibility_date = "2025-06-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mool-relay"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[triggers]
+crons = ["0 3 * * *"]
+
+[vars]
+MOOL_FEEDBACK_REPO = "piyushkumarjiit/mool-feedback"

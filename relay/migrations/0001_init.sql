@@ -1,0 +1,10 @@
+CREATE TABLE rate_limits (bucket_key TEXT PRIMARY KEY, count INTEGER NOT NULL, expires_at INTEGER NOT NULL);
+CREATE INDEX idx_rate_limits_expires ON rate_limits(expires_at);
+CREATE TABLE idempotency_keys (client_ref TEXT PRIMARY KEY, feedback_id TEXT NOT NULL, created_at INTEGER NOT NULL, expires_at INTEGER NOT NULL);
+CREATE INDEX idx_idempotency_expires ON idempotency_keys(expires_at);
+CREATE TABLE contact_emails (feedback_id TEXT PRIMARY KEY, email TEXT NOT NULL, created_at INTEGER NOT NULL, expires_at INTEGER NOT NULL);
+CREATE INDEX idx_contact_emails_expires ON contact_emails(expires_at);
+CREATE TABLE invite_codes (id TEXT PRIMARY KEY, code_hash TEXT NOT NULL UNIQUE, reviewer_handle TEXT NOT NULL, role TEXT NOT NULL CHECK (role IN ('reviewer','admin')), created_by_handle TEXT NOT NULL, created_at INTEGER NOT NULL, expires_at INTEGER NOT NULL, redeemed_at INTEGER, redeemed_device_id TEXT, revoked_at INTEGER);
+CREATE INDEX idx_invite_codes_handle ON invite_codes(reviewer_handle);
+CREATE TABLE reviewer_devices (id TEXT PRIMARY KEY, token_hash TEXT NOT NULL UNIQUE, reviewer_handle TEXT NOT NULL, role TEXT NOT NULL CHECK (role IN ('reviewer','admin')), platform TEXT NOT NULL CHECK (platform IN ('ios','android','other')), label TEXT NOT NULL, created_at INTEGER NOT NULL, last_used_at INTEGER, revoked_at INTEGER, revoked_by_handle TEXT);
+CREATE INDEX idx_reviewer_devices_handle ON reviewer_devices(reviewer_handle);
