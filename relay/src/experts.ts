@@ -17,7 +17,7 @@ export const isEligibleReviewer = (e: RelayExpert | undefined): e is RelayExpert
   e.contributor_terms_version === "v1";
 
 export class ExpertsCache {
-  private cache: { url: string; fetchedAt: number; experts: RelayExpert[] } | null = null;
+  private cache: { fetchedAt: number; experts: RelayExpert[] } | null = null;
   private readonly f: typeof fetch;
   private readonly now: () => number;
   constructor(
@@ -29,14 +29,13 @@ export class ExpertsCache {
   }
   async load(force = false): Promise<RelayExpert[]> {
     const t = this.now();
-    if (!force && this.cache?.url === this.url && t - this.cache.fetchedAt < 300)
-      return this.cache.experts;
+    if (!force && this.cache && t - this.cache.fetchedAt < 300) return this.cache.experts;
     const res = await this.f(this.url, { headers: { Accept: "application/json" } });
     if (!res.ok) throw new Error(`experts fetch failed: HTTP ${res.status}`);
     const data = (await res.json()) as { schema_version?: unknown; experts?: unknown };
     if (data?.schema_version !== 1 || !Array.isArray(data.experts))
       throw new Error("Invalid experts registry");
-    this.cache = { url: this.url, fetchedAt: t, experts: data.experts as RelayExpert[] };
+    this.cache = { fetchedAt: t, experts: data.experts as RelayExpert[] };
     return this.cache.experts;
   }
   async find(handle: string, force = false): Promise<RelayExpert | undefined> {

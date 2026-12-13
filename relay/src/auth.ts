@@ -19,6 +19,8 @@ const S_DL =
   "SELECT id,reviewer_handle,role,platform,label,created_at,last_used_at FROM reviewer_devices WHERE revoked_at IS NULL ORDER BY created_at ASC";
 const S_IL =
   "SELECT id,reviewer_handle,role,created_at,expires_at FROM invite_codes WHERE redeemed_at IS NULL AND revoked_at IS NULL AND expires_at>? ORDER BY created_at ASC";
+const S_RV =
+  "UPDATE reviewer_devices SET revoked_at=?,revoked_by_handle=? WHERE id=? AND revoked_at IS NULL AND (role<>'admin' OR EXISTS (SELECT 1 FROM reviewer_devices o WHERE o.role='admin' AND o.revoked_at IS NULL AND o.id<>reviewer_devices.id AND o.reviewer_handle IN (SELECT value FROM json_each(?))))";
 const enc = new TextEncoder();
 const J = (b: unknown, status: number, h?: Record<string, string>) =>
   new Response(JSON.stringify(b), {
@@ -330,25 +332,17 @@ export async function handleAdminRevokeInvite(req: Request, id: string, d: AuthD
 export async function handleAdminRevokeDevice(req: Request, id: string, d: AuthDeps) {
   const a = await authenticateReviewer(req, d, { requireAdmin: true });
   if (!a.ok) return a.response;
-  const tgt = await q1<{ id: string; role: string }>(
+  const admins = (await d.experts.load(false))
+    .filter((e) => isEligibleReviewer(e) && e.role === "admin")
+    .map((e) => e.handle);
+  const r = await qR(d.db, S_RV, nowOf(d), a.device.reviewer_handle, id, JSON.stringify(admins));
+  if ((r.meta.changes ?? 0) > 0) return J({ revoked: true }, 200);
+  const live = await q1(
     d.db,
-    "SELECT id,role FROM reviewer_devices WHERE id=? AND revoked_at IS NULL",
+    "SELECT id FROM reviewer_devices WHERE id=? AND revoked_at IS NULL",
     id,
   );
-  if (!tgt) return J({ error: "Not found" }, 404);
-  if (tgt.role === "admin") {
-    const c = await q1<{ n: number }>(
-      d.db,
-      "SELECT COUNT(*) AS n FROM reviewer_devices WHERE role='admin' AND revoked_at IS NULL",
-    );
-    if ((c?.n ?? 0) <= 1) return J({ error: "Cannot revoke sole remaining admin device" }, 409);
-  }
-  await qR(
-    d.db,
-    "UPDATE reviewer_devices SET revoked_at=?,revoked_by_handle=? WHERE id=? AND revoked_at IS NULL",
-    nowOf(d),
-    a.device.reviewer_handle,
-    id,
-  );
-  return J({ revoked: true }, 200);
+  return live
+    ? J({ error: "Cannot revoke sole remaining admin device" }, 409)
+    : J({ error: "Not found" }, 404);
 }

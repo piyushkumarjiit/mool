@@ -252,6 +252,62 @@ describe("relay invite-code auth & admin", () => {
     ).toBe(403);
     expect(await st(A.handleAdminReviewers(req("GET", "/rv", undefined, h), deps))).toBe(403);
   });
+  it("never revokes the last device of an eligible admin, even concurrently", async () => {
+    const { deps, ctl, s } = setup();
+    ctl.list = [...ctl.list, mkE("asha", "admin")];
+    const boot = async (handle: string) =>
+      (await (
+        await A.handleAdminBootstrap(
+          req("POST", "/a", { handle, bootstrap_secret: BOOT, platform: "ios" }),
+          deps,
+        )
+      ).json()) as { device_token: string; device_id: string };
+    const [p, q] = [await boot("piyush"), await boot("asha")];
+    const auth = (t: string) => ({ Authorization: `Bearer ${t}` });
+    const rv = (t: string, id: string) =>
+      st(A.handleAdminRevokeDevice(req("POST", "/d", undefined, auth(t)), id, deps));
+    const res = await Promise.all([
+      rv(p.device_token, q.device_id),
+      rv(q.device_token, p.device_id),
+    ]);
+    expect(res.filter((x) => x === 200)).toHaveLength(1);
+    const live = s
+      .prepare(
+        "SELECT COUNT(*) AS n FROM reviewer_devices WHERE role='admin' AND revoked_at IS NULL",
+      )
+      .get() as { n: number };
+    expect(live.n).toBe(1);
+    const { deps: d2, ctl: c2 } = setup();
+    c2.list = [...c2.list, mkE("asha", "admin")];
+    const boot2 = async (handle: string) =>
+      (await (
+        await A.handleAdminBootstrap(
+          req("POST", "/a", { handle, bootstrap_secret: BOOT, platform: "ios" }),
+          d2,
+        )
+      ).json()) as { device_token: string; device_id: string };
+    const p2 = await boot2("piyush");
+    await boot2("asha");
+    c2.list = c2.list.map((e) => (e.handle === "asha" ? { ...e, role: "reviewer" } : e));
+    expect(
+      await st(
+        A.handleAdminRevokeDevice(
+          req("POST", "/d", undefined, auth(p2.device_token)),
+          p2.device_id,
+          d2,
+        ),
+      ),
+    ).toBe(409);
+    expect(
+      await st(
+        A.handleAdminRevokeDevice(
+          req("POST", "/d", undefined, auth(p2.device_token)),
+          "missing",
+          d2,
+        ),
+      ),
+    ).toBe(404);
+  });
   it("enforces D1 brute-force rate limits", async () => {
     const { deps } = setup();
     const rd = () =>

@@ -10,7 +10,7 @@ import {
   type AuthDeps,
 } from "./auth.js";
 import { purgeExpiredRows } from "./db.js";
-import { DEFAULT_EXPERTS_URL, ExpertsCache } from "./experts.js";
+import { ExpertsCache } from "./experts.js";
 import { handleFeedbackContactDelete, handleFeedbackPost } from "./feedback.js";
 import { MoolBotClient } from "./github.js";
 
@@ -24,11 +24,10 @@ export interface Env {
   IP_HASH_SALT: string;
   TOKEN_PEPPER: string;
   ADMIN_BOOTSTRAP_SECRET?: string;
-  EXPERTS_URL?: string;
 }
 
 let bot: { key: string; client: MoolBotClient } | null = null;
-let expCache: { url: string; cache: ExpertsCache } | null = null;
+const expCache = new ExpertsCache();
 
 function botClient(env: Env): MoolBotClient {
   const cfg = {
@@ -43,11 +42,9 @@ function botClient(env: Env): MoolBotClient {
 }
 
 function authDeps(env: Env): AuthDeps {
-  const url = env.EXPERTS_URL || DEFAULT_EXPERTS_URL;
-  if (expCache?.url !== url) expCache = { url, cache: new ExpertsCache(url) };
   return {
     db: env.DB,
-    experts: expCache.cache,
+    experts: expCache,
     tokenPepper: env.TOKEN_PEPPER,
     ipHashSalt: env.IP_HASH_SALT,
     adminBootstrapSecret: env.ADMIN_BOOTSTRAP_SECRET,
