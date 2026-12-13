@@ -21,11 +21,9 @@ export const normalizeHeadword = (w: string): string => w.normalize("NFC").trim(
 /** Clean a raw Hindi cell into validated formal Devanagari candidates. */
 export function cleanDevanagariCandidates(raw: string): string[] {
   const out: string[] = [];
-  for (const part of raw.split(/[,;/|\u0964]/)) {
-    const s = part
-      .replace(/\([^)]*\)/g, " ")
-      .replace(/\[[^\]]*\]/g, " ")
-      .replace(/^\s*\d+\s*[.):-]\s*/u, "");
+  const stripped = raw.replace(/\([^)]*\)/g, " ").replace(/\[[^\]]*\]/g, " ");
+  for (const part of stripped.split(/[,;/|\u0964]/)) {
+    const s = part.replace(/^\s*[\d\u0966-\u096F]+\s*[.):-]\s*/u, "");
     const c = normalizeNfcString(s).replace(/\s+/g, " ").trim();
     if (c.length > 0 && c.length <= 80 && FORMAL_DEVANAGARI_RE.test(c)) out.push(c);
   }

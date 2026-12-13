@@ -37,14 +37,8 @@ const GENERAL_RE = /^(?:general|common|basic|admin|administrative|everyday|core)
 const addCap = (s: Set<string>, v: string | undefined, max: number) => {
   if (v && s.size < max && v.trim()) s.add(v.trim());
 };
-const priority = (c: OfficialCandidate): number =>
-  c.sources.length >= 2
-    ? 0
-    : c.sources[0] === "cstt"
-      ? !c.domains?.length || c.domains.some((d) => GENERAL_RE.test(d))
-        ? 1
-        : 2
-      : 3;
+const priority = (m: { sources: Set<ReferenceSource>; domains: Set<string>; general: boolean }) =>
+  m.sources.size >= 2 ? 0 : m.sources.has("cstt") ? (!m.domains.size || m.general ? 1 : 2) : 3;
 
 /** Join, clean, deduplicate, and rank CSTT + IITB HWN candidates against the seed list. */
 export function mergeReferenceLexicons(opts: {
@@ -72,6 +66,7 @@ export function mergeReferenceLexicons(opts: {
     pos: Set<string>;
     domains: Set<string>;
     synset_ids: Set<string>;
+    general: boolean;
   };
   const byHw = new Map<string, Map<string, Mut>>();
   for (const [src, rows] of [
@@ -92,6 +87,7 @@ export function mergeReferenceLexicons(opts: {
           pos: new Set(),
           domains: new Set(),
           synset_ids: new Set(),
+          general: false,
         };
         if (prev) {
           cur.devanagari = preferDisplayForm(
@@ -104,6 +100,7 @@ export function mergeReferenceLexicons(opts: {
         } else m.set(key, cur);
         addCap(cur.pos, r.pos?.toLowerCase(), 4);
         addCap(cur.domains, r.domain?.toLowerCase(), 3);
+        if (r.domain && GENERAL_RE.test(r.domain.trim())) cur.general = true;
         addCap(cur.synset_ids, r.synset_id, 3);
       }
     }
@@ -127,24 +124,25 @@ export function mergeReferenceLexicons(opts: {
     tier1 = 0,
     totalCands = 0;
   for (const seed of seedMap.values()) {
-    const ranked = Array.from(byHw.get(seed.headword_norm)?.values() ?? [])
+    const all = Array.from(byHw.get(seed.headword_norm)?.values() ?? []);
+    const ranked = all
+      .sort(
+        (a, b) =>
+          priority(a) - priority(b) ||
+          (a.devanagari < b.devanagari ? -1 : a.devanagari > b.devanagari ? 1 : 0),
+      )
+      .slice(0, 12)
       .map((m): OfficialCandidate => ({
         devanagari: m.devanagari,
         sources: (["cstt", "iitb_hindi_wordnet"] as const).filter((s) => m.sources.has(s)),
         ...(m.pos.size ? { pos: [...m.pos] } : {}),
         ...(m.domains.size ? { domains: [...m.domains] } : {}),
         ...(m.synset_ids.size ? { synset_ids: [...m.synset_ids] } : {}),
-      }))
-      .sort(
-        (a, b) =>
-          priority(a) - priority(b) ||
-          (a.devanagari < b.devanagari ? -1 : a.devanagari > b.devanagari ? 1 : 0),
-      )
-      .slice(0, 12);
+      }));
     if (ranked.length) {
       totalCands += ranked.length;
-      const c = ranked.some((x) => x.sources.includes("cstt"));
-      const h = ranked.some((x) => x.sources.includes("iitb_hindi_wordnet"));
+      const c = all.some((x) => x.sources.has("cstt"));
+      const h = all.some((x) => x.sources.has("iitb_hindi_wordnet"));
       if (c && h) both++;
       else if (c) csttOnly++;
       else hwnOnly++;

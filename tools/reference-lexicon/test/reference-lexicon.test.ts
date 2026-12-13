@@ -81,6 +81,39 @@ describe("tools/reference-lexicon", () => {
     });
   });
 
+  it("keeps the main term when a parenthetical note contains separators, and strips Devanagari numbering", () => {
+    expect(cleanDevanagariCandidates("चिकित्सालय (अस्पताल, रुग्णालय)")).toEqual(["चिकित्सालय"]);
+    expect(cleanDevanagariCandidates("कार्यालय [संज्ञा; पुल्लिंग]")).toEqual(["कार्यालय"]);
+    expect(cleanDevanagariCandidates("१. जल; २) पानी")).toEqual(["जल", "पानी"]);
+  });
+
+  it("labels coverage from all candidates, not only the 12 kept, and ranks a late 'general' domain as general", () => {
+    const mk = (hw: string, hi: string, domain?: string) => ({
+      headword: hw,
+      headword_norm: hw,
+      hindi_raw: hi,
+      ...(domain ? { domain } : {}),
+    });
+    const res = mergeReferenceLexicons({
+      seedWords: [{ headword: "water" }, { headword: "office" }],
+      csttRows: [
+        ...Array.from({ length: 14 }, (_, i) =>
+          mk("water", `जल${String.fromCharCode(0x0915 + i)}`, "chemistry"),
+        ),
+        mk("office", "आगार", "admin"),
+        mk("office", "कार्यालय", "law"),
+        mk("office", "कार्यालय", "finance"),
+        mk("office", "कार्यालय", "commerce"),
+        mk("office", "कार्यालय", "general"),
+        mk("office", "आलय", "physics"),
+      ],
+      hwnRows: [mk("water", "पानी")],
+    });
+    expect(res.records[0]!.candidates).toHaveLength(12);
+    expect(res.coverage).toMatchObject({ matched_both: 1, matched_cstt_only: 1, matched_hwn_only: 0 });
+    expect(res.records[1]!.candidates.map((c) => c.devanagari)).toEqual(["आगार", "कार्यालय", "आलय"]);
+  });
+
   it("runs CLI end-to-end on TSV/JSONL fixtures without emitting glosses or examples", () => {
     const dir = mkdtempSync(join(tmpdir(), "mool-ref-lex-"));
     try {
