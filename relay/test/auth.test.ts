@@ -40,11 +40,17 @@ function setup() {
     }),
   });
   let [fetches, now, seq] = [0, NOW, 0];
+  const ctl = {
+    fail: false,
+    list: [mkE("piyush", "admin"), mkE("sunita", "reviewer"), mkE("ed", "expert_editor")],
+  };
   const experts = new ExpertsCache("https://example.test/e.json", {
     fetchFn: async () => {
       fetches++;
-      const list = [mkE("piyush", "admin"), mkE("sunita", "reviewer"), mkE("ed", "expert_editor")];
-      return new Response(JSON.stringify({ schema_version: 1, experts: list }), { status: 200 });
+      if (ctl.fail) return new Response("upstream", { status: 502 });
+      return new Response(JSON.stringify({ schema_version: 1, experts: ctl.list }), {
+        status: 200,
+      });
     },
     nowSec: () => now,
   });
@@ -64,7 +70,18 @@ function setup() {
       device_id: string;
     };
   };
-  return { deps, s, enroll, adv: (sec: number) => (now += sec), getFetches: () => fetches };
+  const setStatus = (handle: string, status: RelayExpert["status"]) => {
+    ctl.list = ctl.list.map((e) => (e.handle === handle ? { ...e, status } : e));
+  };
+  return {
+    deps,
+    s,
+    enroll,
+    ctl,
+    setStatus,
+    adv: (sec: number) => (now += sec),
+    getFetches: () => fetches,
+  };
 }
 
 describe("relay invite-code auth & admin", () => {
@@ -149,6 +166,69 @@ describe("relay invite-code auth & admin", () => {
     expect(lu()).toBe(NOW + 301);
     expect(await st(A.handleLogout(req("POST", "/lo", undefined, h), deps))).toBe(200);
     expect(await st(A.handleAuthMe(req("GET", "/me", undefined, h), deps))).toBe(401);
+  });
+  it("keeps an invite usable when the experts registry fetch fails during redeem", async () => {
+    const { deps, s, enroll, ctl } = setup();
+    const h = { Authorization: `Bearer ${(await enroll()).device_token}` };
+    const inv = (await (
+      await A.handleAdminCreateInvite(req("POST", "/i", { reviewer_handle: "sunita" }, h), deps)
+    ).json()) as { id: string; code: string };
+    const rd = () => A.handleRedeem(req("POST", "/r", { code: inv.code, platform: "ios" }), deps);
+    ctl.fail = true;
+    expect(await st(rd())).toBe(503);
+    const row = s.prepare("SELECT redeemed_at FROM invite_codes WHERE id=?").get(inv.id) as {
+      redeemed_at: number | null;
+    };
+    expect(row.redeemed_at).toBeNull();
+    ctl.fail = false;
+    const ok = await rd();
+    expect(ok.status).toBe(200);
+    expect(((await ok.json()) as { handle: string }).handle).toBe("sunita");
+  });
+  it("rejects suspended and anonymized handles at redeem, /me, and bootstrap", async () => {
+    const { deps, enroll, setStatus, adv } = setup();
+    const h = { Authorization: `Bearer ${(await enroll()).device_token}` };
+    const mk = async () =>
+      (await (
+        await A.handleAdminCreateInvite(req("POST", "/i", { reviewer_handle: "sunita" }, h), deps)
+      ).json()) as { code: string };
+    const rd = (code: string, ip: string) =>
+      A.handleRedeem(
+        req("POST", "/r", { code, platform: "android" }, { "CF-Connecting-IP": ip }),
+        deps,
+      );
+    const [first, second] = [await mk(), await mk()];
+    const dev = (await (await rd(first.code, "10.1.0.1")).json()) as { device_token: string };
+    const rh = { Authorization: `Bearer ${dev.device_token}` };
+    expect(await st(A.handleAuthMe(req("GET", "/me", undefined, rh), deps))).toBe(200);
+    for (const status of ["suspended", "anonymized"] as const) {
+      setStatus("sunita", status);
+      adv(301);
+      const me = await A.handleAuthMe(req("GET", "/me", undefined, rh), deps);
+      expect(me.status).toBe(403);
+      expect(await me.json()).toEqual({ error: "Reviewer access has ended." });
+    }
+    expect(await st(rd(second.code, "10.1.0.2"))).toBe(403);
+    expect(await st(rd(second.code, "10.1.0.3"))).toBe(401);
+    setStatus("piyush", "suspended");
+    const b = { handle: "piyush", bootstrap_secret: BOOT, platform: "ios" };
+    expect(await st(A.handleAdminBootstrap(req("POST", "/a", b), deps))).toBe(403);
+  });
+  it("revokes a reviewer device immediately when an admin revokes it", async () => {
+    const { deps, enroll } = setup();
+    const h = { Authorization: `Bearer ${(await enroll()).device_token}` };
+    const inv = (await (
+      await A.handleAdminCreateInvite(req("POST", "/i", { reviewer_handle: "sunita" }, h), deps)
+    ).json()) as { code: string };
+    const dev = (await (
+      await A.handleRedeem(req("POST", "/r", { code: inv.code, platform: "ios" }), deps)
+    ).json()) as { device_token: string; device_id: string };
+    const rh = { Authorization: `Bearer ${dev.device_token}` };
+    expect(await st(A.handleAuthMe(req("GET", "/me", undefined, rh), deps))).toBe(200);
+    expect(
+      await st(A.handleAdminRevokeDevice(req("POST", "/d", undefined, h), dev.device_id, deps)),
+    ).toBe(200);
+    expect(await st(A.handleAuthMe(req("GET", "/me", undefined, rh), deps))).toBe(401);
   });
   it("enforces D1 brute-force rate limits", async () => {
     const { deps } = setup();

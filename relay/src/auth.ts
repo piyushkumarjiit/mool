@@ -225,6 +225,12 @@ export async function handleRedeem(req: Request, d: AuthDeps): Promise<Response>
   if (!b || !m || typeof b.code !== "string") return J({ error: "Bad request" }, 400);
   const norm = normalizeInviteCode(b.code);
   if (!norm) return J({ error: "Invalid or expired invite code" }, 401);
+  let experts: RelayExpert[];
+  try {
+    experts = await d.experts.load(true);
+  } catch {
+    return J({ error: "Unavailable" }, 503);
+  }
   const devId = idOf(d, "dev");
   const red = await q1<{ id: string; reviewer_handle: string; role: string }>(
     d.db,
@@ -235,11 +241,19 @@ export async function handleRedeem(req: Request, d: AuthDeps): Promise<Response>
     now,
   );
   if (!red) return J({ error: "Invalid or expired invite code" }, 401);
-  const ex = await findExp(d, red.reviewer_handle, true);
-  if (!ex.ok) return ex.response;
-  return isEligibleReviewer(ex.expert)
-    ? mint(d, devId, ex.expert, roleOf(ex.expert, red.role), m, now)
-    : J({ error: "Reviewer not eligible" }, 403);
+  const e = experts.find((x) => x.handle === red.reviewer_handle);
+  if (!isEligibleReviewer(e)) return J({ error: "Reviewer not eligible" }, 403);
+  try {
+    return await mint(d, devId, e, roleOf(e, red.role), m, now);
+  } catch (err) {
+    await qR(
+      d.db,
+      "UPDATE invite_codes SET redeemed_at=NULL,redeemed_device_id=NULL WHERE id=? AND redeemed_device_id=?",
+      red.id,
+      devId,
+    );
+    throw err;
+  }
 }
 export async function handleAuthMe(req: Request, d: AuthDeps): Promise<Response> {
   const a = await authenticateReviewer(req, d);

@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
-import { processSuggestionEvent } from "../src/parser.js";
+import { findActiveExpert, processSuggestionEvent } from "../src/parser.js";
 
 const CLI_PATH = resolve(import.meta.dirname, "../bin/suggestion-to-pr.mjs");
 const VALID_BODY = `### Headword\n\nwater\n\n### Part of speech\n\nnoun\n\n### English gloss\n\nclear liquid essential for life\n\n### Formal Hindi (Devanagari)\n\nपानी\n\n### Formal Hindi (transliteration)\n\npaani\n\n### Gender\n\nm\n\n### Also heard (optional)\n\nजल | jal | everyday | formal synonym\n\n### Example sentence (Hindi Devanagari)\n\nकृपया एक गिलास पानी दीजिए।\n\n### Example sentence (transliteration)\n\nkripaya ek gilaas paani dijiye.\n\n### Example sentence (English)\n\nPlease give me a glass of water.\n\n### Usage note (optional)\n\nCommon everyday noun.\n\n### Change summary\n\nAdd initial entry for water (original work)\n\n### Contributor Terms v1\n\n- [x] CC BY-SA 4.0\n- [x] Own work\n- [x] Not copied`;
@@ -161,5 +161,20 @@ describe("suggestion-to-pr parser", () => {
         }).ok,
       ).toBe(false);
     }
+  });
+  it("skips reviewers without a GitHub username when matching an author login", () => {
+    const reviewer = {
+      ...mkExpert("sunita", "x", "active"),
+      role: "reviewer",
+      github_username: null,
+    };
+    const reg = {
+      schema_version: 1,
+      experts: [reviewer, mkExpert("asha", "asha-hindi", "active")],
+    };
+    const miss = findActiveExpert(reg, "sunita");
+    expect(miss).toEqual({ ok: false, error: "Author 'sunita' is not an invited expert" });
+    const hit = findActiveExpert(reg, "Asha-Hindi");
+    expect(hit.ok && hit.value.handle).toBe("asha");
   });
 });
