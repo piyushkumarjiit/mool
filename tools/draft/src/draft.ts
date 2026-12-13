@@ -152,7 +152,7 @@ export async function draftWord(
   provider: DraftProvider,
   options: Pick<
     DraftPipelineOptions,
-    "mode" | "maxRetries" | "now" | "hints" | "officialHints" | "attestationRetry" | "dumpDate"
+    "mode" | "maxRetries" | "now" | "hints" | "officialHints" | "attestationRetry"
   > = {},
 ): Promise<DraftWordOutcome> {
   const retries = options.maxRetries ?? 2;
@@ -166,7 +166,6 @@ export async function draftWord(
   const hintKey = seed.headword.normalize("NFC").trim().toLowerCase();
   const kaikkiHint = options.hints?.get(hintKey);
   const officialHint = options.officialHints?.get(hintKey);
-  const dumpDate = options.dumpDate ?? now().slice(0, 10);
   let lintErrors: string[] = [];
 
   const buildAndCheck = (res: DraftProviderResponse) => {
@@ -174,7 +173,7 @@ export async function draftWord(
     const att = options.officialHints ? checkAttestation(res.payload, officialHint) : undefined;
     const prov =
       kaikkiHint || officialHint || att
-        ? buildProvenance(headwordNorm, res.authorModel, att, kaikkiHint, officialHint, dumpDate)
+        ? buildProvenance(headwordNorm, res.authorModel, att, kaikkiHint, officialHint)
         : undefined;
     const fmt = (list: Array<{ rule: string; path: string; message: string }>) =>
       list.map((e) => `${e.rule}: ${e.path}: ${e.message}`);

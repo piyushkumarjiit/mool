@@ -449,6 +449,74 @@ describe("@mool/draft", () => {
     expect(draftRes.results[0]!.draft!.draft_meta.lint_warnings.join(" ")).toContain("unattested");
   });
 
+  it("treats alt-only matches as unattested and labels partially attested entries", async () => {
+    const outDir = makeTempDir();
+    const hintsPath = join(outDir, "official.jsonl");
+    const row = (headword: string, devanagari: string) =>
+      JSON.stringify({
+        headword,
+        headword_norm: headword,
+        candidates: [{ devanagari, sources: ["cstt"] }],
+      });
+    writeFileSync(hintsPath, [row("computer", "संगणक"), row("office", "कार्यालय")].join("\n"));
+    const provider = new FakeDraftProvider((req, base) => {
+      const s0 = base.payload.senses[0]!;
+      const senses =
+        req.headword === "computer"
+          ? [
+              {
+                ...s0,
+                formal_hindi: { ...s0.formal_hindi, devanagari: "कंप्यूटर" },
+                alt_formal_hindi: [{ ...s0.formal_hindi, devanagari: "संगणक" }],
+              },
+            ]
+          : [
+              { ...s0, formal_hindi: { ...s0.formal_hindi, devanagari: "कार्यालय" } },
+              {
+                ...s0,
+                sense_id: "s2",
+                formal_hindi: { ...s0.formal_hindi, devanagari: "दफ़्तर" },
+              },
+            ];
+      return { ...base, payload: { ...base.payload, senses } };
+    });
+    const res = await runDraftPipeline(
+      [
+        { headword: "computer", tier: 1 },
+        { headword: "office", tier: 1 },
+      ],
+      provider,
+      {
+        outDir: join(outDir, "entries"),
+        mode: "entry",
+        officialHints: loadOfficialHints(hintsPath),
+        attestationRetry: false,
+      },
+    );
+    expect(res.attestation).toEqual({
+      both: 0,
+      csttOnly: 0,
+      hwnOnly: 0,
+      unattestedWithCandidates: 2,
+      unattestedNoCandidates: 0,
+    });
+    const computer = res.results[0]!.entry!.published_revision;
+    expect(computer.provenance.map((p) => p.source_type)).toEqual(["ai_seed"]);
+    expect(computer.change_summary).toContain("formal term unattested");
+    const office = res.results[1]!.entry!.published_revision;
+    expect(office.provenance[1]).toEqual({
+      source_type: "cstt",
+      source_ref: "cstt:shabd:office#s1",
+      licence_spdx: "LicenseRef-CSTT-Permission",
+    });
+    expect(office.change_summary).toContain("partially attested");
+    expect(office.change_summary).not.toContain("attested via CSTT");
+    expect(res.unattested!.map((u) => [u.headword, u.sense_id])).toEqual([
+      ["computer", "s1"],
+      ["office", "s2"],
+    ]);
+  });
+
   it("keeps the model's reviewer flag when draft mode adds the unattested flag", async () => {
     const outDir = makeTempDir();
     const hintsPath = join(outDir, "official.jsonl");

@@ -23,8 +23,6 @@ export interface KaikkiHintRecord {
 export interface AttestationMatch {
   matchedCsttSenseIds: string[];
   matchedHwnSenseIds: string[];
-  matchedCsttAlt: boolean;
-  matchedHwnAlt: boolean;
   unattestedSenses: Array<{ senseId: string; chosen: string }>;
   reason: "attested" | "not_in_candidates" | "no_candidates_in_sources";
   availableCstt: string[];
@@ -82,7 +80,6 @@ export interface DraftPipelineOptions {
   hints?: Map<string, KaikkiHintRecord>;
   officialHints?: Map<string, OfficialHintRecord>;
   attestationRetry?: boolean;
-  dumpDate?: string;
   now?: () => string;
 }
 

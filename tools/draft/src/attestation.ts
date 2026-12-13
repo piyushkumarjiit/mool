@@ -32,8 +32,6 @@ export function checkAttestation(p: EntryPayload, hint?: OfficialHintRecord): At
   const matchedCsttSenseIds: string[] = [];
   const matchedHwnSenseIds: string[] = [];
   const unattestedSenses: Array<{ senseId: string; chosen: string }> = [];
-  let matchedCsttAlt = false;
-  let matchedHwnAlt = false;
   let kaikkiMatched = false;
   for (const s of p.senses) {
     const fk = canonicalDevanagariKey(s.formal_hindi.devanagari);
@@ -44,11 +42,6 @@ export function checkAttestation(p: EntryPayload, hint?: OfficialHintRecord): At
     if (!inC && !inH)
       unattestedSenses.push({ senseId: s.sense_id, chosen: s.formal_hindi.devanagari });
     if (kaikkiKeys.has(fk)) kaikkiMatched = true;
-    for (const alt of s.alt_formal_hindi) {
-      const ak = canonicalDevanagariKey(alt.devanagari);
-      matchedCsttAlt ||= csttKeys.has(ak);
-      matchedHwnAlt ||= hwnKeys.has(ak);
-    }
   }
   const availableCstt = cstt.map((c) => c.devanagari);
   const availableHwn = hwn.map((c) => c.devanagari);
@@ -60,8 +53,6 @@ export function checkAttestation(p: EntryPayload, hint?: OfficialHintRecord): At
   return {
     matchedCsttSenseIds,
     matchedHwnSenseIds,
-    matchedCsttAlt,
-    matchedHwnAlt,
     unattestedSenses,
     reason,
     availableCstt,
@@ -78,11 +69,12 @@ export const buildAttestationNote = (id: string, chosen: string, hint: OfficialH
       ", ",
     )}]. If one of these attested terms accurately matches this everyday sense, use it as formal_hindi; otherwise keep "${chosen}" if none of the candidates fit the everyday meaning.`;
 
-const hitFlags = (a: AttestationMatch) =>
-  [
-    a.matchedCsttSenseIds.length > 0 || a.matchedCsttAlt,
-    a.matchedHwnSenseIds.length > 0 || a.matchedHwnAlt,
-  ] as const;
+function fullAttestation(a: AttestationMatch): "both" | "cstt" | "hwn" | null {
+  const c = a.matchedCsttSenseIds.length;
+  const h = a.matchedHwnSenseIds.length;
+  if (a.unattestedSenses.length || (!c && !h)) return null;
+  return !h ? "cstt" : !c ? "hwn" : "both";
+}
 
 export function buildProvenance(
   norm: string,
@@ -90,25 +82,20 @@ export function buildProvenance(
   att: AttestationMatch | undefined,
   kaikki: KaikkiHintRecord | undefined,
   official: OfficialHintRecord | undefined,
-  dumpDate: string,
 ): ProvenanceItem[] {
   const prov: ProvenanceItem[] = [
     { source_type: "ai_seed", source_ref: authorModel, licence_spdx: "CC-BY-SA-4.0" },
   ];
-  const [c, h] = att ? hitFlags(att) : [false, false];
-  const f = (ids: string[]) => (ids.length ? `#${ids.join(",")}` : "");
-  if (c && att)
+  if (att?.matchedCsttSenseIds.length)
     prov.push({
       source_type: "cstt",
-      source_ref: `cstt:shabd:${norm}${f(att.matchedCsttSenseIds)}`,
-      dump_date: dumpDate,
+      source_ref: `cstt:shabd:${norm}#${att.matchedCsttSenseIds.join(",")}`,
       licence_spdx: "LicenseRef-CSTT-Permission",
     });
-  if (h && att)
+  if (att?.matchedHwnSenseIds.length)
     prov.push({
       source_type: "iitb_hindi_wordnet",
-      source_ref: `iitb-hwn:${norm}${f(att.matchedHwnSenseIds)}`,
-      dump_date: dumpDate,
+      source_ref: `iitb-hwn:${norm}#${att.matchedHwnSenseIds.join(",")}`,
       licence_spdx: "LicenseRef-IITB-HWN-Permission",
     });
   const kRef = kaikki?.source_ref ?? official?.kaikki_source_ref;
@@ -124,15 +111,18 @@ export function buildProvenance(
 
 export function formatEntryChangeSummary(att?: AttestationMatch): string {
   if (!att) return "Initial AI-drafted seed entry (lint-verified, unreviewed).";
-  const [c, h] = hitFlags(att);
+  const full = fullAttestation(att);
+  const partial = att.matchedCsttSenseIds.length > 0 || att.matchedHwnSenseIds.length > 0;
   const tag =
-    c && h
+    full === "both"
       ? "attested via CSTT and IIT Bombay Hindi WordNet"
-      : c
+      : full === "cstt"
         ? "attested via CSTT"
-        : h
+        : full === "hwn"
           ? "attested via IIT Bombay Hindi WordNet"
-          : "formal term unattested in CSTT/Hindi WordNet";
+          : partial
+            ? `partially attested in CSTT/Hindi WordNet; unattested: ${att.unattestedSenses.map((u) => u.senseId).join(",")}`
+            : "formal term unattested in CSTT/Hindi WordNet";
   return `Initial AI-drafted seed entry (lint-verified, unreviewed; ${tag}).`;
 }
 
@@ -157,10 +147,10 @@ export const buildUnattestedRecords = (
   }));
 
 export function countAttestation(counts: AttestationCounts, att: AttestationMatch): void {
-  const [c, h] = hitFlags(att);
-  if (c && h) counts.both++;
-  else if (c) counts.csttOnly++;
-  else if (h) counts.hwnOnly++;
+  const full = fullAttestation(att);
+  if (full === "both") counts.both++;
+  else if (full === "cstt") counts.csttOnly++;
+  else if (full === "hwn") counts.hwnOnly++;
   else if (att.reason === "not_in_candidates") counts.unattestedWithCandidates++;
   else counts.unattestedNoCandidates++;
 }
