@@ -11,11 +11,10 @@ const SENSE_RE = /^[0-9A-Za-z_-]{1,32}$/;
 const REF_RE = /^[0-9a-fA-F-]{8,64}$/;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const URL_RE = /(?::\/\/|www\.|\b[a-z0-9-]+\.(?:com|org|net|io|in|co|dev|app|xyz|me)\b)/i;
-const MD_ACTIVE = /[@#![\]<>`*_|~&]/g;
+const MD_ACTIVE = /[@#![\]<>`*_|~&./]/g;
 const inertJson = (v: unknown) =>
-  JSON.stringify(v).replace(
-    MD_ACTIVE,
-    (c) => `\\u${c.charCodeAt(0).toString(16).padStart(4, "0")}`,
+  JSON.stringify(v).replace(MD_ACTIVE, (c) =>
+    c === "/" ? "\\/" : `\\u${c.charCodeAt(0).toString(16).padStart(4, "0")}`,
   );
 const json = (b: unknown, status: number, h?: Record<string, string>) =>
   new Response(JSON.stringify(b), {
@@ -115,7 +114,7 @@ async function readCapped(req: Request): Promise<Uint8Array | null> {
 }
 
 export async function handleFeedbackPost(req: Request, deps: FeedbackDeps) {
-  if (!deps.ipHashSalt || deps.ipHashSalt.length < MIN_SALT)
+  if (!deps.closeHookSecret || !deps.ipHashSalt || deps.ipHashSalt.length < MIN_SALT)
     return json({ error: "Unavailable" }, 503);
   const cl = req.headers.get("Content-Length");
   if (cl !== null && Number(cl) > MAX_BYTES) return json({ error: "Too large" }, 413);

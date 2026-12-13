@@ -17,7 +17,7 @@ Cloudflare Worker that accepts anonymous dictionary feedback and files it as Git
 | `429`  | `{"error":"Rate limited"}` + `Retry-After`    | Retry after the given seconds with the same `client_ref`.                                                       |
 | `503`  | `{"error":"Unavailable"}`                     | Retry later with the same `client_ref`. Failed attempts do not use rate-limit quota.                            |
 
-The issue body is a single JSON object. Markdown-active characters inside it are written as JSON `\uXXXX` escapes so GitHub renders no mentions, links, images, or HTML; `JSON.parse` returns the original strings.
+The issue body is a single JSON object. The characters ``@ # ! [ ] < > ` * _ | ~ & .`` are written as JSON `\uXXXX` escapes and `/` as `\/`, so GitHub renders no mentions, `#` issue references, images, links, autolinked `scheme://` URLs or `www.` hosts, HTML, or emphasis; `JSON.parse` returns the original strings.
 
 ## `DELETE /v1/feedback/:id/contact`
 

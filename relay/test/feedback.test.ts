@@ -325,7 +325,8 @@ describe("relay feedback core", () => {
   it("writes a Markdown-inert issue body that JSON.parse restores exactly", async () => {
     const { db } = d1();
     const { client, calls } = gh();
-    const fix = "@octocat ![x](https://e.x/i.png) #12 <b>hi</b> `c` *a* _b_ |t| ~s~ & [l](u)";
+    const fix =
+      "@octocat ![x](https://e.x/i.png) #12 <b>hi</b> `c` *a* _b_ |t| ~s~ & [l](u) see www.evil.example/x";
     const name = "J.Kumar @org/team";
     const deps = { db, github: client, ipHashSalt: SALT, closeHookSecret: "k" };
     const res = await handleFeedbackPost(post(base({ fix, name })), deps);
@@ -333,9 +334,27 @@ describe("relay feedback core", () => {
     const { body } = JSON.parse(calls.find((c) => c.url.endsWith("/issues"))!.body) as {
       body: string;
     };
-    for (const raw of ["@", "![", "#", "<", ">", "`", "[", "]", "*", "_", "|", "~", "&"])
+    for (const raw of ["@", "#", "<", ">", "`", "[", "]", "*", "_", "|", "~", "&", "!", ".", "://"])
       expect(body).not.toContain(raw);
+    expect(
+      body
+        .split("/")
+        .slice(0, -1)
+        .every((part) => part.endsWith("\\")),
+    ).toBe(true);
     expect(JSON.parse(body)).toMatchObject({ fix, name, entry_id: "01J1", sense_id: "s1" });
+  });
+
+  it("refuses POST with JSON 503 and writes nothing when CLOSE_HOOK_SECRET is unset", async () => {
+    const { db, s } = d1();
+    const { client, calls } = gh();
+    const deps = { db, github: client, ipHashSalt: SALT, closeHookSecret: "" };
+    const res = await handleFeedbackPost(post(base()), deps);
+    expect(res.status).toBe(503);
+    expect(await res.json()).toEqual({ error: "Unavailable" });
+    expect(calls).toHaveLength(0);
+    for (const t of ["idempotency_keys", "contact_emails", "rate_limits"])
+      expect(s.prepare(`SELECT COUNT(*) AS n FROM ${t}`).get()).toEqual({ n: 0 });
   });
 
   it("returns JSON 400 for a malformed contact id escape", async () => {
