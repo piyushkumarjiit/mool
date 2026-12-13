@@ -1,18 +1,31 @@
-import { readFileSync } from "node:fs";
-import { resolve } from "node:path";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { parseSeedContent, runDraftPipeline } from "./draft.js";
 import { createProviderFromEnv } from "./provider.js";
-import type { DraftRunSummary, SeedInput } from "./types.js";
+import type { DraftMode, DraftRunSummary, SeedInput } from "./types.js";
+
+function parseNonNegInt(flag: string, raw: string, min = 0, max = Number.MAX_SAFE_INTEGER): number {
+  const n = Number(raw);
+  if (raw.trim() === "" || !Number.isInteger(n) || n < min || n > max) {
+    throw new Error(`Invalid ${flag} value: ${raw}`);
+  }
+  return n;
+}
 
 function parseArgs(argv: string[]) {
   const opts = {
     input: "",
     words: "",
     outDir: "data/drafts",
+    mode: "draft" as DraftMode,
     provider: undefined as string | undefined,
     dryRun: false,
     maxRetries: 2,
+    concurrency: 5,
+    offset: 0,
+    limit: undefined as number | undefined,
+    failedOut: "",
   };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i]!;
@@ -24,8 +37,13 @@ function parseArgs(argv: string[]) {
       arg === "--input" ||
       arg === "--words" ||
       arg === "--out-dir" ||
+      arg === "--mode" ||
       arg === "--provider" ||
-      arg === "--max-retries"
+      arg === "--max-retries" ||
+      arg === "--concurrency" ||
+      arg === "--offset" ||
+      arg === "--limit" ||
+      arg === "--failed-out"
     ) {
       const next = argv[i + 1];
       if (next === undefined) throw new Error(`Missing value for ${arg}`);
@@ -33,14 +51,15 @@ function parseArgs(argv: string[]) {
       if (arg === "--input") opts.input = next;
       else if (arg === "--words") opts.words = next;
       else if (arg === "--out-dir") opts.outDir = next;
-      else if (arg === "--provider") opts.provider = next;
-      else {
-        const n = Number(next);
-        if (next.trim() === "" || !Number.isInteger(n) || n < 0) {
-          throw new Error(`Invalid --max-retries value: ${next}`);
-        }
-        opts.maxRetries = n;
-      }
+      else if (arg === "--mode") {
+        if (next !== "draft" && next !== "entry") throw new Error(`Invalid --mode value: ${next}`);
+        opts.mode = next;
+      } else if (arg === "--provider") opts.provider = next;
+      else if (arg === "--max-retries") opts.maxRetries = parseNonNegInt(arg, next, 0);
+      else if (arg === "--concurrency") opts.concurrency = parseNonNegInt(arg, next, 1, 10);
+      else if (arg === "--offset") opts.offset = parseNonNegInt(arg, next, 0);
+      else if (arg === "--limit") opts.limit = parseNonNegInt(arg, next, 1);
+      else opts.failedOut = next;
       continue;
     }
     throw new Error(`Unknown argument: ${arg}`);
@@ -48,9 +67,15 @@ function parseArgs(argv: string[]) {
   return opts;
 }
 
+function writeJsonl(filePath: string, rows: unknown[]): void {
+  const abs = resolve(filePath);
+  mkdirSync(dirname(abs), { recursive: true });
+  writeFileSync(abs, rows.map((r) => JSON.stringify(r)).join("\n") + (rows.length ? "\n" : ""));
+}
+
 export async function runCli(argv: string[]): Promise<DraftRunSummary> {
   const opts = parseArgs(argv);
-  const seeds: SeedInput[] = [
+  const allSeeds: SeedInput[] = [
     ...(opts.input ? parseSeedContent(readFileSync(resolve(opts.input), "utf8")) : []),
     ...opts.words
       .split(",")
@@ -58,18 +83,37 @@ export async function runCli(argv: string[]): Promise<DraftRunSummary> {
       .filter(Boolean)
       .map((headword) => ({ headword, tier: 1 as const, freq_rank: null })),
   ];
-  if (seeds.length === 0) throw new Error("Provide --input <path> or --words <w1,w2,...>");
+  if (allSeeds.length === 0) throw new Error("Provide --input <path> or --words <w1,w2,...>");
+
+  const seeds =
+    opts.limit !== undefined
+      ? allSeeds.slice(opts.offset, opts.offset + opts.limit)
+      : allSeeds.slice(opts.offset);
 
   const summary = await runDraftPipeline(seeds, createProviderFromEnv(process.env, opts.provider), {
     outDir: resolve(opts.outDir),
+    mode: opts.mode,
     dryRun: opts.dryRun,
     maxRetries: opts.maxRetries,
+    concurrency: opts.concurrency,
   });
-  if (summary.failed > 0) process.exitCode = 1;
+
+  if (opts.failedOut) {
+    const failedSeeds = seeds.filter((_s, i) => summary.results[i]?.status === "failed");
+    writeJsonl(opts.failedOut, failedSeeds);
+  }
+  if (summary.failed > 0) {
+    for (const r of summary.results) {
+      if (r.status === "failed") {
+        console.error(`failed ${r.headword}: ${(r.errors ?? []).join("; ")}`);
+      }
+    }
+    process.exitCode = 1;
+  }
   return summary;
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+export function main(): void {
   runCli(process.argv.slice(2))
     .then((s) =>
       console.log(
@@ -86,4 +130,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       console.error(err instanceof Error ? err.message : String(err));
       process.exitCode = 1;
     });
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+  main();
 }

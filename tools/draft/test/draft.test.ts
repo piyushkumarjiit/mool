@@ -1,16 +1,18 @@
-import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import { mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { lintDraft } from "@mool/lint";
-import { validateDraft } from "@mool/schema";
+import { lintDraft, lintEntry } from "@mool/lint";
+import { validateDraft, validateEntry } from "@mool/schema";
 import { afterEach, describe, expect, it } from "vitest";
 import { runCli } from "../src/cli.js";
 import {
   createProviderFromEnv,
   FakeDraftProvider,
   HttpChatDraftProvider,
+  normalizeChatCompletionsUrl,
   parseSeedContent,
   runDraftPipeline,
+  stripJsonFences,
 } from "../src/index.js";
 
 const WORDS_25 =
@@ -222,5 +224,123 @@ describe("@mool/draft", () => {
     await expect(runCli(["--words", "water", "--max-retries", "-1"])).rejects.toThrow(
       /Invalid --max-retries/,
     );
+  });
+
+  it("writes canonical ai_draft entries in entry mode and skips existing files", async () => {
+    const outDir = makeTempDir();
+    const provider = new FakeDraftProvider();
+    const res = await runDraftPipeline(
+      [{ headword: "hospital", tier: 1, freq_rank: 10 }],
+      provider,
+      { outDir, mode: "entry", now: () => "2026-12-13T00:00:00Z" },
+    );
+    expect(res).toMatchObject({ total: 1, created: 1, skipped: 0, failed: 0 });
+    const entry = JSON.parse(readFileSync(join(outDir, "hospital.json"), "utf8")) as Record<
+      string,
+      unknown
+    >;
+    expect(entry["draft_meta"]).toBeUndefined();
+    expect(entry["draft_revision"]).toBeUndefined();
+    expect(validateEntry(entry).ok).toBe(true);
+    expect(lintEntry(entry).ok).toBe(true);
+    expect((entry["published_revision"] as { review_status: string }).review_status).toBe(
+      "ai_draft",
+    );
+    expect(
+      await runDraftPipeline([{ headword: "hospital", tier: 1 }], provider, {
+        outDir,
+        mode: "entry",
+      }),
+    ).toMatchObject({ total: 1, created: 0, skipped: 1, failed: 0 });
+  });
+
+  it("supports LiteLLM env fallback, loopback key, URL norm, fences, 400 fallback, and 429 backoff", async () => {
+    expect(normalizeChatCompletionsUrl("http://127.0.0.1:4000")).toBe(
+      "http://127.0.0.1:4000/v1/chat/completions",
+    );
+    expect(normalizeChatCompletionsUrl("http://127.0.0.1:4000/v1/")).toBe(
+      "http://127.0.0.1:4000/v1/chat/completions",
+    );
+    expect(
+      createProviderFromEnv({
+        MOOL_DRAFT_PROVIDER: "http",
+        LITELLM_BASE_URL: "http://127.0.0.1:4000",
+        MOOL_DRAFT_MODEL: "gemini-4-hydrogen",
+      }),
+    ).toBeInstanceOf(HttpChatDraftProvider);
+    expect(() =>
+      createProviderFromEnv({
+        MOOL_DRAFT_PROVIDER: "http",
+        LITELLM_BASE_URL: "https://remote.example.com",
+        MOOL_DRAFT_MODEL: "gemini-4-hydrogen",
+      }),
+    ).toThrow(/required/);
+    expect(stripJsonFences('```json\n{"a":1}\n```')).toBe('{"a":1}');
+
+    const sample = await new FakeDraftProvider().generate({
+      headword: "hospital",
+      attempt: 1,
+      lintErrors: [],
+    });
+    let call = 0;
+    const sleeps: number[] = [];
+    const sawFormat: boolean[] = [];
+    const http = new HttpChatDraftProvider({
+      apiUrl: "http://127.0.0.1:4000/v1/chat/completions",
+      model: "gemini-4-hydrogen",
+      sleepFn: async (ms) => {
+        sleeps.push(ms);
+      },
+      fetchFn: async (_url, init) => {
+        call++;
+        const reqBody = JSON.parse(String(init?.body)) as { response_format?: unknown };
+        sawFormat.push(Boolean(reqBody.response_format));
+        if (call === 1)
+          return new Response("rate limited", { status: 429, headers: { "retry-after": "0" } });
+        if (call === 2) return new Response("response_format unsupported", { status: 400 });
+        return new Response(
+          JSON.stringify({
+            choices: [
+              {
+                message: {
+                  content: `\`\`\`json\n${JSON.stringify({ payload: sample.payload, draftConfidence: "high", reviewerFlag: null })}\n\`\`\``,
+                },
+              },
+            ],
+          }),
+          { status: 200 },
+        );
+      },
+    });
+    const out = await http.generate({ headword: "hospital", attempt: 1, lintErrors: [] });
+    expect(call).toBe(3);
+    expect(sleeps).toEqual([0]);
+    expect(sawFormat).toEqual([true, true, false]);
+    expect(out.authorModel).toBe("gemini-4-hydrogen@draft-v2");
+  });
+
+  it("supports CLI --offset, --limit, --failed-out, and --concurrency", async () => {
+    const dir = makeTempDir();
+    const seedPath = join(dir, "seeds.jsonl");
+    writeFileSync(seedPath, "water\nbook\nhouse\n");
+    const failedPath = join(dir, "failed.jsonl");
+    const s = await runCli([
+      "--input",
+      seedPath,
+      "--offset",
+      "1",
+      "--limit",
+      "2",
+      "--concurrency",
+      "2",
+      "--mode",
+      "entry",
+      "--failed-out",
+      failedPath,
+      "--out-dir",
+      join(dir, "out"),
+    ]);
+    expect(s).toMatchObject({ total: 2, created: 2, failed: 0 });
+    expect(readFileSync(failedPath, "utf8")).toBe("");
   });
 });

@@ -1,5 +1,17 @@
 import type { EntryPayload } from "@mool/schema";
-import type { DraftProvider, DraftProviderRequest, DraftProviderResponse } from "./types.js";
+import type {
+  DraftProvider,
+  DraftProviderRequest,
+  DraftProviderResponse,
+  JsonMode,
+} from "./types.js";
+
+const SYSTEM_PROMPT = [
+  "You are a bilingual English-to-Hindi lexicographer building Mool, an open CC BY-SA 4.0 everyday dictionary.",
+  'Return strictly a JSON object with keys "payload", "draftConfidence" ("high" | "medium" | "low"), and "reviewerFlag" (string or null).',
+  "Schema rules for payload: schema_version: 1, headword, senses (1-3 common everyday senses, sense_id s1..s3, sense_order 1..3, pos, english_gloss, formal_hindi {devanagari, transliteration_simple, gender: 'm'|'f'|'mf' for nouns else null}, alt_formal_hindi, also_heard [{devanagari, roman, kind: 'everyday'|'english_loan', note}], example {hindi_devanagari, hindi_transliteration_simple, english}, usage_note).",
+  "Formal Hindi rules: standard Devanagari only (no Latin chars/digits/URLs/HTML), natural formal Hindi example sentence containing zero english_loan forms and zero Latin characters.",
+].join("\n");
 
 export type FakeProviderHook = (
   req: DraftProviderRequest,
@@ -45,43 +57,96 @@ export class FakeDraftProvider implements DraftProvider {
   }
 }
 
+export function stripJsonFences(text: string): string {
+  const trimmed = text.trim();
+  const match = /^```(?:json)?\s*\r?\n([\s\S]*?)\r?\n```\s*$/i.exec(trimmed);
+  return match ? match[1]!.trim() : trimmed;
+}
+
+function parseRetryAfterMs(header: string | null): number | null {
+  if (!header) return null;
+  const secs = Number(header.trim());
+  if (Number.isFinite(secs) && secs >= 0) return Math.min(secs * 1000, 60_000);
+  const ts = Date.parse(header);
+  return Number.isFinite(ts) ? Math.min(Math.max(0, ts - Date.now()), 60_000) : null;
+}
+
 export interface HttpProviderConfig {
   apiUrl: string;
   model: string;
-  apiKey: string;
+  apiKey?: string;
+  jsonMode?: JsonMode;
+  maxHttpRetries?: number;
   fetchFn?: typeof fetch;
+  sleepFn?: (ms: number) => Promise<void>;
 }
+
+const defaultSleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 
 export class HttpChatDraftProvider implements DraftProvider {
   readonly name = "http";
   private readonly cfg: HttpProviderConfig;
+  private disableResponseFormat = false;
   constructor(cfg: HttpProviderConfig) {
     this.cfg = cfg;
+    this.disableResponseFormat = cfg.jsonMode === "prompt";
+  }
+
+  private async postWithBackoff(prompt: string): Promise<Response> {
+    const fetchFn = this.cfg.fetchFn ?? fetch;
+    const sleepFn = this.cfg.sleepFn ?? defaultSleep;
+    const maxRetries = this.cfg.maxHttpRetries ?? 4;
+    const jsonMode = this.cfg.jsonMode ?? "auto";
+    const headers: Record<string, string> = { "content-type": "application/json" };
+    if (this.cfg.apiKey) headers["authorization"] = `Bearer ${this.cfg.apiKey}`;
+
+    for (let attempt = 0; ; attempt++) {
+      const sendFormat = !this.disableResponseFormat && jsonMode !== "prompt";
+      const body: Record<string, unknown> = {
+        model: this.cfg.model,
+        temperature: 0.2,
+        messages: [
+          { role: "system", content: SYSTEM_PROMPT },
+          { role: "user", content: prompt },
+        ],
+      };
+      if (sendFormat) body["response_format"] = { type: "json_object" };
+
+      const res = await fetchFn(this.cfg.apiUrl, {
+        method: "POST",
+        headers,
+        body: JSON.stringify(body),
+      });
+      if (res.ok) return res;
+      if (res.status === 400 && sendFormat && jsonMode === "auto") {
+        const errText = await res.text().catch(() => "");
+        if (!errText || /response_format|json_object|unsupported/i.test(errText)) {
+          this.disableResponseFormat = true;
+          continue;
+        }
+        throw new Error(`Provider HTTP 400`);
+      }
+      if ((res.status === 429 || res.status >= 500) && attempt < maxRetries) {
+        const retryMs =
+          parseRetryAfterMs(res.headers.get("retry-after")) ??
+          Math.min(1000 * 2 ** attempt, 30_000) + Math.floor(Math.random() * 250);
+        await sleepFn(retryMs);
+        continue;
+      }
+      throw new Error(`Provider HTTP ${res.status}`);
+    }
   }
 
   async generate(req: DraftProviderRequest): Promise<DraftProviderResponse> {
     const retry = req.lintErrors.length
       ? `\nFix lint errors:\n- ${req.lintErrors.join("\n- ")}`
       : "";
-    const prompt = `Generate a JSON object with keys "payload" (EntryPayload with schema_version: 1 for "${req.headword}", standard Hindi, noun gender, clean example), "draftConfidence" ("high" | "medium" | "low"), and "reviewerFlag" (string or null).${retry}`;
-    const res = await (this.cfg.fetchFn ?? fetch)(this.cfg.apiUrl, {
-      method: "POST",
-      headers: { "content-type": "application/json", authorization: `Bearer ${this.cfg.apiKey}` },
-      body: JSON.stringify({
-        model: this.cfg.model,
-        temperature: 0.2,
-        response_format: { type: "json_object" },
-        messages: [
-          { role: "system", content: "You are a bilingual English-Hindi lexicographer." },
-          { role: "user", content: prompt },
-        ],
-      }),
-    });
-    if (!res.ok) throw new Error(`Provider HTTP ${res.status}`);
+    const prompt = `Draft a Mool Entry JSON object with keys "payload" (EntryPayload, schema_version: 1, headword "${req.headword}"), "draftConfidence" ("high" | "medium" | "low"), and "reviewerFlag" (string or null).${retry}`;
+    const res = await this.postWithBackoff(prompt);
     const body = (await res.json()) as { choices?: Array<{ message?: { content?: string } }> };
     const content = body.choices?.[0]?.message?.content;
     if (!content) throw new Error("Provider response missing message content");
-    const parsed = JSON.parse(content) as Partial<DraftProviderResponse>;
+    const parsed = JSON.parse(stripJsonFences(content)) as Partial<DraftProviderResponse>;
     if (
       !parsed ||
       typeof parsed !== "object" ||
@@ -94,8 +159,24 @@ export class HttpChatDraftProvider implements DraftProvider {
       payload: parsed.payload,
       draftConfidence: parsed.draftConfidence ?? "medium",
       reviewerFlag: parsed.reviewerFlag ?? null,
-      authorModel: `${this.cfg.model}@draft-v1`,
+      authorModel: `${this.cfg.model}@draft-v2`,
     };
+  }
+}
+
+export function normalizeChatCompletionsUrl(raw: string): string {
+  const trimmed = raw.trim().replace(/\/+$/, "");
+  if (/\/chat\/completions$/i.test(trimmed)) return trimmed;
+  if (/\/v1$/i.test(trimmed)) return `${trimmed}/chat/completions`;
+  return `${trimmed}/v1/chat/completions`;
+}
+
+export function isLoopbackUrl(raw: string): boolean {
+  try {
+    const host = new URL(raw).hostname.toLowerCase();
+    return host === "localhost" || host === "127.0.0.1" || host === "::1" || host === "[::1]";
+  } catch {
+    return false;
   }
 }
 
@@ -106,15 +187,25 @@ export function createProviderFromEnv(
   const mode = (override ?? env["MOOL_DRAFT_PROVIDER"] ?? "fake").trim().toLowerCase();
   if (mode === "fake") return new FakeDraftProvider();
   if (mode === "http") {
-    const apiUrl = env["MOOL_DRAFT_API_URL"]?.trim();
+    const rawUrl = (env["MOOL_DRAFT_API_URL"] ?? env["LITELLM_BASE_URL"])?.trim();
     const model = env["MOOL_DRAFT_MODEL"]?.trim();
-    const apiKey = env["MOOL_DRAFT_API_KEY"]?.trim();
-    if (!apiUrl || !model || !apiKey) {
+    const apiKey = (env["MOOL_DRAFT_API_KEY"] ?? env["LITELLM_API_KEY"])?.trim() ?? "";
+    if (!rawUrl || !model) {
       throw new Error(
-        "MOOL_DRAFT_API_URL, MOOL_DRAFT_MODEL, and MOOL_DRAFT_API_KEY are required for http provider",
+        "MOOL_DRAFT_API_URL (or LITELLM_BASE_URL) and MOOL_DRAFT_MODEL are required for http provider",
       );
     }
-    return new HttpChatDraftProvider({ apiUrl, model, apiKey });
+    const apiUrl = normalizeChatCompletionsUrl(rawUrl);
+    if (!apiKey && !isLoopbackUrl(apiUrl)) {
+      throw new Error(
+        "MOOL_DRAFT_API_KEY (or LITELLM_API_KEY) is required for non-loopback http provider",
+      );
+    }
+    const rawJsonMode = (env["MOOL_DRAFT_JSON_MODE"] ?? "auto").trim().toLowerCase();
+    if (rawJsonMode !== "auto" && rawJsonMode !== "json_object" && rawJsonMode !== "prompt") {
+      throw new Error(`Invalid MOOL_DRAFT_JSON_MODE: ${rawJsonMode}`);
+    }
+    return new HttpChatDraftProvider({ apiUrl, model, apiKey, jsonMode: rawJsonMode });
   }
   throw new Error(`Unknown draft provider: ${mode}`);
 }

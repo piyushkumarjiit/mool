@@ -1,4 +1,7 @@
-import type { Draft, DraftConfidence, EntryPayload } from "@mool/schema";
+import type { Draft, DraftConfidence, Entry, EntryPayload } from "@mool/schema";
+
+export type DraftMode = "draft" | "entry";
+export type JsonMode = "auto" | "json_object" | "prompt";
 
 export interface SeedInput {
   headword: string;
@@ -26,8 +29,10 @@ export interface DraftProvider {
 
 export interface DraftPipelineOptions {
   outDir: string;
+  mode?: DraftMode;
   dryRun?: boolean;
   maxRetries?: number;
+  concurrency?: number;
   now?: () => string;
 }
 
@@ -38,6 +43,7 @@ export interface DraftWordResult {
   attempts: number;
   outPath: string;
   draft?: Draft;
+  entry?: Entry;
   errors?: string[];
 }
 
