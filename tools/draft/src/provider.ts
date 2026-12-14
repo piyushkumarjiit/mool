@@ -208,7 +208,7 @@ export class HttpChatDraftProvider implements DraftProvider {
       }
       if (res.status === 429) {
         const errText = await res.text().catch(() => "");
-        if (/quota|exceeded|insufficient|budget/i.test(errText)) {
+        if (/quota|insufficient[_ ](?:quota|balance|credit)|budget|billing/i.test(errText)) {
           throw new QuotaExceededError(`Provider HTTP 429 (quota): ${errText.slice(0, 200)}`);
         }
       }

@@ -818,6 +818,35 @@ describe("@mool/draft", () => {
     expect(slept).toBe(0);
   });
 
+  it("retries a transient 'Rate limit exceeded' 429 instead of treating it as quota", async () => {
+    let calls = 0;
+    const sample = await new FakeDraftProvider().generate({
+      headword: "water",
+      attempt: 1,
+      lintErrors: [],
+    });
+    const content = JSON.stringify({ payload: sample.payload, draftConfidence: "high" });
+    const http = new HttpChatDraftProvider({
+      apiUrl: "http://127.0.0.1:9/v1/chat/completions",
+      model: "m",
+      maxHttpRetries: 4,
+      fetchFn: async () => {
+        calls++;
+        if (calls === 1) {
+          return new Response(
+            JSON.stringify({ error: { message: "Rate limit exceeded, retry after 2s" } }),
+            { status: 429, headers: { "retry-after": "0" } },
+          );
+        }
+        return new Response(JSON.stringify({ choices: [{ message: { content } }] }));
+      },
+      sleepFn: async () => {},
+    });
+    const res = await http.generate({ headword: "water", attempt: 1, lintErrors: [] });
+    expect(res.payload.headword).toBe("water");
+    expect(calls).toBe(2);
+  });
+
   it("writes --usage-out JSONL and logs retry reasons when --verbose is set", async () => {
     const dir = makeTempDir();
     vi.spyOn(process, "cwd").mockReturnValue(dir);
