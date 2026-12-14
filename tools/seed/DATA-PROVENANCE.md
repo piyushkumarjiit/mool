@@ -2,12 +2,16 @@
 
 Hand-maintained companion to the generated `LICENCE-AUDIT.md` (which `runSeedCli` overwrites). `official-coverage-v1.json` is not produced by `tools/seed/src/cli.ts`; its inputs and counts are recorded here.
 
-## Local Input Archive Hashes & Official Coverage (2026-12-13)
+## Local Input Archive Hashes & Official Coverage (2026-12-14)
 
-- **wordfreq** (`wordfreq-3.1.1-py3-none-any.whl`): sha256=`4b1c6ecffc6198be3396d5cf871c4423ca71c907c231348d352dd54d62b97473` (top 6,000 English words lemmatized via `spacy:en_core_web_sm`; 4,350 unique lemmas -> 3,000 seed words)
-- **kaikki_en_wiktionary** (`kaikki.org-dictionary-English.jsonl`, dump `2026-10-30`, ETag `"6ae52381-cc8420b6"`): sha256=`ce2b80e5ad1132f14cedd2f531a606e1f0c6aeab422d50515e88db13a16a59a7` (2,998 / 3,000 seed words matched in `tools/seed/kaikki-hints-v1.jsonl`)
-- **iitb_hindi_wordnet** (`cfiltnlp/IWN-En` `https://raw.githubusercontent.com/cfiltnlp/IWN-En/main/data/english-hindi-linked.tsv`): sha256=`6ffcb3d94a43acc0034b8f5d1334612ce1b7811b0c41224b66993b7b2616fa07`; exported `hwn-en-hi.tsv` sha256=`dd2f473689564cc4b9d17af9f2c413cfb3a5e90a3cd960dff7797e4f3c852057` (2,442 / 3,000 seed words matched; 902 / 1,000 Tier 1; recorded in `tools/seed/official-coverage-v1.json`)
+- **wordfreq** (`wordfreq-3.1.1-py3-none-any.whl`): sha256=`4b1c6ecffc6198be3396d5cf871c4423ca71c907c231348d352dd54d62b97473`. Frequency input: `wordfreq.top_n_list("en", 6000)`, keep tokens where `str.isalpha()` (5,903), lemmatize each token on its own with `spacy:en_core_web_sm` (`lemma_.lower()`), keep the first occurrence of each lemma with `rank` = 1-based position in the filtered token list and `pos` from spaCy (`NOUN`/`PROPN` -> `noun`, `VERB` -> `verb`, `AUX` -> `aux`, `ADJ` -> `adjective`, `ADV` -> `adverb`, others lowercased), written as JSONL (4,288 unique lemmas).
+- **kaikki_en_wiktionary** (`kaikki.org-dictionary-English.jsonl`, dump `2026-10-30`, ETag `"6ae52381-cc8420b6"`): observed sha256=`ce2b80e5ad1132f14cedd2f531a606e1f0c6aeab422d50515e88db13a16a59a7` (recorded here rather than pinned in `sources.json`, so fixture runs of the CLI against the shared manifest stay valid); 3,000 / 3,000 seed words have a hint in `tools/seed/kaikki-hints-v1.jsonl`.
+- **iitb_hindi_wordnet** (`cfiltnlp/IWN-En` `https://raw.githubusercontent.com/cfiltnlp/IWN-En/main/data/english-hindi-linked.tsv`): sha256=`6ffcb3d94a43acc0034b8f5d1334612ce1b7811b0c41224b66993b7b2616fa07`. Coverage: a seed word matches when it equals a lowercased, trimmed member of `english_synset_words` (comma-separated); its candidates are the distinct trimmed members of `hindi_synset` (comma-separated) across all matching rows. 2,484 / 3,000 seed words matched; 904 / 1,000 Tier 1; recorded in `tools/seed/official-coverage-v1.json`.
 - **cstt**: bulk download unavailable at D1 time (`AI4Bharat/Indic-Glossaries` S3 mirror `glossary-dataset-cstt.zip` returned HTTP 403; `shabd.education.gov.in` has no public bulk download); `input_sha256.cstt` is `null` in `tools/seed/official-coverage-v1.json`
+
+## Seed Regeneration
+
+`npx tsx tools/seed/src/cli.ts --wordfreq <wordfreq-lemmas.jsonl> --kaikki <kaikki.org-dictionary-English.jsonl>` regenerates `seed-words-v1.jsonl`, `kaikki-hints-v1.jsonl` and `LICENCE-AUDIT.md`. Passing `--kaikki` enables the headword filter by default (`--no-headword-filter` disables it). Frequency candidates (not curated terms) are kept only when they are dictionary headwords according to Kaikki: at least one English sense with a lexical part of speech (not `name`, `character` or `symbol`) that is not tagged as an abbreviation, initialism, acronym or form-of. Single letters other than `a`/`i` and i/v/x roman numerals are dropped, and two-letter tokens need at least 12 such senses. Excluded tokens are backfilled from the next most frequent eligible lemmas, so the tiers stay at 1,000 + 2,000. Words whose Kaikki entries are only proper names (for example `london`, `america`, `april`) are excluded; words with a genuine common sense in Kaikki (for example `google` the verb, `texas` the steamboat deck) are kept.
 
 ## Planned AI Drafting Route (Data PRs D2–D3)
 

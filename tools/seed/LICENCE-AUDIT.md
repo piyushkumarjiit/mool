@@ -7,7 +7,7 @@
 
 ## Pinned Sources
 
-- **kaikki_en_wiktionary** (2026-10-30): https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl | `CC-BY-SA-4.0` | sha256=`ce2b80e5ad1132f14cedd2f531a606e1f0c6aeab422d50515e88db13a16a59a7`
+- **kaikki_en_wiktionary** (2026-10-30): https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl | `CC-BY-SA-4.0` | sha256=`unpinned`
 - **ngsl** (1.2): https://www.newgeneralservicelist.com/word-lists | `CC-BY-SA-4.0` | sha256=`unpinned`
 - **wordfreq** (3.1.1): https://files.pythonhosted.org/packages/24/61/62835c475d69872d30689f284497853fe33fe1d6dd18f57346d13305861d/wordfreq-3.1.1-py3-none-any.whl | `CC-BY-SA-4.0` | sha256=`4b1c6ecffc6198be3396d5cf871c4423ca71c907c231348d352dd54d62b97473`
 

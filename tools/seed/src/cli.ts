@@ -14,7 +14,9 @@ import {
 } from "./licence.js";
 import {
   buildSeedList,
-  extractKaikkiHints,
+  indexKaikki,
+  isSeedHeadword,
+  kaikkiHints,
   parseFrequencyList,
   parseWordList,
   toJsonl,
@@ -32,6 +34,35 @@ export interface SeedCliOptions {
   totalCount: number;
   tier1Count: number;
   writeAudit: boolean;
+  headwordFilter?: boolean;
+}
+
+function readKaikkiIndex(path: string, headwords: string[], expectedSha: string | null) {
+  const hash = expectedSha !== null ? createHash("sha256") : null;
+  const fd = openSync(path, "r");
+  const buf = Buffer.allocUnsafe(64 * 1024);
+  const decoder = new StringDecoder("utf8");
+  let leftover = "";
+  function* iterKaikkiLines(): Generator<string> {
+    try {
+      let bytesRead: number;
+      while ((bytesRead = readSync(fd, buf, 0, buf.length, null)) > 0) {
+        const chunk = buf.subarray(0, bytesRead);
+        hash?.update(chunk);
+        const text = leftover + decoder.write(chunk);
+        const parts = text.split(/\r?\n/);
+        leftover = parts.pop() ?? "";
+        for (const line of parts) yield line;
+      }
+      const tail = leftover + decoder.end();
+      if (tail.length > 0) yield tail;
+    } finally {
+      closeSync(fd);
+    }
+  }
+  const index = indexKaikki(headwords, iterKaikkiLines());
+  if (hash) assertSha256(hash.digest("hex"), expectedSha, "kaikki");
+  return index;
 }
 
 export function runSeedCli(opts: SeedCliOptions) {
@@ -52,13 +83,27 @@ export function runSeedCli(opts: SeedCliOptions) {
     freqRaw = readFileSync(opts.wordfreqPath, "utf8");
   }
 
+  if (opts.headwordFilter && !opts.kaikkiPath)
+    throw new Error("--headword-filter requires a --kaikki path");
+  const frequencyList = parseFrequencyList(freqRaw);
+
+  const index = opts.kaikkiPath
+    ? readKaikkiIndex(
+        opts.kaikkiPath,
+        [...curated, ...frequencyList.map((i) => i.headword)],
+        manifest.sources.kaikki_en_wiktionary?.sha256 ?? null,
+      )
+    : null;
   const seedWords = buildSeedList({
     curated,
     stoplist,
-    frequencyList: parseFrequencyList(freqRaw),
+    frequencyList,
     branch: sel.branch,
     totalCount: opts.totalCount,
     tier1Count: opts.tier1Count,
+    ...(opts.headwordFilter && index
+      ? { isEligible: (w: string) => isSeedHeadword(w, index.get(w)) }
+      : {}),
   });
 
   mkdirSync(opts.outDir, { recursive: true });
@@ -66,34 +111,10 @@ export function runSeedCli(opts: SeedCliOptions) {
   writeFileSync(seedWordsPath, toJsonl(seedWords), "utf8");
 
   let kaikkiHintsPath: string | null = null;
-  let kaikkiHints = 0;
-  if (opts.kaikkiPath) {
-    const expectedSha = manifest.sources.kaikki_en_wiktionary?.sha256 ?? null;
-    const hash = expectedSha !== null ? createHash("sha256") : null;
-    const fd = openSync(opts.kaikkiPath, "r");
-    const buf = Buffer.allocUnsafe(64 * 1024);
-    const decoder = new StringDecoder("utf8");
-    let leftover = "";
-    function* iterKaikkiLines(): Generator<string> {
-      try {
-        let bytesRead: number;
-        while ((bytesRead = readSync(fd, buf, 0, buf.length, null)) > 0) {
-          const chunk = buf.subarray(0, bytesRead);
-          hash?.update(chunk);
-          const text = leftover + decoder.write(chunk);
-          const parts = text.split(/\r?\n/);
-          leftover = parts.pop() ?? "";
-          for (const line of parts) yield line;
-        }
-        const tail = leftover + decoder.end();
-        if (tail.length > 0) yield tail;
-      } finally {
-        closeSync(fd);
-      }
-    }
-    const hints = extractKaikkiHints(seedWords, iterKaikkiLines());
-    if (hash) assertSha256(hash.digest("hex"), expectedSha, "kaikki");
-    kaikkiHints = hints.length;
+  let kaikkiHintCount = 0;
+  if (index) {
+    const hints = kaikkiHints(seedWords, index);
+    kaikkiHintCount = hints.length;
     kaikkiHintsPath = resolve(opts.outDir, "kaikki-hints-v1.jsonl");
     writeFileSync(kaikkiHintsPath, toJsonl(hints), "utf8");
   }
@@ -113,7 +134,7 @@ export function runSeedCli(opts: SeedCliOptions) {
     totalWords: seedWords.length,
     tier1Words,
     tier2Words: seedWords.length - tier1Words,
-    kaikkiHints,
+    kaikkiHints: kaikkiHintCount,
     seedWordsPath,
     kaikkiHintsPath,
     auditPath,
@@ -147,6 +168,7 @@ export function parseCliArgs(argv: string[]): SeedCliOptions {
       total: { ...s, default: "3000" },
       tier1: { ...s, default: "1000" },
       audit: { type: "boolean", default: true },
+      "headword-filter": { type: "boolean" },
     },
   });
   const totalCount = parseNonNegativeInt(v.total, "total");
@@ -161,6 +183,7 @@ export function parseCliArgs(argv: string[]): SeedCliOptions {
     totalCount,
     tier1Count,
     writeAudit: v.audit,
+    headwordFilter: v["headword-filter"] ?? v.kaikki !== undefined,
   };
   if (v.ngsl) opts.ngslPath = resolve(v.ngsl);
   if (v["ngsl-licence"]) opts.ngslLicencePath = resolve(v["ngsl-licence"]);

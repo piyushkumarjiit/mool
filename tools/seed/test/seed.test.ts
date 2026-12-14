@@ -212,6 +212,139 @@ describe("tools/seed", () => {
     }
   });
 
+  it("drops non-headword frequency tokens via Kaikki and backfills from eligible lemmas", () => {
+    const tmp = mkdtempSync(join(tmpdir(), "mool-seed-filter-"));
+    try {
+      const [wf, cur, stop, k] = ["wf.txt", "cur.txt", "stop.txt", "k.jsonl"].map((f) =>
+        join(tmp, f),
+      );
+      const freq = ["t", "re", "go", "london", "iii", "water", "la", "iv", "mr", "games", "monday"];
+      writeFileSync(wf!, freq.join("\n") + "\n");
+      writeFileSync(cur!, "wifi\n");
+      writeFileSync(stop!, "the\n");
+      const goSenses = Array.from({ length: 12 }, (_, i) => ({ glosses: [`To move (${i + 1})`] }));
+      const kaikki = [
+        { word: "t", lang_code: "en", pos: "character", senses: [{ glosses: ["The letter T"] }] },
+        {
+          word: "t",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Abbreviation of ton."], tags: ["abbreviation"] }],
+        },
+        {
+          word: "re",
+          lang_code: "en",
+          pos: "prep",
+          senses: [{ glosses: ["About, regarding."] }],
+        },
+        {
+          word: "re",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["The second note of a major scale."] }],
+        },
+        { word: "go", lang_code: "en", pos: "verb", senses: goSenses },
+        {
+          word: "London",
+          lang_code: "en",
+          pos: "name",
+          senses: [{ glosses: ["The capital city of the United Kingdom."] }],
+        },
+        {
+          word: "water",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Clear liquid"] }],
+          translations: [{ lang_code: "hi", word: "पानी" }],
+        },
+        {
+          word: "la",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["The sixth note of a major scale."] }],
+        },
+        {
+          word: "IV",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Intravenous drip"], tags: ["abbreviation", "initialism"] }],
+        },
+        {
+          word: "Mr",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Mister"], tags: ["abbreviation"] }],
+        },
+        {
+          word: "games",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["plural of game"], form_of: [{ word: "game" }] }],
+        },
+        {
+          word: "Monday",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["The day of the week after Sunday."] }],
+        },
+        { word: "water", lang_code: "fr", pos: "noun", senses: [{ glosses: ["toilet"] }] },
+      ];
+      writeFileSync(k!, kaikki.map((e) => JSON.stringify(e)).join("\n") + "\n");
+      const outDir = join(tmp, "out");
+      const res = runSeedCli({
+        sourcesPath: resolve(seedDir, "sources.json"),
+        curatedPath: cur!,
+        stoplistPath: stop!,
+        wordfreqPath: wf!,
+        kaikkiPath: k!,
+        outDir,
+        totalCount: 5,
+        tier1Count: 3,
+        writeAudit: false,
+        headwordFilter: true,
+      });
+      const seed = readFileSync(join(outDir, "seed-words-v1.jsonl"), "utf8")
+        .trim()
+        .split("\n")
+        .map((l) => JSON.parse(l) as { headword: string; tier: number });
+      expect(seed.map((w) => `${w.tier}:${w.headword}`)).toEqual([
+        "1:wifi",
+        "1:go",
+        "1:water",
+        "2:monday",
+      ]);
+      expect(res).toMatchObject({ totalWords: 4, tier1Words: 3, kaikkiHints: 3 });
+      const hints = readFileSync(join(outDir, "kaikki-hints-v1.jsonl"), "utf8")
+        .trim()
+        .split("\n")
+        .map((l) => JSON.parse(l) as { headword: string; glosses: string[] });
+      expect(hints.map((h) => h.headword)).toEqual(["go", "water", "monday"]);
+      expect(hints[1]?.glosses).toEqual(["Clear liquid"]);
+
+      const unfiltered = runSeedCli({
+        sourcesPath: resolve(seedDir, "sources.json"),
+        curatedPath: cur!,
+        stoplistPath: stop!,
+        wordfreqPath: wf!,
+        kaikkiPath: k!,
+        outDir: join(tmp, "raw"),
+        totalCount: 5,
+        tier1Count: 3,
+        writeAudit: false,
+      });
+      expect(unfiltered.totalWords).toBe(5);
+
+      expect(parseCliArgs(["--kaikki", k!]).headwordFilter).toBe(true);
+      expect(parseCliArgs(["--kaikki", k!, "--no-headword-filter"]).headwordFilter).toBe(false);
+      expect(parseCliArgs([]).headwordFilter).toBe(false);
+      expect(() =>
+        runSeedCli({ ...parseCliArgs(["--wordfreq", wf!, "--headword-filter"]), outDir }),
+      ).toThrow(/requires a --kaikki path/);
+    } finally {
+      rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
   it("renders Reference Lexicon Blessings section in licence audit", () => {
     const sel = {
       branch: "wordfreq" as const,

@@ -28,11 +28,36 @@ export interface BuildSeedOptions {
   branch: FrequencyBranch;
   totalCount?: number;
   tier1Count?: number;
+  isEligible?: (headword: string) => boolean;
+}
+export interface KaikkiWordData {
+  glosses: Set<string>;
+  hindi: Set<string>;
+  coreSenses: Set<string>;
 }
 
 const HEADWORD_RE = /^[a-z]+(?:-[a-z]+)*$/;
 const TIER1_POS = new Set(["noun", "verb", "adjective"]);
 const DEVANAGARI_RE = /[\u0900-\u097F]/;
+const LEXICAL_POS = new Set([
+  "noun",
+  "verb",
+  "adj",
+  "adv",
+  "pron",
+  "prep",
+  "conj",
+  "det",
+  "intj",
+  "article",
+  "particle",
+  "num",
+  "postp",
+  "contraction",
+]);
+const NON_HEADWORD_TAGS = new Set(["abbreviation", "initialism", "acronym", "form-of"]);
+const ROMAN_NUMERAL_RE = /^[ivx]{2,}$/;
+const SHORT_WORD_MIN_CORE_SENSES = 12;
 
 export function normalizeHeadword(word: string): string {
   return word.normalize("NFC").trim().toLowerCase();
@@ -111,7 +136,10 @@ export function buildSeedList(options: BuildSeedOptions): SeedWordEntry[] {
   if (tier1.length > tier1Count)
     throw new Error(`Curated word count (${tier1.length}) exceeds tier1Count (${tier1Count})`);
   const candidates = [...rankByNorm.values()].filter(
-    (i) => !seen.has(i.headword) && !stopSet.has(i.headword),
+    (i) =>
+      !seen.has(i.headword) &&
+      !stopSet.has(i.headword) &&
+      (options.isEligible?.(i.headword) ?? true),
   );
   const deferred: FrequencyItem[] = [];
   for (const item of candidates) {
@@ -135,34 +163,64 @@ export function buildSeedList(options: BuildSeedOptions): SeedWordEntry[] {
 interface RawKaikkiLine {
   word?: string;
   lang_code?: string;
-  senses?: Array<{ glosses?: string[] }>;
+  pos?: string;
+  senses?: Array<{ glosses?: string[]; tags?: string[]; form_of?: unknown[] }>;
   translations?: Array<{ code?: string; lang_code?: string; word?: string }>;
 }
 
-export function extractKaikkiHints(
-  seedWords: SeedWordEntry[],
+export function indexKaikki(
+  headwords: Iterable<string>,
   kaikkiJsonl: string | Iterable<string>,
-): KaikkiHint[] {
-  const seedSet = new Set(seedWords.map((w) => w.headword_norm));
-  const byWord = new Map<string, { glosses: Set<string>; hindi: Set<string> }>();
+): Map<string, KaikkiWordData> {
+  const wanted = new Set([...headwords].map(normalizeHeadword));
+  const byWord = new Map<string, KaikkiWordData>();
   const lines = typeof kaikkiJsonl === "string" ? kaikkiJsonl.split(/\r?\n/) : kaikkiJsonl;
   for (const line of lines) {
     if (!line.trim()) continue;
     const entry = JSON.parse(line) as RawKaikkiLine;
     if (entry.lang_code && entry.lang_code !== "en") continue;
     const norm = entry.word ? normalizeHeadword(entry.word) : "";
-    if (!norm || !seedSet.has(norm)) continue;
-    const b = byWord.get(norm) ?? { glosses: new Set<string>(), hindi: new Set<string>() };
+    if (!norm || !wanted.has(norm)) continue;
+    const b = byWord.get(norm) ?? {
+      glosses: new Set<string>(),
+      hindi: new Set<string>(),
+      coreSenses: new Set<string>(),
+    };
     byWord.set(norm, b);
-    for (const s of entry.senses ?? [])
-      for (const g of s.glosses ?? []) if (g.trim()) b.glosses.add(g.normalize("NFC").trim());
+    const lexical = LEXICAL_POS.has(entry.pos ?? "");
+    for (const s of entry.senses ?? []) {
+      const core =
+        lexical &&
+        !(s.form_of?.length ?? 0) &&
+        !(s.tags ?? []).some((t) => NON_HEADWORD_TAGS.has(t));
+      for (const g of s.glosses ?? []) {
+        if (!g.trim()) continue;
+        const gloss = g.normalize("NFC").trim();
+        b.glosses.add(gloss);
+        if (core) b.coreSenses.add(gloss);
+      }
+    }
     for (const tr of entry.translations ?? []) {
       if ((tr.lang_code ?? tr.code) === "hi" && tr.word && DEVANAGARI_RE.test(tr.word))
         b.hindi.add(tr.word.normalize("NFC").trim());
     }
   }
+  return byWord;
+}
+
+export function isSeedHeadword(headword: string, kaikki: KaikkiWordData | undefined): boolean {
+  if (headword.length === 1 && headword !== "a" && headword !== "i") return false;
+  if (ROMAN_NUMERAL_RE.test(headword)) return false;
+  const core = kaikki?.coreSenses.size ?? 0;
+  return headword.length <= 2 ? core >= SHORT_WORD_MIN_CORE_SENSES : core > 0;
+}
+
+export function kaikkiHints(
+  seedWords: SeedWordEntry[],
+  index: Map<string, KaikkiWordData>,
+): KaikkiHint[] {
   return seedWords.flatMap((s) => {
-    const b = byWord.get(s.headword_norm);
+    const b = index.get(s.headword_norm);
     return b
       ? [
           {
@@ -176,6 +234,19 @@ export function extractKaikkiHints(
         ]
       : [];
   });
+}
+
+export function extractKaikkiHints(
+  seedWords: SeedWordEntry[],
+  kaikkiJsonl: string | Iterable<string>,
+): KaikkiHint[] {
+  return kaikkiHints(
+    seedWords,
+    indexKaikki(
+      seedWords.map((w) => w.headword_norm),
+      kaikkiJsonl,
+    ),
+  );
 }
 
 export function toJsonl(rows: readonly unknown[]): string {
