@@ -26,6 +26,7 @@ export interface SeedCliOptions {
   sourcesPath: string;
   curatedPath: string;
   stoplistPath: string;
+  denylistPath?: string;
   ngslPath?: string;
   ngslLicencePath?: string;
   wordfreqPath?: string;
@@ -68,7 +69,10 @@ function readKaikkiIndex(path: string, headwords: string[], expectedSha: string 
 export function runSeedCli(opts: SeedCliOptions) {
   const manifest = JSON.parse(readFileSync(opts.sourcesPath, "utf8")) as SourcesManifest;
   const curated = parseWordList(readFileSync(opts.curatedPath, "utf8"));
-  const stoplist = parseWordList(readFileSync(opts.stoplistPath, "utf8"));
+  const stoplist = [
+    ...parseWordList(readFileSync(opts.stoplistPath, "utf8")),
+    ...(opts.denylistPath ? parseWordList(readFileSync(opts.denylistPath, "utf8")) : []),
+  ];
   const ngslRaw = opts.ngslPath ? readFileSync(opts.ngslPath, "utf8") : null;
   const ngslLic = opts.ngslLicencePath ? readFileSync(opts.ngslLicencePath, "utf8") : null;
   const sel = selectFrequencyBranch(manifest, ngslLic, ngslRaw !== null);
@@ -160,6 +164,7 @@ export function parseCliArgs(argv: string[]): SeedCliOptions {
       sources: { ...s, default: "tools/seed/sources.json" },
       curated: { ...s, default: "tools/seed/curated-everyday-terms.txt" },
       stoplist: { ...s, default: "tools/seed/stoplist-function-words.txt" },
+      denylist: { ...s, default: "tools/seed/data/proper-name-denylist.txt" },
       ngsl: s,
       "ngsl-licence": s,
       wordfreq: s,
@@ -179,6 +184,7 @@ export function parseCliArgs(argv: string[]): SeedCliOptions {
     sourcesPath: resolve(v.sources),
     curatedPath: resolve(v.curated),
     stoplistPath: resolve(v.stoplist),
+    denylistPath: resolve(v.denylist),
     outDir: resolve(v["out-dir"]),
     totalCount,
     tier1Count,

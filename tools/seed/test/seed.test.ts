@@ -232,7 +232,8 @@ describe("tools/seed", () => {
         "monday",
         "george",
         "david",
-        "china",
+        "june",
+        "rose",
       ];
       writeFileSync(wf!, freq.join("\n") + "\n");
       writeFileSync(cur!, "wifi\n");
@@ -315,16 +316,28 @@ describe("tools/seed", () => {
           senses: [{ glosses: ["The second king of Israel."] }],
         },
         {
-          word: "China",
+          word: "June",
           lang_code: "en",
           pos: "name",
-          senses: [{ glosses: ["A country in East Asia."] }],
+          senses: [{ glosses: ["The sixth month of the Gregorian calendar."] }],
         },
         {
-          word: "china",
+          word: "june",
+          lang_code: "en",
+          pos: "verb",
+          senses: [{ glosses: ["To rush."], tags: ["Southern-US", "dated", "slang"] }],
+        },
+        {
+          word: "Rose",
+          lang_code: "en",
+          pos: "name",
+          senses: [{ glosses: ["A female given name."] }],
+        },
+        {
+          word: "rose",
           lang_code: "en",
           pos: "noun",
-          senses: [{ glosses: ["Porcelain tableware."] }],
+          senses: [{ glosses: ["A shrub of the genus Rosa, or its flower."] }],
         },
         { word: "water", lang_code: "fr", pos: "noun", senses: [{ glosses: ["toilet"] }] },
       ];
@@ -350,16 +363,16 @@ describe("tools/seed", () => {
         "1:wifi",
         "1:go",
         "1:water",
-        "2:china",
+        "2:rose",
       ]);
       expect(res).toMatchObject({ totalWords: 4, tier1Words: 3, kaikkiHints: 3 });
       const hints = readFileSync(join(outDir, "kaikki-hints-v1.jsonl"), "utf8")
         .trim()
         .split("\n")
         .map((l) => JSON.parse(l) as { headword: string; glosses: string[] });
-      expect(hints.map((h) => h.headword)).toEqual(["go", "water", "china"]);
+      expect(hints.map((h) => h.headword)).toEqual(["go", "water", "rose"]);
       expect(hints[1]?.glosses).toEqual(["Clear liquid"]);
-      expect(hints[2]?.glosses).toEqual(["Porcelain tableware."]);
+      expect(hints[2]?.glosses).toEqual(["A shrub of the genus Rosa, or its flower."]);
 
       const unfiltered = runSeedCli({
         sourcesPath: resolve(seedDir, "sources.json"),
@@ -380,6 +393,70 @@ describe("tools/seed", () => {
       expect(() =>
         runSeedCli({ ...parseCliArgs(["--wordfreq", wf!, "--headword-filter"]), outDir }),
       ).toThrow(/requires a --kaikki path/);
+    } finally {
+      rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
+  it("drops reviewed proper-name denylist tokens from every tier and keeps common homographs", () => {
+    const tmp = mkdtempSync(join(tmpdir(), "mool-seed-deny-"));
+    try {
+      const names = [
+        "john",
+        "york",
+        "david",
+        "china",
+        "george",
+        "paul",
+        "jesus",
+        "texas",
+        "facebook",
+        "google",
+        "microsoft",
+      ];
+      const freq = [...names, "rose", "may", "water"];
+      const [wf, cur, stop, k] = ["wf.txt", "cur.txt", "stop.txt", "k.jsonl"].map((f) =>
+        join(tmp, f),
+      );
+      writeFileSync(wf!, freq.join("\n") + "\n");
+      writeFileSync(cur!, "");
+      writeFileSync(stop!, "the\n");
+      writeFileSync(
+        k!,
+        freq
+          .map((w) =>
+            JSON.stringify({
+              word: w,
+              lang_code: "en",
+              pos: "noun",
+              senses: [{ glosses: [`A common sense of ${w}.`] }],
+            }),
+          )
+          .join("\n") + "\n",
+      );
+      const base = {
+        sourcesPath: resolve(seedDir, "sources.json"),
+        curatedPath: cur!,
+        stoplistPath: stop!,
+        denylistPath: resolve(seedDir, "data/proper-name-denylist.txt"),
+        wordfreqPath: wf!,
+        kaikkiPath: k!,
+        totalCount: 20,
+        tier1Count: 2,
+        writeAudit: false,
+      };
+      for (const headwordFilter of [true, false]) {
+        const outDir = join(tmp, `out-${headwordFilter}`);
+        runSeedCli({ ...base, outDir, headwordFilter });
+        const seed = readFileSync(join(outDir, "seed-words-v1.jsonl"), "utf8")
+          .trim()
+          .split("\n")
+          .map((l) => (JSON.parse(l) as { headword: string }).headword);
+        expect(seed).toEqual(["rose", "may", "water"]);
+      }
+      expect(parseCliArgs([]).denylistPath).toBe(
+        resolve("tools/seed/data/proper-name-denylist.txt"),
+      );
     } finally {
       rmSync(tmp, { recursive: true, force: true });
     }

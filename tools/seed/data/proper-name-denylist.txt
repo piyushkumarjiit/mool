@@ -1,0 +1,16 @@
+# Reviewed proper-name denylist for the seed list.
+# Tokens here rank high in wordfreq because of a person, place, or brand name, and
+# their lowercase Wiktionary senses are fringe homographs (for example `john`, `paul`, `york`).
+# runSeedCli drops these tokens from every tier, like stoplist entries.
+# One lowercase token per line, sorted; lines starting with # are comments.
+china
+david
+facebook
+george
+google
+jesus
+john
+microsoft
+paul
+texas
+york

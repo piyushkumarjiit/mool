@@ -34,6 +34,8 @@ export interface KaikkiWordData {
   glosses: Set<string>;
   hindi: Set<string>;
   coreSenses: Set<string>;
+  commonSenses: Set<string>;
+  properName: boolean;
 }
 
 const HEADWORD_RE = /^[a-z]+(?:-[a-z]+)*$/;
@@ -56,6 +58,7 @@ const LEXICAL_POS = new Set([
   "contraction",
 ]);
 const NON_HEADWORD_TAGS = new Set(["abbreviation", "initialism", "acronym", "form-of", "letter"]);
+const MINOR_SENSE_TAGS = new Set(["rare", "obsolete", "archaic", "dated"]);
 const ROMAN_NUMERAL_RE = /^[ivx]{2,}$/;
 const SHORT_WORD_MIN_CORE_SENSES = 12;
 
@@ -179,25 +182,34 @@ export function indexKaikki(
     if (!line.trim()) continue;
     const entry = JSON.parse(line) as RawKaikkiLine;
     if (entry.lang_code && entry.lang_code !== "en") continue;
-    const norm = entry.word?.normalize("NFC").trim() ?? "";
-    if (!norm || norm !== norm.toLowerCase() || !wanted.has(norm)) continue;
+    const word = entry.word?.normalize("NFC").trim() ?? "";
+    const norm = word.toLowerCase();
+    if (!word || !wanted.has(norm)) continue;
     const b = byWord.get(norm) ?? {
       glosses: new Set<string>(),
       hindi: new Set<string>(),
       coreSenses: new Set<string>(),
+      commonSenses: new Set<string>(),
+      properName: false,
     };
     byWord.set(norm, b);
+    if (word !== norm) {
+      if (entry.pos === "name") b.properName = true;
+      continue;
+    }
     const lexical = LEXICAL_POS.has(entry.pos ?? "");
     for (const s of entry.senses ?? []) {
       const core =
         lexical &&
         !(s.form_of?.length ?? 0) &&
         !(s.tags ?? []).some((t) => NON_HEADWORD_TAGS.has(t));
+      const common = core && !(s.tags ?? []).some((t) => MINOR_SENSE_TAGS.has(t));
       for (const g of s.glosses ?? []) {
         if (!g.trim()) continue;
         const gloss = g.normalize("NFC").trim();
         b.glosses.add(gloss);
         if (core) b.coreSenses.add(gloss);
+        if (common) b.commonSenses.add(gloss);
       }
     }
     for (const tr of entry.translations ?? []) {
@@ -211,6 +223,7 @@ export function indexKaikki(
 export function isSeedHeadword(headword: string, kaikki: KaikkiWordData | undefined): boolean {
   if (headword.length === 1 && headword !== "a" && headword !== "i") return false;
   if (ROMAN_NUMERAL_RE.test(headword)) return false;
+  if (kaikki?.properName && kaikki.commonSenses.size === 0) return false;
   const core = kaikki?.coreSenses.size ?? 0;
   return headword.length <= 2 ? core >= SHORT_WORD_MIN_CORE_SENSES : core > 0;
 }
@@ -221,7 +234,7 @@ export function kaikkiHints(
 ): KaikkiHint[] {
   return seedWords.flatMap((s) => {
     const b = index.get(s.headword_norm);
-    return b
+    return b && b.glosses.size > 0
       ? [
           {
             headword: s.headword,
