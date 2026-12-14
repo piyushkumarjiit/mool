@@ -55,7 +55,7 @@ const LEXICAL_POS = new Set([
   "postp",
   "contraction",
 ]);
-const NON_HEADWORD_TAGS = new Set(["abbreviation", "initialism", "acronym", "form-of"]);
+const NON_HEADWORD_TAGS = new Set(["abbreviation", "initialism", "acronym", "form-of", "letter"]);
 const ROMAN_NUMERAL_RE = /^[ivx]{2,}$/;
 const SHORT_WORD_MIN_CORE_SENSES = 12;
 
@@ -179,8 +179,8 @@ export function indexKaikki(
     if (!line.trim()) continue;
     const entry = JSON.parse(line) as RawKaikkiLine;
     if (entry.lang_code && entry.lang_code !== "en") continue;
-    const norm = entry.word ? normalizeHeadword(entry.word) : "";
-    if (!norm || !wanted.has(norm)) continue;
+    const norm = entry.word?.normalize("NFC").trim() ?? "";
+    if (!norm || norm !== norm.toLowerCase() || !wanted.has(norm)) continue;
     const b = byWord.get(norm) ?? {
       glosses: new Set<string>(),
       hindi: new Set<string>(),

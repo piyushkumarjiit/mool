@@ -218,7 +218,22 @@ describe("tools/seed", () => {
       const [wf, cur, stop, k] = ["wf.txt", "cur.txt", "stop.txt", "k.jsonl"].map((f) =>
         join(tmp, f),
       );
-      const freq = ["t", "re", "go", "london", "iii", "water", "la", "iv", "mr", "games", "monday"];
+      const freq = [
+        "t",
+        "re",
+        "go",
+        "london",
+        "iii",
+        "water",
+        "la",
+        "iv",
+        "mr",
+        "games",
+        "monday",
+        "george",
+        "david",
+        "china",
+      ];
       writeFileSync(wf!, freq.join("\n") + "\n");
       writeFileSync(cur!, "wifi\n");
       writeFileSync(stop!, "the\n");
@@ -287,6 +302,30 @@ describe("tools/seed", () => {
           pos: "noun",
           senses: [{ glosses: ["The day of the week after Sunday."] }],
         },
+        {
+          word: "George",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["The letter G in the ICAO spelling alphabet."] }],
+        },
+        {
+          word: "David",
+          lang_code: "en",
+          pos: "name",
+          senses: [{ glosses: ["The second king of Israel."] }],
+        },
+        {
+          word: "China",
+          lang_code: "en",
+          pos: "name",
+          senses: [{ glosses: ["A country in East Asia."] }],
+        },
+        {
+          word: "china",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Porcelain tableware."] }],
+        },
         { word: "water", lang_code: "fr", pos: "noun", senses: [{ glosses: ["toilet"] }] },
       ];
       writeFileSync(k!, kaikki.map((e) => JSON.stringify(e)).join("\n") + "\n");
@@ -311,15 +350,16 @@ describe("tools/seed", () => {
         "1:wifi",
         "1:go",
         "1:water",
-        "2:monday",
+        "2:china",
       ]);
       expect(res).toMatchObject({ totalWords: 4, tier1Words: 3, kaikkiHints: 3 });
       const hints = readFileSync(join(outDir, "kaikki-hints-v1.jsonl"), "utf8")
         .trim()
         .split("\n")
         .map((l) => JSON.parse(l) as { headword: string; glosses: string[] });
-      expect(hints.map((h) => h.headword)).toEqual(["go", "water", "monday"]);
+      expect(hints.map((h) => h.headword)).toEqual(["go", "water", "china"]);
       expect(hints[1]?.glosses).toEqual(["Clear liquid"]);
+      expect(hints[2]?.glosses).toEqual(["Porcelain tableware."]);
 
       const unfiltered = runSeedCli({
         sourcesPath: resolve(seedDir, "sources.json"),
