@@ -212,6 +212,293 @@ describe("tools/seed", () => {
     }
   });
 
+  it("drops non-headword frequency tokens via Kaikki and backfills from eligible lemmas", () => {
+    const tmp = mkdtempSync(join(tmpdir(), "mool-seed-filter-"));
+    try {
+      const [wf, cur, stop, k] = ["wf.txt", "cur.txt", "stop.txt", "k.jsonl"].map((f) =>
+        join(tmp, f),
+      );
+      const freq = [
+        "t",
+        "re",
+        "go",
+        "london",
+        "iii",
+        "water",
+        "la",
+        "iv",
+        "mr",
+        "games",
+        "monday",
+        "george",
+        "david",
+        "june",
+        "rose",
+        "favorite",
+        "gules",
+        "washington",
+      ];
+      writeFileSync(wf!, freq.join("\n") + "\n");
+      writeFileSync(cur!, "wifi\n");
+      writeFileSync(stop!, "the\n");
+      const goSenses = Array.from({ length: 12 }, (_, i) => ({ glosses: [`To move (${i + 1})`] }));
+      const kaikki = [
+        { word: "t", lang_code: "en", pos: "character", senses: [{ glosses: ["The letter T"] }] },
+        {
+          word: "t",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Abbreviation of ton."], tags: ["abbreviation"] }],
+        },
+        {
+          word: "re",
+          lang_code: "en",
+          pos: "prep",
+          senses: [{ glosses: ["About, regarding."] }],
+        },
+        {
+          word: "re",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["The second note of a major scale."] }],
+        },
+        { word: "go", lang_code: "en", pos: "verb", senses: goSenses },
+        {
+          word: "London",
+          lang_code: "en",
+          pos: "name",
+          senses: [{ glosses: ["The capital city of the United Kingdom."] }],
+        },
+        {
+          word: "water",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Clear liquid"] }],
+          translations: [{ lang_code: "hi", word: "पानी" }],
+        },
+        {
+          word: "la",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["The sixth note of a major scale."] }],
+        },
+        {
+          word: "IV",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Intravenous drip"], tags: ["abbreviation", "initialism"] }],
+        },
+        {
+          word: "Mr",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Mister"], tags: ["abbreviation"] }],
+        },
+        {
+          word: "games",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["plural of game"], form_of: [{ word: "game" }] }],
+        },
+        {
+          word: "Monday",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["The day of the week after Sunday."] }],
+        },
+        {
+          word: "George",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["The letter G in the ICAO spelling alphabet."] }],
+        },
+        {
+          word: "David",
+          lang_code: "en",
+          pos: "name",
+          senses: [{ glosses: ["The second king of Israel."] }],
+        },
+        {
+          word: "June",
+          lang_code: "en",
+          pos: "name",
+          senses: [{ glosses: ["The sixth month of the Gregorian calendar."] }],
+        },
+        {
+          word: "june",
+          lang_code: "en",
+          pos: "verb",
+          senses: [{ glosses: ["To rush."], tags: ["Southern-US", "dated", "slang"] }],
+        },
+        {
+          word: "Rose",
+          lang_code: "en",
+          pos: "name",
+          senses: [{ glosses: ["A female given name."] }],
+        },
+        {
+          word: "rose",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["A shrub of the genus Rosa, or its flower."] }],
+        },
+        {
+          word: "favorite",
+          lang_code: "en",
+          pos: "adj",
+          senses: [
+            {
+              glosses: ["US standard spelling of favourite."],
+              tags: ["US", "alt-of", "standard"],
+              alt_of: [{ word: "favourite" }],
+            },
+          ],
+        },
+        {
+          word: "gules",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["The colour red."], topics: ["heraldry"] }],
+        },
+        {
+          word: "washington",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Synonym of agawan base (a team game)"], tags: ["uncountable"] }],
+        },
+        { word: "water", lang_code: "fr", pos: "noun", senses: [{ glosses: ["toilet"] }] },
+      ];
+      writeFileSync(k!, kaikki.map((e) => JSON.stringify(e)).join("\n") + "\n");
+      const outDir = join(tmp, "out");
+      const res = runSeedCli({
+        sourcesPath: resolve(seedDir, "sources.json"),
+        curatedPath: cur!,
+        stoplistPath: stop!,
+        wordfreqPath: wf!,
+        kaikkiPath: k!,
+        outDir,
+        totalCount: 5,
+        tier1Count: 3,
+        writeAudit: false,
+        headwordFilter: true,
+      });
+      const seed = readFileSync(join(outDir, "seed-words-v1.jsonl"), "utf8")
+        .trim()
+        .split("\n")
+        .map((l) => JSON.parse(l) as { headword: string; tier: number });
+      expect(seed.map((w) => `${w.tier}:${w.headword}`)).toEqual([
+        "1:wifi",
+        "1:go",
+        "1:water",
+        "2:rose",
+      ]);
+      expect(res).toMatchObject({ totalWords: 4, tier1Words: 3, kaikkiHints: 3 });
+      const hints = readFileSync(join(outDir, "kaikki-hints-v1.jsonl"), "utf8")
+        .trim()
+        .split("\n")
+        .map((l) => JSON.parse(l) as { headword: string; glosses: string[] });
+      expect(hints.map((h) => h.headword)).toEqual(["go", "water", "rose"]);
+      expect(hints[1]?.glosses).toEqual(["Clear liquid"]);
+      expect(hints[2]?.glosses).toEqual(["A shrub of the genus Rosa, or its flower."]);
+
+      const unfiltered = runSeedCli({
+        sourcesPath: resolve(seedDir, "sources.json"),
+        curatedPath: cur!,
+        stoplistPath: stop!,
+        wordfreqPath: wf!,
+        kaikkiPath: k!,
+        outDir: join(tmp, "raw"),
+        totalCount: 5,
+        tier1Count: 3,
+        writeAudit: false,
+      });
+      expect(unfiltered.totalWords).toBe(5);
+
+      expect(parseCliArgs(["--kaikki", k!]).headwordFilter).toBe(true);
+      expect(parseCliArgs(["--kaikki", k!, "--no-headword-filter"]).headwordFilter).toBe(false);
+      expect(parseCliArgs([]).headwordFilter).toBe(false);
+      expect(() =>
+        runSeedCli({ ...parseCliArgs(["--wordfreq", wf!, "--headword-filter"]), outDir }),
+      ).toThrow(/requires a --kaikki path/);
+    } finally {
+      rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
+  it("drops reviewed proper-name denylist tokens from every tier and keeps common homographs", () => {
+    const tmp = mkdtempSync(join(tmpdir(), "mool-seed-deny-"));
+    try {
+      const names = [
+        "john",
+        "york",
+        "david",
+        "china",
+        "george",
+        "paul",
+        "jesus",
+        "texas",
+        "facebook",
+        "google",
+        "microsoft",
+        "india",
+        "washington",
+        "canada",
+        "barry",
+        "peter",
+        "steve",
+        "joe",
+        "jim",
+        "victoria",
+        "lee",
+      ];
+      const freq = [...names, "rose", "may", "bill", "water"];
+      const [wf, cur, stop, k] = ["wf.txt", "cur.txt", "stop.txt", "k.jsonl"].map((f) =>
+        join(tmp, f),
+      );
+      writeFileSync(wf!, freq.join("\n") + "\n");
+      writeFileSync(cur!, "");
+      writeFileSync(stop!, "the\n");
+      writeFileSync(
+        k!,
+        freq
+          .map((w) =>
+            JSON.stringify({
+              word: w,
+              lang_code: "en",
+              pos: "noun",
+              senses: [{ glosses: [`A common sense of ${w}.`] }],
+            }),
+          )
+          .join("\n") + "\n",
+      );
+      const base = {
+        sourcesPath: resolve(seedDir, "sources.json"),
+        curatedPath: cur!,
+        stoplistPath: stop!,
+        denylistPath: resolve(seedDir, "data/proper-name-denylist.txt"),
+        wordfreqPath: wf!,
+        kaikkiPath: k!,
+        totalCount: 30,
+        tier1Count: 2,
+        writeAudit: false,
+      };
+      for (const headwordFilter of [true, false]) {
+        const outDir = join(tmp, `out-${headwordFilter}`);
+        runSeedCli({ ...base, outDir, headwordFilter });
+        const seed = readFileSync(join(outDir, "seed-words-v1.jsonl"), "utf8")
+          .trim()
+          .split("\n")
+          .map((l) => (JSON.parse(l) as { headword: string }).headword);
+        expect(seed).toEqual(["rose", "may", "bill", "water"]);
+      }
+      expect(parseCliArgs([]).denylistPath).toBe(
+        resolve("tools/seed/data/proper-name-denylist.txt"),
+      );
+    } finally {
+      rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
   it("renders Reference Lexicon Blessings section in licence audit", () => {
     const sel = {
       branch: "wordfreq" as const,
