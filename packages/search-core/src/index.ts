@@ -25,9 +25,14 @@ interface IndexedEntry {
 
 const TOKEN_SPLIT_RE = /[\s,.;:!?()[\]"'/|।-]+/;
 
-/** Normalize query or headword with Unicode NFC and case-folding. */
+/** Normalize query or headword with Latin diacritic folding, Unicode NFC, and case-folding. */
 export function normalizeQuery(input: string): string {
-  return input.trim().normalize("NFC").toLowerCase();
+  return input
+    .trim()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .normalize("NFC")
+    .toLowerCase();
 }
 
 function tokenize(input: string): string[] {

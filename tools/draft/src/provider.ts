@@ -5,17 +5,35 @@ import type {
   DraftProviderResponse,
   JsonMode,
   OfficialHintRecord,
+  ReasoningEffort,
 } from "./types.js";
+
+// --- COINAGE POLICY (Option A: allow established naturalized Devanagari loanwords when no attested Hindi term exists; replace this block to switch to Option B) ---
+const COINAGE_POLICY_BLOCK = [
+  "Coinage policy (Option A): Forbid invented calques (e.g., never coin 'सार्वजनिक यात्री वाहन', 'जाल अवलोकनकर्ता', 'छायाचित्र यंत्र', 'रेखीय संकेत', or 'आवेशक').",
+  "Prefer attested standard Hindi terms whenever they exist in real usage (e.g., खाता, संतुलन, अधिकोष, विद्युत कोश, रोगी वाहन, अनुप्रयोग, आरक्षण, बीजक, विज्ञापन, प्रमाणपत्र).",
+  "When no attested non-loan Hindi term exists in real usage for a modern tech/transport concept, use the established naturalized Devanagari loanword (e.g., बस, कैमरा, ब्राउज़र, बारकोड, ब्लूटूथ, चार्जर) as formal_hindi.devanagari and omit that word from also_heard.",
+  "Few-shot examples:",
+  '1) Attested formal noun ("account"): {"payload":{"schema_version":1,"headword":"account","senses":[{"sense_id":"s1","sense_order":1,"pos":"noun","english_gloss":"a financial record or bank account","formal_hindi":{"devanagari":"खाता","transliteration_simple":"khata","gender":"m"},"alt_formal_hindi":[{"devanagari":"लेखा","transliteration_simple":"lekha","gender":"m"}],"also_heard":[{"devanagari":"अकाउंट","roman":"account","kind":"english_loan","note":"Very common in urban banking."},{"devanagari":"हिसाब","roman":"hisaab","kind":"everyday","note":"Common for everyday expenses."}],"example":{"hindi_devanagari":"उसने बैंक से अलग नया खाता खोला।","hindi_transliteration_simple":"usne bank se alag naya khata khola.","english":"He opened a separate new account."},"usage_note":"Standard term for a bank or ledger account."}]},"draftConfidence":"high","reviewerFlag":null}',
+  '2) Modern loanword noun ("camera"): {"payload":{"schema_version":1,"headword":"camera","senses":[{"sense_id":"s1","sense_order":1,"pos":"noun","english_gloss":"a device for taking photographs or recording video","formal_hindi":{"devanagari":"कैमरा","transliteration_simple":"camera","gender":"m"},"alt_formal_hindi":[],"also_heard":[],"example":{"hindi_devanagari":"यह नया कैमरा बहुत हल्का है।","hindi_transliteration_simple":"yah naya camera bahut halka hai.","english":"This new camera is very light."},"usage_note":"Naturalized loanword; universally used in Hindi."}]},"draftConfidence":"high","reviewerFlag":null}',
+].join("\n");
+// --- END COINAGE POLICY ---
 
 const SYSTEM_PROMPT = [
   "You are a bilingual English-to-Hindi lexicographer building Mool, an open CC BY-SA 4.0 everyday dictionary.",
   'Return strictly a JSON object with keys "payload", "draftConfidence" ("high" | "medium" | "low"), and "reviewerFlag" (string or null).',
-  "Schema rules for payload: schema_version: 1, headword, senses (1-3 common everyday senses, sense_id s1..s3, sense_order 1..3, pos, english_gloss, formal_hindi {devanagari, transliteration_simple, gender: 'm'|'f'|'mf' for nouns else null}, alt_formal_hindi, also_heard [{devanagari, roman, kind: 'everyday'|'english_loan', note}], example {hindi_devanagari, hindi_transliteration_simple, english}, usage_note).",
+  "Schema rules for payload: schema_version: 1, headword, senses (1-3 genuinely everyday senses only, sense_id s1..s3, sense_order 1..3, pos, english_gloss, formal_hindi {devanagari, transliteration_simple, gender: 'm'|'f'|'mf' for nouns else null}, alt_formal_hindi, also_heard [{devanagari, roman, kind: 'everyday'|'english_loan', note}], example {hindi_devanagari, hindi_transliteration_simple, english}, usage_note).",
+  "alt_formal_hindi shape: Array of {devanagari, transliteration_simple, gender} (same gender rule as formal_hindi: 'm'|'f'|'mf' for nouns, null for non-nouns) or [] — never null, never strings.",
+  "also_heard uniqueness: also_heard[].devanagari must differ from formal_hindi.devanagari AND from every alt_formal_hindi[].devanagari; if the formal term is already the sole everyday word, return also_heard: [].",
+  "English-only prose: Write english_gloss, usage_note, also_heard[].note, example.english, and reviewerFlag strictly in English (you may quote a Hindi word in Devanagari inside English prose, but never write full sentences or notes in Hindi).",
+  "Plain-ASCII transliteration: Use plain ASCII only (zero IAST diacritics such as ā ī ū ṛ ṣ ṭ ḍ ṇ ś ṃ; only characters 0x20-0x7E) for transliteration_simple, hindi_transliteration_simple, and also_heard[].roman. Use lowercase and a consistent scheme ('aa' for आ only where helpful or plain 'a', 'sh' for श/ष, 'ch'/'chh', 'gya'/'jya' not 'jna', consistent 'v'/'w'), and end hindi_transliteration_simple with '.'.",
+  "Sense discipline: Emit 1-3 genuinely everyday senses only; emit 1 sense when only 1 sense is everyday. Explicitly ignore rare, archaic, historical, military, legal, or niche technical glosses in Kaikki hints.",
   "Formal Hindi rules: standard Devanagari only (no Latin chars/digits/URLs/HTML), natural formal Hindi example sentence containing zero english_loan forms and zero Latin characters.",
   "Rule A (Primary guide): For each everyday sense's formal_hindi.devanagari, prefer an attested candidate from the CSTT / IITB Hindi WordNet list whenever one accurately fits that sense (Both > CSTT for formal/official/modern > IITB Hindi WordNet for general everyday).",
-  "Rule B (No Hinglish in formal_hindi): Never put an English loanword transliteration in formal_hindi when an attested Hindi term exists; put everyday spoken equivalents in also_heard[kind='everyday'] and loanwords in also_heard[kind='english_loan'].",
+  "Rule B (No Hinglish when attested term exists): Put everyday spoken equivalents in also_heard[kind='everyday'] and loanwords in also_heard[kind='english_loan'].",
   "Rule C (No forced wrong-domain match): If reference candidates only contain a hyper-specialized technical/archaic term that does not fit the everyday sense, choose the accurate standard formal Hindi term instead.",
   "Rule D (Original prose only): Write original english_gloss, example sentences, and usage_note; never copy text from any reference glossary.",
+  COINAGE_POLICY_BLOCK,
 ].join("\n");
 
 export type FakeProviderHook = (
@@ -74,7 +92,9 @@ export function formatOfficialCandidatesBlock(hint?: OfficialHintRecord): string
     s.sources.includes(src);
   const both = hint.candidates.filter((c) => has(c, "cstt") && has(c, "iitb_hindi_wordnet"));
   const csttOnly = hint.candidates.filter((c) => has(c, "cstt") && !has(c, "iitb_hindi_wordnet"));
-  const hwnOnly = hint.candidates.filter((c) => has(c, "iitb_hindi_wordnet") && !has(c, "cstt"));
+  const hwnOnly = hint.candidates
+    .filter((c) => has(c, "iitb_hindi_wordnet") && !has(c, "cstt"))
+    .slice(0, 12);
   const lines = ["OFFICIAL REFERENCE CANDIDATES:"];
   if (both.length)
     lines.push(`- Both CSTT & IITB Hindi WordNet: ${both.map((c) => c.devanagari).join(", ")}`);
@@ -111,11 +131,19 @@ function parseRetryAfterMs(header: string | null): number | null {
   return Number.isFinite(ts) ? Math.min(Math.max(0, ts - Date.now()), 60_000) : null;
 }
 
+export class QuotaExceededError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = "QuotaExceededError";
+  }
+}
+
 export interface HttpProviderConfig {
   apiUrl: string;
   model: string;
   apiKey?: string;
   jsonMode?: JsonMode;
+  reasoningEffort?: ReasoningEffort;
   maxHttpRetries?: number;
   fetchFn?: typeof fetch;
   sleepFn?: (ms: number) => Promise<void>;
@@ -151,6 +179,7 @@ export class HttpChatDraftProvider implements DraftProvider {
         ],
       };
       if (sendFormat) body["response_format"] = { type: "json_object" };
+      if (this.cfg.reasoningEffort) body["reasoning_effort"] = this.cfg.reasoningEffort;
 
       const res = await fetchFn(this.cfg.apiUrl, {
         method: "POST",
@@ -166,6 +195,12 @@ export class HttpChatDraftProvider implements DraftProvider {
         }
         throw new Error(`Provider HTTP 400`);
       }
+      if (res.status === 429) {
+        const errText = await res.text().catch(() => "");
+        if (/quota|exceeded|insufficient|budget/i.test(errText)) {
+          throw new QuotaExceededError(`Provider HTTP 429 (quota): ${errText.slice(0, 200)}`);
+        }
+      }
       if ((res.status === 429 || res.status >= 500) && attempt < maxRetries) {
         const retryMs =
           parseRetryAfterMs(res.headers.get("retry-after")) ??
@@ -178,8 +213,13 @@ export class HttpChatDraftProvider implements DraftProvider {
   }
 
   async generate(req: DraftProviderRequest): Promise<DraftProviderResponse> {
+    const t0 = Date.now();
     const res = await this.postWithBackoff(buildUserPrompt(req));
-    const body = (await res.json()) as { choices?: Array<{ message?: { content?: string } }> };
+    const body = (await res.json()) as {
+      choices?: Array<{ message?: { content?: string } }>;
+      usage?: Record<string, unknown>;
+    };
+    const ms = Date.now() - t0;
     const content = body.choices?.[0]?.message?.content;
     if (!content) throw new Error("Provider response missing message content");
     const parsed = JSON.parse(stripJsonFences(content)) as Partial<DraftProviderResponse>;
@@ -195,6 +235,8 @@ export class HttpChatDraftProvider implements DraftProvider {
       draftConfidence: parsed.draftConfidence ?? "medium",
       reviewerFlag: parsed.reviewerFlag ?? null,
       authorModel: `${this.cfg.model}@draft-v3`,
+      ms,
+      ...(body.usage ? { usage: body.usage } : {}),
     };
   }
 }
@@ -243,7 +285,26 @@ export function createProviderFromEnv(
     if (rawJsonMode !== "auto" && rawJsonMode !== "json_object" && rawJsonMode !== "prompt") {
       throw new Error(`Invalid MOOL_DRAFT_JSON_MODE: ${rawJsonMode}`);
     }
-    return new HttpChatDraftProvider({ apiUrl, model, apiKey, jsonMode: rawJsonMode });
+    const rawEffort = env["MOOL_DRAFT_REASONING_EFFORT"]?.trim().toLowerCase();
+    let reasoningEffort: ReasoningEffort | undefined;
+    if (rawEffort) {
+      if (
+        rawEffort !== "none" &&
+        rawEffort !== "low" &&
+        rawEffort !== "medium" &&
+        rawEffort !== "high"
+      ) {
+        throw new Error(`Invalid MOOL_DRAFT_REASONING_EFFORT: ${rawEffort}`);
+      }
+      reasoningEffort = rawEffort;
+    }
+    return new HttpChatDraftProvider({
+      apiUrl,
+      model,
+      apiKey,
+      jsonMode: rawJsonMode,
+      ...(reasoningEffort ? { reasoningEffort } : {}),
+    });
   }
   throw new Error(`Unknown draft provider: ${mode}`);
 }

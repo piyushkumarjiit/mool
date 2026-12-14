@@ -18,6 +18,7 @@ import {
   countAttestation,
   formatEntryChangeSummary,
 } from "./attestation.js";
+import { QuotaExceededError } from "./provider.js";
 import type {
   AttestationCounts,
   AttestationMatch,
@@ -30,6 +31,7 @@ import type {
   EntryReviewSignal,
   SeedInput,
   UnattestedRecord,
+  UsageRecord,
 } from "./types.js";
 
 export function normalizeHeadword(headword: string): string {
@@ -143,16 +145,17 @@ type DraftWordOutcome =
       review?: EntryReviewSignal;
       attestation?: AttestationMatch;
       unattestedRecords?: UnattestedRecord[];
+      usageRecords?: UsageRecord[];
       attempts: number;
     }
-  | { ok: false; errors: string[]; attempts: number };
+  | { ok: false; errors: string[]; usageRecords?: UsageRecord[]; attempts: number };
 
 export async function draftWord(
   seed: SeedInput,
   provider: DraftProvider,
   options: Pick<
     DraftPipelineOptions,
-    "mode" | "maxRetries" | "now" | "hints" | "officialHints" | "attestationRetry"
+    "mode" | "maxRetries" | "now" | "hints" | "officialHints" | "attestationRetry" | "verbose"
   > = {},
 ): Promise<DraftWordOutcome> {
   const retries = options.maxRetries ?? 2;
@@ -167,6 +170,17 @@ export async function draftWord(
   const kaikkiHint = options.hints?.get(hintKey);
   const officialHint = options.officialHints?.get(hintKey);
   let lintErrors: string[] = [];
+  const usageRecords: UsageRecord[] = [];
+  const recordUsage = (res: DraftProviderResponse, attemptNo: number) => {
+    if (res.ms !== undefined || res.usage !== undefined) {
+      usageRecords.push({
+        headword: seed.headword,
+        attempt: attemptNo,
+        ms: res.ms ?? 0,
+        ...(res.usage ? { usage: res.usage } : {}),
+      });
+    }
+  };
 
   const buildAndCheck = (res: DraftProviderResponse) => {
     const createdAt = now();
@@ -216,8 +230,15 @@ export async function draftWord(
         ...(kaikkiHint ? { kaikkiHint } : {}),
         ...(officialHint ? { officialHint } : {}),
       };
-      let checked = buildAndCheck(await provider.generate(req));
+      const generated = await provider.generate(req);
+      recordUsage(generated, attempt);
+      let checked = buildAndCheck(generated);
       if (!checked.ok) {
+        if (options.verbose && attempt < maxAttempts) {
+          console.error(
+            `retry ${seed.headword} (attempt ${attempt}/${maxAttempts}): ${checked.errors.join("; ")}`,
+          );
+        }
         lintErrors = checked.errors;
         continue;
       }
@@ -247,9 +268,11 @@ export async function draftWord(
             lintErrors: [],
             attestationNote: retryNote,
           });
+          recordUsage(retryRes, usedAttempts);
           const retryChecked = buildAndCheck(retryRes);
           if (retryChecked.ok) checked = retryChecked;
-        } catch {
+        } catch (err) {
+          if (err instanceof QuotaExceededError) throw err;
           // Keep the lint-clean first result if optional attestation retry fails.
         }
       }
@@ -264,12 +287,23 @@ export async function draftWord(
         ...(checked.review ? { review: checked.review } : {}),
         ...(checked.att ? { attestation: checked.att } : {}),
         ...(unattestedRecords ? { unattestedRecords } : {}),
+        ...(usageRecords.length ? { usageRecords } : {}),
       };
     } catch (err) {
-      lintErrors = [err instanceof Error ? err.message : String(err)];
+      if (err instanceof QuotaExceededError) throw err;
+      const msg = err instanceof Error ? err.message : String(err);
+      if (options.verbose && attempt < maxAttempts) {
+        console.error(`retry ${seed.headword} (attempt ${attempt}/${maxAttempts}): ${msg}`);
+      }
+      lintErrors = [msg];
     }
   }
-  return { ok: false, errors: lintErrors, attempts: maxAttempts };
+  return {
+    ok: false,
+    errors: lintErrors,
+    ...(usageRecords.length ? { usageRecords } : {}),
+    attempts: maxAttempts,
+  };
 }
 
 export function parseSeedContent(raw: string): SeedInput[] {
@@ -338,7 +372,13 @@ export async function runDraftPipeline(
 
       const res = await draftWord(seed, provider, options);
       if (!res.ok) {
-        results[idx] = { ...base, status: "failed", attempts: res.attempts, errors: res.errors };
+        results[idx] = {
+          ...base,
+          status: "failed",
+          attempts: res.attempts,
+          errors: res.errors,
+          ...(res.usageRecords ? { usageRecords: res.usageRecords } : {}),
+        };
         continue;
       }
       const extra = {
@@ -347,6 +387,7 @@ export async function runDraftPipeline(
         ...(res.review ? { review: res.review } : {}),
         ...(res.attestation ? { attestation: res.attestation } : {}),
         ...(res.unattestedRecords ? { unattestedRecords: res.unattestedRecords } : {}),
+        ...(res.usageRecords ? { usageRecords: res.usageRecords } : {}),
       };
       if (dryRun) {
         results[idx] = { ...base, status: "dry_run", attempts: res.attempts, ...extra };
@@ -373,6 +414,7 @@ export async function runDraftPipeline(
     unattestedNoCandidates: 0,
   };
   const unattested: UnattestedRecord[] = [];
+  const usage: UsageRecord[] = [];
   for (const r of results) {
     if (r.status === "created") created++;
     else if (r.status === "skipped") skipped++;
@@ -380,6 +422,7 @@ export async function runDraftPipeline(
     else failed++;
     if (r.attestation) countAttestation(counts, r.attestation);
     if (r.unattestedRecords?.length) unattested.push(...r.unattestedRecords);
+    if (r.usageRecords?.length) usage.push(...r.usageRecords);
   }
   return {
     total: seeds.length,
@@ -389,6 +432,7 @@ export async function runDraftPipeline(
     failed,
     flagged,
     ...(options.officialHints ? { attestation: counts, unattested } : {}),
+    ...(usage.length ? { usage } : {}),
     results,
   };
 }

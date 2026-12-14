@@ -741,4 +741,138 @@ describe("@mool/draft", () => {
       { url: "https://gw.example/v1/chat/completions", auth: "Bearer gw-key" },
     ]);
   });
+
+  it("caps HWN-only candidates at 12 in formatOfficialCandidatesBlock", () => {
+    const hwnCands = Array.from({ length: 15 }, (_, i) => ({
+      devanagari: `शब्द${i + 1}`,
+      sources: ["iitb_hindi_wordnet" as const],
+    }));
+    const block = formatOfficialCandidatesBlock({
+      headword: "word",
+      headword_norm: "word",
+      candidates: [
+        { devanagari: "दोनों", sources: ["cstt", "iitb_hindi_wordnet"] },
+        { devanagari: "केवल", sources: ["cstt"] },
+        ...hwnCands,
+      ],
+    });
+    expect(block).toContain("शब्द12");
+    expect(block).not.toContain("शब्द13");
+    expect(block).toContain("दोनों");
+    expect(block).toContain("केवल");
+  });
+
+  it("forwards MOOL_DRAFT_REASONING_EFFORT and validates allowed values", async () => {
+    expect(() =>
+      createProviderFromEnv({
+        MOOL_DRAFT_PROVIDER: "http",
+        MOOL_DRAFT_API_URL: "http://127.0.0.1:9/v1/chat/completions",
+        MOOL_DRAFT_MODEL: "m",
+        MOOL_DRAFT_REASONING_EFFORT: "extreme",
+      }),
+    ).toThrow(/Invalid MOOL_DRAFT_REASONING_EFFORT/);
+
+    let capturedBody: Record<string, unknown> | undefined;
+    const sample = await new FakeDraftProvider().generate({
+      headword: "water",
+      attempt: 1,
+      lintErrors: [],
+    });
+    vi.stubGlobal("fetch", async (_url: unknown, init?: RequestInit) => {
+      capturedBody = JSON.parse(String(init?.body)) as Record<string, unknown>;
+      return new Response(
+        JSON.stringify({ choices: [{ message: { content: JSON.stringify(sample) } }] }),
+      );
+    });
+    const provider = createProviderFromEnv({
+      MOOL_DRAFT_PROVIDER: "http",
+      MOOL_DRAFT_API_URL: "http://127.0.0.1:9/v1/chat/completions",
+      MOOL_DRAFT_MODEL: "m",
+      MOOL_DRAFT_REASONING_EFFORT: "none",
+    });
+    await provider.generate({ headword: "water", attempt: 1, lintErrors: [] });
+    expect(capturedBody?.["reasoning_effort"]).toBe("none");
+  });
+
+  it("aborts immediately on quota HTTP 429 without burning backoff retries", async () => {
+    let calls = 0;
+    let slept = 0;
+    const http = new HttpChatDraftProvider({
+      apiUrl: "http://127.0.0.1:9/v1/chat/completions",
+      model: "m",
+      maxHttpRetries: 4,
+      fetchFn: async () => {
+        calls++;
+        return new Response(JSON.stringify({ error: "quota exceeded for this billing period" }), {
+          status: 429,
+        });
+      },
+      sleepFn: async () => {
+        slept++;
+      },
+    });
+    await expect(http.generate({ headword: "water", attempt: 1, lintErrors: [] })).rejects.toThrow(
+      /quota/i,
+    );
+    expect(calls).toBe(1);
+    expect(slept).toBe(0);
+  });
+
+  it("writes --usage-out JSONL and logs retry reasons when --verbose is set", async () => {
+    const dir = makeTempDir();
+    vi.spyOn(process, "cwd").mockReturnValue(dir);
+    const errLines: string[] = [];
+    vi.spyOn(console, "error").mockImplementation((line: string) => errLines.push(line));
+    let call = 0;
+    vi.stubGlobal("fetch", async (_url: unknown, init?: RequestInit) => {
+      call++;
+      const headword = /headword \\"(\w+)\\"/.exec(String(init?.body))![1]!;
+      const sample = await new FakeDraftProvider().generate({
+        headword,
+        attempt: call,
+        lintErrors: [],
+      });
+      if (call === 1) {
+        sample.payload.senses[0]!.formal_hindi.transliteration_simple = "śabd";
+      }
+      const content = JSON.stringify({
+        payload: sample.payload,
+        draftConfidence: "high",
+        reviewerFlag: null,
+      });
+      return new Response(
+        JSON.stringify({
+          choices: [{ message: { content } }],
+          usage: { prompt_tokens: 100, completion_tokens: 50, total_tokens: 150 },
+        }),
+      );
+    });
+    vi.stubEnv("MOOL_DRAFT_PROVIDER", "http");
+    vi.stubEnv("MOOL_DRAFT_API_URL", "http://127.0.0.1:9/v1/chat/completions");
+    vi.stubEnv("MOOL_DRAFT_MODEL", "m");
+    const usagePath = join(dir, "usage.jsonl");
+    try {
+      const s = await runCli(["--words", "water", "--verbose", "--usage-out", usagePath]);
+      expect(s).toMatchObject({ total: 1, created: 1, failed: 0 });
+    } finally {
+      vi.unstubAllEnvs();
+      vi.restoreAllMocks();
+    }
+    const usageLines = readFileSync(usagePath, "utf8")
+      .trim()
+      .split("\n")
+      .map(
+        (l) => JSON.parse(l) as { headword: string; attempt: number; ms: number; usage: unknown },
+      );
+    expect(usageLines).toHaveLength(2);
+    expect(usageLines[0]).toMatchObject({
+      headword: "water",
+      attempt: 1,
+      usage: { prompt_tokens: 100, completion_tokens: 50, total_tokens: 150 },
+    });
+    expect(typeof usageLines[0]?.ms).toBe("number");
+    expect(errLines.some((l) => l.includes("retry water") && l.includes("allowed-chars"))).toBe(
+      true,
+    );
+  });
 });

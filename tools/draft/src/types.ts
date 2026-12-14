@@ -4,6 +4,14 @@ import type { Draft, DraftConfidence, Entry, EntryPayload } from "@mool/schema";
 export type { OfficialCandidate, OfficialHintRecord };
 export type DraftMode = "draft" | "entry";
 export type JsonMode = "auto" | "json_object" | "prompt";
+export type ReasoningEffort = "none" | "low" | "medium" | "high";
+
+export interface UsageRecord {
+  headword: string;
+  attempt: number;
+  ms: number;
+  usage?: Record<string, unknown>;
+}
 
 export interface SeedInput {
   headword: string;
@@ -64,6 +72,8 @@ export interface DraftProviderResponse {
   draftConfidence: DraftConfidence;
   reviewerFlag: string | null;
   authorModel: string;
+  ms?: number;
+  usage?: Record<string, unknown>;
 }
 
 export interface DraftProvider {
@@ -77,6 +87,7 @@ export interface DraftPipelineOptions {
   dryRun?: boolean;
   maxRetries?: number;
   concurrency?: number;
+  verbose?: boolean;
   hints?: Map<string, KaikkiHintRecord>;
   officialHints?: Map<string, OfficialHintRecord>;
   attestationRetry?: boolean;
@@ -99,6 +110,7 @@ export interface DraftWordResult {
   entry?: Entry;
   attestation?: AttestationMatch;
   unattestedRecords?: UnattestedRecord[];
+  usageRecords?: UsageRecord[];
   errors?: string[];
   review?: EntryReviewSignal;
 }
@@ -112,5 +124,6 @@ export interface DraftRunSummary {
   flagged: number;
   attestation?: AttestationCounts;
   unattested?: UnattestedRecord[];
+  usage?: UsageRecord[];
   results: DraftWordResult[];
 }
