@@ -151,10 +151,14 @@ import { SettingsScreen } from "../src/components/SettingsScreen.js";
 import {
   adminBootstrap,
   countActiveAdminDevices,
+  createAdminInvite,
+  fetchAdminReviewers,
   loadReviewerSession,
   normalizeInviteCode,
   redeemInviteCode,
   REVIEWER_SESSION_KEY,
+  revokeAdminDevice,
+  revokeAdminInvite,
   saveReviewerSession,
   signOutReviewer,
   verifyReviewerSession,
@@ -272,6 +276,42 @@ describe("reviewerAuth (PR 20a)", () => {
     });
     expect(revoked.status).toBe("revoked");
     expect(await loadReviewerSession()).toBeNull();
+  });
+
+  it("admin endpoints keep the reviewer session on 403 Forbidden but clear it when access has ended", async () => {
+    const forbidden = vi.fn(async () =>
+      jsonRes({ error: "Forbidden" }, 403),
+    ) as unknown as typeof fetch;
+    const opts = { relayUrl: "https://relay.example", fetchFn: forbidden };
+    await saveReviewerSession(ADMIN_SESSION);
+    const calls = [
+      () => fetchAdminReviewers(ADMIN_SESSION.device_token, opts),
+      () => createAdminInvite(ADMIN_SESSION.device_token, "sunita", opts),
+      () => revokeAdminDevice(ADMIN_SESSION.device_token, "dev_x", opts),
+      () => revokeAdminInvite(ADMIN_SESSION.device_token, "inv_x", opts),
+    ];
+    for (const call of calls) {
+      const res = await call();
+      expect(res).toMatchObject({ ok: false, kind: "not_admin" });
+      expect(await loadReviewerSession()).toEqual(ADMIN_SESSION);
+    }
+
+    const ended = vi.fn(async () =>
+      jsonRes({ error: "Reviewer access has ended." }, 403),
+    ) as unknown as typeof fetch;
+    const endedOpts = { relayUrl: "https://relay.example", fetchFn: ended };
+    const endedCalls = [
+      () => fetchAdminReviewers(ADMIN_SESSION.device_token, endedOpts),
+      () => createAdminInvite(ADMIN_SESSION.device_token, "sunita", endedOpts),
+      () => revokeAdminDevice(ADMIN_SESSION.device_token, "dev_x", endedOpts),
+      () => revokeAdminInvite(ADMIN_SESSION.device_token, "inv_x", endedOpts),
+    ];
+    for (const call of endedCalls) {
+      await saveReviewerSession(ADMIN_SESSION);
+      const res = await call();
+      expect(res).toMatchObject({ ok: false, kind: "revoked" });
+      expect(await loadReviewerSession()).toBeNull();
+    }
   });
 
   it("signOutReviewer calls POST /v1/auth/logout and clears SecureStore", async () => {

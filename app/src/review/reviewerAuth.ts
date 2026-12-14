@@ -84,15 +84,23 @@ export type VerifySessionResult =
 
 export type AdminReviewersResult =
   | { ok: true; reviewers: ManagedReviewer[] }
-  | { ok: false; kind: "revoked" | "offline"; message: string };
+  | { ok: false; kind: "revoked" | "not_admin" | "offline"; message: string };
 
 export type CreateInviteResult =
   | { ok: true; invite: CreatedInvite }
-  | { ok: false; kind: "invite_cap" | "ineligible" | "revoked" | "offline"; message: string };
+  | {
+      ok: false;
+      kind: "invite_cap" | "ineligible" | "revoked" | "not_admin" | "offline";
+      message: string;
+    };
 
 export type RevokeResult =
   | { ok: true }
-  | { ok: false; kind: "sole_admin" | "not_found" | "revoked" | "offline"; message: string };
+  | {
+      ok: false;
+      kind: "sole_admin" | "not_found" | "revoked" | "not_admin" | "offline";
+      message: string;
+    };
 
 const UNIFORM_INVALID_CODE_MSG =
   "Invalid or expired invite code. Check the code or ask an admin for a new one.";
@@ -365,6 +373,22 @@ export async function signOutReviewer(opts?: RelayClientOptions): Promise<void> 
   await clearReviewerSession();
 }
 
+/**
+ * Map an admin-endpoint 401/403 to a result. 401 or 403 "Reviewer access has ended." clears the
+ * local session; 403 "Forbidden" means the device is still a reviewer but no longer an admin.
+ */
+async function adminAuthFailure(
+  res: Response,
+  body?: Record<string, unknown> | null,
+): Promise<{ ok: false; kind: "revoked" | "not_admin"; message: string }> {
+  const data = res.status === 403 ? (body !== undefined ? body : await safeJson(res)) : null;
+  if (res.status === 403 && data?.error !== "Reviewer access has ended.") {
+    return { ok: false, kind: "not_admin", message: "Admin access has ended." };
+  }
+  await clearReviewerSession();
+  return { ok: false, kind: "revoked", message: "Reviewer access has ended." };
+}
+
 /** Admin: fetch active reviewers, enrolled devices, and pending invites. */
 export async function fetchAdminReviewers(
   token: string,
@@ -384,10 +408,7 @@ export async function fetchAdminReviewers(
     const list = Array.isArray(data?.reviewers) ? (data.reviewers as ManagedReviewer[]) : [];
     return { ok: true, reviewers: list };
   }
-  if (res.status === 401 || res.status === 403) {
-    await clearReviewerSession();
-    return { ok: false, kind: "revoked", message: "Reviewer access has ended." };
-  }
+  if (res.status === 401 || res.status === 403) return adminAuthFailure(res);
   return { ok: false, kind: "offline", message: OFFLINE_MSG };
 }
 
@@ -441,10 +462,6 @@ export async function createAdminInvite(
         "Too many active invites (10 max). Revoke an unused invite before generating another.",
     };
   }
-  if (res.status === 401) {
-    await clearReviewerSession();
-    return { ok: false, kind: "revoked", message: "Reviewer access has ended." };
-  }
   if (res.status === 403) {
     const data = await safeJson(res);
     if (data?.error === "Ineligible handle") {
@@ -454,9 +471,9 @@ export async function createAdminInvite(
         message: "This handle is no longer an active reviewer in data/experts.json.",
       };
     }
-    await clearReviewerSession();
-    return { ok: false, kind: "revoked", message: "Reviewer access has ended." };
+    return adminAuthFailure(res, data);
   }
+  if (res.status === 401) return adminAuthFailure(res);
   return { ok: false, kind: "offline", message: OFFLINE_MSG };
 }
 
@@ -489,10 +506,7 @@ export async function revokeAdminDevice(
   if (res.status === 404) {
     return { ok: false, kind: "not_found", message: "Device was already revoked." };
   }
-  if (res.status === 401 || res.status === 403) {
-    await clearReviewerSession();
-    return { ok: false, kind: "revoked", message: "Reviewer access has ended." };
-  }
+  if (res.status === 401 || res.status === 403) return adminAuthFailure(res);
   return { ok: false, kind: "offline", message: OFFLINE_MSG };
 }
 
@@ -518,10 +532,7 @@ export async function revokeAdminInvite(
   if (res.status === 404) {
     return { ok: false, kind: "not_found", message: "Invite was already used or revoked." };
   }
-  if (res.status === 401 || res.status === 403) {
-    await clearReviewerSession();
-    return { ok: false, kind: "revoked", message: "Reviewer access has ended." };
-  }
+  if (res.status === 401 || res.status === 403) return adminAuthFailure(res);
   return { ok: false, kind: "offline", message: OFFLINE_MSG };
 }
 

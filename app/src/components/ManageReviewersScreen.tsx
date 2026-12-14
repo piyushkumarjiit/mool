@@ -65,7 +65,7 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
         if (notifyRefreshed) showToast("Refreshed reviewer list");
         return;
       }
-      if (res.kind === "revoked") {
+      if (res.kind === "revoked" || res.kind === "not_admin") {
         router.back();
         return;
       }
@@ -104,7 +104,7 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
       await loadList(session);
       return;
     }
-    if (res.kind === "revoked") {
+    if (res.kind === "revoked" || res.kind === "not_admin") {
       router.back();
       return;
     }
@@ -119,7 +119,7 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
       await loadList(session);
       return;
     }
-    if (res.kind === "revoked") {
+    if (res.kind === "revoked" || res.kind === "not_admin") {
       router.back();
       return;
     }
@@ -145,7 +145,7 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
       await loadList(session);
       return;
     }
-    if (res.kind === "revoked") {
+    if (res.kind === "revoked" || res.kind === "not_admin") {
       router.back();
       return;
     }

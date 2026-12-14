@@ -1,6 +1,6 @@
-import { useRouter } from "expo-router";
+import { useFocusEffect, useRouter } from "expo-router";
 import * as Speech from "expo-speech";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import {
   Alert,
   Linking,
@@ -106,26 +106,28 @@ export function SettingsScreen({
   const [accessEndedNotice, setAccessEndedNotice] = useState(false);
   const nameRef = useRef<{ focus: () => void } | null>(null);
 
-  useEffect(() => {
-    let active = true;
-    void loadReviewerSession().then((cached) => {
-      if (active && cached) setReviewerSession(cached);
-    });
-    void verifyReviewerSession(relayOpts).then((res) => {
-      if (!active) return;
-      if (res.status === "active" || res.status === "offline") {
-        setReviewerSession(res.session);
-      } else if (res.status === "revoked") {
-        setReviewerSession(null);
-        setAccessEndedNotice(true);
-      } else {
-        setReviewerSession(null);
-      }
-    });
-    return () => {
-      active = false;
-    };
-  }, [relayOpts]);
+  useFocusEffect(
+    useCallback(() => {
+      let active = true;
+      void loadReviewerSession().then((cached) => {
+        if (active && cached) setReviewerSession(cached);
+      });
+      void verifyReviewerSession(relayOpts).then((res) => {
+        if (!active) return;
+        if (res.status === "active" || res.status === "offline") {
+          setReviewerSession(res.session);
+        } else if (res.status === "revoked") {
+          setReviewerSession(null);
+          setAccessEndedNotice(true);
+        } else {
+          setReviewerSession(null);
+        }
+      });
+      return () => {
+        active = false;
+      };
+    }, [relayOpts]),
+  );
 
   useEffect(() => {
     let active = true;
