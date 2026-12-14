@@ -57,7 +57,16 @@ const LEXICAL_POS = new Set([
   "postp",
   "contraction",
 ]);
-const NON_HEADWORD_TAGS = new Set(["abbreviation", "initialism", "acronym", "form-of", "letter"]);
+const NON_HEADWORD_TAGS = new Set([
+  "abbreviation",
+  "initialism",
+  "acronym",
+  "form-of",
+  "alt-of",
+  "letter",
+]);
+const NON_HEADWORD_TOPICS = new Set(["heraldry"]);
+const SYNONYM_OF_RE = /^Synonym of /;
 const MINOR_SENSE_TAGS = new Set(["rare", "obsolete", "archaic", "dated"]);
 const ROMAN_NUMERAL_RE = /^[ivx]{2,}$/;
 const SHORT_WORD_MIN_CORE_SENSES = 12;
@@ -167,7 +176,13 @@ interface RawKaikkiLine {
   word?: string;
   lang_code?: string;
   pos?: string;
-  senses?: Array<{ glosses?: string[]; tags?: string[]; form_of?: unknown[] }>;
+  senses?: Array<{
+    glosses?: string[];
+    tags?: string[];
+    topics?: string[];
+    form_of?: unknown[];
+    alt_of?: unknown[];
+  }>;
   translations?: Array<{ code?: string; lang_code?: string; word?: string }>;
 }
 
@@ -202,7 +217,10 @@ export function indexKaikki(
       const core =
         lexical &&
         !(s.form_of?.length ?? 0) &&
-        !(s.tags ?? []).some((t) => NON_HEADWORD_TAGS.has(t));
+        !(s.alt_of?.length ?? 0) &&
+        !(s.tags ?? []).some((t) => NON_HEADWORD_TAGS.has(t)) &&
+        !(s.topics ?? []).some((t) => NON_HEADWORD_TOPICS.has(t)) &&
+        !SYNONYM_OF_RE.test(s.glosses?.[0] ?? "");
       const common = core && !(s.tags ?? []).some((t) => MINOR_SENSE_TAGS.has(t));
       for (const g of s.glosses ?? []) {
         if (!g.trim()) continue;

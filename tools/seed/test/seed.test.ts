@@ -234,6 +234,9 @@ describe("tools/seed", () => {
         "david",
         "june",
         "rose",
+        "favorite",
+        "gules",
+        "washington",
       ];
       writeFileSync(wf!, freq.join("\n") + "\n");
       writeFileSync(cur!, "wifi\n");
@@ -339,6 +342,30 @@ describe("tools/seed", () => {
           pos: "noun",
           senses: [{ glosses: ["A shrub of the genus Rosa, or its flower."] }],
         },
+        {
+          word: "favorite",
+          lang_code: "en",
+          pos: "adj",
+          senses: [
+            {
+              glosses: ["US standard spelling of favourite."],
+              tags: ["US", "alt-of", "standard"],
+              alt_of: [{ word: "favourite" }],
+            },
+          ],
+        },
+        {
+          word: "gules",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["The colour red."], topics: ["heraldry"] }],
+        },
+        {
+          word: "washington",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Synonym of agawan base (a team game)"], tags: ["uncountable"] }],
+        },
         { word: "water", lang_code: "fr", pos: "noun", senses: [{ glosses: ["toilet"] }] },
       ];
       writeFileSync(k!, kaikki.map((e) => JSON.stringify(e)).join("\n") + "\n");
@@ -413,8 +440,18 @@ describe("tools/seed", () => {
         "facebook",
         "google",
         "microsoft",
+        "india",
+        "washington",
+        "canada",
+        "barry",
+        "peter",
+        "steve",
+        "joe",
+        "jim",
+        "victoria",
+        "lee",
       ];
-      const freq = [...names, "rose", "may", "water"];
+      const freq = [...names, "rose", "may", "bill", "water"];
       const [wf, cur, stop, k] = ["wf.txt", "cur.txt", "stop.txt", "k.jsonl"].map((f) =>
         join(tmp, f),
       );
@@ -441,7 +478,7 @@ describe("tools/seed", () => {
         denylistPath: resolve(seedDir, "data/proper-name-denylist.txt"),
         wordfreqPath: wf!,
         kaikkiPath: k!,
-        totalCount: 20,
+        totalCount: 30,
         tier1Count: 2,
         writeAudit: false,
       };
@@ -452,7 +489,7 @@ describe("tools/seed", () => {
           .trim()
           .split("\n")
           .map((l) => (JSON.parse(l) as { headword: string }).headword);
-        expect(seed).toEqual(["rose", "may", "water"]);
+        expect(seed).toEqual(["rose", "may", "bill", "water"]);
       }
       expect(parseCliArgs([]).denylistPath).toBe(
         resolve("tools/seed/data/proper-name-denylist.txt"),
