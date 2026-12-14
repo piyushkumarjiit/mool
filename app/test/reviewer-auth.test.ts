@@ -316,6 +316,17 @@ describe("reviewerAuth (PR 20a)", () => {
     }
   });
 
+  it("defaults to the deployed relay when EXPO_PUBLIC_RELAY_URL is unset", async () => {
+    expect(process.env.EXPO_PUBLIC_RELAY_URL).toBeUndefined();
+    await saveReviewerSession(REVIEWER_SESSION);
+    const fetchFn = vi.fn(async () => jsonRes(REVIEWER_SESSION, 200)) as unknown as typeof fetch;
+    await verifyReviewerSession({ fetchFn });
+    expect(fetchFn).toHaveBeenCalledWith(
+      "https://mool-relay.piyush-followup.workers.dev/v1/auth/me",
+      expect.anything(),
+    );
+  });
+
   it("signOutReviewer calls POST /v1/auth/logout and clears SecureStore", async () => {
     await saveReviewerSession(REVIEWER_SESSION);
     const fetchFn = vi.fn(async () => jsonRes({ ok: true }, 200)) as unknown as typeof fetch;
@@ -373,7 +384,7 @@ describe("PR 20a UI screens", () => {
     const html = renderSettings(fetchFn);
     expect(html).toContain("Signed in as Sunita K.");
     expect(html).toContain("@sunita · Reviewer");
-    expect(html).toContain("Review feedback");
+    expect(html).not.toContain("Review feedback");
     expect(html).toContain("Sign out of reviewing");
     expect(html).not.toContain("Manage reviewers");
     expect(html).not.toContain("Reviewer sign-in");
@@ -430,7 +441,7 @@ describe("PR 20a UI screens", () => {
     expect(await loadReviewerSession()).toBeNull();
   });
 
-  it("ManageReviewersScreen tells a demoted admin that admin access ended before going back", async () => {
+  it("ManageReviewersScreen tells a demoted admin that admin access is required before going back", async () => {
     await saveReviewerSession(ADMIN_SESSION);
     const fetchFn = vi.fn(async () =>
       jsonRes({ error: "Forbidden" }, 403),
@@ -444,7 +455,7 @@ describe("PR 20a UI screens", () => {
       }),
     );
     await flush();
-    expect(alertMock).toHaveBeenCalledWith("Admin access has ended.");
+    expect(alertMock).toHaveBeenCalledWith("Admin access required.");
     expect(backMock).toHaveBeenCalled();
     expect(await loadReviewerSession()).toEqual(ADMIN_SESSION);
   });

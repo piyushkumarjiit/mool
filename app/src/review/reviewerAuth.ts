@@ -6,7 +6,7 @@ export const REVIEWER_SESSION_KEY = "mool_reviewer_session_v1";
 export const DEFAULT_RELAY_URL =
   typeof process !== "undefined" && process.env?.EXPO_PUBLIC_RELAY_URL
     ? process.env.EXPO_PUBLIC_RELAY_URL
-    : "https://mool-relay.workers.dev";
+    : "https://mool-relay.piyush-followup.workers.dev";
 
 const CODE_RE = /^[0-9A-HJKMNP-TV-Z]{12}$/;
 
@@ -384,7 +384,7 @@ async function adminAuthFailure(
 ): Promise<{ ok: false; kind: "revoked" | "not_admin"; message: string }> {
   const data = res.status === 403 ? (body !== undefined ? body : await safeJson(res)) : null;
   if (res.status === 403 && data?.error !== "Reviewer access has ended.") {
-    return { ok: false, kind: "not_admin", message: "Admin access has ended." };
+    return { ok: false, kind: "not_admin", message: "Admin access required." };
   }
   return { ok: false, kind: "revoked", message: "Reviewer access has ended." };
 }

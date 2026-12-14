@@ -412,14 +412,6 @@ export function SettingsScreen({
                 title={`Signed in as ${reviewerSession.display_name}`}
                 sub={`@${reviewerSession.handle} · ${reviewerSession.role === "admin" ? "Admin" : "Reviewer"}`}
               />
-              <Row
-                c={c}
-                top
-                title="Review feedback"
-                sub="Review reader suggestions"
-                onPress={() => router.push("/review" as never)}
-                end={chevron}
-              />
               {reviewerSession.role === "admin" ? (
                 <Row
                   c={c}
