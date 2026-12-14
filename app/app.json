@@ -6,12 +6,18 @@
     "scheme": "mool",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "org.mool.dictionary"
     },
     "android": {
-      "package": "org.mool.dictionary"
+      "package": "org.mool.dictionary",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon-foreground.png",
+        "backgroundColor": "#f59e0b",
+        "monochromeImage": "./assets/adaptive-icon-monochrome.png"
+      }
     },
     "plugins": [
       "expo-router",
