@@ -14,7 +14,7 @@ const COINAGE_POLICY_BLOCK = [
   "Prefer attested standard Hindi terms whenever they exist in real usage (e.g., खाता, संतुलन, अधिकोष, विद्युत कोश, रोगी वाहन, अनुप्रयोग, आरक्षण, बीजक, विज्ञापन, प्रमाणपत्र).",
   "When no attested non-loan Hindi term exists in real usage for a modern tech/transport concept, use the established naturalized Devanagari loanword (e.g., बस, कैमरा, ब्राउज़र, बारकोड, ब्लूटूथ, चार्जर) as formal_hindi.devanagari and omit that word from also_heard.",
   "Few-shot examples:",
-  '1) Attested formal noun ("account"): {"payload":{"schema_version":1,"headword":"account","senses":[{"sense_id":"s1","sense_order":1,"pos":"noun","english_gloss":"a financial record or bank account","formal_hindi":{"devanagari":"खाता","transliteration_simple":"khata","gender":"m"},"alt_formal_hindi":[{"devanagari":"लेखा","transliteration_simple":"lekha","gender":"m"}],"also_heard":[{"devanagari":"अकाउंट","roman":"account","kind":"english_loan","note":"Very common in urban banking."},{"devanagari":"हिसाब","roman":"hisaab","kind":"everyday","note":"Common for everyday expenses."}],"example":{"hindi_devanagari":"उसने बैंक से अलग नया खाता खोला।","hindi_transliteration_simple":"usne bank se alag naya khata khola.","english":"He opened a separate new account."},"usage_note":"Standard term for a bank or ledger account."}]},"draftConfidence":"high","reviewerFlag":null}',
+  '1) Attested formal noun ("account"): {"payload":{"schema_version":1,"headword":"account","senses":[{"sense_id":"s1","sense_order":1,"pos":"noun","english_gloss":"a financial record or bank account","formal_hindi":{"devanagari":"खाता","transliteration_simple":"khata","gender":"m"},"alt_formal_hindi":[{"devanagari":"लेखा","transliteration_simple":"lekha","gender":"m"}],"also_heard":[{"devanagari":"अकाउंट","roman":"account","kind":"english_loan","note":"Very common in urban banking."},{"devanagari":"हिसाब","roman":"hisaab","kind":"everyday","note":"Common for everyday expenses."}],"example":{"hindi_devanagari":"उसने अधिकोष में नया खाता खोला।","hindi_transliteration_simple":"usne adhikosh mein naya khata khola.","english":"He opened a new account at the bank."},"usage_note":"Standard term for a bank or ledger account."}]},"draftConfidence":"high","reviewerFlag":null}',
   '2) Modern loanword noun ("camera"): {"payload":{"schema_version":1,"headword":"camera","senses":[{"sense_id":"s1","sense_order":1,"pos":"noun","english_gloss":"a device for taking photographs or recording video","formal_hindi":{"devanagari":"कैमरा","transliteration_simple":"camera","gender":"m"},"alt_formal_hindi":[],"also_heard":[],"example":{"hindi_devanagari":"यह नया कैमरा बहुत हल्का है।","hindi_transliteration_simple":"yah naya camera bahut halka hai.","english":"This new camera is very light."},"usage_note":"Naturalized loanword; universally used in Hindi."}]},"draftConfidence":"high","reviewerFlag":null}',
 ].join("\n");
 // --- END COINAGE POLICY ---
@@ -138,6 +138,17 @@ export class QuotaExceededError extends Error {
   }
 }
 
+export class ProviderResponseError extends Error {
+  readonly ms: number;
+  readonly usage?: Record<string, unknown>;
+  constructor(message: string, ms: number, usage?: Record<string, unknown>) {
+    super(message);
+    this.name = "ProviderResponseError";
+    this.ms = ms;
+    if (usage) this.usage = usage;
+  }
+}
+
 export interface HttpProviderConfig {
   apiUrl: string;
   model: string;
@@ -220,16 +231,22 @@ export class HttpChatDraftProvider implements DraftProvider {
       usage?: Record<string, unknown>;
     };
     const ms = Date.now() - t0;
+    const fail = (message: string) => new ProviderResponseError(message, ms, body.usage);
     const content = body.choices?.[0]?.message?.content;
-    if (!content) throw new Error("Provider response missing message content");
-    const parsed = JSON.parse(stripJsonFences(content)) as Partial<DraftProviderResponse>;
+    if (!content) throw fail("Provider response missing message content");
+    let parsed: Partial<DraftProviderResponse>;
+    try {
+      parsed = JSON.parse(stripJsonFences(content)) as Partial<DraftProviderResponse>;
+    } catch (err) {
+      throw fail(err instanceof Error ? err.message : String(err));
+    }
     if (
       !parsed ||
       typeof parsed !== "object" ||
       !parsed.payload ||
       typeof parsed.payload !== "object"
     )
-      throw new Error("Provider response missing payload");
+      throw fail("Provider response missing payload");
     return {
       payload: parsed.payload,
       draftConfidence: parsed.draftConfidence ?? "medium",

@@ -18,7 +18,7 @@ import {
   countAttestation,
   formatEntryChangeSummary,
 } from "./attestation.js";
-import { QuotaExceededError } from "./provider.js";
+import { ProviderResponseError, QuotaExceededError } from "./provider.js";
 import type {
   AttestationCounts,
   AttestationMatch,
@@ -148,7 +148,13 @@ type DraftWordOutcome =
       usageRecords?: UsageRecord[];
       attempts: number;
     }
-  | { ok: false; errors: string[]; usageRecords?: UsageRecord[]; attempts: number };
+  | {
+      ok: false;
+      errors: string[];
+      usageRecords?: UsageRecord[];
+      attempts: number;
+      quotaExceeded?: boolean;
+    };
 
 export async function draftWord(
   seed: SeedInput,
@@ -171,7 +177,7 @@ export async function draftWord(
   const officialHint = options.officialHints?.get(hintKey);
   let lintErrors: string[] = [];
   const usageRecords: UsageRecord[] = [];
-  const recordUsage = (res: DraftProviderResponse, attemptNo: number) => {
+  const recordUsage = (res: Pick<DraftProviderResponse, "ms" | "usage">, attemptNo: number) => {
     if (res.ms !== undefined || res.usage !== undefined) {
       usageRecords.push({
         headword: seed.headword,
@@ -273,6 +279,7 @@ export async function draftWord(
           if (retryChecked.ok) checked = retryChecked;
         } catch (err) {
           if (err instanceof QuotaExceededError) throw err;
+          if (err instanceof ProviderResponseError) recordUsage(err, usedAttempts);
           // Keep the lint-clean first result if optional attestation retry fails.
         }
       }
@@ -290,8 +297,17 @@ export async function draftWord(
         ...(usageRecords.length ? { usageRecords } : {}),
       };
     } catch (err) {
-      if (err instanceof QuotaExceededError) throw err;
       const msg = err instanceof Error ? err.message : String(err);
+      if (err instanceof QuotaExceededError) {
+        return {
+          ok: false,
+          errors: [msg],
+          ...(usageRecords.length ? { usageRecords } : {}),
+          attempts: attempt,
+          quotaExceeded: true,
+        };
+      }
+      if (err instanceof ProviderResponseError) recordUsage(err, attempt);
       if (options.verbose && attempt < maxAttempts) {
         console.error(`retry ${seed.headword} (attempt ${attempt}/${maxAttempts}): ${msg}`);
       }
@@ -355,9 +371,10 @@ export async function runDraftPipeline(
   const results = new Array<DraftWordResult>(seeds.length);
   let nextIdx = 0;
   const claimed = new Set<string>();
+  let aborted: string | undefined;
 
   const worker = async () => {
-    while (true) {
+    while (aborted === undefined) {
       const idx = nextIdx++;
       if (idx >= seeds.length) break;
       const seed = seeds[idx]!;
@@ -379,6 +396,7 @@ export async function runDraftPipeline(
           errors: res.errors,
           ...(res.usageRecords ? { usageRecords: res.usageRecords } : {}),
         };
+        if (res.quotaExceeded) aborted ??= res.errors[0] ?? "quota exceeded";
         continue;
       }
       const extra = {
@@ -400,6 +418,21 @@ export async function runDraftPipeline(
   };
 
   await Promise.all(Array.from({ length: Math.min(concurrency, seeds.length || 1) }, worker));
+  if (aborted !== undefined) {
+    for (let idx = 0; idx < seeds.length; idx++) {
+      if (results[idx]) continue;
+      const seed = seeds[idx]!;
+      const headwordNorm = normalizeHeadword(seed.headword);
+      results[idx] = {
+        headword: seed.headword,
+        headwordNorm,
+        outPath: join(options.outDir, `${headwordNorm}.json`),
+        status: "failed",
+        attempts: 0,
+        errors: [`not attempted: ${aborted}`],
+      };
+    }
+  }
 
   let created = 0,
     skipped = 0,
@@ -433,6 +466,7 @@ export async function runDraftPipeline(
     flagged,
     ...(options.officialHints ? { attestation: counts, unattested } : {}),
     ...(usage.length ? { usage } : {}),
+    ...(aborted !== undefined ? { aborted } : {}),
     results,
   };
 }

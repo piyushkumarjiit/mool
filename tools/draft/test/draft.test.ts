@@ -875,4 +875,100 @@ describe("@mool/draft", () => {
       true,
     );
   });
+
+  it("stops claiming seeds on quota exhaustion and still writes --failed-out and --usage-out", async () => {
+    const dir = makeTempDir();
+    vi.spyOn(process, "cwd").mockReturnValue(dir);
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    let call = 0;
+    vi.stubGlobal("fetch", async (_url: unknown, init?: RequestInit) => {
+      call++;
+      if (call > 2) {
+        return new Response(JSON.stringify({ error: "quota exceeded" }), { status: 429 });
+      }
+      const headword = /headword \\"(\w+)\\"/.exec(String(init?.body))![1]!;
+      const sample = await new FakeDraftProvider().generate({
+        headword,
+        attempt: 1,
+        lintErrors: [],
+      });
+      const content = JSON.stringify({
+        payload: sample.payload,
+        draftConfidence: "high",
+        reviewerFlag: null,
+      });
+      return new Response(
+        JSON.stringify({ choices: [{ message: { content } }], usage: { total_tokens: 10 } }),
+      );
+    });
+    vi.stubEnv("MOOL_DRAFT_PROVIDER", "http");
+    vi.stubEnv("MOOL_DRAFT_API_URL", "http://127.0.0.1:9/v1/chat/completions");
+    vi.stubEnv("MOOL_DRAFT_MODEL", "m");
+    const failedPath = join(dir, "failed.jsonl");
+    const usagePath = join(dir, "usage.jsonl");
+    const prevExit = process.exitCode;
+    try {
+      const s = await runCli([
+        "--words",
+        "water,book,house,school,friend",
+        "--concurrency",
+        "1",
+        "--failed-out",
+        failedPath,
+        "--usage-out",
+        usagePath,
+      ]);
+      expect(s).toMatchObject({ total: 5, created: 2, failed: 3 });
+      expect(s.aborted).toMatch(/quota/i);
+      expect(process.exitCode).toBe(1);
+    } finally {
+      process.exitCode = prevExit;
+      vi.unstubAllEnvs();
+      vi.restoreAllMocks();
+    }
+    expect(call).toBe(3);
+    const failed = readFileSync(failedPath, "utf8")
+      .trim()
+      .split("\n")
+      .map((l) => (JSON.parse(l) as { headword: string }).headword);
+    expect(failed).toEqual(["house", "school", "friend"]);
+    expect(readFileSync(usagePath, "utf8").trim().split("\n")).toHaveLength(2);
+  });
+
+  it("records usage for provider responses that fail to parse", async () => {
+    let call = 0;
+    const http = new HttpChatDraftProvider({
+      apiUrl: "http://127.0.0.1:9/v1/chat/completions",
+      model: "m",
+      fetchFn: async () => {
+        call++;
+        if (call === 1) {
+          return new Response(
+            JSON.stringify({
+              choices: [{ message: { content: "{not json" } }],
+              usage: { total_tokens: 7 },
+            }),
+          );
+        }
+        const sample = await new FakeDraftProvider().generate({
+          headword: "water",
+          attempt: 2,
+          lintErrors: [],
+        });
+        const content = JSON.stringify({ payload: sample.payload, draftConfidence: "high" });
+        return new Response(
+          JSON.stringify({ choices: [{ message: { content } }], usage: { total_tokens: 9 } }),
+        );
+      },
+    });
+    const s = await runDraftPipeline([{ headword: "water", tier: 1, freq_rank: null }], http, {
+      outDir: makeTempDir(),
+      dryRun: true,
+    });
+    expect(s.dryRun).toBe(1);
+    expect(s.usage?.map((u) => [u.attempt, u.usage])).toEqual([
+      [1, { total_tokens: 7 }],
+      [2, { total_tokens: 9 }],
+    ]);
+  });
 });

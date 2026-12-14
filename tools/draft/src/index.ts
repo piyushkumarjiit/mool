@@ -14,6 +14,7 @@ export {
   HttpChatDraftProvider,
   isLoopbackUrl,
   normalizeChatCompletionsUrl,
+  ProviderResponseError,
   QuotaExceededError,
   stripJsonFences,
   type FakeProviderHook,

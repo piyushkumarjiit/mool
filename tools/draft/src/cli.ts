@@ -139,6 +139,10 @@ export async function runCli(argv: string[]): Promise<DraftRunSummary> {
   for (const { headword, review } of summary.results) {
     if (review) console.error(`flagged ${JSON.stringify({ headword, ...review })}`);
   }
+  if (summary.aborted !== undefined) {
+    console.error(`aborted: ${summary.aborted}`);
+    process.exitCode = 1;
+  }
   if (summary.failed > 0) {
     for (const r of summary.results) {
       if (r.status === "failed") {
@@ -162,6 +166,7 @@ export function main(): void {
           failed: s.failed,
           flagged: s.flagged,
           ...(s.attestation ? { attestation: s.attestation } : {}),
+          ...(s.aborted !== undefined ? { aborted: s.aborted } : {}),
         }),
       ),
     )

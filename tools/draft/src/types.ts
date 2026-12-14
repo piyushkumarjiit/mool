@@ -125,5 +125,6 @@ export interface DraftRunSummary {
   attestation?: AttestationCounts;
   unattested?: UnattestedRecord[];
   usage?: UsageRecord[];
+  aborted?: string;
   results: DraftWordResult[];
 }
