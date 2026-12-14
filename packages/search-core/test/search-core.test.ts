@@ -79,4 +79,26 @@ describe("search-core vectors", () => {
     expect(damerauLevenshtein("hospital", "hsopital", 2)).toBe(1);
     expect(damerauLevenshtein("hospital", "abcdef", 2)).toBe(3);
   });
+
+  it("folds Latin diacritics in normalizeQuery and reverse search while preserving Devanagari", () => {
+    expect(normalizeQuery("sāmān")).toBe("saman");
+    expect(normalizeQuery("kārd")).toBe("kard");
+    expect(normalizeQuery("आरक्षण")).toBe("आरक्षण");
+
+    const iastEntry = toEntry(
+      {
+        headword: "baggage",
+        tier: 1,
+        freq_rank: 99,
+        english_gloss: "luggage",
+        formal_hindi: { devanagari: "सामान", transliteration_simple: "sāmān", gender: "m" },
+        alt_formal_hindi: [],
+        also_heard: [{ devanagari: "बोरा", roman: "bōrā", kind: "everyday", note: "" }],
+      },
+      99,
+    );
+    const iastIndex = createSearchIndex([iastEntry]);
+    expect(iastIndex.search("saman").map((h) => h.entry.headword)).toEqual(["baggage"]);
+    expect(iastIndex.search("bora").map((h) => h.entry.headword)).toEqual(["baggage"]);
+  });
 });

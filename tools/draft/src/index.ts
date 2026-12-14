@@ -14,6 +14,8 @@ export {
   HttpChatDraftProvider,
   isLoopbackUrl,
   normalizeChatCompletionsUrl,
+  ProviderResponseError,
+  QuotaExceededError,
   stripJsonFences,
   type FakeProviderHook,
   type HttpProviderConfig,
@@ -33,6 +35,8 @@ export type {
   KaikkiHintRecord,
   OfficialCandidate,
   OfficialHintRecord,
+  ReasoningEffort,
   SeedInput,
   UnattestedRecord,
+  UsageRecord,
 } from "./types.js";

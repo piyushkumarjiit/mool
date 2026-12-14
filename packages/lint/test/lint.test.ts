@@ -190,4 +190,119 @@ describe("@mool/lint F12 rules", () => {
     expect(nfdDuplicate.errors.some((e) => e.rule === "schema-nfc")).toBe(true);
     expect(nfdDuplicate.errors.some((e) => e.rule === "also-heard")).toBe(true);
   });
+
+  it("also-heard: catches also_heard duplicating alt_formal_hindi", () => {
+    const res = lintPayload(
+      makePayload(
+        { headword: "airport" },
+        {
+          formal_hindi: {
+            devanagari: "हवाई अड्डा",
+            transliteration_simple: "havai adda",
+            gender: "m",
+          },
+          alt_formal_hindi: [
+            { devanagari: "विमानतल", transliteration_simple: "vimantal", gender: "m" },
+          ],
+          also_heard: [
+            { devanagari: "विमानतल", roman: "vimantal", kind: "everyday", note: "also formal" },
+          ],
+          example: {
+            hindi_devanagari: "हमारा विमान हवाई अड्डे पर उतरा।",
+            hindi_transliteration_simple: "hamara viman havai adde par utra.",
+            english: "Our plane landed at the airport.",
+          },
+        },
+      ),
+    );
+    expect(res.ok).toBe(false);
+    expect(
+      res.errors.some(
+        (e) => e.rule === "also-heard" && e.path === "payload.senses[0].also_heard[0].devanagari",
+      ),
+    ).toBe(true);
+  });
+
+  it("allowed-chars: rejects non-ASCII characters in transliteration_simple and also_heard.roman", () => {
+    const res = lintPayload(
+      makePayload(
+        { headword: "baggage" },
+        {
+          formal_hindi: { devanagari: "सामान", transliteration_simple: "sāmān", gender: "m" },
+          alt_formal_hindi: [{ devanagari: "बोझ", transliteration_simple: "bōjh", gender: "m" }],
+          also_heard: [{ devanagari: "कपड़ा", roman: "kapṛā", kind: "everyday", note: "cloth" }],
+          example: {
+            hindi_devanagari: "सामान गाड़ी में रखा है।",
+            hindi_transliteration_simple: "sāmān gāṛī mein rakha hai.",
+            english: "The baggage is in the car.",
+          },
+        },
+      ),
+    );
+    expect(res.ok).toBe(false);
+    const paths = res.errors.filter((e) => e.rule === "allowed-chars").map((e) => e.path);
+    expect(paths).toContain("payload.senses[0].formal_hindi.transliteration_simple");
+    expect(paths).toContain("payload.senses[0].alt_formal_hindi[0].transliteration_simple");
+    expect(paths).toContain("payload.senses[0].example.hindi_transliteration_simple");
+    expect(paths).toContain("payload.senses[0].also_heard[0].roman");
+  });
+
+  it("provenance-hygiene: rejects predominantly Devanagari notes while allowing quoted Hindi in English notes", () => {
+    const badRes = lintPayload(
+      makePayload(
+        { headword: "account" },
+        {
+          formal_hindi: { devanagari: "खाता", transliteration_simple: "khata", gender: "m" },
+          also_heard: [
+            {
+              devanagari: "हिसाब",
+              roman: "hisaab",
+              kind: "everyday",
+              note: "रोज़मर्रा की बातचीत में बहुत प्रचलित शब्द",
+            },
+          ],
+          example: {
+            hindi_devanagari: "उसने नया खाता खोला।",
+            hindi_transliteration_simple: "usne naya khata khola.",
+            english: "He opened a new account.",
+          },
+          usage_note: "वित्तीय लेनदेन के लिए उपयोग किया जाता है।",
+        },
+      ),
+    );
+    expect(badRes.ok).toBe(false);
+    const notePaths = badRes.errors
+      .filter((e) => e.rule === "provenance-hygiene")
+      .map((e) => e.path);
+    expect(notePaths).toContain("payload.senses[0].usage_note");
+    expect(notePaths).toContain("payload.senses[0].also_heard[0].note");
+
+    const okRes = lintPayload(
+      makePayload(
+        { headword: "allergy" },
+        {
+          formal_hindi: {
+            devanagari: "अतिसंवेदनशीलता",
+            transliteration_simple: "atisanvedanshilta",
+            gender: "f",
+          },
+          also_heard: [
+            {
+              devanagari: "एलर्जी",
+              roman: "allergy",
+              kind: "english_loan",
+              note: "In everyday speech, 'एलर्जी' is universal.",
+            },
+          ],
+          example: {
+            hindi_devanagari: "उसे धूल से अतिसंवेदनशीलता है।",
+            hindi_transliteration_simple: "use dhul se atisanvedanshilta hai.",
+            english: "She has a dust allergy.",
+          },
+          usage_note: "Formal medical term; 'एलर्जी' is far more common in conversation.",
+        },
+      ),
+    );
+    expect(okRes.ok).toBe(true);
+  });
 });

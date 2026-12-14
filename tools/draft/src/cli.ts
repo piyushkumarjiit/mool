@@ -30,7 +30,9 @@ function parseArgs(argv: string[]) {
     officialHints: "",
     failedOut: "",
     unattestedOut: "",
+    usageOut: "",
     attestationRetry: true,
+    verbose: false,
   };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i]!;
@@ -40,6 +42,10 @@ function parseArgs(argv: string[]) {
     }
     if (arg === "--no-attestation-retry") {
       opts.attestationRetry = false;
+      continue;
+    }
+    if (arg === "--verbose") {
+      opts.verbose = true;
       continue;
     }
     if (
@@ -55,7 +61,8 @@ function parseArgs(argv: string[]) {
       arg === "--hints" ||
       arg === "--official-hints" ||
       arg === "--failed-out" ||
-      arg === "--unattested-out"
+      arg === "--unattested-out" ||
+      arg === "--usage-out"
     ) {
       const next = argv[i + 1];
       if (next === undefined) throw new Error(`Missing value for ${arg}`);
@@ -74,7 +81,8 @@ function parseArgs(argv: string[]) {
       else if (arg === "--hints") opts.hints = next;
       else if (arg === "--official-hints") opts.officialHints = next;
       else if (arg === "--failed-out") opts.failedOut = next;
-      else opts.unattestedOut = next;
+      else if (arg === "--unattested-out") opts.unattestedOut = next;
+      else opts.usageOut = next;
       continue;
     }
     throw new Error(`Unknown argument: ${arg}`);
@@ -117,6 +125,7 @@ export async function runCli(argv: string[]): Promise<DraftRunSummary> {
     maxRetries: opts.maxRetries,
     concurrency: opts.concurrency,
     attestationRetry: opts.attestationRetry,
+    verbose: opts.verbose,
     ...(hints ? { hints } : {}),
     ...(officialHints ? { officialHints } : {}),
   });
@@ -126,8 +135,13 @@ export async function runCli(argv: string[]): Promise<DraftRunSummary> {
     writeJsonl(opts.failedOut, failedSeeds);
   }
   if (opts.unattestedOut) writeJsonl(opts.unattestedOut, summary.unattested ?? []);
+  if (opts.usageOut) writeJsonl(opts.usageOut, summary.usage ?? []);
   for (const { headword, review } of summary.results) {
     if (review) console.error(`flagged ${JSON.stringify({ headword, ...review })}`);
+  }
+  if (summary.aborted !== undefined) {
+    console.error(`aborted: ${summary.aborted}`);
+    process.exitCode = 1;
   }
   if (summary.failed > 0) {
     for (const r of summary.results) {
@@ -152,6 +166,7 @@ export function main(): void {
           failed: s.failed,
           flagged: s.flagged,
           ...(s.attestation ? { attestation: s.attestation } : {}),
+          ...(s.aborted !== undefined ? { aborted: s.aborted } : {}),
         }),
       ),
     )
