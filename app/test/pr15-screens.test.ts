@@ -44,7 +44,10 @@ const inputs: Array<{
 }> = [];
 
 vi.mock("expo-speech", () => ({ getAvailableVoicesAsync: voicesMock }));
-vi.mock("expo-router", () => ({ useRouter: () => ({ push: pushMock, back: backMock }) }));
+vi.mock("expo-router", () => ({
+  useRouter: () => ({ push: pushMock, back: backMock }),
+  useFocusEffect: (effect: () => unknown) => effect(),
+}));
 vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
 }));

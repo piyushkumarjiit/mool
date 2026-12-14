@@ -1,0 +1,15 @@
+{
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_RELAY_URL": "https://mool-relay.piyush-followup.workers.dev"
+      }
+    },
+    "production": {
+      "env": {
+        "EXPO_PUBLIC_RELAY_URL": "https://mool-relay.piyush-followup.workers.dev"
+      }
+    }
+  }
+}

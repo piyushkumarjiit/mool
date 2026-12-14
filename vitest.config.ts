@@ -6,6 +6,8 @@ export default defineConfig({
     alias: {
       // The native expo-file-system module cannot load under Node; tests use the in-memory fake.
       "expo-file-system": fileURLToPath(new URL("./app/test/fakeFileSystem.ts", import.meta.url)),
+      // The native expo-secure-store module cannot load under Node; tests use the in-memory fake.
+      "expo-secure-store": fileURLToPath(new URL("./app/test/fakeSecureStore.ts", import.meta.url)),
     },
   },
   test: {
