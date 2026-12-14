@@ -54,6 +54,16 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
     return () => clearTimeout(t);
   }, [toast]);
 
+  const leaveOnAuthLoss = useCallback(
+    (res: { kind: string; message: string }) => {
+      if (res.kind !== "revoked" && res.kind !== "not_admin") return false;
+      if (res.kind === "not_admin") Alert.alert(res.message);
+      router.back();
+      return true;
+    },
+    [router],
+  );
+
   const loadList = useCallback(
     async (activeSession: ReviewerSession, notifyRefreshed = false) => {
       setLoading(true);
@@ -65,13 +75,10 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
         if (notifyRefreshed) showToast("Refreshed reviewer list");
         return;
       }
-      if (res.kind === "revoked" || res.kind === "not_admin") {
-        router.back();
-        return;
-      }
+      if (leaveOnAuthLoss(res)) return;
       setLoadError("Couldn’t load reviewers. Check your connection and tap Refresh.");
     },
-    [relayOpts, router, showToast],
+    [relayOpts, leaveOnAuthLoss, showToast],
   );
 
   useEffect(() => {
@@ -104,10 +111,7 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
       await loadList(session);
       return;
     }
-    if (res.kind === "revoked" || res.kind === "not_admin") {
-      router.back();
-      return;
-    }
+    if (leaveOnAuthLoss(res)) return;
     setActionError(res.message);
   };
 
@@ -119,10 +123,7 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
       await loadList(session);
       return;
     }
-    if (res.kind === "revoked" || res.kind === "not_admin") {
-      router.back();
-      return;
-    }
+    if (leaveOnAuthLoss(res)) return;
     setActionError(res.message);
   };
 
@@ -145,10 +146,7 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
       await loadList(session);
       return;
     }
-    if (res.kind === "revoked" || res.kind === "not_admin") {
-      router.back();
-      return;
-    }
+    if (leaveOnAuthLoss(res)) return;
     setActionError(res.message);
   };
 

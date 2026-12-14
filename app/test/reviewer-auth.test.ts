@@ -310,6 +310,8 @@ describe("reviewerAuth (PR 20a)", () => {
       await saveReviewerSession(ADMIN_SESSION);
       const res = await call();
       expect(res).toMatchObject({ ok: false, kind: "revoked" });
+      expect(await loadReviewerSession()).toEqual(ADMIN_SESSION);
+      expect((await verifyReviewerSession(endedOpts)).status).toBe("revoked");
       expect(await loadReviewerSession()).toBeNull();
     }
   });
@@ -400,6 +402,51 @@ describe("PR 20a UI screens", () => {
     expect(html).toContain("Reviewer access has ended.");
     expect(html).toContain("Reviewer sign-in");
     expect(await loadReviewerSession()).toBeNull();
+  });
+
+  it("ManageReviewersScreen returns to Settings with the access-ended notice when the relay returns 401", async () => {
+    await saveReviewerSession(ADMIN_SESSION);
+    const fetchFn = vi.fn(async () =>
+      jsonRes({ error: "Unauthorized" }, 401),
+    ) as unknown as typeof fetch;
+    pressables.length = 0;
+    cursor = 0;
+    renderToStaticMarkup(
+      createElement(ManageReviewersScreen, {
+        initialSession: ADMIN_SESSION,
+        relayOpts: { relayUrl: "https://relay.example", fetchFn },
+      }),
+    );
+    await flush();
+    expect(backMock).toHaveBeenCalled();
+    expect(alertMock).not.toHaveBeenCalled();
+
+    resetHooks();
+    renderSettings(fetchFn);
+    await flush();
+    const html = renderSettings(fetchFn);
+    expect(html).toContain("Reviewer access has ended.");
+    expect(html).toContain("Reviewer sign-in");
+    expect(await loadReviewerSession()).toBeNull();
+  });
+
+  it("ManageReviewersScreen tells a demoted admin that admin access ended before going back", async () => {
+    await saveReviewerSession(ADMIN_SESSION);
+    const fetchFn = vi.fn(async () =>
+      jsonRes({ error: "Forbidden" }, 403),
+    ) as unknown as typeof fetch;
+    pressables.length = 0;
+    cursor = 0;
+    renderToStaticMarkup(
+      createElement(ManageReviewersScreen, {
+        initialSession: ADMIN_SESSION,
+        relayOpts: { relayUrl: "https://relay.example", fetchFn },
+      }),
+    );
+    await flush();
+    expect(alertMock).toHaveBeenCalledWith("Admin access has ended.");
+    expect(backMock).toHaveBeenCalled();
+    expect(await loadReviewerSession()).toEqual(ADMIN_SESSION);
   });
 
   it("ReviewerSignInModal switches between invite code and Admin setup", () => {

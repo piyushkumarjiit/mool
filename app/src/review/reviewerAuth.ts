@@ -374,8 +374,9 @@ export async function signOutReviewer(opts?: RelayClientOptions): Promise<void> 
 }
 
 /**
- * Map an admin-endpoint 401/403 to a result. 401 or 403 "Reviewer access has ended." clears the
- * local session; 403 "Forbidden" means the device is still a reviewer but no longer an admin.
+ * Map an admin-endpoint 401/403 to a result. 403 "Forbidden" means the device is still a reviewer
+ * but no longer an admin; anything else means reviewer access ended. The local session is left for
+ * verifyReviewerSession to clear so Settings can show the access-ended notice.
  */
 async function adminAuthFailure(
   res: Response,
@@ -385,7 +386,6 @@ async function adminAuthFailure(
   if (res.status === 403 && data?.error !== "Reviewer access has ended.") {
     return { ok: false, kind: "not_admin", message: "Admin access has ended." };
   }
-  await clearReviewerSession();
   return { ok: false, kind: "revoked", message: "Reviewer access has ended." };
 }
 
