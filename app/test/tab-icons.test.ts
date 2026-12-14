@@ -1,0 +1,51 @@
+import { createElement, type ReactNode } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { beforeEach, describe, expect, it, vi } from "vitest";
+import { getTheme } from "../src/theme/tokens.js";
+
+interface CapturedIconProps {
+  sf?: unknown;
+  md?: unknown;
+  src?: unknown;
+  drawable?: unknown;
+}
+
+const capturedIcons: CapturedIconProps[] = [];
+
+vi.mock("../src/theme/PreferencesContext.js", () => ({
+  usePreferences: () => ({ theme: getTheme("light") }),
+}));
+
+vi.mock("expo-router/native-tabs", () => {
+  const TriggerImpl = (p: { children?: ReactNode }) => createElement("div", null, p.children);
+  const Trigger = Object.assign(TriggerImpl, {
+    Icon: (p: CapturedIconProps) => {
+      capturedIcons.push(p);
+      return createElement("span", { "data-icon": "true" });
+    },
+    Label: (p: { children?: ReactNode }) => createElement("span", null, p.children),
+  });
+  const NativeTabs = Object.assign(
+    (p: { children?: ReactNode }) => createElement("nav", null, p.children),
+    { Trigger },
+  );
+  return { NativeTabs };
+});
+
+import TabsLayout from "../src/app/(tabs)/_layout.js";
+
+describe("TabsLayout icons", () => {
+  beforeEach(() => {
+    capturedIcons.length = 0;
+  });
+
+  it("avoids md icons (which crash Android without expo-symbols) and provides src assets with sf for iOS", () => {
+    renderToStaticMarkup(createElement(TabsLayout));
+    expect(capturedIcons).toHaveLength(3);
+    for (const icon of capturedIcons) {
+      expect(icon.md).toBeUndefined();
+      expect(icon.src).toBeDefined();
+      expect(icon.sf).toBeDefined();
+    }
+  });
+});
