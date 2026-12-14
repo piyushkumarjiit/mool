@@ -1,3 +1,4 @@
+import { useRouter } from "expo-router";
 import * as Speech from "expo-speech";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
@@ -12,6 +13,13 @@ import {
   TextInput,
   View,
 } from "react-native";
+import {
+  loadReviewerSession,
+  signOutReviewer,
+  verifyReviewerSession,
+  type RelayClientOptions,
+  type ReviewerSession,
+} from "../review/reviewerAuth";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import {
   isValidProfileEmail,
@@ -21,6 +29,7 @@ import {
 } from "../store/localStore";
 import { usePreferences } from "../theme/PreferencesContext";
 import type { MoolTheme, ThemePreference } from "../theme/tokens";
+import { ReviewerSignInModal } from "./ReviewerSignInModal";
 
 const THEME_OPTIONS: readonly { value: ThemePreference; label: string }[] = [
   { value: "system", label: "System" },
@@ -67,8 +76,14 @@ function Row({ title, sub, onPress, tone, end, top, accessibilityState, c }: Row
   );
 }
 
-/** Settings tab: theme, reading/Hindi voice notice, dictionary offline state, history, profile. */
-export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
+/** Settings tab: theme, reading/Hindi voice notice, dictionary offline state, history, profile, reviewer auth. */
+export function SettingsScreen({
+  store = localStore,
+  relayOpts,
+}: {
+  store?: LocalStore;
+  relayOpts?: RelayClientOptions | undefined;
+}) {
   const {
     theme,
     themePreference,
@@ -77,6 +92,7 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
     setShowTransliteration,
   } = usePreferences();
   const c = theme.colors;
+  const router = useRouter();
   const { version, entries, checkForUpdates } = useSnapshot();
   const [updateStatus, setUpdateStatus] = useState<string | null>(null);
   const [checkingUpdate, setCheckingUpdate] = useState(false);
@@ -85,7 +101,31 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
   const [aboutOpen, setAboutOpen] = useState(false);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
+  const [reviewerSession, setReviewerSession] = useState<ReviewerSession | null>(null);
+  const [signInOpen, setSignInOpen] = useState(false);
+  const [accessEndedNotice, setAccessEndedNotice] = useState(false);
   const nameRef = useRef<{ focus: () => void } | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    void loadReviewerSession().then((cached) => {
+      if (active && cached) setReviewerSession(cached);
+    });
+    void verifyReviewerSession(relayOpts).then((res) => {
+      if (!active) return;
+      if (res.status === "active" || res.status === "offline") {
+        setReviewerSession(res.session);
+      } else if (res.status === "revoked") {
+        setReviewerSession(null);
+        setAccessEndedNotice(true);
+      } else {
+        setReviewerSession(null);
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, [relayOpts]);
 
   useEffect(() => {
     let active = true;
@@ -341,6 +381,66 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
           Stays on this phone. Sent only with feedback you choose to send.
         </Text>
 
+        {accessEndedNotice && !reviewerSession ? (
+          <View
+            accessibilityLiveRegion="polite"
+            style={[s.noticeRow, { backgroundColor: c.warnSoft, borderColor: c.warn }]}
+          >
+            <Text style={[s.f1, { color: c.text, fontSize: 13 }]}>
+              <Text style={{ fontWeight: "700" }}>Reviewer access has ended. </Text>
+              Your device token was cleared. Ask an admin for a new invite code to sign in again.
+            </Text>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel="Dismiss notice"
+              onPress={() => setAccessEndedNotice(false)}
+              style={s.dismissBtn}
+            >
+              <Text style={{ color: c.text2, fontSize: 16 }}>✕</Text>
+            </Pressable>
+          </View>
+        ) : null}
+
+        {reviewerSession ? (
+          <>
+            <Text style={[s.sec, { color: c.text2 }]}>Reviewer</Text>
+            <View style={box}>
+              <Row
+                c={c}
+                title={`Signed in as ${reviewerSession.display_name}`}
+                sub={`@${reviewerSession.handle} · ${reviewerSession.role === "admin" ? "Admin" : "Reviewer"}`}
+              />
+              <Row
+                c={c}
+                top
+                title="Review feedback"
+                sub="Review reader suggestions"
+                onPress={() => router.push("/review" as never)}
+                end={chevron}
+              />
+              {reviewerSession.role === "admin" ? (
+                <Row
+                  c={c}
+                  top
+                  title="Manage reviewers"
+                  sub="Invite codes & enrolled devices"
+                  onPress={() => router.push("/manage-reviewers")}
+                  end={chevron}
+                />
+              ) : null}
+              <Row
+                c={c}
+                top
+                tone="danger"
+                title="Sign out of reviewing"
+                onPress={() => {
+                  void signOutReviewer(relayOpts).then(() => setReviewerSession(null));
+                }}
+              />
+            </View>
+          </>
+        ) : null}
+
         <Text style={[s.sec, { color: c.text2 }]}>About</Text>
         <View style={box}>
           <Row
@@ -369,11 +469,33 @@ export function SettingsScreen({ store = localStore }: { store?: LocalStore }) {
             </View>
           )}
           <Row c={c} top title="Licences" sub="CC BY-SA 4.0 · Apache-2.0" />
+          {!reviewerSession ? (
+            <Row
+              c={c}
+              top
+              title="Reviewer sign-in"
+              sub="Have an invite code?"
+              onPress={() => setSignInOpen(true)}
+              end={chevron}
+            />
+          ) : null}
         </View>
         <Text style={{ color: c.text2, fontSize: 13, textAlign: "center", marginTop: 6 }}>
           No account. No ads. No tracking.
         </Text>
       </ScrollView>
+      {signInOpen ? (
+        <ReviewerSignInModal
+          visible={signInOpen}
+          onClose={() => setSignInOpen(false)}
+          onSignedIn={(session) => {
+            setReviewerSession(session);
+            setAccessEndedNotice(false);
+            setSignInOpen(false);
+          }}
+          relayOpts={relayOpts}
+        />
+      ) : null}
     </View>
   );
 }
@@ -393,6 +515,15 @@ const s = StyleSheet.create({
   field: { padding: 14, gap: 6 },
   input: { borderWidth: 1, borderRadius: 8, paddingHorizontal: 10, minHeight: 40, fontSize: 15 },
   notice: { borderWidth: 1, borderRadius: 12, padding: 12 },
+  noticeRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    borderWidth: 1,
+    borderRadius: 12,
+    padding: 12,
+    gap: 8,
+  },
+  dismissBtn: { minWidth: 32, minHeight: 32, alignItems: "center", justifyContent: "center" },
   aboutPanel: { padding: 14, gap: 8 },
   aboutText: { fontSize: 13, lineHeight: 19 },
 });

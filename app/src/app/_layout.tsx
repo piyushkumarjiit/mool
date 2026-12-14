@@ -30,6 +30,7 @@ function RootStack() {
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="all-words" />
         <Stack.Screen name="recent" />
+        <Stack.Screen name="manage-reviewers" />
         <Stack.Screen name="word/[id]" />
       </Stack>
     </>
