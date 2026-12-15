@@ -10,7 +10,7 @@
     "revision_id": "604DE798BF41C2E65A475B7E5C",
     "revision_number": 1,
     "parent_revision_id": null,
-    "content_sha256": "f0723e6362c211d7ec9c817174379e6952c5e8d39a866ef8967bdfef4bc21940",
+    "content_sha256": "8b257e9c4eb4ad45ca968fc041b3dccc6800ac97273b95d57c6304237dd4e812",
     "licence_spdx": "CC-BY-SA-4.0",
     "author_type": "ai_seed",
     "author_handle": null,
@@ -28,7 +28,7 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:clothe#s1",
+        "source_ref": "iitb-hwn:clothe#s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
@@ -44,6 +44,31 @@
         {
           "sense_id": "s1",
           "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "garments worn on the body (clothes)",
+          "formal_hindi": {
+            "devanagari": "कपड़े",
+            "transliteration_simple": "kapde",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वस्त्र",
+              "transliteration_simple": "vastra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने नए कपड़े पहने।",
+            "hindi_transliteration_simple": "usne naye kapde pahne.",
+            "english": "He put on new clothes."
+          },
+          "usage_note": "Covers the everyday plural noun 'clothes'; always used in the plural."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
           "pos": "verb",
           "english_gloss": "to put clothes on someone; to dress someone",
           "formal_hindi": {
@@ -80,8 +105,8 @@
           "usage_note": "Standard verb for dressing someone; usually takes the garment or the person as object."
         },
         {
-          "sense_id": "s2",
-          "sense_order": 2,
+          "sense_id": "s3",
+          "sense_order": 3,
           "pos": "verb",
           "english_gloss": "to supply someone with clothes",
           "formal_hindi": {
@@ -108,7 +133,7 @@
       ]
     },
     "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
   },
   "revision_history": []
 }

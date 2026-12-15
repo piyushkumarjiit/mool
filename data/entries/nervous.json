@@ -10,7 +10,7 @@
     "revision_id": "2A11B4EA3A7F0A5636198A4B97",
     "revision_number": 1,
     "parent_revision_id": null,
-    "content_sha256": "0cc37a86d60a4ad2bdf84cbabc8bf0a02f76350059fd34e59bce5657ba2e1cc6",
+    "content_sha256": "b1dccfb0c64855a7fdb16131293604027aa87078a9f8af95120b0047205f57de",
     "licence_spdx": "CC-BY-SA-4.0",
     "author_type": "ai_seed",
     "author_handle": null,
@@ -25,11 +25,6 @@
         "source_type": "ai_seed",
         "source_ref": "deepseek-v4.1-flash@draft-v3",
         "licence_spdx": "CC-BY-SA-4.0"
-      },
-      {
-        "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:nervous#s1",
-        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
@@ -47,19 +42,19 @@
           "pos": "adjective",
           "english_gloss": "feeling worried, anxious, or uneasy",
           "formal_hindi": {
-            "devanagari": "अधीर",
-            "transliteration_simple": "adhir",
+            "devanagari": "घबराया हुआ",
+            "transliteration_simple": "ghabraya hua",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अचैन",
-              "transliteration_simple": "achain",
+              "devanagari": "बेचैन",
+              "transliteration_simple": "bechain",
               "gender": null
             },
             {
-              "devanagari": "अधैर्य",
-              "transliteration_simple": "adhairya",
+              "devanagari": "चिंतित",
+              "transliteration_simple": "chintit",
               "gender": null
             }
           ],
@@ -69,20 +64,14 @@
               "roman": "nervas",
               "kind": "english_loan",
               "note": "Very common in urban speech for feeling anxious."
-            },
-            {
-              "devanagari": "घबराया",
-              "roman": "ghabraya",
-              "kind": "everyday",
-              "note": "Everyday spoken word for being flustered or anxious."
             }
           ],
           "example": {
-            "hindi_devanagari": "परीक्षा से पहले वह बहुत अधीर हो गया था।",
-            "hindi_transliteration_simple": "pariksha se pahle vah bahut adhir ho gaya tha.",
-            "english": "He had become very nervous before the exam."
+            "hindi_devanagari": "परीक्षा से पहले वह बहुत घबराया हुआ था।",
+            "hindi_transliteration_simple": "pariksha se pahle vah bahut ghabraya hua tha.",
+            "english": "He was very nervous before the exam."
           },
-          "usage_note": "Use for a person's anxious or uneasy state; अधीर is the closest attested formal adjective."
+          "usage_note": "Use for a person's anxious or uneasy state; the alternatives stress restlessness or worry."
         },
         {
           "sense_id": "s2",
@@ -113,7 +102,7 @@
       ]
     },
     "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
   },
   "revision_history": []
 }
