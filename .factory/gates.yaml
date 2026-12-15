@@ -42,6 +42,13 @@ scope:
     - "data/rejected/**"
     - "changelog.d/**"
     - "app/assets/**"
+    - "**/*_test.*"
+    - "**/*.test.*"
+    - "**/*.spec.*"
+    - "**/tests/**"
+    - "**/test_*.py"
+    - "**/__tests__/**"
+    - "**/src/test/**"
   approval_paths:
     - "**/package.json"
     - ".factory/**"
