@@ -91,10 +91,12 @@ Mool pairs the OS system sans-serif for Latin UI copy with bundled **Noto Sans D
 
 - **Font family:** Dedicated Hindi `<Text>` elements use `FONT_FAMILIES.regular` (`NotoSansDevanagari-Regular`), `FONT_FAMILIES.semiBold` (`NotoSansDevanagari-SemiBold`), or `FONT_FAMILIES.bold` (`NotoSansDevanagari-Bold`) from `app/src/theme/tokens.ts`.
 - **Line height for conjuncts & matras:** Dedicated Hindi `<Text>` elements compute line height with `devanagariLineHeight(fontSize)` (`DEVANAGARI_LINE_HEIGHT_RATIO = 1.55`, rounded to 2 decimal places). The `1.55` ratio prevents clipping of upper matras (`ि`, `ी`, `ै`, `ो`), shirorekha, nukta, and vertically stacked conjuncts (e.g., `क्ष`, `त्र`, `ज्ञ`, `द्व`, `श्र`).
-- **Android font padding:** Set `includeFontPadding: true` on compact Devanagari list rows (`SavedRecentScreen`, `all-words`) so tall glyphs are never clipped by row bounds.
+- **Android font padding:** `includeFontPadding: true` is set on every Hindi `<Text>` in `WordScreen` and on the `SavedRecentScreen` list rows so tall glyphs are never clipped; `SearchScreen` and `all-words` Hindi text leave it at the platform default.
 - **Minimum Devanagari sizes:**
-  - `28px` (`lineHeight: 43.4px`, SemiBold): Primary word answer (`WordScreen` formal Hindi) and Word of the Day (`SearchScreen`).
+  - `28px` (`lineHeight: 43.4px`, Bold `700`): Primary word answer (`WordScreen` formal Hindi).
+  - `28px` (`lineHeight: 43.4px`, SemiBold `600`): Word of the Day (`SearchScreen`).
   - `20px` (`lineHeight: 31px`, SemiBold): Secondary translations (`WordScreen` "Also formal" and "Also heard").
+  - `18px` (`lineHeight: 27.9px`, SemiBold): Hindi example sentence (`WordScreen` "Example").
   - `17px` (`lineHeight: 26.35px`, SemiBold): List row Hindi previews (`SearchScreen` results, `SavedRecentScreen`, `all-words`). Minimum size for general reading/list Devanagari.
   - `15px` (`lineHeight: 23.25px`, system font, weight `400` before / `600` after): Compact reviewer diff cells (`ReviewScreen`). Smallest standalone Devanagari text element in the app.
 - **Approved exceptions (shipped as-is):**
@@ -121,6 +123,11 @@ typography:
     fontWeight: 700
     lineHeight: 1.3
   hindi-display:
+    fontFamily: NotoSansDevanagari-Bold
+    fontSize: 28px
+    fontWeight: 700
+    lineHeight: 1.55
+  hindi-wotd:
     fontFamily: NotoSansDevanagari-SemiBold
     fontSize: 28px
     fontWeight: 600
@@ -128,6 +135,11 @@ typography:
   hindi-secondary:
     fontFamily: NotoSansDevanagari-SemiBold
     fontSize: 20px
+    fontWeight: 600
+    lineHeight: 1.55
+  hindi-example:
+    fontFamily: NotoSansDevanagari-SemiBold
+    fontSize: 18px
     fontWeight: 600
     lineHeight: 1.55
   hindi-list:
