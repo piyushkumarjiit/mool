@@ -7,7 +7,7 @@ import {
   type Gender,
 } from "@mool/schema";
 import { useRouter } from "expo-router";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import { buildMoolAcceptV1, mapFeedbackToPatch, type PatchMapResult } from "../review/patchMapper";
 import {
@@ -112,7 +112,8 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
   const [editing, setEditing] = useState(false);
   const [editDraft, setEditDraft] = useState<EditDraft | null>(null);
   const [contactEmail, setContactEmail] = useState<string | null>(null);
-  const [contactLoading, setContactLoading] = useState(false);
+  const [contactLoadingFor, setContactLoadingFor] = useState<string | null>(null);
+  const currentFeedbackIdRef = useRef<string | null>(null);
 
   const showToast = useCallback((msg: string) => {
     setToast(msg);
@@ -170,6 +171,9 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
 
   const position = queue.length === 0 ? 0 : cursor % queue.length;
   const currentItem = queue[position] ?? null;
+  const currentFeedbackId = currentItem?.feedback.feedback_id ?? null;
+  currentFeedbackIdRef.current = currentFeedbackId;
+  const contactLoading = contactLoadingFor !== null && contactLoadingFor === currentFeedbackId;
   const currentEntry: Entry | null = currentItem?.feedback.entry_id
     ? (entries.find((e) => e.entry_id === currentItem.feedback.entry_id) ?? null)
     : null;
@@ -301,21 +305,19 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
 
   const handleContactSender = async () => {
     if (!session || !currentItem || contactLoading) return;
-    setContactLoading(true);
+    const feedbackId = currentItem.feedback.feedback_id;
+    setContactLoadingFor(feedbackId);
     setErrorMsg(null);
-    const res = await fetchFeedbackContact(
-      session.device_token,
-      currentItem.feedback.feedback_id,
-      relayOpts,
-    );
-    setContactLoading(false);
-    if (res.ok) {
-      setContactEmail(res.email);
-      return;
-    }
-    if (res.kind === "revoked") {
+    const res = await fetchFeedbackContact(session.device_token, feedbackId, relayOpts);
+    setContactLoadingFor((prev) => (prev === feedbackId ? null : prev));
+    if (!res.ok && res.kind === "revoked") {
       setSession(null);
       router.back();
+      return;
+    }
+    if (currentFeedbackIdRef.current !== feedbackId) return;
+    if (res.ok) {
+      setContactEmail(res.email);
       return;
     }
     setErrorMsg(res.message);

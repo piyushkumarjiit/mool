@@ -867,6 +867,62 @@ describe("ReviewScreen & SettingsScreen (PR 20b)", () => {
     expect(html).toContain('<h1 role="heading">banana</h1>');
   });
 
+  it("drops a contact email that arrives after the reviewer moved to another suggestion", async () => {
+    const item = (n: number, headword: string) => ({
+      issue_number: n,
+      created_at: "2026-12-15T00:00:00Z",
+      feedback: sampleFeedback({
+        feedback_id: `feedback:fb-${n}`,
+        headword,
+        reason: "new_word",
+        entry_id: null,
+        sense_id: null,
+        fix: null,
+        has_email: true,
+      }),
+    });
+    let queueCalls = 0;
+    let releaseContact: (() => void) | undefined;
+    const fetchFn = vi.fn(async (input: URL | RequestInfo) => {
+      const url = typeof input === "string" ? input : String(input);
+      if (url.endsWith("/v1/review/queue")) {
+        queueCalls += 1;
+        if (queueCalls > 1) return new Promise<Response>(() => {});
+        const items = [item(1, "apple"), item(2, "banana")];
+        return new Response(JSON.stringify({ items }), { status: 200 });
+      }
+      if (url.includes("/contact")) {
+        await new Promise<void>((r) => (releaseContact = r));
+        return new Response(JSON.stringify({ email: "apple-sender@example.com" }), {
+          status: 200,
+        });
+      }
+      return new Response(JSON.stringify({ ok: true }), { status: 200 });
+    });
+    const props = {
+      initialSession: TEST_SESSION,
+      relayOpts: { relayUrl: "https://relay.test", fetchFn },
+    };
+    renderReview(props);
+    await flush();
+    renderReview(props);
+    pressables.find((p) => p.label === "Contact sender")?.onPress?.();
+    await flush();
+    renderReview(props);
+    pressables.find((p) => p.label === "Skip")?.onPress?.();
+    const onB = renderReview(props);
+    expect(onB).toContain('<h1 role="heading">banana</h1>');
+    expect(onB).not.toContain("Loading email");
+
+    releaseContact?.();
+    await flush();
+    await flush();
+    const html = renderReview(props);
+    expect(html).toContain('<h1 role="heading">banana</h1>');
+    expect(html).not.toContain("apple-sender@example.com");
+    expect(html).toContain("Contact sender");
+  });
+
   it("shows the unchanged transliteration beside a 1-tap spelling diff", async () => {
     let queueCalls = 0;
     const fetchFn = vi.fn(async () => {
