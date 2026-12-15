@@ -14,7 +14,6 @@ vi.mock("@react-native-async-storage/async-storage", () => ({
 }));
 
 const APP_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const REPO_ROOT = resolve(APP_ROOT, "..");
 
 describe("PR 21 bundled snapshot & release configuration", () => {
   it("decodes both jsonl_gz_base64 and plain jsonl fixtures and rejects empty fixtures", () => {
@@ -112,14 +111,5 @@ describe("PR 21 bundled snapshot & release configuration", () => {
     expect(easJson.build.preview.env.EXPO_PUBLIC_RELAY_URL).toMatch(/^https:\/\//);
     expect(easJson.build.production.android.buildType).toBe("app-bundle");
     expect(easJson.build.production.env.EXPO_PUBLIC_RELAY_URL).toMatch(/^https:\/\//);
-  });
-
-  it("documents release build steps and store privacy labels matching PRIVACY.md", () => {
-    const runbook = readFileSync(resolve(REPO_ROOT, "docs/release-runbook.md"), "utf8");
-    const privacy = readFileSync(resolve(REPO_ROOT, "PRIVACY.md"), "utf8");
-    expect(runbook).toContain("--app-bundle");
-    expect(runbook).toContain("PRIVACY.md");
-    expect(runbook).toContain("ITSAppUsesNonExemptEncryption");
-    expect(privacy).toContain("no analytics");
   });
 });

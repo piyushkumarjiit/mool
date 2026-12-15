@@ -2,11 +2,13 @@
 
 ## 1. Refresh the bundled offline snapshot
 
-Before building a beta or release binary, bundle the latest merged `data/entries/` corpus into `app/assets/snapshot/fixture.json`:
+Before building a beta or release binary, bundle the latest merged `data/entries/` corpus into `app/assets/snapshot/fixture.json`. Pass the number of the newest published `data-vN` tag as `--version`, so fresh installs do not re-download an identical snapshot over the air (if no `data-v*` tag exists yet, use `1`):
 
 ```bash
+git fetch --tags
+LATEST_DATA_VERSION="$(git tag -l 'data-v*' | sed -n 's/^data-v\([0-9][0-9]*\)$/\1/p' | sort -n | tail -n 1)"
 ./tools/snapshot/bin/snapshot.mjs \
-  --version 1 \
+  --version "${LATEST_DATA_VERSION:-1}" \
   --out /tmp/mool-snapshot-out \
   --app-bundle app/assets/snapshot/fixture.json
 ```
@@ -43,9 +45,10 @@ Increment `ios.buildNumber` and `android.versionCode` in `app/app.json` for each
 
 ## 4. Store privacy labels (must match `PRIVACY.md`)
 
-Both App Store Privacy and Google Play Data Safety declarations must match `PRIVACY.md`:
+`PRIVACY.md` is the only source for App Store Privacy and Google Play Data Safety declarations. Fill in both store forms from its **What stays on your phone**, **What leaves your phone, and when**, and **Never collected** sections, declaring every field listed there, including:
 
-- **No tracking, ads, or analytics:** Zero advertising IDs, device IDs, location, crash reports, or usage telemetry.
-- **On-device only:** Saved words, search history (Recent), reading preferences, and optional local profile (`name`, `email`) stay on-device.
-- **Optional feedback submission:** Only when a reader explicitly submits feedback in the app are the entry/sense IDs, reason, optional fix text, app/snapshot version, platform, and optional `name`/`email` (unless anonymous) sent to the Mool relay. Email is deleted on close or after 30 days.
-- **Reviewer invite code (optional):** Invited reviewers exchange a one-time code for a revocable device token stored in `expo-secure-store`.
+- Dictionary update checks (`manifest.json`) and snapshot downloads from GitHub Releases, with no personal identifiers.
+- Feedback submissions: entry ID, headword, sense ID, reason, optional fix text, app/snapshot version, platform, and optional name/email (unless anonymous).
+- Reviewer invites: the invite code and platform sent to the Mool relay, and the revocable device token, reviewer handle, display name, and role kept in `expo-secure-store`.
+
+Re-read `PRIVACY.md` before every store submission; if it has changed, update the store declarations to match.

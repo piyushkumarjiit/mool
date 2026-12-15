@@ -209,10 +209,9 @@ describe("Search & browse screens (PR 13)", () => {
     const entries = loadBundledSnapshot().entries;
     const hospital = entries.find((e) => e.headword === "hospital")!;
     const water = entries.find((e) => e.headword === "water")!;
-    const day1 = pickWordOfTheDay(entries, new Date(2026, 11, 10, 9))?.headword;
-    expect(day1).toBe("require");
-    expect(pickWordOfTheDay(entries, new Date(2026, 11, 10, 23))?.headword).toBe(day1);
-    expect(pickWordOfTheDay(entries, new Date(2026, 11, 11, 9))?.headword).not.toBe(day1);
+    expect(pickWordOfTheDay(entries, new Date(2026, 11, 10, 9))?.headword).toBe("require");
+    expect(pickWordOfTheDay(entries, new Date(2026, 11, 10, 23))?.headword).toBe("require");
+    expect(pickWordOfTheDay(entries, new Date(2026, 11, 11, 9))?.headword).toBe("magazine");
     const archivedWater = { ...water, is_archived: true };
     expect(pickWordOfTheDay([archivedWater, hospital], new Date(2026, 11, 10))?.headword).toBe(
       "hospital",
