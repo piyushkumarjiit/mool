@@ -180,6 +180,7 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
 
   const advanceQueue = useCallback(
     (removeCurrent: boolean) => {
+      if (!removeCurrent && (submitting || queue.length <= 1)) return;
       setEditing(false);
       setEditDraft(null);
       setContactEmail(null);
@@ -191,7 +192,7 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
         setCursor((position + 1) % Math.max(queue.length, 1));
       }
     },
-    [currentItem, position, queue.length],
+    [currentItem, position, queue.length, submitting],
   );
 
   const handleRefreshSnapshot = async () => {

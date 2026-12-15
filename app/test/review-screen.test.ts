@@ -35,20 +35,28 @@ vi.mock("react", async (importOriginal) => {
   };
 });
 
-const { pushMock, backMock, pressables, textInputs, checkForUpdatesMock, snapshotEntriesRef } =
-  vi.hoisted(() => ({
-    textInputs: [] as Array<{ label: string; onChangeText?: ((t: string) => void) | undefined }>,
-    pushMock: vi.fn(),
-    backMock: vi.fn(),
-    pressables: [] as Array<{
-      label: string;
-      text: string;
-      disabled?: boolean | undefined;
-      onPress?: (() => void) | undefined;
-    }>,
-    checkForUpdatesMock: vi.fn(async () => ({ status: "up_to_date" as const })),
-    snapshotEntriesRef: { current: [] as Entry[] },
-  }));
+const {
+  pushMock,
+  backMock,
+  pressables,
+  textInputs,
+  a11yActionHandlers,
+  checkForUpdatesMock,
+  snapshotEntriesRef,
+} = vi.hoisted(() => ({
+  a11yActionHandlers: [] as Array<(e: { nativeEvent: { actionName: string } }) => void>,
+  textInputs: [] as Array<{ label: string; onChangeText?: ((t: string) => void) | undefined }>,
+  pushMock: vi.fn(),
+  backMock: vi.fn(),
+  pressables: [] as Array<{
+    label: string;
+    text: string;
+    disabled?: boolean | undefined;
+    onPress?: (() => void) | undefined;
+  }>,
+  checkForUpdatesMock: vi.fn(async () => ({ status: "up_to_date" as const })),
+  snapshotEntriesRef: { current: [] as Entry[] },
+}));
 
 vi.mock("@react-native-async-storage/async-storage", () => ({
   default: {
@@ -127,14 +135,17 @@ vi.mock("react-native", () => {
     View: (p: {
       children?: ReactNode;
       accessibilityActions?: Array<{ name: string; label: string }>;
-    }) =>
-      createElement(
+      onAccessibilityAction?: (e: { nativeEvent: { actionName: string } }) => void;
+    }) => {
+      if (p.onAccessibilityAction) a11yActionHandlers.push(p.onAccessibilityAction);
+      return createElement(
         "div",
         p.accessibilityActions
           ? { "data-a11y-actions": JSON.stringify(p.accessibilityActions) }
           : null,
         p.children,
-      ),
+      );
+    },
   };
 });
 
@@ -279,6 +290,7 @@ function renderReview(
   cursor = 0;
   pressables.length = 0;
   textInputs.length = 0;
+  a11yActionHandlers.length = 0;
   return renderToStaticMarkup(createElement(ReviewScreen, props));
 }
 
@@ -798,6 +810,56 @@ describe("ReviewScreen & SettingsScreen (PR 20b)", () => {
     expect(renderReview(props)).toContain('<h1 role="heading">apple</h1>');
 
     pressables.find((p) => p.label === "Reject")?.onPress?.();
+    await flush();
+    await flush();
+    const html = renderReview(props);
+    expect(html).toContain("1 of 2");
+    expect(html).toContain('<h1 role="heading">banana</h1>');
+  });
+
+  it("ignores the screen-reader skip action while a review submit is in flight", async () => {
+    const item = (n: number, headword: string) => ({
+      issue_number: n,
+      created_at: "2026-12-15T00:00:00Z",
+      feedback: sampleFeedback({
+        feedback_id: `feedback:fb-${n}`,
+        headword,
+        reason: "new_word",
+        entry_id: null,
+        sense_id: null,
+        fix: null,
+      }),
+    });
+    let queueCalls = 0;
+    let releaseReject: (() => void) | undefined;
+    const fetchFn = vi.fn(async (input: URL | RequestInfo) => {
+      const url = typeof input === "string" ? input : String(input);
+      if (url.endsWith("/v1/review/queue")) {
+        queueCalls += 1;
+        if (queueCalls > 1) return new Promise<Response>(() => {});
+        const items = [item(1, "apple"), item(2, "banana"), item(3, "cherry")];
+        return new Response(JSON.stringify({ items }), { status: 200 });
+      }
+      if (url.endsWith("/v1/review/reject")) {
+        await new Promise<void>((r) => (releaseReject = r));
+      }
+      return new Response(JSON.stringify({ ok: true }), { status: 200 });
+    });
+    const props = {
+      initialSession: TEST_SESSION,
+      relayOpts: { relayUrl: "https://relay.test", fetchFn },
+    };
+    renderReview(props);
+    await flush();
+    renderReview(props);
+    pressables.find((p) => p.label === "Reject")?.onPress?.();
+    await flush();
+    renderReview(props);
+    expect(a11yActionHandlers.length).toBeGreaterThan(0);
+    a11yActionHandlers.forEach((h) => h({ nativeEvent: { actionName: "skip" } }));
+    renderReview(props);
+
+    releaseReject?.();
     await flush();
     await flush();
     const html = renderReview(props);
