@@ -119,8 +119,12 @@ interface SpellingMatch {
   apply: (payload: EntryPayload, senseIdx: number) => void;
 }
 
-function findSpellingMatches(sense: Sense, fixNfc: string): SpellingMatch[] {
+function findSpellingMatches(
+  sense: Sense,
+  fixNfc: string,
+): { matches: SpellingMatch[]; alreadyPresent: boolean } {
   const matches: SpellingMatch[] = [];
+  let alreadyPresent = false;
 
   const checkWhole = (
     field: string,
@@ -130,6 +134,7 @@ function findSpellingMatches(sense: Sense, fixNfc: string): SpellingMatch[] {
   ) => {
     const curNfc = normalizeNfcString(current).trim();
     const dist = levenshteinDistance(curNfc, fixNfc);
+    if (dist === 0) alreadyPresent = true;
     if (dist > 0 && dist <= 2) {
       matches.push({ field, path, before: curNfc, after: fixNfc, apply });
     }
@@ -174,6 +179,7 @@ function findSpellingMatches(sense: Sense, fixNfc: string): SpellingMatch[] {
     const trail = m[3] ?? "";
     if (!core || !HAS_DEVANAGARI_RE.test(core)) return;
     const dist = levenshteinDistance(core, fixNfc);
+    if (dist === 0) alreadyPresent = true;
     if (dist > 0 && dist <= 2) {
       matches.push({
         field: "Example sentence",
@@ -191,7 +197,7 @@ function findSpellingMatches(sense: Sense, fixNfc: string): SpellingMatch[] {
     }
   });
 
-  return matches;
+  return { matches, alreadyPresent };
 }
 
 /**
@@ -294,8 +300,8 @@ export function mapFeedbackToPatch(
   if (feedback.reason === "spelling") {
     const fixNfc = normalizeNfcString(feedback.fix ?? "").trim();
     if (fixNfc && PURE_DEVANAGARI_RE.test(fixNfc) && HAS_DEVANAGARI_RE.test(fixNfc)) {
-      const matches = findSpellingMatches(sense, fixNfc);
-      if (matches.length === 1) {
+      const { matches, alreadyPresent } = findSpellingMatches(sense, fixNfc);
+      if (!alreadyPresent && matches.length === 1) {
         const match = matches[0]!;
         const patchedPayload = clonePayload(basePayload);
         match.apply(patchedPayload, senseIdx);
@@ -333,8 +339,9 @@ export function mapFeedbackToPatch(
         sense,
         diffs: [],
         lint: lintPayload(basePayload),
-        reason:
-          matches.length === 0
+        reason: alreadyPresent
+          ? "Suggested spelling already present; edit to confirm"
+          : matches.length === 0
             ? "No single Devanagari match within 2 edits"
             : "Multiple Devanagari matches found; edit to choose",
       };

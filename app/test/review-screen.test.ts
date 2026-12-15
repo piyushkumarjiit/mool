@@ -359,6 +359,15 @@ describe("patchMapper (PR 20b)", () => {
     ).toBe("edit_required");
   });
 
+  it("does not 1-tap rewrite an inflected example token when the fix is already present", () => {
+    const entry = sampleEntry();
+    const sense = entry.published_revision.payload.senses[0]!;
+    sense.formal_hindi.devanagari = "कमरा";
+    sense.example.hindi_devanagari = "वह कमरे में है।";
+    const res = mapFeedbackToPatch(sampleFeedback({ reason: "spelling", fix: "कमरा" }), entry);
+    expect(res.mode).toBe("edit_required");
+  });
+
   it("maps new_word to 1-tap queue add and free-text reasons to edit_required", () => {
     const nw = mapFeedbackToPatch(
       sampleFeedback({
@@ -655,5 +664,21 @@ describe("ReviewScreen & SettingsScreen (PR 20b)", () => {
     refreshBtn?.onPress?.();
     await flush();
     expect(checkForUpdatesMock).toHaveBeenCalled();
+  });
+
+  it("shows the queue load error instead of the empty state when the relay fails", async () => {
+    await saveReviewerSession(TEST_SESSION);
+    const fetch500 = vi.fn(
+      async () => new Response(JSON.stringify({ error: "boom" }), { status: 500 }),
+    );
+    const props = {
+      initialSession: TEST_SESSION,
+      relayOpts: { relayUrl: "https://relay.test", fetchFn: fetch500 },
+    };
+    renderReview(props);
+    await flush();
+    const html = renderReview(props);
+    expect(html).toContain("load the review queue");
+    expect(html).not.toContain("All caught up");
   });
 });

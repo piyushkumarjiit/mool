@@ -176,20 +176,14 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
       setContactEmail(null);
       setErrorMsg(null);
       if (removeCurrent && currentItem) {
-        setQueue((prev) => {
-          const next = prev.filter((item) => item.issue_number !== currentItem.issue_number);
-          setCursor((idx) => (next.length === 0 ? 0 : idx % next.length));
-          return next;
-        });
-      } else {
-        setQueue((prev) => {
-          if (prev.length <= 1) return prev;
-          setCursor((idx) => (idx + 1) % prev.length);
-          return prev;
-        });
+        const next = queue.filter((item) => item.issue_number !== currentItem.issue_number);
+        setQueue(next);
+        setCursor(next.length === 0 ? 0 : cursor % next.length);
+      } else if (queue.length > 1) {
+        setCursor((cursor + 1) % queue.length);
       }
     },
-    [currentItem],
+    [currentItem, queue, cursor],
   );
 
   const handleRefreshSnapshot = async () => {
@@ -384,12 +378,23 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
           <Text style={{ color: c.text2, fontSize: 15 }}>Loading feedback queue…</Text>
         </View>
       ) : !currentItem || !patchResult ? (
-        <View style={s.centerMsg}>
-          <Text style={[s.emptyTitle, { color: c.text }]}>All caught up</Text>
-          <Text style={{ color: c.text2, fontSize: 14, textAlign: "center", marginTop: 6 }}>
-            No pending reader suggestions right now.
-          </Text>
-        </View>
+        errorMsg ? (
+          <View style={s.centerMsg}>
+            <View
+              accessibilityLiveRegion="polite"
+              style={[s.notice, { backgroundColor: c.warnSoft, borderColor: c.danger }]}
+            >
+              <Text style={[s.f1, { color: c.text, fontSize: 13 }]}>{errorMsg}</Text>
+            </View>
+          </View>
+        ) : (
+          <View style={s.centerMsg}>
+            <Text style={[s.emptyTitle, { color: c.text }]}>All caught up</Text>
+            <Text style={{ color: c.text2, fontSize: 14, textAlign: "center", marginTop: 6 }}>
+              No pending reader suggestions right now.
+            </Text>
+          </View>
+        )
       ) : (
         <ScrollView contentContainerStyle={s.content}>
           {errorMsg ? (
