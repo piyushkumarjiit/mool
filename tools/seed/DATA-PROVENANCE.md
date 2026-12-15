@@ -16,6 +16,10 @@ Hand-maintained companion to the generated `LICENCE-AUDIT.md` (which `runSeedCli
 ## AI Drafting Route (Data PR D2)
 
 - **API Route:** OpenCode Go paid API plan
-- **Model:** `deepseek-v4.1-flash` (`@draft-v3` prompt; 990 drafted entries kept after Neon review fixes, plus 5 hand-authored entries in D2)
+- **Model:** `deepseek-v4.1-flash` (`@draft-v3` prompt; 990 drafted entries kept after Neon review fixes)
+- **Replacement drafts:** `disease`, `middle`, `park`, `payment` and `skin` failed the DeepSeek draft and were re-drafted by `gemini-4-hydrogen` from reviewer-specified values in the Neon D2 review (s4); they remain `ai_draft` like the other D2 entries.
 - **Date:** `2026-12-14`
 - **Upstream terms:** Confirmed by the project owner on `2026-12-14` for `CC-BY-SA-4.0` publication.
+- **Excluded Tier-1 seeds:** per the Neon D2 review, these Tier-1 seed words intentionally have no D2 entry; the seed list is unchanged.
+  - `fuck`, `fucking`, `shit`: profanity, unsafe for a family app.
+  - `non`, `pre`: bound prefixes with no valid standalone part of speech.
