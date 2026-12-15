@@ -35,8 +35,9 @@ vi.mock("react", async (importOriginal) => {
   };
 });
 
-const { pushMock, backMock, pressables, checkForUpdatesMock, snapshotEntriesRef } = vi.hoisted(
-  () => ({
+const { pushMock, backMock, pressables, textInputs, checkForUpdatesMock, snapshotEntriesRef } =
+  vi.hoisted(() => ({
+    textInputs: [] as Array<{ label: string; onChangeText?: ((t: string) => void) | undefined }>,
     pushMock: vi.fn(),
     backMock: vi.fn(),
     pressables: [] as Array<{
@@ -47,8 +48,7 @@ const { pushMock, backMock, pressables, checkForUpdatesMock, snapshotEntriesRef 
     }>,
     checkForUpdatesMock: vi.fn(async () => ({ status: "up_to_date" as const })),
     snapshotEntriesRef: { current: [] as Entry[] },
-  }),
-);
+  }));
 
 vi.mock("@react-native-async-storage/async-storage", () => ({
   default: {
@@ -116,8 +116,14 @@ vi.mock("react-native", () => {
           : null,
         p.children,
       ),
-    TextInput: (p: { value?: string; accessibilityLabel?: string }) =>
-      createElement("input", { value: p.value ?? "", "aria-label": p.accessibilityLabel }),
+    TextInput: (p: {
+      value?: string;
+      accessibilityLabel?: string;
+      onChangeText?: (t: string) => void;
+    }) => {
+      textInputs.push({ label: p.accessibilityLabel ?? "", onChangeText: p.onChangeText });
+      return createElement("input", { value: p.value ?? "", "aria-label": p.accessibilityLabel });
+    },
     View: (p: {
       children?: ReactNode;
       accessibilityActions?: Array<{ name: string; label: string }>;
@@ -272,6 +278,7 @@ function renderReview(
 ) {
   cursor = 0;
   pressables.length = 0;
+  textInputs.length = 0;
   return renderToStaticMarkup(createElement(ReviewScreen, props));
 }
 
@@ -366,6 +373,37 @@ describe("patchMapper (PR 20b)", () => {
     sense.example.hindi_devanagari = "वह कमरे में है।";
     const res = mapFeedbackToPatch(sampleFeedback({ reason: "spelling", fix: "कमरा" }), entry);
     expect(res.mode).toBe("edit_required");
+  });
+
+  it("keeps 1-tap for a whole-field typo when the example already uses the correct spelling", () => {
+    const entry = sampleEntry();
+    entry.published_revision.payload.senses[0]!.example.hindi_devanagari = "यह पुस्तक अच्छी है।";
+    const res = mapFeedbackToPatch(sampleFeedback({ reason: "spelling", fix: "पुस्तक" }), entry);
+    expect(res.mode).toBe("one_tap");
+    if (res.mode === "one_tap") {
+      expect(res.diffs).toEqual([
+        {
+          field: "Formal Hindi",
+          path: "formal_hindi.devanagari",
+          before: "पुस्तका",
+          after: "पुस्तक",
+        },
+      ]);
+      expect(res.unchangedTranslit).toBe("pustak");
+    }
+  });
+
+  it("reports the paired transliteration left unchanged by a 1-tap spelling fix", () => {
+    const entry = sampleEntry();
+    const sense = entry.published_revision.payload.senses[0]!;
+    sense.formal_hindi.devanagari = "पुस्तक";
+    sense.also_heard = [{ devanagari: "किताभ", roman: "kitaabh", kind: "everyday", note: "" }];
+    const res = mapFeedbackToPatch(sampleFeedback({ reason: "spelling", fix: "किताब" }), entry);
+    expect(res.mode).toBe("one_tap");
+    if (res.mode === "one_tap") {
+      expect(res.diffs.map((d) => d.path)).toEqual(["also_heard[0].devanagari"]);
+      expect(res.unchangedTranslit).toBe("kitaabh");
+    }
   });
 
   it("maps new_word to 1-tap queue add and free-text reasons to edit_required", () => {
@@ -720,6 +758,140 @@ describe("ReviewScreen & SettingsScreen (PR 20b)", () => {
     const afterSkip = renderReview(props);
     expect(afterSkip).toContain("2 of 2");
     expect(afterSkip).toContain('<h1 role="heading">tree</h1>');
+  });
+
+  it("lands on the next item after removing one reached by skipping past the end", async () => {
+    const item = (n: number, headword: string) => ({
+      issue_number: n,
+      created_at: "2026-12-15T00:00:00Z",
+      feedback: sampleFeedback({
+        feedback_id: `feedback:fb-${n}`,
+        headword,
+        reason: "new_word",
+        entry_id: null,
+        sense_id: null,
+        fix: null,
+      }),
+    });
+    let queueCalls = 0;
+    const fetchFn = vi.fn(async (input: URL | RequestInfo) => {
+      const url = typeof input === "string" ? input : String(input);
+      if (url.endsWith("/v1/review/queue")) {
+        queueCalls += 1;
+        if (queueCalls > 1) return new Promise<Response>(() => {});
+        const items = [item(1, "apple"), item(2, "banana"), item(3, "cherry")];
+        return new Response(JSON.stringify({ items }), { status: 200 });
+      }
+      return new Response(JSON.stringify({ ok: true }), { status: 200 });
+    });
+    const props = {
+      initialSession: TEST_SESSION,
+      relayOpts: { relayUrl: "https://relay.test", fetchFn },
+    };
+    renderReview(props);
+    await flush();
+    renderReview(props);
+    for (let i = 0; i < 3; i++) {
+      pressables.find((p) => p.label === "Skip")?.onPress?.();
+      renderReview(props);
+    }
+    expect(renderReview(props)).toContain('<h1 role="heading">apple</h1>');
+
+    pressables.find((p) => p.label === "Reject")?.onPress?.();
+    await flush();
+    await flush();
+    const html = renderReview(props);
+    expect(html).toContain("1 of 2");
+    expect(html).toContain('<h1 role="heading">banana</h1>');
+  });
+
+  it("shows the unchanged transliteration beside a 1-tap spelling diff", async () => {
+    let queueCalls = 0;
+    const fetchFn = vi.fn(async () => {
+      queueCalls += 1;
+      if (queueCalls > 1) return new Promise<Response>(() => {});
+      return new Response(
+        JSON.stringify({
+          items: [
+            { issue_number: 4, created_at: "2026-12-15T00:00:00Z", feedback: sampleFeedback() },
+          ],
+        }),
+        { status: 200 },
+      );
+    });
+    const props = {
+      initialSession: TEST_SESSION,
+      relayOpts: { relayUrl: "https://relay.test", fetchFn },
+    };
+    renderReview(props);
+    await flush();
+    const html = renderReview(props);
+    expect(html).toContain("Before / After");
+    expect(html).toContain("Transliteration (unchanged): pustak");
+  });
+
+  it("lets the editor set noun gender and example companion fields before accepting", async () => {
+    let queueCalls = 0;
+    let acceptBody: unknown = null;
+    const fetchFn = vi.fn(async (input: URL | RequestInfo, init?: RequestInit) => {
+      const url = typeof input === "string" ? input : String(input);
+      if (url.endsWith("/v1/review/queue")) {
+        queueCalls += 1;
+        if (queueCalls > 1) return new Promise<Response>(() => {});
+        return new Response(
+          JSON.stringify({
+            items: [
+              {
+                issue_number: 5,
+                created_at: "2026-12-15T00:00:00Z",
+                feedback: sampleFeedback({ reason: "gender", fix: "pullinga" }),
+              },
+            ],
+          }),
+          { status: 200 },
+        );
+      }
+      if (url.endsWith("/v1/review/accept")) acceptBody = JSON.parse(String(init?.body));
+      return new Response(JSON.stringify({ ok: true }), { status: 200 });
+    });
+    const props = {
+      initialSession: TEST_SESSION,
+      relayOpts: { relayUrl: "https://relay.test", fetchFn },
+    };
+    renderReview(props);
+    await flush();
+    renderReview(props);
+    pressables.find((p) => p.label === "Edit and accept")?.onPress?.();
+    const editorHtml = renderReview(props);
+    expect(editorHtml).toContain('aria-label="Gender Feminine"');
+
+    pressables.find((p) => p.label === "Gender Feminine")?.onPress?.();
+    renderReview(props);
+    textInputs
+      .find((t) => t.label === "Example sentence transliteration")
+      ?.onChangeText?.("yah bahut achchhi hai.");
+    renderReview(props);
+    textInputs
+      .find((t) => t.label === "Example sentence English")
+      ?.onChangeText?.("This is very good.");
+    renderReview(props);
+    textInputs.find((t) => t.label === "Usage note")?.onChangeText?.("Formal register.");
+    renderReview(props);
+
+    pressables.find((p) => p.label === "Save and accept")?.onPress?.();
+    await flush();
+    await flush();
+    const sense = (
+      acceptBody as {
+        accept: { patched_payload: { senses: Array<Record<string, unknown>> } };
+      }
+    ).accept.patched_payload.senses[0]!;
+    expect(sense["formal_hindi"]).toMatchObject({ gender: "f" });
+    expect(sense["example"]).toMatchObject({
+      hindi_transliteration_simple: "yah bahut achchhi hai.",
+      english: "This is very good.",
+    });
+    expect(sense["usage_note"]).toBe("Formal register.");
   });
 
   it("shows the queue load error instead of the empty state when the relay fails", async () => {

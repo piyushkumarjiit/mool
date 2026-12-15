@@ -29,6 +29,7 @@ export type PatchMapResult =
       kind: "gender" | "spelling";
       patchedPayload: EntryPayload;
       diffs: PatchDiffRow[];
+      unchangedTranslit: string | null;
       lint: LintResult;
     }
   | {
@@ -116,6 +117,7 @@ interface SpellingMatch {
   path: string;
   before: string;
   after: string;
+  translit: string;
   apply: (payload: EntryPayload, senseIdx: number) => void;
 }
 
@@ -130,26 +132,34 @@ function findSpellingMatches(
     field: string,
     path: string,
     current: string,
+    translit: string,
     apply: (p: EntryPayload, si: number) => void,
   ) => {
     const curNfc = normalizeNfcString(current).trim();
     const dist = levenshteinDistance(curNfc, fixNfc);
     if (dist === 0) alreadyPresent = true;
     if (dist > 0 && dist <= 2) {
-      matches.push({ field, path, before: curNfc, after: fixNfc, apply });
+      matches.push({ field, path, before: curNfc, after: fixNfc, translit, apply });
     }
   };
 
-  checkWhole("Formal Hindi", "formal_hindi.devanagari", sense.formal_hindi.devanagari, (p, si) => {
-    const s = p.senses[si];
-    if (s) s.formal_hindi.devanagari = fixNfc;
-  });
+  checkWhole(
+    "Formal Hindi",
+    "formal_hindi.devanagari",
+    sense.formal_hindi.devanagari,
+    sense.formal_hindi.transliteration_simple,
+    (p, si) => {
+      const s = p.senses[si];
+      if (s) s.formal_hindi.devanagari = fixNfc;
+    },
+  );
 
   sense.alt_formal_hindi.forEach((alt, idx) => {
     checkWhole(
       `Alt Formal Hindi #${idx + 1}`,
       `alt_formal_hindi[${idx}].devanagari`,
       alt.devanagari,
+      alt.transliteration_simple,
       (p, si) => {
         const target = p.senses[si]?.alt_formal_hindi[idx];
         if (target) target.devanagari = fixNfc;
@@ -162,6 +172,7 @@ function findSpellingMatches(
       `Also heard #${idx + 1}`,
       `also_heard[${idx}].devanagari`,
       ah.devanagari,
+      ah.roman,
       (p, si) => {
         const target = p.senses[si]?.also_heard[idx];
         if (target) target.devanagari = fixNfc;
@@ -179,13 +190,13 @@ function findSpellingMatches(
     const trail = m[3] ?? "";
     if (!core || !HAS_DEVANAGARI_RE.test(core)) return;
     const dist = levenshteinDistance(core, fixNfc);
-    if (dist === 0) alreadyPresent = true;
     if (dist > 0 && dist <= 2) {
       matches.push({
         field: "Example sentence",
         path: "example.hindi_devanagari",
         before: core,
         after: fixNfc,
+        translit: sense.example.hindi_transliteration_simple,
         apply: (p, si) => {
           const s = p.senses[si];
           if (!s) return;
@@ -272,6 +283,7 @@ export function mapFeedbackToPatch(
                 after: parsedGender,
               },
             ],
+            unchangedTranslit: null,
             lint,
           };
         }
@@ -319,6 +331,7 @@ export function mapFeedbackToPatch(
                 after: match.after,
               },
             ],
+            unchangedTranslit: match.translit,
             lint,
           };
         }

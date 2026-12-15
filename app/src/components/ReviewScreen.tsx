@@ -41,9 +41,16 @@ const REASON_LABELS: Record<string, string> = {
   other: "Other feedback",
 };
 
+const GENDER_OPTIONS: ReadonlyArray<{ value: Gender; label: string }> = [
+  { value: "m", label: "Masculine" },
+  { value: "f", label: "Feminine" },
+  { value: "mf", label: "Both" },
+];
+
 interface EditDraft {
   formalDeva: string;
   formalTranslit: string;
+  isNoun: boolean;
   gender: Gender | null;
   englishGloss: string;
   exampleDeva: string;
@@ -57,6 +64,7 @@ function makeEditDraft(basePayload: EntryPayload, senseId: string | null): EditD
   return {
     formalDeva: sense?.formal_hindi.devanagari ?? "",
     formalTranslit: sense?.formal_hindi.transliteration_simple ?? "",
+    isNoun: sense?.pos === "noun",
     gender: sense?.formal_hindi.gender ?? null,
     englishGloss: sense?.english_gloss ?? "",
     exampleDeva: sense?.example.hindi_devanagari ?? "",
@@ -180,10 +188,10 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
         const removedId = currentItem.issue_number;
         setQueue((prev) => prev.filter((item) => item.issue_number !== removedId));
       } else {
-        setCursor((idx) => idx + 1);
+        setCursor((position + 1) % Math.max(queue.length, 1));
       }
     },
-    [currentItem],
+    [currentItem, position, queue.length],
   );
 
   const handleRefreshSnapshot = async () => {
@@ -516,6 +524,14 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
               </View>
             ) : null}
 
+            {patchResult.mode === "one_tap" &&
+            patchResult.unchangedTranslit !== null &&
+            !editing ? (
+              <Text style={{ color: c.text2, fontSize: 12 }}>
+                {`Transliteration (unchanged): ${patchResult.unchangedTranslit} — tap “Edit before accepting” if it needs updating`}
+              </Text>
+            ) : null}
+
             {patchResult.mode === "edit_required" && !editing ? (
               <View style={[s.infoBox, { backgroundColor: c.surface2, borderColor: c.hairline }]}>
                 <Text style={{ color: c.text2, fontSize: 13 }}>{patchResult.reason}</Text>
@@ -546,6 +562,37 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
                   ]}
                 />
 
+                {editDraft.isNoun ? (
+                  <>
+                    <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>Gender</Text>
+                    <View style={s.genderRow}>
+                      {GENDER_OPTIONS.map((g) => {
+                        const selected = editDraft.gender === g.value;
+                        return (
+                          <Pressable
+                            key={g.value}
+                            accessibilityRole="button"
+                            accessibilityLabel={`Gender ${g.label}`}
+                            accessibilityState={{ selected }}
+                            onPress={() => setEditDraft({ ...editDraft, gender: g.value })}
+                            style={[
+                              s.genderChip,
+                              {
+                                borderColor: selected ? c.primary : c.fieldBorder,
+                                backgroundColor: selected ? c.primarySoft : c.bg,
+                              },
+                            ]}
+                          >
+                            <Text style={{ color: selected ? c.primary : c.text2, fontSize: 13 }}>
+                              {g.label}
+                            </Text>
+                          </Pressable>
+                        );
+                      })}
+                    </View>
+                  </>
+                ) : null}
+
                 <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>English gloss</Text>
                 <TextInput
                   accessibilityLabel="English gloss"
@@ -564,6 +611,43 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
                   accessibilityLabel="Example sentence Devanagari"
                   value={editDraft.exampleDeva}
                   onChangeText={(t) => setEditDraft({ ...editDraft, exampleDeva: t })}
+                  style={[
+                    s.input,
+                    { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
+                  ]}
+                />
+
+                <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>
+                  Example transliteration
+                </Text>
+                <TextInput
+                  accessibilityLabel="Example sentence transliteration"
+                  value={editDraft.exampleTranslit}
+                  onChangeText={(t) => setEditDraft({ ...editDraft, exampleTranslit: t })}
+                  style={[
+                    s.input,
+                    { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
+                  ]}
+                />
+
+                <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>
+                  Example (English)
+                </Text>
+                <TextInput
+                  accessibilityLabel="Example sentence English"
+                  value={editDraft.exampleEnglish}
+                  onChangeText={(t) => setEditDraft({ ...editDraft, exampleEnglish: t })}
+                  style={[
+                    s.input,
+                    { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
+                  ]}
+                />
+
+                <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>Usage note</Text>
+                <TextInput
+                  accessibilityLabel="Usage note"
+                  value={editDraft.usageNote}
+                  onChangeText={(t) => setEditDraft({ ...editDraft, usageNote: t })}
                   style={[
                     s.input,
                     { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
@@ -740,6 +824,13 @@ const s = StyleSheet.create({
   diffBefore: { fontSize: 15, textDecorationLine: "line-through" },
   diffAfter: { fontSize: 15, fontWeight: "600" },
   infoBox: { borderWidth: StyleSheet.hairlineWidth, borderRadius: RADII.md, padding: 12 },
+  genderRow: { flexDirection: "row", gap: 8, marginTop: 4 },
+  genderChip: {
+    borderWidth: 1,
+    borderRadius: RADII.pill,
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+  },
   editorBox: { borderTopWidth: StyleSheet.hairlineWidth, paddingTop: 12 },
   input: {
     borderWidth: 1,
