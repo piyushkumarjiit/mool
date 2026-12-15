@@ -66,3 +66,16 @@ export function loadBundledSnapshot(): BundledSnapshot {
   };
   return cachedBundledSnapshot;
 }
+
+/** Decode the bundled snapshot on a later macrotask so the first frame renders before the work. */
+export function preloadBundledSnapshot(): Promise<BundledSnapshot> {
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      try {
+        resolve(loadBundledSnapshot());
+      } catch (err) {
+        reject(err instanceof Error ? err : new Error(String(err)));
+      }
+    }, 0);
+  });
+}
