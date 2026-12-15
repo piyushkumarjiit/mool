@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "FE375BE616A8B60723A9F5B75C",
+  "headword": "entry",
+  "headword_norm": "entry",
+  "tier": 2,
+  "freq_rank": 2098,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D11E58075971BBF4098089A85E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2e7a0f144314ca35b85620ebf1d93486f7a906d9bca4f4a631d6307dba73a7a4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:48:13.172Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:entry#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/entry",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "entry",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of going into a place",
+          "formal_hindi": {
+            "devanagari": "प्रवेश",
+            "transliteration_simple": "pravesh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रवेशन",
+              "transliteration_simple": "praveshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एंट्री",
+              "roman": "entry",
+              "kind": "english_loan",
+              "note": "Common in spoken and informal contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मंदिर में प्रवेश से पहले जूते उतारने होते हैं।",
+            "hindi_transliteration_simple": "mandir mein pravesh se pahle joote utaarne hote hain.",
+            "english": "Shoes must be removed before entering the temple."
+          },
+          "usage_note": "The standard formal word for the act of entering a place."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a doorway or gate through which one enters",
+          "formal_hindi": {
+            "devanagari": "मुख्य द्वार",
+            "transliteration_simple": "mukhya dvaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रवेश द्वार",
+              "transliteration_simple": "pravesh dvaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गेट",
+              "roman": "gate",
+              "kind": "english_loan",
+              "note": "Everyday spoken word for a gate or entrance."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भवन का मुख्य द्वार सड़क की ओर खुलता है।",
+            "hindi_transliteration_simple": "bhavan ka mukhya dvaar sadak ki or khulta hai.",
+            "english": "The main entrance of the building opens onto the road."
+          },
+          "usage_note": "Used for the main gate or doorway of a building."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "permission or right to enter a place",
+          "formal_hindi": {
+            "devanagari": "प्रवेशाधिकार",
+            "transliteration_simple": "praveshadhikaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एंट्री",
+              "roman": "entry",
+              "kind": "english_loan",
+              "note": "Often used for permission to enter in casual speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस कक्ष में प्रवेशाधिकार केवल अधिकारियों को है।",
+            "hindi_transliteration_simple": "is kaksh mein praveshadhikaar keval adhikaariyon ko hai.",
+            "english": "Only officials have the right of entry to this room."
+          },
+          "usage_note": "Formal term for the right or permission to enter."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

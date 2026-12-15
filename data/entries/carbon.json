@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "7366A7D3A5D4864CC9CCBD71D6",
+  "headword": "carbon",
+  "headword_norm": "carbon",
+  "tier": 2,
+  "freq_rank": 2658,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CB506EF7457693A901E520A3EE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9278694e67549eb4ea69411ed4649ed33179c79cd99ff3b7d8ff75419041659b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:57:53.658Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:carbon#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/carbon",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "carbon",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the chemical element with atomic number 6, found in forms such as graphite and diamond",
+          "formal_hindi": {
+            "devanagari": "कार्बन",
+            "transliteration_simple": "karban",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंगारक",
+              "transliteration_simple": "angarak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कारबन",
+              "roman": "karban",
+              "kind": "everyday",
+              "note": "Common spelling variant in speech and informal writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हीरा और ग्रेफाइट दोनों कार्बन के रूप हैं।",
+            "hindi_transliteration_simple": "hira aur graphite donon karban ke roop hain.",
+            "english": "Diamond and graphite are both forms of carbon."
+          },
+          "usage_note": "Standard term for the element in science and everyday usage."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a thin dark sheet used for making copies of typed or written text",
+          "formal_hindi": {
+            "devanagari": "कार्बन पेपर",
+            "transliteration_simple": "karban pepar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कार्बन",
+              "roman": "karban",
+              "kind": "everyday",
+              "note": "Shortened everyday reference to carbon paper."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुराने दफ्तरों में कार्बन पेपर से नकल बनाई जाती थी।",
+            "hindi_transliteration_simple": "purane daftaron mein karban pepar se nakal banai jati thi.",
+            "english": "In old offices, copies were made using carbon paper."
+          },
+          "usage_note": "Established compound term for the copying sheet; now less common with digital copying."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

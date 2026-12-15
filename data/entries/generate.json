@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "00CCA05C79D6BC862BE8F260B7",
+  "headword": "generate",
+  "headword_norm": "generate",
+  "tier": 2,
+  "freq_rank": 3942,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F56F26B67202FE632E171513C2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "857ee0950f4ee871d30a37c3666f6825a709b76ef5d48fad434c13f31b387962",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:20:04.543Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:generate#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/generate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "generate",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to bring something into existence or cause it to arise",
+          "formal_hindi": {
+            "devanagari": "उत्पन्न करना",
+            "transliteration_simple": "utpann karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पैदा करना",
+              "transliteration_simple": "paida karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बनाना",
+              "roman": "banana",
+              "kind": "everyday",
+              "note": "Very common general verb for making or creating something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस यंत्र से बहुत अधिक ऊष्मा उत्पन्न होती है।",
+            "hindi_transliteration_simple": "is yantra se bahut adhik ushma utpann hoti hai.",
+            "english": "This device generates a great deal of heat."
+          },
+          "usage_note": "Standard formal verb for producing or causing something to come into being."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to produce power, energy, or a result through a process",
+          "formal_hindi": {
+            "devanagari": "उत्पन्न करना",
+            "transliteration_simple": "utpann karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पैदा करना",
+              "transliteration_simple": "paida karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बनाना",
+              "roman": "banana",
+              "kind": "everyday",
+              "note": "Common in speech for producing electricity or results."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पनबिजली संयंत्र बिजली उत्पन्न करता है।",
+            "hindi_transliteration_simple": "panbijli sanyantra bijli utpann karta hai.",
+            "english": "A hydroelectric plant generates electricity."
+          },
+          "usage_note": "Used for producing electricity, energy, income, or other results."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

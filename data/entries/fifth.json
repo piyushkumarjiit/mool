@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "A19B01FDCF760EDCCA23A2A016",
+  "headword": "fifth",
+  "headword_norm": "fifth",
+  "tier": 2,
+  "freq_rank": 1673,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A0140B57F0F4AC6E787C37E8CB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0d087d1436698c53f16f1a769b22b75a00feba6c6c8dacc1665aafa06db5de6d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:41:33.858Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fifth#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fifth",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fifth",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "coming after the fourth in order or position",
+          "formal_hindi": {
+            "devanagari": "पाँचवाँ",
+            "transliteration_simple": "paanchvaan",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पंचम",
+              "transliteration_simple": "pancham",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वह सूची में पाँचवें स्थान पर है।",
+            "hindi_transliteration_simple": "vah soochi mein paanchven sthaan par hai.",
+            "english": "He is in the fifth position on the list."
+          },
+          "usage_note": "The everyday ordinal adjective; पंचम is a more literary or formal variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "one of five equal parts of a whole",
+          "formal_hindi": {
+            "devanagari": "पाँचवाँ भाग",
+            "transliteration_simple": "paanchvaan bhaag",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पंचमांश",
+              "transliteration_simple": "panchamansh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने अपनी आय का पाँचवाँ भाग बचा लिया।",
+            "hindi_transliteration_simple": "usne apni aay ka paanchvaan bhaag bacha liya.",
+            "english": "She saved a fifth of her income."
+          },
+          "usage_note": "Expressed as a fraction phrase; पंचमांश is the compact formal term."
+        }
+      ],
+      "usage_note": "Used both as an ordinal adjective and, with भाग, as a fraction."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

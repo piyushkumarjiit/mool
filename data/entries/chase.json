@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "F44932B946592B75418727E7FB",
+  "headword": "chase",
+  "headword_norm": "chase",
+  "tier": 2,
+  "freq_rank": 3288,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AA3411E99720D6EDA27FAE12E5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b8d7fd781176737415b7746b265760abad5fe133bc5ad5953ed2a8d2636600eb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:08:24.231Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:chase#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/chase",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "chase",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of running after someone or something in order to catch them",
+          "formal_hindi": {
+            "devanagari": "पीछा",
+            "transliteration_simple": "pichha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुसरण",
+              "transliteration_simple": "anusaran",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अनुगमन",
+              "transliteration_simple": "anugaman",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पीछा करना",
+              "roman": "pichha karna",
+              "kind": "everyday",
+              "note": "The everyday verb phrase used for the action of chasing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने चोर का पीछा किया।",
+            "hindi_transliteration_simple": "pulis ne chor ka pichha kiya.",
+            "english": "The police chased the thief."
+          },
+          "usage_note": "पीछा is the standard noun for a pursuit; अनुसरण and अनुगमन are more formal and often used in written contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a children's game in which one player runs after the others to tag them",
+          "formal_hindi": {
+            "devanagari": "पकड़मपकड़ी",
+            "transliteration_simple": "pakadampakadi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पीछा भगाना",
+              "roman": "pichha bhagana",
+              "kind": "everyday",
+              "note": "Common spoken way to refer to the running-and-tagging game."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे आँगन में पकड़मपकड़ी खेल रहे हैं।",
+            "hindi_transliteration_simple": "bachche aangan mein pakadampakadi khel rahe hain.",
+            "english": "The children are playing tag in the courtyard."
+          },
+          "usage_note": "पकड़मपकड़ी is the usual Hindi name for the children's chasing game."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

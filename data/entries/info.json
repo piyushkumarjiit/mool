@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "entry_id": "5D572CB802A163C047E9AEE6E9",
+  "headword": "info",
+  "headword_norm": "info",
+  "tier": 2,
+  "freq_rank": 2433,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "31C98985CB85883574DAA15159",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f332c4cbfb665954d13f791f3c1d0d162b0c20c28e2232246eca0e685f3ba639",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:24.083Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:info#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/info",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "info",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "facts or details about something; information",
+          "formal_hindi": {
+            "devanagari": "सूचना",
+            "transliteration_simple": "soochna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जानकारी",
+              "transliteration_simple": "jaankari",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इन्फो",
+              "roman": "info",
+              "kind": "english_loan",
+              "note": "Casual shortening of the English word, common in speech and chat."
+            },
+            {
+              "devanagari": "खबर",
+              "roman": "khabar",
+              "kind": "everyday",
+              "note": "Everyday word for news or a piece of information."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया मुझे इस परियोजना के बारे में और सूचना दीजिए।",
+            "hindi_transliteration_simple": "kripya mujhe is pariyojna ke baare mein aur soochna dijiye.",
+            "english": "Please give me more information about this project."
+          },
+          "usage_note": "Standard formal term for information; जानकारी is equally common in everyday formal speech."
+        }
+      ],
+      "reviewerFlag": null
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

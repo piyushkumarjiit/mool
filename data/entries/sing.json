@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "entry_id": "CE401C99494E50D9C579CB5507",
+  "headword": "sing",
+  "headword_norm": "sing",
+  "tier": 2,
+  "freq_rank": 2750,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DFC36DB0C0BDA4C126F24049AE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d859bb8f6000d5bf48542555a18efafdf37d31d047e2e63c49db0c5e650822c9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:59:33.135Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sing#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sing",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sing",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to produce musical sounds with the voice",
+          "formal_hindi": {
+            "devanagari": "गाना",
+            "transliteration_simple": "gaana",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "गाना गाना",
+              "roman": "gaana gaana",
+              "kind": "everyday",
+              "note": "Reduplicated everyday phrasing used in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे स्कूल में मधुर गीत गाते हैं।",
+            "hindi_transliteration_simple": "bachche school mein madhur geet gaate hain.",
+            "english": "The children sing sweet songs at school."
+          },
+          "usage_note": "The standard verb for singing; the everyday reduplicated form is common in casual speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to perform a vocal part in a song or musical piece",
+          "formal_hindi": {
+            "devanagari": "गाना",
+            "transliteration_simple": "gaana",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "गायन करना",
+              "roman": "gaayan karna",
+              "kind": "everyday",
+              "note": "Formal-sounding but widely understood in performance contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मंच पर एक सुंदर गीत गाया।",
+            "hindi_transliteration_simple": "usne manch par ek sundar geet gaaya.",
+            "english": "She sang a beautiful song on stage."
+          },
+          "usage_note": "Used for performing a song, especially in public or formal settings."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

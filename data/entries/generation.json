@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "2D16F4B8C3A087B436262BB5E1",
+  "headword": "generation",
+  "headword_norm": "generation",
+  "tier": 2,
+  "freq_rank": 1556,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D97CB09BD8A78B0BF4F0FE8E2A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "36510eb31771011df95b1d9788589d2f7720e52f2fd80e04ca176dd035fd0352",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:33:05.331Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:generation#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/generation",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "generation",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "all the people born around the same time, or one step in a family line",
+          "formal_hindi": {
+            "devanagari": "पीढ़ी",
+            "transliteration_simple": "peedhi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पुश्त",
+              "transliteration_simple": "pusht",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जनरेशन",
+              "roman": "generation",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for age groups."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह पीढ़ी तकनीक के साथ बड़ी हुई है।",
+            "hindi_transliteration_simple": "yah peedhi takneek ke saath badi hui hai.",
+            "english": "This generation grew up with technology."
+          },
+          "usage_note": "The standard everyday term for a generation of people or a family line."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the act of producing or bringing something into existence",
+          "formal_hindi": {
+            "devanagari": "उत्पादन",
+            "transliteration_simple": "utpadan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सृजन",
+              "transliteration_simple": "srijan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "निर्माण",
+              "roman": "nirman",
+              "kind": "everyday",
+              "note": "Common in everyday speech for making or creating something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्युत का उत्पादन इस संयंत्र में होता है।",
+            "hindi_transliteration_simple": "vidyut ka utpadan is sanyantra mein hota hai.",
+            "english": "Electricity is generated at this plant."
+          },
+          "usage_note": "Used for the production or creation of something, such as power or ideas."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "3DFE245B5442B04C0FE2B8A50D",
+  "headword": "trend",
+  "headword_norm": "trend",
+  "tier": 2,
+  "freq_rank": 2909,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8166FE015862583893A239A93E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "343ffefe578ac1a11745d413c546db97a1d17bfe9b0ad0f35dbe20a87a1cca5c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:27.628Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:trend#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/trend",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "trend",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a general tendency or direction in which something is developing",
+          "formal_hindi": {
+            "devanagari": "प्रवृत्ति",
+            "transliteration_simple": "pravritti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रुझान",
+              "transliteration_simple": "rujhaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्रेंड",
+              "roman": "trend",
+              "kind": "english_loan",
+              "note": "Common in media and business talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाजार में कीमतों की प्रवृत्ति ऊपर की ओर है।",
+            "hindi_transliteration_simple": "bazaar mein keematon ki pravritti upar ki or hai.",
+            "english": "The trend of prices in the market is upward."
+          },
+          "usage_note": "Standard formal term for a general tendency or direction."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a popular fashion or style at a particular time",
+          "formal_hindi": {
+            "devanagari": "चलन",
+            "transliteration_simple": "chalan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रचलन",
+              "transliteration_simple": "prachalan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़ैशन",
+              "roman": "fashion",
+              "kind": "english_loan",
+              "note": "Everyday word for fashion or style."
+            },
+            {
+              "devanagari": "स्टाइल",
+              "roman": "style",
+              "kind": "english_loan",
+              "note": "Common in casual speech for a look or manner."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस वर्ष लंबे कुर्तों का चलन है।",
+            "hindi_transliteration_simple": "is varsh lambe kurton ka chalan hai.",
+            "english": "This year long kurtas are in fashion."
+          },
+          "usage_note": "Used for a prevailing fashion or practice; चलन is the natural formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

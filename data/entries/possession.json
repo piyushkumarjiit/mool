@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "E959D636777EAFF13BE53AB415",
+  "headword": "possession",
+  "headword_norm": "possession",
+  "tier": 2,
+  "freq_rank": 3705,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D2A6E50A74959A4AB7596604C7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fbae9c7e8fffe884f7a99ec55a4918de10f6c7005a23887f6c794d9c6a22b2a6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:15:30.053Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:possession#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/possession",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "possession",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the state of owning or having something as one's own",
+          "formal_hindi": {
+            "devanagari": "अधिकार",
+            "transliteration_simple": "adhikaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधिकारिता",
+              "transliteration_simple": "adhikarita",
+              "gender": "f"
+            },
+            {
+              "devanagari": "इख़्तियार",
+              "transliteration_simple": "ikhtiyaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कब्ज़ा",
+              "roman": "kabza",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for physical holding or control of property."
+            },
+            {
+              "devanagari": "मालिकी",
+              "roman": "maaliki",
+              "kind": "everyday",
+              "note": "Everyday word for ownership."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस भूमि पर उसका अधिकार स्पष्ट है।",
+            "hindi_transliteration_simple": "is bhoomi par uska adhikaar spasht hai.",
+            "english": "His possession of this land is clear."
+          },
+          "usage_note": "Used for legal or general ownership and control of property."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a thing that someone owns",
+          "formal_hindi": {
+            "devanagari": "संपत्ति",
+            "transliteration_simple": "sampatti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "धन",
+              "transliteration_simple": "dhan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सामान",
+              "roman": "saamaan",
+              "kind": "everyday",
+              "note": "Common spoken word for belongings or possessions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी सारी संपत्ति उसके पास सुरक्षित है।",
+            "hindi_transliteration_simple": "uski saari sampatti uske paas surakshit hai.",
+            "english": "All his possessions are safe with him."
+          },
+          "usage_note": "Refers to owned things or property in general."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

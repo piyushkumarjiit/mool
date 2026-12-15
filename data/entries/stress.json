@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "54B241664E8E74713218A4157B",
+  "headword": "stress",
+  "headword_norm": "stress",
+  "tier": 2,
+  "freq_rank": 1875,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "060C1A1C319463231FEDD74145",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "736f49e3284e5901508a3b2747e26a5fae4fb34be2d0a42f2ba25cde2be4f8d3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:50.871Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:stress#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/stress",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "stress",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "mental or emotional strain caused by pressure or worry",
+          "formal_hindi": {
+            "devanagari": "तनाव",
+            "transliteration_simple": "tanav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ज़ोर",
+              "transliteration_simple": "zor",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टेंशन",
+              "roman": "tenshan",
+              "kind": "english_loan",
+              "note": "Very common in casual urban speech for everyday worry."
+            },
+            {
+              "devanagari": "स्ट्रेस",
+              "roman": "stress",
+              "kind": "english_loan",
+              "note": "Widely used among younger speakers and in workplace talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "परीक्षा से पहले उसे बहुत तनाव होता है।",
+            "hindi_transliteration_simple": "pariksha se pehle use bahut tanav hota hai.",
+            "english": "He feels a lot of stress before the exam."
+          },
+          "usage_note": "The standard formal term for mental strain; the loanwords are common in speech but less formal."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "special emphasis given to something important",
+          "formal_hindi": {
+            "devanagari": "ज़ोर",
+            "transliteration_simple": "zor",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बल",
+              "transliteration_simple": "bal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तनाव",
+              "roman": "tanav",
+              "kind": "everyday",
+              "note": "Sometimes used loosely for emphasis, though less precise."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षक ने अनुशासन पर ज़ोर दिया।",
+            "hindi_transliteration_simple": "shikshak ne anushasan par zor diya.",
+            "english": "The teacher laid stress on discipline."
+          },
+          "usage_note": "Used in the phrase 'ज़ोर देना' for placing emphasis on a point."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "force or pressure exerted on a material or structure",
+          "formal_hindi": {
+            "devanagari": "बल",
+            "transliteration_simple": "bal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दबाव",
+              "transliteration_simple": "dabav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्ट्रेस",
+              "roman": "stress",
+              "kind": "english_loan",
+              "note": "Common in engineering and technical contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भारी भार से पुल पर बल पड़ता है।",
+            "hindi_transliteration_simple": "bhari bhar se pul par bal padta hai.",
+            "english": "Heavy load puts stress on the bridge."
+          },
+          "usage_note": "In technical contexts 'बल' or 'दबाव' is used; the English loanword is also frequent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

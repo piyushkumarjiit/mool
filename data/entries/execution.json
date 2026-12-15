@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "2B2CD5794C9E22120EBB958DBE",
+  "headword": "execution",
+  "headword_norm": "execution",
+  "tier": 2,
+  "freq_rank": 4292,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3A2790576A6973C8485982678D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "789df69c0dc34a966dbd76a9d63cbba38f8ff06f9b42f52969520076a1eb92ef",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:27:11.439Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:execution#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/execution",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "execution",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the carrying out or completion of a plan, task, or order",
+          "formal_hindi": {
+            "devanagari": "निष्पादन",
+            "transliteration_simple": "nishpadan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क्रियान्वयन",
+              "transliteration_simple": "kriyanvayan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अंजाम",
+              "roman": "anjaam",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for carrying something out."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "परियोजना का निष्पादन समय पर पूरा हुआ।",
+            "hindi_transliteration_simple": "pariyojana ka nishpadan samay par pura hua.",
+            "english": "The execution of the project was completed on time."
+          },
+          "usage_note": "Standard formal term for carrying out a plan or task."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the act of putting a condemned person to death as a legal penalty",
+          "formal_hindi": {
+            "devanagari": "मृत्युदंड",
+            "transliteration_simple": "mrityudand",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्राणदंड",
+              "transliteration_simple": "pranadand",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फाँसी",
+              "roman": "phaansi",
+              "kind": "everyday",
+              "note": "Everyday word specifically for hanging."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "न्यायालय ने अपराधी को मृत्युदंड सुनाया।",
+            "hindi_transliteration_simple": "nyayalay ne apradhi ko mrityudand sunaya.",
+            "english": "The court sentenced the criminal to execution."
+          },
+          "usage_note": "Formal legal term for the death penalty or its carrying out."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

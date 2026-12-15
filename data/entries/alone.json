@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "B721C2765B094108F664F9881F",
+  "headword": "alone",
+  "headword_norm": "alone",
+  "tier": 2,
+  "freq_rank": 670,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2A7C9C4C690569C823BC103590",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b86a84307c199e4df82a00e135eb956eb1e72983242dd79de1c2e1cfe27de9fc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:28:33.364Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:alone#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/alone",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "alone",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "without any other person present; by oneself",
+          "formal_hindi": {
+            "devanagari": "अकेला",
+            "transliteration_simple": "akela",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "एकाकी",
+              "transliteration_simple": "ekaki",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तनहा",
+              "roman": "tanha",
+              "kind": "everyday",
+              "note": "Common in speech and poetry for feeling lonely."
+            },
+            {
+              "devanagari": "इकेला",
+              "roman": "ikela",
+              "kind": "everyday",
+              "note": "Colloquial variant heard in rural speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह घर में अकेला रहता है।",
+            "hindi_transliteration_simple": "vah ghar mein akela rahta hai.",
+            "english": "He lives alone in the house."
+          },
+          "usage_note": "The most common everyday word for being without company; agrees in gender and number with the person described."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "not in a romantic relationship",
+          "formal_hindi": {
+            "devanagari": "अकेला",
+            "transliteration_simple": "akela",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सिंगल",
+              "roman": "singal",
+              "kind": "english_loan",
+              "note": "Widely used among younger speakers for being unmarried or unattached."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अभी वह प्रेम संबंध में नहीं है, अकेला है।",
+            "hindi_transliteration_simple": "abhi vah prem sambandh mein nahin hai, akela hai.",
+            "english": "He is not in a relationship right now; he is alone."
+          },
+          "usage_note": "Used informally to mean single or unattached; the English loanword is more common in casual urban speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

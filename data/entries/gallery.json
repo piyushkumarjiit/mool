@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "C636BF250F736B2F5A7EFF9EDF",
+  "headword": "gallery",
+  "headword_norm": "gallery",
+  "tier": 2,
+  "freq_rank": 2999,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "511E2EB288254785C43F15AA34",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2f2e4c1254d6833d076430308f4749d087dfeefc0a69afb64feaf80828af7dfd",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:03:50.402Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:gallery#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/gallery",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "gallery",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a room or building where works of art are displayed to the public",
+          "formal_hindi": {
+            "devanagari": "कला-दीर्घा",
+            "transliteration_simple": "kala-deergha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चित्रशाला",
+              "transliteration_simple": "chitrashala",
+              "gender": "f"
+            },
+            {
+              "devanagari": "कला वीथी",
+              "transliteration_simple": "kala veethi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गैलरी",
+              "roman": "gallery",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech for an art gallery."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नई कला-दीर्घा में आधुनिक चित्रों की प्रदर्शनी लगी है।",
+            "hindi_transliteration_simple": "nayi kala-deergha mein aadhunik chitron ki pradarshani lagi hai.",
+            "english": "An exhibition of modern paintings is on display in the new art gallery."
+          },
+          "usage_note": "Standard formal term for an art gallery; the loanword गैलरी is the usual spoken form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the highest seating area in a theater or auditorium",
+          "formal_hindi": {
+            "devanagari": "दर्शक दीर्घा",
+            "transliteration_simple": "darshak deergha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दीर्घा",
+              "transliteration_simple": "deergha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गैलरी",
+              "roman": "gallery",
+              "kind": "english_loan",
+              "note": "Used in cinema and theater contexts for the upper seating tier."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सस्ते टिकट वाले दर्शक दीर्घा में बैठते हैं।",
+            "hindi_transliteration_simple": "saste tikat wale darshak deergha mein baithte hain.",
+            "english": "Spectators with cheaper tickets sit in the gallery."
+          },
+          "usage_note": "Refers to the upper balcony seating in a theater or cinema."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

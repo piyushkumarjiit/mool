@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "FF2461B48723AC9310FD500B26",
+  "headword": "earn",
+  "headword_norm": "earn",
+  "tier": 2,
+  "freq_rank": 2670,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "87D07303943392F4ED9031EDFC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6521d17d1edf255c2787bf891738a3dc69346fe3d694b308d289a6658b684bb8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:58:08.070Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:earn#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/earn",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "earn",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to receive money in return for work done",
+          "formal_hindi": {
+            "devanagari": "कमाना",
+            "transliteration_simple": "kamana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अर्जित करना",
+              "transliteration_simple": "arjit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कमाई करना",
+              "roman": "kamai karna",
+              "kind": "everyday",
+              "note": "Common spoken form, especially for daily wages."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह मेहनत से अपनी रोज़ी कमाता है।",
+            "hindi_transliteration_simple": "vah mehnat se apni rozi kamata hai.",
+            "english": "He earns his living through hard work."
+          },
+          "usage_note": "The most natural everyday verb for earning wages or income."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to gain something such as respect, success, or trust through effort",
+          "formal_hindi": {
+            "devanagari": "अर्जित करना",
+            "transliteration_simple": "arjit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अर्जन करना",
+              "transliteration_simple": "arjan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कमाना",
+              "roman": "kamana",
+              "kind": "everyday",
+              "note": "Used informally for earning respect or a name."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी ईमानदारी से सबका विश्वास अर्जित किया।",
+            "hindi_transliteration_simple": "usne apni imandari se sabka vishvas arjit kiya.",
+            "english": "He earned everyone's trust through his honesty."
+          },
+          "usage_note": "Preferred in formal writing for abstract gains like respect or recognition."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

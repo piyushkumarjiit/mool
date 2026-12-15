@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "entry_id": "43BB3752532B466EC6748EB062",
+  "headword": "filter",
+  "headword_norm": "filter",
+  "tier": 2,
+  "freq_rank": 4367,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AF5A554AC92519F93782A83014",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e242ed39cabc5ca45f81d3010fe078c5a4693a1ddb3c6dab62b17871c63b0833",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:28:38.590Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:filter#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/filter",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "filter",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a device or material that removes unwanted particles from a liquid or gas",
+          "formal_hindi": {
+            "devanagari": "छन्ना",
+            "transliteration_simple": "chhanna",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छानने का यंत्र",
+              "transliteration_simple": "chhanne ka yantra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़िल्टर",
+              "roman": "filter",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech for water and air filters."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पानी को शुद्ध करने के लिए छन्ना लगाया जाता है।",
+            "hindi_transliteration_simple": "paani ko shuddh karne ke liye chhanna lagaya jaata hai.",
+            "english": "A filter is used to purify the water."
+          },
+          "usage_note": "Standard term for a physical filtering device; the loanword is more common in casual speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a software feature that hides unwanted items from a list or feed",
+          "formal_hindi": {
+            "devanagari": "फ़िल्टर",
+            "transliteration_simple": "filter",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "इस अनुप्रयोग में फ़िल्टर सेवा उपलब्ध है।",
+            "hindi_transliteration_simple": "is anuprayog mein filter seva uplabdh hai.",
+            "english": "A filter feature is available in this application."
+          },
+          "usage_note": "Naturalized loanword used for digital and software filtering; no attested non-loan Hindi term is in common use."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "self-restraint in speech or behavior",
+          "formal_hindi": {
+            "devanagari": "संयम",
+            "transliteration_simple": "sanyam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आत्मनियंत्रण",
+              "transliteration_simple": "aatmaniyantran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़िल्टर",
+              "roman": "filter",
+              "kind": "english_loan",
+              "note": "Used informally in phrases about speaking without a filter."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वक्ता को अपने शब्दों में संयम रखना चाहिए।",
+            "hindi_transliteration_simple": "vakta ko apne shabdon mein sanyam rakhna chahiye.",
+            "english": "A speaker should exercise restraint in their words."
+          },
+          "usage_note": "Formal Hindi uses संयम for this figurative sense; the English loanword appears mainly in colloquial phrases."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "entry_id": "4625EA124CB0C1EB807C6CB143",
+  "headword": "religion",
+  "headword_norm": "religion",
+  "tier": 2,
+  "freq_rank": 1829,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "80765D4D8AE6DBC1FB85BE69CA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a05e215654007811b4dae4161457e0788e92c3e84fc075074164b7b3595a3cf5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:20.109Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:religion#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/religion",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "religion",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a system of faith and worship, often involving belief in a deity or spiritual reality",
+          "formal_hindi": {
+            "devanagari": "धर्म",
+            "transliteration_simple": "dharm",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मज़हब",
+              "transliteration_simple": "mazhab",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "धरम",
+              "roman": "dharam",
+              "kind": "everyday",
+              "note": "Common colloquial pronunciation of धर्म."
+            },
+            {
+              "devanagari": "रीलिजन",
+              "roman": "relijan",
+              "kind": "english_loan",
+              "note": "Occasional English loanword in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भारत में अनेक धर्मों के लोग शांति से रहते हैं।",
+            "hindi_transliteration_simple": "bharat mein anek dharmon ke log shanti se rahte hain.",
+            "english": "People of many religions live peacefully in India."
+          },
+          "usage_note": "The most general and widely used term for religion in Hindi."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular organized system of belief and ritual",
+          "formal_hindi": {
+            "devanagari": "संगठित धर्म",
+            "transliteration_simple": "sangathit dharm",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "हिंदू धर्म और बौद्ध धर्म दोनों संगठित धर्म हैं।",
+            "hindi_transliteration_simple": "hindu dharm aur bauddh dharm donon sangathit dharm hain.",
+            "english": "Hinduism and Buddhism are both organized religions."
+          },
+          "usage_note": "Used when emphasizing the organized, institutional aspect of a religion."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "personal belief in a spiritual or metaphysical reality",
+          "formal_hindi": {
+            "devanagari": "आस्था",
+            "transliteration_simple": "aastha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विश्वास",
+              "transliteration_simple": "vishwas",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ईमान",
+              "roman": "imaan",
+              "kind": "everyday",
+              "note": "Often used for personal faith or conviction."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी धार्मिक आस्था बहुत गहरी है।",
+            "hindi_transliteration_simple": "uski dharmik aastha bahut gahri hai.",
+            "english": "Her religious faith is very deep."
+          },
+          "usage_note": "Focuses on personal faith rather than an organized system."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

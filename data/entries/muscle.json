@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "B091B4F4507A28CDE2C3DCFB76",
+  "headword": "muscle",
+  "headword_norm": "muscle",
+  "tier": 2,
+  "freq_rank": 3313,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "634CDC1ED473343A534BFA2F42",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9c5ed4945102a3a7022950ba2ca08a3d7982aa2a97eaf11c3589baaa3652d2f9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:08:50.886Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:muscle#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/muscle",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "muscle",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the body tissue that contracts to produce movement",
+          "formal_hindi": {
+            "devanagari": "पेशी",
+            "transliteration_simple": "peshi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मांसपेशी",
+              "transliteration_simple": "maanspeshi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मसल",
+              "roman": "masal",
+              "kind": "everyday",
+              "note": "Common in casual speech, especially in the plural."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "व्यायाम से पेशी मजबूत होती है।",
+            "hindi_transliteration_simple": "vyaayam se peshi majboot hoti hai.",
+            "english": "Exercise makes the muscle strong."
+          },
+          "usage_note": "Standard anatomical term; मांसपेशी is an equally common fuller form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a well-developed, visibly enlarged physique",
+          "formal_hindi": {
+            "devanagari": "पेशी",
+            "transliteration_simple": "peshi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मांसपेशी",
+              "transliteration_simple": "maanspeshi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मसल",
+              "roman": "masal",
+              "kind": "everyday",
+              "note": "Often used in the plural for visible body muscles."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी भुजाओं की पेशी साफ दिखाई देती है।",
+            "hindi_transliteration_simple": "uski bhujaon ki peshi saaf dikhai deti hai.",
+            "english": "The muscle in his arms is clearly visible."
+          },
+          "usage_note": "Used for visible, developed muscles, usually in the plural in everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

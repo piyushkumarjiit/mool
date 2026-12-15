@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "entry_id": "0DDF51AF3523E7B86F29C6AEAC",
+  "headword": "whatever",
+  "headword_norm": "whatever",
+  "tier": 2,
+  "freq_rank": 725,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EE19180A8F4B578ABDF7BB217C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "87e848dcd553f00f872f46a671723277386f26858e00bdfe6d44ac51d525110a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "gemini-4-hydrogen",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T03:00:00.000Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "neon-d3-review#s4",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "whatever",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "pronoun",
+          "english_gloss": "anything or everything that; no matter what",
+          "formal_hindi": {
+            "devanagari": "जो कुछ भी",
+            "transliteration_simple": "jo kuch bhi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जो भी",
+              "transliteration_simple": "jo bhi",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कुछ भी",
+              "roman": "kuch bhi",
+              "kind": "everyday",
+              "note": "Common in casual speech for 'anything at all'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "जो कुछ भी हो, हमें सच बोलना चाहिए।",
+            "hindi_transliteration_simple": "jo kuch bhi ho, hamein sach bolna chahiye.",
+            "english": "Whatever happens, we should speak the truth."
+          },
+          "usage_note": "Used as a relative or indefinite pronoun meaning 'anything that' or 'no matter what'."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "AI-drafted from reviewer-specified values (Neon D3 review s4), replacing failed DeepSeek draft."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "entry_id": "F85E7611CAE5DC43FC48A58B5C",
+  "headword": "diamond",
+  "headword_norm": "diamond",
+  "tier": 2,
+  "freq_rank": 3411,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CAE041AF13C4FA7402D7728A52",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "87d083753eb05c657cfdcc1fa7dcc9faf3ca253657775239134df52c4a9f61c1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:10:31.513Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:diamond#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/diamond",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "diamond",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a precious gemstone made of crystallized carbon, used in jewellery",
+          "formal_hindi": {
+            "devanagari": "हीरा",
+            "transliteration_simple": "hira",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वज्र",
+              "transliteration_simple": "vajra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डायमंड",
+              "roman": "diamond",
+              "kind": "english_loan",
+              "note": "Common in urban speech and jewellery shops."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी अंगूठी में चमकता हीरा लगा है।",
+            "hindi_transliteration_simple": "uski anguthi mein chamakta hira laga hai.",
+            "english": "Her ring is set with a sparkling diamond."
+          },
+          "usage_note": "The everyday Hindi word for the gemstone; वज्र is a more literary or traditional alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the hard mineral form of carbon itself, used in cutting tools",
+          "formal_hindi": {
+            "devanagari": "हीरा",
+            "transliteration_simple": "hira",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "डायमंड",
+              "roman": "diamond",
+              "kind": "english_loan",
+              "note": "Used for industrial diamond in technical and commercial contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "काँच काटने के औजार में हीरा जड़ा जाता है।",
+            "hindi_transliteration_simple": "kaanch katne ke aujar mein hira jada jata hai.",
+            "english": "Diamond is set into tools used for cutting glass."
+          },
+          "usage_note": "Same Hindi term as the gemstone sense; context makes the mineral meaning clear."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a playing-card suit marked with a red diamond shape",
+          "formal_hindi": {
+            "devanagari": "ईंट",
+            "transliteration_simple": "eent",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "डायमंड",
+              "roman": "diamond",
+              "kind": "english_loan",
+              "note": "Often used by younger card players."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "ताश के खेल में उसके पास ईंट का पत्ता था।",
+            "hindi_transliteration_simple": "taash ke khel mein uske paas eent ka patta tha.",
+            "english": "In the card game, he had a diamond card."
+          },
+          "usage_note": "In Hindi card terminology, ईंट is the standard name of the diamond suit."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

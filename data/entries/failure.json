@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "06EAA60351D4DE71DB2A52B1A2",
+  "headword": "failure",
+  "headword_norm": "failure",
+  "tier": 2,
+  "freq_rank": 1891,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8FE83CE344ED4B33E58717CD9A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "098006c05dcb20db187e74b05a51cb1ac6da26eabfb75a0cab09580c70deb8da",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:04.942Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:failure#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/failure",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "failure",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the state or fact of not achieving an intended aim or of not succeeding",
+          "formal_hindi": {
+            "devanagari": "असफलता",
+            "transliteration_simple": "asafalta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विफलता",
+              "transliteration_simple": "vifalta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नाकामयाबी",
+              "roman": "naakaamyaabi",
+              "kind": "everyday",
+              "note": "Common in speech, especially about exams, jobs, and plans."
+            },
+            {
+              "devanagari": "फेल",
+              "roman": "fail",
+              "kind": "english_loan",
+              "note": "Very common in school and exam talk, as in being failed."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बार-बार असफलता के बाद भी उसने कोशिश करना नहीं छोड़ा।",
+            "hindi_transliteration_simple": "baar-baar asafalta ke baad bhi usne koshish karna nahin chhoda.",
+            "english": "Even after repeated failure, he did not give up trying."
+          },
+          "usage_note": "The standard general word for failure of an attempt, plan, or effort; विफलता is a slightly more formal synonym."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person or thing that does not succeed or perform as expected",
+          "formal_hindi": {
+            "devanagari": "असफल",
+            "transliteration_simple": "asafal",
+            "gender": "mf"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फेल",
+              "roman": "fail",
+              "kind": "english_loan",
+              "note": "Used for a person who has failed, especially in exams."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह परियोजना पूरी तरह असफल रही।",
+            "hindi_transliteration_simple": "vah pariyojana poori tarah asafal rahi.",
+            "english": "That project turned out to be a complete failure."
+          },
+          "usage_note": "Used predicatively for a failed person or venture; the noun असफलता covers the abstract sense."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a breakdown in the working of a machine, organ, or system",
+          "formal_hindi": {
+            "devanagari": "खराबी",
+            "transliteration_simple": "kharaabi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विफलता",
+              "transliteration_simple": "vifalta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फेलियर",
+              "roman": "failure",
+              "kind": "english_loan",
+              "note": "Heard in technical and urban speech for equipment breakdown."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बिजली की खराबी से पूरा काम रुक गया।",
+            "hindi_transliteration_simple": "bijli ki kharaabi se poora kaam ruk gaya.",
+            "english": "The power failure stopped all the work."
+          },
+          "usage_note": "For machinery, power, or organ breakdown, खराबी is the natural everyday word; विफलता is the formal equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

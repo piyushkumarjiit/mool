@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "entry_id": "87EF729192CE0FE301D58BB60B",
+  "headword": "suicide",
+  "headword_norm": "suicide",
+  "tier": 2,
+  "freq_rank": 2354,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "16797A9B27D177D8A614705F44",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "608d3cb82e85dbc1a0562a00dc0c6d6b1d8769c0b054b1a080f8565102432fde",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:52:34.324Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:suicide#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/suicide",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "suicide",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of intentionally killing oneself",
+          "formal_hindi": {
+            "devanagari": "आत्महत्या",
+            "transliteration_simple": "aatmahatya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आत्मघात",
+              "transliteration_simple": "aatmaghan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "आत्मवध",
+              "transliteration_simple": "aatmavadh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़ुदकुशी",
+              "roman": "khudkushi",
+              "kind": "everyday",
+              "note": "Widely used in speech and film dialogue."
+            },
+            {
+              "devanagari": "सुइसाइड",
+              "roman": "suicide",
+              "kind": "english_loan",
+              "note": "Heard in casual urban speech, often avoided in formal writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मानसिक स्वास्थ्य सहायता से आत्महत्या को रोका जा सकता है।",
+            "hindi_transliteration_simple": "maansik svaasthya sahaayata se aatmahatya ko roka ja sakta hai.",
+            "english": "Suicide can be prevented with mental health support."
+          },
+          "usage_note": "The standard formal term in news, medical, and official writing; neutral in register."
+        }
+      ],
+      "usage_note": "Use the formal term in serious or official contexts; the everyday synonym is common in speech but can sound blunt."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

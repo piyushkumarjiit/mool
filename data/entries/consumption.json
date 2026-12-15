@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "F122B701F207C18A852C28C39F",
+  "headword": "consumption",
+  "headword_norm": "consumption",
+  "tier": 2,
+  "freq_rank": 3856,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CC00A7F63EE1E2C75112C49068",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2f4555a7da69002dc252dfee8284a4b788db620c370ef9e5a87a419ca9acfa2c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:18:13.514Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:consumption#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/consumption",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "consumption",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of using up or consuming something such as food, fuel, or goods",
+          "formal_hindi": {
+            "devanagari": "उपभोग",
+            "transliteration_simple": "upabhog",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खपत",
+              "transliteration_simple": "khapat",
+              "gender": "f"
+            },
+            {
+              "devanagari": "उपयोग",
+              "transliteration_simple": "upayog",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इस्तेमाल",
+              "roman": "istemal",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for general use of something."
+            },
+            {
+              "devanagari": "खर्च",
+              "roman": "kharch",
+              "kind": "everyday",
+              "note": "Often used for money spent on goods and services."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बिजली की खपत सर्दियों में बढ़ जाती है।",
+            "hindi_transliteration_simple": "bijli ki khapat sardiyon mein badh jati hai.",
+            "english": "Electricity consumption rises in winter."
+          },
+          "usage_note": "उपभोग is the standard formal term for consumption in economic and general contexts; खपत is especially common for fuel and electricity."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the amount of something that is used or eaten",
+          "formal_hindi": {
+            "devanagari": "खपत",
+            "transliteration_simple": "khapat",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपभोग",
+              "transliteration_simple": "upabhog",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इस्तेमाल",
+              "roman": "istemal",
+              "kind": "everyday",
+              "note": "Used in speech for the quantity used."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस परिवार की पानी की खपत बहुत कम है।",
+            "hindi_transliteration_simple": "is parivar ki pani ki khapat bahut kam hai.",
+            "english": "This family's water consumption is very low."
+          },
+          "usage_note": "खपत is the most natural formal choice when referring to a measured quantity used."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

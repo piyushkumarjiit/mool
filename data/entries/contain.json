@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "E770726403495D908BBE87F3D4",
+  "headword": "contain",
+  "headword_norm": "contain",
+  "tier": 2,
+  "freq_rank": 2053,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "ED840FC3B4FFA82DF42D715D06",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7b811a6c8b1c7eb4ba9b5086d0e36e50fd88885359ed45049dd676a75891494f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:50.311Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:contain#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/contain",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "contain",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to hold or have something inside",
+          "formal_hindi": {
+            "devanagari": "समाहित करना",
+            "transliteration_simple": "samahit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अँटना",
+              "transliteration_simple": "antna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अंदर रखना",
+              "roman": "andar rakhna",
+              "kind": "everyday",
+              "note": "Common spoken phrasing for physically holding something inside."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस डिब्बे में दो लीटर पानी समाहित हो सकता है।",
+            "hindi_transliteration_simple": "is dibbe mein do litr pani samahit ho sakta hai.",
+            "english": "This box can contain two litres of water."
+          },
+          "usage_note": "Used for capacity or physical holding; the everyday spoken alternative is more common in conversation."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to include as a part or element",
+          "formal_hindi": {
+            "devanagari": "सम्मिलित करना",
+            "transliteration_simple": "sammilit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शामिल करना",
+              "transliteration_simple": "shamil karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "में होना",
+              "roman": "mein hona",
+              "kind": "everyday",
+              "note": "Everyday way to say that something is included in a set or list."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पुस्तक में दस अध्याय सम्मिलित हैं।",
+            "hindi_transliteration_simple": "is pustak mein das adhyay sammilit hain.",
+            "english": "This book contains ten chapters."
+          },
+          "usage_note": "Used for lists, sets, books, and collections; often expressed with 'में' in everyday speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to keep under control or within limits",
+          "formal_hindi": {
+            "devanagari": "नियंत्रण में रखना",
+            "transliteration_simple": "niyantran mein rakhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "थामना",
+              "transliteration_simple": "thamna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "काबू में रखना",
+              "roman": "kabu mein rakhna",
+              "kind": "everyday",
+              "note": "Very common spoken phrase for restraining or controlling something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने कीमतों को नियंत्रण में रखना शुरू किया।",
+            "hindi_transliteration_simple": "sarkar ne kimaton ko niyantran mein rakhna shuru kiya.",
+            "english": "The government began to contain prices."
+          },
+          "usage_note": "Used for restraining fire, anger, prices, or spread; the everyday alternative is frequent in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

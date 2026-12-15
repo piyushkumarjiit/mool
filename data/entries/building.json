@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "C7ABEE2F9354313186AADD7809",
+  "headword": "building",
+  "headword_norm": "building",
+  "tier": 2,
+  "freq_rank": 2014,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E3807BDF8A31818B40C50DA907",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c08bc7bb81d5939251f3fdbc7205684272214508f552561a7cc8d8a71331a632",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:15.731Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:building#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/building",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "building",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a structure with walls and a roof, such as a house or office",
+          "formal_hindi": {
+            "devanagari": "इमारत",
+            "transliteration_simple": "imaarat",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भवन",
+              "transliteration_simple": "bhavan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बिल्डिंग",
+              "roman": "building",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech, especially for multi-storey structures."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह पुरानी इमारत शहर के केंद्र में है।",
+            "hindi_transliteration_simple": "yah puraani imaarat shahar ke kendr mein hai.",
+            "english": "This old building is in the city center."
+          },
+          "usage_note": "Standard term for any constructed structure; भवन is slightly more formal and often used in official contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the act or process of constructing something",
+          "formal_hindi": {
+            "devanagari": "निर्माण",
+            "transliteration_simple": "nirmaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रचना",
+              "transliteration_simple": "rachna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बनाना",
+              "roman": "banaana",
+              "kind": "everyday",
+              "note": "Common verb meaning 'to make' or 'to build'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पुल का निर्माण दो साल में पूरा हुआ।",
+            "hindi_transliteration_simple": "is pul ka nirmaan do saal mein pura hua.",
+            "english": "The construction of this bridge was completed in two years."
+          },
+          "usage_note": "Used for the process of construction; निर्माण is the standard formal term."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

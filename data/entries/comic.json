@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "0AC53DF29F2A8397D916DA24E4",
+  "headword": "comic",
+  "headword_norm": "comic",
+  "tier": 2,
+  "freq_rank": 3406,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3AD32B3812BE168AB3C042280C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0119352ab91035b92f7162f6dc19f12569cf157908618e991223ebe52cf7c013",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:10:24.145Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:comic#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/comic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "comic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "funny and amusing; intended to make people laugh",
+          "formal_hindi": {
+            "devanagari": "हास्यपूर्ण",
+            "transliteration_simple": "hasyapurn",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विनोदी",
+              "transliteration_simple": "vinodi",
+              "gender": null
+            },
+            {
+              "devanagari": "हास्यजनक",
+              "transliteration_simple": "hasyajanak",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कॉमिक",
+              "roman": "comic",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for comic books and films."
+            },
+            {
+              "devanagari": "मज़ेदार",
+              "roman": "mazedar",
+              "kind": "everyday",
+              "note": "Everyday spoken word for something funny."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी हास्यपूर्ण बातों से सब हँस पड़े।",
+            "hindi_transliteration_simple": "uski hasyapurn baaton se sab hans pade.",
+            "english": "Everyone burst out laughing at his comic remarks."
+          },
+          "usage_note": "Standard formal adjective for something funny or amusing; common in written Hindi."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a magazine or book of illustrated stories told in pictures",
+          "formal_hindi": {
+            "devanagari": "कॉमिक",
+            "transliteration_simple": "comic",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "चित्रकथा",
+              "roman": "chitrakatha",
+              "kind": "everyday",
+              "note": "Common Hindi term for a picture-story comic book."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे कॉमिक पढ़ने में मग्न थे।",
+            "hindi_transliteration_simple": "bachche comic padhne mein magn the.",
+            "english": "The children were absorbed in reading comics."
+          },
+          "usage_note": "Naturalized loanword widely used for comic books and strips; चित्रकथा is a common Hindi alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

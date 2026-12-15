@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "FBB269CE4BC52B082BCE00EA1C",
+  "headword": "behavior",
+  "headword_norm": "behavior",
+  "tier": 2,
+  "freq_rank": 2010,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C876DEA7C5BBFA038B6C619637",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "53492b7eb76bac63a9e8b39106f0340ef862f42d48d20881d1561c8d0137d54b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:09.968Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:behavior#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/behavior",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "behavior",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the way a person or animal acts, especially toward others",
+          "formal_hindi": {
+            "devanagari": "आचरण",
+            "transliteration_simple": "aacharan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "व्यवहार",
+              "transliteration_simple": "vyavahaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बर्ताव",
+              "roman": "bartaav",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for how someone acts."
+            },
+            {
+              "devanagari": "बिहेवियर",
+              "roman": "behavior",
+              "kind": "english_loan",
+              "note": "Frequent in urban and school contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका आचरण सबके लिए आदर्श है।",
+            "hindi_transliteration_simple": "uska aacharan sabke liye aadarsh hai.",
+            "english": "His behavior is a model for everyone."
+          },
+          "usage_note": "Standard formal term for conduct or manner of acting."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the way a thing or system works or responds",
+          "formal_hindi": {
+            "devanagari": "व्यवहार",
+            "transliteration_simple": "vyavahaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कार्यप्रणाली",
+              "transliteration_simple": "kaaryapranaali",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चाल",
+              "roman": "chaal",
+              "kind": "everyday",
+              "note": "Used for how a machine or system runs."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस यंत्र का व्यवहार बहुत स्थिर है।",
+            "hindi_transliteration_simple": "is yantra ka vyavahaar bahut sthir hai.",
+            "english": "The behavior of this device is very stable."
+          },
+          "usage_note": "Used for systems, machines, or materials in technical and everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

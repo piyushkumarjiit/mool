@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "4CC94A9F8BBF7D15F9FEFAE3BF",
+  "headword": "swear",
+  "headword_norm": "swear",
+  "tier": 2,
+  "freq_rank": 2905,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "70F5E7A414727C340E6294A52F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a408e57b40d6f6df9a4df5ec9f413c4d6ff5d73ece0c0f2cc51dc624095c39d0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:23.299Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:swear#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/swear",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "swear",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make a solemn promise or take an oath",
+          "formal_hindi": {
+            "devanagari": "शपथ लेना",
+            "transliteration_simple": "shapath lena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कसम खाना",
+              "transliteration_simple": "kasam khana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सौगंध उठाना",
+              "roman": "saugandh uthana",
+              "kind": "everyday",
+              "note": "Common in emotional or dramatic promises."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अदालत में सच बोलने की शपथ ली।",
+            "hindi_transliteration_simple": "usne adalat mein sach bolne ki shapath li.",
+            "english": "He took an oath in court to tell the truth."
+          },
+          "usage_note": "Standard formal term for taking a legal or solemn oath."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to strongly assert that something is true",
+          "formal_hindi": {
+            "devanagari": "कसम खाना",
+            "transliteration_simple": "kasam khana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शपथ लेना",
+              "transliteration_simple": "shapath lena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "यकीन दिलाना",
+              "roman": "yakeen dilana",
+              "kind": "everyday",
+              "note": "Everyday way to say 'assure' or 'convince'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने कसम खाई कि वह निर्दोष है।",
+            "hindi_transliteration_simple": "usne kasam khai ki vah nirdosh hai.",
+            "english": "He swore that he was innocent."
+          },
+          "usage_note": "Used for emphatic personal assertions, often with 'कि'."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to use offensive language",
+          "formal_hindi": {
+            "devanagari": "गाली देना",
+            "transliteration_simple": "gaali dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अपशब्द बोलना",
+              "transliteration_simple": "apashabd bolna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गाली गलौज करना",
+              "roman": "gaali galauj karna",
+              "kind": "everyday",
+              "note": "Common colloquial phrase for swearing or abusing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चों के सामने गाली देना अच्छा नहीं है।",
+            "hindi_transliteration_simple": "bachchon ke samne gaali dena achchha nahin hai.",
+            "english": "It is not good to swear in front of children."
+          },
+          "usage_note": "Everyday sense of using abusive language; distinct from oath-taking."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "36ABDC50F4D58A4B7E46AF6C79",
+  "headword": "saving",
+  "headword_norm": "saving",
+  "tier": 2,
+  "freq_rank": 3326,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "ED7C26A9C061A5195159176573",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2b7de9023128100ba5cdacae0fee6f03a926b22ce3dd4c6017f6eb7aca042fcc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:09:06.881Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:saving#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/saving",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "saving",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "money set aside for future use, especially in a bank",
+          "formal_hindi": {
+            "devanagari": "बचत",
+            "transliteration_simple": "bachat",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आर्थिक बचत",
+              "transliteration_simple": "aarthik bachat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सेविंग",
+              "roman": "saving",
+              "kind": "english_loan",
+              "note": "Common in urban banking talk, often in the plural."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने हर महीने वेतन का कुछ भाग बचत में रखा।",
+            "hindi_transliteration_simple": "usne har mahine vetan ka kuchh bhaag bachat mein rakha.",
+            "english": "He put a part of his salary into savings every month."
+          },
+          "usage_note": "The standard everyday term for money kept aside; also used in banking contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a reduction in cost or expenditure",
+          "formal_hindi": {
+            "devanagari": "किफ़ायत",
+            "transliteration_simple": "kifayat",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बचत",
+              "transliteration_simple": "bachat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "नई योजना से परिवार को काफ़ी किफ़ायत हुई।",
+            "hindi_transliteration_simple": "nayi yojana se parivaar ko kaafi kifayat hui.",
+            "english": "The new scheme brought the family considerable savings."
+          },
+          "usage_note": "Used for savings in the sense of thrift or lower spending, not for money in a bank."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

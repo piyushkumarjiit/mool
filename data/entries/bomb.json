@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "entry_id": "E36E50414E3FFFBAD8858A8C30",
+  "headword": "bomb",
+  "headword_norm": "bomb",
+  "tier": 2,
+  "freq_rank": 2419,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "64C832A7E25B4D92F152144387",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e3bd4cdc8b22daedfbdd292144d6b0af086c54d6221c9d928dcea1bedb0b5bb2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:16.609Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bomb#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bomb",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bomb",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an explosive device used as a weapon",
+          "formal_hindi": {
+            "devanagari": "बम",
+            "transliteration_simple": "bam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गोला",
+              "transliteration_simple": "gola",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बम गोला",
+              "roman": "bam gola",
+              "kind": "everyday",
+              "note": "Spoken pairing often used for bombs and shells together."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सेना ने पुराना बम सुरक्षित रूप से नष्ट किया।",
+            "hindi_transliteration_simple": "sena ne purana bam surakshit roop se nasht kiya.",
+            "english": "The army safely destroyed the old bomb."
+          },
+          "usage_note": "The naturalized loanword बम is the standard everyday term; गोला is common for a shell or round projectile."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a failure, especially a film or show that flops",
+          "formal_hindi": {
+            "devanagari": "असफलता",
+            "transliteration_simple": "asaphalta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पराजय",
+              "transliteration_simple": "parajay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ्लॉप",
+              "roman": "flop",
+              "kind": "english_loan",
+              "note": "Very common in film and entertainment talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उस फिल्म की असफलता ने निर्माता को हताश कर दिया।",
+            "hindi_transliteration_simple": "us film ki asaphalta ne nirmata ko hatash kar diya.",
+            "english": "The failure of that film left the producer disheartened."
+          },
+          "usage_note": "Used for a flop in entertainment or a general failure; the literal explosive sense is far more common."
+        }
+      ],
+      "usage_note": "बम is the everyday standard term for an explosive device; the figurative failure sense is informal and usually expressed with असफलता or the loanword फ्लॉप."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

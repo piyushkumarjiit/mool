@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "14B90B0F9ACD3354A9267CFBA1",
+  "headword": "again",
+  "headword_norm": "again",
+  "tier": 2,
+  "freq_rank": 177,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CA5AA0549D80D933F020CF489B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8e46b0c25567aa0d577213d46e547dc3acef611d1163c2e7ca7f64ce9caccfee",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:27:43.743Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:again#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/again",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "again",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "one more time; a repeat of an action",
+          "formal_hindi": {
+            "devanagari": "पुनः",
+            "transliteration_simple": "punah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फिर से",
+              "transliteration_simple": "phir se",
+              "gender": null
+            },
+            {
+              "devanagari": "दोबारा",
+              "transliteration_simple": "dobara",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फिर",
+              "roman": "phir",
+              "kind": "everyday",
+              "note": "The most common spoken word for 'again' in everyday conversation."
+            },
+            {
+              "devanagari": "वापस",
+              "roman": "vaapas",
+              "kind": "everyday",
+              "note": "Often used for 'again' in casual speech, though it primarily means 'back'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया यह प्रश्न पुनः पढ़िए।",
+            "hindi_transliteration_simple": "kripya yah prashn punah padhiye.",
+            "english": "Please read this question again."
+          },
+          "usage_note": "पुनः is the standard formal adverb; फिर से and दोबारा are equally standard and very frequent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "back to a former place or state",
+          "formal_hindi": {
+            "devanagari": "वापस",
+            "transliteration_simple": "vaapas",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लौटकर",
+              "transliteration_simple": "lautkar",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फिर से",
+              "roman": "phir se",
+              "kind": "everyday",
+              "note": "Used for returning to a previous state in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह थोड़ी देर में वापस आ गया।",
+            "hindi_transliteration_simple": "vah thodi der mein vaapas aa gaya.",
+            "english": "He came back after a short while."
+          },
+          "usage_note": "वापस covers the 'back to a place or state' sense; लौटकर is a verbal participle form."
+        }
+      ],
+      "usage_note": "For repeated actions, पुनः is formal and written, while फिर, फिर से, and दोबारा dominate speech."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "entry_id": "98E3E31B000760447D0F900AFE",
+  "headword": "tower",
+  "headword_norm": "tower",
+  "tier": 2,
+  "freq_rank": 2968,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "04699BBFC07A1E00773AF71408",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a83fcf233079064939c4158e8bed8614103af821458adfa1d9698ecb8233cdf6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:03:18.461Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tower#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tower",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tower",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a tall, narrow structure that stands much higher than it is wide, either alone or as part of a larger building",
+          "formal_hindi": {
+            "devanagari": "मीनार",
+            "transliteration_simple": "minar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बुर्ज",
+              "transliteration_simple": "burj",
+              "gender": "m"
+            },
+            {
+              "devanagari": "लाट",
+              "transliteration_simple": "laat",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टावर",
+              "roman": "tavar",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech for any tall structure."
+            },
+            {
+              "devanagari": "अटारी",
+              "roman": "atari",
+              "kind": "everyday",
+              "note": "Often used for a tall upper room or rooftop structure."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उस पुराने मंदिर की मीनार बहुत ऊँची है।",
+            "hindi_transliteration_simple": "us purane mandir ki minar bahut oonchi hai.",
+            "english": "The tower of that old temple is very tall."
+          },
+          "usage_note": "मीनार is the standard formal word for a tall architectural tower; बुर्ज and लाट are also attested but narrower in use."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a tall open-framed structure used to support communications equipment or antennas",
+          "formal_hindi": {
+            "devanagari": "टावर",
+            "transliteration_simple": "tavar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "गाँव के पास एक नया संचार टावर लगाया गया है।",
+            "hindi_transliteration_simple": "gaanv ke paas ek naya sanchar tavar lagaya gaya hai.",
+            "english": "A new communications tower has been installed near the village."
+          },
+          "usage_note": "Naturalized loanword; the standard term in modern Hindi for telecom and broadcast towers."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a raised control structure at an airport from which air traffic is directed",
+          "formal_hindi": {
+            "devanagari": "नियंत्रण मीनार",
+            "transliteration_simple": "niyantran minar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नियंत्रण टावर",
+              "transliteration_simple": "niyantran tavar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "विमानन नियंत्रण मीनार से उड़ानों की निगरानी की जाती है।",
+            "hindi_transliteration_simple": "vimanan niyantran minar se udaanon ki nigrani ki jati hai.",
+            "english": "Flights are monitored from the air traffic control tower."
+          },
+          "usage_note": "Used for airport control towers; नियंत्रण टावर is also common in technical writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "0EC707331DA5749F03B0BA1E30",
+  "headword": "assistance",
+  "headword_norm": "assistance",
+  "tier": 2,
+  "freq_rank": 2458,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BD9464AA4600583B4819B2DA85",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9656209ccfc0ba0808ce0334c0b26fa1abfd2aa47cb161464f1b420de1d01e1b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:54.427Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:assistance#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/assistance",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "assistance",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "help or support given to someone",
+          "formal_hindi": {
+            "devanagari": "सहायता",
+            "transliteration_simple": "sahayata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मदद",
+              "transliteration_simple": "madad",
+              "gender": "f"
+            },
+            {
+              "devanagari": "सहयोग",
+              "transliteration_simple": "sahyog",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इमदाद",
+              "roman": "imdaad",
+              "kind": "everyday",
+              "note": "Common in spoken Urdu-influenced Hindi."
+            },
+            {
+              "devanagari": "हेल्प",
+              "roman": "help",
+              "kind": "english_loan",
+              "note": "Frequent in casual urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे इस काम में अपने मित्रों की सहायता मिली।",
+            "hindi_transliteration_simple": "use is kaam mein apne mitron ki sahayata mili.",
+            "english": "He received his friends' assistance in this task."
+          },
+          "usage_note": "Standard formal term for help or support; मदद is equally common in everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "entry_id": "E13F7F7BB1C09668174C068ED4",
+  "headword": "rural",
+  "headword_norm": "rural",
+  "tier": 2,
+  "freq_rank": 2499,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CB1C76BAE8A127F343EA8238CA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "216f579cb4143d2e2e6a09bd2ff90702cc2cfcc749f81d2ac0c34bc992156288",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:54:41.825Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rural#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rural",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rural",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the countryside rather than towns or cities",
+          "formal_hindi": {
+            "devanagari": "ग्रामीण",
+            "transliteration_simple": "gramin",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ग्राम्य",
+              "transliteration_simple": "gramy",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "देहाती",
+              "roman": "dehaati",
+              "kind": "everyday",
+              "note": "Common in speech for things belonging to the villages."
+            },
+            {
+              "devanagari": "रूरल",
+              "roman": "rural",
+              "kind": "english_loan",
+              "note": "Heard in urban English-mixed speech, especially in official contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ग्रामीण क्षेत्रों में शिक्षा पर ध्यान दे रही है।",
+            "hindi_transliteration_simple": "sarkar gramin kshetron mein shiksha par dhyan de rahi hai.",
+            "english": "The government is focusing on education in rural areas."
+          },
+          "usage_note": "The standard formal adjective for anything connected with villages; pairs naturally with words like क्षेत्र and विकास."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "connected with farming or agricultural life",
+          "formal_hindi": {
+            "devanagari": "कृषि संबंधी",
+            "transliteration_simple": "krishi sambandhi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खेतीहर",
+              "transliteration_simple": "khetihar",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खेती वाला",
+              "roman": "kheti wala",
+              "kind": "everyday",
+              "note": "Plain spoken way to describe something tied to farming."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस योजना का लाभ कृषि संबंधी काम करने वाले परिवारों को मिलेगा।",
+            "hindi_transliteration_simple": "is yojana ka laabh krishi sambandhi kaam karne wale parivaron ko milega.",
+            "english": "Families engaged in agricultural work will benefit from this scheme."
+          },
+          "usage_note": "Use this when the focus is on farming rather than on village life in general."
+        }
+      ],
+      "usage_note": "In formal Hindi, ग्रामीण is the default word for 'rural'; the farming sense is usually expressed with कृषि संबंधी to avoid confusion."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

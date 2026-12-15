@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "C5371AF935676C7145794DA25C",
+  "headword": "arm",
+  "headword_norm": "arm",
+  "tier": 2,
+  "freq_rank": 1546,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DCDDF83A54DEF0F3506931F851",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "802b80f2093076ba32d81d97a46a56b324e0b662644df2f01166f066d7139cc1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:32:53.678Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:arm#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/arm",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "arm",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the upper limb of the human body, from shoulder to wrist",
+          "formal_hindi": {
+            "devanagari": "भुजा",
+            "transliteration_simple": "bhuja",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बाजू",
+              "transliteration_simple": "baju",
+              "gender": "f"
+            },
+            {
+              "devanagari": "अंग",
+              "transliteration_simple": "ang",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हाथ",
+              "roman": "haath",
+              "kind": "everyday",
+              "note": "Everyday word often used loosely for the whole arm."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बाईं भुजा में चोट लगी है।",
+            "hindi_transliteration_simple": "uski baayin bhuja mein chot lagi hai.",
+            "english": "He has an injury in his left arm."
+          },
+          "usage_note": "Standard formal term for the human arm; बाजू is a common alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the part of a garment that covers the arm",
+          "formal_hindi": {
+            "devanagari": "आस्तीन",
+            "transliteration_simple": "aasteen",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "बाजू",
+              "roman": "baju",
+              "kind": "everyday",
+              "note": "Common in tailoring and everyday clothing talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस कुर्ते की आस्तीन बहुत लंबी है।",
+            "hindi_transliteration_simple": "is kurte ki aasteen bahut lambi hai.",
+            "english": "The sleeve of this kurta is very long."
+          },
+          "usage_note": "Standard term for a sleeve; बाजू is widely used in spoken Hindi."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

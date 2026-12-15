@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "42BF1C98ACEE960EDB3FBA13FE",
+  "headword": "shirt",
+  "headword_norm": "shirt",
+  "tier": 2,
+  "freq_rank": 2311,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6ABB36CE481832EC6B8ABBE50C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6acf53c62a4c12154e92f77051876f43d1dd6472472f748085f144dce4b5bb94",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:51:43.172Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:shirt#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/shirt",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "shirt",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a garment worn on the upper body, usually with sleeves and a collar",
+          "formal_hindi": {
+            "devanagari": "कमीज़",
+            "transliteration_simple": "kameez",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "शर्ट",
+              "roman": "shirt",
+              "kind": "english_loan",
+              "note": "Widely used English loanword in everyday speech."
+            },
+            {
+              "devanagari": "कुर्ता",
+              "roman": "kurta",
+              "kind": "everyday",
+              "note": "Used for a loose traditional upper garment, not a collared shirt."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने आज सफ़ेद कमीज़ पहनी है।",
+            "hindi_transliteration_simple": "usne aaj safed kameez pehni hai.",
+            "english": "He is wearing a white shirt today."
+          },
+          "usage_note": "कमीज़ is the standard Hindi term for a collared shirt; the loanword शर्ट is also widely used in everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

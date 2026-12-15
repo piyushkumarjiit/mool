@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "entry_id": "BBA62F045A49E4957BC62A6F50",
+  "headword": "hundred",
+  "headword_norm": "hundred",
+  "tier": 2,
+  "freq_rank": 1951,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "74B1DCFA87CAB8FF2D601868F8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "18077836e6b389b58c97ee387ffb4d5496de9db54f7bef71bac1d70cb0fc5b44",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "gemini-4-hydrogen",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T03:00:00.000Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "neon-d3-review#s4",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "hundred",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "amounting to 100 in number",
+          "formal_hindi": {
+            "devanagari": "सौ",
+            "transliteration_simple": "sau",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शत",
+              "transliteration_simple": "shat",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हंड्रेड",
+              "roman": "hundred",
+              "kind": "english_loan",
+              "note": "Heard in phone numbers, scores, and prices among English-influenced speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस गाँव में लगभग सौ घर हैं।",
+            "hindi_transliteration_simple": "is gaanv mein lagbhag sau ghar hain.",
+            "english": "There are about a hundred houses in this village."
+          },
+          "usage_note": "Used attributively before a noun to indicate a count of 100."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the number or quantity equal to 100",
+          "formal_hindi": {
+            "devanagari": "सौ",
+            "transliteration_simple": "sau",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शत",
+              "transliteration_simple": "shat",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "सौ से ऊपर गिनती जारी रहती है।",
+            "hindi_transliteration_simple": "sau se upar ginti jaari rahti hai.",
+            "english": "Counting continues above a hundred."
+          },
+          "usage_note": "The everyday counting word for 100."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "AI-drafted from reviewer-specified values (Neon D3 review s4), replacing failed DeepSeek draft."
+  },
+  "revision_history": []
+}

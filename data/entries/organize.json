@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "CC4EEFE97EE495B07DC655898C",
+  "headword": "organize",
+  "headword_norm": "organize",
+  "tier": 2,
+  "freq_rank": 2896,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FBC8EEF096301CE2131BC72F2A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4529d86ed967f29b51eccf420c1e7b631e24ea1384dd35601fea9b19b0bee54d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:14.398Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:organize#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/organize",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "organize",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to arrange things or activities in a planned and orderly way",
+          "formal_hindi": {
+            "devanagari": "व्यवस्थित करना",
+            "transliteration_simple": "vyavasthit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सजाना",
+              "transliteration_simple": "sajana",
+              "gender": null
+            },
+            {
+              "devanagari": "सँवारना",
+              "transliteration_simple": "sanvarna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जमाना",
+              "roman": "jamana",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for putting things in order."
+            },
+            {
+              "devanagari": "लगाना",
+              "roman": "lagana",
+              "kind": "everyday",
+              "note": "Everyday verb used when arranging or setting things up."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी मेज पर कागज व्यवस्थित किए।",
+            "hindi_transliteration_simple": "usne apni mez par kagaz vyavasthit kiye.",
+            "english": "She organized the papers on her desk."
+          },
+          "usage_note": "Standard formal verb for arranging or putting things in order; the everyday alternatives are common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to plan and make arrangements for an event or activity",
+          "formal_hindi": {
+            "devanagari": "आयोजित करना",
+            "transliteration_simple": "aayojit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "व्यवस्था करना",
+              "transliteration_simple": "vyavastha karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आयोजन करना",
+              "roman": "aayojan karna",
+              "kind": "everyday",
+              "note": "Frequently used in news and everyday speech for holding an event."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समिति ने एक सांस्कृतिक कार्यक्रम आयोजित किया।",
+            "hindi_transliteration_simple": "samiti ne ek sanskritik karyakram aayojit kiya.",
+            "english": "The committee organized a cultural program."
+          },
+          "usage_note": "Use this sense when the object is an event, meeting, or program rather than physical objects."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

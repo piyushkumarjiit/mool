@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "entry_id": "D4F71B4379ABCAAF3D7F6A4490",
+  "headword": "twelve",
+  "headword_norm": "twelve",
+  "tier": 2,
+  "freq_rank": 3913,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "71B9A268F6F02500E697AC83A1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e5546038b2b8f3bc9637e1cd8c6ed0e2076a330648d0d4672dbe05203ab2259a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "gemini-4-hydrogen",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T03:00:00.000Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "neon-d3-review#s4",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "twelve",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "amounting to 12 in number",
+          "formal_hindi": {
+            "devanagari": "बारह",
+            "transliteration_simple": "baarah",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ट्वेल्व",
+              "roman": "twelve",
+              "kind": "english_loan",
+              "note": "Heard in phone numbers, scores, and prices among English-influenced speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "साल में बारह महीने होते हैं।",
+            "hindi_transliteration_simple": "saal mein baarah mahine hote hain.",
+            "english": "There are twelve months in a year."
+          },
+          "usage_note": "Used attributively before a noun to indicate a count of 12."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the number or quantity equal to 12",
+          "formal_hindi": {
+            "devanagari": "बारह",
+            "transliteration_simple": "baarah",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "एक दर्जन में बारह होते हैं।",
+            "hindi_transliteration_simple": "ek darjan mein baarah hote hain.",
+            "english": "There are twelve in a dozen."
+          },
+          "usage_note": "The everyday counting word for 12."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "AI-drafted from reviewer-specified values (Neon D3 review s4), replacing failed DeepSeek draft."
+  },
+  "revision_history": []
+}

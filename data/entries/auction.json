@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "DDEC70FDDBF12557B226BAC9BC",
+  "headword": "auction",
+  "headword_norm": "auction",
+  "tier": 2,
+  "freq_rank": 4423,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2950F183033A32CB4B2C8A68AF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ba2330f0dbe26d90c20786e7fc3478eb8dfc8c5962a87874baf017dc22192f64",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:29:29.042Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:auction#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/auction",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "auction",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a public sale where goods or property go to the highest bidder",
+          "formal_hindi": {
+            "devanagari": "नीलामी",
+            "transliteration_simple": "neelami",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घोष विक्रय",
+              "transliteration_simple": "ghosh vikray",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नीलाम",
+              "roman": "neelam",
+              "kind": "everyday",
+              "note": "Short spoken form heard in market and property talk."
+            },
+            {
+              "devanagari": "ऑक्शन",
+              "roman": "auction",
+              "kind": "english_loan",
+              "note": "Common English loanword in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुराने मकान की नीलामी अगले सप्ताह होगी।",
+            "hindi_transliteration_simple": "purane makaan ki neelami agle saptah hogi.",
+            "english": "The auction of the old house will take place next week."
+          },
+          "usage_note": "The standard everyday noun for a public sale to the highest bidder; also used for online auctions."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to sell something at a public sale to the highest bidder",
+          "formal_hindi": {
+            "devanagari": "नीलाम करना",
+            "transliteration_simple": "neelam karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ऑक्शन करना",
+              "roman": "auction karna",
+              "kind": "english_loan",
+              "note": "Mixed English-Hindi verb form heard in informal urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने पुरानी गाड़ियाँ नीलाम कीं।",
+            "hindi_transliteration_simple": "sarkar ne purani gaadiyan neelam kin.",
+            "english": "The government auctioned the old vehicles."
+          },
+          "usage_note": "Used as a verb phrase with करना; the noun नीलामी is more frequent in formal writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

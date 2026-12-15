@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "CEB896A318D7CB34F414158F51",
+  "headword": "tone",
+  "headword_norm": "tone",
+  "tier": 2,
+  "freq_rank": 3029,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0D5AE298FD58FD95ECA3520F6F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "47547f90e5a840bb20e2d92abda03466f16f9735ce279e9be707db08b38dec19",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:04:19.592Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tone#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tone",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tone",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the quality or character of a sound, especially the timbre of a voice or instrument",
+          "formal_hindi": {
+            "devanagari": "स्वर",
+            "transliteration_simple": "svar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सुर",
+              "transliteration_simple": "sur",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टोन",
+              "roman": "ton",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for voice quality."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी आवाज़ का स्वर बहुत मधुर है।",
+            "hindi_transliteration_simple": "uski aawaz ka svar bahut madhur hai.",
+            "english": "The tone of her voice is very sweet."
+          },
+          "usage_note": "Standard term for the quality or pitch of a sound; also used for musical notes."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular pitch or musical note",
+          "formal_hindi": {
+            "devanagari": "सुर",
+            "transliteration_simple": "sur",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्वर",
+              "transliteration_simple": "svar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टोन",
+              "roman": "ton",
+              "kind": "english_loan",
+              "note": "Used in music and audio contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गायक ने ऊँचा सुर पकड़ा।",
+            "hindi_transliteration_simple": "gayak ne ooncha sur pakda.",
+            "english": "The singer held a high note."
+          },
+          "usage_note": "Common in music for a note or pitch."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the general attitude or mood conveyed by words or behavior",
+          "formal_hindi": {
+            "devanagari": "रंगत",
+            "transliteration_simple": "rangat",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भाव",
+              "transliteration_simple": "bhaav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टोन",
+              "roman": "ton",
+              "kind": "english_loan",
+              "note": "Common in informal speech for manner of speaking."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके पत्र की रंगत विनम्र थी।",
+            "hindi_transliteration_simple": "uske patra ki rangat vinamra thi.",
+            "english": "The tone of his letter was polite."
+          },
+          "usage_note": "Used for the emotional color or attitude in speech or writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

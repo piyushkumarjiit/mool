@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "2A81409140A27CC32D90458D2D",
+  "headword": "physics",
+  "headword_norm": "physics",
+  "tier": 2,
+  "freq_rank": 3642,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FF42CCE97755B4E0CEFFAEFA9E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "056d33f621fe8ccd884e2f8719523f424dbfafc350438e6d8d472cb64f881f6a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:14:24.427Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:physics#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/physics",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "physics",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the branch of science that studies matter, energy, space, and time",
+          "formal_hindi": {
+            "devanagari": "भौतिक विज्ञान",
+            "transliteration_simple": "bhautik vigyan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भौतिकी",
+              "transliteration_simple": "bhautiki",
+              "gender": "f"
+            },
+            {
+              "devanagari": "भौतिक शास्त्र",
+              "transliteration_simple": "bhautik shastra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फिजिक्स",
+              "roman": "physics",
+              "kind": "english_loan",
+              "note": "Common in schools and colleges, especially in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने विद्यालय में भौतिक विज्ञान पढ़ना आरंभ किया।",
+            "hindi_transliteration_simple": "usne vidyalay mein bhautik vigyan padhna aarambh kiya.",
+            "english": "He began studying physics at school."
+          },
+          "usage_note": "The standard formal term for the school or university subject; भौतिकी is equally common in academic writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

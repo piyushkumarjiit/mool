@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "entry_id": "89D9253EB8D6CAF0FE1B1E09E3",
+  "headword": "till",
+  "headword_norm": "till",
+  "tier": 2,
+  "freq_rank": 1660,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2CADC3E51232E194C21B9E7423",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "61b79c726f18f8e96ecf86877de938452c37816bd2356bb35795ae2f9aaf77c0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "gemini-4-hydrogen",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T03:00:00.000Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "neon-d3-review#s4",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "till",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "preposition",
+          "english_gloss": "up to the time of; until",
+          "formal_hindi": {
+            "devanagari": "तक",
+            "transliteration_simple": "tak",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पर्यंत",
+              "transliteration_simple": "paryant",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वह शाम तक घर लौट आएगा।",
+            "hindi_transliteration_simple": "vah shaam tak ghar laut aayega.",
+            "english": "He will return home till evening."
+          },
+          "usage_note": "Standard postposition placed after a time expression; पर्यंत is formal and literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "conjunction",
+          "english_gloss": "up to the point in time that; until",
+          "formal_hindi": {
+            "devanagari": "जब तक",
+            "transliteration_simple": "jab tak",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "जब तक मैं न आऊँ, यहीं रुको।",
+            "hindi_transliteration_simple": "jab tak main na aaun, yahin ruko.",
+            "english": "Wait here till I come."
+          },
+          "usage_note": "Used to introduce a time clause; often paired with न in negative-until constructions."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "AI-drafted from reviewer-specified values (Neon D3 review s4), replacing failed DeepSeek draft."
+  },
+  "revision_history": []
+}

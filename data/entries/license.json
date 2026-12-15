@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "3805EDD23D4B97A272B19EFB5D",
+  "headword": "license",
+  "headword_norm": "license",
+  "tier": 2,
+  "freq_rank": 2839,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "426988817BE6B2F8CDCB71CB54",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ffbe210fc30b48b8a8d23e5ebfdbfc3985d667994758143e02a610a34a19499a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:01:14.450Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:license#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/license",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "license",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an official document or permit that gives someone permission to do or use something",
+          "formal_hindi": {
+            "devanagari": "अनुज्ञप्ति",
+            "transliteration_simple": "anugyapti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुमतिपत्र",
+              "transliteration_simple": "anumatiptra",
+              "gender": "m"
+            },
+            {
+              "devanagari": "परमिट",
+              "transliteration_simple": "parmit",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लाइसेंस",
+              "roman": "license",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech for driving and business permits."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने वाहन चलाने की अनुज्ञप्ति प्राप्त कर ली है।",
+            "hindi_transliteration_simple": "usne vahan chalane ki anugyapti prapt kar li hai.",
+            "english": "He has obtained a license to drive a vehicle."
+          },
+          "usage_note": "Standard formal term for an official permit or document; the loanword लाइसेंस dominates casual speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the legal terms under which a person is allowed to use a product, especially software",
+          "formal_hindi": {
+            "devanagari": "अनुज्ञप्ति",
+            "transliteration_simple": "anugyapti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुमतिपत्र",
+              "transliteration_simple": "anumatiptra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लाइसेंस",
+              "roman": "license",
+              "kind": "english_loan",
+              "note": "Used for software and product licensing in everyday tech talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस संगणक क्रमादेश की अनुज्ञप्ति एक वर्ष के लिए है।",
+            "hindi_transliteration_simple": "is sanganyak kramadesh ki anugyapti ek varsh ke liye hai.",
+            "english": "The license for this computer program is valid for one year."
+          },
+          "usage_note": "Used for software and product usage terms; formal writing prefers अनुज्ञप्ति over the loanword."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "freedom to act or speak in ways that go beyond the usual rules",
+          "formal_hindi": {
+            "devanagari": "स्वच्छंदता",
+            "transliteration_simple": "svachchhandata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उच्छृंखलता",
+              "transliteration_simple": "uchchhringkhalata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ढील",
+              "roman": "dheel",
+              "kind": "everyday",
+              "note": "Spoken word for excessive leniency or slackness."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कवि ने अपनी रचना में भाषा की स्वच्छंदता का प्रयोग किया।",
+            "hindi_transliteration_simple": "kavi ne apni rachna mein bhasha ki svachchhandata ka prayog kiya.",
+            "english": "The poet used freedom of language in his composition."
+          },
+          "usage_note": "This sense is literary and somewhat formal; स्वच्छंदता is the closest standard term for unrestrained freedom."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

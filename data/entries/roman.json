@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "entry_id": "40A5AA0F3605B30B8BD5D8977B",
+  "headword": "roman",
+  "headword_norm": "roman",
+  "tier": 2,
+  "freq_rank": 2960,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AC77AE600B2BC050E00D7ABD6F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d100d3411a6d0d7f5b4b042c07c4147c899d987f7445355d3442803f068ed507",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:03:11.252Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:roman#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/roman",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "roman",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the Latin alphabet or the numerals used in it",
+          "formal_hindi": {
+            "devanagari": "रोमन",
+            "transliteration_simple": "roman",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लातिन",
+              "transliteration_simple": "latin",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लैटिन",
+              "roman": "laitin",
+              "kind": "english_loan",
+              "note": "Common spoken variant for the Latin script."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पुस्तक में रोमन अंकों का प्रयोग किया गया है।",
+            "hindi_transliteration_simple": "is pustak mein roman ankon ka prayog kiya gaya hai.",
+            "english": "Roman numerals are used in this book."
+          },
+          "usage_note": "Standard term for the Latin script and its numerals."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "of or relating to ancient Rome or its people",
+          "formal_hindi": {
+            "devanagari": "रोमी",
+            "transliteration_simple": "romi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रोमन",
+              "transliteration_simple": "roman",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "रोमी साम्राज्य अपने विस्तार के लिए प्रसिद्ध था।",
+            "hindi_transliteration_simple": "romi samrajya apne vistar ke liye prasiddh tha.",
+            "english": "The Roman Empire was famous for its expansion."
+          },
+          "usage_note": "Used for historical references to Rome; रोमन is also widely understood."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a person from Rome",
+          "formal_hindi": {
+            "devanagari": "रोमवासी",
+            "transliteration_simple": "romvasi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रोमी",
+              "transliteration_simple": "romi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वह रोमवासी पर्यटकों को शहर का इतिहास बताता है।",
+            "hindi_transliteration_simple": "vah romvasi paryatakon ko shahar ka itihas batata hai.",
+            "english": "That Roman tells tourists about the city's history."
+          },
+          "usage_note": "Standard noun for an inhabitant of Rome."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

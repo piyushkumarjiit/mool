@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "6A782FD2E85BA0807AFFECE455",
+  "headword": "evolution",
+  "headword_norm": "evolution",
+  "tier": 2,
+  "freq_rank": 3491,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0E57F8C80E05F46753E6C840B0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "93a37f69ee3da90c319ddb5696e5161b0ef6d9348593fb62671cad7a8b332cf7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:11:47.902Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:evolution#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/evolution",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "evolution",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the gradual development of living things over generations",
+          "formal_hindi": {
+            "devanagari": "क्रम विकास",
+            "transliteration_simple": "kram vikaas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उत्क्रांति",
+              "transliteration_simple": "utkraanti",
+              "gender": "f"
+            },
+            {
+              "devanagari": "क्रमविकास",
+              "transliteration_simple": "kramvikaas",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ईवल्युशन",
+              "roman": "evolution",
+              "kind": "english_loan",
+              "note": "Common in urban and academic speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "जीवों का क्रम विकास लाखों वर्षों में हुआ।",
+            "hindi_transliteration_simple": "jivon ka kram vikaas laakhon varshon mein hua.",
+            "english": "The evolution of living things took place over millions of years."
+          },
+          "usage_note": "Standard term in biology and general writing for gradual natural development."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the gradual development or change of something over time",
+          "formal_hindi": {
+            "devanagari": "विकास",
+            "transliteration_simple": "vikaas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संवर्धन",
+              "transliteration_simple": "samvardhan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तरक्की",
+              "roman": "tarakki",
+              "kind": "everyday",
+              "note": "Common in everyday speech for progress or improvement."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भाषा का विकास समाज के साथ होता है।",
+            "hindi_transliteration_simple": "bhaasha ka vikaas samaaj ke saath hota hai.",
+            "english": "The evolution of language happens along with society."
+          },
+          "usage_note": "Broad everyday sense of gradual change or progress."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

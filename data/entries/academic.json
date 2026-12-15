@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "BD09A2994CDBA7223053E46A23",
+  "headword": "academic",
+  "headword_norm": "academic",
+  "tier": 2,
+  "freq_rank": 2547,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "968F982C33A57059F20317A3A9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f16bdba855663bbd4fb20e5d5312a3128da66ccf4a07f50eac78b5e3beccb6a3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:55:43.448Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:academic#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/academic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "academic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to education, schools, colleges, or scholarly study",
+          "formal_hindi": {
+            "devanagari": "शैक्षिक",
+            "transliteration_simple": "shaikshik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अकादमिक",
+              "transliteration_simple": "akadmik",
+              "gender": null
+            },
+            {
+              "devanagari": "तालीमी",
+              "transliteration_simple": "talimi",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एकेडमिक",
+              "roman": "ekedmik",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially among students and teachers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस वर्ष विद्यालय का शैक्षिक स्तर काफी सुधरा है।",
+            "hindi_transliteration_simple": "is varsh vidyalay ka shaikshik star kafi sudhra hai.",
+            "english": "This year the school's academic standard has improved considerably."
+          },
+          "usage_note": "The standard formal adjective for educational or scholarly matters; अकादमिक is also widely used in formal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "theoretical or bookish rather than practical",
+          "formal_hindi": {
+            "devanagari": "सैद्धांतिक",
+            "transliteration_simple": "saiddhantik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "किताबी",
+              "transliteration_simple": "kitabi",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एकेडमिक",
+              "roman": "ekedmik",
+              "kind": "english_loan",
+              "note": "Used in the same dismissive sense in informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बातें बहुत सैद्धांतिक लगती हैं, व्यवहार में उनका उपयोग कम है।",
+            "hindi_transliteration_simple": "uski baatein bahut saiddhantik lagti hain, vyavhar mein unka upyog kam hai.",
+            "english": "His ideas sound very academic; they have little practical use."
+          },
+          "usage_note": "Used when something is seen as merely theoretical or bookish; सैद्धांतिक is the neutral formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

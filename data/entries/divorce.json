@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "BD64E4684E2B516540CED3BAB5",
+  "headword": "divorce",
+  "headword_norm": "divorce",
+  "tier": 2,
+  "freq_rank": 3799,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D04C86B8D046332605278345AD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "27655578848fc0afe92bd21f5044ef46943ba34c6dae39eaea47f3e846cb8f86",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:17:23.320Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:divorce#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/divorce",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "divorce",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the legal ending of a marriage",
+          "formal_hindi": {
+            "devanagari": "तलाक़",
+            "transliteration_simple": "talaaq",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विवाह विच्छेद",
+              "transliteration_simple": "vivaah vichchhed",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तलाक",
+              "roman": "talaak",
+              "kind": "everyday",
+              "note": "Common spelling without the nuqta; widely used in speech and print."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों ने आपसी सहमति से तलाक़ ले लिया।",
+            "hindi_transliteration_simple": "dono ne aapsi sehmati se talaaq le liya.",
+            "english": "The two of them took a divorce by mutual consent."
+          },
+          "usage_note": "The everyday and formal term for the legal dissolution of a marriage; विवाह विच्छेद is the more formal register."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a complete separation between two things that were joined or closely linked",
+          "formal_hindi": {
+            "devanagari": "विच्छेद",
+            "transliteration_simple": "vichchhed",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पृथक्करण",
+              "transliteration_simple": "prithakkaran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अलगाव",
+              "roman": "alagaav",
+              "kind": "everyday",
+              "note": "Everyday word for separation in general."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "धर्म और राजनीति का विच्छेद आवश्यक है।",
+            "hindi_transliteration_simple": "dharm aur rajniti ka vichchhed aavashyak hai.",
+            "english": "A separation of religion and politics is necessary."
+          },
+          "usage_note": "Used for abstract separation of linked things; not for the legal ending of a marriage."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

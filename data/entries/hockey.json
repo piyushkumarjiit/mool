@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "F5C48EE9C9E1A305DC032D9228",
+  "headword": "hockey",
+  "headword_norm": "hockey",
+  "tier": 2,
+  "freq_rank": 3428,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4A16E0E309C353CBD36A0FBE65",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3239923a5397a664e81c0effad2bdfe2569e8d93913994f5183afad3160f3bc9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:10:43.088Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hockey#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/hockey",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "hockey",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a team sport played on a field with curved sticks and a ball",
+          "formal_hindi": {
+            "devanagari": "हॉकी",
+            "transliteration_simple": "hockey",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हाकी",
+              "transliteration_simple": "haaki",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "भारत में हॉकी एक लोकप्रिय खेल है।",
+            "hindi_transliteration_simple": "bharat mein hockey ek lokpriya khel hai.",
+            "english": "Hockey is a popular sport in India."
+          },
+          "usage_note": "Standard term for the sport; both spellings are widely used, with हॉकी more common in modern writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a game played on ice by teams skating with sticks and a puck",
+          "formal_hindi": {
+            "devanagari": "आइस हॉकी",
+            "transliteration_simple": "ice hockey",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "बर्फ़ हॉकी",
+              "roman": "barf hockey",
+              "kind": "everyday",
+              "note": "Descriptive everyday phrase for ice hockey."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आइस हॉकी शीतकालीन खेलों में खेली जाती है।",
+            "hindi_transliteration_simple": "ice hockey sheetkalin khelon mein kheli jati hai.",
+            "english": "Ice hockey is played in winter sports."
+          },
+          "usage_note": "Used when distinguishing the ice variant from field hockey."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

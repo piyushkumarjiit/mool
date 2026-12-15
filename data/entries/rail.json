@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "8D25544BE9F2B7780127FC9173",
+  "headword": "rail",
+  "headword_norm": "rail",
+  "tier": 2,
+  "freq_rank": 3510,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "22773A7EC3EA6B421CC41CD406",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f4fdf98fb00c770261fc3f184d8ebeff869b5726e69bce46646b88546a6a0aef",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:12:09.176Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rail#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rail",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rail",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a horizontal bar fixed between supports, used as a barrier or handhold",
+          "formal_hindi": {
+            "devanagari": "रेलिंग",
+            "transliteration_simple": "reling",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "डंडा",
+              "transliteration_simple": "danda",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेल",
+              "roman": "rel",
+              "kind": "everyday",
+              "note": "Shortened spoken form often used for a railing or bar."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सीढ़ियों के किनारे मज़बूत रेलिंग लगी है।",
+            "hindi_transliteration_simple": "seedhiyon ke kinare mazboot reling lagi hai.",
+            "english": "A sturdy railing is fixed along the side of the stairs."
+          },
+          "usage_note": "Common for a stair, balcony, or roadside barrier; डंडा is the plainer word for a bar or pole."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a steel bar forming part of a railway track",
+          "formal_hindi": {
+            "devanagari": "पटरी",
+            "transliteration_simple": "patri",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रेल",
+              "transliteration_simple": "rel",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेल पटरी",
+              "roman": "rel patri",
+              "kind": "everyday",
+              "note": "Everyday phrase for the metal track of a train line."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मज़दूरों ने टूटी हुई पटरी को बदल दिया।",
+            "hindi_transliteration_simple": "mazdooron ne tooti hui patri ko badal diya.",
+            "english": "The workers replaced the broken rail."
+          },
+          "usage_note": "पटरी is the standard everyday term for a railway rail; रेल is also widely understood."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a railway as a system or means of transport",
+          "formal_hindi": {
+            "devanagari": "रेल",
+            "transliteration_simple": "rel",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रेलवे",
+              "transliteration_simple": "relve",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेलगाड़ी",
+              "roman": "relgadi",
+              "kind": "everyday",
+              "note": "Common spoken word for a train or railway service."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव अब रेल से शहर से जुड़ गया है।",
+            "hindi_transliteration_simple": "gaanv ab rel se shahar se jud gaya hai.",
+            "english": "The village is now connected to the city by rail."
+          },
+          "usage_note": "Used for the transport system as a whole; रेलवे is the usual formal administrative term."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "EFEF73038A279334DB7F061FE9",
+  "headword": "bedroom",
+  "headword_norm": "bedroom",
+  "tier": 2,
+  "freq_rank": 3145,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AE7EA39ADA4CD0889D2AAAEBE6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cdde499b649db8344d2ee866c51084131a12118624807efbea652360e97d5fa6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:06:11.265Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bedroom#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bedroom",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bedroom",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a room in a house or other dwelling where a bed is kept for sleeping",
+          "formal_hindi": {
+            "devanagari": "शयनकक्ष",
+            "transliteration_simple": "shayankaksh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शयन-कक्ष",
+              "transliteration_simple": "shayan-kaksh",
+              "gender": "m"
+            },
+            {
+              "devanagari": "निद्रागार",
+              "transliteration_simple": "nidragar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बेडरूम",
+              "roman": "bedroom",
+              "kind": "english_loan",
+              "note": "Very common in everyday urban speech."
+            },
+            {
+              "devanagari": "सोने का कमरा",
+              "roman": "sone ka kamra",
+              "kind": "everyday",
+              "note": "Plain spoken phrase used in ordinary conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने शयनकक्ष की दीवारें हल्के रंग से रंगवाईं।",
+            "hindi_transliteration_simple": "usne apne shayankaksh ki divein halke rang se rangwai.",
+            "english": "She had the walls of her bedroom painted a light color."
+          },
+          "usage_note": "Standard formal term for a sleeping room in a home or lodging."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

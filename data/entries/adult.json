@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "1EB12ABC242CE231D71A41007B",
+  "headword": "adult",
+  "headword_norm": "adult",
+  "tier": 2,
+  "freq_rank": 1608,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4338DDDC97DADE7EABA4FE4406",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "34fd3ea0842b3aa5193f39823b52623be918ae33eac44b459bd6dce71fe04ae5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:34:13.191Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:adult#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/adult",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "adult",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who has reached the legal age of majority",
+          "formal_hindi": {
+            "devanagari": "वयस्क",
+            "transliteration_simple": "vayask",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बालिग़",
+              "transliteration_simple": "baalig",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बड़ा आदमी",
+              "roman": "bada aadmi",
+              "kind": "everyday",
+              "note": "Colloquial way to refer to a grown-up person."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मतदान के लिए प्रत्येक वयस्क को पंजीकरण कराना चाहिए।",
+            "hindi_transliteration_simple": "matdan ke liye pratyek vayask ko panjikaran karana chahiye.",
+            "english": "Every adult should register in order to vote."
+          },
+          "usage_note": "वयस्क is the standard formal term for a person of legal age; बालिग़ is also common in legal and official contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "fully grown or mature",
+          "formal_hindi": {
+            "devanagari": "वयस्क",
+            "transliteration_simple": "vayask",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बालिग़",
+              "transliteration_simple": "baalig",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बड़ा",
+              "roman": "bada",
+              "kind": "everyday",
+              "note": "Everyday adjective for grown or older."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह वयस्क पक्षी अब उड़ने में सक्षम है।",
+            "hindi_transliteration_simple": "yah vayask pakshi ab udne mein saksham hai.",
+            "english": "This adult bird is now able to fly."
+          },
+          "usage_note": "Used attributively for people and animals that are fully grown."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "intended for or restricted to adults rather than children",
+          "formal_hindi": {
+            "devanagari": "वयस्क",
+            "transliteration_simple": "vayask",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "बड़ों का",
+              "roman": "badon ka",
+              "kind": "everyday",
+              "note": "Common spoken phrasing for content meant for grown-ups."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पुस्तकालय में वयस्क पाठकों के लिए अलग अनुभाग है।",
+            "hindi_transliteration_simple": "is pustakalay mein vayask pathakon ke liye alag anubhag hai.",
+            "english": "This library has a separate section for adult readers."
+          },
+          "usage_note": "Used for material, content, or sections meant only for grown-ups."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "04D833D139F7D8C4A94A92B515",
+  "headword": "finally",
+  "headword_norm": "finally",
+  "tier": 2,
+  "freq_rank": 657,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DAA89E35502BC55E46FEE5848D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9ed32ba11bf5e6fc7e61046ec4ad209d601b444e8ad3d97582d30f09ce3ca936",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:28:24.435Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:finally#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/finally",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "finally",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "at the end, after everything else has happened",
+          "formal_hindi": {
+            "devanagari": "अंत में",
+            "transliteration_simple": "ant mein",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंततः",
+              "transliteration_simple": "antatah",
+              "gender": null
+            },
+            {
+              "devanagari": "आख़िरकार",
+              "transliteration_simple": "aakhirkar",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फाइनली",
+              "roman": "finally",
+              "kind": "english_loan",
+              "note": "Common in casual urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बहुत देर बाद अंत में रेलगाड़ी प्लेटफ़ॉर्म पर आई।",
+            "hindi_transliteration_simple": "bahut der baad ant mein relgaadi platform par aayi.",
+            "english": "After a long wait, the train finally arrived at the platform."
+          },
+          "usage_note": "The most neutral everyday choice for marking the last point in a sequence."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "used to introduce the last item in a list or argument",
+          "formal_hindi": {
+            "devanagari": "अंततः",
+            "transliteration_simple": "antatah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंत में",
+              "transliteration_simple": "ant mein",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आख़िर में",
+              "roman": "aakhir mein",
+              "kind": "everyday",
+              "note": "Very common in spoken lists and summaries."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अंततः हमें यह निर्णय लेना ही होगा।",
+            "hindi_transliteration_simple": "antatah hamein yah nirnay lena hi hoga.",
+            "english": "Finally, we will have to make this decision."
+          },
+          "usage_note": "Slightly more formal and bookish; suits written arguments and conclusions."
+        }
+      ],
+      "usage_note": "Hindi splits 'finally' by register: अंत में is the everyday default, while अंततः sounds more formal and conclusive."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

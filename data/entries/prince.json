@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "E1AFFF2312868122D0E14A549D",
+  "headword": "prince",
+  "headword_norm": "prince",
+  "tier": 2,
+  "freq_rank": 1912,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "013A1D70108C726B6765CB47D3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2c54825d475fa219ada2aafe6ddce1a8bd606405aca86edd7038208ff522115e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:27.882Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:prince#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/prince",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "prince",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the son of a king or queen",
+          "formal_hindi": {
+            "devanagari": "राजकुमार",
+            "transliteration_simple": "rajkumar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "राजपुत्र",
+              "transliteration_simple": "rajputra",
+              "gender": "m"
+            },
+            {
+              "devanagari": "नृपात्मज",
+              "transliteration_simple": "nripatmaj",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कुँवर",
+              "roman": "kunvar",
+              "kind": "everyday",
+              "note": "Common in rural and traditional speech."
+            },
+            {
+              "devanagari": "शहज़ादा",
+              "roman": "shahzada",
+              "kind": "everyday",
+              "note": "Frequently used in Urdu-influenced Hindi."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "राजकुमार ने महल में प्रवेश किया।",
+            "hindi_transliteration_simple": "rajkumar ne mahal mein pravesh kiya.",
+            "english": "The prince entered the palace."
+          },
+          "usage_note": "Standard formal term for a king's son; also used for a young royal heir."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the male ruler of a principality",
+          "formal_hindi": {
+            "devanagari": "राजकुमार",
+            "transliteration_simple": "rajkumar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "राजा",
+              "transliteration_simple": "raja",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कुँवर",
+              "roman": "kunvar",
+              "kind": "everyday",
+              "note": "Used for a local ruler in some regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उस छोटे राज्य का राजकुमार बहुत न्यायप्रिय था।",
+            "hindi_transliteration_simple": "us chhote rajya ka rajkumar bahut nyayapriy tha.",
+            "english": "The prince of that small state was very just."
+          },
+          "usage_note": "Used for a ruling prince or the head of a princely state."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

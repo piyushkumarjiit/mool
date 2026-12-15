@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "5ED0065C9B1A7779BA62467568",
+  "headword": "happiness",
+  "headword_norm": "happiness",
+  "tier": 2,
+  "freq_rank": 3299,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "ED3F20DC2F8467854C36B262F7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ba15ed55679af41406eaf2ebaf0ed73e3dfa9962b9df5d3122778062353dd7fa",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:08:36.973Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:happiness#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/happiness",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "happiness",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the feeling of being happy; joy or delight",
+          "formal_hindi": {
+            "devanagari": "आनंद",
+            "transliteration_simple": "aanand",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ख़ुशी",
+              "transliteration_simple": "khushi",
+              "gender": "f"
+            },
+            {
+              "devanagari": "प्रसन्नता",
+              "transliteration_simple": "prasannata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उल्लास",
+              "roman": "ullaas",
+              "kind": "everyday",
+              "note": "Common in speech for a lively, buoyant kind of joy."
+            },
+            {
+              "devanagari": "हैप्पीनेस",
+              "roman": "happiness",
+              "kind": "english_loan",
+              "note": "Occasional urban code-mixing, especially among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चों की मुस्कान देखकर उसे बहुत आनंद हुआ।",
+            "hindi_transliteration_simple": "bachchon ki muskhan dekhkar use bahut aanand hua.",
+            "english": "Seeing the children's smiles gave him great happiness."
+          },
+          "usage_note": "आनंद is the standard formal term for the emotion; ख़ुशी is equally common in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a state of well-being or contentment",
+          "formal_hindi": {
+            "devanagari": "सुख",
+            "transliteration_simple": "sukh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कल्याण",
+              "transliteration_simple": "kalyaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चैन",
+              "roman": "chain",
+              "kind": "everyday",
+              "note": "Everyday word for peace of mind or contentment."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "परिवार के साथ रहने में ही उसका सुख है।",
+            "hindi_transliteration_simple": "parivaar ke saath rahne mein hi uska sukh hai.",
+            "english": "His happiness lies in living with his family."
+          },
+          "usage_note": "सुख often refers to lasting well-being rather than a passing mood."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

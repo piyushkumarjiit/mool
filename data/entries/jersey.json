@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "0960CEF829BF12C963D9A38514",
+  "headword": "jersey",
+  "headword_norm": "jersey",
+  "tier": 2,
+  "freq_rank": 2159,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "00E88519C70FA4C61097F6559B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f7d4db0baed08662c1b54e9914d40f4afc848fd83b70b3a292001c406ae708f7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:28.581Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:jersey#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/jersey",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "jersey",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a sports shirt worn by a team member, often with a name and number",
+          "formal_hindi": {
+            "devanagari": "जर्सी",
+            "transliteration_simple": "jarsi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "टी-शर्ट",
+              "roman": "tee-shirt",
+              "kind": "english_loan",
+              "note": "Used loosely for any knit top, including sports shirts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मैदान में अपनी टीम की जर्सी पहनी थी।",
+            "hindi_transliteration_simple": "usne maidan mein apni team ki jarsi pehni thi.",
+            "english": "He wore his team's jersey on the field."
+          },
+          "usage_note": "Standard naturalized term for a sports shirt; widely understood across Hindi."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a soft knitted garment made of wool, worn over the upper body",
+          "formal_hindi": {
+            "devanagari": "ऊनी स्वेटर",
+            "transliteration_simple": "ooni svetar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बुना हुआ ऊनी वस्त्र",
+              "transliteration_simple": "buna hua ooni vastra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जर्सी",
+              "roman": "jarsi",
+              "kind": "everyday",
+              "note": "Commonly used for a knitted woolen pullover."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सर्दियों में वह मोटा ऊनी स्वेटर पहनता है।",
+            "hindi_transliteration_simple": "sardiyon mein vah mota ooni svetar pehnta hai.",
+            "english": "In winter he wears a thick woolen sweater."
+          },
+          "usage_note": "For the knitted-wool sense, the everyday word is the loanword; the formal term describes the garment plainly."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

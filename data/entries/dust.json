@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "entry_id": "3AA61D6F4472ED14AC82FBA6D2",
+  "headword": "dust",
+  "headword_norm": "dust",
+  "tier": 2,
+  "freq_rank": 3488,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "426A1F59523B9418BA8901DD4F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ad1aa02ab49294f3054eff425a7121dae324a5cea27b3e833c431c9a8c8e51e6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:11:43.859Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:dust#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/dust",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "dust",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "fine, dry particles of dirt that settle on surfaces or float in the air",
+          "formal_hindi": {
+            "devanagari": "धूल",
+            "transliteration_simple": "dhool",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "धूलि",
+              "transliteration_simple": "dhooli",
+              "gender": "f"
+            },
+            {
+              "devanagari": "गर्द",
+              "transliteration_simple": "gard",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़ाक",
+              "roman": "khaak",
+              "kind": "everyday",
+              "note": "Common in Urdu-influenced speech, often in literary or poetic contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ पर धूल जमी हुई है।",
+            "hindi_transliteration_simple": "mez par dhool jami hui hai.",
+            "english": "Dust has settled on the table."
+          },
+          "usage_note": "The standard everyday word for fine dry dirt particles; धूलि is a more literary variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "household rubbish or sweepings, especially dry waste",
+          "formal_hindi": {
+            "devanagari": "कूड़ा",
+            "transliteration_simple": "kooda",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कचरा",
+              "transliteration_simple": "kachra",
+              "gender": "m"
+            },
+            {
+              "devanagari": "गंदगी",
+              "transliteration_simple": "gandagi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कूड़ा-कचरा",
+              "roman": "kooda-kachra",
+              "kind": "everyday",
+              "note": "Very common paired form for household waste."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया कूड़ा कूड़ेदान में डालें।",
+            "hindi_transliteration_simple": "kripya kooda koodedaan mein daalen.",
+            "english": "Please put the rubbish in the bin."
+          },
+          "usage_note": "Used for dry household waste and sweepings; कचरा is equally common."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

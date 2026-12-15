@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "A60B6C1BB53B7A0367C595161B",
+  "headword": "witness",
+  "headword_norm": "witness",
+  "tier": 2,
+  "freq_rank": 2862,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "81BB36DB0B3912AFC13E124313",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fc781a15ce386f6129ac1d52645da3684d775fe882a868ac6599d6846520db63",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:01:42.097Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:witness#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/witness",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "witness",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who sees an event happen and can describe it",
+          "formal_hindi": {
+            "devanagari": "गवाह",
+            "transliteration_simple": "gavah",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चश्मदीद",
+              "transliteration_simple": "chashmdeed",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चश्मदीद गवाह",
+              "roman": "chashmdeed gavah",
+              "kind": "everyday",
+              "note": "Common phrase for an eyewitness, especially in news reports."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुर्घटना का गवाह उसी सड़क पर खड़ा था।",
+            "hindi_transliteration_simple": "durghatna ka gavah usi sadak par khada tha.",
+            "english": "The witness to the accident was standing on the same road."
+          },
+          "usage_note": "General term for a person who has seen or knows about an event."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person called to give evidence in a court",
+          "formal_hindi": {
+            "devanagari": "साक्षी",
+            "transliteration_simple": "saakshi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गवाह",
+              "transliteration_simple": "gavah",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गवाही",
+              "roman": "gavahi",
+              "kind": "everyday",
+              "note": "Refers to the testimony itself, often used loosely for the witness role."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अदालत ने साक्षी को अपना बयान दोहराने को कहा।",
+            "hindi_transliteration_simple": "adalat ne saakshi ko apna bayan dohrane ko kaha.",
+            "english": "The court asked the witness to repeat his statement."
+          },
+          "usage_note": "Formal legal term; गवाह is also widely used in court contexts."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a person present to observe an event such as a wedding or signing",
+          "formal_hindi": {
+            "devanagari": "साक्षी",
+            "transliteration_simple": "saakshi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गवाह",
+              "transliteration_simple": "gavah",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गवाही",
+              "roman": "gavahi",
+              "kind": "everyday",
+              "note": "Used in phrases like गवाही देना for witnessing an event."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विवाह के साक्षी के रूप में उसने हस्ताक्षर किए।",
+            "hindi_transliteration_simple": "vivah ke saakshi ke roop mein usne hastakshar kiye.",
+            "english": "He signed as a witness to the wedding."
+          },
+          "usage_note": "Used for ceremonial or document-signing witnesses."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

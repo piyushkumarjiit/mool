@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "entry_id": "210F5B2C6D58A32755899745B8",
+  "headword": "alcohol",
+  "headword_norm": "alcohol",
+  "tier": 2,
+  "freq_rank": 2369,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8618481FB6E17DC8F0DF7AEC46",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c18a734be4aa8eacb33e3dbc43821008f4852e2b395f3b08452f745cb6b0bd9e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:52:48.292Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/alcohol",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "alcohol",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the intoxicating substance in drinks such as beer, wine, or liquor",
+          "formal_hindi": {
+            "devanagari": "मद्यसार",
+            "transliteration_simple": "madyasaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सुरासार",
+              "transliteration_simple": "suraasaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अल्कोहल",
+              "roman": "alkohal",
+              "kind": "english_loan",
+              "note": "Widely used in everyday speech and in labels."
+            },
+            {
+              "devanagari": "शराब",
+              "roman": "sharaab",
+              "kind": "everyday",
+              "note": "The common word for the drink itself."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पेय में मद्यसार की मात्रा अधिक है।",
+            "hindi_transliteration_simple": "is pey mein madyasaar ki matra adhik hai.",
+            "english": "This drink has a high alcohol content."
+          },
+          "usage_note": "Standard formal term for the intoxicating element in drinks; the loanword is more common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "drinks containing ethanol, taken together",
+          "formal_hindi": {
+            "devanagari": "मदिरा",
+            "transliteration_simple": "madira",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मद्य",
+              "transliteration_simple": "madya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शराब",
+              "roman": "sharaab",
+              "kind": "everyday",
+              "note": "The everyday word for alcoholic drinks."
+            },
+            {
+              "devanagari": "दारू",
+              "roman": "daaru",
+              "kind": "everyday",
+              "note": "Colloquial, very common in informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कई दुकानें मदिरा नहीं बेचतीं।",
+            "hindi_transliteration_simple": "kai dukaanein madira nahin bechein.",
+            "english": "Many shops do not sell alcohol."
+          },
+          "usage_note": "Formal written term for alcoholic drink as a category."
+        }
+      ],
+      "reviewerFlag": "Sense s1 uses मद्यसार, a formal term not in the IITB list; the IITB candidates अल्कोहल/एल्कोहल are loanwords, so they were placed in also_heard."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+  },
+  "revision_history": []
+}

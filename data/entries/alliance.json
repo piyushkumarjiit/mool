@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "CD7123178BBBD7B4CC321DB764",
+  "headword": "alliance",
+  "headword_norm": "alliance",
+  "tier": 2,
+  "freq_rank": 3529,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "48103DCE1EC354A47C97B49B8F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6b6628d1bb279389c09a4217069ebb65a75c3639db2b77effce548ad72d72588",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:12:32.728Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:alliance#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/alliance",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "alliance",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a formal union or partnership between groups, parties, or states for mutual benefit",
+          "formal_hindi": {
+            "devanagari": "गठबंधन",
+            "transliteration_simple": "gathbandhan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संधि",
+              "transliteration_simple": "sandhi",
+              "gender": "f"
+            },
+            {
+              "devanagari": "संघ",
+              "transliteration_simple": "sangh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गठजोड़",
+              "roman": "gathjod",
+              "kind": "everyday",
+              "note": "Common in political and business contexts."
+            },
+            {
+              "devanagari": "अलायंस",
+              "roman": "alliance",
+              "kind": "english_loan",
+              "note": "Frequent in urban political commentary."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दो दलों ने चुनाव के लिए गठबंधन किया।",
+            "hindi_transliteration_simple": "do dalon ne chunav ke liye gathbandhan kiya.",
+            "english": "The two parties formed an alliance for the election."
+          },
+          "usage_note": "Standard term for political, strategic, or organizational alliances."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a close connection or bond between families or individuals, often by marriage",
+          "formal_hindi": {
+            "devanagari": "संबंध",
+            "transliteration_simple": "sambandh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नाता",
+              "transliteration_simple": "nata",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिश्ता",
+              "roman": "rishta",
+              "kind": "everyday",
+              "note": "Everyday word for a family or marital connection."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विवाह से दोनों परिवारों में नया संबंध बना।",
+            "hindi_transliteration_simple": "vivah se donon parivaron mein naya sambandh bana.",
+            "english": "The marriage created a new bond between the two families."
+          },
+          "usage_note": "Used for kinship or marital ties; less formal than the political sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

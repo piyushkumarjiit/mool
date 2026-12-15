@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "entry_id": "E808D029108E9E122FED41484F",
+  "headword": "vital",
+  "headword_norm": "vital",
+  "tier": 2,
+  "freq_rank": 3721,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F001BC3C630EADF507431A7197",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "05cb80d3bebe1a0d19fb3c440ce4a4a74d3069c17402512fdac79705bca3466f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:15:44.692Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:vital#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/vital",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "vital",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "absolutely necessary for something to continue or succeed",
+          "formal_hindi": {
+            "devanagari": "अत्यावश्यक",
+            "transliteration_simple": "atyavashyak",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनिवार्य",
+              "transliteration_simple": "anivarya",
+              "gender": null
+            },
+            {
+              "devanagari": "आवश्यक",
+              "transliteration_simple": "avashyak",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ज़रूरी",
+              "roman": "zaroori",
+              "kind": "everyday",
+              "note": "The most common spoken word for 'necessary' in everyday conversation."
+            },
+            {
+              "devanagari": "वाइटल",
+              "roman": "vital",
+              "kind": "english_loan",
+              "note": "Used in urban and technical contexts, especially in phrases like 'vital signs'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सही समय पर उपचार मिलना रोगी के लिए अत्यावश्यक है।",
+            "hindi_transliteration_simple": "sahi samay par upchar milna rogi ke liye atyavashyak hai.",
+            "english": "Receiving treatment at the right time is vital for the patient."
+          },
+          "usage_note": "Use this sense when something is essential for survival, success, or proper functioning; it is the most frequent everyday meaning of 'vital'."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "full of energy and liveliness",
+          "formal_hindi": {
+            "devanagari": "ज़िंदादिल",
+            "transliteration_simple": "zindadil",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जोशीला",
+              "transliteration_simple": "joshila",
+              "gender": null
+            },
+            {
+              "devanagari": "प्राणवान",
+              "transliteration_simple": "pranvan",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जानदार",
+              "roman": "jaandar",
+              "kind": "everyday",
+              "note": "Common spoken word for something lively or full of spirit."
+            },
+            {
+              "devanagari": "एनर्जेटिक",
+              "roman": "energetic",
+              "kind": "english_loan",
+              "note": "Frequently used in informal urban speech for a lively person."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह बुज़ुर्ग होते हुए भी बहुत ज़िंदादिल है।",
+            "hindi_transliteration_simple": "vah buzurg hote hue bhi bahut zindadil hai.",
+            "english": "Even though he is elderly, he is very vital."
+          },
+          "usage_note": "This sense describes a person's spirit or energy rather than physical necessity; it is less common than the 'essential' sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

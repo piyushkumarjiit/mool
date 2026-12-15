@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "entry_id": "678B9EBA6E8E0C17BABD36849E",
+  "headword": "bind",
+  "headword_norm": "bind",
+  "tier": 2,
+  "freq_rank": 3147,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3245BACE8088CD4D8C570F707E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "91b507a93eb1d4c30f2110144172ce548e65991b16cc26b3157fa20816586059",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:06:17.032Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bind#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bind",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bind",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to tie something tightly with rope, string, or a similar fastening",
+          "formal_hindi": {
+            "devanagari": "बाँधना",
+            "transliteration_simple": "baandhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बंधन करना",
+              "transliteration_simple": "bandhan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बांधना",
+              "roman": "baandhna",
+              "kind": "everyday",
+              "note": "Common spelling variant with a bindu instead of the chandrabindu."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माली ने पौधे को डंडे से बाँधा।",
+            "hindi_transliteration_simple": "maali ne paudhe ko dande se baandha.",
+            "english": "The gardener tied the plant to a stake."
+          },
+          "usage_note": "The standard everyday verb for tying or fastening something with rope or string."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to stick or hold together as a single mass",
+          "formal_hindi": {
+            "devanagari": "चिपकना",
+            "transliteration_simple": "chipakna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सटना",
+              "transliteration_simple": "satna",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "गीले कपड़े आपस में चिपक गए।",
+            "hindi_transliteration_simple": "geele kapde aapas mein chipak gaye.",
+            "english": "The wet clothes stuck together."
+          },
+          "usage_note": "Used for things that adhere or clump together, such as wet cloth or dough."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to restrict someone's movement or freedom of action",
+          "formal_hindi": {
+            "devanagari": "बाध्य करना",
+            "transliteration_simple": "baadhy karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विवश करना",
+              "transliteration_simple": "vivash karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मजबूर करना",
+              "roman": "majboor karna",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for forcing someone into a situation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नियमों ने उसे चुप रहने के लिए बाध्य किया।",
+            "hindi_transliteration_simple": "niyamon ne use chup rahne ke liye baadhy kiya.",
+            "english": "The rules bound him to remain silent."
+          },
+          "usage_note": "Formal phrasing for being constrained by rules, promises, or circumstances."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

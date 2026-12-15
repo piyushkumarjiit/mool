@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "B696B3698BB7AC10508A160684",
+  "headword": "mental",
+  "headword_norm": "mental",
+  "tier": 2,
+  "freq_rank": 1521,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "27E9DD11260D4A670B131FECAB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e8351acdaaced69bf482052d911be8a55c5b9fc9bde7611d7499fb73c358e16f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:32:28.995Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mental#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mental",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mental",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the mind or to mental activity",
+          "formal_hindi": {
+            "devanagari": "मानसिक",
+            "transliteration_simple": "maansik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मनोवैज्ञानिक",
+              "transliteration_simple": "manovaigyanik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दिमाग़ी",
+              "roman": "dimaagi",
+              "kind": "everyday",
+              "note": "Common in informal speech for mental or intellectual matters."
+            },
+            {
+              "devanagari": "ज़ेहनी",
+              "roman": "zehni",
+              "kind": "everyday",
+              "note": "Frequently used in Urdu-influenced Hindi for mental or intellectual."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मानसिक स्वास्थ्य उतना ही महत्वपूर्ण है जितना शारीरिक स्वास्थ्य।",
+            "hindi_transliteration_simple": "maansik swasthya utna hi mahatvapurn hai jitna sharirik swasthya.",
+            "english": "Mental health is just as important as physical health."
+          },
+          "usage_note": "The standard formal adjective for anything concerning the mind, including health, stress, and ability."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "occurring or existing in the mind rather than in the physical world",
+          "formal_hindi": {
+            "devanagari": "मानसिक",
+            "transliteration_simple": "maansik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मनसा",
+              "transliteration_simple": "mansa",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दिमाग़ी",
+              "roman": "dimaagi",
+              "kind": "everyday",
+              "note": "Used informally for things imagined or experienced in the mind."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह केवल एक मानसिक कल्पना थी, वास्तविक घटना नहीं।",
+            "hindi_transliteration_simple": "yah keval ek maansik kalpana thi, vastavik ghatna nahin.",
+            "english": "It was only a mental image, not a real event."
+          },
+          "usage_note": "Used for thoughts, images, or states that exist in the mind rather than physically."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

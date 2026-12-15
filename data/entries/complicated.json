@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "0DFD981D01F9AA4783E45EAFFC",
+  "headword": "complicated",
+  "headword_norm": "complicated",
+  "tier": 2,
+  "freq_rank": 3092,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E0D81F9734F17C5FC3E2BE54E8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7e26c032fbae02fe38061c5c3b9558adc2fdb9b05a74465cf6a7ea9eb5e5ac5e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:17.091Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:complicated#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/complicated",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "complicated",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "difficult to understand or deal with because of many interconnected parts",
+          "formal_hindi": {
+            "devanagari": "जटिल",
+            "transliteration_simple": "jatil",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कठिन",
+              "transliteration_simple": "kathin",
+              "gender": null
+            },
+            {
+              "devanagari": "गूढ़",
+              "transliteration_simple": "gudh",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कॉम्प्लिकेटेड",
+              "roman": "complicated",
+              "kind": "english_loan",
+              "note": "Common in informal urban speech."
+            },
+            {
+              "devanagari": "पेचीदा",
+              "roman": "pechida",
+              "kind": "everyday",
+              "note": "Widely used in everyday conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह समस्या बहुत जटिल है।",
+            "hindi_transliteration_simple": "yah samasya bahut jatil hai.",
+            "english": "This problem is very complicated."
+          },
+          "usage_note": "Standard formal adjective for something intricate or hard to resolve."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "BDD4EA9861CDBB2DAE2F924235",
+  "headword": "rear",
+  "headword_norm": "rear",
+  "tier": 2,
+  "freq_rank": 3381,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F5C040B2A8D5681ECA1313E60B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fec3ee5fc20e78e4a901919854507e02be98e59bbd8e814110055ec08d4e6b9c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:09:54.680Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rear#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rear",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rear",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the back part of something",
+          "formal_hindi": {
+            "devanagari": "पिछला भाग",
+            "transliteration_simple": "pichhla bhaag",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पश्च भाग",
+              "transliteration_simple": "pashch bhaag",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पिछाड़ी",
+              "roman": "pichhaadi",
+              "kind": "everyday",
+              "note": "Common in everyday speech for the back portion of a vehicle or place."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाड़ी के पिछले भाग में सामान रखा है।",
+            "hindi_transliteration_simple": "gaadi ke pichhle bhaag mein saamaan rakha hai.",
+            "english": "The luggage is kept in the rear part of the vehicle."
+          },
+          "usage_note": "Used for the back section of a vehicle, building, or object."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to bring up and care for a child or animal until maturity",
+          "formal_hindi": {
+            "devanagari": "पालना",
+            "transliteration_simple": "paalna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पालन-पोषण करना",
+              "transliteration_simple": "paalan-poshan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "परवरिश करना",
+              "roman": "parvarish karna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for raising children."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माता-पिता बच्चों को पालते हैं।",
+            "hindi_transliteration_simple": "maata-pita bachchon ko paalte hain.",
+            "english": "Parents rear their children."
+          },
+          "usage_note": "Standard verb for raising children or animals."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

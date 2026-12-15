@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "687E7D79322B4DE57F59ED1FBE",
+  "headword": "hall",
+  "headword_norm": "hall",
+  "tier": 2,
+  "freq_rank": 1385,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1F08DF6C834F7363B345BCEC68",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8cceb36ffe0b91e04f418f1661afe422237d63f5357ed1545cfed5f84f44e24d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:30:31.886Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hall#s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/hall",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "hall",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large room used for meetings, events, or public gatherings",
+          "formal_hindi": {
+            "devanagari": "सभागार",
+            "transliteration_simple": "sabhagar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सभा-कक्ष",
+              "transliteration_simple": "sabha-kaksh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हॉल",
+              "roman": "hall",
+              "kind": "english_loan",
+              "note": "Extremely common in spoken Hindi for any large function room."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विवाह समारोह बड़े सभागार में आयोजित किया गया।",
+            "hindi_transliteration_simple": "vivah samaroh bade sabhagar mein aayojit kiya gaya.",
+            "english": "The wedding ceremony was held in a large hall."
+          },
+          "usage_note": "Standard formal term for a large assembly or function room; the loanword हॉल dominates everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a corridor or passage inside a building",
+          "formal_hindi": {
+            "devanagari": "गलियारा",
+            "transliteration_simple": "galiyara",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कोठी",
+              "transliteration_simple": "kothi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हॉल",
+              "roman": "hall",
+              "kind": "english_loan",
+              "note": "Used loosely for an indoor passageway, especially in schools and offices."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यालय का गलियारा साफ-सुथरा रखा गया है।",
+            "hindi_transliteration_simple": "vidyalay ka galiyara saaf-suthra rakha gaya hai.",
+            "english": "The school corridor is kept clean and tidy."
+          },
+          "usage_note": "गलियारा is the natural formal word for an indoor passage; कोठी is a narrower, less common alternative."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a building or residence providing student accommodation at a university",
+          "formal_hindi": {
+            "devanagari": "छात्रालय",
+            "transliteration_simple": "chhatralay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "हॉस्टल",
+              "roman": "hostel",
+              "kind": "english_loan",
+              "note": "The everyday spoken word for student housing in India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नए विद्यार्थी को छात्रालय में कमरा मिल गया।",
+            "hindi_transliteration_simple": "naye vidyarthi ko chhatralay mein kamra mil gaya.",
+            "english": "The new student got a room in the student residence hall."
+          },
+          "usage_note": "छात्रालय is the formal term for a student residence; हॉस्टल is the usual spoken equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

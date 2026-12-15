@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "entry_id": "2E0FFAE2A58D6452257A1CC00A",
+  "headword": "disappear",
+  "headword_norm": "disappear",
+  "tier": 2,
+  "freq_rank": 4509,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2FD4C7035C7BE14978EC36B0C9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dd54cbd417677d2803e47b08b9c791a5794eec7f966ba4b0cd3de12c1a1de5e4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:30:49.665Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:disappear#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/disappear",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "disappear",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to go out of sight or cease to be visible",
+          "formal_hindi": {
+            "devanagari": "गायब होना",
+            "transliteration_simple": "gayab hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ओझल होना",
+              "transliteration_simple": "ojhal hona",
+              "gender": null
+            },
+            {
+              "devanagari": "अदृश्य होना",
+              "transliteration_simple": "adrishya hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उड़न-छू होना",
+              "roman": "udan-chhu hona",
+              "kind": "everyday",
+              "note": "Idiomatic and informal, often used for someone who slips away suddenly."
+            },
+            {
+              "devanagari": "गुम होना",
+              "roman": "gum hona",
+              "kind": "everyday",
+              "note": "Very common in speech for something or someone no longer visible."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सूरज बादलों के पीछे गायब हो गया।",
+            "hindi_transliteration_simple": "sooraj baadalon ke peeche gayab ho gaya.",
+            "english": "The sun disappeared behind the clouds."
+          },
+          "usage_note": "The standard neutral expression for something passing out of sight; also used figuratively for fading away."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to go missing or become untraceable",
+          "formal_hindi": {
+            "devanagari": "लापता होना",
+            "transliteration_simple": "lapata hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गुम होना",
+              "transliteration_simple": "gum hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गायब होना",
+              "roman": "gayab hona",
+              "kind": "everyday",
+              "note": "Widely used in speech for a person or thing that cannot be found."
+            },
+            {
+              "devanagari": "खो जाना",
+              "roman": "kho jaana",
+              "kind": "everyday",
+              "note": "Common everyday phrasing, especially for a lost object or child."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह पिछले सप्ताह से लापता है।",
+            "hindi_transliteration_simple": "vah pichhle saptah se lapata hai.",
+            "english": "He has been missing since last week."
+          },
+          "usage_note": "Preferred in formal and news contexts when a person cannot be traced; गायब होना is the more conversational alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "1E9E1DEE59144827CFFB70A5EE",
+  "headword": "skill",
+  "headword_norm": "skill",
+  "tier": 2,
+  "freq_rank": 1728,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3E9E15E83D9D35B5E16644DBF0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "69a9baf66a76dbc8e1fbff75e5a868efd455cbcbb725dd45b60430e9ff229f17",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:42:26.218Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:skill#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/skill",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "skill",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the ability to do something well, usually gained through practice or training",
+          "formal_hindi": {
+            "devanagari": "कौशल",
+            "transliteration_simple": "kaushal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कुशलता",
+              "transliteration_simple": "kushalta",
+              "gender": "f"
+            },
+            {
+              "devanagari": "दक्षता",
+              "transliteration_simple": "dakshata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्किल",
+              "roman": "skill",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially about jobs and training."
+            },
+            {
+              "devanagari": "हुनर",
+              "roman": "hunar",
+              "kind": "everyday",
+              "note": "Everyday word for a practical ability or craft."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बढ़ईगीरी का कौशल कई वर्षों के अभ्यास से सीखा।",
+            "hindi_transliteration_simple": "usne badhaigiri ka kaushal kai varshon ke abhyas se sikha.",
+            "english": "He learned the skill of carpentry through years of practice."
+          },
+          "usage_note": "कौशल is the standard formal term for a learned ability; कुशलता and दक्षता are close formal alternatives."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

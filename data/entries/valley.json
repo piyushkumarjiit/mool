@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "1FC0D98F3154358D866107EF3D",
+  "headword": "valley",
+  "headword_norm": "valley",
+  "tier": 2,
+  "freq_rank": 1926,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BB2CEC35A9A4AC3D4A9BB7C389",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "18598f78efd57c555bc5cd2fa910c5504f391f13d1e104d23e86e8a349b56660",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:43.897Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:valley#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/valley",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "valley",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a long low area of land between hills or mountains, often with a river running through it",
+          "formal_hindi": {
+            "devanagari": "घाटी",
+            "transliteration_simple": "ghaati",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वादी",
+              "transliteration_simple": "vaadi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तराई",
+              "roman": "tarai",
+              "kind": "everyday",
+              "note": "Common for low-lying land at the foot of hills, especially in northern India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नदी घाटी से होकर बहती है।",
+            "hindi_transliteration_simple": "nadi ghaati se hokar bahti hai.",
+            "english": "The river flows through the valley."
+          },
+          "usage_note": "The standard everyday term for a valley between hills or mountains."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

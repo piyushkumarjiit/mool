@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "B3779BB82E9F7EF55C75AC9BCD",
+  "headword": "relative",
+  "headword_norm": "relative",
+  "tier": 2,
+  "freq_rank": 3066,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1689F43DAC115AB179B8296865",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fd282905c81c0d6b002883d84c79d49ee450a582a7f7e3ef1ff61d829deb52ac",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:01.069Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:relative#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/relative",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "relative",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person connected to you by family or marriage",
+          "formal_hindi": {
+            "devanagari": "रिश्तेदार",
+            "transliteration_simple": "rishtedaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नातेदार",
+              "transliteration_simple": "naatedaar",
+              "gender": "m"
+            },
+            {
+              "devanagari": "संबंधी",
+              "transliteration_simple": "sambandhi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिश्ते वाला",
+              "roman": "rishte wala",
+              "kind": "everyday",
+              "note": "Colloquial spoken phrase for a family connection."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शादी में उसके सभी रिश्तेदार आए।",
+            "hindi_transliteration_simple": "shaadi mein uske sabhi rishtedaar aaye.",
+            "english": "All his relatives came to the wedding."
+          },
+          "usage_note": "Most common everyday noun for a family member or in-law."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "considered in comparison with something else rather than in absolute terms",
+          "formal_hindi": {
+            "devanagari": "सापेक्ष",
+            "transliteration_simple": "sapeksh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आपेक्षिक",
+              "transliteration_simple": "aapekshik",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह मूल्य सापेक्ष है, इसलिए इसे दूसरे मूल्य से तुलना करके देखें।",
+            "hindi_transliteration_simple": "yah mulya sapeksh hai, isliye ise doosre mulya se tulna karke dekhen.",
+            "english": "This value is relative, so compare it with another value."
+          },
+          "usage_note": "Standard formal adjective in comparisons and technical contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

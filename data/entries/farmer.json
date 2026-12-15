@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "21BF81433C1A4AC3F93BE96456",
+  "headword": "farmer",
+  "headword_norm": "farmer",
+  "tier": 2,
+  "freq_rank": 3360,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C7F49AACF416762E5C655ED9F4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dae39d82711172c1c80b21c8431e93eb8995ead7ac92995b53a2729e95ec19fa",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:09:39.976Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:farmer#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/farmer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "farmer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who works the land or keeps livestock for a living",
+          "formal_hindi": {
+            "devanagari": "किसान",
+            "transliteration_simple": "kisan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कृषक",
+              "transliteration_simple": "krishak",
+              "gender": "m"
+            },
+            {
+              "devanagari": "खेतिहर",
+              "transliteration_simple": "khetihar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "काश्तकार",
+              "roman": "kashtakar",
+              "kind": "everyday",
+              "note": "Common in rural and land-record contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "किसान ने खेत में गेहूँ बोया।",
+            "hindi_transliteration_simple": "kisan ne khet mein gehoon boya.",
+            "english": "The farmer sowed wheat in the field."
+          },
+          "usage_note": "The most common everyday word for anyone who cultivates land or raises livestock."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who owns or runs a farm, as distinct from a hired farmworker",
+          "formal_hindi": {
+            "devanagari": "कृषक",
+            "transliteration_simple": "krishak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भूमिजीवी",
+              "transliteration_simple": "bhumijeevi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "किसान",
+              "roman": "kisan",
+              "kind": "everyday",
+              "note": "Used loosely for both owners and workers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह कृषक अपनी ज़मीन स्वयं जोतता है।",
+            "hindi_transliteration_simple": "yah krishak apni zameen swayam jotta hai.",
+            "english": "This farmer ploughs his own land himself."
+          },
+          "usage_note": "Used in formal writing when the distinction between landowner and hired labour matters."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

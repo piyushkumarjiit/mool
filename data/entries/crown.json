@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "64B6AA64721DD294C8FA53594D",
+  "headword": "crown",
+  "headword_norm": "crown",
+  "tier": 2,
+  "freq_rank": 2607,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "33C0F744D5A3C90E25BA986104",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e68f696bd341cab072a12e1f3d4d6f08bd40ff2b0b117b406a7b195d5d1834c2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:57:00.775Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:crown#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/crown",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "crown",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an ornamental headdress worn by a monarch as a symbol of royal authority",
+          "formal_hindi": {
+            "devanagari": "मुकुट",
+            "transliteration_simple": "mukut",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ताज",
+              "transliteration_simple": "taaj",
+              "gender": "m"
+            },
+            {
+              "devanagari": "किरीट",
+              "transliteration_simple": "kireet",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्राउन",
+              "roman": "crown",
+              "kind": "english_loan",
+              "note": "Common in modern and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "राजा ने समारोह में सुनहरा मुकुट धारण किया।",
+            "hindi_transliteration_simple": "raja ne samaroh mein sunhara mukut dharan kiya.",
+            "english": "The king wore a golden crown at the ceremony."
+          },
+          "usage_note": "The standard formal term for a royal crown; ताज is also widely used in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a wreath or band worn on the head as a mark of victory or honor",
+          "formal_hindi": {
+            "devanagari": "मुकुट",
+            "transliteration_simple": "mukut",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शेखर",
+              "transliteration_simple": "shekhar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ताज",
+              "roman": "taaj",
+              "kind": "everyday",
+              "note": "Often used figuratively for a mark of honor."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विजेता को सम्मान के रूप में पुष्पों का मुकुट पहनाया गया।",
+            "hindi_transliteration_simple": "vijeta ko samman ke roop mein pushpon ka mukut pehnaya gaya.",
+            "english": "The winner was presented with a floral crown as a mark of honor."
+          },
+          "usage_note": "Used for ceremonial or figurative headbands of honor; शेखर is more literary."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "royal or sovereign power, or the monarchy as an institution",
+          "formal_hindi": {
+            "devanagari": "राजसत्ता",
+            "transliteration_simple": "rajsatta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "राज्य",
+              "transliteration_simple": "rajya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ताज",
+              "roman": "taaj",
+              "kind": "everyday",
+              "note": "Used metonymically for royal authority."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विरोधियों ने राजसत्ता के अधिकार पर प्रश्न उठाया।",
+            "hindi_transliteration_simple": "virodhiyon ne rajsatta ke adhikar par prashn uthaya.",
+            "english": "The opponents questioned the authority of the crown."
+          },
+          "usage_note": "Formal term for sovereign authority; ताज is common in figurative political usage."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

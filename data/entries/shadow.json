@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "05A20B47059C84DC94280E3535",
+  "headword": "shadow",
+  "headword_norm": "shadow",
+  "tier": 2,
+  "freq_rank": 3328,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C3720819CED66D11B7FAC4DC2D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8d55589b6db597d8b07816ca18f02adba54938a5bb816bdd05d519c74fc946cf",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:09:11.798Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:shadow#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/shadow",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "shadow",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a dark shape cast on a surface when an object blocks light",
+          "formal_hindi": {
+            "devanagari": "छाया",
+            "transliteration_simple": "chhaya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रतिच्छाया",
+              "transliteration_simple": "pratichhaya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "परछाईं",
+              "roman": "parchhaain",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for a person's or object's shadow."
+            },
+            {
+              "devanagari": "साया",
+              "roman": "saaya",
+              "kind": "everyday",
+              "note": "Common in poetic and everyday usage, often for protective shade or a shadow."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोपहर में पेड़ की छाया बहुत ठंडी लगती है।",
+            "hindi_transliteration_simple": "dopahar mein ped ki chhaya bahut thandi lagti hai.",
+            "english": "At noon, the tree's shadow feels very cool."
+          },
+          "usage_note": "Standard formal term for a cast shadow; also used for shade."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a faint trace or small amount of something",
+          "formal_hindi": {
+            "devanagari": "आभास",
+            "transliteration_simple": "aabhas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "झलक",
+              "transliteration_simple": "jhalak",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "छाया",
+              "roman": "chhaya",
+              "kind": "everyday",
+              "note": "Used figuratively in phrases like 'a shadow of doubt'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके चेहरे पर थकान का आभास दिखाई दे रहा था।",
+            "hindi_transliteration_simple": "uske chehre par thakan ka aabhas dikhai de raha tha.",
+            "english": "A faint trace of tiredness was visible on his face."
+          },
+          "usage_note": "Used for a slight hint or trace of a quality or feeling."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

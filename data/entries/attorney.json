@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "CD439BEBA76A1F4F7996E7CF00",
+  "headword": "attorney",
+  "headword_norm": "attorney",
+  "tier": 2,
+  "freq_rank": 2008,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EDAF49D61630600A19CF1965E4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "501fa2cbb7befcfa416f76d4d6786ca4aa960e31b888c72b2e922caeb18c7bd4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:11.040Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:attorney#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/attorney",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "attorney",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a lawyer who advises clients and represents them in legal matters",
+          "formal_hindi": {
+            "devanagari": "अधिवक्ता",
+            "transliteration_simple": "adhivakta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वकील",
+              "transliteration_simple": "vakil",
+              "gender": "m"
+            },
+            {
+              "devanagari": "कानूनविद",
+              "transliteration_simple": "kanoonvid",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एडवोकेट",
+              "roman": "advocate",
+              "kind": "english_loan",
+              "note": "Common in court and newspaper usage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने मामले के लिए एक अनुभवी अधिवक्ता नियुक्त किया।",
+            "hindi_transliteration_simple": "usne apne maamle ke liye ek anubhavi adhivakta niyukt kiya.",
+            "english": "He appointed an experienced attorney for his case."
+          },
+          "usage_note": "Standard formal term for a legal professional; वकील is the everyday spoken equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person authorized to act on another's behalf, especially under a power of attorney",
+          "formal_hindi": {
+            "devanagari": "प्रतिनिधि",
+            "transliteration_simple": "pratinidhi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभिकर्ता",
+              "transliteration_simple": "abhikarta",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुख्तार",
+              "roman": "mukhtaar",
+              "kind": "everyday",
+              "note": "Older everyday word for an authorized agent."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी संपत्ति के लिए एक प्रतिनिधि नियुक्त किया।",
+            "hindi_transliteration_simple": "usne apni sampatti ke liye ek pratinidhi niyukt kiya.",
+            "english": "She appointed an attorney to act for her regarding her property."
+          },
+          "usage_note": "Used for an agent acting under written authority; प्रतिनिधि is the general formal term."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

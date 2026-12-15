@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "66C67CAE9CE13D87C29BCA313A",
+  "headword": "mechanism",
+  "headword_norm": "mechanism",
+  "tier": 2,
+  "freq_rank": 4456,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DEAB8C08F138B7D54C823D59B8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dadc864d4ad07faaf6ce691438de493a52f0f9724544c75151c3f0e07a95c0f1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:29:58.640Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mechanism#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mechanism",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mechanism",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a system of moving parts that performs a particular function, as in a machine or device",
+          "formal_hindi": {
+            "devanagari": "यंत्रविन्यास",
+            "transliteration_simple": "yantravinyas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "यंत्र-रचना",
+              "transliteration_simple": "yantra-rachna",
+              "gender": "f"
+            },
+            {
+              "devanagari": "यंत्र-संरचना",
+              "transliteration_simple": "yantra-samrachna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मेकनिज्म",
+              "roman": "mekanizm",
+              "kind": "english_loan",
+              "note": "Common in technical and everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "घड़ी का यंत्रविन्यास बहुत नाज़ुक है।",
+            "hindi_transliteration_simple": "ghadi ka yantravinyas bahut naazuk hai.",
+            "english": "The mechanism of the watch is very delicate."
+          },
+          "usage_note": "Standard formal term for a mechanical arrangement of parts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a way of working or a process by which something happens",
+          "formal_hindi": {
+            "devanagari": "प्रक्रिया",
+            "transliteration_simple": "prakriya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कार्यविधि",
+              "transliteration_simple": "karyavidhi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तरीका",
+              "roman": "tarika",
+              "kind": "everyday",
+              "note": "General everyday word for a method or way."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिकायत निवारण की प्रक्रिया सरल होनी चाहिए।",
+            "hindi_transliteration_simple": "shikayat nivaran ki prakriya saral honi chahiye.",
+            "english": "The mechanism for resolving complaints should be simple."
+          },
+          "usage_note": "Used for an abstract process or system of working."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

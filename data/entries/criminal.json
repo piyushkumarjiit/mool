@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "D18D2134B129283D2B24B8511B",
+  "headword": "criminal",
+  "headword_norm": "criminal",
+  "tier": 2,
+  "freq_rank": 1771,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FFC372BF7AF75D30D2F8C3C1B1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1375232712e9a685019093a642417d70f283faba9492c8f3749ce6c2f57f750f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:43:02.968Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:criminal#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/criminal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "criminal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who has committed a crime",
+          "formal_hindi": {
+            "devanagari": "अपराधी",
+            "transliteration_simple": "apradhi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अपराधकर्ता",
+              "transliteration_simple": "apradhkarta",
+              "gender": "m"
+            },
+            {
+              "devanagari": "गुनहगार",
+              "transliteration_simple": "gunahgar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्रिमिनल",
+              "roman": "criminal",
+              "kind": "english_loan",
+              "note": "Common in urban speech and media."
+            },
+            {
+              "devanagari": "मुजरिम",
+              "roman": "mujrim",
+              "kind": "everyday",
+              "note": "Widely used in everyday speech, especially in legal contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने अपराधी को पकड़ लिया।",
+            "hindi_transliteration_simple": "pulis ne apradhi ko pakad liya.",
+            "english": "The police caught the criminal."
+          },
+          "usage_note": "Standard formal noun for a person who commits a crime."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "relating to crime or the punishment of crime",
+          "formal_hindi": {
+            "devanagari": "आपराधिक",
+            "transliteration_simple": "aapradhik",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "क्रिमिनल",
+              "roman": "criminal",
+              "kind": "english_loan",
+              "note": "Used in phrases like criminal case in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह आपराधिक मामला अदालत में है।",
+            "hindi_transliteration_simple": "yah aapradhik mamla adalat mein hai.",
+            "english": "This criminal case is in court."
+          },
+          "usage_note": "Standard adjective used for legal and crime-related matters."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

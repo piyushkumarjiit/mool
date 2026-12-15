@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "7BB9C3FD4B4FB839A0573A1D71",
+  "headword": "appropriate",
+  "headword_norm": "appropriate",
+  "tier": 2,
+  "freq_rank": 2091,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FD80543C3BDA2FAD195A454AD7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "862216cdf526ff80be946d8d5a1a3fd53a704e25a99f44cbbf98b9a71fe12b5f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:48:08.307Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:appropriate#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/appropriate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "appropriate",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "suitable or right for a particular situation or purpose",
+          "formal_hindi": {
+            "devanagari": "उपयुक्त",
+            "transliteration_simple": "upyukt",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उचित",
+              "transliteration_simple": "uchit",
+              "gender": null
+            },
+            {
+              "devanagari": "मुनासिब",
+              "transliteration_simple": "munasib",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ठीक",
+              "roman": "thik",
+              "kind": "everyday",
+              "note": "Everyday word for 'fine' or 'suitable' in casual speech."
+            },
+            {
+              "devanagari": "जायज़",
+              "roman": "jaayaz",
+              "kind": "everyday",
+              "note": "Often used for what is fair or justified."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस अवसर के लिए सादा वस्त्र उपयुक्त हैं।",
+            "hindi_transliteration_simple": "is avsar ke liye saada vastra upyukt hain.",
+            "english": "Simple clothes are appropriate for this occasion."
+          },
+          "usage_note": "The most common formal adjective for something fitting or suitable."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to take something for one's own use, often without permission",
+          "formal_hindi": {
+            "devanagari": "हथियाना",
+            "transliteration_simple": "hathiyana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधिकार में लेना",
+              "transliteration_simple": "adhikar mein lena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अपना बना लेना",
+              "roman": "apna bana lena",
+              "kind": "everyday",
+              "note": "Common spoken way to say someone took something as their own."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने सार्वजनिक भूमि को हथिया लिया।",
+            "hindi_transliteration_simple": "usne sarvajanik bhoomi ko hathiya liya.",
+            "english": "He appropriated the public land for himself."
+          },
+          "usage_note": "Used when someone takes or claims something, often improperly."
+        }
+      ],
+      "usage_note": "As an adjective it means suitable; as a verb it means to take or claim something as one's own."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

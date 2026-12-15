@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "9F0E28134C43E0C218A10CB5CE",
+  "headword": "priest",
+  "headword_norm": "priest",
+  "tier": 2,
+  "freq_rank": 4030,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3755DCC695FFCBBB23F8047178",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "115f3cc2e3beea99cfc45ce5261a2438bfde258b69fb1b51a4ed2c8412f16cfc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:21:41.043Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:priest#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/priest",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "priest",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a trained religious officiant who performs rites and services at a temple or church",
+          "formal_hindi": {
+            "devanagari": "पुरोहित",
+            "transliteration_simple": "purohit",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पुजारी",
+              "transliteration_simple": "pujari",
+              "gender": "m"
+            },
+            {
+              "devanagari": "पादरी",
+              "transliteration_simple": "padri",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पंडित",
+              "roman": "pandit",
+              "kind": "everyday",
+              "note": "Common everyday word for a Hindu priest, especially in North India."
+            },
+            {
+              "devanagari": "फ़ादर",
+              "roman": "faadar",
+              "kind": "everyday",
+              "note": "Everyday address for a Christian priest."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुरोहित ने मंदिर में विधि पूरी कराई।",
+            "hindi_transliteration_simple": "purohit ne mandir mein vidhi puri karai.",
+            "english": "The priest completed the ritual at the temple."
+          },
+          "usage_note": "पुरोहित is the neutral formal term; पुजारी is common for temple priests, and पादरी or फ़ादर is used for Christian clergy."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

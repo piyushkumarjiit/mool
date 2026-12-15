@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "3B20DB9949951AC1539906381B",
+  "headword": "rather",
+  "headword_norm": "rather",
+  "tier": 2,
+  "freq_rank": 452,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E94FACFBDE946F39110552CAF3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "79a57a8b45da37ede30d3c1bb9a40c7379ea3a920b716e9607dd9b9a695a5ad1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:28:16.843Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rather#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rather",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rather",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "used to express a preference for one thing over another; preferably",
+          "formal_hindi": {
+            "devanagari": "अधिमानतः",
+            "transliteration_simple": "adhimaanatah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वरीयता से",
+              "transliteration_simple": "variyata se",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बल्कि",
+              "roman": "balki",
+              "kind": "everyday",
+              "note": "Often used in speech to set up a preferred alternative."
+            },
+            {
+              "devanagari": "ज्यादा",
+              "roman": "jyada",
+              "kind": "everyday",
+              "note": "Common in comparisons like 'rather than' rendered loosely as 'se jyada'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैं अधिमानतः चाय पीना चाहूँगा, कॉफ़ी नहीं।",
+            "hindi_transliteration_simple": "main adhimaanatah chai peena chaahunga, coffee nahin.",
+            "english": "I would rather drink tea, not coffee."
+          },
+          "usage_note": "Formal written Hindi uses this for stating a preference; in speech people more often rephrase with 'behtar hai ki' or 'zyada'."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "somewhat; to a noticeable degree",
+          "formal_hindi": {
+            "devanagari": "कुछ हद तक",
+            "transliteration_simple": "kuchh had tak",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अत्यधिक",
+              "transliteration_simple": "atyadhik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "काफ़ी",
+              "roman": "kaafi",
+              "kind": "everyday",
+              "note": "Very common spoken way to say 'rather' in the sense of 'quite'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आज मौसम कुछ हद तक ठंडा है।",
+            "hindi_transliteration_simple": "aaj mausam kuchh had tak thanda hai.",
+            "english": "The weather is rather cold today."
+          },
+          "usage_note": "Used when 'rather' means 'quite' or 'somewhat'; 'kaafi' is the everyday spoken equivalent."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adverb",
+          "english_gloss": "used to introduce a correction or contradiction; on the contrary",
+          "formal_hindi": {
+            "devanagari": "बल्कि",
+            "transliteration_simple": "balki",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इसके विपरीत",
+              "transliteration_simple": "iske viparit",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वह आलसी नहीं, बल्कि बहुत मेहनती है।",
+            "hindi_transliteration_simple": "vah aalasi nahin, balki bahut mehanati hai.",
+            "english": "He is not lazy; rather, he is very hardworking."
+          },
+          "usage_note": "This corrective sense is naturally expressed by 'balki' in Hindi, which is also the standard formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

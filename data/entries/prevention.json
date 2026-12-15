@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "146ABCCBC2949FEE62A17E9CCA",
+  "headword": "prevention",
+  "headword_norm": "prevention",
+  "tier": 2,
+  "freq_rank": 4394,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1D730F7733DCDA9B35BBB6B854",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0e6d7896431add753593fe5c8d79557b3d6f7acc5d13bcf4f54295f6fcb1c96a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:29:03.011Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:prevention#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/prevention",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "prevention",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of stopping something bad from happening",
+          "formal_hindi": {
+            "devanagari": "रोकथाम",
+            "transliteration_simple": "roktham",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निवारण",
+              "transliteration_simple": "nivaran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रोक-थाम",
+              "roman": "rok-tham",
+              "kind": "everyday",
+              "note": "Spoken variant with a hyphenated rhythm, common in conversation."
+            },
+            {
+              "devanagari": "बचाव",
+              "roman": "bachav",
+              "kind": "everyday",
+              "note": "Everyday word often used for protection or defense."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बीमारी की रोकथाम के लिए साफ पानी बहुत जरूरी है।",
+            "hindi_transliteration_simple": "bimari ki roktham ke liye saaf pani bahut zaruri hai.",
+            "english": "Clean water is very important for the prevention of disease."
+          },
+          "usage_note": "The most common formal term for stopping a problem before it starts, especially in health and safety contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "measures taken to limit health risks, such as vaccination or early diagnosis",
+          "formal_hindi": {
+            "devanagari": "निवारण",
+            "transliteration_simple": "nivaran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रोकथाम",
+              "transliteration_simple": "roktham",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बचाव",
+              "roman": "bachav",
+              "kind": "everyday",
+              "note": "Common in everyday health talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "टीकाकरण रोग के निवारण का एक प्रभावी उपाय है।",
+            "hindi_transliteration_simple": "tikakaran rog ke nivaran ka ek prabhavi upay hai.",
+            "english": "Vaccination is an effective measure for the prevention of disease."
+          },
+          "usage_note": "Used for preventive health measures and formal medical or public-health writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "entry_id": "B114D2FD966734ED56167E8680",
+  "headword": "experiment",
+  "headword_norm": "experiment",
+  "tier": 2,
+  "freq_rank": 3679,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "99A4506B354FAE2AB99E8720F3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e6acd9ecc92c53ca5e90643f1fef779c8ef7f9a228972b73a08379f990983b49",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:15:03.908Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:experiment#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/experiment",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "experiment",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a test carried out under controlled conditions to check an idea or find out what happens",
+          "formal_hindi": {
+            "devanagari": "प्रयोग",
+            "transliteration_simple": "prayog",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एक्सपेरिमेंट",
+              "roman": "experiment",
+              "kind": "english_loan",
+              "note": "Common in informal speech, especially among students and in urban settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विज्ञान की कक्षा में विद्यार्थियों ने एक सरल प्रयोग किया।",
+            "hindi_transliteration_simple": "vigyan ki kaksha mein vidyarthiyon ne ek saral prayog kiya.",
+            "english": "The students did a simple experiment in the science class."
+          },
+          "usage_note": "The standard formal term for a scientific or controlled test; also used for trying out a new method or idea."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to try out a new idea, method, or activity to see what happens",
+          "formal_hindi": {
+            "devanagari": "प्रयोग करना",
+            "transliteration_simple": "prayog karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एक्सपेरिमेंट करना",
+              "roman": "experiment karna",
+              "kind": "english_loan",
+              "note": "Frequent in casual conversation, often for trying something new."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने नई पकाने की विधि का प्रयोग करना शुरू किया।",
+            "hindi_transliteration_simple": "usne nayi pakane ki vidhi ka prayog karna shuru kiya.",
+            "english": "She began to experiment with a new cooking method."
+          },
+          "usage_note": "Used as a verb phrase with करना; natural for trying out methods, styles, or ideas."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

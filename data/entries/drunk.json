@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "677A7022DEF2E97ADE659FFFBB",
+  "headword": "drunk",
+  "headword_norm": "drunk",
+  "tier": 2,
+  "freq_rank": 2384,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7F2BA735CF69AFF73401DF6FDC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f79540d37235e9b1440af53630e1dbda1819195c18f0994858acf1e444c18043",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:04.188Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:drunk#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/drunk",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "drunk",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "intoxicated after drinking too much alcohol",
+          "formal_hindi": {
+            "devanagari": "मत्त",
+            "transliteration_simple": "matt",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रमत्त",
+              "transliteration_simple": "pramatt",
+              "gender": null
+            },
+            {
+              "devanagari": "मदमस्त",
+              "transliteration_simple": "madmast",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नशे में",
+              "roman": "nashe mein",
+              "kind": "everyday",
+              "note": "Everyday spoken phrase for being under the influence."
+            },
+            {
+              "devanagari": "धुत्त",
+              "roman": "dhutt",
+              "kind": "everyday",
+              "note": "Colloquial for very drunk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह बहुत मत्त होकर घर लौटा।",
+            "hindi_transliteration_simple": "vah bahut matt hokar ghar lauta.",
+            "english": "He returned home very drunk."
+          },
+          "usage_note": "Standard adjective for being intoxicated; common in formal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who frequently drinks too much alcohol",
+          "formal_hindi": {
+            "devanagari": "नशेड़ी",
+            "transliteration_simple": "nasheDi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मतवाला",
+              "transliteration_simple": "matwala",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शराबी",
+              "roman": "sharaabi",
+              "kind": "everyday",
+              "note": "Very common everyday word for a habitual drinker."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मोहल्ले का नशेड़ी रोज़ शाम को दिखाई देता है।",
+            "hindi_transliteration_simple": "mohalle ka nasheDi roz shaam ko dikhai deta hai.",
+            "english": "The neighborhood drunk is seen every evening."
+          },
+          "usage_note": "Noun use for a habitual drinker; slightly informal but widely understood."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

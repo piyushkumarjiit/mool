@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "89DF43729CD4DD9AD72F1DF822",
+  "headword": "participant",
+  "headword_norm": "participant",
+  "tier": 2,
+  "freq_rank": 3574,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "86BDF41793A5C45BE26DD0B78D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e97be361a436e4d497751754e07e86e3f0a823b08d2980601fa22ecb0058dd50",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:13:15.840Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:participant#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/participant",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "participant",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who takes part in an activity, event, or discussion",
+          "formal_hindi": {
+            "devanagari": "प्रतिभागी",
+            "transliteration_simple": "pratibhagi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भागी",
+              "transliteration_simple": "bhagi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "भाग लेने वाला",
+              "roman": "bhaag lene wala",
+              "kind": "everyday",
+              "note": "Descriptive spoken phrasing common in conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस चर्चा में सभी प्रतिभागी सक्रिय थे।",
+            "hindi_transliteration_simple": "is charcha mein sabhi pratibhagi sakriya the.",
+            "english": "All the participants in this discussion were active."
+          },
+          "usage_note": "Standard formal term for anyone taking part in an event, meeting, or programme; भागी is a shorter attested alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who takes part in a scientific study or clinical trial",
+          "formal_hindi": {
+            "devanagari": "प्रतिभागी",
+            "transliteration_simple": "pratibhagi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "भागीदार",
+              "roman": "bhagidar",
+              "kind": "everyday",
+              "note": "Often used loosely for someone involved in a study or venture."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अध्ययन के प्रत्येक प्रतिभागी को पूर्व सहमति देनी होगी।",
+            "hindi_transliteration_simple": "adhyayan ke pratyek pratibhagi ko poorv sahmati deni hogi.",
+            "english": "Every participant in the study must give prior consent."
+          },
+          "usage_note": "Used in research and medical contexts for a person enrolled in a study; the same formal term as sense 1."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

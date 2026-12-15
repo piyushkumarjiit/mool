@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "C3CEA1DC0539C3091ED9D07C10",
+  "headword": "declare",
+  "headword_norm": "declare",
+  "tier": 2,
+  "freq_rank": 2664,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B35B3EA14F3287CD7C3AD1FA66",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "587d59371138d3f91e90cfbc396123981eb079a9f91e927a6e879ea3a06fde2d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:58:02.801Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:declare#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/declare",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "declare",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to announce something formally or officially",
+          "formal_hindi": {
+            "devanagari": "घोषणा करना",
+            "transliteration_simple": "ghoshna karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्घोषणा करना",
+              "transliteration_simple": "udghoshna karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एलान करना",
+              "roman": "elan karna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a public announcement."
+            },
+            {
+              "devanagari": "ऐलान करना",
+              "roman": "ailan karna",
+              "kind": "everyday",
+              "note": "Variant spelling heard in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने नई योजना की घोषणा की।",
+            "hindi_transliteration_simple": "sarkar ne nayi yojana ki ghoshna ki.",
+            "english": "The government announced a new scheme."
+          },
+          "usage_note": "Standard formal verb for official or public announcements."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to state or assert something firmly",
+          "formal_hindi": {
+            "devanagari": "घोषित करना",
+            "transliteration_simple": "ghoshit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कहना",
+              "roman": "kahna",
+              "kind": "everyday",
+              "note": "General everyday verb for stating something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने निर्णय को स्पष्ट रूप से घोषित किया।",
+            "hindi_transliteration_simple": "usne apne nirnay ko spasht roop se ghoshit kiya.",
+            "english": "He stated his decision clearly."
+          },
+          "usage_note": "Used when someone asserts a position or decision firmly."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

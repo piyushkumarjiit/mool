@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "BDB0863254A7D6889DC31947B5",
+  "headword": "rape",
+  "headword_norm": "rape",
+  "tier": 2,
+  "freq_rank": 3064,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "32EFB01FA5F84DB98286FEFA07",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "651bace39588976f9d9381f0011e46827e021a42f614e6743642f551340e79fc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:04:49.382Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rape#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rape",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rape",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of forcing sexual intercourse on someone without their consent",
+          "formal_hindi": {
+            "devanagari": "बलात्कार",
+            "transliteration_simple": "balatkar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सतीत्व हरण",
+              "transliteration_simple": "sateetv haran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेप",
+              "roman": "rep",
+              "kind": "english_loan",
+              "note": "Common in news headlines and colloquial speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने बलात्कार के मामले में आरोपी को गिरफ्तार किया।",
+            "hindi_transliteration_simple": "pulis ne balatkar ke mamle mein aaropi ko giraftar kiya.",
+            "english": "The police arrested the accused in the rape case."
+          },
+          "usage_note": "Standard legal and formal Hindi term; widely used in news and official contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "entry_id": "3530690F4FDF1671C868E2D490",
+  "headword": "context",
+  "headword_norm": "context",
+  "tier": 2,
+  "freq_rank": 2281,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "32F36AF40FC0D58C844D0BF021",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0a4b96644ae7e3010ec5eefa89cc0891f47d6a61e9ac0bbde403f54766c265f2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:51:18.373Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:context#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/context",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "context",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the surrounding circumstances that help explain an event or statement",
+          "formal_hindi": {
+            "devanagari": "संदर्भ",
+            "transliteration_simple": "sandarbh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिप्रेक्ष्य",
+              "transliteration_simple": "pariprekshya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कॉन्टेक्स्ट",
+              "roman": "context",
+              "kind": "english_loan",
+              "note": "Common in urban speech and academic talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस घटना को उसके संदर्भ में समझना जरूरी है।",
+            "hindi_transliteration_simple": "is ghatna ko uske sandarbh mein samajhna jaruri hai.",
+            "english": "It is necessary to understand this event in its context."
+          },
+          "usage_note": "The standard everyday word for circumstances that give meaning."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the words or passage surrounding a word that clarify its meaning",
+          "formal_hindi": {
+            "devanagari": "संदर्भ",
+            "transliteration_simple": "sandarbh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "शब्द का अर्थ संदर्भ से स्पष्ट होता है।",
+            "hindi_transliteration_simple": "shabd ka arth sandarbh se spasht hota hai.",
+            "english": "The meaning of a word becomes clear from the context."
+          },
+          "usage_note": "Same standard term used for textual surroundings of a word."
+        }
+      ],
+      "reviewerFlag": null
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

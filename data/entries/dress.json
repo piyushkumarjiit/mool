@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "FF7AC858A669EB8662AF404966",
+  "headword": "dress",
+  "headword_norm": "dress",
+  "tier": 2,
+  "freq_rank": 1743,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DA73F2AD6F543C24975223DF5E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d9cf7c011bd98a35a61fbeb271acd5a3ba816cf5b948ec29996f2ba976a12557",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:42:39.957Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:dress#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/dress",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "dress",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a one-piece garment worn by women or girls, typically with a skirt and bodice",
+          "formal_hindi": {
+            "devanagari": "पोशाक",
+            "transliteration_simple": "poshaak",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वस्त्र",
+              "transliteration_simple": "vastra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ड्रेस",
+              "roman": "dress",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech for a frock or one-piece garment."
+            },
+            {
+              "devanagari": "फ्रॉक",
+              "roman": "frock",
+              "kind": "everyday",
+              "note": "Commonly used for a girl's or woman's dress."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने शादी के लिए नई पोशाक पहनी।",
+            "hindi_transliteration_simple": "usne shaadi ke liye nayi poshaak pehni.",
+            "english": "She wore a new dress for the wedding."
+          },
+          "usage_note": "Standard formal term for a garment or dress; 'ड्रेस' is the usual spoken word for a one-piece dress."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to put clothes on oneself or someone else",
+          "formal_hindi": {
+            "devanagari": "पहनाना",
+            "transliteration_simple": "pahnaana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वस्त्र पहनाना",
+              "transliteration_simple": "vastra pahnaana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पहनना",
+              "roman": "pahnna",
+              "kind": "everyday",
+              "note": "Everyday verb for putting on clothes oneself."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माँ ने बच्चे को गर्म कपड़े पहनाए।",
+            "hindi_transliteration_simple": "maa ne bachche ko garm kapde pahnaaye.",
+            "english": "The mother dressed the child in warm clothes."
+          },
+          "usage_note": "Causative verb used when dressing someone else; for dressing oneself, 'पहनना' is more natural."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "clothing of a particular style or for a particular occasion",
+          "formal_hindi": {
+            "devanagari": "पहनावा",
+            "transliteration_simple": "pahnaava",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वेशभूषा",
+              "transliteration_simple": "veshbhoosha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ड्रेसिंग",
+              "roman": "dressing",
+              "kind": "english_loan",
+              "note": "Used in contexts like salad dressing or style, but less common for clothing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "त्योहार पर पारंपरिक पहनावा देखने को मिलता है।",
+            "hindi_transliteration_simple": "tyohaar par paramparik pahnaava dekhne ko milta hai.",
+            "english": "Traditional dress is seen during festivals."
+          },
+          "usage_note": "Refers to overall attire or style of clothing, often in cultural or formal contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

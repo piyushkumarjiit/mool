@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "EA27B17728DA797B17305317D0",
+  "headword": "capable",
+  "headword_norm": "capable",
+  "tier": 2,
+  "freq_rank": 2374,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "15042759E69C8D709EC22059B9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "18404bc24b73a8841ef33c5d15e33590608bfda9fbd8e8c02dc79a40e33ed7f4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:52:53.496Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:capable#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/capable",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "capable",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "having the ability or skill needed to do something",
+          "formal_hindi": {
+            "devanagari": "समर्थ",
+            "transliteration_simple": "samarth",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "योग्य",
+              "transliteration_simple": "yogya",
+              "gender": null
+            },
+            {
+              "devanagari": "काबिल",
+              "transliteration_simple": "kaabil",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लायक़",
+              "roman": "laayaq",
+              "kind": "everyday",
+              "note": "Very common in speech for someone up to a task."
+            },
+            {
+              "devanagari": "कैपेबल",
+              "roman": "capable",
+              "kind": "english_loan",
+              "note": "Heard among English-influenced urban speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह इस काम को करने में पूरी तरह समर्थ है।",
+            "hindi_transliteration_simple": "vah is kaam ko karne mein poori tarah samarth hai.",
+            "english": "She is fully capable of doing this work."
+          },
+          "usage_note": "Standard formal adjective for ability or competence; काबिल and लायक़ are common in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "having enough room or capacity to hold something",
+          "formal_hindi": {
+            "devanagari": "समावेशी",
+            "transliteration_simple": "samaaveshi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क्षमतावाला",
+              "transliteration_simple": "kshamataavaala",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह बर्तन दो लीटर दूध रखने के लिए समावेशी है।",
+            "hindi_transliteration_simple": "yah bartan do leetar doodh rakhne ke liye samaaveshi hai.",
+            "english": "This vessel is capable of holding two litres of milk."
+          },
+          "usage_note": "Used for containers or spaces with sufficient capacity; less common than the ability sense."
+        }
+      ],
+      "reviewerFlag": "Sense s2 (capacity) is uncommon in everyday Hindi; verify whether to keep it or restrict the entry to the ability sense."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "1B7D9C1478FABE81DCEC295140",
+  "headword": "toilet",
+  "headword_norm": "toilet",
+  "tier": 2,
+  "freq_rank": 4195,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "296FE7840FDB6386E4865590C6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c7f0f6efe6096cda8a5938d5d5ea089837d368120c097f593a9a56206b02f7e1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:25:14.192Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:toilet#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/toilet",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "toilet",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a room or enclosed space with a fixture for urination and defecation",
+          "formal_hindi": {
+            "devanagari": "शौचालय",
+            "transliteration_simple": "shauchalay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रसाधन गृह",
+              "transliteration_simple": "prasadhan grih",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टॉयलेट",
+              "roman": "toilet",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech across India."
+            },
+            {
+              "devanagari": "पाख़ाना",
+              "roman": "paakhaana",
+              "kind": "everyday",
+              "note": "Colloquial and somewhat rustic; heard in informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस भवन में हर मंज़िल पर एक शौचालय है।",
+            "hindi_transliteration_simple": "is bhavan mein har manzil par ek shauchalay hai.",
+            "english": "This building has a toilet on every floor."
+          },
+          "usage_note": "Standard formal term for a toilet room; widely used in signage and official writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the fixture itself, with a bowl and seat, used for urination and defecation",
+          "formal_hindi": {
+            "devanagari": "कमोड",
+            "transliteration_simple": "kamod",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मलपात्र",
+              "transliteration_simple": "malpaatr",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टॉयलेट",
+              "roman": "toilet",
+              "kind": "english_loan",
+              "note": "Used for the fixture as well as the room."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नल की मरम्मत के बाद कमोड ठीक से बहने लगा।",
+            "hindi_transliteration_simple": "nal ki marmmat ke baad kamod theek se bahne laga.",
+            "english": "After the tap was repaired, the toilet began to flush properly."
+          },
+          "usage_note": "कमोड specifically refers to the fixture; मलपात्र is a more formal synonym."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

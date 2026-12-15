@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "F2DC67300F5B0355C8F78B9C26",
+  "headword": "terminal",
+  "headword_norm": "terminal",
+  "tier": 2,
+  "freq_rank": 4194,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FEB03DC786E483337D61876351",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e496e1a25307122c1ba9fb2ff8db61beb6615fccc5fdea17240dc07e4893a918",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:25:11.557Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:terminal#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/terminal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "terminal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a building at an airport where passengers check in and board flights",
+          "formal_hindi": {
+            "devanagari": "टर्मिनल",
+            "transliteration_simple": "terminal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यात्री टर्मिनल के बाहर प्रतीक्षा कर रहे हैं।",
+            "hindi_transliteration_simple": "yatri terminal ke bahar pratiksha kar rahe hain.",
+            "english": "The passengers are waiting outside the terminal."
+          },
+          "usage_note": "Naturalized loanword; the standard term for an airport terminal building."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a railway station where a line begins or ends",
+          "formal_hindi": {
+            "devanagari": "टर्मिनस",
+            "transliteration_simple": "terminas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंतिम स्टेशन",
+              "transliteration_simple": "antim steshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टर्मिनल",
+              "roman": "terminal",
+              "kind": "english_loan",
+              "note": "Also used for rail termini, especially in signage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह रेलवे टर्मिनस शहर के केंद्र में स्थित है।",
+            "hindi_transliteration_simple": "yah railway terminas shahar ke kendra mein sthit hai.",
+            "english": "This railway terminus is located in the city center."
+          },
+          "usage_note": "टर्मिनस is the established term for a rail terminus; अंतिम स्टेशन is a descriptive alternative."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a harbour facility where ferries embark and disembark passengers",
+          "formal_hindi": {
+            "devanagari": "बंदरगाह टर्मिनल",
+            "transliteration_simple": "bandargah terminal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "नौका यात्री बंदरगाह टर्मिनल पर उतरे।",
+            "hindi_transliteration_simple": "nauka yatri bandargah terminal par utre.",
+            "english": "The ferry passengers disembarked at the harbour terminal."
+          },
+          "usage_note": "Used for ferry and port passenger terminals; बंदरगाह टर्मिनल is the natural formal phrase."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

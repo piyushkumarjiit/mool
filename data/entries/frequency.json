@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "4BD1FDFB55FA0A82EFDEF9A566",
+  "headword": "frequency",
+  "headword_norm": "frequency",
+  "tier": 2,
+  "freq_rank": 3806,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "72BFC32CF920C70216092BBECE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "723fdb7253937937d1b348f675427ea6ecd66539ec977a3133bf797465e9876e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:17:29.891Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:frequency#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/frequency",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "frequency",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the rate at which something occurs over a period of time",
+          "formal_hindi": {
+            "devanagari": "आवृत्ति",
+            "transliteration_simple": "aavritti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बारंबारता",
+              "transliteration_simple": "barambarta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ्रीक्वेंसी",
+              "roman": "frequency",
+              "kind": "english_loan",
+              "note": "Common in technical and everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस रेडियो स्टेशन की आवृत्ति बहुत स्पष्ट है।",
+            "hindi_transliteration_simple": "is radio station ki aavritti bahut spasht hai.",
+            "english": "The frequency of this radio station is very clear."
+          },
+          "usage_note": "Standard term for rate of occurrence, especially in science and technical contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the fact of occurring often; commonness",
+          "formal_hindi": {
+            "devanagari": "बारंबारता",
+            "transliteration_simple": "barambarta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आवृत्ति",
+              "transliteration_simple": "aavritti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ्रीक्वेंसी",
+              "roman": "frequency",
+              "kind": "english_loan",
+              "note": "Used informally for how often something happens."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बैठकों की बारंबारता इस वर्ष बढ़ गई है।",
+            "hindi_transliteration_simple": "baithakon ki barambarta is varsh badh gayi hai.",
+            "english": "The frequency of meetings has increased this year."
+          },
+          "usage_note": "Used for the commonness or repeated occurrence of events."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

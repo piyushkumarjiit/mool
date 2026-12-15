@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "C0BCAD79047000059790085E13",
+  "headword": "strongly",
+  "headword_norm": "strongly",
+  "tier": 2,
+  "freq_rank": 3133,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "988FF8393815DDDCD55C072F9F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c528dcf945ea510a195d67f40abf0c93af147f8fd38994d51d8189fd16d473f9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:56.449Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:strongly#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/strongly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "strongly",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "in a strong or forceful manner",
+          "formal_hindi": {
+            "devanagari": "ज़ोर से",
+            "transliteration_simple": "zor se",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कसकर",
+              "transliteration_simple": "kaskar",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तेज़ी से",
+              "roman": "tezi se",
+              "kind": "everyday",
+              "note": "Common in speech for doing something quickly or forcefully."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने दरवाज़ा ज़ोर से बंद किया।",
+            "hindi_transliteration_simple": "usne darvaza zor se band kiya.",
+            "english": "He shut the door strongly."
+          },
+          "usage_note": "Used for physical force or emphasis; 'ज़ोर से' is the most natural everyday adverb."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "very much or intensely",
+          "formal_hindi": {
+            "devanagari": "तीव्रता से",
+            "transliteration_simple": "tivrata se",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तेज़",
+              "transliteration_simple": "tez",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बहुत ज़्यादा",
+              "roman": "bahut zyada",
+              "kind": "everyday",
+              "note": "Everyday spoken way to say 'very much'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैं इस विचार का तीव्रता से समर्थन करता हूँ।",
+            "hindi_transliteration_simple": "main is vichar ka tivrata se samarthan karta hoon.",
+            "english": "I strongly support this idea."
+          },
+          "usage_note": "Used for intensity of feeling, opinion, or effect."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "entry_id": "EF3E6E722D5B9267D94805D4F7",
+  "headword": "bottle",
+  "headword_norm": "bottle",
+  "tier": 2,
+  "freq_rank": 2556,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F3E4ADCCC904015BA04831F038",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dced705cbf3bfdcb4c465a5701fb8328c36f4f589ee3c2d5d8037b7bb17c61c4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:55:54.944Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bottle#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bottle",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bottle",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a container, usually of glass or plastic, with a narrow neck, used for holding liquids",
+          "formal_hindi": {
+            "devanagari": "बोतल",
+            "transliteration_simple": "botal",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शीशी",
+              "transliteration_simple": "shishi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाटल",
+              "roman": "baatal",
+              "kind": "everyday",
+              "note": "Regional spoken variant common in some northern areas."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मेज़ पर पानी की बोतल रख दी।",
+            "hindi_transliteration_simple": "usne mez par paani ki botal rakh di.",
+            "english": "She put the water bottle on the table."
+          },
+          "usage_note": "The standard everyday Hindi word for a bottle; शीशी is a more formal or literary alternative, often for a small bottle."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the amount of liquid contained in such a container",
+          "formal_hindi": {
+            "devanagari": "बोतल",
+            "transliteration_simple": "botal",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने एक पूरी बोतल दूध पी ली।",
+            "hindi_transliteration_simple": "usne ek poori botal doodh pi li.",
+            "english": "He drank a whole bottle of milk."
+          },
+          "usage_note": "Used without a separate measure word to mean the contents of one bottle."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a feeding bottle with a rubber nipple for infants",
+          "formal_hindi": {
+            "devanagari": "दुग्धशीशी",
+            "transliteration_simple": "dugdhshishi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बोतल",
+              "transliteration_simple": "botal",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फीडर",
+              "roman": "feeder",
+              "kind": "english_loan",
+              "note": "Common colloquial loanword for a baby's feeding bottle."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माँ ने शिशु को दुग्धशीशी से दूध पिलाया।",
+            "hindi_transliteration_simple": "maa ne shishu ko dugdhshishi se doodh pilaya.",
+            "english": "The mother fed the infant milk from a feeding bottle."
+          },
+          "usage_note": "दुग्धशीशी is the formal term; बोतल is understood in context, and फीडर is common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

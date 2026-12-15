@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "entry_id": "973D242CB370C4D1770546164D",
+  "headword": "robin",
+  "headword_norm": "robin",
+  "tier": 2,
+  "freq_rank": 4039,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "001E1DEB70CCFE67D3541046A6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4ff660cd8df44a55bcb8e3fff3a4991ef30acc6be242906509949cd515765d7b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:21:51.270Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:robin#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/robin",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "robin",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a small songbird, especially the European robin with its orange-red breast",
+          "formal_hindi": {
+            "devanagari": "रॉबिन",
+            "transliteration_simple": "robin",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "राबिन",
+              "transliteration_simple": "rabin",
+              "gender": "m"
+            },
+            {
+              "devanagari": "लालमुनिया",
+              "transliteration_simple": "lalmuniya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "बगीचे में एक रॉबिन पेड़ की डाल पर बैठा था।",
+            "hindi_transliteration_simple": "bageeche mein ek robin ped ki daal par baitha tha.",
+            "english": "A robin was sitting on a tree branch in the garden."
+          },
+          "usage_note": "रॉबिन is the common naturalized name for the bird; लालमुनिया is a descriptive Hindi name often used for the red-breasted robin."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "7631C2DF811F3A6453D38684D0",
+  "headword": "turkey",
+  "headword_norm": "turkey",
+  "tier": 2,
+  "freq_rank": 2648,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CD162C593086A665399F0F944E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "49725d63a2b02ffc94af1107dec82e85f0a672536a9571c5ba0c5ee552de520c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:57:42.680Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:turkey#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/turkey",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "turkey",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large domesticated bird with a fan-shaped tail and wattled neck, raised for its meat",
+          "formal_hindi": {
+            "devanagari": "टर्की",
+            "transliteration_simple": "tarki",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तुर्क़ी",
+              "transliteration_simple": "turki",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पीरू",
+              "roman": "piru",
+              "kind": "everyday",
+              "note": "Regional everyday name for the bird, especially in northern India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "किसान ने बड़े टर्की को बाड़े में बंद कर दिया।",
+            "hindi_transliteration_simple": "kisan ne bade tarki ko baade mein band kar diya.",
+            "english": "The farmer shut the large turkey in the pen."
+          },
+          "usage_note": "Standard Hindi name for the bird; the spelling with qaf is also seen in formal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the country of Turkey",
+          "formal_hindi": {
+            "devanagari": "तुर्क़ी",
+            "transliteration_simple": "turki",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तुर्क़िस्तान",
+              "transliteration_simple": "turkistan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "टर्की",
+              "transliteration_simple": "tarki",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "तुर्क़ी की राजधानी अंकारा है।",
+            "hindi_transliteration_simple": "turki ki rajdhani ankara hai.",
+            "english": "The capital of Turkey is Ankara."
+          },
+          "usage_note": "Country name; the same Devanagari spelling as the bird is common, so context usually disambiguates."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

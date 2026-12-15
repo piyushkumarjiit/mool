@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "C17B196AEDE9260F7CAFC98E17",
+  "headword": "executive",
+  "headword_norm": "executive",
+  "tier": 2,
+  "freq_rank": 1383,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A764FEE83489DE9990E4981EA3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1fa62939c53f5f74519255a2365024fe2e2d7a248752f58a96426716323e669c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:30:29.286Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:executive#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/executive",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "executive",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a senior manager or official with authority to make important decisions in an organization",
+          "formal_hindi": {
+            "devanagari": "अधिशासी",
+            "transliteration_simple": "adhishasi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कार्यकारी",
+              "transliteration_simple": "karyakari",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रशासक",
+              "transliteration_simple": "prashasak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्जिक्युटिव",
+              "roman": "executive",
+              "kind": "english_loan",
+              "note": "Common in corporate and business contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने नए अधिशासी को महत्वपूर्ण जिम्मेदारी सौंपी।",
+            "hindi_transliteration_simple": "kampani ne naye adhishasi ko mahatvapurn zimmedari saunpi.",
+            "english": "The company gave the new executive important responsibility."
+          },
+          "usage_note": "Standard formal term for a senior decision-making official; कार्यकारी is also widely used in administrative contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "relating to the management or day-to-day running of an organization",
+          "formal_hindi": {
+            "devanagari": "कार्यकारी",
+            "transliteration_simple": "karyakari",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रबंधकीय",
+              "transliteration_simple": "prabandhkiya",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्जिक्युटिव",
+              "roman": "executive",
+              "kind": "english_loan",
+              "note": "Frequently used in phrases such as executive committee."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने कार्यकारी पद पर कार्यभार संभाला।",
+            "hindi_transliteration_simple": "usne karyakari pad par karyabhar sambhala.",
+            "english": "He took charge of an executive position."
+          },
+          "usage_note": "Used attributively for roles, committees, and powers connected with management."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

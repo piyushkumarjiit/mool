@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "BEC5B7C42E48132184D8A97558",
+  "headword": "invest",
+  "headword_norm": "invest",
+  "tier": 2,
+  "freq_rank": 4088,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DF75AECC4CCF211F0DA756C0C3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7430dc430630216e7699b0845a02b05f56c961d9b537ecdfb55a426b3a7ff10e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:22:49.704Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:invest#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/invest",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "invest",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to put money, time, or effort into something in order to gain a benefit later",
+          "formal_hindi": {
+            "devanagari": "निवेश करना",
+            "transliteration_simple": "nivesh karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लगाना",
+              "transliteration_simple": "lagana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इन्वेस्ट करना",
+              "roman": "invest karna",
+              "kind": "english_loan",
+              "note": "Common in informal urban speech about money."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी बचत को नए व्यवसाय में निवेश किया।",
+            "hindi_transliteration_simple": "usne apni bachat ko naye vyavsay mein nivesh kiya.",
+            "english": "He invested his savings in a new business."
+          },
+          "usage_note": "The standard formal expression for investing money, time, or effort; often used with में."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

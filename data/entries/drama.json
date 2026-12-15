@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "entry_id": "7A7E90888EDCCA85B7F5BCAE3C",
+  "headword": "drama",
+  "headword_norm": "drama",
+  "tier": 2,
+  "freq_rank": 2097,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1C64318F8476D6B8132B5665B2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f9e0255c05ab6bea7c4f1826c294bfd5df1bf464b8b180b015bd68764b18823f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:48:12.399Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:drama#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/drama",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "drama",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a play written for actors to perform on stage",
+          "formal_hindi": {
+            "devanagari": "नाटक",
+            "transliteration_simple": "natak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ड्रामा",
+              "roman": "drama",
+              "kind": "english_loan",
+              "note": "Common in casual speech, especially for TV or film drama."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यालय में कल एक नया नाटक खेला जाएगा।",
+            "hindi_transliteration_simple": "vidyalay mein kal ek naya natak khela jayega.",
+            "english": "A new play will be staged at the school tomorrow."
+          },
+          "usage_note": "The standard everyday word for a stage play or dramatic work."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an exciting or emotional situation in real life",
+          "formal_hindi": {
+            "devanagari": "नाटक",
+            "transliteration_simple": "natak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "तमाशा",
+              "roman": "tamasha",
+              "kind": "everyday",
+              "note": "Often slightly disapproving, for a public fuss."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस मामले में बहुत नाटक हो रहा है।",
+            "hindi_transliteration_simple": "is maamle mein bahut natak ho raha hai.",
+            "english": "There is a lot of drama going on in this matter."
+          },
+          "usage_note": "Used figuratively for fuss or emotional display; the same word as for a play."
+        }
+      ],
+      "usage_note": "नाटक covers both the literary sense and the figurative everyday sense; ड्रामा is a common spoken loanword."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

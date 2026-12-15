@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "entry_id": "91BAB38E0954E2B21B8D4B4D51",
+  "headword": "negative",
+  "headword_norm": "negative",
+  "tier": 2,
+  "freq_rank": 1654,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EB4B2CD1FB118440A3308A9F07",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "037376b806caf50f600ae68d59528e61137068c50571f856bf65bdff79fcd541",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:41:16.505Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:negative#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/negative",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "negative",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "bad, unfavourable, or undesirable",
+          "formal_hindi": {
+            "devanagari": "नकारात्मक",
+            "transliteration_simple": "nakaratmak",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अस्वीकारात्मक",
+              "transliteration_simple": "asvikaratmak",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "निगेटिव",
+              "roman": "nigetiv",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech for bad vibes or results."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी टिप्पणी का समाज पर नकारात्मक प्रभाव पड़ा।",
+            "hindi_transliteration_simple": "uski tippani ka samaj par nakaratmak prabhav pada.",
+            "english": "His remark had a negative effect on society."
+          },
+          "usage_note": "Standard formal adjective for unfavourable or harmful things."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "of a number, less than zero",
+          "formal_hindi": {
+            "devanagari": "ऋणात्मक",
+            "transliteration_simple": "rinatmak",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नकारात्मक",
+              "transliteration_simple": "nakaratmak",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "माइनस",
+              "roman": "mainas",
+              "kind": "english_loan",
+              "note": "Everyday spoken word for minus or below zero."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शून्य से छोटी संख्या ऋणात्मक कहलाती है।",
+            "hindi_transliteration_simple": "shunya se chhoti sankhya rinatmak kahlati hai.",
+            "english": "A number smaller than zero is called negative."
+          },
+          "usage_note": "Preferred in mathematics and science writing."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "of a medical test result, showing that a condition is not present",
+          "formal_hindi": {
+            "devanagari": "नकारात्मक",
+            "transliteration_simple": "nakaratmak",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "निगेटिव",
+              "roman": "nigetiv",
+              "kind": "english_loan",
+              "note": "Standard in hospitals and labs when reporting results."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "जाँच का परिणाम नकारात्मक आया है।",
+            "hindi_transliteration_simple": "jaanch ka parinaam nakaratmak aaya hai.",
+            "english": "The test result has come back negative."
+          },
+          "usage_note": "Used for lab and screening results meaning the condition was not detected."
+        }
+      ],
+      "usage_note": "Use नकारात्मक for general unfavourable senses and ऋणात्मक for numbers; the loan निगेटिव dominates casual speech."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

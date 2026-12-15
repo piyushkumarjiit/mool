@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "entry_id": "E4A293211124E90543275D3FCC",
+  "headword": "surgery",
+  "headword_norm": "surgery",
+  "tier": 2,
+  "freq_rank": 2316,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F3977A21818608D5B473A1005E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "35581f3d712ac0ab7dfe17e77499d2d92a6869b4b3d0c4f648b93278f8f57d95",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:51:52.531Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:surgery#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/surgery",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "surgery",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a medical operation in which a doctor cuts into the body to repair or remove something",
+          "formal_hindi": {
+            "devanagari": "शल्य चिकित्सा",
+            "transliteration_simple": "shalya chikitsa",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शल्य क्रिया",
+              "transliteration_simple": "shalya kriya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऑपरेशन",
+              "roman": "operation",
+              "kind": "english_loan",
+              "note": "The everyday word most people use for a surgical procedure."
+            },
+            {
+              "devanagari": "चीरफाड़",
+              "roman": "cheerphaad",
+              "kind": "everyday",
+              "note": "Blunt colloquial term for cutting open the body."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "डॉक्टर ने कहा कि घुटने की शल्य चिकित्सा जरूरी है।",
+            "hindi_transliteration_simple": "doctor ne kaha ki ghutne ki shalya chikitsa jaruri hai.",
+            "english": "The doctor said that surgery on the knee is necessary."
+          },
+          "usage_note": "Standard formal term; in speech most people simply say ऑपरेशन."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the branch of medicine dealing with operations",
+          "formal_hindi": {
+            "devanagari": "शल्य चिकित्सा",
+            "transliteration_simple": "shalya chikitsa",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने चिकित्सा में शल्य चिकित्सा को अपना विषय चुना।",
+            "hindi_transliteration_simple": "usne chikitsa mein shalya chikitsa ko apna vishay chuna.",
+            "english": "She chose surgery as her subject in medicine."
+          },
+          "usage_note": "Used for the medical specialty as a whole."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a room or place where a doctor sees and treats patients",
+          "formal_hindi": {
+            "devanagari": "चिकित्सा कक्ष",
+            "transliteration_simple": "chikitsa kaksh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "क्लिनिक",
+              "roman": "clinic",
+              "kind": "english_loan",
+              "note": "Common for a small private practice."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मरीज चिकित्सा कक्ष के बाहर प्रतीक्षा कर रहे हैं।",
+            "hindi_transliteration_simple": "mareej chikitsa kaksh ke bahar pratiksha kar rahe hain.",
+            "english": "The patients are waiting outside the doctor's room."
+          },
+          "usage_note": "This British sense of a doctor's consulting room is less common in Hindi usage; चिकित्सा कक्ष is the neutral formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

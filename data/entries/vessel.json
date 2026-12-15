@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "8A109C20A844FE383BDE3B44A1",
+  "headword": "vessel",
+  "headword_norm": "vessel",
+  "tier": 2,
+  "freq_rank": 4481,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4EB4F4262CB7A51EA639040CA7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "af873046699f41dbcacd03c2ff0dad7d676f5a41bfea7b528160dbcf7da8083d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:30:21.723Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:vessel#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/vessel",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "vessel",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a craft designed for travel on or in water, such as a ship or boat",
+          "formal_hindi": {
+            "devanagari": "जलयान",
+            "transliteration_simple": "jalyaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पोत",
+              "transliteration_simple": "pot",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नाव",
+              "roman": "naav",
+              "kind": "everyday",
+              "note": "Everyday word for a small boat."
+            },
+            {
+              "devanagari": "जहाज़",
+              "roman": "jahaaz",
+              "kind": "everyday",
+              "note": "Common for a large ship."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बंदरगाह पर एक बड़ा जलयान खड़ा था।",
+            "hindi_transliteration_simple": "bandargah par ek bada jalyaan khada tha.",
+            "english": "A large vessel was anchored at the port."
+          },
+          "usage_note": "Standard formal term for a watercraft; पोत is also common in official and news usage."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a container or receptacle, especially one used for holding liquids",
+          "formal_hindi": {
+            "devanagari": "पात्र",
+            "transliteration_simple": "paatr",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बर्तन",
+              "transliteration_simple": "bartan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डिब्बा",
+              "roman": "dibba",
+              "kind": "everyday",
+              "note": "Common for a small container or tin."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने दूध को एक साफ पात्र में रखा।",
+            "hindi_transliteration_simple": "usne doodh ko ek saaf paatr mein rakha.",
+            "english": "She kept the milk in a clean vessel."
+          },
+          "usage_note": "पात्र is the formal word for a container; बर्तन is the everyday household term."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

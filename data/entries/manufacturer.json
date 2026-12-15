@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "58B0876B25044CBA45979C6AED",
+  "headword": "manufacturer",
+  "headword_norm": "manufacturer",
+  "tier": 2,
+  "freq_rank": 3884,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BEF354BDEE6D4147A2D27DBFE4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f50003c057bca0d8abc0c7023f824cf6499ac79d077bfe28168b09349de9d3ee",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:18:52.164Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:manufacturer#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/manufacturer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "manufacturer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person or company that makes goods in large quantities",
+          "formal_hindi": {
+            "devanagari": "उत्पादक",
+            "transliteration_simple": "utpadak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उत्पादन कर्ता",
+              "transliteration_simple": "utpadan karta",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "निर्माता",
+              "roman": "nirmata",
+              "kind": "everyday",
+              "note": "Very common in business and news usage for a maker of goods."
+            },
+            {
+              "devanagari": "मैन्युफैक्चरर",
+              "roman": "manufacturer",
+              "kind": "english_loan",
+              "note": "Heard in informal urban business talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह कंपनी मोबाइल फोन की प्रमुख उत्पादक है।",
+            "hindi_transliteration_simple": "yah kampani mobile phon ki pramukh utpadak hai.",
+            "english": "This company is a leading manufacturer of mobile phones."
+          },
+          "usage_note": "Standard formal term for a producer of goods; निर्माता is equally common in everyday and business Hindi."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

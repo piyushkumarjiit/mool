@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "9A3670EA27FAAA136138C8DBAA",
+  "headword": "extent",
+  "headword_norm": "extent",
+  "tier": 2,
+  "freq_rank": 3099,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "08216CAB9C6D0A09CDD0466987",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "33a04b5d2316d51a28e1f0c357581c4cb17e961014869a030cc13ddd5c79bacb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:27.477Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:extent#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/extent",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "extent",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the size, range, or scope of something",
+          "formal_hindi": {
+            "devanagari": "विस्तार",
+            "transliteration_simple": "vistaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रसार",
+              "transliteration_simple": "prasaar",
+              "gender": "m"
+            },
+            {
+              "devanagari": "परिधि",
+              "transliteration_simple": "paridhi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दायरा",
+              "roman": "daayra",
+              "kind": "everyday",
+              "note": "Common in speech for the reach or scope of something."
+            },
+            {
+              "devanagari": "सीमा",
+              "roman": "seema",
+              "kind": "everyday",
+              "note": "Everyday word for a limit or boundary."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस योजना का विस्तार पूरे जिले में है।",
+            "hindi_transliteration_simple": "is yojana ka vistaar poore jile mein hai.",
+            "english": "The extent of this scheme covers the whole district."
+          },
+          "usage_note": "Standard formal term for the scope or range of something."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the area or length over which something spreads",
+          "formal_hindi": {
+            "devanagari": "अवधि",
+            "transliteration_simple": "avadhi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिमिति",
+              "transliteration_simple": "parimiti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फैलाव",
+              "roman": "phailaav",
+              "kind": "everyday",
+              "note": "Common spoken word for spread or extent."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "जंगल का अवधि कई गाँवों तक फैला है।",
+            "hindi_transliteration_simple": "jangal ka avadhi kai gaonon tak phaila hai.",
+            "english": "The extent of the forest spreads across several villages."
+          },
+          "usage_note": "Used for the measured spread or reach of an area."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

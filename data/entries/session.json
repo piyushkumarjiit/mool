@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "entry_id": "0D1EBF884C7F03601F079E3AE0",
+  "headword": "session",
+  "headword_norm": "session",
+  "tier": 2,
+  "freq_rank": 1918,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6A0AEFEB84F605AC3B44FB524B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d97c19070828c04ffc56705fb47e57ae8eb22ba137654bf8a5128c70296eb332",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:34.126Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:session#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/session",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "session",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a scheduled period of time set aside for a particular activity, such as a class, meeting, or practice",
+          "formal_hindi": {
+            "devanagari": "सत्र",
+            "transliteration_simple": "satra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधिवेशन",
+              "transliteration_simple": "adhiveshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सेशन",
+              "roman": "seshan",
+              "kind": "english_loan",
+              "note": "Common in casual speech, especially for classes and online meetings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आज की कक्षा का सत्र दोपहर तक चलेगा।",
+            "hindi_transliteration_simple": "aaj ki kaksha ka satra dopahar tak chalega.",
+            "english": "Today's class session will run until noon."
+          },
+          "usage_note": "The standard everyday word for a sitting, class period, or meeting of a body."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a formal meeting or term of a council, court, or legislature",
+          "formal_hindi": {
+            "devanagari": "अधिवेशन",
+            "transliteration_simple": "adhiveshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सत्र",
+              "transliteration_simple": "satra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "विधानसभा का अधिवेशन अगले सोमवार से शुरू होगा।",
+            "hindi_transliteration_simple": "vidhanasabha ka adhiveshan agle somvaar se shuru hoga.",
+            "english": "The assembly session will begin next Monday."
+          },
+          "usage_note": "Preferred for official meetings of legislatures and councils."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the period during which a user is logged in or connected to a computer system or website",
+          "formal_hindi": {
+            "devanagari": "सत्र",
+            "transliteration_simple": "satra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सेशन",
+              "roman": "seshan",
+              "kind": "english_loan",
+              "note": "Frequently used by younger users for online logins."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सुरक्षा के लिए सत्र समाप्त होने पर फिर से प्रवेश करें।",
+            "hindi_transliteration_simple": "suraksha ke liye satra samaapt hone par phir se pravesh karen.",
+            "english": "For security, log in again when the session ends."
+          },
+          "usage_note": "Standard in computing contexts for a logged-in period."
+        }
+      ],
+      "usage_note": "Use सत्र for classes and general periods, and अधिवेशन for formal legislative or council meetings."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

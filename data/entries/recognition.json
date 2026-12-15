@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "6A22D51FB575A7AB963814A3F3",
+  "headword": "recognition",
+  "headword_norm": "recognition",
+  "tier": 2,
+  "freq_rank": 3128,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "67C490D539BD97ABEE8D831D0B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "57365634153d024c8a08a4f51ed1e459da28916ea7d5ee94cc2b61528ac61938",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:53.367Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:recognition#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/recognition",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "recognition",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of identifying someone or something as already known",
+          "formal_hindi": {
+            "devanagari": "पहचान",
+            "transliteration_simple": "pahchan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभिज्ञान",
+              "transliteration_simple": "abhijyan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "परिज्ञान",
+              "transliteration_simple": "parijyan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शिनाख़्त",
+              "roman": "shinakht",
+              "kind": "everyday",
+              "note": "Common in police and identification contexts."
+            },
+            {
+              "devanagari": "परख",
+              "roman": "parakh",
+              "kind": "everyday",
+              "note": "Used for judging or identifying true worth."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने संदिग्ध की पहचान गवाहों से कराई।",
+            "hindi_transliteration_simple": "pulis ne sandigdh ki pahchan gavahon se karai.",
+            "english": "The police had the suspect identified by the witnesses."
+          },
+          "usage_note": "The most common everyday Hindi word for identifying a person or thing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "acceptance or approval of something as valid or true",
+          "formal_hindi": {
+            "devanagari": "मान्यता",
+            "transliteration_simple": "manyata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्वीकृति",
+              "transliteration_simple": "svikriti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मंजूरी",
+              "roman": "manjuri",
+              "kind": "everyday",
+              "note": "Common in official approval contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी उपलब्धि को सभी ने मान्यता दी।",
+            "hindi_transliteration_simple": "uski uplabdhi ko sabhi ne manyata di.",
+            "english": "Everyone gave recognition to his achievement."
+          },
+          "usage_note": "Standard formal term for official or public acceptance."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "credit or praise given for an achievement",
+          "formal_hindi": {
+            "devanagari": "श्रेय",
+            "transliteration_simple": "shrey",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रतिष्ठा",
+              "transliteration_simple": "pratishtha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्रेडिट",
+              "roman": "credit",
+              "kind": "english_loan",
+              "note": "Common in informal speech for giving credit."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस सफलता का श्रेय पूरी टीम को जाता है।",
+            "hindi_transliteration_simple": "is saphalta ka shrey puri tim ko jata hai.",
+            "english": "The credit for this success goes to the whole team."
+          },
+          "usage_note": "Used for acknowledging someone's contribution or honour."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

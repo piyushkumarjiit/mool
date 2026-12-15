@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "E73AE3C5889C2D34C5466270DC",
+  "headword": "squad",
+  "headword_norm": "squad",
+  "tier": 2,
+  "freq_rank": 2128,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C6468141AC70FFF0A547D5C25E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1b1ca81b8cb1504b6185b429ebe4204a7bac09142ce76ebf8bc6c07d4c645b17",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:10.237Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:squad#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/squad",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "squad",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a small organized group of people working together for a common purpose",
+          "formal_hindi": {
+            "devanagari": "दल",
+            "transliteration_simple": "dal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टोली",
+              "transliteration_simple": "toli",
+              "gender": "f"
+            },
+            {
+              "devanagari": "जत्था",
+              "transliteration_simple": "jattha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टुकड़ी",
+              "roman": "tukdi",
+              "kind": "everyday",
+              "note": "Common for a small detachment or work group."
+            },
+            {
+              "devanagari": "स्क्वाड",
+              "roman": "squad",
+              "kind": "english_loan",
+              "note": "Heard in sports and police contexts in cities."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सफाई के लिए एक दल सुबह जल्दी पहुँचा।",
+            "hindi_transliteration_simple": "safai ke liye ek dal subah jaldi pahuncha.",
+            "english": "A squad arrived early in the morning for the cleaning work."
+          },
+          "usage_note": "General everyday word for a small organized group; fits work, sports, and civic contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a small unit of police officers or soldiers",
+          "formal_hindi": {
+            "devanagari": "टुकड़ी",
+            "transliteration_simple": "tukdi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दल",
+              "transliteration_simple": "dal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्क्वाड",
+              "roman": "squad",
+              "kind": "english_loan",
+              "note": "Used in news and police reporting."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस की एक टुकड़ी घटनास्थल पर पहुँची।",
+            "hindi_transliteration_simple": "police ki ek tukdi ghatnasthal par pahunchi.",
+            "english": "A police squad reached the scene of the incident."
+          },
+          "usage_note": "Standard term for a small police or military detachment."
+        }
+      ],
+      "usage_note": "Use दल for a general organized group and टुकड़ी for a police or military unit."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

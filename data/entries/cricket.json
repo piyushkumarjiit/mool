@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "7D28C482BD657579FECBEB5CCB",
+  "headword": "cricket",
+  "headword_norm": "cricket",
+  "tier": 2,
+  "freq_rank": 3612,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "801D1DF1A6B829EA95AE9F914A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "61da45f7a21dfa7a7d16ce5c3a352610d239e167ebc04bdab83937073805eadb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:13:53.968Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:cricket#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/cricket",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "cricket",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a small jumping insect that makes a chirping sound, especially at night",
+          "formal_hindi": {
+            "devanagari": "झींगुर",
+            "transliteration_simple": "jheengur",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "झींगर",
+              "transliteration_simple": "jheengar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "झीँगुर",
+              "roman": "jheengur",
+              "kind": "everyday",
+              "note": "Common spelling variant with nasalization."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रात में झींगुर की आवाज़ सुनाई दी।",
+            "hindi_transliteration_simple": "raat mein jheengur ki aawaz sunai di.",
+            "english": "The chirping of a cricket was heard at night."
+          },
+          "usage_note": "Standard term for the insect; distinct from the sport, which is called क्रिकेट."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a game played with a bat and ball between two teams",
+          "formal_hindi": {
+            "devanagari": "क्रिकेट",
+            "transliteration_simple": "cricket",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "बच्चे मैदान में क्रिकेट खेल रहे हैं।",
+            "hindi_transliteration_simple": "bachche maidan mein cricket khel rahe hain.",
+            "english": "The children are playing cricket in the field."
+          },
+          "usage_note": "Naturalized loanword; universally used for the sport in Hindi."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

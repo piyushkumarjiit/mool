@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "C8AD8C0D467605F330FE4DBF8D",
+  "headword": "regret",
+  "headword_norm": "regret",
+  "tier": 2,
+  "freq_rank": 3763,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EBCD203EB8D6F9CCFB6BE0DF25",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3e795ab4c9c9092eec7d837834fff254ceae6873caed8aa0efff68ea7570e5b1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:16:28.815Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:regret#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/regret",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "regret",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to feel sorry or remorseful about something one has done or failed to do",
+          "formal_hindi": {
+            "devanagari": "पछताना",
+            "transliteration_simple": "pachhtana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पश्चाताप करना",
+              "transliteration_simple": "pashchatap karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अफ़सोस करना",
+              "roman": "afasos karna",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for expressing regret."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे अपने निर्णय पर पछताना पड़ा।",
+            "hindi_transliteration_simple": "use apne nirnay par pachhtana pada.",
+            "english": "He had to regret his decision."
+          },
+          "usage_note": "Standard verb for feeling remorse about a past action; पश्चाताप करना is more formal and literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a feeling of sadness or disappointment about something that happened or did not happen",
+          "formal_hindi": {
+            "devanagari": "पछतावा",
+            "transliteration_simple": "pachhtava",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पश्चाताप",
+              "transliteration_simple": "pashchatap",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अफ़सोस",
+              "roman": "afasos",
+              "kind": "everyday",
+              "note": "Common everyday noun for regret or sorrow."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके मन में गहरा पछतावा था।",
+            "hindi_transliteration_simple": "uske man mein gahra pachhtava tha.",
+            "english": "There was deep regret in his heart."
+          },
+          "usage_note": "पछतावा is the everyday noun; पश्चाताप is more formal and often carries a moral or religious tone."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "3627FC2739390CDBB7FD84CB9A",
+  "headword": "teen",
+  "headword_norm": "teen",
+  "tier": 2,
+  "freq_rank": 4048,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E4BF04584D922805719C05DA06",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ffc8cb2ab0d53c9575dfb2d9b46a06c6d48ce035f2327ffa080f6247cfe2425e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:22:07.387Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:teen#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/teen",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "teen",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person between 13 and 19 years old",
+          "formal_hindi": {
+            "devanagari": "किशोर",
+            "transliteration_simple": "kishor",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "किशोरी",
+              "transliteration_simple": "kishori",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टीनएजर",
+              "roman": "teenager",
+              "kind": "english_loan",
+              "note": "Common in urban speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह अभी किशोर है और उसे पढ़ाई में रुचि है।",
+            "hindi_transliteration_simple": "vah abhi kishor hai aur use padhai mein ruchi hai.",
+            "english": "He is still a teenager and is interested in his studies."
+          },
+          "usage_note": "Use किशोर for a male teenager and किशोरी for a female teenager; both are standard formal terms."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "relating to teenagers or the teenage years",
+          "formal_hindi": {
+            "devanagari": "किशोर",
+            "transliteration_simple": "kishor",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "टीन",
+              "roman": "teen",
+              "kind": "english_loan",
+              "note": "Used in informal phrases such as टीन एज."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "किशोर अवस्था में मन बहुत बदलता है।",
+            "hindi_transliteration_simple": "kishor avastha mein man bahut badalta hai.",
+            "english": "The mind changes a great deal during the teenage years."
+          },
+          "usage_note": "As an adjective, किशोर is used in formal compounds such as किशोर अवस्था."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

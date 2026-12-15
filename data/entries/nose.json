@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "B76DE5975697C284569720FAAD",
+  "headword": "nose",
+  "headword_norm": "nose",
+  "tier": 2,
+  "freq_rank": 2893,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "729D1C351E4AA67E9FAC85EB3E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3c2d908929747bda0100a0402115b22aa8edd0e18064c666038175e1b02131fa",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:07.703Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:nose#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/nose",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "nose",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the part of the face used for breathing and smelling",
+          "formal_hindi": {
+            "devanagari": "नाक",
+            "transliteration_simple": "naak",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नासिका",
+              "transliteration_simple": "nasika",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नास",
+              "roman": "naas",
+              "kind": "everyday",
+              "note": "Common in regional speech and some idioms."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "ठंड के कारण उसकी नाक बह रही है।",
+            "hindi_transliteration_simple": "thand ke karan uski naak bah rahi hai.",
+            "english": "His nose is running because of the cold."
+          },
+          "usage_note": "The standard everyday word for the facial organ."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the front tip of an object, such as a vehicle or aircraft",
+          "formal_hindi": {
+            "devanagari": "नाक",
+            "transliteration_simple": "naak",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अग्रभाग",
+              "transliteration_simple": "agrabhag",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "विमान की नाक बादलों से ऊपर उठी हुई थी।",
+            "hindi_transliteration_simple": "vimaan ki naak baadalon se upar uthi hui thi.",
+            "english": "The nose of the aircraft was raised above the clouds."
+          },
+          "usage_note": "Used for the pointed front of vehicles and aircraft."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

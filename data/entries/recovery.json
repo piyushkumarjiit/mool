@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "4451DBA4A1A24D439580D2561D",
+  "headword": "recovery",
+  "headword_norm": "recovery",
+  "tier": 2,
+  "freq_rank": 2534,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F7BED7A345D4AEEED25C87EE08",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c387a48617fb7f18ab4fda3acb6894b29ce6dc3d893ba47b62872f1946635c2e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:55:36.065Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:recovery#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/recovery",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "recovery",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of getting back something that was lost or taken away",
+          "formal_hindi": {
+            "devanagari": "वसूली",
+            "transliteration_simple": "vasooli",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बरामदगी",
+              "transliteration_simple": "baramadgi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिकवरी",
+              "roman": "rikavari",
+              "kind": "english_loan",
+              "note": "Common in informal speech, especially for money or data."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने चोरी का सामान वसूली कर लिया।",
+            "hindi_transliteration_simple": "pulis ne chori ka saamaan vasooli kar liya.",
+            "english": "The police recovered the stolen goods."
+          },
+          "usage_note": "Standard term for recovery of money, goods, or lost items."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a return to normal health after illness",
+          "formal_hindi": {
+            "devanagari": "स्वास्थ्य लाभ",
+            "transliteration_simple": "svaasthya laabh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रोग निवृत्ति",
+              "transliteration_simple": "rog nivritti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिकवरी",
+              "roman": "rikavari",
+              "kind": "english_loan",
+              "note": "Often used in medical contexts in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बीमारी के बाद उसे स्वास्थ्य लाभ हुआ।",
+            "hindi_transliteration_simple": "beemaari ke baad use svaasthya laabh hua.",
+            "english": "He recovered his health after the illness."
+          },
+          "usage_note": "Formal term for recovery from illness."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a return to a former better condition or status",
+          "formal_hindi": {
+            "devanagari": "पुनःप्राप्ति",
+            "transliteration_simple": "punahpraapti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "रिकवरी",
+              "roman": "rikavari",
+              "kind": "english_loan",
+              "note": "Common in economic or technical contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अर्थव्यवस्था में पुनःप्राप्ति के संकेत दिख रहे हैं।",
+            "hindi_transliteration_simple": "arthavyavastha mein punahpraapti ke sanket dikh rahe hain.",
+            "english": "There are signs of recovery in the economy."
+          },
+          "usage_note": "Used for recovery of economy, market, or situation."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

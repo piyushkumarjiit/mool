@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "entry_id": "EA019D9333E43AB65E731309BB",
+  "headword": "resolution",
+  "headword_norm": "resolution",
+  "tier": 2,
+  "freq_rank": 2498,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D5DF9E99CC3D26D824AD8CBAC1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "acd6b1bdad838e96e1a8a24ca9ccbedb4035fb1822286d11b26f837fb15309e9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:54:35.637Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:resolution#s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/resolution",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "resolution",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a firm decision or official decision made by a group",
+          "formal_hindi": {
+            "devanagari": "संकल्प",
+            "transliteration_simple": "sankalp",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रस्ताव",
+              "transliteration_simple": "prastaav",
+              "gender": "m"
+            },
+            {
+              "devanagari": "निर्णय",
+              "transliteration_simple": "nirnay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिज़ॉल्यूशन",
+              "roman": "resolution",
+              "kind": "english_loan",
+              "note": "Common in meetings and official contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समिति ने सर्वसम्मति से यह संकल्प पारित किया।",
+            "hindi_transliteration_simple": "samiti ne sarvsammati se yah sankalp paarit kiya.",
+            "english": "The committee passed this resolution unanimously."
+          },
+          "usage_note": "Used for a formal decision or pledge adopted by a body or person."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "firm determination to do something",
+          "formal_hindi": {
+            "devanagari": "दृढ़ता",
+            "transliteration_simple": "dridhta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संकल्पशक्ति",
+              "transliteration_simple": "sankalpshakti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मज़बूती",
+              "roman": "mazbooti",
+              "kind": "everyday",
+              "note": "Everyday word for firmness or strength of purpose."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने लक्ष्य को पाने की दृढ़ता दिखाई।",
+            "hindi_transliteration_simple": "usne apne lakshya ko paane ki dridhta dikhai.",
+            "english": "She showed determination to reach her goal."
+          },
+          "usage_note": "Refers to resoluteness or strength of will."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the settling of a problem or dispute",
+          "formal_hindi": {
+            "devanagari": "निपटान",
+            "transliteration_simple": "nipataan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समाधान",
+              "transliteration_simple": "samaadhaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "निपटारा",
+              "roman": "nipataara",
+              "kind": "everyday",
+              "note": "Common in everyday talk about settling disputes."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विवाद का शांतिपूर्ण निपटान जल्दी हो गया।",
+            "hindi_transliteration_simple": "vivaad ka shaantipoorn nipataan jaldi ho gaya.",
+            "english": "The dispute was settled peacefully and quickly."
+          },
+          "usage_note": "Used for the settling or resolving of a dispute or problem."
+        }
+      ],
+      "draftConfidence": "medium",
+      "reviewerFlag": "Sense s1 formal term संकल्प is attested but not in the provided IITB candidate list; verify preferred formal choice for 'official decision'."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

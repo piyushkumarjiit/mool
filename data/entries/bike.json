@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "6AEEA3B005E8BD0A2566D5CC7D",
+  "headword": "bike",
+  "headword_norm": "bike",
+  "tier": 2,
+  "freq_rank": 2759,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "01D064396DC578C3B120AA1A26",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9e1eaf9489169ae7e35d2b1e35442b0f4709a92f6848f51f550877967800c83a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:59:45.362Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bike#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bike",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bike",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a motorcycle or motorbike",
+          "formal_hindi": {
+            "devanagari": "मोटर साइकिल",
+            "transliteration_simple": "motor saikil",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मोटरबाइक",
+              "transliteration_simple": "motarbaik",
+              "gender": "f"
+            },
+            {
+              "devanagari": "दुपहिया",
+              "transliteration_simple": "dupahiya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाइक",
+              "roman": "baik",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech across India."
+            },
+            {
+              "devanagari": "फटफटी",
+              "roman": "phatphati",
+              "kind": "everyday",
+              "note": "Informal, slightly old-fashioned colloquial term."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने नई मोटर साइकिल खरीदी।",
+            "hindi_transliteration_simple": "usne nayi motor saikil kharidi.",
+            "english": "He bought a new motorcycle."
+          },
+          "usage_note": "In Indian English and Hindi, 'bike' most often refers to a motorcycle rather than a bicycle."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a bicycle",
+          "formal_hindi": {
+            "devanagari": "साइकिल",
+            "transliteration_simple": "saikil",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दुपहिया गाड़ी",
+              "transliteration_simple": "dupahiya gaadi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाइक",
+              "roman": "baik",
+              "kind": "english_loan",
+              "note": "Used for bicycles mainly in some regions and among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे साइकिल से विद्यालय जाते हैं।",
+            "hindi_transliteration_simple": "bachche saikil se vidyalay jaate hain.",
+            "english": "The children go to school by bicycle."
+          },
+          "usage_note": "Less common than the motorcycle sense in Indian usage; 'cycle' or 'saikil' is preferred for clarity."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

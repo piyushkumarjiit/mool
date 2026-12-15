@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "EE189789E44ADF5F85D420CD11",
+  "headword": "awareness",
+  "headword_norm": "awareness",
+  "tier": 2,
+  "freq_rank": 3284,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AE269EEA2FCD746A4A03A24C36",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c9c3dcf81fab2101f6de9eacfa12b331c6a01b5b4f96cb449b416d023aeb6724",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:08:10.910Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:awareness#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/awareness",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "awareness",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the state of knowing or being conscious of something",
+          "formal_hindi": {
+            "devanagari": "जागरूकता",
+            "transliteration_simple": "jagrukta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चेतनता",
+              "transliteration_simple": "chetanata",
+              "gender": "f"
+            },
+            {
+              "devanagari": "अभिज्ञता",
+              "transliteration_simple": "abhigyata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जानकारी",
+              "roman": "jaankari",
+              "kind": "everyday",
+              "note": "Very common in speech for having information about something."
+            },
+            {
+              "devanagari": "वकूफ़",
+              "roman": "vakoof",
+              "kind": "everyday",
+              "note": "Colloquial, often used for being wise to a situation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "स्वास्थ्य के प्रति जागरूकता बढ़ाना आवश्यक है।",
+            "hindi_transliteration_simple": "svasthya ke prati jagrukta badhana aavashyak hai.",
+            "english": "Raising awareness about health is essential."
+          },
+          "usage_note": "The standard formal term for general awareness; चेतनता leans more toward consciousness, while अभिज्ञता is slightly literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "knowledge or understanding of a particular subject or issue",
+          "formal_hindi": {
+            "devanagari": "जानकारी",
+            "transliteration_simple": "jaankari",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पता",
+              "transliteration_simple": "pata",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जागरूकता",
+              "roman": "jagrukta",
+              "kind": "everyday",
+              "note": "Often used interchangeably in campaign-style contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे इस विषय की जानकारी नहीं थी।",
+            "hindi_transliteration_simple": "use is vishay ki jaankari nahin thi.",
+            "english": "He had no awareness of this matter."
+          },
+          "usage_note": "Useful when awareness means having information about a specific matter rather than general consciousness."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

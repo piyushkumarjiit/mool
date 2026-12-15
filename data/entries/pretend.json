@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "0572B0BE069A9BD18F0EE2CF57",
+  "headword": "pretend",
+  "headword_norm": "pretend",
+  "tier": 2,
+  "freq_rank": 4029,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0E7192162C6BDE6DBAB97DFA80",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4066952afe342c8d776008952ebf75bb7d0df639950b611d510a5b9af04925ec",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:21:42.515Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:pretend#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/pretend",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "pretend",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to behave or speak as if something is true when it is not",
+          "formal_hindi": {
+            "devanagari": "ढोंग करना",
+            "transliteration_simple": "dhong karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दिखावा करना",
+              "transliteration_simple": "dikhava karna",
+              "gender": null
+            },
+            {
+              "devanagari": "आडंबर करना",
+              "transliteration_simple": "aadambar karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नाटक करना",
+              "roman": "natak karna",
+              "kind": "everyday",
+              "note": "Common in speech for putting on an act."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह बीमार होने का ढोंग कर रहा था।",
+            "hindi_transliteration_simple": "vah bimar hone ka dhong kar raha tha.",
+            "english": "He was pretending to be ill."
+          },
+          "usage_note": "Standard verbal expression for feigning or putting on a false show."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to take part in make-believe or imaginative play",
+          "formal_hindi": {
+            "devanagari": "काल्पनिक अभिनय करना",
+            "transliteration_simple": "kalpanik abhinay karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "नाटक खेलना",
+              "roman": "natak khelna",
+              "kind": "everyday",
+              "note": "Used especially for children's pretend play."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे घर-घर का काल्पनिक अभिनय कर रहे थे।",
+            "hindi_transliteration_simple": "bachche ghar-ghar ka kalpanik abhinay kar rahe the.",
+            "english": "The children were pretending to play house."
+          },
+          "usage_note": "Used for imaginative role-play, especially by children."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

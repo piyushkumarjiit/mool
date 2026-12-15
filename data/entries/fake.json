@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "FF6CAB531CE5D891D1995098E1",
+  "headword": "fake",
+  "headword_norm": "fake",
+  "tier": 2,
+  "freq_rank": 2196,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C929D5DE6674663CAD34F884DF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6fb12d4ee6da4382fa410daf7765dd2f8c42221308036da9b8c1e00c48d1f810",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:50:02.383Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fake#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fake",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fake",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "not genuine; counterfeit or fraudulent",
+          "formal_hindi": {
+            "devanagari": "नकली",
+            "transliteration_simple": "nakli",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जाली",
+              "transliteration_simple": "jaali",
+              "gender": null
+            },
+            {
+              "devanagari": "कृत्रिम",
+              "transliteration_simple": "kritrim",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फर्जी",
+              "roman": "pharzi",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for forged documents or false claims."
+            },
+            {
+              "devanagari": "फेक",
+              "roman": "fake",
+              "kind": "english_loan",
+              "note": "English loanword often used in casual conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह नकली सोने की अंगूठी है।",
+            "hindi_transliteration_simple": "yah nakli sone ki anguthi hai.",
+            "english": "This is a fake gold ring."
+          },
+          "usage_note": "Standard adjective for counterfeit or imitation items; जाली is common for documents."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who pretends to be something they are not; an impostor",
+          "formal_hindi": {
+            "devanagari": "ढोंगी",
+            "transliteration_simple": "dhongi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पाखंडी",
+              "transliteration_simple": "pakhndi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "धोखेबाज़",
+              "roman": "dhokhebaaz",
+              "kind": "everyday",
+              "note": "Common word for a deceitful person."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह एक ढोंगी आदमी है जो सबको धोखा देता है।",
+            "hindi_transliteration_simple": "vah ek dhongi aadmi hai jo sabko dhokha deta hai.",
+            "english": "He is a fake who deceives everyone."
+          },
+          "usage_note": "Used for a person who puts on a false appearance, often in religious or social contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "4972F13B2B8B197338C1F1E710",
+  "headword": "trap",
+  "headword_norm": "trap",
+  "tier": 2,
+  "freq_rank": 4051,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8E1E049AE3CA3E691CBFAF579C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "459a0a6633702a1afc9071331c9730515af66c0fa439b41aa531ed3e862d5353",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:22:10.453Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:trap#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/trap",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "trap",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a device or arrangement for catching animals",
+          "formal_hindi": {
+            "devanagari": "जाल",
+            "transliteration_simple": "jaal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फंदा",
+              "transliteration_simple": "phanda",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्रैप",
+              "roman": "trap",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for mechanical traps."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "किसान ने खेत में चूहों के लिए जाल लगाया।",
+            "hindi_transliteration_simple": "kisan ne khet mein chuhon ke liye jaal lagaya.",
+            "english": "The farmer set a trap for mice in the field."
+          },
+          "usage_note": "Standard term for a physical trap or snare."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a trick or scheme to catch someone",
+          "formal_hindi": {
+            "devanagari": "जाल",
+            "transliteration_simple": "jaal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घात",
+              "transliteration_simple": "ghaat",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्रैप",
+              "roman": "trap",
+              "kind": "english_loan",
+              "note": "Used informally for a setup or trick."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह प्रश्न एक जाल था, जिससे वह फँस गया।",
+            "hindi_transliteration_simple": "yah prashn ek jaal tha, jisse vah phans gaya.",
+            "english": "This question was a trap, and he fell into it."
+          },
+          "usage_note": "Used figuratively for a snare or deceptive scheme."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

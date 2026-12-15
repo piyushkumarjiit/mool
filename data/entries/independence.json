@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "95F4DBE9F02CF260CABFA558FA",
+  "headword": "independence",
+  "headword_norm": "independence",
+  "tier": 2,
+  "freq_rank": 2526,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "61B62A63771F8B09D6DEC00199",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5bd4a8bfaee619773a6e39681151af8393f855382910ea3c5ee307c907bf654b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:55:23.868Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:independence#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/independence",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "independence",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the state of being free from the control or influence of others",
+          "formal_hindi": {
+            "devanagari": "स्वतंत्रता",
+            "transliteration_simple": "svatantrata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्वाधीनता",
+              "transliteration_simple": "svadhinata",
+              "gender": "f"
+            },
+            {
+              "devanagari": "आज़ादी",
+              "transliteration_simple": "aazadi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आजादी",
+              "roman": "aajadi",
+              "kind": "everyday",
+              "note": "Common spoken spelling without the nukta; widely used in everyday speech."
+            },
+            {
+              "devanagari": "मुक्ति",
+              "roman": "mukti",
+              "kind": "everyday",
+              "note": "Often used for release or liberation from a burden or bondage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "देश को स्वतंत्रता मिलने के बाद बहुत कुछ बदल गया।",
+            "hindi_transliteration_simple": "desh ko svatantrata milne ke baad bahut kuch badal gaya.",
+            "english": "Much changed after the country gained independence."
+          },
+          "usage_note": "The standard formal term for political or personal freedom from control; आज़ादी is the most common spoken equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the ability to live without relying on others for support",
+          "formal_hindi": {
+            "devanagari": "आत्मनिर्भरता",
+            "transliteration_simple": "aatmanirbharta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्वावलंबन",
+              "transliteration_simple": "svavalamban",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खुदमुख्तारी",
+              "roman": "khudmukhtari",
+              "kind": "everyday",
+              "note": "Colloquial Urdu-derived word for self-reliance, heard in informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आत्मनिर्भरता से जीवन में आत्मविश्वास बढ़ता है।",
+            "hindi_transliteration_simple": "aatmanirbharta se jeevan mein aatmavishvas badhta hai.",
+            "english": "Self-reliance increases confidence in life."
+          },
+          "usage_note": "Used for personal or economic self-sufficiency rather than political freedom."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

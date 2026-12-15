@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "A7A89F7D248043E78F32805588",
+  "headword": "sec",
+  "headword_norm": "sec",
+  "tier": 2,
+  "freq_rank": 4187,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4A4D38DB73F14CB244FA3D5E8B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7fa7bafe4fb06283559f464494430b952b9e1cee99b0336b9205a94c578de2c2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:24:58.801Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sec#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sec",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sec",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a unit of time equal to one sixtieth of a minute",
+          "formal_hindi": {
+            "devanagari": "सेकंड",
+            "transliteration_simple": "sekand",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सेकेंड",
+              "transliteration_simple": "sekend",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सेक",
+              "roman": "sek",
+              "kind": "everyday",
+              "note": "Common clipped form in casual speech, especially for short durations."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया एक सेकंड रुकिए।",
+            "hindi_transliteration_simple": "kripya ek sekand rukiye.",
+            "english": "Please wait a second."
+          },
+          "usage_note": "Standard time unit; the clipped form 'सेक' is informal and common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a very short, unspecified moment",
+          "formal_hindi": {
+            "devanagari": "क्षण",
+            "transliteration_simple": "kshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पल",
+              "transliteration_simple": "pal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सेकंड",
+              "roman": "sekand",
+              "kind": "everyday",
+              "note": "Often used loosely to mean a brief moment."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "एक क्षण के लिए मुझे सोचने दीजिए।",
+            "hindi_transliteration_simple": "ek kshan ke liye mujhe sochne dijiye.",
+            "english": "Let me think for a moment."
+          },
+          "usage_note": "Used for an indefinite short interval; 'सेकंड' is common in informal speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "ECA68412ACB44A711299F85600",
+  "headword": "cite",
+  "headword_norm": "cite",
+  "tier": 2,
+  "freq_rank": 4275,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1F3A347B912E5FCE1A040C280A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9e5ae3ca44fae05596a5b86db9a0746f1a3543dbcf6909338011cd825da0bb99",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:26:50.315Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:cite#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/cite",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "cite",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to quote or refer to a passage, author, or source as evidence",
+          "formal_hindi": {
+            "devanagari": "उद्धृत करना",
+            "transliteration_simple": "uddhrit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्धरण देना",
+              "transliteration_simple": "uddharan dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हवाला देना",
+              "roman": "havala dena",
+              "kind": "everyday",
+              "note": "Common in speech for referring to a source."
+            },
+            {
+              "devanagari": "ज़िक्र करना",
+              "roman": "zikr karna",
+              "kind": "everyday",
+              "note": "Everyday spoken way to mention or refer to something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "लेखक ने अपने तर्क के समर्थन में एक प्रसिद्ध पुस्तक का उद्धरण दिया।",
+            "hindi_transliteration_simple": "lekhak ne apne tark ke samarthan mein ek prasiddh pustak ka uddharan diya.",
+            "english": "The author cited a famous book in support of his argument."
+          },
+          "usage_note": "Standard formal verb for quoting a source or passage; 'हवाला देना' is the usual spoken alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to mention or name someone or something briefly",
+          "formal_hindi": {
+            "devanagari": "उल्लेख करना",
+            "transliteration_simple": "ullekh karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ज़िक्र करना",
+              "transliteration_simple": "zikr karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नाम लेना",
+              "roman": "naam lena",
+              "kind": "everyday",
+              "note": "Plain spoken way to say someone or something was named."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने भाषण में कई पुराने मित्रों का उल्लेख किया।",
+            "hindi_transliteration_simple": "usne apne bhashan mein kai purane mitron ka ullekh kiya.",
+            "english": "He mentioned several old friends in his speech."
+          },
+          "usage_note": "Used when a person or thing is named briefly rather than quoted at length."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to list the source from which information or words were taken",
+          "formal_hindi": {
+            "devanagari": "स्रोत बताना",
+            "transliteration_simple": "srot batana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्रोत का उल्लेख करना",
+              "transliteration_simple": "srot ka ullekh karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हवाला देना",
+              "roman": "havala dena",
+              "kind": "everyday",
+              "note": "Frequently used in speech for giving a source."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शोध पत्र में लेखक ने हर आँकड़े का स्रोत बताया।",
+            "hindi_transliteration_simple": "shodh patra mein lekhak ne har aankde ka srot bataya.",
+            "english": "In the research paper, the author cited the source of every figure."
+          },
+          "usage_note": "Common in academic and journalistic writing when sources must be acknowledged."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

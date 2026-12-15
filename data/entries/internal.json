@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "852F748514C39CB208BF4BAEEC",
+  "headword": "internal",
+  "headword_norm": "internal",
+  "tier": 2,
+  "freq_rank": 2155,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5FF3577AFBE7ED9F7ADF9A82B9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cab276a6607d488abfacbc1c601efc9ed2169e8ca01cd1388c873d54f61bbf94",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:24.780Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:internal#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/internal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "internal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "of or situated on the inside",
+          "formal_hindi": {
+            "devanagari": "आंतरिक",
+            "transliteration_simple": "aantarik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंदरूनी",
+              "transliteration_simple": "andarooni",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंटरनल",
+              "roman": "internal",
+              "kind": "english_loan",
+              "note": "Common in technical and medical contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस भवन का आंतरिक भाग बहुत सुंदर है।",
+            "hindi_transliteration_simple": "is bhavan ka aantarik bhaag bahut sundar hai.",
+            "english": "The internal part of this building is very beautiful."
+          },
+          "usage_note": "Standard adjective for inner or inside aspects."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "concerned with the domestic affairs of a nation or organization",
+          "formal_hindi": {
+            "devanagari": "आंतरिक",
+            "transliteration_simple": "aantarik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घरेलू",
+              "transliteration_simple": "ghareloo",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंटरनल",
+              "roman": "internal",
+              "kind": "english_loan",
+              "note": "Frequently used in administrative contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "देश की आंतरिक सुरक्षा सर्वोपरि है।",
+            "hindi_transliteration_simple": "desh ki aantarik suraksha sarvopari hai.",
+            "english": "The country's internal security is paramount."
+          },
+          "usage_note": "Used for domestic or organizational affairs."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

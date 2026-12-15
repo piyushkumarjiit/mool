@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "CE478467A8F3B489F3E058690A",
+  "headword": "candy",
+  "headword_norm": "candy",
+  "tier": 2,
+  "freq_rank": 4270,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3923262FBAE7F3B65E271926AA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "83cd39c6427cba516bc2f0b4d98c7cf0724dd0f971dd4ee573681f2d3a564bbc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:26:36.748Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:candy#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/candy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "candy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a small sweet confection made with sugar, often flavored or colored",
+          "formal_hindi": {
+            "devanagari": "कैंडी",
+            "transliteration_simple": "kaindi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कैन्डी",
+              "transliteration_simple": "kaindi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मिठाई",
+              "roman": "mithai",
+              "kind": "everyday",
+              "note": "Broad everyday word for sweets of all kinds, including candy."
+            },
+            {
+              "devanagari": "टॉफी",
+              "roman": "toffee",
+              "kind": "english_loan",
+              "note": "Commonly used for hard or chewy boiled-sugar sweets."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चों को कैंडी बहुत पसंद है।",
+            "hindi_transliteration_simple": "bachchon ko kaindi bahut pasand hai.",
+            "english": "Children like candy very much."
+          },
+          "usage_note": "Naturalized loanword used for small sugar confections; मिठाई is the broader everyday term for sweets."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

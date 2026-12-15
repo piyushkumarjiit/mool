@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "BA53573ADCA487BC235860BE2A",
+  "headword": "shield",
+  "headword_norm": "shield",
+  "tier": 2,
+  "freq_rank": 4251,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6EE890575ED68F6FA63F594733",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3596dec71d9d5dc187498b85fe52204286bbde3baacb5a90f9b05312bcca1683",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:26:11.631Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:shield#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/shield",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "shield",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a broad piece of defensive armor held in the hand to ward off blows",
+          "formal_hindi": {
+            "devanagari": "ढाल",
+            "transliteration_simple": "dhaal",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कटाह",
+              "transliteration_simple": "kataah",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शील्ड",
+              "roman": "shield",
+              "kind": "english_loan",
+              "note": "Common in sports and modern usage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "योद्धा ने ढाल से अपने शरीर की रक्षा की।",
+            "hindi_transliteration_simple": "yoddha ne dhaal se apne shareer ki raksha ki.",
+            "english": "The warrior protected his body with a shield."
+          },
+          "usage_note": "Standard term for a hand-held defensive shield."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person or thing that protects or defends",
+          "formal_hindi": {
+            "devanagari": "रक्षक",
+            "transliteration_simple": "rakshak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रक्षा",
+              "transliteration_simple": "raksha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बचाव",
+              "roman": "bachaav",
+              "kind": "everyday",
+              "note": "Common in everyday speech for protection."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह परिवार का रक्षक बनकर खड़ा रहा।",
+            "hindi_transliteration_simple": "vah parivaar ka rakshak bankar khada raha.",
+            "english": "He stood as the protector of the family."
+          },
+          "usage_note": "Used figuratively for a protector or means of defense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

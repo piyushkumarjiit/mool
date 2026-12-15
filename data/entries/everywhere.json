@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "B4CAC48C18DB9153A828808AD3",
+  "headword": "everywhere",
+  "headword_norm": "everywhere",
+  "tier": 2,
+  "freq_rank": 2147,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E93F48A8A9FBC9DAD3C973F39C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "55e8d7d90e5310ed0cda9ebe8aaa1b37065cc9c249b63ece189e0ddeaab04c82",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:20.337Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:everywhere#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/everywhere",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "everywhere",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "in or to all places",
+          "formal_hindi": {
+            "devanagari": "सर्वत्र",
+            "transliteration_simple": "sarvatra",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हर जगह",
+              "transliteration_simple": "har jagah",
+              "gender": null
+            },
+            {
+              "devanagari": "चारों ओर",
+              "transliteration_simple": "chaaron or",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जगह-जगह",
+              "roman": "jagah-jagah",
+              "kind": "everyday",
+              "note": "Common in speech for 'at various places'."
+            },
+            {
+              "devanagari": "हर तरफ़",
+              "roman": "har taraf",
+              "kind": "everyday",
+              "note": "Very frequent spoken equivalent."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेले में सर्वत्र रौनक थी।",
+            "hindi_transliteration_simple": "mele mein sarvatra raunak thi.",
+            "english": "There was liveliness everywhere at the fair."
+          },
+          "usage_note": "सर्वत्र is the compact formal adverb; हर जगह is the neutral everyday choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "in many or several places, here and there",
+          "formal_hindi": {
+            "devanagari": "जगह-जगह",
+            "transliteration_simple": "jagah-jagah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चप्पा-चप्पा",
+              "transliteration_simple": "chappa-chappa",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कोने-कोने में",
+              "roman": "kone-kone mein",
+              "kind": "everyday",
+              "note": "Idiomatic spoken phrase for 'in every corner'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगर में जगह-जगह पेड़ लगाए गए।",
+            "hindi_transliteration_simple": "nagar mein jagah-jagah ped lagaye gaye.",
+            "english": "Trees were planted in many places across the city."
+          },
+          "usage_note": "Used when the sense is 'at various spots' rather than strictly 'all places'."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "A6A4A24D864166944E2F8E94E4",
+  "headword": "grant",
+  "headword_norm": "grant",
+  "tier": 2,
+  "freq_rank": 2103,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "59A5D14AB442252E9FB7DDB5AE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6ac3eff1e5b7d5c917c534718a58373245bfa0d9728a166ce7dc5e73f00608aa",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:48:18.161Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:grant#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/grant",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "grant",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a sum of money given for a purpose such as study, research, or a project",
+          "formal_hindi": {
+            "devanagari": "अनुदान",
+            "transliteration_simple": "anudaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ग्रांट",
+              "roman": "graant",
+              "kind": "english_loan",
+              "note": "Common in academic and research settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विश्वविद्यालय ने उसके शोध के लिए अनुदान दिया।",
+            "hindi_transliteration_simple": "vishvavidyalay ne uske shodh ke liye anudaan diya.",
+            "english": "The university gave a grant for her research."
+          },
+          "usage_note": "The standard formal term for a grant of money, widely used in official and academic contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to agree to give or allow something requested",
+          "formal_hindi": {
+            "devanagari": "मंज़ूर करना",
+            "transliteration_simple": "manzoor karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रदान करना",
+              "transliteration_simple": "pradaan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मंज़ूरी देना",
+              "roman": "manzoori dena",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for giving approval."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अधिकारी ने उसकी अर्ज़ी मंज़ूर कर दी।",
+            "hindi_transliteration_simple": "adhikaari ne uski arzi manzoor kar di.",
+            "english": "The officer granted his request."
+          },
+          "usage_note": "Used when someone in authority approves or allows a request."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to admit that something is true",
+          "formal_hindi": {
+            "devanagari": "स्वीकार करना",
+            "transliteration_simple": "sveekaar karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मान लेना",
+              "transliteration_simple": "maan lena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इक़रार करना",
+              "roman": "iqraar karna",
+              "kind": "everyday",
+              "note": "Common in speech for admitting a point."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने स्वीकार किया कि वह ग़लत था।",
+            "hindi_transliteration_simple": "usne sveekaar kiya ki vah galat tha.",
+            "english": "He granted that he was wrong."
+          },
+          "usage_note": "Formal way of conceding a point in an argument or discussion."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

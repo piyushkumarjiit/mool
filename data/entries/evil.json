@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "0E899237DAF4F5E3C037D5AF7A",
+  "headword": "evil",
+  "headword_norm": "evil",
+  "tier": 2,
+  "freq_rank": 1811,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DFA763B7CCA4E8C95037DFEF2E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "72f623fc472bc429fd43b57a39529dca0ef92680cd45b7112220d6c1257ff198",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:00.497Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:evil#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/evil",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "evil",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "intending to harm others; malevolent in nature",
+          "formal_hindi": {
+            "devanagari": "अनिष्टकारक",
+            "transliteration_simple": "anishtakarak",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अकल्याणकारी",
+              "transliteration_simple": "akalyaankari",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बुरा",
+              "roman": "bura",
+              "kind": "everyday",
+              "note": "Everyday word for bad or harmful."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी अनिष्टकारक सोच ने सबको चिंता में डाल दिया।",
+            "hindi_transliteration_simple": "uski anishtakarak soch ne sabko chinta mein daal diya.",
+            "english": "His malevolent thinking worried everyone."
+          },
+          "usage_note": "Formal adjective used for harmful intentions or influences."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "moral wickedness or corrupt conduct",
+          "formal_hindi": {
+            "devanagari": "अनैतिकता",
+            "transliteration_simple": "anaitikta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधमता",
+              "transliteration_simple": "adhamta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बुराई",
+              "roman": "burai",
+              "kind": "everyday",
+              "note": "Common everyday word for wickedness."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समाज में अनैतिकता फैलने से भरोसा टूटता है।",
+            "hindi_transliteration_simple": "samaaj mein anaitikta failne se bharosa tootta hai.",
+            "english": "The spread of immorality in society breaks trust."
+          },
+          "usage_note": "Standard noun for immorality or wicked conduct."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "unpleasant or foul, as of smell, taste, or mood",
+          "formal_hindi": {
+            "devanagari": "अप्रिय",
+            "transliteration_simple": "apriya",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "बुरा",
+              "roman": "bura",
+              "kind": "everyday",
+              "note": "Used for a bad smell or bad mood."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कमरे से एक अप्रिय गंध आ रही थी।",
+            "hindi_transliteration_simple": "kamre se ek apriya gandh aa rahi thi.",
+            "english": "An unpleasant smell was coming from the room."
+          },
+          "usage_note": "Formal adjective for something disagreeable to the senses."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

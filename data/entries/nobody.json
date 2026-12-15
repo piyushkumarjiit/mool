@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "20B617A424F412C91A8143FE32",
+  "headword": "nobody",
+  "headword_norm": "nobody",
+  "tier": 2,
+  "freq_rank": 1161,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "391C07FA6D72C09ECFDE315AE4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8cc1cfb7a8bbcea4eefc75a993fa730e2adb0420fe1f861a68a2aa834a9676f8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:29:26.567Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:nobody#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/nobody",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "nobody",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "pronoun",
+          "english_gloss": "no person; not anyone",
+          "formal_hindi": {
+            "devanagari": "कोई नहीं",
+            "transliteration_simple": "koi nahin",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कोई व्यक्ति नहीं",
+              "transliteration_simple": "koi vyakti nahin",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कोई भी नहीं",
+              "roman": "koi bhi nahin",
+              "kind": "everyday",
+              "note": "Common emphatic spoken form."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कमरे में कोई नहीं था।",
+            "hindi_transliteration_simple": "kamre mein koi nahin tha.",
+            "english": "There was nobody in the room."
+          },
+          "usage_note": "Standard negative pronoun used for 'no person'."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person of no importance or influence",
+          "formal_hindi": {
+            "devanagari": "नगण्य व्यक्ति",
+            "transliteration_simple": "naganya vyakti",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तुच्छ व्यक्ति",
+              "transliteration_simple": "tuchh vyakti",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मामूली आदमी",
+              "roman": "mamuli aadmi",
+              "kind": "everyday",
+              "note": "Colloquial way to call someone insignificant."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह समाज में एक नगण्य व्यक्ति माना जाता है।",
+            "hindi_transliteration_simple": "vah samaj mein ek naganya vyakti mana jata hai.",
+            "english": "He is regarded as a nobody in society."
+          },
+          "usage_note": "Used for an unimportant or insignificant person."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

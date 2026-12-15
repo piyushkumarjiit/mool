@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "0B3D7CEF025CAAA2AE14B0ACD5",
+  "headword": "exposure",
+  "headword_norm": "exposure",
+  "tier": 2,
+  "freq_rank": 3295,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EB501B1444C3495FB62AA1242D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b6d7eeba00debf934186ae9fd80c8d8ab31f31179bef07731135f769a7fdc9b2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:08:36.622Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:exposure#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/exposure",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "exposure",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the state of being unprotected or open to harm, weather, or risk",
+          "formal_hindi": {
+            "devanagari": "अरक्षितता",
+            "transliteration_simple": "arakshitata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एक्सपोज़र",
+              "roman": "exposure",
+              "kind": "english_loan",
+              "note": "Common in technical and medical contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "ठंड में लंबे समय तक रहने से अरक्षितता बढ़ जाती है।",
+            "hindi_transliteration_simple": "thand mein lambe samay tak rahne se arakshitata badh jati hai.",
+            "english": "Staying in the cold for a long time increases exposure."
+          },
+          "usage_note": "Used for lack of protection from weather, danger, or harmful conditions."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "public attention or visibility, especially through media or online platforms",
+          "formal_hindi": {
+            "devanagari": "प्रचार",
+            "transliteration_simple": "prachaaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लोकप्रियता",
+              "transliteration_simple": "lokapriyata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्सपोज़र",
+              "roman": "exposure",
+              "kind": "english_loan",
+              "note": "Widely used in media and marketing talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस विज्ञापन से नए उत्पाद को अच्छा प्रचार मिला।",
+            "hindi_transliteration_simple": "is vigyapan se naye utpad ko achha prachaar mila.",
+            "english": "This advertisement gave the new product good exposure."
+          },
+          "usage_note": "Refers to visibility or attention gained by a person, brand, or product."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the act of revealing something hidden or scandalous to the public",
+          "formal_hindi": {
+            "devanagari": "प्रकटीकरण",
+            "transliteration_simple": "prakatikaran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रहस्योद्घाटन",
+              "transliteration_simple": "rahasyodghatan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "भंडाफोड़",
+              "roman": "bhandafod",
+              "kind": "everyday",
+              "note": "Common in news for exposing a scandal."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पत्रकार ने भ्रष्टाचार का प्रकटीकरण किया।",
+            "hindi_transliteration_simple": "patrakar ne bhrashtachar ka prakatikaran kiya.",
+            "english": "The journalist exposed the corruption."
+          },
+          "usage_note": "Used for making a hidden fact, wrongdoing, or scandal public."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

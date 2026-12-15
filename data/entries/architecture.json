@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "E3B40516C6F3F3181727130202",
+  "headword": "architecture",
+  "headword_norm": "architecture",
+  "tier": 2,
+  "freq_rank": 3398,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CFE3FA88579591D44F76B875BA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3f34673268754a4ea7c372541af175a5a68f7e15f36a20b74260a4c1c5decd50",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:10:14.389Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:architecture#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/architecture",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "architecture",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the art and science of designing buildings and other structures",
+          "formal_hindi": {
+            "devanagari": "वास्तुकला",
+            "transliteration_simple": "vastukala",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्थापत्य",
+              "transliteration_simple": "sthapatya",
+              "gender": "m"
+            },
+            {
+              "devanagari": "वास्तुशिल्प",
+              "transliteration_simple": "vastushilp",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आर्किटेक्चर",
+              "roman": "architecture",
+              "kind": "english_loan",
+              "note": "Common in urban and academic speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने विश्वविद्यालय में वास्तुकला का अध्ययन किया।",
+            "hindi_transliteration_simple": "usne vishvavidyalay mein vastukala ka adhyayan kiya.",
+            "english": "She studied architecture at the university."
+          },
+          "usage_note": "Standard formal term for the discipline and profession of designing buildings."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular style or manner of building design",
+          "formal_hindi": {
+            "devanagari": "वास्तुशैली",
+            "transliteration_simple": "vastushaili",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्थापत्य शैली",
+              "transliteration_simple": "sthapatya shaili",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आर्किटेक्चर",
+              "roman": "architecture",
+              "kind": "english_loan",
+              "note": "Used for a building style in casual speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस मंदिर की वास्तुशैली बहुत प्राचीन है।",
+            "hindi_transliteration_simple": "is mandir ki vastushaili bahut prachin hai.",
+            "english": "The architectural style of this temple is very ancient."
+          },
+          "usage_note": "Used when referring to a distinctive style of building design."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the internal structure or organization of a system",
+          "formal_hindi": {
+            "devanagari": "संरचना",
+            "transliteration_simple": "sanrachna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ढाँचा",
+              "transliteration_simple": "dhancha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आर्किटेक्चर",
+              "roman": "architecture",
+              "kind": "english_loan",
+              "note": "Common in technical and computing contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस संगणक तंत्र की संरचना जटिल है।",
+            "hindi_transliteration_simple": "is sanganyak tantra ki sanrachna jatil hai.",
+            "english": "The architecture of this computer system is complex."
+          },
+          "usage_note": "Used for the underlying structure of systems, organizations, or software."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

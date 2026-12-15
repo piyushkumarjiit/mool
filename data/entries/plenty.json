@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "A26D58AC49F586319CC3A937FB",
+  "headword": "plenty",
+  "headword_norm": "plenty",
+  "tier": 2,
+  "freq_rank": 1911,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E8742C43FB4BE7D7F9472E5409",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "bd6862ca974113406606c52eef32af4a7e2944cbae18c025299608a7f3514f45",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:33.360Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:plenty#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/plenty",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "plenty",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large or more-than-adequate amount of something",
+          "formal_hindi": {
+            "devanagari": "काफ़ी",
+            "transliteration_simple": "kaafi",
+            "gender": "mf"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंबार",
+              "transliteration_simple": "ambaar",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अटाला",
+              "transliteration_simple": "atala",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बहुत",
+              "roman": "bahut",
+              "kind": "everyday",
+              "note": "The most common spoken word for a large amount."
+            },
+            {
+              "devanagari": "ढेर",
+              "roman": "dher",
+              "kind": "everyday",
+              "note": "Often used for a heap or abundance of things."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमारे पास खाने-पीने की काफ़ी सामग्री है।",
+            "hindi_transliteration_simple": "hamare paas khane-peene ki kaafi samagri hai.",
+            "english": "We have plenty of food and drink supplies."
+          },
+          "usage_note": "Used as a noun or quantifier for an abundant supply; काफ़ी is the most natural formal choice in everyday Hindi."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "more than sufficiently; to a great degree",
+          "formal_hindi": {
+            "devanagari": "पर्याप्त",
+            "transliteration_simple": "paryapt",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "काफ़ी",
+              "transliteration_simple": "kaafi",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बहुत",
+              "roman": "bahut",
+              "kind": "everyday",
+              "note": "Common spoken intensifier for 'very' or 'a lot'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह काम पर्याप्त आसान है।",
+            "hindi_transliteration_simple": "yah kaam paryapt aasan hai.",
+            "english": "This task is plenty easy."
+          },
+          "usage_note": "As an adverb, पर्याप्त or काफ़ी conveys 'sufficiently' or 'quite' in formal prose."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

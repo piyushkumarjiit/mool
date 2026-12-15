@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "53DBB59970A3966650E773A34C",
+  "headword": "silent",
+  "headword_norm": "silent",
+  "tier": 2,
+  "freq_rank": 3269,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F381CF651C2865E990A72AC99C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dcc4eca7e7ab6c5dc83889e563754424851095ddc5c5a8040d3bd83c2b5ad7fb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:07:58.458Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:silent#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/silent",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "silent",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "making no sound; completely quiet",
+          "formal_hindi": {
+            "devanagari": "निःशब्द",
+            "transliteration_simple": "nihshabd",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मौन",
+              "transliteration_simple": "maun",
+              "gender": null
+            },
+            {
+              "devanagari": "शांत",
+              "transliteration_simple": "shaant",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खामोश",
+              "roman": "khamosh",
+              "kind": "everyday",
+              "note": "Common in speech for a quiet person or place."
+            },
+            {
+              "devanagari": "साइलेंट",
+              "roman": "silent",
+              "kind": "english_loan",
+              "note": "Used in urban speech, especially for phones and modes."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रात का जंगल पूरी तरह निःशब्द था।",
+            "hindi_transliteration_simple": "raat ka jangal poori tarah nihshabd tha.",
+            "english": "The forest at night was completely silent."
+          },
+          "usage_note": "Standard formal adjective for absence of sound; मौन is often preferred for deliberate silence."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "not speaking or refusing to speak",
+          "formal_hindi": {
+            "devanagari": "मौन",
+            "transliteration_simple": "maun",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चुप",
+              "transliteration_simple": "chup",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खामोश",
+              "roman": "khamosh",
+              "kind": "everyday",
+              "note": "Everyday spoken word for not speaking."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने पूरे समय मौन रहकर सबकी बात सुनी।",
+            "hindi_transliteration_simple": "usne poore samay maun rahkar sabki baat suni.",
+            "english": "He remained silent the whole time and listened to everyone."
+          },
+          "usage_note": "मौन is the natural formal choice for a person who stays silent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

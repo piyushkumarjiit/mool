@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "378FE1BF5DE0D6942AD34EE2C2",
+  "headword": "plane",
+  "headword_norm": "plane",
+  "tier": 2,
+  "freq_rank": 1910,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BF43E3F9846D3887FDD291FBDF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2afa41e7722977b0e691513e540dbb41180478e8639e534769cff1a254ccd597",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:24.445Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:plane#s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/plane",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "plane",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an airplane; a powered flying vehicle with fixed wings",
+          "formal_hindi": {
+            "devanagari": "विमान",
+            "transliteration_simple": "vimaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हवाई जहाज़",
+              "transliteration_simple": "havai jahaaz",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्लेन",
+              "roman": "plane",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech."
+            },
+            {
+              "devanagari": "जहाज़",
+              "roman": "jahaaz",
+              "kind": "everyday",
+              "note": "Often used for a plane, though it can also mean ship."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विमान ने ठीक समय पर उड़ान भरी।",
+            "hindi_transliteration_simple": "vimaan ne theek samay par udaan bhari.",
+            "english": "The plane took off on time."
+          },
+          "usage_note": "Standard formal term for an aircraft; हवाई जहाज़ is also common."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a flat or level surface; a geometric plane",
+          "formal_hindi": {
+            "devanagari": "समतल",
+            "transliteration_simple": "samatal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समतल तल",
+              "transliteration_simple": "samatal tal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सपाट",
+              "roman": "sapaat",
+              "kind": "everyday",
+              "note": "Common adjective for flat; used informally for a plane surface."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह सतह पूरी तरह समतल है।",
+            "hindi_transliteration_simple": "yah satah poori tarah samatal hai.",
+            "english": "This surface is completely flat."
+          },
+          "usage_note": "Used in geometry and everyday descriptions of flat surfaces."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "flat or level; having no bumps or slopes",
+          "formal_hindi": {
+            "devanagari": "समतल",
+            "transliteration_simple": "samatal",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सपाट",
+              "transliteration_simple": "sapaat",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बराबर",
+              "roman": "baraabar",
+              "kind": "everyday",
+              "note": "Common for even or level, e.g., a level ground."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैदान समतल है, इसलिए खेलना आसान है।",
+            "hindi_transliteration_simple": "maidaan samatal hai, isliye khelna aasaan hai.",
+            "english": "The field is flat, so it is easy to play."
+          },
+          "usage_note": "Adjectival use for flat surfaces; समतल is standard in both formal and everyday contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

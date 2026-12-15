@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "DE081DD6624750630F81D83E7E",
+  "headword": "climate",
+  "headword_norm": "climate",
+  "tier": 2,
+  "freq_rank": 1942,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "33C64D9CA27476521433D9C6D4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f3f35c5ed50267717317cc6833e75164e6abca5652c6614807b68882df27209a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:59.746Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:climate#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/climate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "climate",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the usual long-term weather conditions of a region",
+          "formal_hindi": {
+            "devanagari": "जलवायु",
+            "transliteration_simple": "jalvayu",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आबोहवा",
+              "transliteration_simple": "aabohava",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्लाइमेट",
+              "roman": "climate",
+              "kind": "english_loan",
+              "note": "Common in urban and media speech."
+            },
+            {
+              "devanagari": "हवा-पानी",
+              "roman": "hava-pani",
+              "kind": "everyday",
+              "note": "Colloquial for local weather and climate."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस क्षेत्र की जलवायु गर्म और शुष्क है।",
+            "hindi_transliteration_simple": "is kshetra ki jalvayu garm aur shushk hai.",
+            "english": "The climate of this region is hot and dry."
+          },
+          "usage_note": "Standard formal term for the long-term weather pattern of a place."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the general atmosphere or prevailing mood of a situation",
+          "formal_hindi": {
+            "devanagari": "माहौल",
+            "transliteration_simple": "mahaul",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वातावरण",
+              "transliteration_simple": "vatavaran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्लाइमेट",
+              "roman": "climate",
+              "kind": "english_loan",
+              "note": "Used in phrases like political climate."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बैठक का माहौल तनावपूर्ण था।",
+            "hindi_transliteration_simple": "baithak ka mahaul tanavpurn tha.",
+            "english": "The climate of the meeting was tense."
+          },
+          "usage_note": "Used figuratively for social, political, or emotional atmosphere."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "8BCEA5F8297A799F3811794E8D",
+  "headword": "ago",
+  "headword_norm": "ago",
+  "tier": 2,
+  "freq_rank": 344,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F5D725A9480EB8DD431E0B6E0D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b764ad4c3a7d404592bad69f9368ab8a064b1b77e08c72f810b43043d06e5df0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:28:04.214Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ago#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ago",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ago",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "before the present time; in the past",
+          "formal_hindi": {
+            "devanagari": "पहले",
+            "transliteration_simple": "pahle",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पूर्व",
+              "transliteration_simple": "poorv",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अगो",
+              "roman": "ago",
+              "kind": "english_loan",
+              "note": "Occasional in bilingual speech, but the Hindi time words are far more common."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह दो वर्ष पहले दिल्ली चला गया था।",
+            "hindi_transliteration_simple": "vah do varsh pahle dilli chala gaya tha.",
+            "english": "He moved to Delhi two years ago."
+          },
+          "usage_note": "Hindi places the time expression before the verb; 'ago' is usually rendered with पहले after the duration, as in 'do varsh pahle'."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

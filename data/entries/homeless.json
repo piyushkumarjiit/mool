@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "0F31E73DE50C2057A9E5E3085A",
+  "headword": "homeless",
+  "headword_norm": "homeless",
+  "tier": 2,
+  "freq_rank": 4521,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FF48C90FEAD8D41A3CB47DCCA1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5c5c546c161a4dc685279e3af0154d9088780f359a2afcb0fe57fe8b985479bd",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:31:05.946Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:homeless#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/homeless",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "homeless",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "lacking a permanent place to live",
+          "formal_hindi": {
+            "devanagari": "बेघर",
+            "transliteration_simple": "beghar",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आवासहीन",
+              "transliteration_simple": "aavashin",
+              "gender": null
+            },
+            {
+              "devanagari": "गृहहीन",
+              "transliteration_simple": "grihahin",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बेघर-बार",
+              "roman": "beghar-baar",
+              "kind": "everyday",
+              "note": "Emphatic spoken form stressing complete lack of shelter."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाढ़ के बाद कई परिवार बेघर हो गए।",
+            "hindi_transliteration_simple": "baadh ke baad kai parivaar beghar ho gaye.",
+            "english": "After the flood, many families became homeless."
+          },
+          "usage_note": "The most common everyday adjective for lacking shelter; आवासहीन is more formal and administrative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who has no permanent place to live",
+          "formal_hindi": {
+            "devanagari": "बेघर व्यक्ति",
+            "transliteration_simple": "beghar vyakti",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आवासहीन व्यक्ति",
+              "transliteration_simple": "aavashin vyakti",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बेघर",
+              "roman": "beghar",
+              "kind": "everyday",
+              "note": "Often used alone as a noun in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगरपालिका ने बेघर व्यक्तियों के लिए आश्रय की व्यवस्था की।",
+            "hindi_transliteration_simple": "nagarpalika ne beghar vyaktiyon ke liye aashray ki vyavastha ki.",
+            "english": "The municipality arranged shelter for homeless people."
+          },
+          "usage_note": "Use the compound बेघर व्यक्ति when a clear noun is needed; bare बेघर is common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

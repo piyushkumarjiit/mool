@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "9CAB3B4944A976BD625C76683E",
+  "headword": "relation",
+  "headword_norm": "relation",
+  "tier": 2,
+  "freq_rank": 2120,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "95A014E04E247EA2D46A9AB556",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "de266eec17af1799c1035d9eb33ebc3f4625c10c69db4582f1221627dac7cca2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:07.705Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:relation#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/relation",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "relation",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a member of one's extended family; a relative",
+          "formal_hindi": {
+            "devanagari": "रिश्तेदार",
+            "transliteration_simple": "rishtedaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नातेदार",
+              "transliteration_simple": "naatedaar",
+              "gender": "m"
+            },
+            {
+              "devanagari": "संबंधी",
+              "transliteration_simple": "sambandhi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "भाई-बंद",
+              "roman": "bhai-band",
+              "kind": "everyday",
+              "note": "Familiar spoken word for one's kinfolk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शादी में उसके सारे रिश्तेदार आए थे।",
+            "hindi_transliteration_simple": "shaadi mein uske saare rishtedaar aaye the.",
+            "english": "All his relatives came to the wedding."
+          },
+          "usage_note": "The everyday word for a family member outside the immediate household."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the way in which two things or people are connected",
+          "formal_hindi": {
+            "devanagari": "संबंध",
+            "transliteration_simple": "sambandh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नाता",
+              "transliteration_simple": "naata",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिश्ता",
+              "roman": "rishta",
+              "kind": "everyday",
+              "note": "Very common in speech for any bond or connection."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इन दोनों घटनाओं का आपस में गहरा संबंध है।",
+            "hindi_transliteration_simple": "in donon ghatnaon ka aapas mein gehra sambandh hai.",
+            "english": "These two events have a deep connection with each other."
+          },
+          "usage_note": "Standard formal term for a link or connection between things."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

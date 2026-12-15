@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "9FE69592FE359A2C079007ED75",
+  "headword": "palace",
+  "headword_norm": "palace",
+  "tier": 2,
+  "freq_rank": 3254,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6978F91A43E4CD538EB0FE0DC3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "93fc4738f510fe4603c87c5fa2ce91ff94549ebca6093d05665913d7edbf4e4d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:07:43.055Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:palace#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/palace",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "palace",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the official residence of a monarch or head of state",
+          "formal_hindi": {
+            "devanagari": "महल",
+            "transliteration_simple": "mahal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "राजमहल",
+              "transliteration_simple": "rajmahal",
+              "gender": "m"
+            },
+            {
+              "devanagari": "राजप्रासाद",
+              "transliteration_simple": "rajprasad",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पैलेस",
+              "roman": "palace",
+              "kind": "english_loan",
+              "note": "Common in hotel names and urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "राजा अपने महल में रहता था।",
+            "hindi_transliteration_simple": "raja apne mahal mein rahta tha.",
+            "english": "The king lived in his palace."
+          },
+          "usage_note": "The most common everyday Hindi word for a royal residence."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a very large and lavishly decorated house",
+          "formal_hindi": {
+            "devanagari": "प्रासाद",
+            "transliteration_simple": "prasad",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "राजवाड़ा",
+              "transliteration_simple": "rajwada",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हवेली",
+              "roman": "haveli",
+              "kind": "everyday",
+              "note": "Common for a large traditional mansion, especially in North India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका घर एक प्रासाद जैसा विशाल है।",
+            "hindi_transliteration_simple": "uska ghar ek prasad jaisa vishal hai.",
+            "english": "His house is huge, like a palace."
+          },
+          "usage_note": "Used for grand mansions; हवेली is the everyday spoken term for traditional large homes."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "3980C920667F2FB87519AAF7F0",
+  "headword": "weekly",
+  "headword_norm": "weekly",
+  "tier": 2,
+  "freq_rank": 2595,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "77FD766C43F4CA318339BFA401",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8ddaf62a6c961e44109f031a8941d876671298e16ed489c635eebe51351a3811",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:44.044Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:weekly#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/weekly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "weekly",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "happening or done once every week",
+          "formal_hindi": {
+            "devanagari": "साप्ताहिक",
+            "transliteration_simple": "saptahik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हफ्तेवार",
+              "transliteration_simple": "haftevaar",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हफ्ते का",
+              "roman": "hafte ka",
+              "kind": "everyday",
+              "note": "Common spoken phrasing, as in 'hafte ka kaam'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमारी साप्ताहिक बैठक हर सोमवार को होती है।",
+            "hindi_transliteration_simple": "hamari saptahik baithak har somvar ko hoti hai.",
+            "english": "Our weekly meeting is held every Monday."
+          },
+          "usage_note": "Standard formal adjective for anything recurring once a week; 'हफ्तेवार' is a common alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "once every week",
+          "formal_hindi": {
+            "devanagari": "साप्ताहिक रूप से",
+            "transliteration_simple": "saptahik roop se",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हफ्तेवार",
+              "transliteration_simple": "haftevaar",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हर हफ्ते",
+              "roman": "har hafte",
+              "kind": "everyday",
+              "note": "Everyday spoken way to say 'every week'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह साप्ताहिक रूप से बाजार जाती है।",
+            "hindi_transliteration_simple": "vah saptahik roop se bazaar jati hai.",
+            "english": "She goes to the market weekly."
+          },
+          "usage_note": "Adverbial use is usually expressed with 'साप्ताहिक रूप से' or 'हफ्तेवार'."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a newspaper or magazine published once a week",
+          "formal_hindi": {
+            "devanagari": "साप्ताहिक",
+            "transliteration_simple": "saptahik",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साप्ताहिक पत्रिका",
+              "transliteration_simple": "saptahik patrika",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हफ्तेवार पत्रिका",
+              "roman": "haftevaar patrika",
+              "kind": "everyday",
+              "note": "Spoken variant for a weekly publication."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने एक साप्ताहिक पत्रिका की सदस्यता ली।",
+            "hindi_transliteration_simple": "usne ek saptahik patrika ki sadasyata li.",
+            "english": "He subscribed to a weekly magazine."
+          },
+          "usage_note": "As a noun, 'साप्ताहिक' alone often means a weekly publication; 'साप्ताहिक पत्रिका' is more explicit."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

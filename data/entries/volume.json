@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "4FBC5AB07E920E4396AA33894A",
+  "headword": "volume",
+  "headword_norm": "volume",
+  "tier": 2,
+  "freq_rank": 1759,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A1D98D5C60F84C368C230F9D0F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "df5c34a2652dffc7edf3d4e5cb1292ed47804957f314a01d416b8e766d6d45cd",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:42:51.860Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:volume#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/volume",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "volume",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the amount of three-dimensional space occupied by an object or substance",
+          "formal_hindi": {
+            "devanagari": "आयतन",
+            "transliteration_simple": "aayatan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "वॉल्यूम",
+              "roman": "volume",
+              "kind": "english_loan",
+              "note": "Common in everyday speech, especially for sound level or device settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस बर्तन का आयतन दो लीटर है।",
+            "hindi_transliteration_simple": "is bartan ka aayatan do litr hai.",
+            "english": "The volume of this vessel is two litres."
+          },
+          "usage_note": "Standard term in mathematics and science for the space an object occupies."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the loudness or strength of a sound",
+          "formal_hindi": {
+            "devanagari": "प्रबलता",
+            "transliteration_simple": "prabalta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तीव्रता",
+              "transliteration_simple": "tivrata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आवाज़",
+              "roman": "aawaz",
+              "kind": "everyday",
+              "note": "Everyday word for sound level, as in turning the sound up or down."
+            },
+            {
+              "devanagari": "वॉल्यूम",
+              "roman": "volume",
+              "kind": "english_loan",
+              "note": "Very common for the sound setting on phones and televisions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया रेडियो की प्रबलता कम कर दीजिए।",
+            "hindi_transliteration_simple": "kripya rediyo ki prabalta kam kar dijiye.",
+            "english": "Please turn down the volume of the radio."
+          },
+          "usage_note": "Used for sound loudness; प्रबलता and तीव्रता are the formal choices, while वॉल्यूम dominates in speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a single book, especially one of a set or series",
+          "formal_hindi": {
+            "devanagari": "खंड",
+            "transliteration_simple": "khand",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भाग",
+              "transliteration_simple": "bhaag",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जिल्द",
+              "roman": "jild",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a bound book or one part of a set."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुस्तकालय में इस विश्वकोश का दूसरा खंड उपलब्ध है।",
+            "hindi_transliteration_simple": "pustakalay mein is vishwakosh ka doosra khand uplabdh hai.",
+            "english": "The second volume of this encyclopedia is available in the library."
+          },
+          "usage_note": "Standard for a book that is part of a set or series; खंड is the usual formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

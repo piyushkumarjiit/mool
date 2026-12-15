@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "F4FBDD33D2954521CA29AB6958",
+  "headword": "ray",
+  "headword_norm": "ray",
+  "tier": 2,
+  "freq_rank": 2035,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "86F4798ACA154ADBD5B7087596",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3cc799403df8c55b9cb5aded19290b5c018bad41f0d5db448453dd70f4cf8df3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:34.782Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ray#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ray",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ray",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a narrow beam of light or other radiation",
+          "formal_hindi": {
+            "devanagari": "किरण",
+            "transliteration_simple": "kiran",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "किरन",
+              "transliteration_simple": "kiran",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रश्मि",
+              "roman": "rashmi",
+              "kind": "everyday",
+              "note": "Literary but still understood in speech and writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सूर्य की पहली किरण खिड़की से कमरे में आई।",
+            "hindi_transliteration_simple": "surya ki pahli kiran khidki se kamre mein aayi.",
+            "english": "The first ray of the sun came into the room through the window."
+          },
+          "usage_note": "The standard everyday word for a ray of light; also used figuratively for a small amount of hope or comfort."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a thin stiff rod of bone or cartilage supporting a fish's fin",
+          "formal_hindi": {
+            "devanagari": "किरण",
+            "transliteration_simple": "kiran",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "मछली के पंख की किरणें उसे तैरने में मदद करती हैं।",
+            "hindi_transliteration_simple": "machhli ke pankh ki kiranein use tairne mein madad karti hain.",
+            "english": "The rays of a fish's fin help it swim."
+          },
+          "usage_note": "In biology, the same word किरण is used for the bony supports of fins; this sense is mainly found in textbooks."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

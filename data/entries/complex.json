@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "4FC7A13E7B4A8878039DC67BB0",
+  "headword": "complex",
+  "headword_norm": "complex",
+  "tier": 2,
+  "freq_rank": 1407,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F91EF39E1044221E51DE6132DB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "98068ebd727b566d9b8dc7646ad6a4c3637d0d78f3caa7020d473f7c32e8973c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:30:49.989Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:complex#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/complex",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "complex",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "difficult to understand or deal with because it has many connected parts",
+          "formal_hindi": {
+            "devanagari": "जटिल",
+            "transliteration_simple": "jatil",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कठिन",
+              "transliteration_simple": "kathin",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कॉम्प्लेक्स",
+              "roman": "complex",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for technical or business matters."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह समस्या बहुत जटिल है।",
+            "hindi_transliteration_simple": "yah samasya bahut jatil hai.",
+            "english": "This problem is very complex."
+          },
+          "usage_note": "The standard everyday adjective for complicated or intricate matters."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a group of buildings or facilities used for one purpose",
+          "formal_hindi": {
+            "devanagari": "संकुल",
+            "transliteration_simple": "sankul",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिसर",
+              "transliteration_simple": "parisar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कॉम्प्लेक्स",
+              "roman": "complex",
+              "kind": "english_loan",
+              "note": "Very common for housing, shopping, and office complexes."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगर के बाहर एक नया आवासीय संकुल बन रहा है।",
+            "hindi_transliteration_simple": "nagar ke bahar ek naya aavasiy sankul ban raha hai.",
+            "english": "A new residential complex is being built outside the city."
+          },
+          "usage_note": "Used for organized groups of buildings or facilities; परिसर is also common for a campus or premises."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

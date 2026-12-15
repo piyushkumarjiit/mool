@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "ABAC050350F4121698344C2B0D",
+  "headword": "teacher",
+  "headword_norm": "teacher",
+  "tier": 2,
+  "freq_rank": 1369,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F9C9A3863F3F8220724ECFECB6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e867b16ff58f0899a372cda8d09104db6a9975ea12a16e920410bc77b6f676f3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:30:10.032Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:teacher#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/teacher",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "teacher",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person whose job is to teach, especially in a school",
+          "formal_hindi": {
+            "devanagari": "अध्यापक",
+            "transliteration_simple": "adhyapak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शिक्षक",
+              "transliteration_simple": "shikshak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गुरुजी",
+              "roman": "guruji",
+              "kind": "everyday",
+              "note": "Respectful everyday address for a teacher, common in schools."
+            },
+            {
+              "devanagari": "मास्टर",
+              "roman": "master",
+              "kind": "everyday",
+              "note": "Widely used in spoken Hindi, especially for a schoolteacher."
+            },
+            {
+              "devanagari": "टीचर",
+              "roman": "teacher",
+              "kind": "english_loan",
+              "note": "Very common English loanword in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमारे अध्यापक बहुत सरल भाषा में पढ़ाते हैं।",
+            "hindi_transliteration_simple": "hamare adhyapak bahut saral bhasha mein padhate hain.",
+            "english": "Our teacher teaches in very simple language."
+          },
+          "usage_note": "Standard formal term for a school or college teacher; शिक्षक is equally standard and slightly more general."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who gives private instruction or guidance in a skill",
+          "formal_hindi": {
+            "devanagari": "गुरु",
+            "transliteration_simple": "guru",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उस्ताद",
+              "transliteration_simple": "ustad",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गुरूजी",
+              "roman": "guruji",
+              "kind": "everyday",
+              "note": "Spoken variant with a long final vowel, used as a respectful address."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने संगीत के गुरु से वर्षों तक शिक्षा ली।",
+            "hindi_transliteration_simple": "usne sangeet ke guru se varshon tak shiksha li.",
+            "english": "He took lessons from a music teacher for years."
+          },
+          "usage_note": "Used for a mentor or instructor in music, dance, or a craft; carries a sense of respect."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

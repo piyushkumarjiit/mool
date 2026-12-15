@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "entry_id": "323A057421020BDFB7019AECF3",
+  "headword": "branch",
+  "headword_norm": "branch",
+  "tier": 2,
+  "freq_rank": 2513,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "796C71B71685C95C57764252A5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "af9fd7d1db2138bda9b52f3b0bb09e272873af729b9fe9ab29214d6ca91fb3b0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:55:08.390Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:branch#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/branch",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "branch",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a woody limb growing out from a tree trunk",
+          "formal_hindi": {
+            "devanagari": "शाखा",
+            "transliteration_simple": "shaakha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "डाली",
+              "transliteration_simple": "daali",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टहनी",
+              "roman": "tahni",
+              "kind": "everyday",
+              "note": "Common spoken word for a small twig or branch."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पेड़ की एक शाखा पर चिड़िया बैठी है।",
+            "hindi_transliteration_simple": "ped ki ek shaakha par chidiya baithi hai.",
+            "english": "A bird is sitting on a branch of the tree."
+          },
+          "usage_note": "Standard word for a tree branch; also used for organizational branches."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a local office or division of a larger organization such as a bank",
+          "formal_hindi": {
+            "devanagari": "शाखा",
+            "transliteration_simple": "shaakha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ब्रांच",
+              "roman": "branch",
+              "kind": "english_loan",
+              "note": "Frequent in urban banking and office talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अधिकोष की नई शाखा बाजार के पास खुली है।",
+            "hindi_transliteration_simple": "adhikosh ki nai shaakha bazaar ke paas khuli hai.",
+            "english": "The bank's new branch is open near the market."
+          },
+          "usage_note": "Same word as the tree sense; context makes the office meaning clear."
+        }
+      ],
+      "usage_note": "शाखा covers both the tree and organizational senses; डाली and टहनी are the everyday spoken words for a physical branch."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

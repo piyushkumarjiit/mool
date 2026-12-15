@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "0EC2D0713729EAB251EB7182E1",
+  "headword": "flood",
+  "headword_norm": "flood",
+  "tier": 2,
+  "freq_rank": 3941,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1494A9438E477235E4F2FE30CD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "996ccfb458613ecd4d0665094890972843e8fcbd185eeb68b0f5d78eba9d2b7d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:20:05.165Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:flood#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/flood",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "flood",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large overflow of water that covers land, usually caused by heavy rain",
+          "formal_hindi": {
+            "devanagari": "बाढ़",
+            "transliteration_simple": "baadh",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जल-प्लावन",
+              "transliteration_simple": "jal-plaavan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "सैलाब",
+              "transliteration_simple": "sailaab",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पानी का भराव",
+              "roman": "paani ka bharaav",
+              "kind": "everyday",
+              "note": "Common spoken phrase for waterlogging or flooding."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भारी वर्षा से नदी में बाढ़ आ गई।",
+            "hindi_transliteration_simple": "bhaari varsha se nadi mein baadh aa gayi.",
+            "english": "Heavy rain caused a flood in the river."
+          },
+          "usage_note": "बाढ़ is the standard everyday term for a flood; सैलाब is common in news and literary usage."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a very large number of things arriving or appearing at once",
+          "formal_hindi": {
+            "devanagari": "बाढ़",
+            "transliteration_simple": "baadh",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अहिला",
+              "transliteration_simple": "ahila",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ढेर",
+              "roman": "dher",
+              "kind": "everyday",
+              "note": "Everyday word for a heap or large quantity."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "त्योहार के समय संदेशों की बाढ़ आ जाती है।",
+            "hindi_transliteration_simple": "tyohaar ke samay sandeshon ki baadh aa jaati hai.",
+            "english": "During festivals there is a flood of messages."
+          },
+          "usage_note": "Used figuratively with बाढ़ for an overwhelming rush of things, messages, or people."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

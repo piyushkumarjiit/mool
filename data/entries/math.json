@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "729D02E578DE34910DC4E8FAD7",
+  "headword": "math",
+  "headword_norm": "math",
+  "tier": 2,
+  "freq_rank": 3248,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BBC1AB2C6DE447302EAD8549C4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "01c3b35ed6fd86951791eac4af55ee9506513024ec32b8d11c819a418138a8ca",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:07:43.404Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:math#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/math",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "math",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the study of numbers, shapes, and patterns; mathematics as a school subject",
+          "formal_hindi": {
+            "devanagari": "गणित",
+            "transliteration_simple": "ganit",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गणितशास्त्र",
+              "transliteration_simple": "ganitshastra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मैथ्स",
+              "roman": "maths",
+              "kind": "english_loan",
+              "note": "Common in urban schools and among students."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे गणित का अभ्यास करना पसंद है।",
+            "hindi_transliteration_simple": "use ganit ka abhyas karna pasand hai.",
+            "english": "He likes to practice mathematics."
+          },
+          "usage_note": "Standard formal term for mathematics as a subject; the loanword मैथ्स is widely heard in informal speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "arithmetic calculations or numerical work",
+          "formal_hindi": {
+            "devanagari": "गणना",
+            "transliteration_simple": "ganana",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हिसाब",
+              "transliteration_simple": "hisaab",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मैथ",
+              "roman": "math",
+              "kind": "english_loan",
+              "note": "Used informally for quick numerical calculations."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बिल का हिसाब लगाने के लिए उसने गणना की।",
+            "hindi_transliteration_simple": "bil ka hisaab lagane ke liye usne ganana ki.",
+            "english": "She did the calculations to work out the bill."
+          },
+          "usage_note": "Used for everyday arithmetic or numerical reckoning; गणना is the formal term, while हिसाब is common in speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a mathematics class or course",
+          "formal_hindi": {
+            "devanagari": "गणित की कक्षा",
+            "transliteration_simple": "ganit ki kaksha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मैथ क्लास",
+              "roman": "math class",
+              "kind": "english_loan",
+              "note": "Common in school and college speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आज गणित की कक्षा में बीजगणित पढ़ाया गया।",
+            "hindi_transliteration_simple": "aaj ganit ki kaksha mein bijganit padhaya gaya.",
+            "english": "Today algebra was taught in the mathematics class."
+          },
+          "usage_note": "Refers to a scheduled mathematics lesson or course; the English loan phrase is common in informal school talk."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

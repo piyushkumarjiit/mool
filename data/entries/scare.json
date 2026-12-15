@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "59724C88695FF23613863D79EB",
+  "headword": "scare",
+  "headword_norm": "scare",
+  "tier": 2,
+  "freq_rank": 2444,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "048FA37E0A230F2A298B4906C3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f7c179d28a08de676bad27df136fccbff2fbeb1afa230291f60572191fad5783",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:38.353Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:scare#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/scare",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "scare",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to frighten someone, especially mildly or suddenly",
+          "formal_hindi": {
+            "devanagari": "डराना",
+            "transliteration_simple": "daraana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भयभीत करना",
+              "transliteration_simple": "bhayabhit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डरवाना",
+              "roman": "darvaana",
+              "kind": "everyday",
+              "note": "Common spoken variant meaning to frighten."
+            },
+            {
+              "devanagari": "डरपाना",
+              "roman": "darpaana",
+              "kind": "everyday",
+              "note": "Colloquial, often used for startling someone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अचानक आवाज़ ने बच्चे को डरा दिया।",
+            "hindi_transliteration_simple": "achanak aavaaz ne bachche ko dara diya.",
+            "english": "The sudden noise scared the child."
+          },
+          "usage_note": "Everyday verb for giving someone a fright; milder than words for deep terror."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a sudden feeling of fear or a minor fright",
+          "formal_hindi": {
+            "devanagari": "डर",
+            "transliteration_simple": "dar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भय",
+              "transliteration_simple": "bhay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सहम",
+              "roman": "saham",
+              "kind": "everyday",
+              "note": "Used for a startled, frightened state."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे अचानक बहुत डर लगा।",
+            "hindi_transliteration_simple": "use achanak bahut dar laga.",
+            "english": "He suddenly felt a great scare."
+          },
+          "usage_note": "General everyday word for fear; fits the noun sense of a sudden fright."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a widespread alarm or panic",
+          "formal_hindi": {
+            "devanagari": "हड़कंप",
+            "transliteration_simple": "hadkamp",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तहलका",
+              "transliteration_simple": "tahalaka",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "झूठी खबर से शहर में हड़कंप मच गया।",
+            "hindi_transliteration_simple": "jhoothi khabar se shahar mein hadkamp mach gaya.",
+            "english": "The false news caused a panic in the city."
+          },
+          "usage_note": "Used for a commotion or panic spreading among many people."
+        }
+      ],
+      "usage_note": "As a verb, prefer डराना for everyday frightening; as a noun, डर covers a personal fright while हड़कंप suggests public panic."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

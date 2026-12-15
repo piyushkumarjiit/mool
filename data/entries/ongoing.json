@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "B1FAB78706F2178CEC45722378",
+  "headword": "ongoing",
+  "headword_norm": "ongoing",
+  "tier": 2,
+  "freq_rank": 4098,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C32C8B2E249577DFD8420A4B00",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a6c376fe5be9a6c5e4fc74d2b6e0e3b66dcaee9d7442b4087225549d1f2c03cb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:22:56.222Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ongoing#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ongoing",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ongoing",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "currently happening or still in progress",
+          "formal_hindi": {
+            "devanagari": "जारी",
+            "transliteration_simple": "jaari",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चालू",
+              "transliteration_simple": "chaalu",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऑनगोइंग",
+              "roman": "ongoing",
+              "kind": "english_loan",
+              "note": "Common in urban and workplace speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह परियोजना अभी भी जारी है।",
+            "hindi_transliteration_simple": "yah pariyojana abhi bhi jaari hai.",
+            "english": "This project is still ongoing."
+          },
+          "usage_note": "Standard formal term for something continuing or in progress."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

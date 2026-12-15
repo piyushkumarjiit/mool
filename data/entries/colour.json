@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "258374A893E2F551A17CD9B344",
+  "headword": "colour",
+  "headword_norm": "colour",
+  "tier": 2,
+  "freq_rank": 2986,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "59ABBDADE26DF4BC333D760FA7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "10b6fbd1684446401cb80e4b9ee8992424bbc56ed8fd3df7f881a2144ea0ff79",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:03:43.313Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:colour#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/colour",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "colour",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the visual quality of light reflected from an object, such as red, blue, or green",
+          "formal_hindi": {
+            "devanagari": "रंग",
+            "transliteration_simple": "rang",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वर्ण",
+              "transliteration_simple": "varn",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कलर",
+              "roman": "kalar",
+              "kind": "english_loan",
+              "note": "Common in urban speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस फूल का रंग बहुत सुंदर है।",
+            "hindi_transliteration_simple": "is phool ka rang bahut sundar hai.",
+            "english": "The colour of this flower is very beautiful."
+          },
+          "usage_note": "The everyday word for colour in Hindi; वर्ण is more formal or literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a substance used to give colour, such as paint or dye",
+          "formal_hindi": {
+            "devanagari": "रंजक",
+            "transliteration_simple": "ranjhak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रंग",
+              "transliteration_simple": "rang",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डाई",
+              "roman": "daai",
+              "kind": "english_loan",
+              "note": "Common for hair or fabric dye."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने कपड़े को रंगने के लिए लाल रंजक मिलाया।",
+            "hindi_transliteration_simple": "usne kapde ko rangne ke liye laal ranjhak milaya.",
+            "english": "She added red colouring to dye the cloth."
+          },
+          "usage_note": "रंजक is the standard term for a colouring substance; रंग is also used in context."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a distinctive quality or character, as in a story or performance",
+          "formal_hindi": {
+            "devanagari": "आभा",
+            "transliteration_simple": "aabha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छटा",
+              "transliteration_simple": "chhata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रंग",
+              "roman": "rang",
+              "kind": "everyday",
+              "note": "Used figuratively for local flavour or character."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस कहानी में स्थानीय आभा स्पष्ट दिखाई देती है।",
+            "hindi_transliteration_simple": "is kahani mein sthaaniya aabha spasht dikhaai deti hai.",
+            "english": "The local colour is clearly visible in this story."
+          },
+          "usage_note": "Figurative sense; आभा and छटा convey distinctive quality or flavour."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "9163A8D2A7352E8723F09AFF0B",
+  "headword": "convince",
+  "headword_norm": "convince",
+  "tier": 2,
+  "freq_rank": 3543,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D5990171FE33B7D966EF02590F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "329b8a0fefe7035a0a506b680b991f83876aa222f03b98da97d0748d878f4439",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:12:45.324Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:convince#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/convince",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "convince",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make someone believe or feel sure about something by giving reasons or evidence",
+          "formal_hindi": {
+            "devanagari": "समझाना",
+            "transliteration_simple": "samjhaana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विश्वास दिलाना",
+              "transliteration_simple": "vishvaas dilaana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मनाना",
+              "roman": "manaana",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for winning someone over through talk."
+            },
+            {
+              "devanagari": "कन्विंस करना",
+              "roman": "convince karna",
+              "kind": "english_loan",
+              "note": "Frequent in urban and informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने तर्कों से मुझे समझा दिया कि वह सही है।",
+            "hindi_transliteration_simple": "usne apne tarkon se mujhe samjha diya ki vah sahi hai.",
+            "english": "He convinced me with his arguments that he was right."
+          },
+          "usage_note": "समझाना is the standard everyday verb for bringing someone around by explanation; विश्वास दिलाना is a more formal phrase emphasizing assurance."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

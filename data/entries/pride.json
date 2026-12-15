@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "F176A6FC3E64C67F7097B0F062",
+  "headword": "pride",
+  "headword_norm": "pride",
+  "tier": 2,
+  "freq_rank": 3015,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3E3FC158AA11F233A51501ADB0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b7e113fb7df60180aa40d9c2877286b357eaf7d50fc05114a62dcb1198056bb1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:04:08.183Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:pride#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/pride",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "pride",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a feeling of satisfaction and self-respect in oneself, one's work, or one's family",
+          "formal_hindi": {
+            "devanagari": "गर्व",
+            "transliteration_simple": "garv",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभिमान",
+              "transliteration_simple": "abhiman",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अस्मिता",
+              "transliteration_simple": "asmita",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़ख़्र",
+              "roman": "fakhr",
+              "kind": "everyday",
+              "note": "Common in Urdu-influenced speech for a sense of pride."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे अपने काम पर गर्व है।",
+            "hindi_transliteration_simple": "use apne kaam par garv hai.",
+            "english": "He takes pride in his work."
+          },
+          "usage_note": "The neutral, positive sense of pride; गर्व is the most standard formal choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an exaggerated sense of one's own superiority, showing haughtiness or contempt for others",
+          "formal_hindi": {
+            "devanagari": "घमंड",
+            "transliteration_simple": "ghamand",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अहंकार",
+              "transliteration_simple": "ahankar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नख़रा",
+              "roman": "nakhra",
+              "kind": "everyday",
+              "note": "Spoken for affected airs or haughty behavior."
+            },
+            {
+              "devanagari": "नाज़",
+              "roman": "naaz",
+              "kind": "everyday",
+              "note": "Common in Urdu-influenced speech for proud airs."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका घमंड उसके व्यवहार में साफ़ दिखता है।",
+            "hindi_transliteration_simple": "uska ghamand uske vyavahar mein saaf dikhta hai.",
+            "english": "His arrogance is clearly visible in his behavior."
+          },
+          "usage_note": "The negative sense of pride; घमंड and अहंकार are the standard formal terms."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

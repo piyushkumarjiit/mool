@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "1AD5D2FEFCA5058B763BEE208C",
+  "headword": "ease",
+  "headword_norm": "ease",
+  "tier": 2,
+  "freq_rank": 3938,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "300AB0842CEA2F3EBC5DAFF986",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "424e5e3d644ec4224507c3272c66718c714fc4b9d3d519317ceb097afe5168b3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:20:01.519Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ease#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ease",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ease",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "lack of difficulty; the quality of being easy to do",
+          "formal_hindi": {
+            "devanagari": "आसानी",
+            "transliteration_simple": "aasani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सरलता",
+              "roman": "sarlata",
+              "kind": "everyday",
+              "note": "Common in speech and writing for simplicity or ease."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस काम को आसानी से पूरा किया जा सकता है।",
+            "hindi_transliteration_simple": "is kaam ko aasani se pura kiya ja sakta hai.",
+            "english": "This task can be completed with ease."
+          },
+          "usage_note": "Most natural everyday noun for freedom from difficulty; often used in the phrase आसानी से."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "comfort; a state of physical or mental relaxation",
+          "formal_hindi": {
+            "devanagari": "आराम",
+            "transliteration_simple": "aaram",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चैन",
+              "transliteration_simple": "chain",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सुकून",
+              "roman": "sukoon",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for peace and comfort."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बीमारी के बाद उसे आराम की जरूरत है।",
+            "hindi_transliteration_simple": "bimari ke baad use aaram ki jarurat hai.",
+            "english": "After the illness, he needs rest and comfort."
+          },
+          "usage_note": "Standard term for comfort or rest; चैन emphasizes freedom from worry."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

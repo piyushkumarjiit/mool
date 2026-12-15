@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "07DFADBAD6C4A3419CAC2F0949",
+  "headword": "bridge",
+  "headword_norm": "bridge",
+  "tier": 2,
+  "freq_rank": 1700,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C05983C9B023A45C2DF6C092B8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c2559468120435e02b514709e6a1d4a9b2d194040c71a93934414578b8d66632",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:42:13.110Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bridge#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bridge",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bridge",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a structure built over a river, road, or valley so people and vehicles can cross",
+          "formal_hindi": {
+            "devanagari": "पुल",
+            "transliteration_simple": "pul",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सेतु",
+              "transliteration_simple": "setu",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ब्रिज",
+              "roman": "brij",
+              "kind": "english_loan",
+              "note": "Common in urban speech and in card games."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नदी पर बना नया पुल बहुत मजबूत है।",
+            "hindi_transliteration_simple": "nadi par bana naya pul bahut majboot hai.",
+            "english": "The new bridge over the river is very strong."
+          },
+          "usage_note": "The everyday word for a physical crossing; सेतु is a formal synonym often used in writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "something that connects two groups or makes understanding possible",
+          "formal_hindi": {
+            "devanagari": "सेतु",
+            "transliteration_simple": "setu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संबंध",
+              "transliteration_simple": "sambandh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पुल",
+              "roman": "pul",
+              "kind": "everyday",
+              "note": "Used figuratively in speech for building connections."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षा दो समुदायों के बीच सेतु का काम करती है।",
+            "hindi_transliteration_simple": "shiksha do samudayon ke beech setu ka kaam karti hai.",
+            "english": "Education acts as a bridge between two communities."
+          },
+          "usage_note": "Figurative sense; सेतु is the standard formal choice, while पुल is common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

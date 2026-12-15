@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "B3C3DEDB51D140F690CF8257E7",
+  "headword": "mix",
+  "headword_norm": "mix",
+  "tier": 2,
+  "freq_rank": 1954,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A51D5041F5C4F192A56A4B37BD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2c098f7b57afc3752a5dc9f54b4fcc8a52f09399f72ab9f2faa5fecfed99029c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:46:18.158Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mix#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mix",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mix",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to combine two or more things together",
+          "formal_hindi": {
+            "devanagari": "मिलाना",
+            "transliteration_simple": "milana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मिश्रण करना",
+              "transliteration_simple": "mishran karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मिक्स करना",
+              "roman": "miks karna",
+              "kind": "english_loan",
+              "note": "Very common in cooking and daily speech."
+            },
+            {
+              "devanagari": "घालमेल करना",
+              "roman": "ghaalmel karna",
+              "kind": "everyday",
+              "note": "Casual, often for mixing things loosely."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आटे में पानी मिलाकर गूंध लीजिए।",
+            "hindi_transliteration_simple": "aate mein paani milakar goondh lijiye.",
+            "english": "Mix water into the flour and knead it."
+          },
+          "usage_note": "The everyday verb for combining ingredients or items."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to blend ingredients using a mixer or machine",
+          "formal_hindi": {
+            "devanagari": "मथना",
+            "transliteration_simple": "mathana",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मिक्स करना",
+              "roman": "miks karna",
+              "kind": "english_loan",
+              "note": "Standard in recipes and kitchen talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मिक्सर से सामग्री को अच्छी तरह मथ लें।",
+            "hindi_transliteration_simple": "miksar se saamagri ko achhi tarah math lein.",
+            "english": "Blend the ingredients well with a mixer."
+          },
+          "usage_note": "Used for blending or churning, especially with a machine."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a mixture or combination of different things",
+          "formal_hindi": {
+            "devanagari": "मिश्रण",
+            "transliteration_simple": "mishran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घालमेल",
+              "transliteration_simple": "ghaalmel",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मिक्स",
+              "roman": "miks",
+              "kind": "english_loan",
+              "note": "Common for a ready-made blend or mix."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह मसालों का मिश्रण बहुत सुगंधित है।",
+            "hindi_transliteration_simple": "yah masalon ka mishran bahut sugandhit hai.",
+            "english": "This mixture of spices is very fragrant."
+          },
+          "usage_note": "Standard noun for a blend or combination."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

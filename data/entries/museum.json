@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "8EBF8331CB42E6E2C0F55021AD",
+  "headword": "museum",
+  "headword_norm": "museum",
+  "tier": 2,
+  "freq_rank": 1955,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "81EC428603747EBDB8CED99D1D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2df14cce580b35af7bfaae4bf2ae2715c898912b814af68c1504f648ac8ee2c9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:46:13.795Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:museum#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/museum",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "museum",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a building or institution where objects of scientific, historical, cultural, or artistic value are collected, preserved, and displayed",
+          "formal_hindi": {
+            "devanagari": "संग्रहालय",
+            "transliteration_simple": "sangrahalay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अजायबघर",
+              "transliteration_simple": "ajayabghar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "म्यूज़ियम",
+              "roman": "myuziyam",
+              "kind": "english_loan",
+              "note": "Common in urban speech and in names of modern museums."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमने संग्रहालय में प्राचीन मूर्तियाँ देखीं।",
+            "hindi_transliteration_simple": "hamne sangrahalay mein prachin moortiyan dekhin.",
+            "english": "We saw ancient statues in the museum."
+          },
+          "usage_note": "The standard formal term for a museum of any kind."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

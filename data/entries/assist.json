@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "2B34C48B0016D4CAAFEFCC60DA",
+  "headword": "assist",
+  "headword_norm": "assist",
+  "tier": 2,
+  "freq_rank": 3399,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "461FBECBD6CD586F951A194358",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6e0c9a6eaddc223503d14989fa0850a73017e16b2f2dc23c625d1cdb857767cd",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:10:16.860Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:assist#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/assist",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "assist",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to help someone do something",
+          "formal_hindi": {
+            "devanagari": "मदद करना",
+            "transliteration_simple": "madad karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सहायता करना",
+              "transliteration_simple": "sahayata karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इमदाद करना",
+              "roman": "imdaad karna",
+              "kind": "everyday",
+              "note": "Common in spoken Urdu-influenced Hindi."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया मुझे यह भारी बक्सा उठाने में मदद करें।",
+            "hindi_transliteration_simple": "kripya mujhe yah bhari baksa uthane mein madad karen.",
+            "english": "Please assist me in lifting this heavy box."
+          },
+          "usage_note": "The everyday verb phrase for giving help; 'सहायता करना' is the more formal register."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an act of helping or the help given",
+          "formal_hindi": {
+            "devanagari": "सहायता",
+            "transliteration_simple": "sahayata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मदद",
+              "transliteration_simple": "madad",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इमदाद",
+              "roman": "imdaad",
+              "kind": "everyday",
+              "note": "Frequently heard in conversational speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बुजुर्ग को चलने में सहायता दी।",
+            "hindi_transliteration_simple": "usne bujurg ko chalne mein sahayata di.",
+            "english": "She gave assistance to the elderly person in walking."
+          },
+          "usage_note": "As a noun, 'सहायता' is standard in formal writing; 'मदद' is equally common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

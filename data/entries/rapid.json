@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "BC34540E333C32954EACE7541B",
+  "headword": "rapid",
+  "headword_norm": "rapid",
+  "tier": 2,
+  "freq_rank": 3708,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0DF2F5B88A1C840DFD0255B374",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f91e23598761e1f0ae778835f54f6faf121fecd05825de277e48ebdb44eb6049",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:15:30.314Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rapid#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rapid",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rapid",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "happening or moving very quickly",
+          "formal_hindi": {
+            "devanagari": "तीव्र",
+            "transliteration_simple": "tivra",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तेज़",
+              "transliteration_simple": "tez",
+              "gender": null
+            },
+            {
+              "devanagari": "द्रुत",
+              "transliteration_simple": "drut",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "त्वरित",
+              "roman": "tvarit",
+              "kind": "everyday",
+              "note": "Common in news and formal speech for quick action."
+            },
+            {
+              "devanagari": "फास्ट",
+              "roman": "fast",
+              "kind": "english_loan",
+              "note": "Very common in casual urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नदी की तीव्र धारा में तैरना कठिन है।",
+            "hindi_transliteration_simple": "nadi ki tivra dhara mein tairna kathin hai.",
+            "english": "Swimming in the rapid current of the river is difficult."
+          },
+          "usage_note": "Standard adjective for fast movement, change, or progress; तेज़ is the most common everyday synonym."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "rising or falling steeply, as of a slope",
+          "formal_hindi": {
+            "devanagari": "तीव्र",
+            "transliteration_simple": "tivra",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खड़ी",
+              "transliteration_simple": "khadi",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तेज़ ढलान",
+              "roman": "tez dhalan",
+              "kind": "everyday",
+              "note": "Common spoken phrase for a steep slope."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पहाड़ी रास्ते की तीव्र ढलान पर सावधानी रखें।",
+            "hindi_transliteration_simple": "pahadi raste ki tivra dhalan par savdhani rakhein.",
+            "english": "Be careful on the steep slope of the mountain path."
+          },
+          "usage_note": "Used for steep terrain; खड़ी ढलान is the more everyday phrasing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

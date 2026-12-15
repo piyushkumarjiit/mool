@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "36519756B44CAA3E3A207DAEED",
+  "headword": "reduction",
+  "headword_norm": "reduction",
+  "tier": 2,
+  "freq_rank": 3645,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FF7317339CAF156E98E6AA5A97",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a634c401232cccd9ccd44662a21c885554de5af241f86ef034e7d02367e2653f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:14:29.902Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:reduction#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/reduction",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "reduction",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of making something smaller or less in amount",
+          "formal_hindi": {
+            "devanagari": "कमी",
+            "transliteration_simple": "kami",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कटौती",
+              "transliteration_simple": "katauti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिडक्शन",
+              "roman": "ridakshan",
+              "kind": "english_loan",
+              "note": "Heard in informal business talk, especially in cities."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने लागत में बड़ी कमी की घोषणा की।",
+            "hindi_transliteration_simple": "kampani ne laagat mein badi kami ki ghoshna ki.",
+            "english": "The company announced a major reduction in costs."
+          },
+          "usage_note": "General everyday word for a decrease in amount or size; कटौती is common in official and financial contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an amount by which a price is lowered",
+          "formal_hindi": {
+            "devanagari": "कटौती",
+            "transliteration_simple": "katauti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छूट",
+              "transliteration_simple": "chhoot",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डिस्काउंट",
+              "roman": "diskaunt",
+              "kind": "english_loan",
+              "note": "Very common in shops and markets for a price cut."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुकानदार ने कीमत में पचास रुपये की कटौती की।",
+            "hindi_transliteration_simple": "dukandaar ne keemat mein pachaas rupaye ki katauti ki.",
+            "english": "The shopkeeper made a reduction of fifty rupees in the price."
+          },
+          "usage_note": "Used for a discount or price cut; छूट is the everyday word for a discount."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

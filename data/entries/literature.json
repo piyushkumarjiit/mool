@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "EEE58B7BC5BD24BB9B6445CC29",
+  "headword": "literature",
+  "headword_norm": "literature",
+  "tier": 2,
+  "freq_rank": 2340,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3C5860F411CFCC4E22F97CC4F6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3755335c875e58ea15a4f8bd6a735ec8e9d1835ef0732bd49b5b609a0eb7136e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:52:25.314Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:literature#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/literature",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "literature",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the body of written works, especially creative writing of lasting value",
+          "formal_hindi": {
+            "devanagari": "साहित्य",
+            "transliteration_simple": "sahitya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रचना",
+              "transliteration_simple": "rachna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "साहित्यिक रचना",
+              "roman": "sahityik rachna",
+              "kind": "everyday",
+              "note": "Used when referring to a specific literary work."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने हिंदी साहित्य पर एक पुस्तक लिखी।",
+            "hindi_transliteration_simple": "usne hindi sahitya par ek pustak likhi.",
+            "english": "He wrote a book on Hindi literature."
+          },
+          "usage_note": "Standard term for literature as a body of written works."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "printed information, such as brochures or leaflets, about a product or subject",
+          "formal_hindi": {
+            "devanagari": "विवरण पत्रक",
+            "transliteration_simple": "vivaran patrak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पर्चा",
+              "roman": "parcha",
+              "kind": "everyday",
+              "note": "Common for a leaflet or handout."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया उत्पाद के बारे में विवरण पत्रक पढ़ें।",
+            "hindi_transliteration_simple": "kripya utpad ke bare mein vivaran patrak padhen.",
+            "english": "Please read the literature about the product."
+          },
+          "usage_note": "Used for informational printed materials; not the literary sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

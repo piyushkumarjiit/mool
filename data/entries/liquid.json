@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "6123F4CBF25BF4CFD760C06A00",
+  "headword": "liquid",
+  "headword_norm": "liquid",
+  "tier": 2,
+  "freq_rank": 3632,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2CEEA8850BAB4E40A1A93BCD04",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "07644e9d658dce83216025ad11fe42b41239d1339da749e195515c2570303450",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:14:13.126Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:liquid#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/liquid",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "liquid",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a substance that flows freely and takes the shape of its container, such as water",
+          "formal_hindi": {
+            "devanagari": "द्रव",
+            "transliteration_simple": "drav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तरल पदार्थ",
+              "transliteration_simple": "taral padarth",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लिक्विड",
+              "roman": "liquid",
+              "kind": "english_loan",
+              "note": "Common in informal speech and commercial contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पानी एक द्रव है जो बर्तन का आकार ले लेता है।",
+            "hindi_transliteration_simple": "paani ek drav hai jo bartan ka aakaar le leta hai.",
+            "english": "Water is a liquid that takes the shape of its container."
+          },
+          "usage_note": "Standard scientific and everyday term for a liquid substance."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "in a flowing or fluid state; not solid or gaseous",
+          "formal_hindi": {
+            "devanagari": "द्रव",
+            "transliteration_simple": "drav",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तरल",
+              "transliteration_simple": "taral",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लिक्विड",
+              "roman": "liquid",
+              "kind": "english_loan",
+              "note": "Used informally for liquid states or products."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह पदार्थ द्रव अवस्था में है।",
+            "hindi_transliteration_simple": "yah padarth drav avastha mein hai.",
+            "english": "This substance is in a liquid state."
+          },
+          "usage_note": "Used attributively for substances in a fluid state."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

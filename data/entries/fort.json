@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "88537B782F3968493190AD330E",
+  "headword": "fort",
+  "headword_norm": "fort",
+  "tier": 2,
+  "freq_rank": 3236,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "30206268D93646709E0EAF4BF7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fa720e265d5448e924b5368fa652c491d31acec2cbf331ce668d5379eff9bfad",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:07:26.915Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fort#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fort",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fort",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a fortified building or stronghold, often historic",
+          "formal_hindi": {
+            "devanagari": "क़िला",
+            "transliteration_simple": "qila",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दुर्ग",
+              "transliteration_simple": "durg",
+              "gender": "m"
+            },
+            {
+              "devanagari": "गढ़",
+              "transliteration_simple": "garh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फोर्ट",
+              "roman": "fort",
+              "kind": "english_loan",
+              "note": "Common in city and place names."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुराना क़िला पहाड़ी पर बना है।",
+            "hindi_transliteration_simple": "purana qila pahadi par bana hai.",
+            "english": "The old fort stands on a hill."
+          },
+          "usage_note": "The standard everyday word for a fortified stronghold; दुर्ग is more formal or literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a permanent military post or garrison",
+          "formal_hindi": {
+            "devanagari": "सैन्यदुर्ग",
+            "transliteration_simple": "sainyadurg",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सैन्य-दुर्ग",
+              "transliteration_simple": "sainya-durg",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फोर्ट",
+              "roman": "fort",
+              "kind": "english_loan",
+              "note": "Used in official and military contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सैन्यदुर्ग में सैनिक तैनात हैं।",
+            "hindi_transliteration_simple": "sainyadurg mein sainik tainat hain.",
+            "english": "Soldiers are stationed at the military fort."
+          },
+          "usage_note": "Used for a fortified military post; less common in everyday speech than क़िला."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

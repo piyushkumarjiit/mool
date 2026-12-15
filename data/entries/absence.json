@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "BE9C703BBD8A0260093DD6E37C",
+  "headword": "absence",
+  "headword_norm": "absence",
+  "tier": 2,
+  "freq_rank": 3919,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "73052DDEB1082EECCEB27940CF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f2694fd502473545585d2e78b045edb0bc6e456567b3a196fc820eb0460334b5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:19:47.851Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:absence#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/absence",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "absence",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the state of being away from a place or from other people",
+          "formal_hindi": {
+            "devanagari": "अनुपस्थिति",
+            "transliteration_simple": "anupasthiti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ग़ैरहाज़िरी",
+              "transliteration_simple": "gairhaziri",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गैरमौजूदगी",
+              "roman": "gairmaujoodgi",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for someone not being present."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बैठक में उसकी अनुपस्थिति सभी ने देखी।",
+            "hindi_transliteration_simple": "baithak mein uski anupasthiti sabhi ne dekhi.",
+            "english": "Everyone noticed his absence at the meeting."
+          },
+          "usage_note": "Standard formal term for being away or not present, especially at a meeting, school, or workplace."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a period of time during which someone is away",
+          "formal_hindi": {
+            "devanagari": "अनुपस्थिति",
+            "transliteration_simple": "anupasthiti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "गैरहाजिरी",
+              "roman": "gairhaziri",
+              "kind": "everyday",
+              "note": "Frequently used for a stretch of time away from duty or class."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी लंबी अनुपस्थिति के कारण काम रुक गया।",
+            "hindi_transliteration_simple": "uski lambi anupasthiti ke karan kaam ruk gaya.",
+            "english": "Work stopped because of his long absence."
+          },
+          "usage_note": "Used for a duration of being away, often from work, school, or duty."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the lack or nonexistence of something",
+          "formal_hindi": {
+            "devanagari": "अभाव",
+            "transliteration_simple": "abhav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुपस्थिति",
+              "transliteration_simple": "anupasthiti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कमी",
+              "roman": "kami",
+              "kind": "everyday",
+              "note": "Everyday word for a shortage or lack of something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यहाँ पानी के अभाव से खेती प्रभावित हुई।",
+            "hindi_transliteration_simple": "yahaan paani ke abhav se kheti prabhavit hui.",
+            "english": "Farming here was affected by the absence of water."
+          },
+          "usage_note": "In this sense the word means lack or non-existence; अभाव is the most natural formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

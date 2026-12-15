@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "entry_id": "1024F0A0691C973B323A56C83B",
+  "headword": "foster",
+  "headword_norm": "foster",
+  "tier": 2,
+  "freq_rank": 4006,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "882A4806621AB858046B65697E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a8b87f72ec4fce0539c30adeda1887e8cf1124650b37a5c1079a410fa9f92879",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:21:22.142Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:foster#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/foster",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "foster",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to raise and care for a child who is not one's own, usually for a period of time",
+          "formal_hindi": {
+            "devanagari": "पालना",
+            "transliteration_simple": "palna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पालन करना",
+              "transliteration_simple": "paalan karna",
+              "gender": null
+            },
+            {
+              "devanagari": "पोषण करना",
+              "transliteration_simple": "poshan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पाल-पोसकर बड़ा करना",
+              "roman": "paal-poskar bada karna",
+              "kind": "everyday",
+              "note": "Common spoken phrasing for bringing up a child."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उन्होंने अनाथ बच्चे को अपने घर में पाला।",
+            "hindi_transliteration_simple": "unhone anath bachche ko apne ghar mein pala.",
+            "english": "They raised the orphaned child in their home."
+          },
+          "usage_note": "Used for the act of bringing up and caring for a child, often one who is not biologically one's own."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "related through temporary parental care rather than by birth",
+          "formal_hindi": {
+            "devanagari": "पालित",
+            "transliteration_simple": "palit",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पोषित",
+              "transliteration_simple": "poshit",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पालक",
+              "roman": "palak",
+              "kind": "everyday",
+              "note": "Often used in compounds such as पालक माता-पिता."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह बच्चा उस दंपति का पालित पुत्र है।",
+            "hindi_transliteration_simple": "yah bachcha us dampati ka palit putra hai.",
+            "english": "This child is the couple's foster son."
+          },
+          "usage_note": "Attributive use before kinship terms such as son, daughter, or parent."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a person who provides parental care to a child not their own",
+          "formal_hindi": {
+            "devanagari": "पालक",
+            "transliteration_simple": "palak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिपालक",
+              "transliteration_simple": "paripalak",
+              "gender": "m"
+            },
+            {
+              "devanagari": "पालनहार",
+              "transliteration_simple": "paalanhaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पालनकर्ता",
+              "roman": "paalankarta",
+              "kind": "everyday",
+              "note": "Common in formal and religious contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे के पालक ने उसकी शिक्षा का पूरा ध्यान रखा।",
+            "hindi_transliteration_simple": "bachche ke palak ne uski shiksha ka poora dhyan rakha.",
+            "english": "The child's foster parent took full care of his education."
+          },
+          "usage_note": "Often appears in compounds such as पालक माता or पालक पिता."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

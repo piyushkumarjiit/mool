@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "6CE39E150062148A8E6AE0C498",
+  "headword": "tube",
+  "headword_norm": "tube",
+  "tier": 2,
+  "freq_rank": 3840,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E3B204D769C88FF2A880DA909E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8ea256471be4418792a79164e97c8a5d85e72d3ba020e5536653984ceff01b43",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:17:59.759Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tube#s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tube",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tube",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a hollow cylindrical object or pipe",
+          "formal_hindi": {
+            "devanagari": "नली",
+            "transliteration_simple": "nali",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ट्यूब",
+              "transliteration_simple": "tyub",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पाइप",
+              "roman": "paip",
+              "kind": "english_loan",
+              "note": "Common in everyday speech for a pipe or tube."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पानी की नली में रिसाव हो रहा है।",
+            "hindi_transliteration_simple": "pani ki nali mein risav ho raha hai.",
+            "english": "The water tube is leaking."
+          },
+          "usage_note": "Standard term for a hollow cylindrical pipe or tube."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a soft squeezable container for paste or cream",
+          "formal_hindi": {
+            "devanagari": "ट्यूब",
+            "transliteration_simple": "tyub",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने दाँतों के लिए नई ट्यूब खरीदी।",
+            "hindi_transliteration_simple": "usne daanton ke liye nayi tyub kharidi.",
+            "english": "He bought a new tube for his teeth."
+          },
+          "usage_note": "Naturalized loanword commonly used for toothpaste or cream tubes."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a long fluorescent light fitting",
+          "formal_hindi": {
+            "devanagari": "ट्यूब लाइट",
+            "transliteration_simple": "tyub lait",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "कमरे में ट्यूब लाइट जल रही है।",
+            "hindi_transliteration_simple": "kamre mein tyub lait jal rahi hai.",
+            "english": "The tube light is on in the room."
+          },
+          "usage_note": "Established compound loanword for a fluorescent tube light."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

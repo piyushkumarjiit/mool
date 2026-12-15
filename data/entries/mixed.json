@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "33C53CE7FF661C8349B80D5F34",
+  "headword": "mixed",
+  "headword_norm": "mixed",
+  "tier": 2,
+  "freq_rank": 2250,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A8AD6D50F32B4C41275ACB967C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "42f86a6b21dbca0de26d7577a96f1e2ac255d48eb59817d947f09a4db4013578",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:50:44.701Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mixed#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mixed",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mixed",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "combining two or more different things or types",
+          "formal_hindi": {
+            "devanagari": "मिश्रित",
+            "transliteration_simple": "mishrit",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मिश्र",
+              "transliteration_simple": "mishra",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मिला-जुला",
+              "roman": "mila-jula",
+              "kind": "everyday",
+              "note": "Common in everyday speech for things blended together."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह एक मिश्रित फलों का रस है।",
+            "hindi_transliteration_simple": "yah ek mishrit phalon ka ras hai.",
+            "english": "This is a mixed fruit juice."
+          },
+          "usage_note": "Standard adjective for combined or blended things."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "including both male and female people",
+          "formal_hindi": {
+            "devanagari": "मिश्रित",
+            "transliteration_simple": "mishrit",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मिला-जुला",
+              "roman": "mila-jula",
+              "kind": "everyday",
+              "note": "Used informally for groups of both genders."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यालय में मिश्रित वर्ग में लड़के और लड़कियाँ साथ पढ़ते हैं।",
+            "hindi_transliteration_simple": "vidyalay mein mishrit varg mein ladke aur ladkiyan saath padhte hain.",
+            "english": "In the school, boys and girls study together in a mixed class."
+          },
+          "usage_note": "Used for groups or classes containing both sexes."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

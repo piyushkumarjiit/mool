@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "entry_id": "7FD2EAA8F88F2E5FE5A22B5C03",
+  "headword": "manage",
+  "headword_norm": "manage",
+  "tier": 2,
+  "freq_rank": 1751,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1D3744DED7B1D50CAC57728979",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "79937016c3d79ed31d1420ae089ed45a01afb003bc796ce9e60583f9887d97cf",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:42:44.462Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:manage#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/manage",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "manage",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to be in charge of a business, team, or activity and direct how it runs",
+          "formal_hindi": {
+            "devanagari": "संभालना",
+            "transliteration_simple": "sambhaalna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रबंध करना",
+              "transliteration_simple": "prabandh karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मैनेज करना",
+              "roman": "manage karna",
+              "kind": "english_loan",
+              "note": "Very common in workplace talk about running a team or project."
+            },
+            {
+              "devanagari": "देखरेख करना",
+              "roman": "dekhrekh karna",
+              "kind": "everyday",
+              "note": "Everyday word for looking after things or people."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह पूरी दुकान अकेले संभालती है।",
+            "hindi_transliteration_simple": "vah poori dukaan akele sambhaalti hai.",
+            "english": "She manages the whole shop on her own."
+          },
+          "usage_note": "The everyday verb for running a shop, team, or household; प्रबंध करना is the more formal register."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to deal with a difficult situation or person successfully",
+          "formal_hindi": {
+            "devanagari": "सँभालना",
+            "transliteration_simple": "sanbhaalna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "निपटना",
+              "roman": "nipatna",
+              "kind": "everyday",
+              "note": "Common for coping with a problem or a difficult person."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इतनी मुश्किल घड़ी में भी उसने सब सँभाल लिया।",
+            "hindi_transliteration_simple": "itni mushkil ghadi mein bhi usne sab sanbhaal liya.",
+            "english": "Even in such a hard time he managed everything."
+          },
+          "usage_note": "Used for coping with pressure, crowds, or a crisis; often appears with लेना."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to succeed in doing something despite difficulty",
+          "formal_hindi": {
+            "devanagari": "कर पाना",
+            "transliteration_simple": "kar paana",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "जुगाड़ करना",
+              "roman": "jugaad karna",
+              "kind": "everyday",
+              "note": "Informal, very common for arranging something by clever means."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आखिरकार वह ट्रेन पकड़ ही पाया।",
+            "hindi_transliteration_simple": "aakhirkar vah train pakad hi paaya.",
+            "english": "In the end he managed to catch the train."
+          },
+          "usage_note": "For 'manage to do', Hindi usually uses the compound कर पाना rather than a single verb."
+        }
+      ],
+      "reviewerFlag": "Sense s2 uses the spelling सँभालना while s1 uses संभालना; both are standard variants, but a reviewer may want to unify them."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

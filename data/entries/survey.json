@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "3F5CCCEC8AD6C6685020BD07BD",
+  "headword": "survey",
+  "headword_norm": "survey",
+  "tier": 2,
+  "freq_rank": 2039,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "ECF91315CD854273131219AF76",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2eefaf8d45b30a8a456b9453e40ff8a614e574c7dcd3c77d953969254ce6fc23",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:38.456Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:survey#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/survey",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "survey",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a systematic examination of a group of people or things to gather information",
+          "formal_hindi": {
+            "devanagari": "सर्वेक्षण",
+            "transliteration_simple": "sarvekshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवलोकन",
+              "transliteration_simple": "avalokan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सर्वे",
+              "roman": "survey",
+              "kind": "english_loan",
+              "note": "Widely used in media and research contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने ग्रामीण क्षेत्रों में एक सर्वेक्षण कराया।",
+            "hindi_transliteration_simple": "sarkar ne gramin kshetron mein ek sarvekshan karaya.",
+            "english": "The government conducted a survey in rural areas."
+          },
+          "usage_note": "Standard term for an official or statistical survey."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the measurement and mapping of land or terrain",
+          "formal_hindi": {
+            "devanagari": "भूमि सर्वेक्षण",
+            "transliteration_simple": "bhumi sarvekshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सर्वेक्षण",
+              "transliteration_simple": "sarvekshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सर्वे",
+              "roman": "survey",
+              "kind": "english_loan",
+              "note": "Common in land and construction contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इंजीनियर ने नई सड़क के लिए भूमि सर्वेक्षण किया।",
+            "hindi_transliteration_simple": "injiniyar ne nayi sadak ke liye bhumi sarvekshan kiya.",
+            "english": "The engineer conducted a land survey for the new road."
+          },
+          "usage_note": "Used for land measurement and mapping."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a general view or overview of a subject",
+          "formal_hindi": {
+            "devanagari": "अवलोकन",
+            "transliteration_simple": "avalokan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दर्शन",
+              "transliteration_simple": "darshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नज़रिया",
+              "roman": "nazariya",
+              "kind": "everyday",
+              "note": "Common for a personal viewpoint."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुस्तक में भारतीय इतिहास का संक्षिप्त अवलोकन दिया गया है।",
+            "hindi_transliteration_simple": "pustak mein bharatiya itihas ka sankshipt avalokan diya gaya hai.",
+            "english": "The book gives a brief survey of Indian history."
+          },
+          "usage_note": "Used for a broad overview or examination of a topic."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

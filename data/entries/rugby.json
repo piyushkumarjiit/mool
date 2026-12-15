@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "C188A763C68EAFAB5232EEFA18",
+  "headword": "rugby",
+  "headword_norm": "rugby",
+  "tier": 2,
+  "freq_rank": 3581,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "440A754D0EDD7F4265240CCE3D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "989d0d119030e5993973ab575e0b9b42564f749e669de04065cdf8260834505c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:13:22.122Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rugby#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rugby",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rugby",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a team sport played with an oval ball that may be carried, passed backward, or kicked",
+          "formal_hindi": {
+            "devanagari": "रग्बी",
+            "transliteration_simple": "ragbi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रगबी",
+              "transliteration_simple": "ragbi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रग्बी फुटबाल",
+              "roman": "ragbi football",
+              "kind": "everyday",
+              "note": "Full form heard in sports commentary and older writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यालय की टीम ने रग्बी का मैच जीत लिया।",
+            "hindi_transliteration_simple": "vidyalay ki team ne ragbi ka match jeet liya.",
+            "english": "The school team won the rugby match."
+          },
+          "usage_note": "Naturalized loanword used for the sport; the spelling रग्बी is the most common in formal writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

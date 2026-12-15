@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "EBB9C3CF8A56C86CBE1138DA16",
+  "headword": "origin",
+  "headword_norm": "origin",
+  "tier": 2,
+  "freq_rank": 2688,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "80576648135DCE928BA5000CB0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1fffcac5f5fd6009fcf85bd73acf27e2182a3a72528d62aed6e3e84ae66ca316",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:58:31.198Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:origin#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/origin",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "origin",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the point or place where something begins or comes from",
+          "formal_hindi": {
+            "devanagari": "उद्गम",
+            "transliteration_simple": "udgam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मूल",
+              "transliteration_simple": "mool",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रारंभ",
+              "transliteration_simple": "prarambh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आरंभ",
+              "roman": "aarambh",
+              "kind": "everyday",
+              "note": "Common in speech for a beginning or start."
+            },
+            {
+              "devanagari": "शुरुआत",
+              "roman": "shuruaat",
+              "kind": "everyday",
+              "note": "Very common colloquial word for the start of something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस परंपरा का उद्गम प्राचीन ग्रंथों में मिलता है।",
+            "hindi_transliteration_simple": "is parampara ka udgam prachin granthon mein milta hai.",
+            "english": "The origin of this tradition is found in ancient texts."
+          },
+          "usage_note": "Standard formal term for the source or beginning of something; widely used in academic and official writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the country, place, or background from which a person or thing comes",
+          "formal_hindi": {
+            "devanagari": "उद्गम स्थल",
+            "transliteration_simple": "udgam sthal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्गम स्थान",
+              "transliteration_simple": "udgam sthan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मूल स्थान",
+              "roman": "mool sthan",
+              "kind": "everyday",
+              "note": "Used in everyday speech for the place something comes from."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस वस्तु का उद्गम स्थल दक्षिण भारत है।",
+            "hindi_transliteration_simple": "is vastu ka udgam sthal dakshin bharat hai.",
+            "english": "The place of origin of this item is South India."
+          },
+          "usage_note": "Used for the geographic or cultural source of goods, people, or information."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

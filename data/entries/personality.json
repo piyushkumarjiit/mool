@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "3AB8D5E79AEE46579097F45CC4",
+  "headword": "personality",
+  "headword_norm": "personality",
+  "tier": 2,
+  "freq_rank": 2691,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C621BABA5B881B6C53BEE959F6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "02b0f4b9be484575f29590405597efff1f365326d4042781e5c2628b826df710",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:58:35.869Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:personality#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/personality",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "personality",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the set of psychological and social qualities that make a person distinct from others",
+          "formal_hindi": {
+            "devanagari": "व्यक्तित्व",
+            "transliteration_simple": "vyaktitva",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शख़्सियत",
+              "transliteration_simple": "shakhsiyat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पर्सनैलिटी",
+              "roman": "personality",
+              "kind": "english_loan",
+              "note": "Widely used in informal speech, especially among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका व्यक्तित्व बहुत आकर्षक है।",
+            "hindi_transliteration_simple": "uska vyaktitva bahut aakarshak hai.",
+            "english": "His personality is very attractive."
+          },
+          "usage_note": "The standard formal term for a person's overall character and social identity."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "charisma or the quality of standing out from the crowd",
+          "formal_hindi": {
+            "devanagari": "व्यक्तित्व",
+            "transliteration_simple": "vyaktitva",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हस्ती",
+              "transliteration_simple": "hasti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पर्सनैलिटी",
+              "roman": "personality",
+              "kind": "english_loan",
+              "note": "Common in media and casual conversation for a striking public presence."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी हस्ती ने सभी का ध्यान खींचा।",
+            "hindi_transliteration_simple": "uski hasti ne sabhi ka dhyan khincha.",
+            "english": "His charisma drew everyone's attention."
+          },
+          "usage_note": "Used for a person's striking public presence or charm; हस्ती is more literary."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

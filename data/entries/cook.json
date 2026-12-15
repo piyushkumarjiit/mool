@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "825F12BE7A6AFF0E925E0F8D36",
+  "headword": "cook",
+  "headword_norm": "cook",
+  "tier": 2,
+  "freq_rank": 2193,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9DEEB3EA2BD7D5A0BCC7CECC87",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "16b3131da3e18ce82ade8387ad3c95728c23334c9fa87dd26d7c3c0338f32224",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:56.425Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:cook#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/cook",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "cook",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who prepares food, especially as a job",
+          "formal_hindi": {
+            "devanagari": "रसोइया",
+            "transliteration_simple": "rasoiya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खानसामा",
+              "transliteration_simple": "khaansama",
+              "gender": "m"
+            },
+            {
+              "devanagari": "बावरची",
+              "transliteration_simple": "bavarchi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कुक",
+              "roman": "kuk",
+              "kind": "english_loan",
+              "note": "Common in job listings and restaurant kitchens."
+            },
+            {
+              "devanagari": "महाराज",
+              "roman": "maharaj",
+              "kind": "everyday",
+              "note": "Respectful everyday word for a household or temple cook."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "होटल का रसोइया बहुत स्वादिष्ट भोजन बनाता है।",
+            "hindi_transliteration_simple": "hotel ka rasoiya bahut swadisht bhojan banata hai.",
+            "english": "The hotel cook prepares very tasty food."
+          },
+          "usage_note": "The everyday standard word for someone who cooks, whether at home or professionally."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to prepare food by heating it",
+          "formal_hindi": {
+            "devanagari": "पकाना",
+            "transliteration_simple": "pakaana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खाना बनाना",
+              "transliteration_simple": "khaana banaana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रसोई करना",
+              "roman": "rasoi karna",
+              "kind": "everyday",
+              "note": "Common in speech for doing the cooking."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माँ रोज़ शाम को खाना पकाती है।",
+            "hindi_transliteration_simple": "maa roz shaam ko khaana pakaati hai.",
+            "english": "Mother cooks food every evening."
+          },
+          "usage_note": "The usual verb for cooking food; 'खाना बनाना' is an equally common fuller phrase."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

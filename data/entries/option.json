@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "20CC315F503AE66C6D99F246A6",
+  "headword": "option",
+  "headword_norm": "option",
+  "tier": 2,
+  "freq_rank": 1623,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BB6B013817EBACAFFBBFDD6E1A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0921dd97f37e9bc6cac82e513932b0fe4ab5db5cb52a5e22e81bf9b2c6c6e8f0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:40:47.601Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:option#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/option",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "option",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "one of a set of choices that can be made",
+          "formal_hindi": {
+            "devanagari": "विकल्प",
+            "transliteration_simple": "vikalp",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चयन",
+              "transliteration_simple": "chayan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "उपाय",
+              "transliteration_simple": "upay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऑप्शन",
+              "roman": "option",
+              "kind": "english_loan",
+              "note": "Common in informal speech, especially among younger speakers."
+            },
+            {
+              "devanagari": "चुनाव",
+              "roman": "chunav",
+              "kind": "everyday",
+              "note": "Everyday word for choice or selection."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आपके पास दो विकल्प हैं।",
+            "hindi_transliteration_simple": "aapke paas do vikalp hain.",
+            "english": "You have two options."
+          },
+          "usage_note": "Standard term for a choice among alternatives."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the freedom or right to choose",
+          "formal_hindi": {
+            "devanagari": "विकल्प",
+            "transliteration_simple": "vikalp",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चयन",
+              "transliteration_simple": "chayan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऑप्शन",
+              "roman": "option",
+              "kind": "english_loan",
+              "note": "Used informally to mean the freedom to choose."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमें अपना विकल्प चुनने का अधिकार है।",
+            "hindi_transliteration_simple": "hamein apna vikalp chunne ka adhikaar hai.",
+            "english": "We have the right to choose our option."
+          },
+          "usage_note": "Refers to the right or freedom to make a choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

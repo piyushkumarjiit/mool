@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "3B1195376B5D5794E75E5D9A20",
+  "headword": "worldwide",
+  "headword_norm": "worldwide",
+  "tier": 2,
+  "freq_rank": 2755,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FFF97168CDA6FEAFBF163E33FD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fa96f4eea7e067b2db39688634198b3dac69e3900b5b01b429b3e72d4fafae73",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:59:38.856Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:worldwide#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/worldwide",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "worldwide",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "extending across or affecting the whole world; global",
+          "formal_hindi": {
+            "devanagari": "वैश्विक",
+            "transliteration_simple": "vaishvik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विश्वव्यापी",
+              "transliteration_simple": "vishvavyapi",
+              "gender": null
+            },
+            {
+              "devanagari": "भूमंडलीय",
+              "transliteration_simple": "bhumandaliya",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ग्लोबल",
+              "roman": "global",
+              "kind": "english_loan",
+              "note": "Widely used in business and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह वैश्विक समस्या सभी देशों को प्रभावित करती है।",
+            "hindi_transliteration_simple": "yah vaishvik samasya sabhi deshon ko prabhavit karti hai.",
+            "english": "This worldwide problem affects all countries."
+          },
+          "usage_note": "Standard formal adjective for global scope; common in news and official writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "throughout the world; everywhere in the world",
+          "formal_hindi": {
+            "devanagari": "विश्वभर",
+            "transliteration_simple": "vishvabhar",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सर्वत्र",
+              "transliteration_simple": "sarvatra",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दुनिया भर में",
+              "roman": "duniya bhar mein",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह गीत विश्वभर में लोकप्रिय है।",
+            "hindi_transliteration_simple": "yah geet vishvabhar mein lokpriya hai.",
+            "english": "This song is popular worldwide."
+          },
+          "usage_note": "Adverbial use typically appears with 'में' (in) in natural Hindi sentences."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

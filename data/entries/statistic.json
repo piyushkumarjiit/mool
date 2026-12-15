@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "entry_id": "2038A3E1E37318C18DEE68BA89",
+  "headword": "statistic",
+  "headword_norm": "statistic",
+  "tier": 2,
+  "freq_rank": 2447,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F63028CCFFA74F114E709FFFA9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0581f1fd09302ad02fbcb59a835a50fdf38dc18a92341fe7252c03f7617cb6ff",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:39.742Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/statistic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "statistic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a single numerical item or fact collected in a statistical study",
+          "formal_hindi": {
+            "devanagari": "आंकड़ा",
+            "transliteration_simple": "aankda",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सांख्यिकीय मान",
+              "transliteration_simple": "saankhyikiy maan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टैटिस्टिक",
+              "roman": "statistic",
+              "kind": "english_loan",
+              "note": "Common in technical and academic speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "जनगणना का यह आंकड़ा बहुत चौंकाने वाला है।",
+            "hindi_transliteration_simple": "janganna ka yah aankda bahut chaunkane vala hai.",
+            "english": "This census statistic is quite surprising."
+          },
+          "usage_note": "Everyday Hindi usually uses the plural आंकड़े for collected figures."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a quantity such as the mean or standard deviation calculated from sample data",
+          "formal_hindi": {
+            "devanagari": "सांख्यिक",
+            "transliteration_simple": "saankhyik",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सांख्यिकीय मान",
+              "transliteration_simple": "saankhyikiy maan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टैटिस्टिक",
+              "roman": "statistic",
+              "kind": "english_loan",
+              "note": "Used by students and researchers for a computed value."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शोधकर्ता ने नमूने से एक सांख्यिक निकाला।",
+            "hindi_transliteration_simple": "shodhkarta ne namoone se ek saankhyik nikala.",
+            "english": "The researcher calculated a statistic from the sample."
+          },
+          "usage_note": "Technical sense; सांख्यिक is the standard formal term in statistics textbooks."
+        }
+      ],
+      "usage_note": "For everyday data figures, आंकड़ा is the natural choice; सांख्यिक is reserved for computed statistical values."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+  },
+  "revision_history": []
+}

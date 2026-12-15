@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "CCF45EF13DAF223CAF4C6350B5",
+  "headword": "normally",
+  "headword_norm": "normally",
+  "tier": 2,
+  "freq_rank": 2575,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6D911EF4E7057964E63E47490D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6bd83233862ef4f9b15865cbaa5877893c34c367a408e7873a46d9f81f4b87b4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:15.147Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:normally#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/normally",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "normally",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "under ordinary conditions; as a rule",
+          "formal_hindi": {
+            "devanagari": "सामान्यतः",
+            "transliteration_simple": "samanyatah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साधारणतः",
+              "transliteration_simple": "sadharanatah",
+              "gender": null
+            },
+            {
+              "devanagari": "आम तौर पर",
+              "transliteration_simple": "aam taur par",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अमूमन",
+              "roman": "amuman",
+              "kind": "everyday",
+              "note": "Common in spoken and informal writing."
+            },
+            {
+              "devanagari": "सामान्य तौर पर",
+              "roman": "samanya taur par",
+              "kind": "everyday",
+              "note": "Widely used in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सामान्यतः गाड़ी समय पर आ जाती है।",
+            "hindi_transliteration_simple": "samanyatah gaadi samay par aa jaati hai.",
+            "english": "Normally the bus arrives on time."
+          },
+          "usage_note": "The standard formal adverb for 'as a rule' or 'under ordinary conditions'."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "in the usual or expected way",
+          "formal_hindi": {
+            "devanagari": "सामान्य रूप से",
+            "transliteration_simple": "samanya roop se",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्वाभाविक रूप से",
+              "transliteration_simple": "svabhavik roop se",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आम तौर से",
+              "roman": "aam taur se",
+              "kind": "everyday",
+              "note": "Frequent in conversational Hindi."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह सामान्य रूप से काम कर रहा है।",
+            "hindi_transliteration_simple": "vah samanya roop se kaam kar raha hai.",
+            "english": "He is working normally."
+          },
+          "usage_note": "Used when describing that something is functioning or proceeding as expected."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

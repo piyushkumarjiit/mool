@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "1ABDA6E036156C56EE63F94346",
+  "headword": "gear",
+  "headword_norm": "gear",
+  "tier": 2,
+  "freq_rank": 3169,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "67FB2BF0FD53A78BE4B058E75F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "49d58eda45143592dbe213872e8b905c13c845d469000bae35e380bcc211f092",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:06:26.287Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:gear#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/gear",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "gear",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "equipment or items used for a particular activity, especially sports or travel",
+          "formal_hindi": {
+            "devanagari": "सामान",
+            "transliteration_simple": "saamaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपकरण",
+              "transliteration_simple": "upakaran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गियर",
+              "roman": "giyar",
+              "kind": "english_loan",
+              "note": "Common in sports and travel contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने यात्रा के लिए अपना सारा सामान बैग में रख लिया।",
+            "hindi_transliteration_simple": "usne yatra ke liye apna saara saamaan baig mein rakh liya.",
+            "english": "He packed all his gear in the bag for the trip."
+          },
+          "usage_note": "Used for equipment or belongings needed for an activity; सामान is the natural everyday formal choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a toothed wheel that transmits motion by interlocking with another wheel",
+          "formal_hindi": {
+            "devanagari": "दंत-चक्र",
+            "transliteration_simple": "dant-chakra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गियर",
+              "transliteration_simple": "giyar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गेयर",
+              "roman": "geyar",
+              "kind": "english_loan",
+              "note": "Spoken variant of the loanword, common in mechanical contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "साइकिल का दंत-चक्र घूमने पर श्रृंखला को गति देता है।",
+            "hindi_transliteration_simple": "saikil ka dant-chakra ghumne par shrankhla ko gati deta hai.",
+            "english": "The bicycle's gear wheel drives the chain when it turns."
+          },
+          "usage_note": "दंत-चक्र is the formal mechanical term; गियर is widely used in everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

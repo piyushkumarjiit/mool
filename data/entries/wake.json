@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "entry_id": "01A35F0B661AEA4112CD000E08",
+  "headword": "wake",
+  "headword_norm": "wake",
+  "tier": 2,
+  "freq_rank": 1760,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "846E48221BFAFD994CACB157EC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cf2e5bdb7d604cd58370eb0244cc409de8c7396e985008d6f549cab742d1e200",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:42:50.543Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:wake#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/wake",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "wake",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to stop sleeping, especially after being asleep",
+          "formal_hindi": {
+            "devanagari": "जागना",
+            "transliteration_simple": "jagna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उठना",
+              "transliteration_simple": "uthna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आँख खोलना",
+              "roman": "aankh kholna",
+              "kind": "everyday",
+              "note": "Literally 'to open the eyes'; common in spoken Hindi for waking up."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह रोज़ सुबह जल्दी जागता है।",
+            "hindi_transliteration_simple": "vah roz subah jaldi jagta hai.",
+            "english": "He wakes up early every morning."
+          },
+          "usage_note": "Intransitive verb for the act of waking up; often paired with 'up' in English."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to make somebody stop sleeping; to rouse from sleep",
+          "formal_hindi": {
+            "devanagari": "जगाना",
+            "transliteration_simple": "jagana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उठाना",
+              "transliteration_simple": "uthana",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "माँ ने बच्चे को धीरे से जगाया।",
+            "hindi_transliteration_simple": "maa ne bachche ko dheere se jagaya.",
+            "english": "The mother gently woke the child."
+          },
+          "usage_note": "Transitive verb; the causative counterpart of 'जागना'."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to stir up or arouse a feeling or state",
+          "formal_hindi": {
+            "devanagari": "जगाना",
+            "transliteration_simple": "jagana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उभारना",
+              "transliteration_simple": "ubharna",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसकी बातों ने पुरानी यादें जगा दीं।",
+            "hindi_transliteration_simple": "uski baaton ne purani yaadein jaga deen.",
+            "english": "His words stirred up old memories."
+          },
+          "usage_note": "Used figuratively for arousing emotions, memories, or interest."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "B370C96B868AC924E184950B99",
+  "headword": "dual",
+  "headword_norm": "dual",
+  "tier": 2,
+  "freq_rank": 4361,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E5BDC550CAD7D3D5C958B90C2C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "915f52a56bfec560b337a52063290fed0b81e685aa6a4cbfc4ca12a5af39e08e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:28:30.620Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:dual#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/dual",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "dual",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "having two parts or two equivalent components",
+          "formal_hindi": {
+            "devanagari": "दोहरा",
+            "transliteration_simple": "dohra",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दुहरा",
+              "transliteration_simple": "duhra",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ड्यूल",
+              "roman": "dual",
+              "kind": "english_loan",
+              "note": "Common in technical and product contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस यंत्र का दोहरा उपयोग है।",
+            "hindi_transliteration_simple": "is yantra ka dohra upyog hai.",
+            "english": "This device has a dual use."
+          },
+          "usage_note": "Everyday adjective for something with two parts or two functions."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "relating to a pair or to two things together",
+          "formal_hindi": {
+            "devanagari": "द्विक",
+            "transliteration_simple": "dvik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दोहरा",
+              "transliteration_simple": "dohra",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जोड़ीदार",
+              "roman": "jodidaar",
+              "kind": "everyday",
+              "note": "Spoken for paired or matching items."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "द्विक प्रणाली में दो भाग साथ काम करते हैं।",
+            "hindi_transliteration_simple": "dvik pranali mein do bhaag saath kaam karte hain.",
+            "english": "In a dual system, two parts work together."
+          },
+          "usage_note": "Formal term for paired or two-part arrangements; less common in casual speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "919669E47347705B9FE094B4BC",
+  "headword": "weed",
+  "headword_norm": "weed",
+  "tier": 2,
+  "freq_rank": 4482,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1549EE748987FA971F0CF19B14",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8055d13f0024361249bbeedf721f7f157923995b67cc93f9e2216c008c179a82",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:30:27.685Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:weed#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/weed",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "weed",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an unwanted plant growing where it is not wanted, especially in a garden or field",
+          "formal_hindi": {
+            "devanagari": "खरपतवार",
+            "transliteration_simple": "kharpatawar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खर-पतवार",
+              "transliteration_simple": "khar-patawar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "घास-फूस",
+              "roman": "ghaas-phoos",
+              "kind": "everyday",
+              "note": "Common in everyday speech for wild grass and weeds."
+            },
+            {
+              "devanagari": "खरपत",
+              "roman": "kharpata",
+              "kind": "everyday",
+              "note": "Short spoken form used in rural areas."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माली ने बगीचे से खरपतवार निकाल दिए।",
+            "hindi_transliteration_simple": "maali ne bageeche se kharpatawar nikaal diye.",
+            "english": "The gardener removed the weeds from the garden."
+          },
+          "usage_note": "Standard agricultural and gardening term for an unwanted plant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "cannabis or a drug made from plant leaves or flowers",
+          "formal_hindi": {
+            "devanagari": "गांजा",
+            "transliteration_simple": "gaanja",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भांग",
+              "transliteration_simple": "bhaang",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वीड",
+              "roman": "weed",
+              "kind": "english_loan",
+              "note": "Slang loanword used among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने उसके पास से गांजा जब्त किया।",
+            "hindi_transliteration_simple": "pulis ne uske paas se gaanja jabt kiya.",
+            "english": "The police seized cannabis from him."
+          },
+          "usage_note": "Informal slang sense; formal Hindi uses गांजा or भांग."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

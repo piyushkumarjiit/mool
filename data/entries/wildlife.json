@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "5404C8B7394653F0C82F805A5A",
+  "headword": "wildlife",
+  "headword_norm": "wildlife",
+  "tier": 2,
+  "freq_rank": 4053,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "53464EFD5C46C0153E5432D921",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f64c1a1ba56fed2f213adc92e366a825d3077f40322bd05ab352fe4a6d41d131",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:22:10.086Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:wildlife#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/wildlife",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "wildlife",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "undomesticated animals and birds living freely in nature",
+          "formal_hindi": {
+            "devanagari": "वन्य जीव-जंतु",
+            "transliteration_simple": "vanya jeev-jantu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वन्य प्राणी",
+              "transliteration_simple": "vanya praani",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वाइल्डलाइफ",
+              "roman": "wildlife",
+              "kind": "english_loan",
+              "note": "Common in urban conversation and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस अभयारण्य में वन्य जीव-जंतुओं की अनेक प्रजातियाँ रहती हैं।",
+            "hindi_transliteration_simple": "is abhayaranya mein vanya jeev-jantuon ki anek prajatiyan rahti hain.",
+            "english": "Many species of wildlife live in this sanctuary."
+          },
+          "usage_note": "Standard formal term for wild animals and birds collectively; often used in conservation and forest contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

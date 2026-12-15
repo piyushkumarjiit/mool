@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "358F357C842C93793CE14CF752",
+  "headword": "emotion",
+  "headword_norm": "emotion",
+  "tier": 2,
+  "freq_rank": 3734,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "05773CE89D16576010E2CD72E7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2839c847d990fd5cb22771e48225d6cb21c988da1f3eb3b52849df6b469c310c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:15:54.257Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:emotion#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/emotion",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "emotion",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a strong feeling such as joy, anger, fear, or sadness",
+          "formal_hindi": {
+            "devanagari": "भाव",
+            "transliteration_simple": "bhaav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मनोभाव",
+              "transliteration_simple": "manobhaav",
+              "gender": "m"
+            },
+            {
+              "devanagari": "संवेग",
+              "transliteration_simple": "sanveg",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जज़्बात",
+              "roman": "jazbaat",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, especially in emotional or poetic contexts."
+            },
+            {
+              "devanagari": "इमोशन",
+              "roman": "emotion",
+              "kind": "english_loan",
+              "note": "Frequent in urban and media speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी आँखों में गहरा भाव दिखाई दे रहा था।",
+            "hindi_transliteration_simple": "uski aankhon mein gehra bhaav dikhai de raha tha.",
+            "english": "A deep emotion was visible in her eyes."
+          },
+          "usage_note": "भाव is the broad everyday formal term; संवेग is more technical or psychological."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the emotional state or mood of a person",
+          "formal_hindi": {
+            "devanagari": "मनोदशा",
+            "transliteration_simple": "manodasha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चित्तवृत्ति",
+              "transliteration_simple": "chittavritti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मूड",
+              "roman": "mood",
+              "kind": "english_loan",
+              "note": "Very common in casual conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आज उसकी मनोदशा बहुत प्रसन्न है।",
+            "hindi_transliteration_simple": "aaj uski manodasha bahut prasann hai.",
+            "english": "Today his emotional state is very cheerful."
+          },
+          "usage_note": "मनोदशा is the standard formal term for a person's emotional state or mood."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

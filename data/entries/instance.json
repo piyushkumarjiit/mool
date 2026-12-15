@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "9C6652782EB16E9AFADD02D6DC",
+  "headword": "instance",
+  "headword_norm": "instance",
+  "tier": 2,
+  "freq_rank": 2484,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C49AA008373A3123CD56E46CA7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ec8fbb5c60c78190462faf9f2488d9170bce21e64d0deb4ddb59cc74155f1477",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:54:23.655Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:instance#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/instance",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "instance",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a single example or occurrence of something",
+          "formal_hindi": {
+            "devanagari": "उदाहरण",
+            "transliteration_simple": "udaharan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नमूना",
+              "transliteration_simple": "namuna",
+              "gender": "m"
+            },
+            {
+              "devanagari": "मिसाल",
+              "transliteration_simple": "misaal",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंस्टेंस",
+              "roman": "instance",
+              "kind": "english_loan",
+              "note": "Common in technical and computing talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह घटना धैर्य का एक अच्छा उदाहरण है।",
+            "hindi_transliteration_simple": "yah ghatna dhairya ka ek achha udaharan hai.",
+            "english": "This incident is a good instance of patience."
+          },
+          "usage_note": "The everyday sense of a single case or example; उदाहरण is the standard formal choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular case or occasion of something happening",
+          "formal_hindi": {
+            "devanagari": "प्रसंग",
+            "transliteration_simple": "prasang",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवसर",
+              "transliteration_simple": "avsar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मौका",
+              "roman": "mauka",
+              "kind": "everyday",
+              "note": "Everyday word for an occasion or case."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस प्रसंग में उसने बहुत संयम दिखाया।",
+            "hindi_transliteration_simple": "is prasang mein usne bahut sanyam dikhaya.",
+            "english": "In this instance he showed great restraint."
+          },
+          "usage_note": "Used for a specific occasion or case rather than a general example."
+        }
+      ],
+      "usage_note": "Prefer उदाहरण for an example and प्रसंग for a particular occasion; the English loanword is mostly technical."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

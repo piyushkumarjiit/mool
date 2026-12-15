@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "5176EA72B9DAE5B47FF7EEE338",
+  "headword": "lay",
+  "headword_norm": "lay",
+  "tier": 2,
+  "freq_rank": 2627,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0D14D288DCAD7DEB875DA5C07C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8700853f4f112ac00e86b86322b330502a0ff252e1ba7d409c0178bb487fe01f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:57:19.059Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:lay#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/lay",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "lay",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to put something down gently or in a flat position",
+          "formal_hindi": {
+            "devanagari": "रखना",
+            "transliteration_simple": "rakhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बिछाना",
+              "transliteration_simple": "bichhana",
+              "gender": null
+            },
+            {
+              "devanagari": "डालना",
+              "transliteration_simple": "dalna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लेटाना",
+              "roman": "letana",
+              "kind": "everyday",
+              "note": "Common when placing a person or animal down to rest."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मेज़ पर किताब रख दी।",
+            "hindi_transliteration_simple": "usne mez par kitab rakh di.",
+            "english": "She laid the book on the table."
+          },
+          "usage_note": "The most general everyday verb for placing something down; बिछाना is preferred for spreading a mat or cloth."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to establish or set out a plan, rule, or principle",
+          "formal_hindi": {
+            "devanagari": "स्थापित करना",
+            "transliteration_simple": "sthapit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निर्धारित करना",
+              "transliteration_simple": "nirdharit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तय करना",
+              "roman": "tay karna",
+              "kind": "everyday",
+              "note": "Everyday spoken equivalent for setting out a plan or rule."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समिति ने नए नियम स्थापित किए।",
+            "hindi_transliteration_simple": "samiti ne naye niyam sthapit kiye.",
+            "english": "The committee laid down new rules."
+          },
+          "usage_note": "Used in formal contexts for laying down rules, principles, or plans."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

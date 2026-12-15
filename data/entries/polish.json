@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "2091C46487D7845873AFF30E78",
+  "headword": "polish",
+  "headword_norm": "polish",
+  "tier": 2,
+  "freq_rank": 4317,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E3E80E0514126083CC6465A9B2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3877e1170df7390b2aeb9bed64350466572306695e2059438a193032b1d1d24e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:27:45.539Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:polish#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/polish",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "polish",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a substance or preparation used to make a surface shiny",
+          "formal_hindi": {
+            "devanagari": "पालिश",
+            "transliteration_simple": "palish",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पॉलिश",
+              "transliteration_simple": "polish",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रोगन",
+              "roman": "rogan",
+              "kind": "everyday",
+              "note": "Common for wood polish or varnish in household contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ पर नई पालिश चमक रही है।",
+            "hindi_transliteration_simple": "mez par nayi palish chamak rahi hai.",
+            "english": "The new polish on the table is shining."
+          },
+          "usage_note": "Standard term for a polishing substance; पॉलिश is the common naturalized spelling."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to make a surface smooth and shiny by rubbing",
+          "formal_hindi": {
+            "devanagari": "चमकाना",
+            "transliteration_simple": "chamkana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निखारना",
+              "transliteration_simple": "nikharna",
+              "gender": null
+            },
+            {
+              "devanagari": "उजला करना",
+              "transliteration_simple": "ujla karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पालिश करना",
+              "roman": "palish karna",
+              "kind": "everyday",
+              "note": "Very common spoken phrase for polishing shoes or furniture."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने जूते चमकाए।",
+            "hindi_transliteration_simple": "usne apne joote chamkae.",
+            "english": "He polished his shoes."
+          },
+          "usage_note": "चमकाना is the everyday formal verb; निखारना is slightly more literary."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "refinement and elegance in manner or performance",
+          "formal_hindi": {
+            "devanagari": "निखार",
+            "transliteration_simple": "nikhar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिष्कार",
+              "transliteration_simple": "parishkar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चमक",
+              "roman": "chamak",
+              "kind": "everyday",
+              "note": "Used figuratively for a polished style or presentation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके भाषण में निखार है।",
+            "hindi_transliteration_simple": "uske bhashan mein nikhar hai.",
+            "english": "There is polish in his speech."
+          },
+          "usage_note": "Used figuratively for refinement in speech, writing, or performance."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

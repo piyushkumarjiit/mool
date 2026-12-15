@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "CE4602FFAA99095DAF4DB3BBD8",
+  "headword": "prisoner",
+  "headword_norm": "prisoner",
+  "tier": 2,
+  "freq_rank": 3759,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "66EA87EC70A7F54274E2EF41B6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0f3d8dfac77deb3f35be8ed3d39f1007eec2259bf685c0f24b5505c9eb7f9334",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:16:22.627Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:prisoner#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/prisoner",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "prisoner",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person kept in a prison while on trial or serving a sentence",
+          "formal_hindi": {
+            "devanagari": "क़ैदी",
+            "transliteration_simple": "qaidi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कारावासी",
+              "transliteration_simple": "karavasi",
+              "gender": "m"
+            },
+            {
+              "devanagari": "बंदी",
+              "transliteration_simple": "bandi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कैदी",
+              "roman": "kaidi",
+              "kind": "everyday",
+              "note": "Common spelling without the nuqta; widely used in speech and news."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "क़ैदी को अदालत में पेश किया गया।",
+            "hindi_transliteration_simple": "qaidi ko adalat mein pesh kiya gaya.",
+            "english": "The prisoner was presented in court."
+          },
+          "usage_note": "Standard everyday term for an inmate; कारावासी is more formal and बंदी is common in news and legal contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person held against their will by another person or group",
+          "formal_hindi": {
+            "devanagari": "बंदी",
+            "transliteration_simple": "bandi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क़ैदी",
+              "transliteration_simple": "qaidi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बंधक",
+              "roman": "bandhak",
+              "kind": "everyday",
+              "note": "Common for a hostage or captive held by captors."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सैनिकों ने बंदी को सुरक्षित निकाला।",
+            "hindi_transliteration_simple": "sainikon ne bandi ko surakshit nikala.",
+            "english": "The soldiers rescued the captive safely."
+          },
+          "usage_note": "Used for captives and hostages; बंधक is often preferred when the person is held for ransom or leverage."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

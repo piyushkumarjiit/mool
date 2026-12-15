@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "1191ABFA7CA1E3CE99A1B7C87A",
+  "headword": "bite",
+  "headword_norm": "bite",
+  "tier": 2,
+  "freq_rank": 4133,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1765B084912CA6B3CE6CBEE50C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a20276218c07f33c719c689c69aeb3d12bd330da994699c6e694fad1a60b0fda",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:23:55.470Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bite#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bite",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bite",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to cut into or grip something with the teeth",
+          "formal_hindi": {
+            "devanagari": "काटना",
+            "transliteration_simple": "kaatna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दंश",
+              "transliteration_simple": "dansh",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चबाना",
+              "roman": "chabana",
+              "kind": "everyday",
+              "note": "Common for chewing or biting food."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कुत्ते ने बच्चे को काट लिया।",
+            "hindi_transliteration_simple": "kutte ne bacche ko kaat liya.",
+            "english": "The dog bit the child."
+          },
+          "usage_note": "Standard verb for biting with teeth; also used for insect stings."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a small piece of food taken into the mouth in one go",
+          "formal_hindi": {
+            "devanagari": "कौर",
+            "transliteration_simple": "kaur",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ग्रास",
+              "transliteration_simple": "graas",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "निवाला",
+              "roman": "nivala",
+              "kind": "everyday",
+              "note": "Everyday word for a morsel of food."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने रोटी का एक कौर मुँह में रखा।",
+            "hindi_transliteration_simple": "usne roti ka ek kaur munh mein rakha.",
+            "english": "He put a bite of bread into his mouth."
+          },
+          "usage_note": "Common noun for a morsel or bite of food."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a wound or mark made by teeth or a sting",
+          "formal_hindi": {
+            "devanagari": "दंश",
+            "transliteration_simple": "dansh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "काट",
+              "transliteration_simple": "kaat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डंक",
+              "roman": "dank",
+              "kind": "everyday",
+              "note": "Common for an insect sting or bite."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "साँप के दंश से उसकी जान बच गई।",
+            "hindi_transliteration_simple": "saanp ke dansh se uski jaan bach gayi.",
+            "english": "He survived the snake bite."
+          },
+          "usage_note": "Formal term for a bite wound or sting."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

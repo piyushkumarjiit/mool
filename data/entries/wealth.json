@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "20A1DC5A5CBB7B18B86CA50759",
+  "headword": "wealth",
+  "headword_norm": "wealth",
+  "tier": 2,
+  "freq_rank": 2911,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "54D5B8B2168A113070A2A70592",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e919a5dffd58f65eda95c09379ee0b0e0552dafd3e75032b1c54971cef5a59c3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:29.186Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:wealth#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/wealth",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "wealth",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large amount of money, property, or other valuable possessions",
+          "formal_hindi": {
+            "devanagari": "धन",
+            "transliteration_simple": "dhan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संपत्ति",
+              "transliteration_simple": "sampatti",
+              "gender": "f"
+            },
+            {
+              "devanagari": "दौलत",
+              "transliteration_simple": "daulat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पैसा",
+              "roman": "paisa",
+              "kind": "everyday",
+              "note": "Common in casual speech for money in general."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपना सारा धन गरीबों की सेवा में लगा दिया।",
+            "hindi_transliteration_simple": "usne apna sara dhan garibon ki seva mein laga diya.",
+            "english": "He devoted all his wealth to serving the poor."
+          },
+          "usage_note": "The standard formal noun for material riches; संपत्ति is common for property and assets."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a large amount or abundance of something",
+          "formal_hindi": {
+            "devanagari": "बहुतायत",
+            "transliteration_simple": "bahutayat",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विपुलता",
+              "transliteration_simple": "vipulta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ढेर",
+              "roman": "dher",
+              "kind": "everyday",
+              "note": "Everyday word for a heap or large quantity."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पुस्तकालय में ज्ञान का अपार भंडार है।",
+            "hindi_transliteration_simple": "is pustakalay mein gyan ka apar bhandar hai.",
+            "english": "This library holds a wealth of knowledge."
+          },
+          "usage_note": "Used for figurative abundance, as in a wealth of information or experience."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

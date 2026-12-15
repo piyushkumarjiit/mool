@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "49770A4E2271C465339231F8AC",
+  "headword": "breath",
+  "headword_norm": "breath",
+  "tier": 2,
+  "freq_rank": 2818,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BB7C6325B368D7D368DCEE94C3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "be7b97dd387de202f23eddd6bb21cb1089cbce0dafddca50b754f04d174e5b9c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:00:52.222Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:breath#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/breath",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "breath",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the air taken into and expelled from the lungs; the act of breathing",
+          "formal_hindi": {
+            "devanagari": "श्वास",
+            "transliteration_simple": "shvaas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "श्वसन",
+              "transliteration_simple": "shvasan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "साँस",
+              "roman": "saans",
+              "kind": "everyday",
+              "note": "The most common spoken word for breath in everyday conversation."
+            },
+            {
+              "devanagari": "सांस",
+              "roman": "saans",
+              "kind": "everyday",
+              "note": "Variant spelling of the everyday spoken form, widely seen in print."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "ठंडी हवा में उसकी श्वास साफ दिखाई दे रही थी।",
+            "hindi_transliteration_simple": "thandi hava mein uski shvaas saaf dikhai de rahi thi.",
+            "english": "Her breath was clearly visible in the cold air."
+          },
+          "usage_note": "Standard formal term for breathing and the air breathed; the everyday spoken form is साँस."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a single act of breathing in or out",
+          "formal_hindi": {
+            "devanagari": "श्वास",
+            "transliteration_simple": "shvaas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उच्छवास",
+              "transliteration_simple": "uchchhvaas",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "साँस",
+              "roman": "saans",
+              "kind": "everyday",
+              "note": "Used for counting individual breaths in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने गहरी श्वास ली और फिर बोलना शुरू किया।",
+            "hindi_transliteration_simple": "usne gahri shvaas li aur phir bolna shuru kiya.",
+            "english": "He took a deep breath and then began to speak."
+          },
+          "usage_note": "Used with verbs like लेना and छोड़ना to describe one breath."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a short rest or pause",
+          "formal_hindi": {
+            "devanagari": "विश्राम",
+            "transliteration_simple": "vishraam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवकाश",
+              "transliteration_simple": "avkaash",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "साँस लेना",
+              "roman": "saans lena",
+              "kind": "everyday",
+              "note": "Spoken idiom meaning to take a breather or pause."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "काम के बीच में उसे थोड़ा विश्राम चाहिए था।",
+            "hindi_transliteration_simple": "kaam ke beech mein use thoda vishraam chahiye tha.",
+            "english": "He needed a short breather in the middle of the work."
+          },
+          "usage_note": "The pause sense is usually expressed with विश्राम or the idiom साँस लेना rather than श्वास."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

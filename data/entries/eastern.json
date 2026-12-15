@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "9BAF9158B03250A7EB6711A59E",
+  "headword": "eastern",
+  "headword_norm": "eastern",
+  "tier": 2,
+  "freq_rank": 1672,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "938FB8402A5A36C7ED44F94B2F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e68c8e97ffe92d0cc04360697a33a72c7cf717625e685d25e80e0033920ad08a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:41:30.987Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:eastern#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/eastern",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "eastern",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "located in, facing, or belonging to the east",
+          "formal_hindi": {
+            "devanagari": "पूर्वी",
+            "transliteration_simple": "purvi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पूरबी",
+              "transliteration_simple": "purabi",
+              "gender": null
+            },
+            {
+              "devanagari": "पूर्वीय",
+              "transliteration_simple": "purviya",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पूरब",
+              "roman": "purab",
+              "kind": "everyday",
+              "note": "Everyday word for the east; also used adjectivally in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पूर्वी राज्यों में वर्षा अधिक होती है।",
+            "hindi_transliteration_simple": "purvi rajyon mein varsha adhik hoti hai.",
+            "english": "Rainfall is heavier in the eastern states."
+          },
+          "usage_note": "Standard adjective for the eastern side or region; पूर्वी is the most common form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "of or coming from the east, as of a wind",
+          "formal_hindi": {
+            "devanagari": "पूर्वी",
+            "transliteration_simple": "purvi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पूरबी",
+              "transliteration_simple": "purabi",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "पूर्वी हवा से मौसम ठंडा हो गया।",
+            "hindi_transliteration_simple": "purvi hava se mausam thanda ho gaya.",
+            "english": "The eastern wind made the weather cool."
+          },
+          "usage_note": "Used for winds or breezes blowing from the east."
+        }
+      ],
+      "usage_note": "Use पूर्वी for most everyday contexts; पूरबी is a common spoken variant, and पूर्वीय is more literary."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

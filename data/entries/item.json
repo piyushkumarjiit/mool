@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "C1623159432B044CDD3730A870",
+  "headword": "item",
+  "headword_norm": "item",
+  "tier": 2,
+  "freq_rank": 1680,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CD73C3E556F954226378557F03",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "080f7148c06b784d1fd38e9ccee4f3e207233527809ab0b1b57bb5b26a33dab5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:41:38.301Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:item#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/item",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "item",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a single distinct thing, especially one among a list or collection",
+          "formal_hindi": {
+            "devanagari": "मद",
+            "transliteration_simple": "mad",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रविष्टि",
+              "transliteration_simple": "pravishTi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आइटम",
+              "roman": "aaitam",
+              "kind": "english_loan",
+              "note": "Very common in lists, bills, and forms."
+            },
+            {
+              "devanagari": "चीज़",
+              "roman": "cheez",
+              "kind": "everyday",
+              "note": "General everyday word for a thing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सूची में अभी तीन मद शेष हैं।",
+            "hindi_transliteration_simple": "soochi mein abhi teen mad shesh hain.",
+            "english": "Three items still remain on the list."
+          },
+          "usage_note": "मद is the standard formal word for an entry in a list, bill, or account."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a separate point or entry in an account or record",
+          "formal_hindi": {
+            "devanagari": "प्रविष्टि",
+            "transliteration_simple": "pravishTi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मद",
+              "transliteration_simple": "mad",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आइटम",
+              "roman": "aaitam",
+              "kind": "english_loan",
+              "note": "Used in bills and receipts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बीजक में प्रत्येक प्रविष्टि स्पष्ट रूप से लिखी है।",
+            "hindi_transliteration_simple": "beejak mein pratyek pravishTi spasht roop se likhi hai.",
+            "english": "Each entry in the invoice is written clearly."
+          },
+          "usage_note": "प्रविष्टि fits a written entry in a record or account."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

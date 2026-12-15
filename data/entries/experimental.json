@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "entry_id": "74772F253472C7B04B785D648C",
+  "headword": "experimental",
+  "headword_norm": "experimental",
+  "tier": 2,
+  "freq_rank": 4365,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E31E7D30E98CF2EB4F41A88C57",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "490a823d533f2e2ea7f7c6ddf9e177ed937af0f7f041eb88929cb0ba5e22672c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:28:33.642Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:experimental#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/experimental",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "experimental",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "based on or involving tests and trials rather than established practice",
+          "formal_hindi": {
+            "devanagari": "प्रयोगात्मक",
+            "transliteration_simple": "prayogatmak",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रायोगिक",
+              "transliteration_simple": "prayogik",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वैज्ञानिकों ने नई विधि पर प्रयोगात्मक अध्ययन किया।",
+            "hindi_transliteration_simple": "vaigyanikon ne nayi vidhi par prayogatmak adhyayan kiya.",
+            "english": "The scientists conducted an experimental study on the new method."
+          },
+          "usage_note": "Standard formal adjective for work that relies on trials or tests; प्रायोगिक is a close formal variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "tentative or still being tried out, not yet final or proven",
+          "formal_hindi": {
+            "devanagari": "प्रायोगिक",
+            "transliteration_simple": "prayogik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रयोगात्मक",
+              "transliteration_simple": "prayogatmak",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह अभी प्रायोगिक चरण में है और अंतिम नहीं है।",
+            "hindi_transliteration_simple": "yah abhi prayogik charan mein hai aur antim nahin hai.",
+            "english": "This is still at an experimental stage and is not final."
+          },
+          "usage_note": "Used for plans, rules, or stages that are provisional and subject to change."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

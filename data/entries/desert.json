@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "4E5DAF62B2A6481D895B2251FB",
+  "headword": "desert",
+  "headword_norm": "desert",
+  "tier": 2,
+  "freq_rank": 3551,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BC30FC11DD70DD336D6C1D8CFD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "694ade01cd30d3a7c3057002e240f39471120b6903a486cc94030b3a40b06a0a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:12:52.805Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:desert#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/desert",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "desert",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a dry, barren region with little rainfall and sparse vegetation",
+          "formal_hindi": {
+            "devanagari": "मरुस्थल",
+            "transliteration_simple": "marusthal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रेगिस्तान",
+              "transliteration_simple": "registhan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "मरुभूमि",
+              "transliteration_simple": "marubhumi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सहरा",
+              "roman": "sahra",
+              "kind": "everyday",
+              "note": "Common in poetic and literary speech."
+            },
+            {
+              "devanagari": "वीराना",
+              "roman": "veerana",
+              "kind": "everyday",
+              "note": "Often used for a desolate stretch of land."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मरुस्थल में पानी की बहुत कमी होती है।",
+            "hindi_transliteration_simple": "marusthal mein paani ki bahut kami hoti hai.",
+            "english": "There is a great scarcity of water in the desert."
+          },
+          "usage_note": "मरुस्थल is the standard formal term; रेगिस्तान is equally common in everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

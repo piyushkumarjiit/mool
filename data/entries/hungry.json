@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "E5FF0F11E92130E4ED4D2D4BA6",
+  "headword": "hungry",
+  "headword_norm": "hungry",
+  "tier": 2,
+  "freq_rank": 3241,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9AF30E00B4023E75D9C8D63828",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a7d6944035be8c689e221708e60e452838784931b89f4d796b33ff69f1d81ab0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:07:33.241Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hungry#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/hungry",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "hungry",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "feeling the physical need to eat food",
+          "formal_hindi": {
+            "devanagari": "भूखा",
+            "transliteration_simple": "bhukha",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क्षुधित",
+              "transliteration_simple": "kshudhit",
+              "gender": null
+            },
+            {
+              "devanagari": "क्षुधातुर",
+              "transliteration_simple": "kshudhatur",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "भुक्खड़",
+              "roman": "bhukkhad",
+              "kind": "everyday",
+              "note": "Colloquial and slightly emphatic, common in informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चा भूखा है, इसलिए उसे भोजन दो।",
+            "hindi_transliteration_simple": "bachcha bhukha hai, isliye use bhojan do.",
+            "english": "The child is hungry, so give him food."
+          },
+          "usage_note": "The everyday adjective for needing food; क्षुधित and क्षुधातुर are more formal or literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "having a strong desire or eagerness for something",
+          "formal_hindi": {
+            "devanagari": "लालायित",
+            "transliteration_simple": "laalayit",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उत्सुक",
+              "transliteration_simple": "utsuk",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "भूखा",
+              "roman": "bhukha",
+              "kind": "everyday",
+              "note": "Used figuratively in phrases like सफलता के लिए भूखा."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह प्रसिद्धि के लिए लालायित है।",
+            "hindi_transliteration_simple": "vah prasiddhi ke liye laalayit hai.",
+            "english": "He is hungry for fame."
+          },
+          "usage_note": "Figurative sense; formal Hindi prefers लालायित or उत्सुक rather than भूखा."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

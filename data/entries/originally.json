@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "259A9EAD06BF85D3CE6ACF3916",
+  "headword": "originally",
+  "headword_norm": "originally",
+  "tier": 2,
+  "freq_rank": 2032,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E2B8AC3D78940D8B086457C560",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cfc31bc71fa5a8c1afb1129f0f5eb063a6f85f817e73eeb3dddfc174e6c20b3f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:31.261Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:originally#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/originally",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "originally",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "at first; in the beginning",
+          "formal_hindi": {
+            "devanagari": "मूलतः",
+            "transliteration_simple": "moolatah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मूल रूप से",
+              "transliteration_simple": "mool roop se",
+              "gender": null
+            },
+            {
+              "devanagari": "बुनियादी तौर पर",
+              "transliteration_simple": "buniyaadi taur par",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "असल में",
+              "roman": "asal mein",
+              "kind": "everyday",
+              "note": "Common in speech for 'actually' or 'in fact', often overlapping with 'originally'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह भवन मूलतः एक विद्यालय था।",
+            "hindi_transliteration_simple": "yah bhavan moolatah ek vidyalay tha.",
+            "english": "This building was originally a school."
+          },
+          "usage_note": "Standard formal adverb for stating what something was at first."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "in an original or fresh manner, not copied",
+          "formal_hindi": {
+            "devanagari": "मौलिक रूप से",
+            "transliteration_simple": "maulik roop se",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "नए तरीके से",
+              "roman": "naye tareeke se",
+              "kind": "everyday",
+              "note": "Everyday phrasing for doing something in a new way."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने यह गीत मौलिक रूप से लिखा है।",
+            "hindi_transliteration_simple": "usne yah geet maulik roop se likha hai.",
+            "english": "She has written this song originally."
+          },
+          "usage_note": "Used when stressing that something is created freshly rather than derived."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

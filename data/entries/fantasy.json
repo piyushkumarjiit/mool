@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "5C9504E0C916CB4C0767C5494D",
+  "headword": "fantasy",
+  "headword_norm": "fantasy",
+  "tier": 2,
+  "freq_rank": 2832,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BCA7A672F4DE3DDC6FE65C2E55",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8b4fd51b46fc2acf360bf9689588f20ebe67a8e74d9c0dea17892f427f74774f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:01:00.045Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fantasy#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fantasy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fantasy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a pleasant imagined scenario or daydream, often unrealistic",
+          "formal_hindi": {
+            "devanagari": "कल्पना",
+            "transliteration_simple": "kalpana",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कल्पित कथा",
+              "transliteration_simple": "kalpit katha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फंतासी",
+              "roman": "fantasi",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for imaginative or fictional scenarios."
+            },
+            {
+              "devanagari": "फैंटेसी",
+              "roman": "fainte-si",
+              "kind": "english_loan",
+              "note": "Loanword spelling often used in media and entertainment contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी कल्पना में एक सुंदर संसार बसा हुआ था।",
+            "hindi_transliteration_simple": "uski kalpana mein ek sundar sansar basa hua tha.",
+            "english": "A beautiful world lived in his imagination."
+          },
+          "usage_note": "Used for an imagined or daydreamed situation; the loanword is common in casual speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a literary or film genre featuring magic, imaginary worlds, and supernatural elements",
+          "formal_hindi": {
+            "devanagari": "फंतासी",
+            "transliteration_simple": "fantasi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फैंटेसी",
+              "transliteration_simple": "fainte-si",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फैन्टेसी",
+              "roman": "faintesi",
+              "kind": "english_loan",
+              "note": "Alternate loanword spelling seen in entertainment listings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह उपन्यास फंतासी विधा का एक अच्छा उदाहरण है।",
+            "hindi_transliteration_simple": "yah upanyas fantasi vidha ka ek achha udaharan hai.",
+            "english": "This novel is a good example of the fantasy genre."
+          },
+          "usage_note": "Standard for the genre label in books, films, and games; the loanword is widely understood."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

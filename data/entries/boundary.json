@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "6AB54D4D9423DA28C4CBF50E65",
+  "headword": "boundary",
+  "headword_norm": "boundary",
+  "tier": 2,
+  "freq_rank": 4571,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C67E2AA52DF737D1AAE2FAAA1D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ff55cce2d303feab26b43c9525cdb6edea934a2e676c5a6df4820a29cb43f0a8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:31:52.595Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:boundary#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/boundary",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "boundary",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a line or limit that separates two areas or marks the edge of something",
+          "formal_hindi": {
+            "devanagari": "सीमा",
+            "transliteration_simple": "seema",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सरहद",
+              "transliteration_simple": "sarhad",
+              "gender": "f"
+            },
+            {
+              "devanagari": "दायरा",
+              "transliteration_simple": "dayra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाउंड्री",
+              "roman": "boundary",
+              "kind": "english_loan",
+              "note": "Common in sports and informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों गाँवों के बीच की सीमा नदी के किनारे तय की गई है।",
+            "hindi_transliteration_simple": "dono gaon ke beech ki seema nadi ke kinare tay ki gayi hai.",
+            "english": "The boundary between the two villages is fixed along the river."
+          },
+          "usage_note": "Standard formal term for a dividing line or limit; also used for personal or abstract limits."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "in cricket, a hit that reaches or crosses the edge of the field, scoring four or six runs",
+          "formal_hindi": {
+            "devanagari": "बाउंड्री",
+            "transliteration_simple": "boundary",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "चौका",
+              "roman": "chauka",
+              "kind": "everyday",
+              "note": "Common for a four-run boundary hit."
+            },
+            {
+              "devanagari": "छक्का",
+              "roman": "chhakka",
+              "kind": "everyday",
+              "note": "Common for a six-run boundary hit."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बल्लेबाज़ ने गेंद को मैदान की सीमा के बाहर भेजकर बाउंड्री बनाई।",
+            "hindi_transliteration_simple": "ballebaaz ne gend ko maidan ki seema ke bahar bhejkar boundary banai.",
+            "english": "The batter hit the ball past the field boundary to score a boundary."
+          },
+          "usage_note": "Naturalized loanword used in cricket commentary; the formal term सीमा refers to the field edge, while बाउंड्री often refers to the scoring hit."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "542DD83E813878CE195A46FF2A",
+  "headword": "friendship",
+  "headword_norm": "friendship",
+  "tier": 2,
+  "freq_rank": 3624,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BA548E0CD3B6CDB07057B9FF29",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1a590554a24eb6d67773acbd339b975755e27942137aa5cf15ddab88e56425eb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:14:07.274Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:friendship#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/friendship",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "friendship",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the relationship between friends; the state of being friends",
+          "formal_hindi": {
+            "devanagari": "मित्रता",
+            "transliteration_simple": "mitrata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मिताई",
+              "transliteration_simple": "mitai",
+              "gender": "f"
+            },
+            {
+              "devanagari": "बंधुता",
+              "transliteration_simple": "bandhuta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दोस्ती",
+              "roman": "dosti",
+              "kind": "everyday",
+              "note": "The most common spoken word for friendship."
+            },
+            {
+              "devanagari": "दोस्तदारी",
+              "roman": "dostdari",
+              "kind": "everyday",
+              "note": "Common in informal conversation, especially in northern India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उनकी मित्रता बचपन से चली आ रही है।",
+            "hindi_transliteration_simple": "unki mitrata bachpan se chali aa rahi hai.",
+            "english": "Their friendship has continued since childhood."
+          },
+          "usage_note": "Standard formal term for friendship; दोस्ती is the everyday spoken equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a feeling of mutual affection and goodwill between friends",
+          "formal_hindi": {
+            "devanagari": "स्नेह",
+            "transliteration_simple": "sneh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रेम",
+              "transliteration_simple": "prem",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्यार",
+              "roman": "pyaar",
+              "kind": "everyday",
+              "note": "Everyday word for affection or love."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मित्रों के बीच स्नेह और विश्वास होना चाहिए।",
+            "hindi_transliteration_simple": "mitron ke beech sneh aur vishwas hona chahiye.",
+            "english": "There should be affection and trust between friends."
+          },
+          "usage_note": "Used for the affectionate feeling within a friendship; broader than the relationship itself."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

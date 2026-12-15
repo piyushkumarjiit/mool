@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "entry_id": "0ACE582A642E64D1ADD91B60FC",
+  "headword": "threat",
+  "headword_norm": "threat",
+  "tier": 2,
+  "freq_rank": 2450,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5FFBCAEB280121B67FF03B8FDE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f647c766ed76f8e7a3cb7bce51b62a79547bc0ccb898e3de44cc0895daf67a3b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:45.336Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:threat#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/threat",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "threat",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a statement or sign that someone will harm or punish you",
+          "formal_hindi": {
+            "devanagari": "धमकी",
+            "transliteration_simple": "dhamki",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "त्रास",
+              "transliteration_simple": "traas",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "धौंस",
+              "roman": "dhauns",
+              "kind": "everyday",
+              "note": "Common in speech for a show of intimidation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मुझे नुकसान पहुंचाने की धमकी दी।",
+            "hindi_transliteration_simple": "usne mujhe nuksaan pahunchane ki dhamki di.",
+            "english": "He threatened to harm me."
+          },
+          "usage_note": "The everyday word for a warning of harm; pairs naturally with the verb देना."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a sign that something bad or dangerous may happen",
+          "formal_hindi": {
+            "devanagari": "ख़तरा",
+            "transliteration_simple": "khatra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ख़ौफ़",
+              "transliteration_simple": "khauf",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डर",
+              "roman": "dar",
+              "kind": "everyday",
+              "note": "Everyday word for fear or a sense of danger."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाढ़ से फसलों को ख़तरा है।",
+            "hindi_transliteration_simple": "baadh se faslon ko khatra hai.",
+            "english": "The crops are under threat from the flood."
+          },
+          "usage_note": "Used for an impending danger rather than a spoken warning."
+        }
+      ],
+      "usage_note": "Distinguish the spoken warning sense (धमकी) from the sense of looming danger (ख़तरा)."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

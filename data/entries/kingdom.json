@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "entry_id": "42F22F83E5C2281956F5A33441",
+  "headword": "kingdom",
+  "headword_norm": "kingdom",
+  "tier": 2,
+  "freq_rank": 2339,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DD6401AA7B69770198369C2307",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "38fa60abaed11e34a018b193e6338f5bfcf35fee9358d1ea8172be55b0ef7711",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:52:20.864Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:kingdom#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/kingdom",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "kingdom",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a country or realm ruled by a king or queen",
+          "formal_hindi": {
+            "devanagari": "राज्य",
+            "transliteration_simple": "rajya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साम्राज्य",
+              "transliteration_simple": "samrajya",
+              "gender": "m"
+            },
+            {
+              "devanagari": "रियासत",
+              "transliteration_simple": "riyasat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रजवाड़ा",
+              "roman": "rajwada",
+              "kind": "everyday",
+              "note": "Common in older or regional speech for a princely state."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्राचीन राज्य में एक बुद्धिमान राजा शासन करता था।",
+            "hindi_transliteration_simple": "prachin rajya mein ek buddhiman raja shasan karta tha.",
+            "english": "A wise king ruled in the ancient kingdom."
+          },
+          "usage_note": "राज्य is the standard formal term for a kingdom or state; साम्राज्य often suggests a larger empire."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a sphere or domain in which something is dominant",
+          "formal_hindi": {
+            "devanagari": "क्षेत्र",
+            "transliteration_simple": "kshetra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "राज्य",
+              "transliteration_simple": "rajya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वह ज्ञान के क्षेत्र में अपना स्थान रखता है।",
+            "hindi_transliteration_simple": "vah gyan ke kshetra mein apna sthan rakhta hai.",
+            "english": "He holds his place in the kingdom of knowledge."
+          },
+          "usage_note": "In figurative use, क्षेत्र or राज्य conveys a domain of influence or activity."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a major taxonomic rank below domain and above phylum",
+          "formal_hindi": {
+            "devanagari": "जगत",
+            "transliteration_simple": "jagat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "जंतु जगत में अनेक प्रकार के प्राणी आते हैं।",
+            "hindi_transliteration_simple": "jantu jagat mein anek prakar ke prani aate hain.",
+            "english": "Many kinds of creatures belong to the animal kingdom."
+          },
+          "usage_note": "जगत is the standard Hindi term for the biological kingdom rank."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

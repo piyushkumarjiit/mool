@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "C779A9C9E725B6E604269D8512",
+  "headword": "marine",
+  "headword_norm": "marine",
+  "tier": 2,
+  "freq_rank": 2782,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "096B77B81546D6B505D78FC4ED",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "923b47370a0a1fa2a18a86279e394ff28bfd74837a2e5bc58be626a857624145",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:00:12.954Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:marine#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/marine",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "marine",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the sea or found in the sea",
+          "formal_hindi": {
+            "devanagari": "समुद्री",
+            "transliteration_simple": "samudri",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समुद्रिय",
+              "transliteration_simple": "samudriya",
+              "gender": null
+            },
+            {
+              "devanagari": "दरियाई",
+              "transliteration_simple": "dariyaai",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मैरीन",
+              "roman": "marine",
+              "kind": "english_loan",
+              "note": "Common in phrases like marine biology and marine engineering."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समुद्री जीवों की रक्षा करना आवश्यक है।",
+            "hindi_transliteration_simple": "samudri jivon ki raksha karna aavashyak hai.",
+            "english": "Protecting marine life is essential."
+          },
+          "usage_note": "The standard adjective for sea-related things; समुद्री is the most common form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "relating to shipping or naval forces",
+          "formal_hindi": {
+            "devanagari": "जहाज़ी",
+            "transliteration_simple": "jahazi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नौसैनिक",
+              "transliteration_simple": "nausainik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मैरीन",
+              "roman": "marine",
+              "kind": "english_loan",
+              "note": "Used in official and military contexts, e.g. marine corps."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "जहाज़ी व्यापार देश की अर्थव्यवस्था के लिए महत्वपूर्ण है।",
+            "hindi_transliteration_simple": "jahazi vyapar desh ki arthavyavastha ke liye mahatvapurn hai.",
+            "english": "Maritime trade is important for the country's economy."
+          },
+          "usage_note": "Used for shipping and naval matters; नौसैनिक is more specific to naval forces."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a member of a naval infantry force",
+          "formal_hindi": {
+            "devanagari": "नौसैनिक",
+            "transliteration_simple": "nausainik",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मैरीन",
+              "roman": "marine",
+              "kind": "english_loan",
+              "note": "Common in news and military contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नौसैनिक ने अपने देश की रक्षा की।",
+            "hindi_transliteration_simple": "nausainik ne apne desh ki raksha ki.",
+            "english": "The marine defended his country."
+          },
+          "usage_note": "Refers to a soldier trained for naval infantry; the loanword मैरीन is also widely used."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

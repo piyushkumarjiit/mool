@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "CE3B1D6DF8279DF9E1852C286F",
+  "headword": "quarter",
+  "headword_norm": "quarter",
+  "tier": 2,
+  "freq_rank": 1915,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F921DBB3EF60ED5FEEB48733F4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "779bf1ba58f839d83ed1827a3fc2dad31ce344cce7fa9247957d6d8c9c354a13",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:32.052Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:quarter#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/quarter",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "quarter",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "one of four equal parts of something",
+          "formal_hindi": {
+            "devanagari": "चौथाई",
+            "transliteration_simple": "chauthai",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चतुर्थांश",
+              "transliteration_simple": "chaturthansh",
+              "gender": "m"
+            },
+            {
+              "devanagari": "चौथा भाग",
+              "transliteration_simple": "chautha bhaag",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्वॉर्टर",
+              "roman": "quarter",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for time and measurements."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने केक का चौथाई हिस्सा अपने मित्र को दिया।",
+            "hindi_transliteration_simple": "usne kek ka chauthai hissa apne mitra ko diya.",
+            "english": "He gave a quarter of the cake to his friend."
+          },
+          "usage_note": "The everyday word for a fourth part; चतुर्थांश is more formal or technical."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a period of three months, especially as a division of a year",
+          "formal_hindi": {
+            "devanagari": "तिमाही",
+            "transliteration_simple": "timaahi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "त्रैमासिक",
+              "transliteration_simple": "traimaasik",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्वॉर्टर",
+              "roman": "quarter",
+              "kind": "english_loan",
+              "note": "Frequent in business and academic contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने इस तिमाही में अच्छा लाभ कमाया।",
+            "hindi_transliteration_simple": "kampani ne is timaahi mein achha laabh kamaya.",
+            "english": "The company earned a good profit this quarter."
+          },
+          "usage_note": "तिमाही is the standard term for a three-month period; त्रैमासिक is also used, often adjectivally."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a coin worth one fourth of a rupee or a similar unit",
+          "formal_hindi": {
+            "devanagari": "पाव",
+            "transliteration_simple": "paav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पौआ",
+              "transliteration_simple": "pauaa",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चौथाई",
+              "roman": "chauthai",
+              "kind": "everyday",
+              "note": "Used loosely for a quarter of a rupee in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुराने समय में एक पाव का सिक्का चलता था।",
+            "hindi_transliteration_simple": "purane samay mein ek paav ka sikka chalta tha.",
+            "english": "In older times, a quarter-rupee coin was in circulation."
+          },
+          "usage_note": "पाव is the traditional term for a quarter of a rupee; पौआ is a variant form."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

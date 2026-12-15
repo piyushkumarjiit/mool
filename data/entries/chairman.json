@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "95BC84DF5370FAFEB808CAD54E",
+  "headword": "chairman",
+  "headword_norm": "chairman",
+  "tier": 2,
+  "freq_rank": 1611,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "475154A208F51F6B3455DD142E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6c5e3d220a84511dab3a94ef3f20cb3622064dc937f54ab6002176f2c95fdace",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:34:18.301Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:chairman#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/chairman",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "chairman",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the person who presides over a meeting or committee",
+          "formal_hindi": {
+            "devanagari": "सभापति",
+            "transliteration_simple": "sabhapati",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सभाध्यक्ष",
+              "transliteration_simple": "sabhadhyaksh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चेयरमैन",
+              "roman": "chairman",
+              "kind": "english_loan",
+              "note": "Widely used in offices and news reports."
+            },
+            {
+              "devanagari": "सदर",
+              "roman": "sadar",
+              "kind": "everyday",
+              "note": "Common in colloquial speech, especially in northern India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सभापति ने बैठक की अध्यक्षता की।",
+            "hindi_transliteration_simple": "sabhapati ne baithak ki adhyakshta ki.",
+            "english": "The chairman presided over the meeting."
+          },
+          "usage_note": "Standard formal term for the presiding officer of a meeting or committee."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the head of a company board, committee, or other formal body",
+          "formal_hindi": {
+            "devanagari": "अध्यक्ष",
+            "transliteration_simple": "adhyaksh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सभापति",
+              "transliteration_simple": "sabhapati",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चेयरमैन",
+              "roman": "chairman",
+              "kind": "english_loan",
+              "note": "Very common for corporate and organizational heads."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी के अध्यक्ष ने नई योजना की घोषणा की।",
+            "hindi_transliteration_simple": "kampani ke adhyaksh ne nayi yojana ki ghoshna ki.",
+            "english": "The chairman of the company announced a new plan."
+          },
+          "usage_note": "General formal term for the head of a board or organization."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

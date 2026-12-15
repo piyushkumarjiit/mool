@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "FB7126DB376CF11EF60A2EE780",
+  "headword": "tear",
+  "headword_norm": "tear",
+  "tier": 2,
+  "freq_rank": 3134,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "ABF1D369C20F74139C2B311369",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "16fa442578c3fcf31f5794d2b33f3f91316d2c059eddde5fbba2b2982aa560c5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:06:00.157Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tear#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tear",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tear",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to pull apart or rip a solid material by force",
+          "formal_hindi": {
+            "devanagari": "फाड़ना",
+            "transliteration_simple": "phaadna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चीरना",
+              "transliteration_simple": "cheerna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फाड़ डालना",
+              "roman": "phaad daalna",
+              "kind": "everyday",
+              "note": "Emphatic everyday form meaning to rip completely."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे ने कागज़ को दो टुकड़ों में फाड़ दिया।",
+            "hindi_transliteration_simple": "bachche ne kaagaz ko do tukdon mein phaad diya.",
+            "english": "The child tore the paper into two pieces."
+          },
+          "usage_note": "Standard verb for physically ripping or tearing material."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a drop of fluid from the eye; a teardrop",
+          "formal_hindi": {
+            "devanagari": "आँसू",
+            "transliteration_simple": "aansu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अश्रु",
+              "transliteration_simple": "ashru",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आंसू",
+              "roman": "aansu",
+              "kind": "everyday",
+              "note": "Common spelling variant widely used in everyday writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी आँखों से आँसू बहने लगे।",
+            "hindi_transliteration_simple": "uski aankhon se aansu bahne lage.",
+            "english": "Tears began to flow from her eyes."
+          },
+          "usage_note": "Everyday noun for a teardrop; अश्रु is the more formal or literary variant."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a hole or split made by tearing",
+          "formal_hindi": {
+            "devanagari": "फटन",
+            "transliteration_simple": "phatan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दरार",
+              "transliteration_simple": "daraar",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फटा हुआ हिस्सा",
+              "roman": "phata hua hissa",
+              "kind": "everyday",
+              "note": "Descriptive everyday phrase for a torn part."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कपड़े में एक बड़ा फटन दिखाई दे रहा है।",
+            "hindi_transliteration_simple": "kapde mein ek bada phatan dikhai de raha hai.",
+            "english": "A large tear is visible in the cloth."
+          },
+          "usage_note": "Used for the resulting split or opening; दरार is common for cracks."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "CCDAB7ED9017418F39D7A435E3",
+  "headword": "genetic",
+  "headword_norm": "genetic",
+  "tier": 2,
+  "freq_rank": 3943,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AFC451DB5E556702AD6791AEA9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "bd86696ef2b7f746265b6476604e64ae2a59251fbc862040013bbbd1ada31d73",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:20:09.477Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:genetic#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/genetic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "genetic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to genes or heredity",
+          "formal_hindi": {
+            "devanagari": "आनुवंशिक",
+            "transliteration_simple": "aanuvanshik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुवांशिक",
+              "transliteration_simple": "anuvanshik",
+              "gender": null
+            },
+            {
+              "devanagari": "वंशागत",
+              "transliteration_simple": "vanshaagat",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जेनेटिक",
+              "roman": "genetic",
+              "kind": "english_loan",
+              "note": "Common in urban speech and media."
+            },
+            {
+              "devanagari": "पैतृक",
+              "roman": "paitrik",
+              "kind": "everyday",
+              "note": "Used for traits inherited from ancestors."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह रोग आनुवंशिक कारणों से होता है।",
+            "hindi_transliteration_simple": "yah rog aanuvanshik kaaranon se hota hai.",
+            "english": "This disease is caused by genetic factors."
+          },
+          "usage_note": "Standard formal adjective for biological inheritance; आनुवंशिक is the most widely used spelling."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "caused by or determined by genes",
+          "formal_hindi": {
+            "devanagari": "जीनी",
+            "transliteration_simple": "jeenee",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आनुवंशिक",
+              "transliteration_simple": "aanuvanshik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जेनेटिक",
+              "roman": "genetic",
+              "kind": "english_loan",
+              "note": "Frequently used in scientific and everyday discussion."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बीमारी जीनी दोष के कारण है।",
+            "hindi_transliteration_simple": "uski beemari jeenee dosh ke kaaran hai.",
+            "english": "His illness is due to a genetic defect."
+          },
+          "usage_note": "जीनी is used when emphasizing causation by genes; आनुवंशिक is broader."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

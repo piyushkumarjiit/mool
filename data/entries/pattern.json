@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "3BB6FEB96F4B1F5CEFCFE824B6",
+  "headword": "pattern",
+  "headword_norm": "pattern",
+  "tier": 2,
+  "freq_rank": 2633,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D351505A93E93B1CD571DBB33E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3bed8a04d273f317a9c4970325d9c8135bb53528d9a30299a326fabbee470f2f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:57:30.168Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:pattern#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/pattern",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "pattern",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a repeated or regular arrangement of shapes, colours, or events",
+          "formal_hindi": {
+            "devanagari": "नमूना",
+            "transliteration_simple": "namuna",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रतिरूप",
+              "transliteration_simple": "pratirup",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पैटर्न",
+              "roman": "pattern",
+              "kind": "english_loan",
+              "note": "Very common in urban speech for designs and recurring trends."
+            },
+            {
+              "devanagari": "ढंग",
+              "roman": "dhang",
+              "kind": "everyday",
+              "note": "Used loosely for a way or style of doing something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस कपड़े पर सुंदर नमूना बना हुआ है।",
+            "hindi_transliteration_simple": "is kapde par sundar namuna bana hua hai.",
+            "english": "This cloth has a beautiful pattern on it."
+          },
+          "usage_note": "Standard term for a decorative design or a recurring arrangement."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a model or example that serves as a guide for making or copying something",
+          "formal_hindi": {
+            "devanagari": "आदर्श",
+            "transliteration_simple": "aadarsh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उदाहरण",
+              "transliteration_simple": "udaharan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पैटर्न",
+              "roman": "pattern",
+              "kind": "english_loan",
+              "note": "Common in technical and tailoring contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दर्जी ने कुर्ते का आदर्श कागज पर बनाया।",
+            "hindi_transliteration_simple": "darji ne kurte ka aadarsh kagaz par banaya.",
+            "english": "The tailor drew the pattern for the kurta on paper."
+          },
+          "usage_note": "Used for a model or template followed when making something."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

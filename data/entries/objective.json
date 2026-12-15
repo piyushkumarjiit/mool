@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "1B7E1F3B38E67EDA416F58FBEF",
+  "headword": "objective",
+  "headword_norm": "objective",
+  "tier": 2,
+  "freq_rank": 3821,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "160530393B35AEFFC07B56208C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e1dcfcfc381d3bdddebb64119e8b2688d467234c950fd4954b480359254c1268",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:17:45.025Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:objective#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/objective",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "objective",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "not influenced by personal feelings or bias; based on facts",
+          "formal_hindi": {
+            "devanagari": "वस्तुनिष्ठ",
+            "transliteration_simple": "vastunishth",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "निष्पक्ष",
+              "roman": "nishpaksh",
+              "kind": "everyday",
+              "note": "Commonly used for fair or unbiased judgment."
+            },
+            {
+              "devanagari": "ऑब्जेक्टिव",
+              "roman": "objective",
+              "kind": "english_loan",
+              "note": "Frequent in urban and academic speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "निर्णय लेते समय वस्तुनिष्ठ दृष्टिकोण रखना चाहिए।",
+            "hindi_transliteration_simple": "nirnay lete samay vastunishth drishtikon rakhna chahiye.",
+            "english": "One should maintain an objective viewpoint when making a decision."
+          },
+          "usage_note": "Standard formal adjective for unbiased, fact-based judgment."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a goal or aim that one is trying to achieve",
+          "formal_hindi": {
+            "devanagari": "लक्ष्य",
+            "transliteration_simple": "lakshya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्देश्य",
+              "transliteration_simple": "uddeshya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मकसद",
+              "roman": "maksad",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for aim or purpose."
+            },
+            {
+              "devanagari": "ऑब्जेक्टिव",
+              "roman": "objective",
+              "kind": "english_loan",
+              "note": "Used in formal and academic contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमारा मुख्य लक्ष्य समय पर काम पूरा करना है।",
+            "hindi_transliteration_simple": "hamara mukhya lakshya samay par kaam pura karna hai.",
+            "english": "Our main objective is to finish the work on time."
+          },
+          "usage_note": "Standard formal noun for a goal or target."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

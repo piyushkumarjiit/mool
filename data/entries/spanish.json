@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "entry_id": "7D1170CB64249F73C5E5CBEE7D",
+  "headword": "spanish",
+  "headword_norm": "spanish",
+  "tier": 2,
+  "freq_rank": 1872,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6727BAF19BCA744EE0D8C11308",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "92dd2f4be3b9f141b47259a2ab29c2a7a7f5962fb9cb89213200071762466e3e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:49.488Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:spanish#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/spanish",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "spanish",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the language spoken in Spain and much of Latin America",
+          "formal_hindi": {
+            "devanagari": "स्पेनी भाषा",
+            "transliteration_simple": "speni bhasha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्पेनिश",
+              "transliteration_simple": "spenish",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्पेनी",
+              "roman": "speni",
+              "kind": "everyday",
+              "note": "Short everyday form used when the context makes 'language' clear."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह स्पेनी भाषा सीख रहा है।",
+            "hindi_transliteration_simple": "vah speni bhasha seekh raha hai.",
+            "english": "He is learning the Spanish language."
+          },
+          "usage_note": "Use the full form स्पेनी भाषा when clarity is needed; स्पेनिश is also widely understood."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person from Spain",
+          "formal_hindi": {
+            "devanagari": "स्पेनवासी",
+            "transliteration_simple": "spenvasi",
+            "gender": "mf"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्पेन-वासी",
+              "transliteration_simple": "spen-vasi",
+              "gender": "mf"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्पेनी",
+              "roman": "speni",
+              "kind": "everyday",
+              "note": "Common spoken shorthand for a Spanish person."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "एक स्पेनवासी पर्यटक हमारे शहर में आया।",
+            "hindi_transliteration_simple": "ek spenvasi paryatak hamare shahar mein aaya.",
+            "english": "A Spanish tourist came to our city."
+          },
+          "usage_note": "Gender-neutral in form; context or a following noun clarifies the person."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "relating to Spain, its people, or its language",
+          "formal_hindi": {
+            "devanagari": "स्पेनी",
+            "transliteration_simple": "speni",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्पेनिश",
+              "transliteration_simple": "spenish",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने स्पेनी संगीत सुना।",
+            "hindi_transliteration_simple": "usne speni sangeet suna.",
+            "english": "She listened to Spanish music."
+          },
+          "usage_note": "Used before a noun to describe something connected with Spain."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

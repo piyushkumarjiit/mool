@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "35316FA5884C2127E4481CCA94",
+  "headword": "meat",
+  "headword_norm": "meat",
+  "tier": 2,
+  "freq_rank": 2300,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "49FDDB3E8D401BD2582CD3772F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7af6d64eeb46b23c26307120a2dc13562c56649c2b90112bdae5bd580d9f77b0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:52:06.337Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:meat#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/meat",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "meat",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the flesh of an animal eaten as food",
+          "formal_hindi": {
+            "devanagari": "मांस",
+            "transliteration_simple": "maans",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गोश्त",
+              "transliteration_simple": "gosht",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मीट",
+              "roman": "meet",
+              "kind": "english_loan",
+              "note": "Common in urban speech and on menus."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह प्रतिदिन मांस नहीं खाता।",
+            "hindi_transliteration_simple": "vah pratidin maans nahin khata.",
+            "english": "He does not eat meat every day."
+          },
+          "usage_note": "Standard everyday term for animal flesh used as food."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a plant-based food made to taste and feel like animal meat",
+          "formal_hindi": {
+            "devanagari": "मांस",
+            "transliteration_simple": "maans",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मीट",
+              "roman": "meet",
+              "kind": "english_loan",
+              "note": "Used for imitation meat products in urban contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाजार में पौधों से बना मांस मिलता है।",
+            "hindi_transliteration_simple": "bazaar mein paudhon se bana maans milta hai.",
+            "english": "Plant-based meat is available in the market."
+          },
+          "usage_note": "Used with a qualifier such as plant-based; the same word as the animal-flesh sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

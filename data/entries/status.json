@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "DBC192A9F3249A93C04CFA11C9",
+  "headword": "status",
+  "headword_norm": "status",
+  "tier": 2,
+  "freq_rank": 1397,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "88CE748A1AD60C99C09EECBB56",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fa95a2acb9f9d7265f34106f463fd207a4e401b33396f9695e58009ab422142d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:30:44.655Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:status#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/status",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "status",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person's social position or standing relative to others",
+          "formal_hindi": {
+            "devanagari": "प्रतिष्ठा",
+            "transliteration_simple": "pratishtha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्थिति",
+              "transliteration_simple": "sthiti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टेटस",
+              "roman": "status",
+              "kind": "english_loan",
+              "note": "Very common in urban speech for social standing."
+            },
+            {
+              "devanagari": "रुतबा",
+              "roman": "rutba",
+              "kind": "everyday",
+              "note": "Common everyday word for rank or prestige."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समाज में उसकी प्रतिष्ठा बहुत ऊँची है।",
+            "hindi_transliteration_simple": "samaj mein uski pratishtha bahut oonchi hai.",
+            "english": "Her standing in society is very high."
+          },
+          "usage_note": "Use for social rank or prestige; स्थिति is broader and also covers state or situation."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the current state or situation of something",
+          "formal_hindi": {
+            "devanagari": "स्थिति",
+            "transliteration_simple": "sthiti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवस्था",
+              "transliteration_simple": "avastha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टेटस",
+              "roman": "status",
+              "kind": "english_loan",
+              "note": "Common in phrases like order status or delivery status."
+            },
+            {
+              "devanagari": "हाल",
+              "roman": "haal",
+              "kind": "everyday",
+              "note": "Everyday word for current condition."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया मेरे आवेदन की स्थिति बताइए।",
+            "hindi_transliteration_simple": "kripya mere aavedan ki sthiti bataiye.",
+            "english": "Please tell me the status of my application."
+          },
+          "usage_note": "Standard formal term for the state or progress of a matter."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

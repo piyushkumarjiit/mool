@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "E3EE13EF0501913E8F44A04F6D",
+  "headword": "chair",
+  "headword_norm": "chair",
+  "tier": 2,
+  "freq_rank": 2015,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A272DFD0F84C451EDB42640D32",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "53844bd990f7252e5ffe1566a4c8119b8bff83316e3564655d48ca155438af4d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:19.588Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:chair#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/chair",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "chair",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a piece of furniture for one person to sit on, with a back and legs",
+          "formal_hindi": {
+            "devanagari": "कुर्सी",
+            "transliteration_simple": "kursi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आराम पीठिका",
+              "transliteration_simple": "aaram pithika",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चेयर",
+              "roman": "chair",
+              "kind": "english_loan",
+              "note": "Common in urban and informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कमरे में एक लकड़ी की कुर्सी रखी है।",
+            "hindi_transliteration_simple": "kamre mein ek lakdi ki kursi rakhi hai.",
+            "english": "There is a wooden chair in the room."
+          },
+          "usage_note": "The everyday word for a seat with a back; कुर्सी is standard and widely used."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the person who leads a meeting or organization",
+          "formal_hindi": {
+            "devanagari": "सभापति",
+            "transliteration_simple": "sabhapati",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अध्यक्ष",
+              "transliteration_simple": "adhyaksh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चेयरमैन",
+              "roman": "chairman",
+              "kind": "english_loan",
+              "note": "Very common in organizational contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सभापति ने बैठक की अध्यक्षता की।",
+            "hindi_transliteration_simple": "sabhapati ne baithak ki adhyakshta ki.",
+            "english": "The chair presided over the meeting."
+          },
+          "usage_note": "Used for the presiding officer of a meeting or committee; सभापति is formal, अध्यक्ष is also common."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

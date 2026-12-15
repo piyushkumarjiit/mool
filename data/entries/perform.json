@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "44B4F896785335220B335E2846",
+  "headword": "perform",
+  "headword_norm": "perform",
+  "tier": 2,
+  "freq_rank": 2069,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "85B42B9DA5DA3CE0ED75385788",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6d07eae032276b68cb78c68d34ba56a40826c2fdcd9cbf19731c43c779005857",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:48:01.093Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:perform#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/perform",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "perform",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to carry out or do a task, duty, or action",
+          "formal_hindi": {
+            "devanagari": "करना",
+            "transliteration_simple": "karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संपादित करना",
+              "transliteration_simple": "sampadit karna",
+              "gender": null
+            },
+            {
+              "devanagari": "निपटाना",
+              "transliteration_simple": "nipatana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पूरा करना",
+              "roman": "pura karna",
+              "kind": "everyday",
+              "note": "Common spoken way to say completing a task or duty."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे अपना कर्तव्य पूरा करना है।",
+            "hindi_transliteration_simple": "use apna kartavya pura karna hai.",
+            "english": "He has to perform his duty."
+          },
+          "usage_note": "General verb for doing or carrying out a task; the formal options are broad and natural in everyday formal Hindi."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to function or work in an expected way",
+          "formal_hindi": {
+            "devanagari": "काम करना",
+            "transliteration_simple": "kaam karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चलना",
+              "transliteration_simple": "chalna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फंक्शन करना",
+              "roman": "function karna",
+              "kind": "english_loan",
+              "note": "Used in informal technical or urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह यंत्र ठीक से काम करता है।",
+            "hindi_transliteration_simple": "yah yantra theek se kaam karta hai.",
+            "english": "This machine performs properly."
+          },
+          "usage_note": "Used for machines, systems, or people functioning as expected."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to present a play, music, dance, or other art before an audience",
+          "formal_hindi": {
+            "devanagari": "प्रस्तुत करना",
+            "transliteration_simple": "prastut karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रदर्शन करना",
+              "transliteration_simple": "pradarshan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "परफॉर्म करना",
+              "roman": "perform karna",
+              "kind": "english_loan",
+              "note": "Common in urban speech for stage or music performances."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कलाकार मंच पर नाटक प्रस्तुत करेंगे।",
+            "hindi_transliteration_simple": "kalakar manch par natak prastut karenge.",
+            "english": "The artists will perform a play on stage."
+          },
+          "usage_note": "Standard formal wording for presenting a performance before an audience."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

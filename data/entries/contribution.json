@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "97487BC1C4EB338EDF003EE168",
+  "headword": "contribution",
+  "headword_norm": "contribution",
+  "tier": 2,
+  "freq_rank": 3932,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9A9E05C428DC1410B9B407B6D9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "93c7546eac5c87ded41f5d5c69d03c7206fda3900c412ff37f5ffad085d3315c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:19:56.720Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:contribution#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/contribution",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "contribution",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an amount of money given toward a common purpose or fund",
+          "formal_hindi": {
+            "devanagari": "अंशदान",
+            "transliteration_simple": "anshdaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभिदान",
+              "transliteration_simple": "abhidaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चंदा",
+              "roman": "chanda",
+              "kind": "everyday",
+              "note": "Common in informal talk about collecting money."
+            },
+            {
+              "devanagari": "डोनेशन",
+              "roman": "doneshan",
+              "kind": "english_loan",
+              "note": "Frequently used in urban and online contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने विद्यालय के विकास कोष में अंशदान दिया।",
+            "hindi_transliteration_simple": "usne vidyalay ke vikas kosh mein anshdaan diya.",
+            "english": "He gave a contribution to the school development fund."
+          },
+          "usage_note": "Standard formal term for a monetary contribution to a fund or cause."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the act of helping to bring something about",
+          "formal_hindi": {
+            "devanagari": "योगदान",
+            "transliteration_simple": "yogdaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "भागीदारी",
+              "roman": "bhagidari",
+              "kind": "everyday",
+              "note": "Common for taking part in an effort."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वैज्ञानिकों ने इस खोज में महत्वपूर्ण योगदान दिया।",
+            "hindi_transliteration_simple": "vaigyanikon ne is khoj mein mahatvapurn yogdaan diya.",
+            "english": "Scientists made an important contribution to this discovery."
+          },
+          "usage_note": "The usual formal term for a contribution to knowledge, work, or progress."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

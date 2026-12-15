@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "CA3EB1F97B19694F981E733ACC",
+  "headword": "adopt",
+  "headword_norm": "adopt",
+  "tier": 2,
+  "freq_rank": 2863,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FC1799B9CCF38CE94204AC304F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6fe6223d4a8cba6307d7cd0e9bc953f34d05032e115930475afb0fc196849e23",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:01:43.438Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:adopt#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/adopt",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "adopt",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to legally take another person's child into one's own family and raise as one's own",
+          "formal_hindi": {
+            "devanagari": "गोद लेना",
+            "transliteration_simple": "god lena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दत्तक लेना",
+              "transliteration_simple": "dattak lena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अपनाना",
+              "roman": "apnana",
+              "kind": "everyday",
+              "note": "Common in emotional or informal contexts for taking someone into one's family."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उन्होंने अनाथ बच्चे को गोद लिया।",
+            "hindi_transliteration_simple": "unhone anath bachche ko god liya.",
+            "english": "They adopted an orphan child."
+          },
+          "usage_note": "The standard formal expression for legal adoption of a child."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to take an animal from a shelter or the wild into one's home as a pet",
+          "formal_hindi": {
+            "devanagari": "पालना",
+            "transliteration_simple": "palna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गोद लेना",
+              "transliteration_simple": "god lena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पालतू बनाना",
+              "roman": "paltu banana",
+              "kind": "everyday",
+              "note": "Everyday phrasing for taking an animal as a pet."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने आश्रय से एक कुत्ता पाला।",
+            "hindi_transliteration_simple": "usne aashray se ek kutta pala.",
+            "english": "She adopted a dog from the shelter."
+          },
+          "usage_note": "For pets, पालना is the natural formal verb; गोद लेना is also used but sounds more legal."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to choose and start using a method, idea, or practice",
+          "formal_hindi": {
+            "devanagari": "अपनाना",
+            "transliteration_simple": "apnana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ग्रहण करना",
+              "transliteration_simple": "grahan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अपना लेना",
+              "roman": "apna lena",
+              "kind": "everyday",
+              "note": "Spoken variant meaning to take up or accept something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने नई तकनीक अपनाई।",
+            "hindi_transliteration_simple": "kampani ne nayi taknik apnai.",
+            "english": "The company adopted a new technology."
+          },
+          "usage_note": "Used for methods, policies, and practices; ग्रहण करना is more formal and literary."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

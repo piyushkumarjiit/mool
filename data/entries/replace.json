@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "526F820623860238E2C53F98B7",
+  "headword": "replace",
+  "headword_norm": "replace",
+  "tier": 2,
+  "freq_rank": 2536,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A1E225E209EB9A457F9CAC1EC4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e30773ef0d2515e95a53661d935092e14761f39dab56ddde75d2245d0bd35234",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:55:35.744Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:replace#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/replace",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "replace",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to put something back in its former place or position",
+          "formal_hindi": {
+            "devanagari": "वापस रखना",
+            "transliteration_simple": "vaapas rakhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पुनः स्थापित करना",
+              "transliteration_simple": "punah sthaapit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जगह लेना",
+              "roman": "jagah lena",
+              "kind": "everyday",
+              "note": "Common in everyday speech for taking someone's place."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया पुस्तक को वापस रखें।",
+            "hindi_transliteration_simple": "kripya pustak ko vaapas rakhen.",
+            "english": "Please put the book back."
+          },
+          "usage_note": "Used when returning something to its original position."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to take the place of something or someone; to substitute",
+          "formal_hindi": {
+            "devanagari": "बदलना",
+            "transliteration_simple": "badalna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रतिस्थापित करना",
+              "transliteration_simple": "pratisthaapit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जगह लेना",
+              "roman": "jagah lena",
+              "kind": "everyday",
+              "note": "Very common for taking someone's place."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नई मशीन पुरानी मशीन को बदल देगी।",
+            "hindi_transliteration_simple": "nai machine purani machine ko badal degi.",
+            "english": "The new machine will replace the old one."
+          },
+          "usage_note": "Standard term for substituting or taking the place of something."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

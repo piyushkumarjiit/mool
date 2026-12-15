@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "0086781CA562A4A3F4A057A992",
+  "headword": "script",
+  "headword_norm": "script",
+  "tier": 2,
+  "freq_rank": 3833,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E8D902C5A87940AC3EC2CE8E3D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "63e0c757c16d43b16a7d59087c252a0ef88b6c7b50a51c290375f78b05db042f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:17:52.447Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:script#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/script",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "script",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a system of written characters used for a language",
+          "formal_hindi": {
+            "devanagari": "लिपि",
+            "transliteration_simple": "lipi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लिबि",
+              "transliteration_simple": "libi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्क्रिप्ट",
+              "roman": "script",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for computer scripts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "देवनागरी लिपि में अनेक भाषाएँ लिखी जाती हैं।",
+            "hindi_transliteration_simple": "devnagri lipi mein anek bhashaen likhi jati hain.",
+            "english": "Many languages are written in the Devanagari script."
+          },
+          "usage_note": "The standard formal term for a writing system; also used for computer scripts in modern contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the written text of a film, play, or broadcast",
+          "formal_hindi": {
+            "devanagari": "पटकथा",
+            "transliteration_simple": "patkatha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "स्क्रिप्ट",
+              "roman": "script",
+              "kind": "english_loan",
+              "note": "Widely used in film and television production."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "निर्देशक ने फिल्म की पटकथा पढ़ी।",
+            "hindi_transliteration_simple": "nirdeshak ne film ki patkatha padhi.",
+            "english": "The director read the film's script."
+          },
+          "usage_note": "Standard formal term for a screenplay or dramatic text."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

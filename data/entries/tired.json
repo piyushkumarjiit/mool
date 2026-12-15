@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "entry_id": "A1DEBB65ABCA841BA833C4EF74",
+  "headword": "tired",
+  "headword_norm": "tired",
+  "tier": 2,
+  "freq_rank": 1971,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7D2F4E922AB29E3B029DE2D53B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7836fdcad562f8528b64d2cd434dc3e1c13fcdf062c4a5a5b6cff0f9e5db3b72",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:46:33.242Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tired#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tired",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tired",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "in need of rest or sleep",
+          "formal_hindi": {
+            "devanagari": "थका",
+            "transliteration_simple": "thaka",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "थका हुआ",
+              "transliteration_simple": "thaka hua",
+              "gender": null
+            },
+            {
+              "devanagari": "क्लांत",
+              "transliteration_simple": "klant",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "थकामाँदा",
+              "roman": "thakamaanda",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for extreme tiredness."
+            },
+            {
+              "devanagari": "टायर्ड",
+              "roman": "tayard",
+              "kind": "english_loan",
+              "note": "English loanword used informally in urban areas."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह पूरे दिन काम करके थका हुआ है।",
+            "hindi_transliteration_simple": "vah poore din kaam karke thaka hua hai.",
+            "english": "He is tired after working all day."
+          },
+          "usage_note": "Standard adjective for physical fatigue; थका agrees with the gender and number of the noun it modifies."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "fed up, annoyed, or bored with something",
+          "formal_hindi": {
+            "devanagari": "ऊबा",
+            "transliteration_simple": "ooba",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उकता",
+              "transliteration_simple": "ukta",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "थका",
+              "roman": "thaka",
+              "kind": "everyday",
+              "note": "Often used in spoken Hindi to mean fed up, e.g., मैं इस काम से थक गया हूँ."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैं उसकी शिकायतों से ऊबा हुआ हूँ।",
+            "hindi_transliteration_simple": "main uski shikayaton se ooba hua hoon.",
+            "english": "I am tired of his complaints."
+          },
+          "usage_note": "Used to express boredom or irritation; often followed by से (se) to indicate the cause."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "overused or clichéd",
+          "formal_hindi": {
+            "devanagari": "घिसा-पिटा",
+            "transliteration_simple": "ghisa-pita",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह कहानी बहुत घिसी-पिटी है।",
+            "hindi_transliteration_simple": "yah kahani bahut ghisi-piti hai.",
+            "english": "This story is very clichéd."
+          },
+          "usage_note": "Used for ideas, phrases, or stories that are no longer fresh or interesting."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

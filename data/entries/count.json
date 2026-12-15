@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "AE26C2F73AB0AE8B678D554E0F",
+  "headword": "count",
+  "headword_norm": "count",
+  "tier": 2,
+  "freq_rank": 1513,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "11391CCBCDFCC203D8E824DE45",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1bc8677026b4a369ec0657a7e69b25ba036a2c64a4172751f9c3c9f57687a83e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:32:22.744Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:count#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/count",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "count",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to determine the number of things by going through them one by one",
+          "formal_hindi": {
+            "devanagari": "गिनना",
+            "transliteration_simple": "ginna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गणना करना",
+              "transliteration_simple": "ganana karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गिनती करना",
+              "roman": "ginti karna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for counting items."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षक ने बच्चों को गिनना सिखाया।",
+            "hindi_transliteration_simple": "shikshak ne bachchon ko ginna sikhaya.",
+            "english": "The teacher taught the children to count."
+          },
+          "usage_note": "The most natural everyday verb for counting objects or people."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the total number reached by counting",
+          "formal_hindi": {
+            "devanagari": "गिनती",
+            "transliteration_simple": "ginti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गणना",
+              "transliteration_simple": "ganana",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शुमार",
+              "roman": "shumar",
+              "kind": "everyday",
+              "note": "Used in informal speech, often in the phrase 'शुमार में'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेरी गिनती में कुल बीस लोग थे।",
+            "hindi_transliteration_simple": "meri ginti mein kul bees log the.",
+            "english": "In my count there were twenty people in total."
+          },
+          "usage_note": "Used for the result or act of counting; गणना is slightly more formal."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to matter or be considered important",
+          "formal_hindi": {
+            "devanagari": "महत्व रखना",
+            "transliteration_simple": "mahatva rakhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मायने रखना",
+              "transliteration_simple": "mayne rakhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गिना जाना",
+              "roman": "gina jana",
+              "kind": "everyday",
+              "note": "Common in phrases like 'उसे गिना जाता है' meaning 'he is counted/considered'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस काम में ईमानदारी का महत्व रखना जरूरी है।",
+            "hindi_transliteration_simple": "is kaam mein imandari ka mahatva rakhna zaruri hai.",
+            "english": "In this work, honesty must count."
+          },
+          "usage_note": "Used in the sense of being significant or considered; often expressed with 'मायने रखना'."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "5E809AE92AC6EAD35EBAFEA470",
+  "headword": "automatically",
+  "headword_norm": "automatically",
+  "tier": 2,
+  "freq_rank": 2813,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D04F84C1E2F23D5123B09A7ADE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ac70fa291c199ff25eb3afcee1ede02d03de763d598c2f4fc49665e70efbaf49",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:00:46.994Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:automatically#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/automatically",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "automatically",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "without human intervention; by itself",
+          "formal_hindi": {
+            "devanagari": "स्वतः",
+            "transliteration_simple": "svatah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्वयं",
+              "transliteration_simple": "svayam",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अपने आप",
+              "roman": "apne aap",
+              "kind": "everyday",
+              "note": "Very common in speech for something happening on its own."
+            },
+            {
+              "devanagari": "ख़ुद-ब-ख़ुद",
+              "roman": "khud-ba-khud",
+              "kind": "everyday",
+              "note": "Common spoken phrase meaning by itself or on its own."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दरवाज़ा स्वतः बंद हो गया।",
+            "hindi_transliteration_simple": "darwaza svatah band ho gaya.",
+            "english": "The door closed automatically."
+          },
+          "usage_note": "Standard formal adverb for automatic or self-acting processes; common in instructions and technical writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "as a necessary result; inevitably",
+          "formal_hindi": {
+            "devanagari": "स्वतः",
+            "transliteration_simple": "svatah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनिवार्य रूप से",
+              "transliteration_simple": "anivarya roop se",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अपने आप",
+              "roman": "apne aap",
+              "kind": "everyday",
+              "note": "Used in speech for something following naturally."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नियम तोड़ने पर दंड स्वतः मिलेगा।",
+            "hindi_transliteration_simple": "niyam todne par dand svatah milega.",
+            "english": "Breaking the rule will automatically bring a penalty."
+          },
+          "usage_note": "Used when a consequence follows inevitably from a condition or action."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

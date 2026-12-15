@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "2831813F525D498DFD5E0E7963",
+  "headword": "draft",
+  "headword_norm": "draft",
+  "tier": 2,
+  "freq_rank": 2383,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D71967329AB837111CE28CB1A5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e343c522ab6f3e2828e711dd441e50971458986fda1527fd4afccde9ceb42bb5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:01.858Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:draft#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/draft",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "draft",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a first rough version of a piece of writing or a plan",
+          "formal_hindi": {
+            "devanagari": "मसौदा",
+            "transliteration_simple": "masauda",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रारूप",
+              "transliteration_simple": "prarup",
+              "gender": "m"
+            },
+            {
+              "devanagari": "मसविदा",
+              "transliteration_simple": "masavida",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ड्राफ़्ट",
+              "roman": "draft",
+              "kind": "english_loan",
+              "note": "Common in offices and informal writing about documents."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वकील ने अनुबंध का मसौदा तैयार किया।",
+            "hindi_transliteration_simple": "vakil ne anubandh ka masauda taiyar kiya.",
+            "english": "The lawyer prepared a draft of the contract."
+          },
+          "usage_note": "The everyday word for a rough first version of a document or plan."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a written order for payment of money, as by a bank",
+          "formal_hindi": {
+            "devanagari": "हुंडी",
+            "transliteration_simple": "hundi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ड्राफ़्ट",
+              "roman": "draft",
+              "kind": "english_loan",
+              "note": "Used in banking contexts alongside the Hindi term."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "व्यापारी ने दूसरे नगर के व्यापारी को हुंडी भेजी।",
+            "hindi_transliteration_simple": "vyapari ne doosre nagar ke vyapari ko hundi bheji.",
+            "english": "The trader sent a draft to a merchant in another city."
+          },
+          "usage_note": "Standard term for a bill of exchange or bank draft."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "C5595985994BDF8C00164325C1",
+  "headword": "celebrity",
+  "headword_norm": "celebrity",
+  "tier": 2,
+  "freq_rank": 4273,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "42D8897EA75896329EB30FDA60",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7e4251b2577e3b31f5ac3f9b565baf78bf968c561e5db04ceb18d7434c0be58b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:26:44.482Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:celebrity#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/celebrity",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "celebrity",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a famous person, especially one widely recognized by the public",
+          "formal_hindi": {
+            "devanagari": "प्रसिद्ध व्यक्ति",
+            "transliteration_simple": "prasiddh vyakti",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मशहूर हस्ती",
+              "transliteration_simple": "mashhoor hasti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सेलिब्रिटी",
+              "roman": "celebrity",
+              "kind": "english_loan",
+              "note": "Common in entertainment and media contexts."
+            },
+            {
+              "devanagari": "सितारा",
+              "roman": "sitara",
+              "kind": "everyday",
+              "note": "Everyday term for a film or sports star."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह फिल्म जगत का प्रसिद्ध व्यक्ति बन गया।",
+            "hindi_transliteration_simple": "vah film jagat ka prasiddh vyakti ban gaya.",
+            "english": "He became a famous person in the film world."
+          },
+          "usage_note": "Standard formal phrase for a well-known public figure; the loanword is common in casual speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the state of being famous or widely talked about",
+          "formal_hindi": {
+            "devanagari": "ख्याति",
+            "transliteration_simple": "khyati",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कीर्ति",
+              "transliteration_simple": "kirti",
+              "gender": "f"
+            },
+            {
+              "devanagari": "नामवरी",
+              "transliteration_simple": "naamvari",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शोहरत",
+              "roman": "shohrat",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for fame."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी ख्याति दूर-दूर तक फैली हुई है।",
+            "hindi_transliteration_simple": "uski khyati door-door tak phaili hui hai.",
+            "english": "His fame has spread far and wide."
+          },
+          "usage_note": "Formal noun for renown or public fame; distinct from the person sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

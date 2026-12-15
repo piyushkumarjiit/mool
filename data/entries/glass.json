@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "55CDCBEC03053EF34A5DD2F1EA",
+  "headword": "glass",
+  "headword_norm": "glass",
+  "tier": 2,
+  "freq_rank": 1443,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "337E59D897D414DC83B4AAC382",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9b5b549920ddf5f637fbb0d83f5d59269ad90a15501c62a4bd72e36abbd7887a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:31:30.279Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:glass#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/glass",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "glass",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a hard, usually transparent material used for windows, bottles, and drinking vessels",
+          "formal_hindi": {
+            "devanagari": "काँच",
+            "transliteration_simple": "kaanch",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कांच",
+              "transliteration_simple": "kaanch",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ग्लास",
+              "roman": "glass",
+              "kind": "english_loan",
+              "note": "Common in urban speech for the material as well as the vessel."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "खिड़की का काँच पारदर्शी है।",
+            "hindi_transliteration_simple": "khidki ka kaanch pardarshi hai.",
+            "english": "The window glass is transparent."
+          },
+          "usage_note": "Standard material noun; the spelling कांच is also widely seen."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a drinking vessel made of glass or similar material",
+          "formal_hindi": {
+            "devanagari": "गिलास",
+            "transliteration_simple": "gilaas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गलास",
+              "transliteration_simple": "galaas",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ग्लास",
+              "roman": "glass",
+              "kind": "english_loan",
+              "note": "Very common in everyday urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने गिलास में पानी भरा।",
+            "hindi_transliteration_simple": "usne gilaas mein paani bhara.",
+            "english": "He filled the glass with water."
+          },
+          "usage_note": "Everyday word for a drinking glass; ग्लास is the common loan variant."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

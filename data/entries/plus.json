@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "F5AEF31889C7D8E6FB6A56A019",
+  "headword": "plus",
+  "headword_norm": "plus",
+  "tier": 2,
+  "freq_rank": 1163,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6B439B93242189F016592A6F57",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fd85f231cba9ae7bdfbef4da09622b43e44896f9ecbf538d7af0c645ba0d68e2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:29:30.458Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:plus#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/plus",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "plus",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "preposition",
+          "english_gloss": "added to; together with",
+          "formal_hindi": {
+            "devanagari": "जोड़",
+            "transliteration_simple": "jod",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "योग",
+              "transliteration_simple": "yog",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्लस",
+              "roman": "plus",
+              "kind": "english_loan",
+              "note": "Very common in spoken arithmetic and prices."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दो जोड़ तीन पाँच होता है।",
+            "hindi_transliteration_simple": "do jod teen paanch hota hai.",
+            "english": "Two plus three equals five."
+          },
+          "usage_note": "Used for arithmetic addition and for adding an extra item."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an advantage or a positive quality",
+          "formal_hindi": {
+            "devanagari": "लाभ",
+            "transliteration_simple": "laabh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गुण",
+              "transliteration_simple": "gun",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्लस",
+              "roman": "plus",
+              "kind": "english_loan",
+              "note": "Common in informal talk about pros and cons."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस योजना का एक बड़ा लाभ यह है कि यह सस्ती है।",
+            "hindi_transliteration_simple": "is yojana ka ek bada laabh yah hai ki yah sasti hai.",
+            "english": "A big plus of this plan is that it is cheap."
+          },
+          "usage_note": "Used for a favorable point or benefit."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a positive quantity or sign",
+          "formal_hindi": {
+            "devanagari": "धनात्मक",
+            "transliteration_simple": "dhanatmak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "धन",
+              "transliteration_simple": "dhan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्लस",
+              "roman": "plus",
+              "kind": "english_loan",
+              "note": "Common in school mathematics."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संख्या के आगे धनात्मक चिह्न लगाइए।",
+            "hindi_transliteration_simple": "sankhya ke aage dhanatmak chinh lagaiye.",
+            "english": "Put a plus sign before the number."
+          },
+          "usage_note": "Used in mathematics for a positive value or sign."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

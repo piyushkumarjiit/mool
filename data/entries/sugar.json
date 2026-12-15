@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "C94E55FD8FEFE1698CB476DB29",
+  "headword": "sugar",
+  "headword_norm": "sugar",
+  "tier": 2,
+  "freq_rank": 2079,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FFEBA01E0A48FF7CF4FFA6CE20",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f66d58f647e2e4b076d8bd489eb2a4ffaadb0deeaee3e232d823fd6fdc894d1d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:48:04.413Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sugar#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sugar",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sugar",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a sweet white or brown crystalline substance used to sweeten food and drinks",
+          "formal_hindi": {
+            "devanagari": "चीनी",
+            "transliteration_simple": "chini",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शर्करा",
+              "transliteration_simple": "sharkara",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शक्कर",
+              "roman": "shakkar",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi, especially in northern India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चाय में एक चम्मच चीनी डालिए।",
+            "hindi_transliteration_simple": "chay mein ek chammach chini daaliye.",
+            "english": "Please add one spoon of sugar to the tea."
+          },
+          "usage_note": "The standard everyday Hindi word for sugar; शर्करा is more formal or literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a small amount of sugar used to sweeten a drink",
+          "formal_hindi": {
+            "devanagari": "चीनी",
+            "transliteration_simple": "chini",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "शक्कर",
+              "roman": "shakkar",
+              "kind": "everyday",
+              "note": "Common in spoken requests for tea or coffee."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मुझे कॉफ़ी में चीनी कम चाहिए।",
+            "hindi_transliteration_simple": "mujhe coffee mein chini kam chahiye.",
+            "english": "I want less sugar in my coffee."
+          },
+          "usage_note": "Used for the amount added to a drink; the same word चीनी covers both the substance and the serving."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

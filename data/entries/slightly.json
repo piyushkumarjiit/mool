@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "42D55087F3075DB299D4A1E399",
+  "headword": "slightly",
+  "headword_norm": "slightly",
+  "tier": 2,
+  "freq_rank": 1792,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CA6592EBD9528FF8422A5A4C09",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4f359389c354c2c81f8bad13e6e8d20560a4d1853efc75b521366a2a5eededff",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:43:18.529Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:slightly#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/slightly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "slightly",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "to a small extent or degree; a little",
+          "formal_hindi": {
+            "devanagari": "कुछ",
+            "transliteration_simple": "kuchh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "थोड़ा",
+              "transliteration_simple": "thoda",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ज़रा",
+              "roman": "zara",
+              "kind": "everyday",
+              "note": "Very common in spoken requests and descriptions."
+            },
+            {
+              "devanagari": "हल्का",
+              "roman": "halka",
+              "kind": "everyday",
+              "note": "Used for a mild or slight degree, often with adjectives."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चाय को कुछ मीठा कर दो।",
+            "hindi_transliteration_simple": "chay ko kuchh meetha kar do.",
+            "english": "Make the tea slightly sweet."
+          },
+          "usage_note": "Used as an adverb before an adjective or verb to soften the degree; कुछ is the most neutral formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

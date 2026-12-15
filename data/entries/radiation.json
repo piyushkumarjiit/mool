@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "EB039D9AC9E452777266B70E44",
+  "headword": "radiation",
+  "headword_norm": "radiation",
+  "tier": 2,
+  "freq_rank": 4468,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "69EC72985D60A2B190AECB3A89",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c00df8790ec404069d06ccab1f82165a102fc76869e6b43d0ff3c85930c90bb1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:30:14.646Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:radiation#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/radiation",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "radiation",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "energy sent out in the form of waves or particles, such as heat or light",
+          "formal_hindi": {
+            "devanagari": "विकिरण",
+            "transliteration_simple": "vikiran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "रेडिएशन",
+              "roman": "radiation",
+              "kind": "english_loan",
+              "note": "Widely used in everyday speech and popular science."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सूर्य से आने वाला विकिरण पृथ्वी को गर्म करता है।",
+            "hindi_transliteration_simple": "surya se aane vala vikiran prithvi ko garm karta hai.",
+            "english": "Radiation coming from the sun warms the earth."
+          },
+          "usage_note": "Standard formal term for radiation as a physical process; the loanword is common in casual speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the emission of harmful rays or particles from radioactive material",
+          "formal_hindi": {
+            "devanagari": "रेडियोधर्मिता",
+            "transliteration_simple": "rediyodharmita",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रेडियोसक्रियता",
+              "transliteration_simple": "rediyosakriyata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेडिएशन",
+              "roman": "radiation",
+              "kind": "english_loan",
+              "note": "Common in news and everyday discussion of nuclear safety."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस संयंत्र से निकलने वाली रेडियोधर्मिता को लगातार मापा जाता है।",
+            "hindi_transliteration_simple": "is sanyantra se nikalne vali rediyodharmita ko lagatar mapa jata hai.",
+            "english": "The radiation emitted by this plant is measured continuously."
+          },
+          "usage_note": "Used for radioactivity or radiation from radioactive sources; the loanword is also common."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

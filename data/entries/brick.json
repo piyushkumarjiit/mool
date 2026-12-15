@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "84BAF6502FAD400585BCA5544E",
+  "headword": "brick",
+  "headword_norm": "brick",
+  "tier": 2,
+  "freq_rank": 4572,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "83C5FAD51BD0A18665B3B60FB3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "21e437cc0d37e9628c5204eac4e51ad1b8f1b906aa4182c352423dd3fecc0193",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:31:50.239Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:brick#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/brick",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "brick",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a hardened rectangular block of clay or mud used for building",
+          "formal_hindi": {
+            "devanagari": "ईंट",
+            "transliteration_simple": "eent",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इष्टका",
+              "transliteration_simple": "ishtaka",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ईंटा",
+              "roman": "eenta",
+              "kind": "everyday",
+              "note": "Common in casual speech, especially in some regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मजदूर ने दीवार में एक ईंट रखी।",
+            "hindi_transliteration_simple": "majdoor ne deewar mein ek eent rakhi.",
+            "english": "The worker placed a brick in the wall."
+          },
+          "usage_note": "The standard everyday Hindi word for a building brick; इष्टका is a more formal or literary variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "brick as a building material considered collectively",
+          "formal_hindi": {
+            "devanagari": "ईंट",
+            "transliteration_simple": "eent",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "इस घर की दीवारें ईंट से बनी हैं।",
+            "hindi_transliteration_simple": "is ghar ki deewaren eent se bani hain.",
+            "english": "The walls of this house are made of brick."
+          },
+          "usage_note": "Used as a mass noun for the material, without a plural marker."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

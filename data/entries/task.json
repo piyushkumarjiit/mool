@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "66A281915BCF5DA21F2A1DBA45",
+  "headword": "task",
+  "headword_norm": "task",
+  "tier": 2,
+  "freq_rank": 2216,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C434D3881DD52425FA13862C83",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "25a35c97db2146f309544e4a4c4025498115248ee6f9f192c27916cff1be50ee",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:50:11.721Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:task#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/task",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "task",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a piece of work that needs to be done, often as part of one's duties",
+          "formal_hindi": {
+            "devanagari": "कार्य",
+            "transliteration_simple": "kaarya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "काम",
+              "transliteration_simple": "kaam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "काम-काज",
+              "roman": "kaam-kaaj",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for routine tasks."
+            },
+            {
+              "devanagari": "टास्क",
+              "roman": "task",
+              "kind": "english_loan",
+              "note": "Used in modern office and tech contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मुझे आज कई कार्य पूरे करने हैं।",
+            "hindi_transliteration_simple": "mujhe aaj kai kaarya poore karne hain.",
+            "english": "I have several tasks to complete today."
+          },
+          "usage_note": "Standard formal term for a task or duty; काम is more general and everyday."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

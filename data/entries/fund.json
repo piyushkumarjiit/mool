@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "4F2D9427AACE3CCCB4A29E0EA6",
+  "headword": "fund",
+  "headword_norm": "fund",
+  "tier": 2,
+  "freq_rank": 1555,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E07D02CC8C4361DE8469B704AF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ab6dbe2f811beca6f01d9d8fe36273b2064d8fc54ed331b057da709f57abd282",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:33:07.163Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fund#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fund",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fund",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a sum of money set aside or collected for a particular purpose",
+          "formal_hindi": {
+            "devanagari": "निधि",
+            "transliteration_simple": "nidhi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "धनराशि",
+              "transliteration_simple": "dhanrashi",
+              "gender": "f"
+            },
+            {
+              "devanagari": "राशि",
+              "transliteration_simple": "rashi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फंड",
+              "roman": "fund",
+              "kind": "english_loan",
+              "note": "Widely used in finance and everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षा के लिए एक विशेष निधि बनाई गई है।",
+            "hindi_transliteration_simple": "shiksha ke liye ek vishesh nidhi banai gayi hai.",
+            "english": "A special fund has been set up for education."
+          },
+          "usage_note": "Standard formal term for money reserved for a purpose; धनराशि and राशि are common alternatives."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an organization or pool that manages money for investment",
+          "formal_hindi": {
+            "devanagari": "निधि",
+            "transliteration_simple": "nidhi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कोष",
+              "transliteration_simple": "kosh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फंड",
+              "roman": "fund",
+              "kind": "english_loan",
+              "note": "Common in mutual fund and investment contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी बचत एक निधि में निवेश की।",
+            "hindi_transliteration_simple": "usne apni bachat ek nidhi mein nivesh ki.",
+            "english": "He invested his savings in a fund."
+          },
+          "usage_note": "Used for investment pools and managed money organizations; कोष is a formal alternative."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a large supply of something available for use",
+          "formal_hindi": {
+            "devanagari": "भंडार",
+            "transliteration_simple": "bhandar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संग्रह",
+              "transliteration_simple": "sangrah",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टॉक",
+              "roman": "stock",
+              "kind": "english_loan",
+              "note": "Common in inventory and supply contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुस्तकालय में ज्ञान का विशाल भंडार है।",
+            "hindi_transliteration_simple": "pustakalay mein gyan ka vishal bhandar hai.",
+            "english": "The library has a vast fund of knowledge."
+          },
+          "usage_note": "Figurative sense for a reserve or supply; भंडार and संग्रह are standard formal choices."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

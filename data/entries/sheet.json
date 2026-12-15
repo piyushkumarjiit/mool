@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "05988515B75E62DB08082DFC88",
+  "headword": "sheet",
+  "headword_norm": "sheet",
+  "tier": 2,
+  "freq_rank": 3583,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "09F37688EB20B6688AD710E5A1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "251fea46548a42059469b2e259fe215db2244234a97ff1e5868cf11ebcec1ed0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:13:28.984Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sheet#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sheet",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sheet",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large piece of cloth used to cover a bed or mattress",
+          "formal_hindi": {
+            "devanagari": "चादर",
+            "transliteration_simple": "chaadar",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चद्दर",
+              "transliteration_simple": "chaddar",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बेडशीट",
+              "roman": "bedsheet",
+              "kind": "english_loan",
+              "note": "Common in urban households and shops."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने गद्दे पर साफ़ चादर बिछाई।",
+            "hindi_transliteration_simple": "usne gadde par saaf chaadar bichhai.",
+            "english": "She spread a clean sheet on the mattress."
+          },
+          "usage_note": "Standard everyday term for a bedsheet; also used for a light covering cloth."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a rectangular piece of paper used for writing, printing, or wrapping",
+          "formal_hindi": {
+            "devanagari": "पत्र",
+            "transliteration_simple": "patra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कागज़",
+              "transliteration_simple": "kaagaz",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शीट",
+              "roman": "sheet",
+              "kind": "english_loan",
+              "note": "Frequent in offices and printing contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया एक खाली पत्र लेकर उस पर अपना नाम लिखिए।",
+            "hindi_transliteration_simple": "kripya ek khaali patra lekar us par apna naam likhiye.",
+            "english": "Please take a blank sheet and write your name on it."
+          },
+          "usage_note": "पत्र is the formal term for a sheet or leaf of paper; कागज़ is the common everyday word."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

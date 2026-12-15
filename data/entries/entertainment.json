@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "entry_id": "13C207CF120CB8FA6D7DC00573",
+  "headword": "entertainment",
+  "headword_norm": "entertainment",
+  "tier": 2,
+  "freq_rank": 2426,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "44D9654E836315D849905A5B46",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0771b9d40bd0e576fd95a036e8968ab01088c06fbabeee85ad9c086cf5f2b3e9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:21.785Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:entertainment#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/entertainment",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "entertainment",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "activities or shows meant to amuse and give pleasure to people",
+          "formal_hindi": {
+            "devanagari": "मनोरंजन",
+            "transliteration_simple": "manoranjan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुरंजन",
+              "transliteration_simple": "anuranjan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "आमोद",
+              "transliteration_simple": "aamod",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एंटरटेनमेंट",
+              "roman": "entertainment",
+              "kind": "english_loan",
+              "note": "Very common in urban speech, especially for films and media."
+            },
+            {
+              "devanagari": "मन बहलाव",
+              "roman": "man bahlaav",
+              "kind": "everyday",
+              "note": "Everyday phrase for light amusement or passing time pleasantly."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शहर में सप्ताहांत पर कई मनोरंजन के कार्यक्रम होते हैं।",
+            "hindi_transliteration_simple": "shahar mein saptaahant par kai manoranjan ke kaaryakram hote hain.",
+            "english": "On weekends there are many entertainment events in the city."
+          },
+          "usage_note": "The standard everyday word for amusement and shows; fits films, music, and games alike."
+        }
+      ],
+      "usage_note": "Use मनोरंजन as the default formal term; एंटरटेनमेंट is the common spoken loanword."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

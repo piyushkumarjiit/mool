@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "BB6BEFB2CCE3AA73EF2B2386F8",
+  "headword": "debt",
+  "headword_norm": "debt",
+  "tier": 2,
+  "freq_rank": 2017,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2FFD00FCD4CDB58AF5B3E1750B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0c57de9abe7fcecb037fcec40ed5096dc3f77092243ee5a8ce6fce20c0cfa7e7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:16.706Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:debt#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/debt",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "debt",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "money that one person or organization owes to another",
+          "formal_hindi": {
+            "devanagari": "ऋण",
+            "transliteration_simple": "rin",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क़र्ज़",
+              "transliteration_simple": "karz",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उधार",
+              "roman": "udhaar",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for money borrowed informally."
+            },
+            {
+              "devanagari": "लोन",
+              "roman": "loan",
+              "kind": "english_loan",
+              "note": "Widely used in banking and urban conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने ऋण चुकाने का वचन दिया।",
+            "hindi_transliteration_simple": "usne rin chukane ka vachan diya.",
+            "english": "He promised to repay the debt."
+          },
+          "usage_note": "Standard formal term for a financial debt; क़र्ज़ is equally standard and common."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the state or condition of owing something to another person",
+          "formal_hindi": {
+            "devanagari": "उधारी",
+            "transliteration_simple": "udhaari",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "उधार",
+              "roman": "udhaar",
+              "kind": "everyday",
+              "note": "Common spoken form for the state of owing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह उधारी के बोझ से परेशान था।",
+            "hindi_transliteration_simple": "vah udhaari ke bojh se pareshan tha.",
+            "english": "He was troubled by the burden of debt."
+          },
+          "usage_note": "Used for the general condition of being in debt, especially informal or personal obligations."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

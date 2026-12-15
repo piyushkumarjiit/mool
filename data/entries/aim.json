@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "593F437A2E4DE217F4B98D68E4",
+  "headword": "aim",
+  "headword_norm": "aim",
+  "tier": 2,
+  "freq_rank": 2864,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "ED5B962C50040026A131E4E23C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "756ae3238108bf2a0b86360ed097990277f7c8ffae457c1df3024a11ad1a690e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:01:36.238Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:aim#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/aim",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "aim",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a goal or purpose that someone intends to achieve",
+          "formal_hindi": {
+            "devanagari": "लक्ष्य",
+            "transliteration_simple": "lakshya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्देश्य",
+              "transliteration_simple": "uddeshya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मकसद",
+              "roman": "maksad",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a purpose or motive."
+            },
+            {
+              "devanagari": "एम",
+              "roman": "aim",
+              "kind": "english_loan",
+              "note": "Used in urban speech, especially in education and career contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका मुख्य लक्ष्य अच्छी शिक्षा पाना है।",
+            "hindi_transliteration_simple": "uska mukhya lakshya achchhi shiksha pana hai.",
+            "english": "His main aim is to get a good education."
+          },
+          "usage_note": "Standard formal term for an intended goal or purpose."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the act of pointing a weapon or object toward a target",
+          "formal_hindi": {
+            "devanagari": "निशाना",
+            "transliteration_simple": "nishana",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लक्ष्य साधना",
+              "transliteration_simple": "lakshya sadhana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "निशाना साधना",
+              "roman": "nishana sadhana",
+              "kind": "everyday",
+              "note": "Common spoken phrase for taking aim."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सिपाही ने निशाना साधने से पहले गहरी साँस ली।",
+            "hindi_transliteration_simple": "sipahi ne nishana sadhne se pahle gahri saans li.",
+            "english": "The soldier took a deep breath before taking aim."
+          },
+          "usage_note": "Used for aiming a weapon or directing something toward a target."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "F064F87D9A61628ADA864E41C4",
+  "headword": "psychological",
+  "headword_norm": "psychological",
+  "tier": 2,
+  "freq_rank": 4465,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1F430B05B8F0793269552A6FF9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7d89c3d70477b83492449aff2ab9830aab8bac433befc17bd2ee92d8a0b7a242",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:30:14.739Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:psychological#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/psychological",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "psychological",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the mind, mental processes, or the study of psychology",
+          "formal_hindi": {
+            "devanagari": "मनोवैज्ञानिक",
+            "transliteration_simple": "manovaigyanik",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मानसिक",
+              "roman": "maansik",
+              "kind": "everyday",
+              "note": "Everyday word for 'mental'; often used where English says 'psychological'."
+            },
+            {
+              "devanagari": "साइकोलॉजिकल",
+              "roman": "psychological",
+              "kind": "english_loan",
+              "note": "Common in casual urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस समस्या के मनोवैज्ञानिक कारण भी हो सकते हैं।",
+            "hindi_transliteration_simple": "is samasya ke manovaigyanik karan bhi ho sakte hain.",
+            "english": "This problem may also have psychological causes."
+          },
+          "usage_note": "Standard formal adjective for matters of the mind or psychology; 'मानसिक' is the plainer everyday alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "based on feelings or mental factors rather than clear logic or evidence",
+          "formal_hindi": {
+            "devanagari": "मनोवैज्ञानिक",
+            "transliteration_simple": "manovaigyanik",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मानसिक",
+              "roman": "maansik",
+              "kind": "everyday",
+              "note": "Used loosely for a mental or emotional rather than logical basis."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका विरोध पूरी तरह मनोवैज्ञानिक था, तर्क पर आधारित नहीं।",
+            "hindi_transliteration_simple": "uska virodh poori tarah manovaigyanik tha, tark par aadharit nahin.",
+            "english": "His opposition was purely psychological, not based on reasoning."
+          },
+          "usage_note": "Used when a reaction or barrier is emotional or mental rather than rational; less common than the first sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

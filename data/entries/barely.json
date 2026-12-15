@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "5F8A9EE09A43CBFADE8ECF23BF",
+  "headword": "barely",
+  "headword_norm": "barely",
+  "tier": 2,
+  "freq_rank": 2978,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BB8EBA808F92AC1B249A508F20",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5a9f55a96bf9701a4407d517891af743369cb65fe8408aab3a8f140e7212e1b4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:03:23.835Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:barely#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/barely",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "barely",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "only just; by a very small amount",
+          "formal_hindi": {
+            "devanagari": "मुश्किल से",
+            "transliteration_simple": "mushkil se",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कठिनाई से",
+              "transliteration_simple": "kathinai se",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बड़ी मुश्किल से",
+              "roman": "badi mushkil se",
+              "kind": "everyday",
+              "note": "Emphatic spoken form common in conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह मुश्किल से समय पर पहुँचा।",
+            "hindi_transliteration_simple": "vah mushkil se samay par pahuncha.",
+            "english": "He barely reached on time."
+          },
+          "usage_note": "Standard adverbial phrase for something achieved with great difficulty or by a narrow margin."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "almost not at all; scarcely",
+          "formal_hindi": {
+            "devanagari": "अल्पतः",
+            "transliteration_simple": "alptah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अल्पशः",
+              "transliteration_simple": "alpshah",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "थोड़ा-थोड़ा",
+              "roman": "thoda-thoda",
+              "kind": "everyday",
+              "note": "Spoken reduplicated form used for a small amount."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी आवाज़ अल्पतः सुनाई दी।",
+            "hindi_transliteration_simple": "uski aavaz alptah sunai di.",
+            "english": "His voice was barely audible."
+          },
+          "usage_note": "Formal literary adverb for a very small or minimal degree; less common in casual speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

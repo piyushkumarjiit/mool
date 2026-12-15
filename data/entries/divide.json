@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "D6349A5701C4CC8BA6BE833913",
+  "headword": "divide",
+  "headword_norm": "divide",
+  "tier": 2,
+  "freq_rank": 3096,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6682EEBAD8ED1E8B9501E5CE45",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4233c414a776a4c0b27c7c3aa52e31b0796e24d994edea0cebfb4d2d692e91f7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:29.166Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:divide#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/divide",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "divide",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to split or separate something into two or more parts",
+          "formal_hindi": {
+            "devanagari": "अलग करना",
+            "transliteration_simple": "alag karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अलगाना",
+              "transliteration_simple": "alagana",
+              "gender": null
+            },
+            {
+              "devanagari": "आधा करना",
+              "transliteration_simple": "aadha karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाँटना",
+              "roman": "baantna",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for dividing or sharing things."
+            },
+            {
+              "devanagari": "डिवाइड",
+              "roman": "divide",
+              "kind": "english_loan",
+              "note": "Used in urban and school contexts, especially for arithmetic."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने केक को चार बराबर भागों में अलग किया।",
+            "hindi_transliteration_simple": "usne kek ko chaar baraabar bhaagon mein alag kiya.",
+            "english": "She divided the cake into four equal parts."
+          },
+          "usage_note": "Standard formal verb for separating or splitting into parts; also used for arithmetic division."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to share something by distributing it among people",
+          "formal_hindi": {
+            "devanagari": "बाँटना",
+            "transliteration_simple": "baantna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विभाजित करना",
+              "transliteration_simple": "vibhajit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हिस्सा करना",
+              "roman": "hissa karna",
+              "kind": "everyday",
+              "note": "Common colloquial way to say sharing or dividing portions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमने आम को सब बच्चों में बाँटा।",
+            "hindi_transliteration_simple": "hamne aam ko sab bachchon mein baanta.",
+            "english": "We shared the mangoes among all the children."
+          },
+          "usage_note": "Used for distributing or sharing goods, money, or food among a group."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to cause a group of people to disagree or become separated",
+          "formal_hindi": {
+            "devanagari": "फूट डालना",
+            "transliteration_simple": "phoot daalna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विभाजित करना",
+              "transliteration_simple": "vibhajit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अलग-अलग करना",
+              "roman": "alag-alag karna",
+              "kind": "everyday",
+              "note": "Everyday phrasing for separating people or groups."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बातों ने दोनों दलों में फूट डाल दी।",
+            "hindi_transliteration_simple": "uski baaton ne donon dalon mein phoot daal di.",
+            "english": "His words caused a split between the two groups."
+          },
+          "usage_note": "Often used in social or political contexts for creating disagreement or division."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "entry_id": "C70D2711DB34FCD917DBBF7CD0",
+  "headword": "classical",
+  "headword_norm": "classical",
+  "tier": 2,
+  "freq_rank": 4499,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "430F72BA4E5A8AD66CDEF7A8EC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d2e385cef897092dccd63fbb46542fd433a670c1f34f2cddfcc7cf972fe454d5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:30:35.689Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:classical#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/classical",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "classical",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the traditional, established style of a serious art form such as music, dance, or literature",
+          "formal_hindi": {
+            "devanagari": "शास्त्रीय",
+            "transliteration_simple": "shastriya",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "क्लासिकल",
+              "roman": "classical",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for Western classical music."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह शास्त्रीय संगीत सीख रही है।",
+            "hindi_transliteration_simple": "vah shastriya sangeet seekh rahi hai.",
+            "english": "She is learning classical music."
+          },
+          "usage_note": "The standard formal term for classical music, dance, and literature."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "belonging to the most highly regarded period or style of a creative tradition",
+          "formal_hindi": {
+            "devanagari": "शास्त्रीय",
+            "transliteration_simple": "shastriya",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "क्लासिकल",
+              "roman": "classical",
+              "kind": "english_loan",
+              "note": "Used in informal speech for classic or high-quality works."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह शास्त्रीय काव्य की एक उत्कृष्ट रचना है।",
+            "hindi_transliteration_simple": "yah shastriya kavya ki ek utkrisht rachna hai.",
+            "english": "This is an excellent work of classical poetry."
+          },
+          "usage_note": "Used for works or periods considered exemplary in a tradition."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

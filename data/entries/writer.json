@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "6B8F0AD4CB96A9BE1AB4B5D7EC",
+  "headword": "writer",
+  "headword_norm": "writer",
+  "tier": 2,
+  "freq_rank": 2044,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E799AF79FA0F16ABF8E31589BB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4c3e4369200f88829a94c861f7b4de9056120dda8fbef7df260a65749b78f9f2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:38.825Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:writer#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/writer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "writer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who writes books, stories, or articles, especially as a profession",
+          "formal_hindi": {
+            "devanagari": "लेखक",
+            "transliteration_simple": "lekhak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ग्रंथकार",
+              "transliteration_simple": "granthkaar",
+              "gender": "m"
+            },
+            {
+              "devanagari": "रचनाकार",
+              "transliteration_simple": "rachnaakaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "राइटर",
+              "roman": "raitar",
+              "kind": "english_loan",
+              "note": "Common in casual speech, especially for scriptwriters."
+            },
+            {
+              "devanagari": "कलमकार",
+              "roman": "kalamkaar",
+              "kind": "everyday",
+              "note": "Literary-flavored word often used in newspapers and speeches."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह उपन्यास एक प्रसिद्ध लेखक ने लिखा है।",
+            "hindi_transliteration_simple": "yah upanyaas ek prasiddh lekhak ne likha hai.",
+            "english": "This novel was written by a famous writer."
+          },
+          "usage_note": "The standard everyday word for an author or writer of any kind."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who writes or drafts documents as a clerk or scribe",
+          "formal_hindi": {
+            "devanagari": "लिपिक",
+            "transliteration_simple": "lipik",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कातिब",
+              "transliteration_simple": "kaatib",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुंशी",
+              "roman": "munshi",
+              "kind": "everyday",
+              "note": "Older everyday word for a clerk or record keeper."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कार्यालय का लिपिक सारी फाइलें संभालता है।",
+            "hindi_transliteration_simple": "kaaryaaly ka lipik saari faailen sambhaalta hai.",
+            "english": "The office clerk handles all the files."
+          },
+          "usage_note": "Used for a clerical writer or record keeper in offices; distinct from a literary author."
+        }
+      ],
+      "usage_note": "For the literary sense, लेखक is the natural default; लिपिक covers the clerical sense."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

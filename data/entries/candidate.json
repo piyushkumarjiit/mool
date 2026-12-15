@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "02D4A707C4D8EABA2A37DF7B61",
+  "headword": "candidate",
+  "headword_norm": "candidate",
+  "tier": 2,
+  "freq_rank": 2139,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "640BF5C2879F04348F6C3501F0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "bf6bda3b7d52447b36c50f5afb5c2a2a8812030edd024c16765b5e01817598dd",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:15.739Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:candidate#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/candidate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "candidate",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who seeks election or appointment to a post",
+          "formal_hindi": {
+            "devanagari": "उम्मीदवार",
+            "transliteration_simple": "ummidvaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभ्यर्थी",
+              "transliteration_simple": "abhyarthi",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रत्याशी",
+              "transliteration_simple": "pratyashi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कैंडिडेट",
+              "roman": "candidate",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially in job and exam contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चुनाव में इस सीट से तीन उम्मीदवार खड़े हैं।",
+            "hindi_transliteration_simple": "chunav mein is seat se teen ummidvaar khade hain.",
+            "english": "Three candidates are standing from this seat in the election."
+          },
+          "usage_note": "The most common formal term for an election or appointment candidate; अभ्यर्थी and प्रत्याशी are equally standard in formal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person taking an examination or applying for a post",
+          "formal_hindi": {
+            "devanagari": "अभ्यर्थी",
+            "transliteration_simple": "abhyarthi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उम्मीदवार",
+              "transliteration_simple": "ummidvaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "परीक्षार्थी",
+              "roman": "pariksharthi",
+              "kind": "everyday",
+              "note": "Specifically for an exam candidate; common in notices and school speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रत्येक अभ्यर्थी को प्रवेश पत्र साथ लाना होगा।",
+            "hindi_transliteration_simple": "pratyek abhyarthi ko pravesh patra saath laana hoga.",
+            "english": "Every candidate must bring the admit card along."
+          },
+          "usage_note": "अभ्यर्थी is the standard formal word in examination and recruitment notices."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

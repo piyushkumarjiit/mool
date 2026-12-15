@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "2624836AFEE9A3D6F568369498",
+  "headword": "senate",
+  "headword_norm": "senate",
+  "tier": 2,
+  "freq_rank": 1627,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BFAFF67BB47656DD40EC5632D6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fb95097b815140acb6b41aaf728e5a8cc205b5a25a6263dca4396829ce9320b1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:40:53.518Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:senate#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/senate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "senate",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the upper house or chamber in a bicameral legislature",
+          "formal_hindi": {
+            "devanagari": "उच्च सदन",
+            "transliteration_simple": "uchch sadan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "राज्यसभा",
+              "transliteration_simple": "rajyasabha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सीनेट",
+              "roman": "senate",
+              "kind": "english_loan",
+              "note": "Common in news and political commentary, especially for foreign legislatures."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विधेयक उच्च सदन में पारित होने के बाद अध्यक्ष के पास भेजा गया।",
+            "hindi_transliteration_simple": "vidheyak uchch sadan mein parit hone ke baad adhyaksh ke paas bheja gaya.",
+            "english": "After being passed in the upper house, the bill was sent to the president."
+          },
+          "usage_note": "General term for an upper legislative chamber; राज्यसभा is the specific name of India's upper house."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a body of senior, respected people who advise or govern an institution such as a university",
+          "formal_hindi": {
+            "devanagari": "विद्वत् परिषद",
+            "transliteration_simple": "vidvat parishad",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सलाहकार परिषद",
+              "transliteration_simple": "salahkar parishad",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सीनेट",
+              "roman": "senate",
+              "kind": "english_loan",
+              "note": "Used for university governing bodies in Indian English and Hindi media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विश्वविद्यालय की विद्वत् परिषद ने नए पाठ्यक्रम को मंजूरी दी।",
+            "hindi_transliteration_simple": "vishvavidyalay ki vidvat parishad ne naye pathyakram ko manjuri di.",
+            "english": "The university's senate approved the new curriculum."
+          },
+          "usage_note": "Used for advisory or governing councils of universities and similar institutions."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

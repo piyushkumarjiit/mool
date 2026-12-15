@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "7B86FDA3DFF0DC5827F6B79ED8",
+  "headword": "monthly",
+  "headword_norm": "monthly",
+  "tier": 2,
+  "freq_rank": 2947,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "61BC02A6411C4BD53B0203CB80",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7548616d3653bb2897b4397115223998586463a642bc2eb73fc310bb319abd9d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:58.452Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:monthly#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/monthly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "monthly",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "happening or appearing once every month",
+          "formal_hindi": {
+            "devanagari": "मासिक",
+            "transliteration_simple": "masik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "माहवार",
+              "transliteration_simple": "mahvar",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "महीनेवार",
+              "roman": "mahinevar",
+              "kind": "everyday",
+              "note": "Common in speech for bills or payments due each month."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमारी मासिक बैठक हर महीने की पहली तारीख को होती है।",
+            "hindi_transliteration_simple": "hamari masik baithak har mahine ki pehli tarikh ko hoti hai.",
+            "english": "Our monthly meeting is held on the first of every month."
+          },
+          "usage_note": "Standard adjective for anything recurring once a month, such as payments, reports, or meetings."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a magazine or other publication issued once a month",
+          "formal_hindi": {
+            "devanagari": "मासिक पत्रिका",
+            "transliteration_simple": "masik patrika",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मासिक",
+              "transliteration_simple": "masik",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मैगज़ीन",
+              "roman": "magazine",
+              "kind": "english_loan",
+              "note": "Everyday loanword for a magazine, whether monthly or not."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह मासिक पत्रिका बच्चों के लिए है।",
+            "hindi_transliteration_simple": "yah masik patrika bachchon ke liye hai.",
+            "english": "This monthly magazine is for children."
+          },
+          "usage_note": "Use मासिक पत्रिका when the publication itself is meant; मासिक alone can also serve as a noun in context."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

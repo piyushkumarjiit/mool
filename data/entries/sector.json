@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "entry_id": "5E26FF02F5E0E761C44974046E",
+  "headword": "sector",
+  "headword_norm": "sector",
+  "tier": 2,
+  "freq_rank": 2175,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "04143D9134E80B4D5A6841AEB0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a9e82d469a6706b6bc4407acdb53cca1b5f5f6c21c9725849f9e5f98c4788747",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:40.554Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sector#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sector",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sector",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a distinct part or area of a country's economy or society, such as industry or services",
+          "formal_hindi": {
+            "devanagari": "क्षेत्र",
+            "transliteration_simple": "kshetra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंश",
+              "transliteration_simple": "ansh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सेक्टर",
+              "roman": "sektor",
+              "kind": "english_loan",
+              "note": "Very common in news and business talk, as in 'public sector'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सेवा क्षेत्र में इस वर्ष अधिक रोजगार मिले।",
+            "hindi_transliteration_simple": "seva kshetra mein is varsh adhik rojgar mile.",
+            "english": "The service sector created more jobs this year."
+          },
+          "usage_note": "Standard word for a segment of the economy or of public life; also used for a zone or area."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a designated zone or area with fixed boundaries",
+          "formal_hindi": {
+            "devanagari": "क्षेत्र",
+            "transliteration_simple": "kshetra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विस्तार",
+              "transliteration_simple": "vistaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इलाका",
+              "roman": "ilaaka",
+              "kind": "everyday",
+              "note": "Everyday word for a locality or area."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सेना ने इस क्षेत्र की सीमा तय कर दी।",
+            "hindi_transliteration_simple": "sena ne is kshetra ki seema tay kar di.",
+            "english": "The army marked the boundary of this sector."
+          },
+          "usage_note": "Used for a bounded area, especially in administrative or security contexts."
+        }
+      ],
+      "reviewerFlag": null
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

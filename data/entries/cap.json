@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "CCA5B9C646021A5969DE95F9BC",
+  "headword": "cap",
+  "headword_norm": "cap",
+  "tier": 2,
+  "freq_rank": 2866,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A2DCDEA3CBE3D38C317A99E635",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "47ea9fe02fc8c375ac428d67349746f953f01be74e05e3388aea168e91ff1fa4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:01:41.828Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:cap#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/cap",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "cap",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a close-fitting hat, often with a peak or brim",
+          "formal_hindi": {
+            "devanagari": "टोपी",
+            "transliteration_simple": "topi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कैप",
+              "roman": "cap",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for sports or casual caps."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सर्दी में उसने ऊनी टोपी पहनी।",
+            "hindi_transliteration_simple": "sardi mein usne ooni topi pehni.",
+            "english": "In the cold, he wore a woolen cap."
+          },
+          "usage_note": "टोपी is the general everyday word for a close-fitting hat; कैप is common for casual or sports-style caps."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a protective cover or lid, especially for a bottle or container",
+          "formal_hindi": {
+            "devanagari": "ढक्कन",
+            "transliteration_simple": "dhakkan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आवरण",
+              "transliteration_simple": "aavaran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कैप",
+              "roman": "cap",
+              "kind": "english_loan",
+              "note": "Frequently used for bottle caps and similar covers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बोतल का ढक्कन कसकर बंद कर दो।",
+            "hindi_transliteration_simple": "botal ka dhakkan kaskar band kar do.",
+            "english": "Close the bottle cap tightly."
+          },
+          "usage_note": "ढक्कन is the everyday word for a lid or cap on a container; आवरण is more formal and general."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

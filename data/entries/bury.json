@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "6BDECA1C4FFA75B8EB30B7CEA9",
+  "headword": "bury",
+  "headword_norm": "bury",
+  "tier": 2,
+  "freq_rank": 3535,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0D9FC03BC88D33ADB52DAC4AFD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ea9a5bab987cd917299885f0a4eff19b656c0e090e6f20020e3adf99e39e8294",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:12:39.360Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bury#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bury",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bury",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to place a dead body in the ground or a tomb as part of a funeral rite",
+          "formal_hindi": {
+            "devanagari": "दफ़नाना",
+            "transliteration_simple": "dafnana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दफ़न करना",
+              "transliteration_simple": "dafn karna",
+              "gender": null
+            },
+            {
+              "devanagari": "गाड़ना",
+              "transliteration_simple": "gaadna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दफ़्न करना",
+              "roman": "dafn karna",
+              "kind": "everyday",
+              "note": "Common spelling variant heard in speech and writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव के लोगों ने उसे पुराने कब्रिस्तान में दफ़नाया।",
+            "hindi_transliteration_simple": "gaanv ke logon ne use purane kabristan mein dafnaya.",
+            "english": "The villagers buried him in the old graveyard."
+          },
+          "usage_note": "The standard verb for ritual burial; 'दफ़न करना' is the common compound form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to hide something under soil, snow, or another covering",
+          "formal_hindi": {
+            "devanagari": "गाड़ना",
+            "transliteration_simple": "gaadna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दबा देना",
+              "transliteration_simple": "daba dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दबाना",
+              "roman": "dabana",
+              "kind": "everyday",
+              "note": "Everyday verb for pressing or covering something under a layer."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कुत्ते ने हड्डी को मिट्टी में गाड़ दिया।",
+            "hindi_transliteration_simple": "kutte ne haddi ko mitti mein gaad diya.",
+            "english": "The dog buried the bone in the soil."
+          },
+          "usage_note": "Used for objects covered by earth, snow, or debris, not for human burial rites."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

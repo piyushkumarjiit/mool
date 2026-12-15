@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "entry_id": "3D734B8C80376EFEB841559A86",
+  "headword": "paint",
+  "headword_norm": "paint",
+  "tier": 2,
+  "freq_rank": 2438,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "651DC9EBCD9A685E1EECB17974",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6b5c739afcf35fbad930bf5a11cd07f22a1a83572da27197e6cdeec460539f96",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:29.294Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:paint#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/paint",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "paint",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a coloured liquid or paste that dries to form a coating on a surface",
+          "formal_hindi": {
+            "devanagari": "रंग",
+            "transliteration_simple": "rang",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पेंट",
+              "transliteration_simple": "pent",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पुटाई",
+              "roman": "putaai",
+              "kind": "everyday",
+              "note": "Common in household talk about whitewashing and coating walls."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दीवार पर ताज़ा रंग लगाना है।",
+            "hindi_transliteration_simple": "deewar par taaza rang lagana hai.",
+            "english": "Fresh paint has to be applied to the wall."
+          },
+          "usage_note": "रंग is the everyday word for both colour and the coating substance; context makes the meaning clear."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to apply paint to a surface or produce a picture with paint",
+          "formal_hindi": {
+            "devanagari": "रंगना",
+            "transliteration_simple": "rangna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चित्रित करना",
+              "transliteration_simple": "chitrit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पोतना",
+              "roman": "potna",
+              "kind": "everyday",
+              "note": "Used for smearing or applying paint or paste onto something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कारीगर दरवाज़े को लाल रंग से रंग रहा है।",
+            "hindi_transliteration_simple": "kaarigar darwaze ko laal rang se rang raha hai.",
+            "english": "The craftsman is painting the door with red paint."
+          },
+          "usage_note": "रंगना covers both coating a surface and painting a picture; चित्रित करना is the more formal option for artwork."
+        }
+      ],
+      "usage_note": "For the substance, रंग is the natural everyday choice and पेंट is a widely used loanword; for the action, रंगना is standard."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

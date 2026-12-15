@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "6FEADA8E3075519DC546038627",
+  "headword": "hill",
+  "headword_norm": "hill",
+  "tier": 2,
+  "freq_rank": 1558,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5E05B0EF8774543658A7D7088A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7620c6296d39fc6b0a537cbd048d0cad0bd1d37f2e9c5848d16c4cad98b3251a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:33:07.305Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hill#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/hill",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "hill",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a raised area of land that is lower than a mountain",
+          "formal_hindi": {
+            "devanagari": "पहाड़ी",
+            "transliteration_simple": "pahadi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टेकड़ी",
+              "transliteration_simple": "tekdi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टेकरा",
+              "roman": "tekra",
+              "kind": "everyday",
+              "note": "Common in northern and central speech for a small mound or hill."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव के पीछे एक हरी पहाड़ी है।",
+            "hindi_transliteration_simple": "gaanv ke peeche ek hari pahadi hai.",
+            "english": "There is a green hill behind the village."
+          },
+          "usage_note": "The standard everyday word for a small hill; टेकड़ी is also common in regional speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a sloping stretch of ground, especially beside a road or path",
+          "formal_hindi": {
+            "devanagari": "ढलान",
+            "transliteration_simple": "dhalan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उतार",
+              "transliteration_simple": "utaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ढाल",
+              "roman": "dhaal",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for a slope."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सड़क के किनारे की ढलान पर पेड़ लगे हैं।",
+            "hindi_transliteration_simple": "sadak ke kinare ki dhalan par ped lage hain.",
+            "english": "Trees are planted on the slope beside the road."
+          },
+          "usage_note": "Used for a slope or incline; the English word 'hill' in this sense is less common than 'slope'."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

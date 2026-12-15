@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "0D52C4E8B5D4515F91F054B12E",
+  "headword": "smell",
+  "headword_norm": "smell",
+  "tier": 2,
+  "freq_rank": 3023,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0C143DB04100F1D4BE418ACD2C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "98cb71328d0a4f86c3378c5105ae66013030c65feb6f3e5deeb62fb18af0f449",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:04:15.656Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:smell#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/smell",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "smell",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a quality of something that you notice through your nose",
+          "formal_hindi": {
+            "devanagari": "गंध",
+            "transliteration_simple": "gandh",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बास",
+              "transliteration_simple": "baas",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "महक",
+              "roman": "mahak",
+              "kind": "everyday",
+              "note": "Usually used for a pleasant smell."
+            },
+            {
+              "devanagari": "बदबू",
+              "roman": "badboo",
+              "kind": "everyday",
+              "note": "Common for an unpleasant smell."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "फूलों की गंध कमरे में फैल गई।",
+            "hindi_transliteration_simple": "phoolon ki gandh kamre mein phail gayi.",
+            "english": "The smell of the flowers spread through the room."
+          },
+          "usage_note": "Neutral everyday noun for a smell, pleasant or unpleasant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to notice something by using your nose",
+          "formal_hindi": {
+            "devanagari": "सूँघना",
+            "transliteration_simple": "soonghna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गंध लेना",
+              "transliteration_simple": "gandh lena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बास लेना",
+              "roman": "baas lena",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for sniffing or smelling something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने खाने की गंध सूँघी और मुस्कुरा दिया।",
+            "hindi_transliteration_simple": "usne khane ki gandh soonghi aur muskura diya.",
+            "english": "He smelled the food and smiled."
+          },
+          "usage_note": "Standard verb for actively smelling something."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to have a particular smell",
+          "formal_hindi": {
+            "devanagari": "गंध देना",
+            "transliteration_simple": "gandh dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "महकना",
+              "transliteration_simple": "mahakna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बदबू करना",
+              "roman": "badboo karna",
+              "kind": "everyday",
+              "note": "Used when something gives off an unpleasant smell."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गीली मिट्टी अच्छी गंध देती है।",
+            "hindi_transliteration_simple": "geeli mitti achhi gandh deti hai.",
+            "english": "Wet soil gives off a pleasant smell."
+          },
+          "usage_note": "Used for something that emits a smell; महकना is common for pleasant smells."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

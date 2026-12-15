@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "54381ABF27B118B8BCB80A3DB0",
+  "headword": "deck",
+  "headword_norm": "deck",
+  "tier": 2,
+  "freq_rank": 3483,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C6A1D9EA1E018E345761AAB2E7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8c65c801d22f946a9c0ae54fb8b55a0feff22a092b87482ed0153a1deef53774",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:11:37.643Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:deck#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/deck",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "deck",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the flat floor-like surface of a ship or boat",
+          "formal_hindi": {
+            "devanagari": "डेक",
+            "transliteration_simple": "dek",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यात्री जहाज के डेक पर खड़े होकर समुद्र देख रहे थे।",
+            "hindi_transliteration_simple": "yatri jahaj ke dek par khade hokar samudra dekh rahe the.",
+            "english": "The passengers were standing on the ship's deck looking at the sea."
+          },
+          "usage_note": "Established naturalized loanword for the deck of a ship; standard in nautical and everyday usage."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a complete set of playing cards",
+          "formal_hindi": {
+            "devanagari": "ताश की गड्डी",
+            "transliteration_simple": "taash ki gaddi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ताश का पैक",
+              "transliteration_simple": "taash ka paik",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डेक",
+              "roman": "dek",
+              "kind": "english_loan",
+              "note": "Common in card-game contexts among urban speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने ताश की गड्डी मेज़ पर रख दी।",
+            "hindi_transliteration_simple": "usne taash ki gaddi mez par rakh di.",
+            "english": "He put the deck of cards on the table."
+          },
+          "usage_note": "Everyday Hindi uses 'ताश की गड्डी' for a pack of cards; 'डेक' is understood but less common."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "806ABC445EA121E7924D3199BE",
+  "headword": "investment",
+  "headword_norm": "investment",
+  "tier": 2,
+  "freq_rank": 1485,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6DAB9605967156DA23FD87A5BA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2596a0a6e1a60ab7e76a586ae5ded5e84ab19813cf2ff5dd1dc0f706d4d473af",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:31:51.963Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:investment#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/investment",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "investment",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of putting money into a business or asset to earn profit",
+          "formal_hindi": {
+            "devanagari": "निवेश",
+            "transliteration_simple": "nivesh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विनियोग",
+              "transliteration_simple": "viniyog",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इनवेस्टमेंट",
+              "roman": "investment",
+              "kind": "english_loan",
+              "note": "Common in urban business talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने नए व्यापार में भारी निवेश किया।",
+            "hindi_transliteration_simple": "usne naye vyapar mein bhari nivesh kiya.",
+            "english": "He made a large investment in the new business."
+          },
+          "usage_note": "Standard term for financial investment; विनियोग is more formal and less common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "money or capital placed in a business or asset",
+          "formal_hindi": {
+            "devanagari": "निवेश पूँजी",
+            "transliteration_simple": "nivesh poonji",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पूँजी निवेश",
+              "transliteration_simple": "poonji nivesh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इनवेस्टमेंट",
+              "roman": "investment",
+              "kind": "english_loan",
+              "note": "Frequently used for the amount invested."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने निवेश पूँजी बढ़ाने की घोषणा की।",
+            "hindi_transliteration_simple": "kampani ne nivesh poonji badhane ki ghoshna ki.",
+            "english": "The company announced an increase in investment capital."
+          },
+          "usage_note": "Used when referring to the capital amount rather than the act."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "318CB8A19FB0076A1E779ED6DD",
+  "headword": "corporate",
+  "headword_norm": "corporate",
+  "tier": 2,
+  "freq_rank": 2232,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D327009275AE6716FC5C045EC5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c14d080c44b2f920b3b4705842a98518882b29b57c6facdbf610eb93200ab08d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:50:30.605Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:corporate#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/corporate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "corporate",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to a large company or business organization",
+          "formal_hindi": {
+            "devanagari": "निगमीय",
+            "transliteration_simple": "nigamiya",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कारपोरेट",
+              "transliteration_simple": "karporet",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कॉर्पोरेट",
+              "roman": "korporet",
+              "kind": "english_loan",
+              "note": "Widely used in business news and office talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने निगमीय क्षेत्र में नौकरी पाई।",
+            "hindi_transliteration_simple": "usne nigamiya kshetra mein naukri pai.",
+            "english": "She found a job in the corporate sector."
+          },
+          "usage_note": "Standard adjective for company-related matters; the loanword is equally common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "shared by all members of a group; collective",
+          "formal_hindi": {
+            "devanagari": "सामूहिक",
+            "transliteration_simple": "samuhik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सामुदायिक",
+              "transliteration_simple": "samudayik",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह निर्णय सामूहिक जिम्मेदारी का हिस्सा है।",
+            "hindi_transliteration_simple": "yah nirnay samuhik zimmedari ka hissa hai.",
+            "english": "This decision is part of a corporate responsibility."
+          },
+          "usage_note": "Used when stressing the collective or shared nature of a body or group."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

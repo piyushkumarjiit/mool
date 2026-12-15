@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "F1A616882E9BA173C1EB3628AA",
+  "headword": "butter",
+  "headword_norm": "butter",
+  "tier": 2,
+  "freq_rank": 3536,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7CAF5C25BAA941CD6D50A262A1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "de4c5763b91b5095fadfc361debdfe7d6dcc6c4cb0553ffb54342500894a6547",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:12:40.027Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:butter#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/butter",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "butter",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a soft yellow dairy spread made by churning cream",
+          "formal_hindi": {
+            "devanagari": "मक्खन",
+            "transliteration_simple": "makkhan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नवनीत",
+              "transliteration_simple": "navneet",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "माखन",
+              "roman": "maakhan",
+              "kind": "everyday",
+              "note": "Common colloquial variant, especially in rural speech."
+            },
+            {
+              "devanagari": "मसका",
+              "roman": "maskaa",
+              "kind": "everyday",
+              "note": "Regional spoken form heard in some northern areas."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने गरम रोटी पर ताज़ा मक्खन लगाया।",
+            "hindi_transliteration_simple": "usne garam roti par taaza makkhan lagaya.",
+            "english": "He spread fresh butter on the hot flatbread."
+          },
+          "usage_note": "The standard everyday Hindi word for dairy butter; नवनीत is a more literary synonym."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a spread or cooking fat made from plants or nuts, similar in texture to dairy butter",
+          "formal_hindi": {
+            "devanagari": "मक्खन",
+            "transliteration_simple": "makkhan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "बटर",
+              "roman": "butar",
+              "kind": "english_loan",
+              "note": "Common in urban speech for packaged or plant-based spreads."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मूँगफली से बना मक्खन ब्रेड पर आसानी से फैलता है।",
+            "hindi_transliteration_simple": "moongphali se bana makkhan bread par aasani se phailta hai.",
+            "english": "Peanut butter spreads easily on bread."
+          },
+          "usage_note": "Used with a qualifying word such as मूँगफली or बादाम to name plant-based butters."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

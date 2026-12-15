@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "B789448FBE72219BB170559EA2",
+  "headword": "appear",
+  "headword_norm": "appear",
+  "tier": 2,
+  "freq_rank": 1433,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F85CA7894C64E293D37F128751",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fecbb2b200ce73fd0c14f6a083557ea8f22873b4d66b53479f1b137c6e5e5930",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:31:11.518Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:appear#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/appear",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "appear",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to come into sight or become visible",
+          "formal_hindi": {
+            "devanagari": "प्रकट होना",
+            "transliteration_simple": "prakat hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दिखाई देना",
+              "transliteration_simple": "dikhai dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नज़र आना",
+              "roman": "nazar aana",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for something coming into view."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दूर पहाड़ी पर एक छोटा घर प्रकट हुआ।",
+            "hindi_transliteration_simple": "door pahadi par ek chhota ghar prakat hua.",
+            "english": "A small house appeared on the distant hill."
+          },
+          "usage_note": "Used for something becoming visible, often suddenly or from a distance."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to be present at a place or before someone, as for a meeting or hearing",
+          "formal_hindi": {
+            "devanagari": "उपस्थित होना",
+            "transliteration_simple": "upasthit hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हाज़िर होना",
+              "transliteration_simple": "haazir hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पेश होना",
+              "roman": "pesh hona",
+              "kind": "everyday",
+              "note": "Common in formal and official contexts such as courts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे अदालत में उपस्थित होना पड़ा।",
+            "hindi_transliteration_simple": "use adalat mein upasthit hona pada.",
+            "english": "He had to appear in court."
+          },
+          "usage_note": "Standard for appearing before an authority, court, or official body."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to seem or give the impression of being something",
+          "formal_hindi": {
+            "devanagari": "प्रतीत होना",
+            "transliteration_simple": "pratit hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जान पड़ना",
+              "transliteration_simple": "jaan padna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लगना",
+              "roman": "lagna",
+              "kind": "everyday",
+              "note": "The most common spoken way to say something seems so."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बात सच प्रतीत होती है।",
+            "hindi_transliteration_simple": "uski baat sach pratit hoti hai.",
+            "english": "His statement appears to be true."
+          },
+          "usage_note": "Used when something seems or is understood to be a certain way."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "1CB752AA321B854B80F86F51B9",
+  "headword": "mate",
+  "headword_norm": "mate",
+  "tier": 2,
+  "freq_rank": 2684,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5F210727EC868E0203F5824B85",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2140c0d646412f907b803341a243887af553e760f835ce031f23bbe2009d8a22",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:58:26.751Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mate#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mate",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a friend, companion, or fellow worker with whom one shares an activity or situation",
+          "formal_hindi": {
+            "devanagari": "साथी",
+            "transliteration_simple": "saathi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जीवनसाथी",
+              "transliteration_simple": "jeevansaathi",
+              "gender": "m"
+            },
+            {
+              "devanagari": "जोड़ीदार",
+              "transliteration_simple": "jodidaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पार्टनर",
+              "roman": "partner",
+              "kind": "english_loan",
+              "note": "Common in urban and business contexts."
+            },
+            {
+              "devanagari": "दोस्त",
+              "roman": "dost",
+              "kind": "everyday",
+              "note": "Everyday word for a friend."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेरा साथी हमेशा मुसीबत में मेरे साथ खड़ा रहता है।",
+            "hindi_transliteration_simple": "mera saathi hamesha museebat mein mere saath khada rehta hai.",
+            "english": "My companion always stands by me in times of trouble."
+          },
+          "usage_note": "Standard formal term for a companion or colleague; also used for a life partner in some contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a breeding partner in animals, especially a male or female paired for reproduction",
+          "formal_hindi": {
+            "devanagari": "जोड़ीदार",
+            "transliteration_simple": "jodidaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साथी",
+              "transliteration_simple": "saathi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पार्टनर",
+              "roman": "partner",
+              "kind": "english_loan",
+              "note": "Used in animal breeding contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पक्षी अपने जोड़ीदार के साथ घोंसला बनाते हैं।",
+            "hindi_transliteration_simple": "pakshi apne jodidaar ke saath ghonsla banate hain.",
+            "english": "Birds build a nest with their breeding partner."
+          },
+          "usage_note": "Used for animal pairing; not typically for human relationships in formal Hindi."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a friendly form of address to a stranger, usually male and of similar age",
+          "formal_hindi": {
+            "devanagari": "साथी",
+            "transliteration_simple": "saathi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "भाई",
+              "roman": "bhai",
+              "kind": "everyday",
+              "note": "Common friendly address among men."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अरे साथी, क्या तुम मेरी मदद कर सकते हो?",
+            "hindi_transliteration_simple": "are saathi, kya tum meri madad kar sakte ho?",
+            "english": "Hey mate, can you help me?"
+          },
+          "usage_note": "Friendly address term; in formal Hindi, साथी is used, while भाई is more colloquial."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

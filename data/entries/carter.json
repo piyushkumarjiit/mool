@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "23E581B4D9C892B62BCB139AE6",
+  "headword": "carter",
+  "headword_norm": "carter",
+  "tier": 2,
+  "freq_rank": 3852,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6A3A0A708A0C7962285097C48D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a8d9bfee602a78fc7863c1f2683a0eca4e5ca370b2117d802c492eeb4b41c466",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:18:05.216Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:carter#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/carter",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "carter",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who transports goods on a cart pulled by an animal",
+          "formal_hindi": {
+            "devanagari": "गाड़ीवान",
+            "transliteration_simple": "gaadiwaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गाड़ीवाला",
+              "transliteration_simple": "gaadiwaala",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बैलगाड़ीवाला",
+              "roman": "bailgaadiwaala",
+              "kind": "everyday",
+              "note": "Common spoken term when the cart is specifically bullock-drawn."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाड़ीवान ने बैलगाड़ी में अनाज लादकर बाजार पहुँचाया।",
+            "hindi_transliteration_simple": "gaadiwaan ne bailgaadi mein anaaj laadkar bazaar pahunchaya.",
+            "english": "The carter loaded the grain onto the bullock cart and delivered it to the market."
+          },
+          "usage_note": "Standard occupational noun for someone who drives or operates a goods cart; गाड़ीवाला is a broader everyday alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

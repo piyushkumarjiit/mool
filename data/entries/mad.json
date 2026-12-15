@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "entry_id": "65593ABC493261A87365670EFD",
+  "headword": "mad",
+  "headword_norm": "mad",
+  "tier": 2,
+  "freq_rank": 1820,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "491E45DDB7553D08BFF6EF48D9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d3a4823056002579bd2045049de3855b2c6b3b63209183595e6bc482d7521687",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:13.912Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mad#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mad",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mad",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "mentally ill or insane; not in a sound state of mind",
+          "formal_hindi": {
+            "devanagari": "पागल",
+            "transliteration_simple": "paagal",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उन्मत्त",
+              "transliteration_simple": "unmatt",
+              "gender": null
+            },
+            {
+              "devanagari": "विक्षिप्त",
+              "transliteration_simple": "vikshipt",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दीवाना",
+              "roman": "deewaana",
+              "kind": "everyday",
+              "note": "Often used for being madly absorbed in something or someone."
+            },
+            {
+              "devanagari": "बावला",
+              "roman": "baawla",
+              "kind": "everyday",
+              "note": "Colloquial and slightly informal for crazy."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "लगातार हार के बाद वह लगभग पागल हो गया था।",
+            "hindi_transliteration_simple": "lagatar haar ke baad vah lagbhag paagal ho gaya tha.",
+            "english": "After repeated defeats he had almost gone mad."
+          },
+          "usage_note": "The everyday word for insane; उन्मत्त is more literary and विक्षिप्त leans clinical."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "very angry or annoyed",
+          "formal_hindi": {
+            "devanagari": "क्रुद्ध",
+            "transliteration_simple": "kruddh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कुपित",
+              "transliteration_simple": "kupit",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नाराज़",
+              "roman": "naaraaz",
+              "kind": "everyday",
+              "note": "The usual spoken word for annoyed or displeased."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "झूठ सुनकर पिता क्रुद्ध हो उठे।",
+            "hindi_transliteration_simple": "jhooth sunkar pita kruddh ho uthe.",
+            "english": "Hearing the lie, the father grew furious."
+          },
+          "usage_note": "Formal written term for being enraged; in speech people normally say नाराज़ or गुस्से में."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "wildly strange or bizarre; incredible",
+          "formal_hindi": {
+            "devanagari": "विचित्र",
+            "transliteration_simple": "vichitr",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अद्भुत",
+              "transliteration_simple": "adbhut",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अजीब",
+              "roman": "ajeeb",
+              "kind": "everyday",
+              "note": "Everyday word for odd or strange."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह एक विचित्र विचार है, पर असंभव नहीं।",
+            "hindi_transliteration_simple": "yah ek vichitr vichaar hai, par asambhav nahin.",
+            "english": "That is a bizarre idea, but not impossible."
+          },
+          "usage_note": "Used for odd or outlandish things; अजीब is the common spoken equivalent."
+        }
+      ],
+      "usage_note": "English 'mad' covers insanity, anger, and strangeness; Hindi splits these across पागल, क्रुद्ध, and विचित्र."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "6F27F815C1680096F42FD2A69C",
+  "headword": "employer",
+  "headword_norm": "employer",
+  "tier": 2,
+  "freq_rank": 4582,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8EFE21D458AFB116A208BECD09",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ac744018351a668bf79a865809b0ba43d61231b7f4a6b9a4a69cd2da3cb61742",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:31:59.401Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:employer#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/employer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "employer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person or organization that hires someone and pays them for their work",
+          "formal_hindi": {
+            "devanagari": "नियोक्ता",
+            "transliteration_simple": "niyokta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एम्पलायर",
+              "roman": "employer",
+              "kind": "english_loan",
+              "note": "Common in urban and workplace speech."
+            },
+            {
+              "devanagari": "मालिक",
+              "roman": "maalik",
+              "kind": "everyday",
+              "note": "Used informally for a boss or owner."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नियोक्ता ने सभी कर्मचारियों को समय पर वेतन दिया।",
+            "hindi_transliteration_simple": "niyokta ne sabhi karmachariyon ko samay par vetan diya.",
+            "english": "The employer paid all the employees their wages on time."
+          },
+          "usage_note": "Standard formal term for a person or organization that employs workers."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

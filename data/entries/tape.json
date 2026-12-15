@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "entry_id": "882EE039B5531CB102F49A9B74",
+  "headword": "tape",
+  "headword_norm": "tape",
+  "tier": 2,
+  "freq_rank": 3331,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C2739EC0527D362D966297E10F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "93b729da1fabb17526ea2d7b46ec2df5c42677bb37184c3954d26fdf1e3300fc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:09:17.157Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tape#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tape",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tape",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a long, narrow strip of flexible material, often sticky on one side, used for sticking or fastening things",
+          "formal_hindi": {
+            "devanagari": "फ़ीता",
+            "transliteration_simple": "feeta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टेप",
+              "transliteration_simple": "tep",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चिपकाने वाला फीता",
+              "roman": "chipkane wala feeta",
+              "kind": "everyday",
+              "note": "Descriptive spoken phrase for adhesive tape."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने कागज़ को फ़ीते से चिपकाया।",
+            "hindi_transliteration_simple": "usne kagaz ko feete se chipkaya.",
+            "english": "He stuck the paper with tape."
+          },
+          "usage_note": "फ़ीता is the standard Hindi word for a strip or ribbon of tape; टेप is the common naturalized loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a long roll of magnetic or optical material used to record sound or video",
+          "formal_hindi": {
+            "devanagari": "टेप",
+            "transliteration_simple": "tep",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कैसेट",
+              "roman": "cassette",
+              "kind": "english_loan",
+              "note": "Commonly used for an audio cassette tape."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने पुराना संगीत टेप पर रिकॉर्ड किया।",
+            "hindi_transliteration_simple": "usne purana sangeet tep par rikord kiya.",
+            "english": "He recorded the old music on tape."
+          },
+          "usage_note": "टेप is the established term for recording tape; it is a naturalized loanword."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a narrow strip stretched across a track to mark the finish line of a race",
+          "formal_hindi": {
+            "devanagari": "फ़ीता",
+            "transliteration_simple": "feeta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फिनिशिंग टेप",
+              "roman": "finishing tep",
+              "kind": "english_loan",
+              "note": "Used in sports commentary for the finish-line tape."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "धावक ने दौड़ के अंत में फ़ीता तोड़ा।",
+            "hindi_transliteration_simple": "dhavak ne daud ke ant mein feeta toda.",
+            "english": "The runner broke the tape at the end of the race."
+          },
+          "usage_note": "फ़ीता is used for the finish-line tape in races."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

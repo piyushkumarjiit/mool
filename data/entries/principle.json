@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "AAD3EDDAE41407D9634CA1DB2A",
+  "headword": "principle",
+  "headword_norm": "principle",
+  "tier": 2,
+  "freq_rank": 3452,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1E69AF54676593A584812EFC38",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c23c1d85902a91cac98d6bd14803b62938a996af0ad04a764ed25f50bb6577d0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:11:03.064Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:principle#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/principle",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "principle",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a basic rule, law, or guiding belief that explains or governs something",
+          "formal_hindi": {
+            "devanagari": "सिद्धांत",
+            "transliteration_simple": "siddhant",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नियम",
+              "transliteration_simple": "niyam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उसूल",
+              "roman": "usool",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, especially for moral or personal principles."
+            },
+            {
+              "devanagari": "प्रिंसिपल",
+              "roman": "principal",
+              "kind": "english_loan",
+              "note": "Occasional English loan form in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह सिद्धांत हमारे काम करने का आधार है।",
+            "hindi_transliteration_simple": "yah siddhant hamare kaam karne ka aadhar hai.",
+            "english": "This principle is the basis of how we work."
+          },
+          "usage_note": "The standard formal term for a guiding rule or basic law; उसूल is common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a moral rule or standard of good behavior",
+          "formal_hindi": {
+            "devanagari": "आदर्श",
+            "transliteration_simple": "aadarsh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सिद्धांत",
+              "transliteration_simple": "siddhant",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उसूल",
+              "roman": "usool",
+              "kind": "everyday",
+              "note": "Frequently used for personal moral principles."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "ईमानदारी उसका मुख्य आदर्श है।",
+            "hindi_transliteration_simple": "imaandari uska mukhya aadarsh hai.",
+            "english": "Honesty is his main principle."
+          },
+          "usage_note": "आदर्श fits moral or ethical principles; सिद्धांत is also acceptable in formal contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

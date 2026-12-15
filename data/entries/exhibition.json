@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "532A219447CDCD4A990EB801C1",
+  "headword": "exhibition",
+  "headword_norm": "exhibition",
+  "tier": 2,
+  "freq_rank": 3735,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D080A6FD71DA29A4778D44BB59",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b5723a321602cf5268df9d31c900edcb707a894608b35542d84065140853e4c5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:15:55.093Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:exhibition#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/exhibition",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "exhibition",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large public show where objects, art, or products are displayed for people to see",
+          "formal_hindi": {
+            "devanagari": "प्रदर्शनी",
+            "transliteration_simple": "pradarshani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नुमाइश",
+              "transliteration_simple": "numaish",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एग्ज़िबिशन",
+              "roman": "exhibition",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for art or trade shows."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगर में कला की प्रदर्शनी लगी है।",
+            "hindi_transliteration_simple": "nagar mein kala ki pradarshani lagi hai.",
+            "english": "An art exhibition is being held in the city."
+          },
+          "usage_note": "The standard formal word for a public display or fair; नुमाइश is a common older alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the act of showing something publicly, such as a display of skill or feeling",
+          "formal_hindi": {
+            "devanagari": "प्रदर्शन",
+            "transliteration_simple": "pradarshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "दिखावा",
+              "roman": "dikhava",
+              "kind": "everyday",
+              "note": "Often carries a negative tone, as in showing off."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने कौशल का प्रदर्शन किया।",
+            "hindi_transliteration_simple": "usne apne kaushal ka pradarshan kiya.",
+            "english": "He gave a display of his skill."
+          },
+          "usage_note": "Used for the act of exhibiting or demonstrating something, not for a large public event."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

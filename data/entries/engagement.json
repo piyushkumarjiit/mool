@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "B8C1CB9ED1C48141451908DD28",
+  "headword": "engagement",
+  "headword_norm": "engagement",
+  "tier": 2,
+  "freq_rank": 4152,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "371807EB6480C00E501CD48101",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "59a27ecd24628e5494ccf7705a62c6850db1361c8821f42c89941a5333c0f55c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:24:24.292Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:engagement#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/engagement",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "engagement",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a formal promise to marry someone; the period of time when a marriage is planned or promised",
+          "formal_hindi": {
+            "devanagari": "सगाई",
+            "transliteration_simple": "sagai",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मंगनी",
+              "transliteration_simple": "mangni",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एंगेजमेंट",
+              "roman": "engagement",
+              "kind": "english_loan",
+              "note": "Common in urban and English-influenced speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उनकी सगाई पिछले महीने हुई थी।",
+            "hindi_transliteration_simple": "unki sagai pichhle mahine hui thi.",
+            "english": "Their engagement took place last month."
+          },
+          "usage_note": "The everyday Hindi term for a marriage engagement; the loanword is also widely understood."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the state of being involved in or taking part in an activity",
+          "formal_hindi": {
+            "devanagari": "सहभागिता",
+            "transliteration_simple": "sahabhagita",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सम्मिलन",
+              "transliteration_simple": "sammilan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "भागीदारी",
+              "roman": "bhagidari",
+              "kind": "everyday",
+              "note": "Common in everyday and workplace contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कार्यक्रम में विद्यार्थियों की सहभागिता अच्छी रही।",
+            "hindi_transliteration_simple": "karyakram mein vidyarthiyon ki sahabhagita achchhi rahi.",
+            "english": "The students' participation in the program was good."
+          },
+          "usage_note": "Used for involvement or participation in an activity, event, or discussion."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a prior appointment or arrangement to meet or speak with someone",
+          "formal_hindi": {
+            "devanagari": "नियत भेंट",
+            "transliteration_simple": "niyat bhent",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एंगेजमेंट",
+              "roman": "engagement",
+              "kind": "english_loan",
+              "note": "Frequently used for a scheduled appointment or commitment."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कल उनकी नियत भेंट है, इसलिए वे समय पर पहुँचेंगे।",
+            "hindi_transliteration_simple": "kal unki niyat bhent hai, isliye ve samay par pahunchhge.",
+            "english": "They have a scheduled appointment tomorrow, so they will arrive on time."
+          },
+          "usage_note": "Used for a fixed appointment or commitment; the English loanword is common in this sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

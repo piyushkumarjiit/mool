@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "C731C54AF1F3CA452D8703E59D",
+  "headword": "gather",
+  "headword_norm": "gather",
+  "tier": 2,
+  "freq_rank": 4446,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D20D7687C34DB729EF934A8B3A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e7471b5c4d2520dc430022496a163b2aa44cadb323d43df3a2c5488924b8fc7d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:29:51.046Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:gather#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/gather",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "gather",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to bring separate things together into one place",
+          "formal_hindi": {
+            "devanagari": "इकट्ठा करना",
+            "transliteration_simple": "ikattha karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "एकत्र करना",
+              "transliteration_simple": "ekatra karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जमा करना",
+              "roman": "jama karna",
+              "kind": "everyday",
+              "note": "Common in everyday speech, especially for money or papers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मेज़ पर पड़ी किताबें इकट्ठा कर लीं।",
+            "hindi_transliteration_simple": "usne mez par padi kitaben ikattha kar lin.",
+            "english": "She gathered the books lying on the table."
+          },
+          "usage_note": "The most general everyday verb for collecting scattered things."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to come together as a group; to assemble",
+          "formal_hindi": {
+            "devanagari": "इकट्ठा होना",
+            "transliteration_simple": "ikattha hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "एकत्र होना",
+              "transliteration_simple": "ekatra hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जमा होना",
+              "roman": "jama hona",
+              "kind": "everyday",
+              "note": "Frequently used for people or things coming together."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "लोग चौक में इकट्ठा होने लगे।",
+            "hindi_transliteration_simple": "log chauk mein ikattha hone lage.",
+            "english": "People began to gather in the square."
+          },
+          "usage_note": "Used for people or animals assembling in one place."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to collect a crop from the fields",
+          "formal_hindi": {
+            "devanagari": "कटाई करना",
+            "transliteration_simple": "katai karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फसल बटोरना",
+              "roman": "fasal batorna",
+              "kind": "everyday",
+              "note": "Common rural phrasing for harvesting a crop."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "किसानों ने खेतों से फसल कटाई कर ली।",
+            "hindi_transliteration_simple": "kisanon ne kheton se fasal katai kar li.",
+            "english": "The farmers harvested the crop from the fields."
+          },
+          "usage_note": "In the agricultural sense, Hindi normally uses the harvest verb rather than a literal equivalent of 'gather'."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

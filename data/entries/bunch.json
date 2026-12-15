@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "C8062B8A3CD23E70309CBB0D31",
+  "headword": "bunch",
+  "headword_norm": "bunch",
+  "tier": 2,
+  "freq_rank": 2557,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "583D88B1C4E1A783812F684364",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f83908fb98da46b282e0b6323bf771336b0aa8c1cbf681fbb84825a23e7a4b97",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:55:55.784Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bunch#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bunch",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bunch",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a group of similar things growing together or fastened together, such as flowers, keys, or bananas",
+          "formal_hindi": {
+            "devanagari": "गुच्छा",
+            "transliteration_simple": "guchha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गुच्छ",
+              "transliteration_simple": "guchh",
+              "gender": "m"
+            },
+            {
+              "devanagari": "स्तबक",
+              "transliteration_simple": "stabak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बंच",
+              "roman": "bunch",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for bananas or keys."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बाजार से केले का एक गुच्छा खरीदा।",
+            "hindi_transliteration_simple": "usne bazaar se kele ka ek guchha khareeda.",
+            "english": "He bought a bunch of bananas from the market."
+          },
+          "usage_note": "Standard term for a cluster of fruits, flowers, or keys; गुच्छा is the most common everyday form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an informal group of friends or people",
+          "formal_hindi": {
+            "devanagari": "समूह",
+            "transliteration_simple": "samuh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दल",
+              "transliteration_simple": "dal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टोली",
+              "roman": "toli",
+              "kind": "everyday",
+              "note": "Common spoken word for a group of friends."
+            },
+            {
+              "devanagari": "बंच",
+              "roman": "bunch",
+              "kind": "english_loan",
+              "note": "Used informally in urban speech for a friend group."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह अपने मित्रों के समूह के साथ बाहर गया।",
+            "hindi_transliteration_simple": "vah apne mitron ke samuh ke saath baahar gaya.",
+            "english": "He went out with his bunch of friends."
+          },
+          "usage_note": "समूह is the neutral formal term; टोली is the natural spoken equivalent for a close group of friends."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a considerable amount or a large number",
+          "formal_hindi": {
+            "devanagari": "ढेर",
+            "transliteration_simple": "dher",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बहुतायत",
+              "transliteration_simple": "bahutayat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बंच",
+              "roman": "bunch",
+              "kind": "english_loan",
+              "note": "Used in informal speech for a large amount."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके पास काम का ढेर लगा हुआ है।",
+            "hindi_transliteration_simple": "uske paas kaam ka dher laga hua hai.",
+            "english": "He has a bunch of work piled up."
+          },
+          "usage_note": "ढेर is the everyday formal choice for a large quantity; बहुतायत is more formal and abstract."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "entry_id": "BAAFE376AE5A59A702C0AD3100",
+  "headword": "facility",
+  "headword_norm": "facility",
+  "tier": 2,
+  "freq_rank": 2148,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E18BC1F60760BD4A1B9F34D479",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2bc2ac4f1e3c40bc1c0c20e0705d200823c5a88ece9740bcd910a0fed3b8ec8e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:24.870Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:facility#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/facility",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "facility",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "something provided to make an activity possible, such as equipment, a service, or a place",
+          "formal_hindi": {
+            "devanagari": "सुविधा",
+            "transliteration_simple": "suvidha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फैसिलिटी",
+              "roman": "facility",
+              "kind": "english_loan",
+              "note": "Used in urban and institutional speech, often for a specific provided service."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस विद्यालय में विद्यार्थियों के लिए पुस्तकालय की सुविधा है।",
+            "hindi_transliteration_simple": "is vidyalay mein vidyarthiyon ke liye pustakalay ki suvidha hai.",
+            "english": "This school has a library facility for the students."
+          },
+          "usage_note": "The standard everyday word for an amenity or service provided to people."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a building or place built for a particular purpose, such as a hospital or sports ground",
+          "formal_hindi": {
+            "devanagari": "सुविधा",
+            "transliteration_simple": "suvidha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिसर",
+              "transliteration_simple": "parisar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फैसिलिटी",
+              "roman": "facility",
+              "kind": "english_loan",
+              "note": "Common in sports and corporate contexts, as in a training facility."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगर में खिलाड़ियों के लिए नया खेल परिसर बनाया गया है।",
+            "hindi_transliteration_simple": "nagar mein khiladiyon ke liye naya khel parisar banaaya gaya hai.",
+            "english": "A new sports facility has been built in the city for the players."
+          },
+          "usage_note": "For a dedicated place or complex, परिसर is often clearer than सुविधा alone."
+        }
+      ],
+      "usage_note": "सुविधा is the everyday formal word for both an amenity and a provided place; the loanword फैसिलिटी is common in urban and institutional speech."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

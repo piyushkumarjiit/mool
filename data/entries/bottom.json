@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "61C50E5077FC07CF9B5E56D661",
+  "headword": "bottom",
+  "headword_norm": "bottom",
+  "tier": 2,
+  "freq_rank": 1478,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6FF50889A179D50514E02DD904",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "93b3f3409e1c977874ed7f21acb0444701a36b6ec7352e04d610dfa32f76e2e6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:31:46.080Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bottom#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bottom",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bottom",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the lowest part or underside of something",
+          "formal_hindi": {
+            "devanagari": "तल",
+            "transliteration_simple": "tal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधोभाग",
+              "transliteration_simple": "adhobhag",
+              "gender": "m"
+            },
+            {
+              "devanagari": "तला",
+              "transliteration_simple": "tala",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बॉटम",
+              "roman": "bottom",
+              "kind": "english_loan",
+              "note": "Common in casual urban speech."
+            },
+            {
+              "devanagari": "नीचे",
+              "roman": "neeche",
+              "kind": "everyday",
+              "note": "Everyday spoken word for the lower side."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बर्तन के तल में थोड़ा पानी बचा है।",
+            "hindi_transliteration_simple": "bartan ke tal mein thoda paani bacha hai.",
+            "english": "A little water remains at the bottom of the vessel."
+          },
+          "usage_note": "Standard formal term for the lowest surface or underside of an object."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the lowest or last position in a ranking or order",
+          "formal_hindi": {
+            "devanagari": "अंतिम स्थान",
+            "transliteration_simple": "antim sthan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निचला स्थान",
+              "transliteration_simple": "nichla sthan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बॉटम",
+              "roman": "bottom",
+              "kind": "english_loan",
+              "note": "Used informally for last place in a list or ranking."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी टीम प्रतियोगिता में अंतिम स्थान पर रही।",
+            "hindi_transliteration_simple": "uski team pratiyogita mein antim sthan par rahi.",
+            "english": "His team finished in the last position in the competition."
+          },
+          "usage_note": "Used for the lowest rank or final place in a list or contest."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

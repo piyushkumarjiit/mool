@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "entry_id": "FE4D05752A608012D7CE9B5AC5",
+  "headword": "thus",
+  "headword_norm": "thus",
+  "tier": 2,
+  "freq_rank": 1283,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FD205A1F54F29366EB18425066",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "376b77b1552fee7cdaddae2b344d1d2042414228d8ad7e0ee6bcbf078da7a036",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:29:39.913Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:thus#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/thus",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "thus",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "in this way or manner",
+          "formal_hindi": {
+            "devanagari": "इस प्रकार",
+            "transliteration_simple": "is prakar",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इस तरह",
+              "transliteration_simple": "is tarah",
+              "gender": null
+            },
+            {
+              "devanagari": "इत्थं",
+              "transliteration_simple": "ittham",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऐसे",
+              "roman": "aise",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for 'like this'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने इस प्रकार कार्य पूरा किया।",
+            "hindi_transliteration_simple": "usne is prakar kary pura kiya.",
+            "english": "He completed the work in this manner."
+          },
+          "usage_note": "Standard formal phrase for 'in this way'; common in writing and speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "as a result; therefore",
+          "formal_hindi": {
+            "devanagari": "अतः",
+            "transliteration_simple": "atah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इसलिए",
+              "transliteration_simple": "isliye",
+              "gender": null
+            },
+            {
+              "devanagari": "अतएव",
+              "transliteration_simple": "ataev",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इस वास्ते",
+              "roman": "is vaaste",
+              "kind": "everyday",
+              "note": "Colloquial and slightly formal spoken variant."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वर्षा हुई, अतः खेल स्थगित रहा।",
+            "hindi_transliteration_simple": "varsha hui, atah khel sthagit raha.",
+            "english": "It rained, and therefore the game was postponed."
+          },
+          "usage_note": "Formal connective used to introduce a consequence; common in written Hindi."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

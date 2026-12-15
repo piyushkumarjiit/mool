@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "2BB883162191CD944B015DF422",
+  "headword": "testing",
+  "headword_norm": "testing",
+  "tier": 2,
+  "freq_rank": 2130,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B494116C14FA4D43B342B9D2AA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4a2ae05066d4811ceb3fa6214396cb6122ec191e8df5f54263c48c223f13fb9f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:11.377Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:testing#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/testing",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "testing",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of examining or trying something to see whether it works or is true",
+          "formal_hindi": {
+            "devanagari": "परीक्षण",
+            "transliteration_simple": "parikshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जाँच",
+              "transliteration_simple": "jaanch",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टेस्टिंग",
+              "roman": "testing",
+              "kind": "english_loan",
+              "note": "Common in technical and workplace talk."
+            },
+            {
+              "devanagari": "परख",
+              "roman": "parakh",
+              "kind": "everyday",
+              "note": "Everyday word for judging quality by trying."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नए यंत्र का परीक्षण कल से शुरू होगा।",
+            "hindi_transliteration_simple": "naye yantra ka parikshan kal se shuru hoga.",
+            "english": "Testing of the new device will begin tomorrow."
+          },
+          "usage_note": "Standard formal term for checking or trialing something."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an examination to measure someone's knowledge or ability",
+          "formal_hindi": {
+            "devanagari": "परीक्षा",
+            "transliteration_simple": "pariksha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इम्तहान",
+              "transliteration_simple": "imtahaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जाँच",
+              "roman": "jaanch",
+              "kind": "everyday",
+              "note": "Also used loosely for an exam or check."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यार्थी परीक्षा की तैयारी में लगे हैं।",
+            "hindi_transliteration_simple": "vidyarthi pariksha ki taiyari mein lage hain.",
+            "english": "The students are busy preparing for the examination."
+          },
+          "usage_note": "The usual word for a school or competitive exam."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

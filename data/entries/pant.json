@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "79D42276E4BC21F1B36D2BB44E",
+  "headword": "pant",
+  "headword_norm": "pant",
+  "tier": 2,
+  "freq_rank": 3056,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4D04721CB0E3E6889625F7CB45",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0e4fd491511af770c0c54d27ea851fa718c29cbab65326e2c97432aadad107a1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:04:42.252Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:pant#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/pant",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "pant",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a pair of trousers or pants worn as an outer garment",
+          "formal_hindi": {
+            "devanagari": "पतलून",
+            "transliteration_simple": "patloon",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पैंट",
+              "transliteration_simple": "paint",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पैन्ट",
+              "roman": "paint",
+              "kind": "everyday",
+              "note": "Variant spelling commonly seen in informal writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने दुकान से नई पतलून खरीदी।",
+            "hindi_transliteration_simple": "usne dukaan se nayi patloon kharidi.",
+            "english": "He bought new trousers from the shop."
+          },
+          "usage_note": "Standard Hindi term for trousers; पैंट is the common spoken loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to breathe quickly and heavily, as after exertion",
+          "formal_hindi": {
+            "devanagari": "हाँफना",
+            "transliteration_simple": "haanfna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हाँपना",
+              "transliteration_simple": "haanpna",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "दौड़ने के बाद वह तेज़ी से हाँफने लगा।",
+            "hindi_transliteration_simple": "daudne ke baad vah tezi se haanfne laga.",
+            "english": "After running, he began to pant heavily."
+          },
+          "usage_note": "Used for labored breathing after physical exertion; हाँपना is a common variant."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

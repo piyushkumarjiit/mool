@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "A9CB5F8440F67465BEF910433B",
+  "headword": "partly",
+  "headword_norm": "partly",
+  "tier": 2,
+  "freq_rank": 4236,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DB7BFC81E115A49ADC6490A680",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "83e9c84ca60c73d69a5277bdc35b1f4bbd75040af5edc851d368bff1283e840e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:25:53.061Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:partly#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/partly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "partly",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "to some degree but not completely",
+          "formal_hindi": {
+            "devanagari": "अंशतः",
+            "transliteration_simple": "anshatah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आंशिक रूप से",
+              "transliteration_simple": "aanshik roop se",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "थोड़ा-थोड़ा",
+              "roman": "thoda-thoda",
+              "kind": "everyday",
+              "note": "Common in casual speech for 'a little bit'."
+            },
+            {
+              "devanagari": "कुछ हद तक",
+              "roman": "kuchh had tak",
+              "kind": "everyday",
+              "note": "Very common spoken phrase meaning 'to some extent'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मौसम आज अंशतः बादलों से ढका है।",
+            "hindi_transliteration_simple": "mausam aaj anshatah baadalon se dhaka hai.",
+            "english": "The weather today is partly covered by clouds."
+          },
+          "usage_note": "Standard formal adverb for partial degree; the everyday alternatives are more common in conversation."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

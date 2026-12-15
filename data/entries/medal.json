@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "227EA06437F4ED4D4F313D1017",
+  "headword": "medal",
+  "headword_norm": "medal",
+  "tier": 2,
+  "freq_rank": 3634,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "527EB00E466EB0AD46E65CE8E3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "74fe4d4e00ce78fc54a1d07710fa6ad4c1cc26abced337376399ae04e4caa0b3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:14:14.041Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:medal#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/medal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "medal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a metal disc awarded as a prize or honour for achievement",
+          "formal_hindi": {
+            "devanagari": "पदक",
+            "transliteration_simple": "padak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तग़मा",
+              "transliteration_simple": "tagma",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मेडल",
+              "roman": "medal",
+              "kind": "english_loan",
+              "note": "Very common in sports and school contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने दौड़ में स्वर्ण पदक जीता।",
+            "hindi_transliteration_simple": "usne daud mein svarn padak jeeta.",
+            "english": "She won a gold medal in the race."
+          },
+          "usage_note": "Standard formal term for an award medal; तग़मा is a common alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to win a medal in a competition",
+          "formal_hindi": {
+            "devanagari": "पदक जीतना",
+            "transliteration_simple": "padak jeetna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मेडल जीतना",
+              "roman": "medal jeetna",
+              "kind": "english_loan",
+              "note": "Common in spoken sports commentary."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भारतीय खिलाड़ी ने पदक जीता।",
+            "hindi_transliteration_simple": "bharatiya khiladi ne padak jeeta.",
+            "english": "The Indian athlete medalled."
+          },
+          "usage_note": "Usually expressed as a verb phrase with जीतना rather than a single verb."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

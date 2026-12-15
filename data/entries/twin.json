@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "BAA9E9B5F4145607E0EC76F236",
+  "headword": "twin",
+  "headword_norm": "twin",
+  "tier": 2,
+  "freq_rank": 3976,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "36E96C59CA6610848EEE33794B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4d2171201ff65d81d712fa0b2598b7fc8b3628315684c1108b81c43d422ec7cb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:20:35.563Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:twin#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/twin",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "twin",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "either of two children born to the same mother at the same birth",
+          "formal_hindi": {
+            "devanagari": "जुड़वाँ",
+            "transliteration_simple": "judvaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "यमज",
+              "transliteration_simple": "yamaj",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जुड़वा",
+              "roman": "judva",
+              "kind": "everyday",
+              "note": "Common spoken variant with a short final vowel."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बहन उसकी जुड़वाँ है।",
+            "hindi_transliteration_simple": "uski bahan uski judvaan hai.",
+            "english": "His sister is his twin."
+          },
+          "usage_note": "The standard everyday word for a twin sibling; यमज is a more formal synonym."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "one of two very similar or closely matching things",
+          "formal_hindi": {
+            "devanagari": "जोड़ला",
+            "transliteration_simple": "jodla",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जुड़वाँ",
+              "transliteration_simple": "judvaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जोड़ीदार",
+              "roman": "jodidaar",
+              "kind": "everyday",
+              "note": "Used for a matching counterpart in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "ये दोनों भवन एक-दूसरे के जोड़ला हैं।",
+            "hindi_transliteration_simple": "ye donon bhavan ek-doosre ke jodla hain.",
+            "english": "These two buildings are twins of each other."
+          },
+          "usage_note": "Used for paired or matching objects, plans, or institutions."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

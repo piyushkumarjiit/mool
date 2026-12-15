@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "entry_id": "4BB32FC28EC7EF96E83EBF9538",
+  "headword": "smoke",
+  "headword_norm": "smoke",
+  "tier": 2,
+  "freq_rank": 2127,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "99EE1AAE696E392062947FEEE3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5b39251913a3248d198338051934aaa528e51fcab4d14984990635a8b974fb75",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:09.186Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:smoke#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/smoke",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "smoke",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the grey cloud of gas and tiny particles that rises from something burning",
+          "formal_hindi": {
+            "devanagari": "धुआँ",
+            "transliteration_simple": "dhuvaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "धूम",
+              "transliteration_simple": "dhoom",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "धुआं",
+              "roman": "dhuaan",
+              "kind": "everyday",
+              "note": "Very common spelling in everyday writing and speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चूल्हे से घना धुआँ उठ रहा था।",
+            "hindi_transliteration_simple": "chulhe se ghana dhuvaan uth raha tha.",
+            "english": "Thick smoke was rising from the stove."
+          },
+          "usage_note": "The standard everyday noun for smoke from fire or burning material."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to draw in and breathe out the smoke of a cigarette or similar",
+          "formal_hindi": {
+            "devanagari": "धूम्रपान करना",
+            "transliteration_simple": "dhoomrapaan karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सिगरेट पीना",
+              "roman": "sigret peena",
+              "kind": "everyday",
+              "note": "The usual spoken way to say smoking a cigarette."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चिकित्सक ने उसे धूम्रपान न करने की सलाह दी।",
+            "hindi_transliteration_simple": "chikitsak ne use dhoomrapaan na karne ki salah di.",
+            "english": "The doctor advised him not to smoke."
+          },
+          "usage_note": "Formal term used in health advice and public notices."
+        }
+      ],
+      "usage_note": "Use the noun for the visible smoke itself and the verb phrase for the act of smoking."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

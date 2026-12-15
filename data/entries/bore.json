@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "A398626EAC1AD98B32BA83F654",
+  "headword": "bore",
+  "headword_norm": "bore",
+  "tier": 2,
+  "freq_rank": 3343,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "255E28018C78628B4CB9090249",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "39b963b2e2adf2149bb8d9d384d9d43331ed00b7a8807177227cc8173b51b750",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:09:24.246Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bore#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bore",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bore",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make someone feel dull and uninterested",
+          "formal_hindi": {
+            "devanagari": "ऊबाना",
+            "transliteration_simple": "ubana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उकताना",
+              "transliteration_simple": "uktaana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बोर करना",
+              "roman": "bor karna",
+              "kind": "english_loan",
+              "note": "Common in urban speech, mixing the English loan with the Hindi verb."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "लंबी बातें सुनकर वह सबको ऊबा देता है।",
+            "hindi_transliteration_simple": "lambi baatein sunkar vah sabko uba deta hai.",
+            "english": "By telling long stories he bores everyone."
+          },
+          "usage_note": "Used for making a person feel bored or restless; the everyday loan phrase is also common."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to make a hole through something with a tool",
+          "formal_hindi": {
+            "devanagari": "छेदना",
+            "transliteration_simple": "chhedna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बेधना",
+              "transliteration_simple": "bedhna",
+              "gender": null
+            },
+            {
+              "devanagari": "छेद करना",
+              "transliteration_simple": "chhed karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "छालना",
+              "roman": "chhaalna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for piercing or drilling through."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मिस्त्री ने दीवार में छेद किया।",
+            "hindi_transliteration_simple": "mistri ne deewar mein chhed kiya.",
+            "english": "The carpenter made a hole in the wall."
+          },
+          "usage_note": "Standard verb for drilling or piercing a hole; छेद करना is the common noun-verb phrase."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

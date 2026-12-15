@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "25A3E5D691C9BC653E4EB21FF8",
+  "headword": "serve",
+  "headword_norm": "serve",
+  "tier": 2,
+  "freq_rank": 1460,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4FD4F7AA5AB3DFB5995600EA63",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3e07f4f9f903c1ccfa294ab81442116eafed030804afda6f38b454800e3e8448",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:31:31.873Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:serve#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/serve",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "serve",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to give food or drink to someone, especially at a table",
+          "formal_hindi": {
+            "devanagari": "परोसना",
+            "transliteration_simple": "parosna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परसना",
+              "transliteration_simple": "parasna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सर्व करना",
+              "roman": "serve karna",
+              "kind": "english_loan",
+              "note": "Common in restaurant and hospitality contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़बान ने अतिथियों को भोजन परोसा।",
+            "hindi_transliteration_simple": "mezbaan ne atithiyon ko bhojan parosa.",
+            "english": "The host served food to the guests."
+          },
+          "usage_note": "The standard everyday verb for putting food or drink before someone."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to work for or provide a service to a person, organization, or country",
+          "formal_hindi": {
+            "devanagari": "सेवा करना",
+            "transliteration_simple": "seva karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सर्विस करना",
+              "roman": "service karna",
+              "kind": "english_loan",
+              "note": "Heard in informal speech, especially for customer service."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह कई वर्षों से इस संस्था की सेवा कर रहा है।",
+            "hindi_transliteration_simple": "vah kai varshon se is sanstha ki seva kar raha hai.",
+            "english": "He has been serving this organization for many years."
+          },
+          "usage_note": "Used for service to an organization, community, or country."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "9C83ADB1A9CB6E6A191971E622",
+  "headword": "comparison",
+  "headword_norm": "comparison",
+  "tier": 2,
+  "freq_rank": 2873,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E712BADDEC8C46AF115CC2EEA1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ae8902c48c8a62138ecd6ebf9bc00d552be5f7094e5289fbbe7db64c154bd65c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:01:50.232Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:comparison#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/comparison",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "comparison",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of examining two or more things to see how they are alike or different",
+          "formal_hindi": {
+            "devanagari": "तुलना",
+            "transliteration_simple": "tulna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपमा",
+              "transliteration_simple": "upma",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुकाबला",
+              "roman": "mukabla",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, often in the sense of a contest or head-to-head comparison."
+            },
+            {
+              "devanagari": "अपेक्षा",
+              "roman": "apeksha",
+              "kind": "everyday",
+              "note": "Used in formal and literary contexts for comparison or expectation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों योजनाओं की तुलना करके सही चुनाव करें।",
+            "hindi_transliteration_simple": "dono yojanaon ki tulna karke sahi chunav karen.",
+            "english": "Compare the two plans and make the right choice."
+          },
+          "usage_note": "The standard everyday noun for comparing things; उपमा is more literary and often means simile."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a statement or judgment about how similar or different things are",
+          "formal_hindi": {
+            "devanagari": "तुलना",
+            "transliteration_simple": "tulna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मुक़ाबला",
+              "transliteration_simple": "muqabla",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुकाबिला",
+              "roman": "mukabila",
+              "kind": "everyday",
+              "note": "Spoken variant used for a comparison or contest."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस तुलना में दोनों उत्पाद लगभग समान लगते हैं।",
+            "hindi_transliteration_simple": "is tulna mein dono utpad lagbhag saman lagte hain.",
+            "english": "In this comparison, both products look almost the same."
+          },
+          "usage_note": "Used when the comparison is presented as a result or judgment."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

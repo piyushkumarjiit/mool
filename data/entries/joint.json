@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "entry_id": "3E058F88D01DD78C893A8039C4",
+  "headword": "joint",
+  "headword_norm": "joint",
+  "tier": 2,
+  "freq_rank": 1953,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "94F17F5D4E693FB7FFF06BBA80",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a754e2dabaa6bde49a3bf894b1bf570696bf1cf53732530c9d104a052cc77fa2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:46:11.712Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:joint#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/joint",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "joint",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a place where two parts of the body are connected, especially one that can bend",
+          "formal_hindi": {
+            "devanagari": "जोड़",
+            "transliteration_simple": "jod",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संधि",
+              "transliteration_simple": "sandhi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गाँठ",
+              "roman": "gaanth",
+              "kind": "everyday",
+              "note": "Common in everyday speech for a joint or knot-like connection."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उम्र के साथ घुटने का जोड़ कमजोर हो सकता है।",
+            "hindi_transliteration_simple": "umr ke saath ghutne ka jod kamzor ho sakta hai.",
+            "english": "With age, the knee joint can become weak."
+          },
+          "usage_note": "Standard everyday term for an anatomical joint."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a place where two things are fixed together, often allowing movement",
+          "formal_hindi": {
+            "devanagari": "संधि",
+            "transliteration_simple": "sandhi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जोड़",
+              "transliteration_simple": "jod",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "मेज़ की संधि ढीली हो गई है।",
+            "hindi_transliteration_simple": "mez ki sandhi dheeli ho gayi hai.",
+            "english": "The joint of the table has become loose."
+          },
+          "usage_note": "Formal term for a mechanical or structural joint."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "shared by two or more people or groups",
+          "formal_hindi": {
+            "devanagari": "संयुक्त",
+            "transliteration_simple": "sanyukt",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साझा",
+              "transliteration_simple": "saajha",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह हमारा संयुक्त प्रयास है।",
+            "hindi_transliteration_simple": "yah hamara sanyukt prayas hai.",
+            "english": "This is our joint effort."
+          },
+          "usage_note": "Common formal adjective for shared activities or ownership."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "E50F5FE2E3773A3BC6C9422955",
+  "headword": "critic",
+  "headword_norm": "critic",
+  "tier": 2,
+  "freq_rank": 3613,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "465FC705BD048D68AE22790722",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "344ab6ec5b8ed1fd026de2fa3cddb4e83e49a0ae231915c0e18c1cb692f7dc9a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:13:59.093Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:critic#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/critic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "critic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who evaluates and gives opinions on books, films, art, or other works",
+          "formal_hindi": {
+            "devanagari": "आलोचक",
+            "transliteration_simple": "aalochak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समीक्षक",
+              "transliteration_simple": "sameekshak",
+              "gender": "m"
+            },
+            {
+              "devanagari": "समालोचक",
+              "transliteration_simple": "samalochak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्रिटिक",
+              "roman": "kritik",
+              "kind": "english_loan",
+              "note": "Common in informal urban speech, especially for film and music reviewers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस उपन्यास पर एक प्रसिद्ध आलोचक ने लंबा लेख लिखा।",
+            "hindi_transliteration_simple": "is upanyas par ek prasiddh aalochak ne lamba lekh likha.",
+            "english": "A well-known critic wrote a long article on this novel."
+          },
+          "usage_note": "The standard formal term for a reviewer or evaluator of creative works; समीक्षक is equally common in literary and film contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who habitually points out faults or disapproves",
+          "formal_hindi": {
+            "devanagari": "आलोचक",
+            "transliteration_simple": "aalochak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दोषदर्शी",
+              "transliteration_simple": "doshdarshi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नुक्ताचीनी करने वाला",
+              "roman": "nuktachini karne wala",
+              "kind": "everyday",
+              "note": "Spoken phrase for someone who constantly finds fault."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह हर बात में कमी निकालने वाला आलोचक बन गया है।",
+            "hindi_transliteration_simple": "vah har baat mein kami nikalne wala aalochak ban gaya hai.",
+            "english": "He has become a critic who finds a flaw in everything."
+          },
+          "usage_note": "Used for a fault-finding person; the tone is often mildly negative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

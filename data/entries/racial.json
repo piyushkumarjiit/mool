@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "C44F38BE18CDD6CAFCBC8EE3AB",
+  "headword": "racial",
+  "headword_norm": "racial",
+  "tier": 2,
+  "freq_rank": 4241,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "80CC682BF9BCC9AA6D1D5E5A94",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7247d9343b93eb002d2c0e4d1bbf3fbc155b266316084114f0013a4b28b47123",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:25:59.365Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:racial#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/racial",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "racial",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to race or a people, especially in matters of identity, difference, or discrimination",
+          "formal_hindi": {
+            "devanagari": "नस्ली",
+            "transliteration_simple": "nasli",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जातीय",
+              "transliteration_simple": "jatiya",
+              "gender": null
+            },
+            {
+              "devanagari": "प्रजातीय",
+              "transliteration_simple": "prajatiya",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेसियल",
+              "roman": "resiyal",
+              "kind": "english_loan",
+              "note": "Common in urban speech and media, especially in phrases about racial discrimination."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नस्ली भेदभाव किसी भी समाज के लिए हानिकारक है।",
+            "hindi_transliteration_simple": "nasli bhedbhav kisi bhi samaj ke liye hanikarak hai.",
+            "english": "Racial discrimination is harmful to any society."
+          },
+          "usage_note": "The most common formal adjective for racial matters; जातीय is also standard but can overlap with caste or ethnic meanings."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

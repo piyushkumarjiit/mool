@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "entry_id": "73F6D49DF12178BDCD34EB148C",
+  "headword": "tank",
+  "headword_norm": "tank",
+  "tier": 2,
+  "freq_rank": 2589,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A9A0B040B696B9FC5DCC611A28",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d6f5202db4abdcf8807be2447722c7943e5e0116b73ac33fe6973e9a1f9813b2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:34.509Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tank#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tank",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tank",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large closed container for storing liquids or gases",
+          "formal_hindi": {
+            "devanagari": "टंकी",
+            "transliteration_simple": "tanki",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टैंक",
+              "transliteration_simple": "tank",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टाँकी",
+              "roman": "taanki",
+              "kind": "everyday",
+              "note": "Spoken variant common in northern India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "छत पर पानी की टंकी रखी है।",
+            "hindi_transliteration_simple": "chhat par paani ki tanki rakhi hai.",
+            "english": "A water tank is kept on the roof."
+          },
+          "usage_note": "Standard term for a water or storage tank; टैंक is also widely used, especially for fuel or industrial tanks."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the fuel reservoir of a vehicle",
+          "formal_hindi": {
+            "devanagari": "टैंक",
+            "transliteration_simple": "tank",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टंकी",
+              "transliteration_simple": "tanki",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "गाड़ी का टैंक पेट्रोल से भरा है।",
+            "hindi_transliteration_simple": "gaadi ka tank petrol se bhara hai.",
+            "english": "The vehicle's tank is full of petrol."
+          },
+          "usage_note": "Common for a vehicle's fuel tank; टंकी is also understood in this sense."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "an open pool or small artificial pond for storing water",
+          "formal_hindi": {
+            "devanagari": "टंकी",
+            "transliteration_simple": "tanki",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जलाशय",
+              "transliteration_simple": "jalashay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टैंक",
+              "roman": "tank",
+              "kind": "english_loan",
+              "note": "Used for open water tanks or reservoirs in some regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव में सिंचाई के लिए एक खुली टंकी बनाई गई।",
+            "hindi_transliteration_simple": "gaanv mein sinchai ke liye ek khuli tanki banai gayi.",
+            "english": "An open tank was built in the village for irrigation."
+          },
+          "usage_note": "Used for an open water storage pool; जलाशय is a broader formal term for a reservoir or pond."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

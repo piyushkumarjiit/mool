@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "CBAD6AF63C025C455271A3B00B",
+  "headword": "swim",
+  "headword_norm": "swim",
+  "tier": 2,
+  "freq_rank": 3389,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1BBF8B64A1BC0EDE52786A17FB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6565a31d3471a655e48c8ff026a985d0ef96e996a5720d06c8461ffddfcd22b1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:10:00.011Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:swim#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/swim",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "swim",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to move through water by using the arms and legs",
+          "formal_hindi": {
+            "devanagari": "तैरना",
+            "transliteration_simple": "tairna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पैरना",
+              "transliteration_simple": "pairna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तैराकी",
+              "roman": "tairaaki",
+              "kind": "everyday",
+              "note": "Common noun form used for the activity of swimming."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे नदी में तैरना सीख रहे हैं।",
+            "hindi_transliteration_simple": "bachche nadi mein tairna seekh rahe hain.",
+            "english": "The children are learning to swim in the river."
+          },
+          "usage_note": "Standard verb for moving through water; तैरना is the most widely used form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an act or session of swimming",
+          "formal_hindi": {
+            "devanagari": "तैराई",
+            "transliteration_simple": "tairaai",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तैराकी",
+              "transliteration_simple": "tairaaki",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "सुबह की तैराई से शरीर स्वस्थ रहता है।",
+            "hindi_transliteration_simple": "subah ki tairaai se shareer swasth rehta hai.",
+            "english": "A morning swim keeps the body healthy."
+          },
+          "usage_note": "Noun form for the activity or a swim session; तैराकी is also common."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

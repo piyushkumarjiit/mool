@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "CF55BA555E71F003F4C779753B",
+  "headword": "transition",
+  "headword_norm": "transition",
+  "tier": 2,
+  "freq_rank": 3202,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "534588C98DC606E6AEBE244D75",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c4b9612535f292c4acbac8e06524787e1a42288e46638d889d1aa868eb1378bd",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:06:57.259Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:transition#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/transition",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "transition",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the process of changing from one state, form, or condition to another",
+          "formal_hindi": {
+            "devanagari": "संक्रमण",
+            "transliteration_simple": "sankraman",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवस्थांतर",
+              "transliteration_simple": "avasthantar",
+              "gender": "m"
+            },
+            {
+              "devanagari": "पारगमन",
+              "transliteration_simple": "paargaman",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बदलाव",
+              "roman": "badlaav",
+              "kind": "everyday",
+              "note": "Common spoken word for any change or shift."
+            },
+            {
+              "devanagari": "ट्रांजिशन",
+              "roman": "transition",
+              "kind": "english_loan",
+              "note": "Heard in urban and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गर्मी से सर्दी का संक्रमण धीरे-धीरे होता है।",
+            "hindi_transliteration_simple": "garmi se sardi ka sankraman dheere-dheere hota hai.",
+            "english": "The transition from summer to winter happens gradually."
+          },
+          "usage_note": "Standard formal term for a change of state or phase; widely used in academic and official writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a word or phrase that connects one part of a text or speech to another",
+          "formal_hindi": {
+            "devanagari": "संक्रमण शब्द",
+            "transliteration_simple": "sankraman shabd",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "जोड़ने वाला शब्द",
+              "roman": "jodne wala shabd",
+              "kind": "everyday",
+              "note": "Descriptive spoken phrase for a linking word."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "लेख में संक्रमण शब्द पाठक को अगले विचार से जोड़ता है।",
+            "hindi_transliteration_simple": "lekh mein sankraman shabd pathak ko agle vichar se jodta hai.",
+            "english": "In the essay, a transition word connects the reader to the next idea."
+          },
+          "usage_note": "Used in writing and grammar instruction for linking words or phrases."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

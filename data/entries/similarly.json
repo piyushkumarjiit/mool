@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "98F3FBD56C81E0D05F8496B0C2",
+  "headword": "similarly",
+  "headword_norm": "similarly",
+  "tier": 2,
+  "freq_rank": 4252,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A44B263D2FF460E0567831757C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8eea58ea54d809f810b91d4ac76f757968b4ff37d2892586b2d5e8ae1675ace8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:26:13.607Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:similarly#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/similarly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "similarly",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "in the same way or manner; likewise",
+          "formal_hindi": {
+            "devanagari": "इसी प्रकार",
+            "transliteration_simple": "isi prakar",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इसी तरह",
+              "transliteration_simple": "isi tarah",
+              "gender": null
+            },
+            {
+              "devanagari": "इत्थंमेव",
+              "transliteration_simple": "itthamev",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वैसे ही",
+              "roman": "vaise hi",
+              "kind": "everyday",
+              "note": "Common in casual speech to mean 'in the same way'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पहले उसने नियम पढ़ा और इसी प्रकार उसने उसका पालन किया।",
+            "hindi_transliteration_simple": "pahle usne niyam padha aur isi prakar usne uska palan kiya.",
+            "english": "First he read the rule and similarly he followed it."
+          },
+          "usage_note": "Standard formal adverb for 'in the same manner'; 'इसी तरह' is equally common in neutral prose."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

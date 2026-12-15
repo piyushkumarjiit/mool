@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "9E4A9E561E877A92E49E63BC15",
+  "headword": "rarely",
+  "headword_norm": "rarely",
+  "tier": 2,
+  "freq_rank": 3454,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8A467C020F417EC6F307B89708",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c490b32c56639ae4c53ec50a9bf3192a93d3d4c3430c6551178d5e5c5f3c7154",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:11:02.039Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rarely#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rarely",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rarely",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "not often; only on a few occasions",
+          "formal_hindi": {
+            "devanagari": "कभी-कभार",
+            "transliteration_simple": "kabhi-kabhaar",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "यदा-कदा",
+              "transliteration_simple": "yada-kada",
+              "gender": null
+            },
+            {
+              "devanagari": "गाहे-ब-गाहे",
+              "transliteration_simple": "gaahe-b-gaahe",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कभी-कभी",
+              "roman": "kabhi-kabhi",
+              "kind": "everyday",
+              "note": "The most common spoken equivalent, though it can also mean 'sometimes'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह इस पुस्तकालय में कभी-कभार ही आता है।",
+            "hindi_transliteration_simple": "vah is pustakalay mein kabhi-kabhaar hi aata hai.",
+            "english": "He comes to this library only rarely."
+          },
+          "usage_note": "Standard formal adverb for low frequency; कभी-कभी is more frequent in speech but slightly broader in meaning."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

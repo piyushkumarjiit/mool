@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "9562238F99A7B947A9AB1B7C16",
+  "headword": "found",
+  "headword_norm": "found",
+  "tier": 2,
+  "freq_rank": 2934,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B06F3F37F8754FC72F262F9868",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8bdf6b1f453181e08c0fce077bc71f4e0c3fc7831da152895bc1cee0039f00c4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:49.317Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:found#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/found",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "found",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to establish or start an institution, organization, or settlement",
+          "formal_hindi": {
+            "devanagari": "स्थापित करना",
+            "transliteration_simple": "sthapit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधिष्ठापित करना",
+              "transliteration_simple": "adhishthapit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शुरू करना",
+              "roman": "shuru karna",
+              "kind": "everyday",
+              "note": "Common spoken way to say 'start' in general contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उन्होंने एक नया विद्यालय स्थापित किया।",
+            "hindi_transliteration_simple": "unhone ek naya vidyalay sthapit kiya.",
+            "english": "They founded a new school."
+          },
+          "usage_note": "Used for formally establishing institutions, organizations, or settlements."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "discovered or recovered and brought to light",
+          "formal_hindi": {
+            "devanagari": "बरामद",
+            "transliteration_simple": "baramad",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सामने आया हुआ",
+              "transliteration_simple": "samne aaya hua",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मिला हुआ",
+              "roman": "mila hua",
+              "kind": "everyday",
+              "note": "Everyday spoken equivalent for something that has been found."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "खोई हुई वस्तु बरामद हुई।",
+            "hindi_transliteration_simple": "khoi hui vastu baramad hui.",
+            "english": "The lost item was found."
+          },
+          "usage_note": "Often used in the context of recovering lost or missing things."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "6F83AEF77C9F84E71E22A9000E",
+  "headword": "actress",
+  "headword_norm": "actress",
+  "tier": 2,
+  "freq_rank": 3207,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3E6F3B7B3CFD0F88DE461A707D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "51df3697fa4564cf61a3b76bc991181167c0dd8ceacc48f6b1a77914763e35da",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:07:02.292Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:actress#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/actress",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "actress",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a woman who performs roles on stage, in films, or on television",
+          "formal_hindi": {
+            "devanagari": "अभिनेत्री",
+            "transliteration_simple": "abhinetri",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अदाकारा",
+              "transliteration_simple": "adakara",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्ट्रेस",
+              "roman": "actress",
+              "kind": "english_loan",
+              "note": "Widely used in casual speech, especially for film actresses."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह एक प्रसिद्ध अभिनेत्री है।",
+            "hindi_transliteration_simple": "vah ek prasiddh abhinetri hai.",
+            "english": "She is a famous actress."
+          },
+          "usage_note": "Standard formal term for a female performer; अदाकारा is a common literary alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "74C5E85C57E9F6EA1E7E9706FB",
+  "headword": "tend",
+  "headword_norm": "tend",
+  "tier": 2,
+  "freq_rank": 2590,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1355482DF1276057802FBFA225",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7ab22229e9f32e2a07cc3162ba005dafbdf670b8e33851fc6299cd5ec8f919ce",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:33.644Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tend#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tend",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tend",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to look after or take care of someone or something",
+          "formal_hindi": {
+            "devanagari": "देखभाल करना",
+            "transliteration_simple": "dekhbhaal karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "देखरेख करना",
+              "transliteration_simple": "dekhrekh karna",
+              "gender": null
+            },
+            {
+              "devanagari": "संभालना",
+              "transliteration_simple": "sambhaalna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "देखना",
+              "roman": "dekhna",
+              "kind": "everyday",
+              "note": "Used loosely in speech for looking after someone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह बीमार माता की देखभाल करता है।",
+            "hindi_transliteration_simple": "vah bimaar maata ki dekhbhaal karta hai.",
+            "english": "He takes care of his sick mother."
+          },
+          "usage_note": "Most natural for caring for people, animals, or plants."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to be likely to do something or to have a usual tendency",
+          "formal_hindi": {
+            "devanagari": "प्रवृत्त होना",
+            "transliteration_simple": "pravritt hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "झुकाव होना",
+              "roman": "jhukaav hona",
+              "kind": "everyday",
+              "note": "Common in speech for a tendency or leaning."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह देर से आने की प्रवृत्ति रखता है।",
+            "hindi_transliteration_simple": "vah der se aane ki pravritti rakhta hai.",
+            "english": "He tends to arrive late."
+          },
+          "usage_note": "Used for habits, tendencies, and likely behavior."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

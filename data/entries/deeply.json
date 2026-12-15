@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "9E4EB517681A4FD524C31293DC",
+  "headword": "deeply",
+  "headword_norm": "deeply",
+  "tier": 2,
+  "freq_rank": 3292,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2FC203F72EE149A51722E8E684",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "be4e373595bd6e381df34a5ffa7100ad07514770773c2d93ecbdc2ce2a15b8d7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:08:30.065Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:deeply#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/deeply",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "deeply",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "to a great degree or very much",
+          "formal_hindi": {
+            "devanagari": "गहराई से",
+            "transliteration_simple": "gahraai se",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अत्यधिक",
+              "transliteration_simple": "atyadhik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बहुत ज़्यादा",
+              "roman": "bahut zyada",
+              "kind": "everyday",
+              "note": "Common spoken intensifier for 'very much'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बातों से मैं गहराई से प्रभावित हुआ।",
+            "hindi_transliteration_simple": "uski baaton se main gahraai se prabhavit hua.",
+            "english": "I was deeply affected by his words."
+          },
+          "usage_note": "Used for emotional or abstract intensity; 'गहराई से' is the standard formal choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "far down or far into something",
+          "formal_hindi": {
+            "devanagari": "गहरे",
+            "transliteration_simple": "gahre",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "गहराई तक",
+              "roman": "gahraai tak",
+              "kind": "everyday",
+              "note": "Common spoken phrase for 'to a depth'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कुआँ गहरे तक खोदा गया।",
+            "hindi_transliteration_simple": "kuaan gahre tak khoda gaya.",
+            "english": "The well was dug deeply."
+          },
+          "usage_note": "Physical depth sense; 'गहरे' is the attested formal adverb form."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

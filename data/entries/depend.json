@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "0E2C8E1CCEF87D018F7C9F0A32",
+  "headword": "depend",
+  "headword_norm": "depend",
+  "tier": 2,
+  "freq_rank": 2611,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EE6DEDEEC779638586DA3F5C2D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "85d4b575f9afc3cc3c054f5dc550e7be2f19e3a03952c6f82302f7ca49913a80",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:57:04.417Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:depend#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/depend",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "depend",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to be determined or conditioned by something else",
+          "formal_hindi": {
+            "devanagari": "निर्भर करना",
+            "transliteration_simple": "nirbhar karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निर्भर होना",
+              "transliteration_simple": "nirbhar hona",
+              "gender": null
+            },
+            {
+              "devanagari": "आश्रित होना",
+              "transliteration_simple": "aashrit hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डिपेंड करना",
+              "roman": "dipend karna",
+              "kind": "english_loan",
+              "note": "Common in casual urban speech, especially among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह बात मौसम पर निर्भर करती है।",
+            "hindi_transliteration_simple": "yah baat mausam par nirbhar karti hai.",
+            "english": "This matter depends on the weather."
+          },
+          "usage_note": "Most common everyday sense; the subject is usually followed by पर (par) before the thing depended on."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to rely on someone or something for support or trust",
+          "formal_hindi": {
+            "devanagari": "निर्भर रहना",
+            "transliteration_simple": "nirbhar rahna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवलंबित होना",
+              "transliteration_simple": "avalambit hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "भरोसा रखना",
+              "roman": "bharosa rakhna",
+              "kind": "everyday",
+              "note": "Everyday spoken phrasing for relying on someone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे अपने माता-पिता पर निर्भर रहते हैं।",
+            "hindi_transliteration_simple": "bachche apne mata-pita par nirbhar rahte hain.",
+            "english": "Children depend on their parents."
+          },
+          "usage_note": "Used for personal reliance or trust; अवलंबित होना is more formal and literary."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

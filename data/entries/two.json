@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "8EA50168B42C68AE73D55D6A4F",
+  "headword": "two",
+  "headword_norm": "two",
+  "tier": 2,
+  "freq_rank": 83,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5A07C75A3006F19164377C9975",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ad780131348ab30f9359a528bcf603139e7eac7ba0b6b5a5914316752d86496a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:27:36.467Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:two#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/two",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "two",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the number or quantity equal to 2",
+          "formal_hindi": {
+            "devanagari": "दो",
+            "transliteration_simple": "do",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "द्वय",
+              "transliteration_simple": "dvay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टू",
+              "roman": "too",
+              "kind": "english_loan",
+              "note": "Heard in scores and phone numbers among English-influenced speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेरे पास दो किताबें हैं।",
+            "hindi_transliteration_simple": "mere paas do kitaabein hain.",
+            "english": "I have two books."
+          },
+          "usage_note": "The everyday counting word for 2; द्वय is a formal literary alternative used in compounds and formal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "amounting to two in number",
+          "formal_hindi": {
+            "devanagari": "दो",
+            "transliteration_simple": "do",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसके दो बच्चे हैं।",
+            "hindi_transliteration_simple": "uske do bachche hain.",
+            "english": "He has two children."
+          },
+          "usage_note": "Used attributively before a noun to indicate a count of two."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

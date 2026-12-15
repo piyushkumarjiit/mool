@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "BDBD4546324187355C5039A688",
+  "headword": "tiger",
+  "headword_norm": "tiger",
+  "tier": 2,
+  "freq_rank": 4258,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A5B4CC5DA75AD767EA2BB068AD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "900e37078807ab7681861ee649d2f6c1c317f6be51c5cbed96939bbb696823f7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:26:21.614Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tiger#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tiger",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tiger",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large striped predatory cat native to Asia",
+          "formal_hindi": {
+            "devanagari": "बाघ",
+            "transliteration_simple": "baagh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "व्याघ्र",
+              "transliteration_simple": "vyaaghra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टाइगर",
+              "roman": "taigar",
+              "kind": "english_loan",
+              "note": "Common in urban speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाघ भारत का राष्ट्रीय पशु है।",
+            "hindi_transliteration_simple": "baagh bharat ka rashtriya pashu hai.",
+            "english": "The tiger is the national animal of India."
+          },
+          "usage_note": "बाघ is the standard everyday term; व्याघ्र is a formal literary synonym."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

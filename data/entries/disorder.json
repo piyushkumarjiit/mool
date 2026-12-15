@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "E1ED2D3CC2E9881F76413914E7",
+  "headword": "disorder",
+  "headword_norm": "disorder",
+  "tier": 2,
+  "freq_rank": 4145,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3725FA84A8538FB9CF9C7C5314",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "23035c7234e3bd9c0708e34bdc2f201db184dd3c7cae387be592de1f5319b227",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:24:04.158Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:disorder#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/disorder",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "disorder",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a lack of order; a messy or untidy state",
+          "formal_hindi": {
+            "devanagari": "अव्यवस्था",
+            "transliteration_simple": "avyavastha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनवस्था",
+              "transliteration_simple": "anavastha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गड़बड़",
+              "roman": "gadbad",
+              "kind": "everyday",
+              "note": "Very common in speech for a messy situation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कमरे में भारी अव्यवस्था फैली हुई थी।",
+            "hindi_transliteration_simple": "kamre mein bhari avyavastha phaili hui thi.",
+            "english": "There was great disorder in the room."
+          },
+          "usage_note": "The standard formal term for an untidy or disorganized state."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a disturbance of public peace or order",
+          "formal_hindi": {
+            "devanagari": "अशांति",
+            "transliteration_simple": "ashanti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपद्रव",
+              "transliteration_simple": "upadrav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हंगामा",
+              "roman": "hangama",
+              "kind": "everyday",
+              "note": "Common for a noisy public disturbance."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगर में अशांति फैलाने के प्रयास हुए।",
+            "hindi_transliteration_simple": "nagar mein ashanti phailane ke prayas hue.",
+            "english": "Attempts were made to spread disorder in the city."
+          },
+          "usage_note": "Used for unrest or disruption of public order."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a physical or mental malfunction or illness",
+          "formal_hindi": {
+            "devanagari": "विकार",
+            "transliteration_simple": "vikar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रोग",
+              "transliteration_simple": "rog",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बीमारी",
+              "roman": "bimari",
+              "kind": "everyday",
+              "note": "Everyday word for an illness or ailment."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चिकित्सक ने उसके मानसिक विकार का उपचार किया।",
+            "hindi_transliteration_simple": "chikitsak ne uske mansik vikar ka upchar kiya.",
+            "english": "The doctor treated his mental disorder."
+          },
+          "usage_note": "Common in medical and mental-health contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "entry_id": "74F60AB05CFDC32469B22D8F58",
+  "headword": "don",
+  "headword_norm": "don",
+  "tier": 2,
+  "freq_rank": 2424,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3BC2D3CDDF46C095C3E7329D9F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "140f75b0fc43001242ace7744d9c3b606d99c25215727118a2e9fa98c39c5149",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:21.023Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:don#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/don",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "don",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a powerful mafia boss or crime leader",
+          "formal_hindi": {
+            "devanagari": "डॉन",
+            "transliteration_simple": "don",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सरगना",
+              "roman": "sargna",
+              "kind": "everyday",
+              "note": "Common word for a gang leader or ringleader."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने उस खतरनाक डॉन को गिरफ्तार कर लिया।",
+            "hindi_transliteration_simple": "pulis ne us khatarnak don ko giraftaar kar liya.",
+            "english": "The police arrested that dangerous don."
+          },
+          "usage_note": "Established naturalized loanword used for crime bosses in news and films."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a senior university teacher, especially at Oxford or Cambridge",
+          "formal_hindi": {
+            "devanagari": "प्राध्यापक",
+            "transliteration_simple": "praadhyapak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अध्यापक",
+              "transliteration_simple": "adhyapak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डॉन",
+              "roman": "don",
+              "kind": "english_loan",
+              "note": "Used in English-medium academic contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह विश्वविद्यालय का वरिष्ठ प्राध्यापक है।",
+            "hindi_transliteration_simple": "vah vishvavidyalay ka varshishth praadhyapak hai.",
+            "english": "He is a senior professor at the university."
+          },
+          "usage_note": "The formal Hindi term is the general word for a college teacher; the English sense is rare in Hindi."
+        }
+      ],
+      "usage_note": "In Hindi, the crime-boss sense is the dominant everyday use; the academic sense appears mainly in English-medium contexts."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

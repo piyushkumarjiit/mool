@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "0252C6D9616181C26053A8BFDA",
+  "headword": "cousin",
+  "headword_norm": "cousin",
+  "tier": 2,
+  "freq_rank": 3481,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "30269CED7CF6F4C81920D56361",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "98d7daabe7a12c0e0b18edf0cc591c58d08b80a5c242e579e50f421813241a24",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:11:34.270Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:cousin#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/cousin",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "cousin",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the child of one's uncle or aunt; a first cousin",
+          "formal_hindi": {
+            "devanagari": "चचेरा भाई",
+            "transliteration_simple": "chachera bhai",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चचेरी बहन",
+              "transliteration_simple": "chacheri bahan",
+              "gender": "f"
+            },
+            {
+              "devanagari": "फुफेरा भाई",
+              "transliteration_simple": "phuphera bhai",
+              "gender": "m"
+            },
+            {
+              "devanagari": "फुफेरी बहन",
+              "transliteration_simple": "phupheri bahan",
+              "gender": "f"
+            },
+            {
+              "devanagari": "ममेरा भाई",
+              "transliteration_simple": "mamera bhai",
+              "gender": "m"
+            },
+            {
+              "devanagari": "ममेरी बहन",
+              "transliteration_simple": "mameri bahan",
+              "gender": "f"
+            },
+            {
+              "devanagari": "मौसेरा भाई",
+              "transliteration_simple": "mausera bhai",
+              "gender": "m"
+            },
+            {
+              "devanagari": "मौसेरी बहन",
+              "transliteration_simple": "mauseri bahan",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कज़िन",
+              "roman": "kazin",
+              "kind": "english_loan",
+              "note": "Common in urban and English-influenced speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेरा चचेरा भाई इसी विद्यालय में पढ़ता है।",
+            "hindi_transliteration_simple": "mera chachera bhai isi vidyalay mein padhta hai.",
+            "english": "My cousin (father's brother's son) studies in this very school."
+          },
+          "usage_note": "Hindi distinguishes cousins by which parent's sibling they descend from: चचेरा/चचेरी (father's brother), फुफेरा/फुफेरी (father's sister), ममेरा/ममेरी (mother's brother), मौसेरा/मौसेरी (mother's sister). Use the masculine or feminine form to match the person."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

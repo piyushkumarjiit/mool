@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "3D6B874B753C01A7F5079B047C",
+  "headword": "northern",
+  "headword_norm": "northern",
+  "tier": 2,
+  "freq_rank": 1447,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2A0E07742841E12C8FF12ECDC0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d12e81c67432eb456fea6e223ac88fcf8cc3649d5f5893cc3c8cee2ca8cb1d33",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:31:16.370Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:northern#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/northern",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "northern",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "situated in, facing, or relating to the north",
+          "formal_hindi": {
+            "devanagari": "उत्तरी",
+            "transliteration_simple": "uttari",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उत्तर",
+              "transliteration_simple": "uttar",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उतरहा",
+              "roman": "utarha",
+              "kind": "everyday",
+              "note": "Regional spoken form heard in some northern dialects."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उत्तरी भारत में सर्दियाँ ठंडी होती हैं।",
+            "hindi_transliteration_simple": "uttari bharat mein sardiyan thandi hoti hain.",
+            "english": "Winters are cold in northern India."
+          },
+          "usage_note": "The standard adjective for north-related places and directions; 'उत्तर' is also used attributively in compounds."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

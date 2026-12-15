@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "705D282D63DD3A009333ECA1EE",
+  "headword": "spiritual",
+  "headword_norm": "spiritual",
+  "tier": 2,
+  "freq_rank": 3586,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "41D27B3AA56760AE31208D3617",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e17019be8ba4b6473cb127848c27a28930163a6ef8bc17d251ef700cb111c377",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:13:41.065Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:spiritual#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/spiritual",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "spiritual",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the human spirit, soul, or inner life rather than material things",
+          "formal_hindi": {
+            "devanagari": "आध्यात्मिक",
+            "transliteration_simple": "adhyatmik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अध्यात्मिक",
+              "transliteration_simple": "adhyatmik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रूहानी",
+              "roman": "ruhani",
+              "kind": "everyday",
+              "note": "Common in speech and film lyrics for a soulful or inner quality."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे आध्यात्मिक शांति की तलाश है।",
+            "hindi_transliteration_simple": "use adhyatmik shanti ki talash hai.",
+            "english": "He is seeking spiritual peace."
+          },
+          "usage_note": "The standard formal adjective for matters of the soul or inner life; distinct from the narrower religious sense."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "connected with religion, worship, or sacred matters",
+          "formal_hindi": {
+            "devanagari": "धार्मिक",
+            "transliteration_simple": "dharmik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "धर्मपरायण",
+              "transliteration_simple": "dharmparayan",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "धर्म-संबंधी",
+              "roman": "dharm-sambandhi",
+              "kind": "everyday",
+              "note": "Neutral spoken phrasing for religious matters."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने धार्मिक ग्रंथों का अध्ययन किया।",
+            "hindi_transliteration_simple": "usne dharmik granthon ka adhyayan kiya.",
+            "english": "He studied religious texts."
+          },
+          "usage_note": "Use धार्मिक when the reference is to religion or worship; आध्यात्मिक is preferred for inner, non-material experience."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

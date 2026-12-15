@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "A046C6FE3FD7FF2A7DB64294E1",
+  "headword": "closing",
+  "headword_norm": "closing",
+  "tier": 2,
+  "freq_rank": 3153,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3BECA315D99F16CD142D83A502",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fac96252221531889300b435707787724dce56df4351421bd0a682678ed66a8f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:06:16.770Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:closing#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/closing",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "closing",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of shutting something or the time when a place shuts for the day",
+          "formal_hindi": {
+            "devanagari": "समापन",
+            "transliteration_simple": "samapan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बंद होना",
+              "transliteration_simple": "band hona",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्लोजिंग",
+              "roman": "closing",
+              "kind": "english_loan",
+              "note": "Common in shop and office talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुकान का समापन रात नौ बजे होता है।",
+            "hindi_transliteration_simple": "dukan ka samapan raat nau baje hota hai.",
+            "english": "The shop's closing is at nine at night."
+          },
+          "usage_note": "Used for the act or fixed time of shutting a shop, office, or event."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the end or conclusion of an event, speech, or period",
+          "formal_hindi": {
+            "devanagari": "समापन",
+            "transliteration_simple": "samapan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंत",
+              "transliteration_simple": "ant",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्लोजिंग",
+              "roman": "closing",
+              "kind": "english_loan",
+              "note": "Heard in formal event announcements."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समारोह का समापन राष्ट्रगान से हुआ।",
+            "hindi_transliteration_simple": "samaroh ka samapan rashtragaan se hua.",
+            "english": "The event's closing took place with the national anthem."
+          },
+          "usage_note": "Standard for the concluding part of a ceremony, session, or speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

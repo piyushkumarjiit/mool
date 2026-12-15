@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "entry_id": "78B9712CF484A211EB99605DD3",
+  "headword": "salt",
+  "headword_norm": "salt",
+  "tier": 2,
+  "freq_rank": 2443,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "973B102E30FFCB6989E7F15758",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "478f0d65cfeba18176d41f3fbba501591f12e982fbdc2120d30629962d1a668d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:35.774Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:salt#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/salt",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "salt",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the white crystalline substance used to season and preserve food",
+          "formal_hindi": {
+            "devanagari": "नमक",
+            "transliteration_simple": "namak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लवण",
+              "transliteration_simple": "lavan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "साल्ट",
+              "roman": "salt",
+              "kind": "english_loan",
+              "note": "Occasionally used in urban speech, mostly in compound food terms."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दाल में नमक कम है।",
+            "hindi_transliteration_simple": "daal mein namak kam hai.",
+            "english": "The lentils have too little salt."
+          },
+          "usage_note": "नमक is the everyday word; लवण is the formal or literary equivalent used in chemistry and official writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a chemical compound formed when an acid reacts with a base",
+          "formal_hindi": {
+            "devanagari": "लवण",
+            "transliteration_simple": "lavan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "इस अभिक्रिया से एक लवण बनता है।",
+            "hindi_transliteration_simple": "is abhikriya se ek lavan banta hai.",
+            "english": "This reaction produces a salt."
+          },
+          "usage_note": "Standard term in school chemistry; नमक is not used for this technical sense."
+        }
+      ],
+      "usage_note": "Use नमक for the food substance in daily speech and लवण for the chemical sense and formal contexts."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

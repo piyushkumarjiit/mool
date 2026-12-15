@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "1B140BBCAC5A4EFE5D98D9F02D",
+  "headword": "cotton",
+  "headword_norm": "cotton",
+  "tier": 2,
+  "freq_rank": 3858,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7B032B20E2EFB710FBB28BC4CD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a29191453a33e0945a62b453240316ae9e590e05df198fff6518e8c08b976f3e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:18:19.193Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:cotton#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/cotton",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "cotton",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the soft white fibrous material obtained from the seeds of the cotton plant, used to make cloth and thread",
+          "formal_hindi": {
+            "devanagari": "कपास",
+            "transliteration_simple": "kapas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रूई",
+              "transliteration_simple": "rui",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कॉटन",
+              "roman": "cotton",
+              "kind": "english_loan",
+              "note": "Common in urban speech and in the textile trade."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस कुर्ते का कपड़ा शुद्ध कपास से बना है।",
+            "hindi_transliteration_simple": "is kurte ka kapda shuddh kapas se bana hai.",
+            "english": "The cloth of this kurta is made from pure cotton."
+          },
+          "usage_note": "कपास is the standard term for the raw fibre; रूई is also common, especially for the cleaned, fluffy form used in quilts and padding."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the plant that produces cotton fibres",
+          "formal_hindi": {
+            "devanagari": "कपास",
+            "transliteration_simple": "kapas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कपास का पौधा",
+              "transliteration_simple": "kapas ka paudha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "किसान ने खेत में कपास बोई है।",
+            "hindi_transliteration_simple": "kisan ne khet mein kapas boi hai.",
+            "english": "The farmer has sown cotton in the field."
+          },
+          "usage_note": "The same word कपास refers to both the fibre and the plant; context usually makes the meaning clear."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

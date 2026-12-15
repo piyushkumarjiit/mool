@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "1D1575279490EF258C8A22B962",
+  "headword": "consumer",
+  "headword_norm": "consumer",
+  "tier": 2,
+  "freq_rank": 2604,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D910B0702B60801A5AB04BE039",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ca72dbb60b2fde3abc6b9bd7ee53f92a0fbca3ce40880bd3fefa74fcc04da01a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:52.761Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:consumer#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/consumer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "consumer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who buys goods or services for personal use",
+          "formal_hindi": {
+            "devanagari": "उपभोक्ता",
+            "transliteration_simple": "upabhokta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ग्राहक",
+              "transliteration_simple": "grahak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कंज्यूमर",
+              "roman": "kanjoomar",
+              "kind": "english_loan",
+              "note": "Common in urban marketing and business talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उपभोक्ता को वस्तु की गुणवत्ता जाँचने का अधिकार है।",
+            "hindi_transliteration_simple": "upabhokta ko vastu ki gunavatta jaanchne ka adhikar hai.",
+            "english": "A consumer has the right to check the quality of a product."
+          },
+          "usage_note": "Standard formal term in commerce, law, and consumer-rights contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person or thing that uses up a resource or product",
+          "formal_hindi": {
+            "devanagari": "उपयोक्ता",
+            "transliteration_simple": "upayokta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भोक्ता",
+              "transliteration_simple": "bhokta",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "विद्युत का उपयोक्ता ही उसका मूल्य चुकाता है।",
+            "hindi_transliteration_simple": "vidyut ka upayokta hi uska mulya chukata hai.",
+            "english": "The user of electricity is the one who pays for it."
+          },
+          "usage_note": "Used for a user or consumer of a resource, utility, or service."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

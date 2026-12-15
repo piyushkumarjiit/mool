@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "A94824FABBE032F858FF2F45A6",
+  "headword": "argument",
+  "headword_norm": "argument",
+  "tier": 2,
+  "freq_rank": 2227,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "23B2EBD8BE5C1D8EF7D419DB7D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ce8fed6a7267f77e7de4c21a3236e82f96e5363a435fb3f50b813ff7d4560bc5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:50:27.540Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:argument#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/argument",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "argument",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a reason or set of reasons given to support an opinion or position",
+          "formal_hindi": {
+            "devanagari": "तर्क",
+            "transliteration_simple": "tark",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "युक्ति",
+              "transliteration_simple": "yukti",
+              "gender": "f"
+            },
+            {
+              "devanagari": "दलील",
+              "transliteration_simple": "dalil",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वाद",
+              "roman": "vaad",
+              "kind": "everyday",
+              "note": "Common in debate and discussion contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने तर्क से सबको संतुष्ट कर दिया।",
+            "hindi_transliteration_simple": "usne apne tark se sabko santusht kar diya.",
+            "english": "He satisfied everyone with his argument."
+          },
+          "usage_note": "Standard term for reasoning or a reasoned position."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a heated disagreement or quarrel between people",
+          "formal_hindi": {
+            "devanagari": "बहस",
+            "transliteration_simple": "bahas",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विवाद",
+              "transliteration_simple": "vivaad",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "झगड़ा",
+              "roman": "jhagda",
+              "kind": "everyday",
+              "note": "Everyday word for a quarrel."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों भाइयों में पैसों को लेकर बहस हो गई।",
+            "hindi_transliteration_simple": "dono bhaiyon mein paison ko lekar bahas ho gayi.",
+            "english": "The two brothers had an argument over money."
+          },
+          "usage_note": "Used for a verbal dispute or heated exchange."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

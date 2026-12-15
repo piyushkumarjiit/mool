@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "entry_id": "535C124B94252CE6194C255F23",
+  "headword": "transmission",
+  "headword_norm": "transmission",
+  "tier": 2,
+  "freq_rank": 4050,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DE5C1E82131F4CE3AAD68CB716",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2efa839f4b6ceb940cd22131410724974b737dc79c71b52088e4df6968181c71",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:22:11.067Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:transmission#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/transmission",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "transmission",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the sending or broadcasting of signals, data, or programmes",
+          "formal_hindi": {
+            "devanagari": "प्रसारण",
+            "transliteration_simple": "prasaran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ट्रांसमिशन",
+              "roman": "transmission",
+              "kind": "english_loan",
+              "note": "Common in technical and urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रेडियो प्रसारण सुबह सात बजे शुरू होता है।",
+            "hindi_transliteration_simple": "radio prasaran subah saat baje shuru hota hai.",
+            "english": "The radio transmission begins at seven in the morning."
+          },
+          "usage_note": "Standard term for broadcasting and signal transmission."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the passing of a disease from one person to another",
+          "formal_hindi": {
+            "devanagari": "छूत",
+            "transliteration_simple": "chhoot",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संक्रमण",
+              "transliteration_simple": "sankraman",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फैलाव",
+              "roman": "phailav",
+              "kind": "everyday",
+              "note": "Everyday word for the spread of illness."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बीमारी की छूत एक व्यक्ति से दूसरे व्यक्ति तक पहुँचती है।",
+            "hindi_transliteration_simple": "bimari ki chhoot ek vyakti se dusre vyakti tak pahunchti hai.",
+            "english": "The transmission of the disease passes from one person to another."
+          },
+          "usage_note": "Used for the spread of disease; संक्रमण is the more formal medical term."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the mechanism that carries power from an engine to the wheels of a vehicle",
+          "formal_hindi": {
+            "devanagari": "गियरबॉक्स",
+            "transliteration_simple": "giyarboks",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ट्रांसमिशन",
+              "roman": "transmission",
+              "kind": "english_loan",
+              "note": "Common in vehicle and garage talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाड़ी का गियरबॉक्स ठीक से काम नहीं कर रहा है।",
+            "hindi_transliteration_simple": "gaadi ka giyarboks theek se kaam nahin kar raha hai.",
+            "english": "The car's transmission is not working properly."
+          },
+          "usage_note": "Naturalized loanword used for the vehicle gearbox; no attested non-loan Hindi term is in common use."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

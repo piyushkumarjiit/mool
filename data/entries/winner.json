@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "4340D0DCF9EEB57A3E5B9014C8",
+  "headword": "winner",
+  "headword_norm": "winner",
+  "tier": 2,
+  "freq_rank": 1635,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8CD56A95A66C8139317E79A501",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6df44bbf2d136b1926bec0ae19483e44d3674ad70515bb22e8f3725a56bae31e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:41:00.328Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:winner#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/winner",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "winner",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person or team that has won a contest or competition",
+          "formal_hindi": {
+            "devanagari": "विजेता",
+            "transliteration_simple": "vijeta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विजयी",
+              "transliteration_simple": "vijayi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जीतने वाला",
+              "roman": "jeetne wala",
+              "kind": "everyday",
+              "note": "Common spoken phrasing for the person who wins."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रतियोगिता के अंत में विजेता को पुरस्कार दिया गया।",
+            "hindi_transliteration_simple": "pratiyogita ke ant mein vijeta ko puraskar diya gaya.",
+            "english": "At the end of the competition, the winner was given a prize."
+          },
+          "usage_note": "Standard formal term for the person or team that wins a contest."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a point or goal that decides a competition in someone's favor",
+          "formal_hindi": {
+            "devanagari": "विजयी अंक",
+            "transliteration_simple": "vijayi ank",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "जीत का अंक",
+              "roman": "jeet ka ank",
+              "kind": "everyday",
+              "note": "Everyday spoken way to refer to the deciding point."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अंतिम मिनट में उसने विजयी अंक बनाया।",
+            "hindi_transliteration_simple": "antim minute mein usne vijayi ank banaya.",
+            "english": "He scored the winning point in the final minute."
+          },
+          "usage_note": "Used for the decisive point or goal in sports and games."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

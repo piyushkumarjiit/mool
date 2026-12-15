@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "EB65BCE8EE4FC6B5B4D7AAAC1C",
+  "headword": "murder",
+  "headword_norm": "murder",
+  "tier": 2,
+  "freq_rank": 1420,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "20435CCC6D30BCF78E84389FF8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e1a0565352a7ea39f78b6f0b4db7e82fa11ad8322b36aee8c68585dbbec80196",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:31:03.560Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:murder#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/murder",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "murder",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the unlawful and intentional killing of a person",
+          "formal_hindi": {
+            "devanagari": "हत्या",
+            "transliteration_simple": "hatya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क़त्ल",
+              "transliteration_simple": "qatl",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़ून",
+              "roman": "khoon",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a killing, often in news and film dialogue."
+            },
+            {
+              "devanagari": "मर्डर",
+              "roman": "murder",
+              "kind": "english_loan",
+              "note": "Widely used in urban speech and media headlines."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने उस हत्या के मामले में एक व्यक्ति को गिरफ़्तार किया।",
+            "hindi_transliteration_simple": "pulis ne us hatya ke maamle mein ek vyakti ko giraftaar kiya.",
+            "english": "The police arrested a man in that murder case."
+          },
+          "usage_note": "Standard formal noun for unlawful killing; क़त्ल is common in legal and journalistic registers."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to kill a person unlawfully and intentionally",
+          "formal_hindi": {
+            "devanagari": "क़त्ल करना",
+            "transliteration_simple": "qatl karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हत्या करना",
+              "transliteration_simple": "hatya karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़ून करना",
+              "roman": "khoon karna",
+              "kind": "everyday",
+              "note": "Spoken and literary expression for committing a killing."
+            },
+            {
+              "devanagari": "मर्डर करना",
+              "roman": "murder karna",
+              "kind": "english_loan",
+              "note": "Common in colloquial urban Hindi and crime reporting."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अदालत ने कहा कि उसने लालच में क़त्ल किया।",
+            "hindi_transliteration_simple": "adalat ne kaha ki usne laalach mein qatl kiya.",
+            "english": "The court said that he committed murder out of greed."
+          },
+          "usage_note": "Verb phrase formed with करना; क़त्ल करना is the most formal everyday choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

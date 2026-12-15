@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "20BBBCA9CA8AD1F5842A4567FF",
+  "headword": "meanwhile",
+  "headword_norm": "meanwhile",
+  "tier": 2,
+  "freq_rank": 3051,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E30165AF87BB4D3165BDF473DB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "684bb8a571032bfabeda3cd420996f399d2f88ecff0b5ace010215d44e9d4a92",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:04:38.693Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:meanwhile#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/meanwhile",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "meanwhile",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "during the time between two events or while something else is happening",
+          "formal_hindi": {
+            "devanagari": "इस बीच",
+            "transliteration_simple": "is beech",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इस दौरान",
+              "transliteration_simple": "is dauran",
+              "gender": null
+            },
+            {
+              "devanagari": "इतने में",
+              "transliteration_simple": "itne mein",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इस दरम्यान",
+              "roman": "is darmiyan",
+              "kind": "everyday",
+              "note": "Common in spoken and news Hindi for the same interval."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह चाय बना रही थी; इस बीच मेहमान आ गए।",
+            "hindi_transliteration_simple": "vah chai bana rahi thi; is beech mehman aa gaye.",
+            "english": "She was making tea; meanwhile, the guests arrived."
+          },
+          "usage_note": "Used to mark an interval overlapping with another action; 'इस बीच' is the most neutral formal choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "at the same time in a different place or situation",
+          "formal_hindi": {
+            "devanagari": "इसी बीच",
+            "transliteration_simple": "isi beech",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इस दौरान",
+              "transliteration_simple": "is dauran",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उधर",
+              "roman": "udhar",
+              "kind": "everyday",
+              "note": "Spoken contrastive use, roughly 'over there / on the other hand'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे खेल रहे थे; इसी बीच माता जी भोजन तैयार कर रही थीं।",
+            "hindi_transliteration_simple": "bachche khel rahe the; isi beech mata ji bhojan taiyar kar rahi thin.",
+            "english": "The children were playing; meanwhile, mother was preparing the meal."
+          },
+          "usage_note": "Often introduces a parallel scene or contrast; 'इसी बीच' emphasizes simultaneity."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

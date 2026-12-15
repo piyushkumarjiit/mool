@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "E95D2809B90357B01BC907DAD4",
+  "headword": "faculty",
+  "headword_norm": "faculty",
+  "tier": 2,
+  "freq_rank": 4077,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "96C8682851F3320682E783FB06",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "46f7e9f2381dcd8ff73bd4006300af256ca56dcdcac17e5d10d480f6dbb94ed3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:22:37.262Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:faculty#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/faculty",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "faculty",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the teaching and research staff of a school, college, or university",
+          "formal_hindi": {
+            "devanagari": "संकाय",
+            "transliteration_simple": "sankay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अध्यापक वर्ग",
+              "transliteration_simple": "adhyapak varg",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फैकल्टी",
+              "roman": "faculty",
+              "kind": "english_loan",
+              "note": "Widely used in colleges and universities, especially in speech."
+            },
+            {
+              "devanagari": "स्टाफ",
+              "roman": "staff",
+              "kind": "english_loan",
+              "note": "Common in everyday speech for the teaching staff."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विश्वविद्यालय ने नए संकाय सदस्यों की नियुक्ति की।",
+            "hindi_transliteration_simple": "vishvavidyalay ne naye sankay sadasyon ki niyukti ki.",
+            "english": "The university appointed new faculty members."
+          },
+          "usage_note": "संकाय is the standard formal term for the teaching body of an institution; फैकल्टी is the everyday loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a division of a university devoted to a particular field of study",
+          "formal_hindi": {
+            "devanagari": "संकाय",
+            "transliteration_simple": "sankay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फैकल्टी",
+              "roman": "faculty",
+              "kind": "english_loan",
+              "note": "Used for a university division in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह विज्ञान संकाय में पढ़ता है।",
+            "hindi_transliteration_simple": "vah vigyan sankay mein padhta hai.",
+            "english": "He studies in the faculty of science."
+          },
+          "usage_note": "The same formal term संकाय covers both the staff and the academic division; context clarifies the meaning."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a natural ability or power to do something",
+          "formal_hindi": {
+            "devanagari": "क्षमता",
+            "transliteration_simple": "kshamta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शक्ति",
+              "transliteration_simple": "shakti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "योग्यता",
+              "roman": "yogyata",
+              "kind": "everyday",
+              "note": "Common in everyday speech for ability or aptitude."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसमें भाषा सीखने की क्षमता है।",
+            "hindi_transliteration_simple": "usmein bhasha seekhne ki kshamta hai.",
+            "english": "She has a faculty for learning languages."
+          },
+          "usage_note": "In this sense the formal term is क्षमता; the English loanword फैकल्टी is not used."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

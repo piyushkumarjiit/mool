@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "45B814212C84B3BA734BF93330",
+  "headword": "communication",
+  "headword_norm": "communication",
+  "tier": 2,
+  "freq_rank": 2051,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "56C80BA8968DA60B7413D7F473",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dbc199421bab5f3c04c87605a6df270ba99c19d0d9f3fe4fb75a26e0bb272692",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:43.230Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:communication#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/communication",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "communication",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of sharing information, ideas, or feelings with others",
+          "formal_hindi": {
+            "devanagari": "संचार",
+            "transliteration_simple": "sanchaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संप्रेषण",
+              "transliteration_simple": "sampreshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बातचीत",
+              "roman": "baatcheet",
+              "kind": "everyday",
+              "note": "Everyday word for talking and exchanging views."
+            },
+            {
+              "devanagari": "कम्युनिकेशन",
+              "roman": "communication",
+              "kind": "english_loan",
+              "note": "Common in workplaces and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अच्छा संचार हर संबंध को मजबूत बनाता है।",
+            "hindi_transliteration_simple": "achha sanchaar har sambandh ko majboot banata hai.",
+            "english": "Good communication strengthens every relationship."
+          },
+          "usage_note": "The most common formal noun for the general act of communicating."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a message or piece of information that is sent to someone",
+          "formal_hindi": {
+            "devanagari": "संदेश",
+            "transliteration_simple": "sandesh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सूचना",
+              "transliteration_simple": "soochna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खबर",
+              "roman": "khabar",
+              "kind": "everyday",
+              "note": "Everyday word for news or a piece of information."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने सभी कर्मचारियों को महत्वपूर्ण संदेश भेजा।",
+            "hindi_transliteration_simple": "kampani ne sabhi karmachariyon ko mahatvapurn sandesh bheja.",
+            "english": "The company sent an important communication to all employees."
+          },
+          "usage_note": "Used when communication means a specific message rather than the process."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the field or systems of sending and receiving information, such as phones and networks",
+          "formal_hindi": {
+            "devanagari": "संचार",
+            "transliteration_simple": "sanchaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संप्रेषण",
+              "transliteration_simple": "sampreshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कम्युनिकेशन",
+              "roman": "communication",
+              "kind": "english_loan",
+              "note": "Frequent in technology and business talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दूरसंचार संचार का एक आधुनिक रूप है।",
+            "hindi_transliteration_simple": "doorsanchaar sanchaar ka ek aadhunik roop hai.",
+            "english": "Telecommunication is a modern form of communication."
+          },
+          "usage_note": "Refers to communication as a system or field of technology."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "FF5DEF3FAE3BF61D4A31D4ECDA",
+  "headword": "stone",
+  "headword_norm": "stone",
+  "tier": 2,
+  "freq_rank": 1630,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "46E34268915543D6C31FE75976",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "97ce2c40445d497555d9fc2d1f8272c671dd0df47287db35d03a96b3bf47c390",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:40:53.410Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:stone#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/stone",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "stone",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "hard solid mineral material, or a piece of it",
+          "formal_hindi": {
+            "devanagari": "पत्थर",
+            "transliteration_simple": "patthar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अश्म",
+              "transliteration_simple": "ashma",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पथर",
+              "roman": "pathar",
+              "kind": "everyday",
+              "note": "Common regional pronunciation in casual speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे ने नदी किनारे से एक चिकना पत्थर उठाया।",
+            "hindi_transliteration_simple": "bachche ne nadi kinare se ek chikna patthar uthaya.",
+            "english": "The child picked up a smooth stone from the riverbank."
+          },
+          "usage_note": "The standard everyday word for stone or rock material."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a precious gem or jewel",
+          "formal_hindi": {
+            "devanagari": "रत्न",
+            "transliteration_simple": "ratna",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मणि",
+              "transliteration_simple": "mani",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नग",
+              "roman": "nag",
+              "kind": "everyday",
+              "note": "Common in jewellers' speech for a gemstone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "राजा के मुकुट में एक चमकीला रत्न जड़ा था।",
+            "hindi_transliteration_simple": "raja ke mukut mein ek chamkila ratna jada tha.",
+            "english": "A shining gem was set in the king's crown."
+          },
+          "usage_note": "Used for gemstones and jewels, especially in literary or formal contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

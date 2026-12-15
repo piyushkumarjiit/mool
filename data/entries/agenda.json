@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "9B27C5961A6A27C27FA54AAC44",
+  "headword": "agenda",
+  "headword_norm": "agenda",
+  "tier": 2,
+  "freq_rank": 4203,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B76D1D742258AC8CE27D1F6149",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "74132f4e45bf95f62a63a537c6cbaefb242332be36acc30a93d0edfc8ea7e1ab",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:25:20.630Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:agenda#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/agenda",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "agenda",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a list of topics to be discussed at a meeting",
+          "formal_hindi": {
+            "devanagari": "कार्यसूची",
+            "transliteration_simple": "karyasuchi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कार्य-सूची",
+              "transliteration_simple": "karya-suchi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एजेंडा",
+              "roman": "ejenda",
+              "kind": "english_loan",
+              "note": "Widely used in offices and news media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बैठक की कार्यसूची पहले ही भेज दी गई है।",
+            "hindi_transliteration_simple": "baithak ki karyasuchi pehle hi bhej di gayi hai.",
+            "english": "The agenda for the meeting has already been sent out."
+          },
+          "usage_note": "Standard formal term for a meeting agenda; the loanword एजेंडा is equally common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a plan or set of priorities guiding someone's actions, often a hidden motive",
+          "formal_hindi": {
+            "devanagari": "उद्देश्य",
+            "transliteration_simple": "uddeshya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मंशा",
+              "transliteration_simple": "mansha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एजेंडा",
+              "roman": "ejenda",
+              "kind": "english_loan",
+              "note": "Common in political and journalistic talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके मन में कोई छिपा उद्देश्य हो सकता है।",
+            "hindi_transliteration_simple": "uske man mein koi chhipa uddeshya ho sakta hai.",
+            "english": "He may have some hidden agenda in mind."
+          },
+          "usage_note": "Used for the figurative sense of a personal or political agenda; एजेंडा is the usual spoken form."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

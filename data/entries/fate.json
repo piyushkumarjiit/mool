@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "entry_id": "4C91A883CF7A8B0BC804167F73",
+  "headword": "fate",
+  "headword_norm": "fate",
+  "tier": 2,
+  "freq_rank": 3805,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8A998F6C161A70096B7ED7E8FA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e86680f663d34db515296690210739daf9d52ff8f5c4841eebd9bfbda8fa7a80",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:17:27.611Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fate#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fate",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the power or force believed to determine the course of events in advance",
+          "formal_hindi": {
+            "devanagari": "नियति",
+            "transliteration_simple": "niyati",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भाग्य",
+              "transliteration_simple": "bhagya",
+              "gender": "m"
+            },
+            {
+              "devanagari": "दैव",
+              "transliteration_simple": "daiv",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "किस्मत",
+              "roman": "kismat",
+              "kind": "everyday",
+              "note": "Very common in everyday speech."
+            },
+            {
+              "devanagari": "तकदीर",
+              "roman": "takdeer",
+              "kind": "everyday",
+              "note": "Common in spoken and film language."
+            },
+            {
+              "devanagari": "नसीब",
+              "roman": "naseeb",
+              "kind": "everyday",
+              "note": "Often used for personal fortune."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका मानना है कि नियति ने उसके लिए यह रास्ता चुना है।",
+            "hindi_transliteration_simple": "uska manna hai ki niyati ne uske liye yah raasta chuna hai.",
+            "english": "He believes that fate has chosen this path for him."
+          },
+          "usage_note": "Standard formal term for fate as a determining force; भाग्य is equally common and slightly more personal."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the outcome or future that is believed to be predetermined for a person",
+          "formal_hindi": {
+            "devanagari": "भाग्य",
+            "transliteration_simple": "bhagya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नियति",
+              "transliteration_simple": "niyati",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "किस्मत",
+              "roman": "kismat",
+              "kind": "everyday",
+              "note": "Everyday spoken word for one's lot or fortune."
+            },
+            {
+              "devanagari": "मुकद्दर",
+              "roman": "mukaddar",
+              "kind": "everyday",
+              "note": "Colloquial and literary, often in songs."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेहनत करने पर भाग्य भी साथ देता है।",
+            "hindi_transliteration_simple": "mehnat karne par bhagya bhi saath deta hai.",
+            "english": "When you work hard, fate also supports you."
+          },
+          "usage_note": "Used for a person's destined lot or fortune; common in proverbs and everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

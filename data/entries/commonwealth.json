@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "97A3295B509BA23881BFE1D2AD",
+  "headword": "commonwealth",
+  "headword_norm": "commonwealth",
+  "tier": 2,
+  "freq_rank": 3930,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3BD2B12A9E1F5582AD2DCC1583",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fa156da5a2c055f1da11688f480dceeebef4cafd562b57c0f6d1bc1ef4a70ed0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:19:57.423Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:commonwealth#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/commonwealth",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "commonwealth",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a political community or state, especially a republic",
+          "formal_hindi": {
+            "devanagari": "गणराज्य",
+            "transliteration_simple": "ganrajya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गणतंत्र",
+              "transliteration_simple": "gantantra",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रजासत्ता",
+              "transliteration_simple": "prajasatta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कॉमनवेल्थ",
+              "roman": "commonwealth",
+              "kind": "english_loan",
+              "note": "Common in news and political discussion, especially for the Commonwealth of Nations."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह देश एक संप्रभु गणराज्य है।",
+            "hindi_transliteration_simple": "yah desh ek samprabhu ganrajya hai.",
+            "english": "This country is a sovereign republic."
+          },
+          "usage_note": "Used for a state or political community, especially a republic; the English loan is common in international news."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the general well-being of a community or society",
+          "formal_hindi": {
+            "devanagari": "जनकल्याण",
+            "transliteration_simple": "jankalyan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लोकहित",
+              "transliteration_simple": "lokhit",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "सरकार का लक्ष्य जनकल्याण है।",
+            "hindi_transliteration_simple": "sarkar ka lakshya jankalyan hai.",
+            "english": "The government's aim is the well-being of the people."
+          },
+          "usage_note": "Formal term for public welfare or the common good; not a direct everyday equivalent of the English word."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

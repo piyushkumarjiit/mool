@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "entry_id": "0B348D7B8075A7EDE80C851839",
+  "headword": "youth",
+  "headword_norm": "youth",
+  "tier": 2,
+  "freq_rank": 1803,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D13ACE85B91E03618F9F55AA51",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "807fc8541ecb7bead76fed4af07531fa3bb0121346c6173aec5af2fd91ae5380",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:04.534Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:youth#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/youth",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "youth",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the period of life between childhood and adulthood",
+          "formal_hindi": {
+            "devanagari": "यौवन",
+            "transliteration_simple": "yauvan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "युवावस्था",
+              "transliteration_simple": "yuvavastha",
+              "gender": "f"
+            },
+            {
+              "devanagari": "तरुणकाल",
+              "transliteration_simple": "tarunkal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जवानी",
+              "roman": "javani",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for the age of youth."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपना यौवन गाँव में बिताया।",
+            "hindi_transliteration_simple": "usne apna yauvan gaanv mein bitaya.",
+            "english": "He spent his youth in the village."
+          },
+          "usage_note": "Standard formal term for the stage or period of being young."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a young person, especially a young man",
+          "formal_hindi": {
+            "devanagari": "युवा",
+            "transliteration_simple": "yuva",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "युवक",
+              "transliteration_simple": "yuvak",
+              "gender": "m"
+            },
+            {
+              "devanagari": "तरुण",
+              "transliteration_simple": "tarun",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जवान",
+              "roman": "javan",
+              "kind": "everyday",
+              "note": "Common spoken word for a young man."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह युवा अपने समाज के लिए काम करता है।",
+            "hindi_transliteration_simple": "vah yuva apne samaj ke liye kaam karta hai.",
+            "english": "That young man works for his community."
+          },
+          "usage_note": "Used for a young person, often a young man; युवा can also be used collectively."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

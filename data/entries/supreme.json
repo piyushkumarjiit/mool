@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "1F6B16A13492CCA4594DBB4DE9",
+  "headword": "supreme",
+  "headword_norm": "supreme",
+  "tier": 2,
+  "freq_rank": 2038,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F77E444F38BCE737DABD9FEF69",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "26286ea4e70ea5df9e051e94ae883df64dd2faad8ed6cca5d9221d1beb9f4936",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:35.168Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:supreme#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/supreme",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "supreme",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "highest in rank, authority, or power",
+          "formal_hindi": {
+            "devanagari": "सर्वोच्च",
+            "transliteration_simple": "sarvochch",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सर्वोपरि",
+              "transliteration_simple": "sarvopari",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सुप्रीम",
+              "roman": "supreme",
+              "kind": "english_loan",
+              "note": "Common in legal contexts like 'Supreme Court'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उच्चतम न्यायालय देश का सर्वोच्च न्यायिक निकाय है।",
+            "hindi_transliteration_simple": "uchchatam nyayalay desh ka sarvochch nyayik nikay hai.",
+            "english": "The Supreme Court is the highest judicial body in the country."
+          },
+          "usage_note": "Standard term for highest authority or rank."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "greatest in degree or quality; utmost",
+          "formal_hindi": {
+            "devanagari": "परम",
+            "transliteration_simple": "param",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सर्वोत्कृष्ट",
+              "transliteration_simple": "sarvotkrisht",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने परम सुख का अनुभव किया।",
+            "hindi_transliteration_simple": "usne param sukh ka anubhav kiya.",
+            "english": "He experienced supreme happiness."
+          },
+          "usage_note": "Often used in philosophical or spiritual contexts for ultimate or highest quality."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

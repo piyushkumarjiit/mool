@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "entry_id": "F24CCC784B11BB917F8A79AD81",
+  "headword": "prepare",
+  "headword_norm": "prepare",
+  "tier": 2,
+  "freq_rank": 1827,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F9C469A9F7EDD25DA4AF5E73F9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3065a12aef2cfece88601d6e0d4bdec8d2b0c76f7859335d079d2c9b19eb9437",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:19.084Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:prepare#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/prepare",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "prepare",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make something ready for a future purpose or use",
+          "formal_hindi": {
+            "devanagari": "तैयार करना",
+            "transliteration_simple": "taiyaar karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "तैयारी करना",
+              "roman": "taiyaari karna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for making preparations."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने यात्रा के लिए अपना सामान तैयार किया।",
+            "hindi_transliteration_simple": "usne yaatra ke liye apna saamaan taiyaar kiya.",
+            "english": "She prepared her luggage for the trip."
+          },
+          "usage_note": "Standard and widely used for making things ready."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to make food ready by cooking",
+          "formal_hindi": {
+            "devanagari": "पकाना",
+            "transliteration_simple": "pakaana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खाना बनाना",
+              "transliteration_simple": "khaana banaana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रसोई करना",
+              "roman": "rasoi karna",
+              "kind": "everyday",
+              "note": "Colloquial for cooking a meal."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माँ रात का खाना पका रही है।",
+            "hindi_transliteration_simple": "maa raat ka khaana paka rahi hai.",
+            "english": "Mother is preparing dinner."
+          },
+          "usage_note": "Used specifically for cooking food."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to get oneself ready; to make preparations",
+          "formal_hindi": {
+            "devanagari": "तैयार होना",
+            "transliteration_simple": "taiyaar hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "तैयारी करना",
+              "roman": "taiyaari karna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for getting ready."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह परीक्षा के लिए तैयार हो रहा है।",
+            "hindi_transliteration_simple": "vah pareeksha ke liye taiyaar ho raha hai.",
+            "english": "He is preparing for the exam."
+          },
+          "usage_note": "Reflexive form used when the subject prepares themselves."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

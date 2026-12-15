@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "BE5D37C69213DC9E30E5EC1EBB",
+  "headword": "fame",
+  "headword_norm": "fame",
+  "tier": 2,
+  "freq_rank": 3940,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8F7C5AE50B9DC00C259C030517",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "24aeec1965aa040a5a61c1997da2e5b75aa4e8d8a4dacafa4290f98d1cbaaf37",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:20:02.888Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fame#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fame",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fame",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the state of being widely known, especially for something positive",
+          "formal_hindi": {
+            "devanagari": "कीर्ति",
+            "transliteration_simple": "kirti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ख्याति",
+              "transliteration_simple": "khyati",
+              "gender": "f"
+            },
+            {
+              "devanagari": "नामवरी",
+              "transliteration_simple": "naamvari",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नाम",
+              "roman": "naam",
+              "kind": "everyday",
+              "note": "Very common in speech for being well known."
+            },
+            {
+              "devanagari": "फेम",
+              "roman": "fame",
+              "kind": "english_loan",
+              "note": "Used informally, especially among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी कड़ी मेहनत से देश में कीर्ति पाई।",
+            "hindi_transliteration_simple": "usne apni kadi mehnat se desh mein kirti paayi.",
+            "english": "He gained fame in the country through his hard work."
+          },
+          "usage_note": "कीर्ति is the standard formal term and often carries a positive sense of lasting renown."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person's reputation or good name",
+          "formal_hindi": {
+            "devanagari": "प्रतिष्ठा",
+            "transliteration_simple": "pratishtha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नेकनामी",
+              "transliteration_simple": "neknaami",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इज्जत",
+              "roman": "izzat",
+              "kind": "everyday",
+              "note": "Everyday spoken word for reputation or honor."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी प्रतिष्ठा बचाने के लिए सच बोला।",
+            "hindi_transliteration_simple": "usne apni pratishtha bachane ke liye sach bola.",
+            "english": "He told the truth to protect his reputation."
+          },
+          "usage_note": "Use this sense when fame means standing or good name in the community rather than widespread celebrity."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

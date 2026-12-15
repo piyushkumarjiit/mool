@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "entry_id": "0EE99A48359330531E57C71D5E",
+  "headword": "client",
+  "headword_norm": "client",
+  "tier": 2,
+  "freq_rank": 2721,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3061CB0AE37008954CF36FA693",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f6c3dd25c9440dc5c3d7f9741b79ffb0d5eb1ca5d0cdfc96152a90c6d22b1b37",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:59:05.224Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:client#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/client",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "client",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who buys goods or services from a business or professional",
+          "formal_hindi": {
+            "devanagari": "ग्राहक",
+            "transliteration_simple": "grahak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क्रेता",
+              "transliteration_simple": "kreta",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्लाइंट",
+              "roman": "client",
+              "kind": "english_loan",
+              "note": "Common in urban business and professional settings."
+            },
+            {
+              "devanagari": "कस्टमर",
+              "roman": "customer",
+              "kind": "english_loan",
+              "note": "Widely used in shops and service contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वकील ने अपने ग्राहक को सलाह दी।",
+            "hindi_transliteration_simple": "vakil ne apne grahak ko salah di.",
+            "english": "The lawyer gave advice to his client."
+          },
+          "usage_note": "Standard formal term for a customer or service recipient; also used for professional clients."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who seeks professional services from a lawyer or accountant",
+          "formal_hindi": {
+            "devanagari": "मुवक्किल",
+            "transliteration_simple": "muvakkil",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मवक्किल",
+              "transliteration_simple": "mavakkil",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्लाइंट",
+              "roman": "client",
+              "kind": "english_loan",
+              "note": "Common in legal and professional contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मुवक्किल ने अपने वकील को सारे दस्तावेज सौंप दिए।",
+            "hindi_transliteration_simple": "muvakkil ne apne vakil ko saare dastavej saunp diye.",
+            "english": "The client handed all the documents to his lawyer."
+          },
+          "usage_note": "Standard term specifically for a legal client; also used for clients of accountants."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a computer program or device that requests services from a server",
+          "formal_hindi": {
+            "devanagari": "क्लाइंट",
+            "transliteration_simple": "klaint",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह क्लाइंट सर्वर से डेटा मांगता है।",
+            "hindi_transliteration_simple": "yah klaint sarvar se deta maangta hai.",
+            "english": "This client requests data from the server."
+          },
+          "usage_note": "Naturalized loanword used in computing; no attested non-loan Hindi equivalent in everyday use."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

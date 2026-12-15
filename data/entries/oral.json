@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "F179CBDCE172F3260EC38DDA84",
+  "headword": "oral",
+  "headword_norm": "oral",
+  "tier": 2,
+  "freq_rank": 4534,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DA69C1D4D93D72B586AFB0FD53",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "273518a5df178d00a5772551a2d4146c1b356c187c0988b051d74b0a836a8935",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:31:18.850Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:oral#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/oral",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "oral",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "spoken rather than written",
+          "formal_hindi": {
+            "devanagari": "मौखिक",
+            "transliteration_simple": "maukhik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वाचिक",
+              "transliteration_simple": "vaachik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ज़बानी",
+              "roman": "zabaani",
+              "kind": "everyday",
+              "note": "Common in speech for something said by word of mouth."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "परीक्षा में मौखिक उत्तर भी देना होगा।",
+            "hindi_transliteration_simple": "pariksha mein maukhik uttar bhi dena hoga.",
+            "english": "The exam will also require oral answers."
+          },
+          "usage_note": "Standard formal term for spoken communication, tests, and agreements."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "relating to the mouth",
+          "formal_hindi": {
+            "devanagari": "मुखीय",
+            "transliteration_simple": "mukhiya",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मौखिक",
+              "transliteration_simple": "maukhik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुँह का",
+              "roman": "munh ka",
+              "kind": "everyday",
+              "note": "Everyday descriptive phrase for something of the mouth."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चिकित्सक ने मुखीय स्वच्छता पर ध्यान देने को कहा।",
+            "hindi_transliteration_simple": "chikitsak ne mukhiya svachchhata par dhyan dene ko kaha.",
+            "english": "The doctor advised paying attention to oral hygiene."
+          },
+          "usage_note": "Used in health and medical contexts for matters concerning the mouth."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

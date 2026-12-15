@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "DCA0737AA9E0DBEFC4653A1C82",
+  "headword": "domestic",
+  "headword_norm": "domestic",
+  "tier": 2,
+  "freq_rank": 2018,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5CFE2D5D415765D8EC541A06DC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e20e44b438861f971f7ff496f041961ee106c5940f89e1f19a9c2d37cf95cb05",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:18.203Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:domestic#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/domestic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "domestic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the home or household",
+          "formal_hindi": {
+            "devanagari": "घरेलू",
+            "transliteration_simple": "gharelu",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गृह-संबंधी",
+              "transliteration_simple": "grih-sambandhi",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "घरू",
+              "roman": "gharu",
+              "kind": "everyday",
+              "note": "Colloquial variant used in some regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी घरेलू ज़िम्मेदारियाँ बहुत हैं।",
+            "hindi_transliteration_simple": "uski gharelu zimmedariyan bahut hain.",
+            "english": "She has many domestic responsibilities."
+          },
+          "usage_note": "Standard adjective for household matters."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "of or within one's own country; not foreign",
+          "formal_hindi": {
+            "devanagari": "देशी",
+            "transliteration_simple": "deshi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "देशीय",
+              "transliteration_simple": "deshiya",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "देशज",
+              "roman": "deshaj",
+              "kind": "everyday",
+              "note": "Used for native or indigenous things."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह देशी उत्पाद है।",
+            "hindi_transliteration_simple": "yah deshi utpad hai.",
+            "english": "This is a domestic product."
+          },
+          "usage_note": "Common for national or indigenous goods."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a household servant",
+          "formal_hindi": {
+            "devanagari": "घरेलू नौकर",
+            "transliteration_simple": "gharelu naukar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चाकर",
+              "transliteration_simple": "chaakar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "घरेलू सेवक",
+              "roman": "gharelu sevak",
+              "kind": "everyday",
+              "note": "Polite everyday term for a domestic helper."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "घरेलू नौकर ने कमरा साफ किया।",
+            "hindi_transliteration_simple": "gharelu naukar ne kamra saaf kiya.",
+            "english": "The domestic servant cleaned the room."
+          },
+          "usage_note": "Refers to a person employed for household work."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

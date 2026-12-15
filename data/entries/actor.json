@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "316AB04D38BF9709E9A323E35C",
+  "headword": "actor",
+  "headword_norm": "actor",
+  "tier": 2,
+  "freq_rank": 2185,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DEF77361C8E0F9BDF918833D9A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "437200f22526f30de5bd1746f454f1c4654f2bcf940aaee5dfe48e53561ae0e7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:50.660Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:actor#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/actor",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "actor",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who performs in plays, films, or television",
+          "formal_hindi": {
+            "devanagari": "अभिनेता",
+            "transliteration_simple": "abhineta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अदाकार",
+              "transliteration_simple": "adaakaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऐक्टर",
+              "roman": "aiktar",
+              "kind": "english_loan",
+              "note": "Common in everyday speech, especially for film actors."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह एक प्रसिद्ध अभिनेता है।",
+            "hindi_transliteration_simple": "vah ek prasiddh abhineta hai.",
+            "english": "He is a famous actor."
+          },
+          "usage_note": "Standard term for a performer in theatre, film, or television."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who does something; a doer",
+          "formal_hindi": {
+            "devanagari": "कर्ता",
+            "transliteration_simple": "karta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "करनेवाला",
+              "transliteration_simple": "karnevala",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "इस कार्य का कर्ता कौन है?",
+            "hindi_transliteration_simple": "is kaarya ka karta kaun hai?",
+            "english": "Who is the doer of this action?"
+          },
+          "usage_note": "Formal term for a person who performs an action."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

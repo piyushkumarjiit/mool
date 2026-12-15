@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "DBCD0B6BDDD4A540F2D57E7F0D",
+  "headword": "still",
+  "headword_norm": "still",
+  "tier": 2,
+  "freq_rank": 122,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3101836E096EBFF463C0C95480",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "98a0fa5c8fa00ded4535eb308c10c62321f2cce2c0dac1538615157a5b408e81",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:27:40.289Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:still#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/still",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "still",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "not moving; motionless and calm",
+          "formal_hindi": {
+            "devanagari": "अचल",
+            "transliteration_simple": "achal",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्थिर",
+              "transliteration_simple": "sthir",
+              "gender": null
+            },
+            {
+              "devanagari": "निश्चल",
+              "transliteration_simple": "nishchal",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शांत",
+              "roman": "shaant",
+              "kind": "everyday",
+              "note": "Everyday word for calm and undisturbed."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पहाड़ का दृश्य बहुत अचल और शांत लग रहा था।",
+            "hindi_transliteration_simple": "pahaad ka drishya bahut achal aur shaant lag raha tha.",
+            "english": "The mountain view seemed very still and calm."
+          },
+          "usage_note": "Used for things or water that are not moving; स्थिर is common in formal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "up to and at this moment; even now",
+          "formal_hindi": {
+            "devanagari": "अब भी",
+            "transliteration_simple": "ab bhi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभी तक",
+              "transliteration_simple": "abhi tak",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वह अब भी उसी घर में रहता है।",
+            "hindi_transliteration_simple": "vah ab bhi usi ghar mein rahta hai.",
+            "english": "He still lives in the same house."
+          },
+          "usage_note": "The everyday adverb for something continuing until now."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

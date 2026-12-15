@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "entry_id": "2211F024E821BDBEA491DEE51C",
+  "headword": "commit",
+  "headword_norm": "commit",
+  "tier": 2,
+  "freq_rank": 2191,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8E51A8A267320AE5B145DC422C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "70c13ac6e3614dce05948a76f2480d0cc57d628a8ed805e08d7eaa2f0f22b890",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:55.219Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:commit#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/commit",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "commit",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to promise or give your time, money, or effort firmly to something",
+          "formal_hindi": {
+            "devanagari": "समर्पित करना",
+            "transliteration_simple": "samarpit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निवेश करना",
+              "transliteration_simple": "nivesh karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जी जान लगाना",
+              "roman": "ji jaan lagana",
+              "kind": "everyday",
+              "note": "Idiomatic and emphatic, used for throwing oneself wholeheartedly into a task."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपना पूरा समय इस परियोजना को समर्पित कर दिया।",
+            "hindi_transliteration_simple": "usne apna pura samay is pariyojna ko samarpit kar diya.",
+            "english": "She committed all her time to this project."
+          },
+          "usage_note": "Use समर्पित करना when the object is time, effort, or devotion; निवेश करना fits money or resources."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to carry out a crime, sin, or serious mistake",
+          "formal_hindi": {
+            "devanagari": "करना",
+            "transliteration_simple": "karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंजाम देना",
+              "transliteration_simple": "anjaam dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कर बैठना",
+              "roman": "kar baithna",
+              "kind": "everyday",
+              "note": "Spoken pattern implying a wrong act done rashly or by mistake."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने कहा कि अभियुक्त ने गंभीर अपराध किया।",
+            "hindi_transliteration_simple": "pulis ne kaha ki abhiyukt ne gambhir apradh kiya.",
+            "english": "Police said the accused committed a serious crime."
+          },
+          "usage_note": "Hindi normally pairs the crime noun with a light verb such as करना or अंजाम देना rather than a single dedicated verb."
+        }
+      ],
+      "usage_note": "For dedication of time or effort prefer समर्पित करना; for wrongdoing the natural Hindi is the crime noun plus करना or अंजाम देना."
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}
