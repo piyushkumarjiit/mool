@@ -4,6 +4,7 @@ export type LintRuleId =
   | "schema-nfc"
   | "allowed-chars"
   | "noun-gender"
+  | "alt-formal-hindi"
   | "also-heard"
   | "example-loanword-ban"
   | "stem-check"
@@ -131,11 +132,21 @@ export function lintSense(sense: Sense, basePath: string, issues: LintIssue[]): 
     });
   }
 
-  // Rule 4 & 5: also_heard validation & example loanword ban
+  // Rule 4 & 5: alt_formal_hindi / also_heard validation & example loanword ban
   const exampleNfc = normalizeNfcString(sense.example.hindi_devanagari);
   const altFormalNfcs = new Set(
     sense.alt_formal_hindi.map((alt) => normalizeNfcString(alt.devanagari).trim()),
   );
+  sense.alt_formal_hindi.forEach((alt, i) => {
+    const altNfc = normalizeNfcString(alt.devanagari).trim();
+    if (altNfc === formalNfc)
+      err(
+        issues,
+        "alt-formal-hindi",
+        `${basePath}.alt_formal_hindi[${i}].devanagari`,
+        "Duplicates formal_hindi.devanagari",
+      );
+  });
   sense.also_heard.forEach((ah, i) => {
     const ahPath = `${basePath}.also_heard[${i}]`;
     const ahNfc = normalizeNfcString(ah.devanagari).trim();

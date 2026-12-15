@@ -7,6 +7,7 @@ describe("@mool/lint F12 rules", () => {
     "schema-nfc",
     "allowed-chars",
     "noun-gender",
+    "alt-formal-hindi",
     "also-heard",
     "example-loanword-ban",
     "provenance-hygiene",

@@ -177,6 +177,21 @@ export const RULE_FIXTURES: Record<LintRuleId, RuleFixturePair> = {
       },
     ),
   },
+  "alt-formal-hindi": {
+    rule: "alt-formal-hindi",
+    pass: makePayload(
+      {},
+      {
+        alt_formal_hindi: [{ devanagari: "नीर", transliteration_simple: "neer", gender: "m" }],
+      },
+    ),
+    fail: makePayload(
+      {},
+      {
+        alt_formal_hindi: [{ devanagari: "जल", transliteration_simple: "jal", gender: "m" }],
+      },
+    ),
+  },
   "also-heard": {
     rule: "also-heard",
     pass: makePayload(
