@@ -106,7 +106,7 @@ describe("SnapshotProvider", () => {
 
   it("hydrates the bundled fixture for screens rendered inside it", () => {
     const html = renderToStaticMarkup(createElement(SnapshotProvider, null, createElement(Probe)));
-    expect(html).toBe("<p>2|hospital|चिकित्सालय</p>");
+    expect(html).toBe("<p>2913|hospital|चिकित्सालय</p>");
   });
 
   it("refuses to serve a snapshot outside the provider", () => {

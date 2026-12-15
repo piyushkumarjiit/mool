@@ -10,6 +10,7 @@ function main(): void {
       root: { type: "string", default: process.cwd() },
       "built-at": { type: "string" },
       "release-base-url": { type: "string" },
+      "app-bundle": { type: "string" },
     },
   });
 
@@ -20,6 +21,7 @@ function main(): void {
     version,
     ...(values["built-at"] ? { builtAt: values["built-at"] } : {}),
     ...(values["release-base-url"] ? { releaseBaseUrl: values["release-base-url"] } : {}),
+    ...(values["app-bundle"] ? { appBundlePath: resolve(values["app-bundle"]) } : {}),
   });
 
   console.log(

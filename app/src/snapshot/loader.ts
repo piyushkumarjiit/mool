@@ -1,3 +1,4 @@
+import { gunzipSync, strFromU8 } from "fflate";
 import { validateEntry, type Entry } from "@mool/schema";
 import { createSearchIndex, type SearchIndex } from "@mool/search-core";
 import bundledFixture from "../../assets/snapshot/fixture.json";
@@ -5,13 +6,34 @@ import bundledFixture from "../../assets/snapshot/fixture.json";
 export interface BundledSnapshotFixture {
   schema_version: number;
   version: number;
-  jsonl: string;
+  jsonl?: string;
+  jsonl_gz_base64?: string;
 }
 
 export interface BundledSnapshot {
   version: number;
   entries: Entry[];
   index: SearchIndex;
+}
+
+function decodeBase64(b64: string): Uint8Array {
+  const bin = atob(b64);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) {
+    bytes[i] = bin.charCodeAt(i);
+  }
+  return bytes;
+}
+
+/** Decode a bundled snapshot fixture from `jsonl_gz_base64` or plain `jsonl`. */
+export function decodeSnapshotFixture(fixture: BundledSnapshotFixture): string {
+  if (typeof fixture.jsonl_gz_base64 === "string" && fixture.jsonl_gz_base64.length > 0) {
+    return strFromU8(gunzipSync(decodeBase64(fixture.jsonl_gz_base64)));
+  }
+  if (typeof fixture.jsonl === "string") {
+    return fixture.jsonl;
+  }
+  throw new Error("Snapshot fixture must provide jsonl_gz_base64 or jsonl");
 }
 
 /** Parse and validate `tools/snapshot` JSONL output into Entry records. */
@@ -30,13 +52,17 @@ export function parseSnapshotJsonl(jsonl: string): Entry[] {
   return entries;
 }
 
+let cachedBundledSnapshot: BundledSnapshot | null = null;
+
 /** Load and hydrate the bundled offline fixture snapshot. */
 export function loadBundledSnapshot(): BundledSnapshot {
+  if (cachedBundledSnapshot) return cachedBundledSnapshot;
   const fixture = bundledFixture as BundledSnapshotFixture;
-  const entries = parseSnapshotJsonl(fixture.jsonl);
-  return {
+  const entries = parseSnapshotJsonl(decodeSnapshotFixture(fixture));
+  cachedBundledSnapshot = {
     version: fixture.version,
     entries,
     index: createSearchIndex(entries),
   };
+  return cachedBundledSnapshot;
 }

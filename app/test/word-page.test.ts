@@ -91,7 +91,7 @@ vi.mock("../src/snapshot/loader.js", async (importOriginal) => {
     loadBundledSnapshot: () => {
       const snap = actual.loadBundledSnapshot();
       if (!extraMultiSense) return snap;
-      const base = snap.entries[0]!,
+      const base = snap.entries.find((e) => e.headword === "hospital")!,
         s0 = base.published_revision.payload.senses[0]!;
       const senses = [
         {
@@ -156,7 +156,7 @@ import { SearchScreen } from "../src/components/SearchScreen.js";
 import { WordScreen } from "../src/components/WordScreen.js";
 import { SnapshotProvider } from "../src/snapshot/SnapshotContext.js";
 
-const ID_HOSP = "01J00000000000000000000001";
+const ID_HOSP = "41B2F6F99027CAF7D7159D25C5";
 const ID_MULTI = "01J00000000000000000000099";
 const render = (node: ReactNode) => {
   cursor = 0;
@@ -189,7 +189,7 @@ describe("Word page (PR 14)", () => {
     for (const s of [
       "hospital",
       "चिकित्सालय",
-      "chikitsaalay",
+      "chikitsalay",
       "अस्पताल",
       "Formal Hindi is standard written",
       'lang="hi-IN"',
@@ -247,7 +247,7 @@ describe("Word page (PR 14)", () => {
     lastInput?.onSubmitEditing?.();
     expect(pushMock).toHaveBeenCalledWith({
       pathname: "/word/[id]",
-      params: { id: "01J00000000000000000000003" },
+      params: { id: "480FF632F521F28DC1F356E363" },
     });
     slots.length = 0;
     routeParams = { id: (pushMock.mock.calls[0]?.[0] as { params: { id: string } }).params.id };
@@ -310,7 +310,7 @@ describe("Word page (PR 14)", () => {
     render(createElement(WordScreen, { entryId: ID_MULTI, store }));
     await flush();
     render(createElement(WordScreen, { entryId: ID_MULTI, store }));
-    const exampleText = "रोगी को तुरंत चिकित्सालय ले जाया गया।";
+    const exampleText = "उसे चिकित्सालय में भर्ती कराया गया।";
     const expectedLabels = ["Play अधिकोष", "Play बैंक", `Play ${exampleText}`];
     for (const label of expectedLabels) {
       const btn = pressables.find((p) => p.label === label);

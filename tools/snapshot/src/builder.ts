@@ -8,7 +8,7 @@ import {
   readFileSync,
   writeFileSync,
 } from "node:fs";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 import { gzipSync } from "node:zlib";
 import {
   validateCreditsRegistry,
@@ -242,5 +242,16 @@ export function buildSnapshot(opts: SnapshotOptions): SnapshotResult {
     },
   };
   writeFileSync(join(opts.outDir, "manifest.json"), `${JSON.stringify(manifest, null, 2)}\n`);
+  if (opts.appBundlePath) {
+    mkdirSync(dirname(opts.appBundlePath), { recursive: true });
+    writeFileSync(
+      opts.appBundlePath,
+      `${JSON.stringify({
+        schema_version: 1,
+        version: v,
+        jsonl_gz_base64: jsonlBuf.toString("base64"),
+      })}\n`,
+    );
+  }
   return { manifest, experts: expertsSnap, outDir: opts.outDir };
 }
