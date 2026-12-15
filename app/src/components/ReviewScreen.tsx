@@ -160,7 +160,8 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
     };
   }, [initialSession, loadQueue]);
 
-  const currentItem = queue[cursor] ?? null;
+  const position = queue.length === 0 ? 0 : cursor % queue.length;
+  const currentItem = queue[position] ?? null;
   const currentEntry: Entry | null = currentItem?.feedback.entry_id
     ? (entries.find((e) => e.entry_id === currentItem.feedback.entry_id) ?? null)
     : null;
@@ -176,14 +177,13 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
       setContactEmail(null);
       setErrorMsg(null);
       if (removeCurrent && currentItem) {
-        const next = queue.filter((item) => item.issue_number !== currentItem.issue_number);
-        setQueue(next);
-        setCursor(next.length === 0 ? 0 : cursor % next.length);
-      } else if (queue.length > 1) {
-        setCursor((cursor + 1) % queue.length);
+        const removedId = currentItem.issue_number;
+        setQueue((prev) => prev.filter((item) => item.issue_number !== removedId));
+      } else {
+        setCursor((idx) => idx + 1);
       }
     },
-    [currentItem, queue, cursor],
+    [currentItem],
   );
 
   const handleRefreshSnapshot = async () => {
@@ -407,7 +407,7 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
           ) : null}
 
           <Text style={[s.counter, { color: c.text2 }]}>
-            {`${cursor + 1} of ${queue.length} · Issue #${currentItem.issue_number}`}
+            {`${position + 1} of ${queue.length} · Issue #${currentItem.issue_number}`}
           </Text>
 
           <View

@@ -666,6 +666,62 @@ describe("ReviewScreen & SettingsScreen (PR 20b)", () => {
     expect(checkForUpdatesMock).toHaveBeenCalled();
   });
 
+  it("keeps items from a refresh that lands while a reject is in flight", async () => {
+    const item = (n: number, headword: string) => ({
+      issue_number: n,
+      created_at: "2026-12-15T00:00:00Z",
+      feedback: sampleFeedback({
+        feedback_id: `feedback:fb-${n}`,
+        headword,
+        reason: "new_word",
+        entry_id: null,
+        sense_id: null,
+        fix: null,
+      }),
+    });
+    let serverItems = [item(7, "apple"), item(8, "water")];
+    let releaseReject: (() => void) | undefined;
+    const fetchFn = vi.fn(async (input: URL | RequestInfo) => {
+      const url = typeof input === "string" ? input : String(input);
+      if (url.endsWith("/v1/review/queue")) {
+        return new Response(JSON.stringify({ items: serverItems }), { status: 200 });
+      }
+      if (url.endsWith("/v1/review/reject")) {
+        await new Promise<void>((r) => (releaseReject = r));
+      }
+      return new Response(JSON.stringify({ ok: true }), { status: 200 });
+    });
+    const props = {
+      initialSession: TEST_SESSION,
+      relayOpts: { relayUrl: "https://relay.test", fetchFn },
+    };
+    renderReview(props);
+    await flush();
+    expect(renderReview(props)).toContain("1 of 2");
+
+    pressables.find((p) => p.label === "Reject")?.onPress?.();
+    await flush();
+    serverItems = [item(7, "apple"), item(8, "water"), item(9, "tree")];
+    renderReview(props);
+    pressables.find((p) => p.label === "Refresh queue")?.onPress?.();
+    await flush();
+    expect(renderReview(props)).toContain("1 of 3");
+
+    await flush();
+    await flush();
+    releaseReject?.();
+    await flush();
+    await flush();
+    const html = renderReview(props);
+    expect(html).toContain("1 of 2");
+    expect(html).toContain('<h1 role="heading">water</h1>');
+
+    pressables.find((p) => p.label === "Skip")?.onPress?.();
+    const afterSkip = renderReview(props);
+    expect(afterSkip).toContain("2 of 2");
+    expect(afterSkip).toContain('<h1 role="heading">tree</h1>');
+  });
+
   it("shows the queue load error instead of the empty state when the relay fails", async () => {
     await saveReviewerSession(TEST_SESSION);
     const fetch500 = vi.fn(
