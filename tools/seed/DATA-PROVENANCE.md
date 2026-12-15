@@ -23,3 +23,4 @@ Hand-maintained companion to the generated `LICENCE-AUDIT.md` (which `runSeedCli
 - **Excluded Tier-1 seeds:** per the Neon D2 review, these Tier-1 seed words intentionally have no D2 entry; the seed list is unchanged.
   - `fuck`, `fucking`, `shit`: profanity, unsafe for a family app.
   - `non`, `pre`: bound prefixes with no valid standalone part of speech.
+  - `lol`, `wanna`: informal slang, dropped by project-owner decision.
