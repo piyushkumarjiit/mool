@@ -308,4 +308,38 @@ describe("buildSnapshot", () => {
     ]);
     db.close();
   });
+
+  it("writes a jsonl_gz_base64 app bundle via --app-bundle matching dictionary-vN.jsonl.gz", () => {
+    const { rootDir, outDir } = makeTempRoot();
+    writeJson(join(rootDir, "data", "entries", "water.json"), makeEntry("water"));
+    writeJson(join(rootDir, "data", "entries", "hospital.json"), makeEntry("hospital"));
+    const bundlePath = join(outDir, "nested", "fixture.json");
+    const binPath = resolve(dirname(fileURLToPath(import.meta.url)), "../bin/snapshot.mjs");
+
+    execFileSync(binPath, [
+      "--root",
+      rootDir,
+      "--out",
+      outDir,
+      "--version",
+      "5",
+      "--built-at",
+      "2026-12-15T00:00:00Z",
+      "--app-bundle",
+      bundlePath,
+    ]);
+
+    const bundle = JSON.parse(readFileSync(bundlePath, "utf8")) as {
+      schema_version: number;
+      version: number;
+      jsonl_gz_base64: string;
+    };
+    expect(bundle.schema_version).toBe(1);
+    expect(bundle.version).toBe(5);
+    const decoded = gunzipSync(Buffer.from(bundle.jsonl_gz_base64, "base64")).toString("utf8");
+    const expected = gunzipSync(readFileSync(join(outDir, "dictionary-v5.jsonl.gz"))).toString(
+      "utf8",
+    );
+    expect(decoded).toBe(expected);
+  });
 });

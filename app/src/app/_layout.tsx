@@ -1,12 +1,13 @@
 import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
-import { useEffect } from "react";
-import { AppState } from "react-native";
+import { useEffect, useState } from "react";
+import { ActivityIndicator, AppState, View } from "react-native";
 import boldFont from "../../assets/fonts/NotoSansDevanagari-Bold.ttf";
 import regularFont from "../../assets/fonts/NotoSansDevanagari-Regular.ttf";
 import semiBoldFont from "../../assets/fonts/NotoSansDevanagari-SemiBold.ttf";
 import { SnapshotProvider, useSnapshot } from "../snapshot/SnapshotContext";
+import { preloadBundledSnapshot } from "../snapshot/loader";
 import { PreferencesProvider, usePreferences } from "../theme/PreferencesContext";
 import { FONT_FAMILIES } from "../theme/tokens";
 
@@ -44,8 +45,27 @@ export default function RootLayout() {
     [FONT_FAMILIES.semiBold]: semiBoldFont,
     [FONT_FAMILIES.bold]: boldFont,
   });
+  const [snapshotReady, setSnapshotReady] = useState(false);
+  const [snapshotError, setSnapshotError] = useState<Error | null>(null);
+  useEffect(() => {
+    void preloadBundledSnapshot().then(
+      () => setSnapshotReady(true),
+      (err: Error) => setSnapshotError(err),
+    );
+  }, []);
 
+  if (snapshotError) throw snapshotError;
   if (!fontsLoaded && !fontError) return null;
+  if (!snapshotReady) {
+    return (
+      <View
+        accessibilityLabel="Loading dictionary"
+        style={{ flex: 1, alignItems: "center", justifyContent: "center" }}
+      >
+        <ActivityIndicator size="large" />
+      </View>
+    );
+  }
 
   return (
     <SnapshotProvider>

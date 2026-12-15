@@ -131,8 +131,8 @@ describe("Search & browse screens (PR 13)", () => {
     const html = render(createElement(SearchScreen));
     expect(html).toContain("Mool");
     expect(html).toContain("Word of the day");
-    expect(html).toContain("water");
-    expect(html).toContain("जल");
+    expect(html).toContain("require");
+    expect(html).toContain("आवश्यकता होना");
     expect(html).toContain("All words, A–Z");
     expect(html).not.toContain("Administrative terms");
   });
@@ -145,7 +145,7 @@ describe("Search & browse screens (PR 13)", () => {
     lastInput?.onSubmitEditing?.();
     expect(pushMock).toHaveBeenCalledWith({
       pathname: "/word/[id]",
-      params: { id: "01J00000000000000000000001" },
+      params: { id: "41B2F6F99027CAF7D7159D25C5" },
     });
   });
 
@@ -176,7 +176,7 @@ describe("Search & browse screens (PR 13)", () => {
   });
 
   it("renders the minimal word placeholder route with the headword", () => {
-    routeParams = { id: "01J00000000000000000000001" };
+    routeParams = { id: "41B2F6F99027CAF7D7159D25C5" };
     expect(render(createElement(WordPlaceholderScreen))).toContain("hospital");
   });
 
@@ -192,6 +192,7 @@ describe("Search & browse screens (PR 13)", () => {
           senses: [
             {
               ...sense!,
+              also_heard: [],
               alt_formal_hindi: [
                 { devanagari: "नीर", transliteration_simple: "neer", gender: "m" as const },
               ],
@@ -208,9 +209,9 @@ describe("Search & browse screens (PR 13)", () => {
     const entries = loadBundledSnapshot().entries;
     const hospital = entries.find((e) => e.headword === "hospital")!;
     const water = entries.find((e) => e.headword === "water")!;
-    expect(pickWordOfTheDay(entries, new Date(2026, 11, 10, 9))?.headword).toBe("water");
-    expect(pickWordOfTheDay(entries, new Date(2026, 11, 10, 23))?.headword).toBe("water");
-    expect(pickWordOfTheDay(entries, new Date(2026, 11, 11, 9))?.headword).toBe("hospital");
+    expect(pickWordOfTheDay(entries, new Date(2026, 11, 10, 9))?.headword).toBe("require");
+    expect(pickWordOfTheDay(entries, new Date(2026, 11, 10, 23))?.headword).toBe("require");
+    expect(pickWordOfTheDay(entries, new Date(2026, 11, 11, 9))?.headword).toBe("magazine");
     const archivedWater = { ...water, is_archived: true };
     expect(pickWordOfTheDay([archivedWater, hospital], new Date(2026, 11, 10))?.headword).toBe(
       "hospital",
@@ -227,8 +228,8 @@ describe("Search & browse screens (PR 13)", () => {
     vi.useFakeTimers({ toFake: ["Date"] });
     vi.setSystemTime(new Date(2026, 11, 10, 12));
     const html = render(createElement(SearchScreen));
-    expect(html).toContain("jal");
-    expect(html).toContain('The formal word for everyday <span lang="hi-IN">पानी</span>.');
+    expect(html).toContain("aavashyakta hona");
+    expect(html).toContain('The formal word for everyday <span lang="hi-IN">ज़रूरत होना</span>.');
   });
 
   it("omits the everyday line on the Word of the day card when the entry has no also_heard word", () => {
@@ -236,8 +237,8 @@ describe("Search & browse screens (PR 13)", () => {
     vi.setSystemTime(new Date(2026, 11, 10, 12));
     stripAlsoHeard = true;
     const html = render(createElement(SearchScreen));
-    expect(html).toContain("जल");
+    expect(html).toContain("आवश्यकता होना");
     expect(html).not.toContain("The formal word for everyday");
-    expect(html).not.toContain("पानी");
+    expect(html).not.toContain("ज़रूरत होना");
   });
 });

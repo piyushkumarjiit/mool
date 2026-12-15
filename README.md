@@ -31,7 +31,7 @@ npm run review
 npm run bench   # search-core p95 latency on 3k/30k entries; fails if >= 50 ms
 ```
 
-The Expo app lives in `app/` and runs offline on its bundled fixture snapshot:
+The Expo app lives in `app/` and runs offline on its bundled snapshot of the merged `data/entries/` corpus (`app/assets/snapshot/fixture.json`; refresh it and build beta releases with [docs/release-runbook.md](docs/release-runbook.md)):
 
 ```sh
 npm --workspace=app run ios       # or: run android / run start

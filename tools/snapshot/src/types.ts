@@ -6,6 +6,7 @@ export interface SnapshotOptions {
   version: number;
   builtAt?: string;
   releaseBaseUrl?: string;
+  appBundlePath?: string;
 }
 
 export interface SnapshotManifest {

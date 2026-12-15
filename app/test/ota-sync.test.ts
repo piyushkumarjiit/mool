@@ -4,7 +4,7 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import fixture from "../assets/snapshot/fixture.json" with { type: "json" };
-import { loadBundledSnapshot } from "../src/snapshot/loader.js";
+import { decodeSnapshotFixture, loadBundledSnapshot } from "../src/snapshot/loader.js";
 import {
   DEFAULT_MANIFEST_URL,
   SYNC_INTERVAL_MS,
@@ -37,14 +37,23 @@ beforeEach(() => {
   vi.unstubAllGlobals();
 });
 
+let cachedLines: string[] | null = null;
+let cachedHospIdx = -1;
+
 function buildV2Payload(overrideUsageNote = "Updated in v2.") {
-  const lines = fixture.jsonl.trim().split("\n");
-  const entry0 = JSON.parse(lines[0]!) as Entry;
-  entry0.published_revision.payload.senses[0]!.usage_note = overrideUsageNote;
-  entry0.published_revision.content_sha256 = computePayloadSha256(
-    entry0.published_revision.payload,
+  if (!cachedLines) {
+    cachedLines = decodeSnapshotFixture(fixture).trim().split("\n");
+    cachedHospIdx = cachedLines.findIndex((l) => (JSON.parse(l) as Entry).headword === "hospital");
+    if (cachedHospIdx < 0) cachedHospIdx = 0;
+  }
+  const lines = [...cachedLines];
+  const target = JSON.parse(lines[cachedHospIdx]!) as Entry;
+  target.published_revision.payload.senses[0]!.usage_note = overrideUsageNote;
+  target.published_revision.content_sha256 = computePayloadSha256(
+    target.published_revision.payload,
   );
-  const jsonl = [JSON.stringify(entry0), ...lines.slice(1)].join("\n") + "\n";
+  lines[cachedHospIdx] = JSON.stringify(target);
+  const jsonl = `${lines.join("\n")}\n`;
   const gz = new Uint8Array(gzipSync(Buffer.from(jsonl, "utf8")));
   const sha = createHash("sha256").update(gz).digest("hex");
   const manifest: SnapshotManifest = {
@@ -117,7 +126,7 @@ describe("OTA sync (PR 16)", () => {
     expect(res.status).toBe("updated");
     if (res.status !== "updated") throw new Error("expected updated");
     expect(res.version).toBe(2);
-    expect(res.entryCount).toBe(2);
+    expect(res.entryCount).toBe(2913);
     expect(files.has(STAGING_FILE)).toBe(false);
     expect(files.has(ACTIVE_FILE)).toBe(true);
     expect(await storage.getItem("mool:snapshot:etag:v1")).toBe(etagRecord('"etag-v2"', 2));
