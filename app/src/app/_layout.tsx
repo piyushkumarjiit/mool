@@ -2,7 +2,7 @@ import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { useEffect, useState } from "react";
-import { AppState } from "react-native";
+import { ActivityIndicator, AppState, View } from "react-native";
 import boldFont from "../../assets/fonts/NotoSansDevanagari-Bold.ttf";
 import regularFont from "../../assets/fonts/NotoSansDevanagari-Regular.ttf";
 import semiBoldFont from "../../assets/fonts/NotoSansDevanagari-SemiBold.ttf";
@@ -55,7 +55,17 @@ export default function RootLayout() {
   }, []);
 
   if (snapshotError) throw snapshotError;
-  if ((!fontsLoaded && !fontError) || !snapshotReady) return null;
+  if (!fontsLoaded && !fontError) return null;
+  if (!snapshotReady) {
+    return (
+      <View
+        accessibilityLabel="Loading dictionary"
+        style={{ flex: 1, alignItems: "center", justifyContent: "center" }}
+      >
+        <ActivityIndicator size="large" />
+      </View>
+    );
+  }
 
   return (
     <SnapshotProvider>
