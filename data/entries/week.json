@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "6BAEE30C6721CBFA851DD9D19C",
+  "headword": "week",
+  "headword_norm": "week",
+  "tier": 1,
+  "freq_rank": 236,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FFCE1E4EA740236F6FC889C1B1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2d91c7d8cd00484bd0d1f972f0df98be43db2f0be7cb2f3c90d14e0ae38da093",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:52:39.031Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:week#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/week",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "week",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a period of seven consecutive days",
+          "formal_hindi": {
+            "devanagari": "सप्ताह",
+            "transliteration_simple": "saptah",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हफ़्ता",
+              "transliteration_simple": "hafta",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हप्ता",
+              "roman": "hapta",
+              "kind": "everyday",
+              "note": "Common colloquial spelling without the nuqta, widely heard in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैं अगले सप्ताह दिल्ली जाऊँगा।",
+            "hindi_transliteration_simple": "main agle saptah dilli jaunga.",
+            "english": "I will go to Delhi next week."
+          },
+          "usage_note": "सप्ताह is the standard formal term; हफ़्ता is equally common in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the working days of a week, as opposed to the weekend",
+          "formal_hindi": {
+            "devanagari": "कार्यसप्ताह",
+            "transliteration_simple": "karyasaptah",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "वर्किंग वीक",
+              "roman": "working week",
+              "kind": "english_loan",
+              "note": "Heard in urban office contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस कार्यसप्ताह में केवल चार दिन काम होगा।",
+            "hindi_transliteration_simple": "is karyasaptah mein keval char din kaam hoga.",
+            "english": "This working week will have only four working days."
+          },
+          "usage_note": "Used when distinguishing working days from the weekend."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

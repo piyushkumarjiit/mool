@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "08B61C2FB62562150D05287D79",
+  "headword": "municipality",
+  "headword_norm": "municipality",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BF4944FE609E095C880A3292D0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4875b4c174c8105c3b117be2397560e458e0581e63c623243f6d9339c296d3ff",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:52.048Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:municipality#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/municipality",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "municipality",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a town or city with its own local government",
+          "formal_hindi": {
+            "devanagari": "नगर पालिका",
+            "transliteration_simple": "nagar palika",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नगरपालिका",
+              "transliteration_simple": "nagarpalika",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "म्युनिसिपैलिटी",
+              "roman": "myunispailiti",
+              "kind": "english_loan",
+              "note": "Occasional in official or urban contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगर पालिका ने सड़कों की मरम्मत शुरू कर दी है।",
+            "hindi_transliteration_simple": "nagar palika ne sadkon ki marmmat shuru kar di hai.",
+            "english": "The municipality has begun repairing the roads."
+          },
+          "usage_note": "Standard term for a local urban governing body; both spacing variants are common."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the governing body of such a town or city",
+          "formal_hindi": {
+            "devanagari": "नगर पालिका",
+            "transliteration_simple": "nagar palika",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नगरपालिका",
+              "transliteration_simple": "nagarpalika",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "म्युनिसिपैलिटी",
+              "roman": "myunispailiti",
+              "kind": "english_loan",
+              "note": "Occasional in official or urban contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगर पालिका ने नए भवन का प्रस्ताव पारित किया।",
+            "hindi_transliteration_simple": "nagar palika ne naye bhavan ka prastav parit kiya.",
+            "english": "The municipality passed the proposal for the new building."
+          },
+          "usage_note": "Used when referring to the municipal council or authority itself."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

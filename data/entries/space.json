@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "C207A2FE142CB711551847B736",
+  "headword": "space",
+  "headword_norm": "space",
+  "tier": 1,
+  "freq_rank": 569,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4ABAB0DABB126B4B4DF91886DB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b5f4cc0a7593a6ca590f9804520871e15f888f125b6c592464e74fdd24317f0e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:58:10.371Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:space#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/space",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "space",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an empty area or room available for something",
+          "formal_hindi": {
+            "devanagari": "खाली जगह",
+            "transliteration_simple": "khaali jagah",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खाली स्थान",
+              "transliteration_simple": "khaali sthaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्पेस",
+              "roman": "space",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for room or storage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कमरे में अलमारी के लिए खाली जगह नहीं है।",
+            "hindi_transliteration_simple": "kamre mein almari ke liye khaali jagah nahin hai.",
+            "english": "There is no empty space in the room for a cupboard."
+          },
+          "usage_note": "Everyday term for available room or an unoccupied area."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the vast region beyond the earth's atmosphere",
+          "formal_hindi": {
+            "devanagari": "अंतरिक्ष",
+            "transliteration_simple": "antariksh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आकाश",
+              "transliteration_simple": "aakaash",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्पेस",
+              "roman": "space",
+              "kind": "english_loan",
+              "note": "Frequent in news and popular science contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वैज्ञानिक अंतरिक्ष में नए ग्रह खोज रहे हैं।",
+            "hindi_transliteration_simple": "vaigyanik antariksh mein naye grah khoj rahe hain.",
+            "english": "Scientists are searching for new planets in space."
+          },
+          "usage_note": "Standard term for outer space; आकाश is broader and also means sky."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the gap or distance between two objects",
+          "formal_hindi": {
+            "devanagari": "अंतराल",
+            "transliteration_simple": "antaraal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दूरी",
+              "transliteration_simple": "doori",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फासला",
+              "roman": "phaasla",
+              "kind": "everyday",
+              "note": "Common spoken word for the gap between things."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों मेजों के बीच पर्याप्त अंतराल रखें।",
+            "hindi_transliteration_simple": "dono mezom ke beech paryaapt antaraal rakhen.",
+            "english": "Keep enough space between the two tables."
+          },
+          "usage_note": "Used for a measurable gap or interval between objects."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

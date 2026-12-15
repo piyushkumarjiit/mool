@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "entry_id": "A43A39E06A200205C0629D7BD8",
+  "headword": "download",
+  "headword_norm": "download",
+  "tier": 1,
+  "freq_rank": 2054,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "66253EBCB7A06D8F3DE8242284",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "517cdc6ce232bb894654d3787861f39ae00952c1e805348f818ffab88cecbd4a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:32.596Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:download#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/download",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "download",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to copy data or a file from a remote computer or the internet onto one's own device",
+          "formal_hindi": {
+            "devanagari": "डाउनलोड करना",
+            "transliteration_simple": "download karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "उतारना",
+              "roman": "utaarna",
+              "kind": "everyday",
+              "note": "Common in speech for saving a file from the internet to a device."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने फोन में नया संगीत डाउनलोड किया।",
+            "hindi_transliteration_simple": "usne apne phone mein naya sangeet download kiya.",
+            "english": "He downloaded new music onto his phone."
+          },
+          "usage_note": "Naturalized loanword verb; the standard Hindi form uses the loanword with the verb करना."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a file or item of data that has been transferred to one's device from a remote source",
+          "formal_hindi": {
+            "devanagari": "डाउनलोड",
+            "transliteration_simple": "download",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह डाउनलोड बहुत बड़ा है।",
+            "hindi_transliteration_simple": "yah download bahut bada hai.",
+            "english": "This download is very large."
+          },
+          "usage_note": "Naturalized loanword noun; universally used in Hindi for a downloaded file."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

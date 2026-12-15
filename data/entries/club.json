@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "DC6D148A8B7F7B8A650D5EBEF8",
+  "headword": "club",
+  "headword_norm": "club",
+  "tier": 1,
+  "freq_rank": 599,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "17402C908BE6163E8705FC4EBC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7a80b8e8548b48e90e7dfa5590b467f1f356827998e83cfc59700d8bf60c2583",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:58:48.360Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:club#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/club",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "club",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an organized group of people who meet for a shared activity, especially sports or recreation",
+          "formal_hindi": {
+            "devanagari": "क्लब",
+            "transliteration_simple": "klab",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संघ",
+              "transliteration_simple": "sangh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अंजुमन",
+              "roman": "anjuman",
+              "kind": "everyday",
+              "note": "Literary or older usage for an association, still heard in some regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह स्थानीय क्लब का सदस्य है।",
+            "hindi_transliteration_simple": "vah sthaniya klab ka sadasya hai.",
+            "english": "He is a member of the local club."
+          },
+          "usage_note": "The naturalized loanword क्लब is the standard everyday term for a social or sports club; संघ is a more formal alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a stick or bat used to hit the ball in games such as golf",
+          "formal_hindi": {
+            "devanagari": "डंडा",
+            "transliteration_simple": "danda",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बल्ला",
+              "transliteration_simple": "balla",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्लब",
+              "roman": "klab",
+              "kind": "english_loan",
+              "note": "Common in golf contexts, e.g. गोल्फ़ क्लब."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गोल्फ़ खेलने के लिए उसने नया डंडा खरीदा।",
+            "hindi_transliteration_simple": "golf khelne ke liye usne naya danda kharida.",
+            "english": "He bought a new club for playing golf."
+          },
+          "usage_note": "डंडा and बल्ला are the everyday Hindi words for a hitting stick; क्लब is used as a loanword in golf."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

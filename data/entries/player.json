@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "5734171C9EA4A9F80F38A07886",
+  "headword": "player",
+  "headword_norm": "player",
+  "tier": 1,
+  "freq_rank": 480,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "50EFA5C127EEA0CE9FC727D8D2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5bc0db3eae1dbbe85fdfce0dd4e0aeebfb75fd7efcd76afc55b1c73bcb5d02eb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:31.263Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:player#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/player",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "player",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who takes part in a game or sport",
+          "formal_hindi": {
+            "devanagari": "खिलाड़ी",
+            "transliteration_simple": "khiladi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "प्लेयर",
+              "roman": "player",
+              "kind": "english_loan",
+              "note": "Common in sports commentary and casual speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह क्रिकेट टीम का सबसे अच्छा खिलाड़ी है।",
+            "hindi_transliteration_simple": "vah cricket team ka sabse achha khiladi hai.",
+            "english": "He is the best player on the cricket team."
+          },
+          "usage_note": "The standard Hindi term for a sportsperson or game participant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who performs a role in a play or film",
+          "formal_hindi": {
+            "devanagari": "अभिनेता",
+            "transliteration_simple": "abhineta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अदाकार",
+              "transliteration_simple": "adakara",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऐक्टर",
+              "roman": "actor",
+              "kind": "english_loan",
+              "note": "Widely used in film and theatre talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नाटक में मुख्य अभिनेता ने बहुत अच्छा अभिनय किया।",
+            "hindi_transliteration_simple": "natak mein mukhya abhineta ne bahut achha abhinay kiya.",
+            "english": "The lead actor performed very well in the play."
+          },
+          "usage_note": "Used for an actor in theatre, film, or drama."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a person who plays a musical instrument",
+          "formal_hindi": {
+            "devanagari": "वादक",
+            "transliteration_simple": "vadak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वाद्यक",
+              "transliteration_simple": "vadyak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाजा बजाने वाला",
+              "roman": "baja bajane vala",
+              "kind": "everyday",
+              "note": "Descriptive everyday phrase for an instrument player."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संगीत सभा में एक कुशल वादक ने तबला बजाया।",
+            "hindi_transliteration_simple": "sangeet sabha mein ek kushal vadak ne tabla bajaya.",
+            "english": "A skilled player played the tabla at the music gathering."
+          },
+          "usage_note": "Often used in compounds such as तबला वादक or सितार वादक."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

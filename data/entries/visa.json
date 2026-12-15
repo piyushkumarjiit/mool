@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "4FB8304CDD2AAACA36736C3D03",
+  "headword": "visa",
+  "headword_norm": "visa",
+  "tier": 1,
+  "freq_rank": 5752,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "008B5E91C980B40C8E4ED74D6B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4ce87e4480be9c283e9416becde2427b3bafed8d59526a98560406e9d8dbb89a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:49:53.199Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:visa#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/visa",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "visa",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an official permit stamped or attached to a passport allowing entry into a country",
+          "formal_hindi": {
+            "devanagari": "वीज़ा",
+            "transliteration_simple": "viza",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रवेश पत्र",
+              "transliteration_simple": "pravesh patra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वीसा",
+              "roman": "visa",
+              "kind": "everyday",
+              "note": "Common spelling variant heard in speech and informal writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे यात्रा से पहले वीज़ा मिल गया।",
+            "hindi_transliteration_simple": "use yatra se pehle viza mil gaya.",
+            "english": "He got the visa before the trip."
+          },
+          "usage_note": "The naturalized loanword वीज़ा is the standard everyday term; प्रवेश पत्र is a formal alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "5B69034F4D017F3199C73E0F94",
+  "headword": "university",
+  "headword_norm": "university",
+  "tier": 1,
+  "freq_rank": 383,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A45EFD4E01FB8935F5A0484DCF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5e3de3f8fbf2c6a643c983c8d0211018776424cba96d547f1dd230d9f9affc6c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:00.252Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:university#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/university",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "university",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an institution of higher education that teaches, conducts research, and awards academic degrees",
+          "formal_hindi": {
+            "devanagari": "विश्वविद्यालय",
+            "transliteration_simple": "vishvavidyalay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विद्यापीठ",
+              "transliteration_simple": "vidyapeeth",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "यूनिवर्सिटी",
+              "roman": "yoonivarsiti",
+              "kind": "english_loan",
+              "note": "Widely used in casual speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने विश्वविद्यालय में प्रवेश लिया।",
+            "hindi_transliteration_simple": "usne vishvavidyalay mein pravesh liya.",
+            "english": "He took admission to the university."
+          },
+          "usage_note": "The standard formal term for a degree-granting higher-education institution; विद्यापीठ is a common formal alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

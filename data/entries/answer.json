@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "entry_id": "1A290849BA83A41D88C3D35BED",
+  "headword": "answer",
+  "headword_norm": "answer",
+  "tier": 1,
+  "freq_rank": 654,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A065BCF2DE5B7247141DFE22F8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d0758b3d9c77f2e0dacf88d8d0ba940697bdb8601556d77b01072a2c158644b3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:59:41.074Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:answer#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/answer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "answer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a reply or response to a question or statement",
+          "formal_hindi": {
+            "devanagari": "उत्तर",
+            "transliteration_simple": "uttar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जवाब",
+              "transliteration_simple": "javab",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "शिक्षक ने प्रश्न पूछा और छात्र ने तुरंत उत्तर दिया।",
+            "hindi_transliteration_simple": "shikshak ne prashn poochha aur chhatra ne turant uttar diya.",
+            "english": "The teacher asked a question and the student gave an answer immediately."
+          },
+          "usage_note": "Both उत्तर and जवाब are standard; उत्तर is more formal and common in writing and exams."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a solution to a problem or puzzle",
+          "formal_hindi": {
+            "devanagari": "उत्तर",
+            "transliteration_simple": "uttar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हल",
+              "transliteration_simple": "hal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जवाब",
+              "roman": "javab",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a puzzle or exam answer."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पहेली का उत्तर खोजने में उसे काफी समय लगा।",
+            "hindi_transliteration_simple": "is paheli ka uttar khojne mein use kaafi samay laga.",
+            "english": "It took him a long time to find the answer to this puzzle."
+          },
+          "usage_note": "उत्तर is the standard term for an answer to a puzzle or question; हल is common for a mathematical solution."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to reply or respond to a question or call",
+          "formal_hindi": {
+            "devanagari": "उत्तर देना",
+            "transliteration_simple": "uttar dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जवाब देना",
+              "transliteration_simple": "javab dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "कृपया मेरे पत्र का उत्तर देना।",
+            "hindi_transliteration_simple": "kripya mere patra ka uttar dena.",
+            "english": "Please answer my letter."
+          },
+          "usage_note": "The verb is expressed as a compound with देना; उत्तर देना is the more formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

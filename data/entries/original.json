@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "2AE7A8ABC0E113F101A8799427",
+  "headword": "original",
+  "headword_norm": "original",
+  "tier": 1,
+  "freq_rank": 682,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AA4183F2F84B92676CB1E1CEC1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fbab3f4a0d2e5b84e8a6447c1a95d438fe279d19de641de45b2807a0a5397e3f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:00:11.858Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:original#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/original",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "original",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "existing from the beginning; not a copy or imitation",
+          "formal_hindi": {
+            "devanagari": "मूल",
+            "transliteration_simple": "mool",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मौलिक",
+              "transliteration_simple": "maulik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ओरिजिनल",
+              "roman": "original",
+              "kind": "english_loan",
+              "note": "Common in everyday speech, especially for documents and products."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया मूल दस्तावेज़ साथ लाइए।",
+            "hindi_transliteration_simple": "kripya mool dastavez saath laiye.",
+            "english": "Please bring the original document with you."
+          },
+          "usage_note": "मूल is the standard formal adjective for the first or authentic version of something."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "newly created and not derived from something else; inventive",
+          "formal_hindi": {
+            "devanagari": "मौलिक",
+            "transliteration_simple": "maulik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्वरचित",
+              "transliteration_simple": "svarachit",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नया",
+              "roman": "naya",
+              "kind": "everyday",
+              "note": "Used loosely in speech for something fresh or new."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उनका विचार बहुत मौलिक है।",
+            "hindi_transliteration_simple": "unka vichar bahut maulik hai.",
+            "english": "His idea is very original."
+          },
+          "usage_note": "मौलिक is preferred for creative or independent work; स्वरचित is common for self-composed writing."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the first or authentic version of a document, work, or object",
+          "formal_hindi": {
+            "devanagari": "मूल प्रति",
+            "transliteration_simple": "mool prati",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मूल कृति",
+              "transliteration_simple": "mool kriti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ओरिजिनल",
+              "roman": "original",
+              "kind": "english_loan",
+              "note": "Frequently used in offices and shops for the original copy."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रमाणपत्र की मूल प्रति सुरक्षित रखें।",
+            "hindi_transliteration_simple": "pramanpatra ki mool prati surakshit rakhein.",
+            "english": "Keep the original copy of the certificate safe."
+          },
+          "usage_note": "मूल प्रति is the standard formal noun for an original copy; मूल कृति suits an original work."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "4F0418897D09A7903B234283EE",
+  "headword": "coach",
+  "headword_norm": "coach",
+  "tier": 1,
+  "freq_rank": 1121,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BE0DCBB13CBF9DB36C7275E225",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "70b810460db342671c0b4da1ba2a8ea3e737438cec352074f34b9e0f6d3161be",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:03.504Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:coach#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/coach",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "coach",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a railway carriage for passengers",
+          "formal_hindi": {
+            "devanagari": "डिब्बा",
+            "transliteration_simple": "dibba",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रेल डिब्बा",
+              "transliteration_simple": "rel dibba",
+              "gender": "m"
+            },
+            {
+              "devanagari": "यात्री यान",
+              "transliteration_simple": "yatri yan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कोच",
+              "roman": "koch",
+              "kind": "english_loan",
+              "note": "Common in railway announcements and travel talk."
+            },
+            {
+              "devanagari": "बोगी",
+              "roman": "bogi",
+              "kind": "everyday",
+              "note": "Everyday railway term for a carriage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यात्री ने अपना सामान रेल डिब्बे में रखा।",
+            "hindi_transliteration_simple": "yatri ne apna saamaan rel dibbe mein rakha.",
+            "english": "The passenger put his luggage in the railway carriage."
+          },
+          "usage_note": "Standard term for a passenger railway carriage; 'कोच' is widely used in railway contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who trains a sports team or individual players",
+          "formal_hindi": {
+            "devanagari": "प्रशिक्षक",
+            "transliteration_simple": "prashikshak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खेल प्रशिक्षक",
+              "transliteration_simple": "khel prashikshak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कोच",
+              "roman": "koch",
+              "kind": "english_loan",
+              "note": "Very common in sports talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रशिक्षक ने खिलाड़ियों को नया अभ्यास कराया।",
+            "hindi_transliteration_simple": "prashikshak ne khiladiyon ko naya abhyas karaya.",
+            "english": "The coach had the players do a new drill."
+          },
+          "usage_note": "General formal term for a trainer; 'खेल प्रशिक्षक' is more specific to sports."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a long-distance bus, especially one hired for a group",
+          "formal_hindi": {
+            "devanagari": "बस",
+            "transliteration_simple": "bas",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कोच",
+              "roman": "koch",
+              "kind": "english_loan",
+              "note": "Used for long-distance or chartered buses."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमने यात्रा के लिए एक बड़ी बस किराए पर ली।",
+            "hindi_transliteration_simple": "hamne yatra ke liye ek badi bas kiraye par li.",
+            "english": "We hired a large bus for the trip."
+          },
+          "usage_note": "In Hindi, 'बस' is the natural formal term; 'कोच' is understood mainly as an English loanword for a long-distance bus."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

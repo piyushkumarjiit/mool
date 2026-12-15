@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "759970C69B250C8D9A0615F6E8",
+  "headword": "come",
+  "headword_norm": "come",
+  "tier": 1,
+  "freq_rank": 151,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DD24B57CA109DC296502010F08",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a89db7521ba1354ac05341a7b2b68c9d78031254c6416c8fda4798c098b661c3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:51:10.189Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:come#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/come",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "come",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to move toward the speaker or a specified place",
+          "formal_hindi": {
+            "devanagari": "आना",
+            "transliteration_simple": "aana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पहुँचना",
+              "transliteration_simple": "pahunchana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पहुंचना",
+              "roman": "pahunchana",
+              "kind": "everyday",
+              "note": "Common spelling variant of पहुँचना, widely used in everyday writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया कल मेरे घर आना।",
+            "hindi_transliteration_simple": "kripya kal mere ghar aana.",
+            "english": "Please come to my house tomorrow."
+          },
+          "usage_note": "The basic everyday verb for coming toward the speaker or a destination; पहुँचना emphasizes arriving at a place."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

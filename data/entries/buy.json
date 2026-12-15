@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "DF4AC24A0C9157A90C193F6A53",
+  "headword": "buy",
+  "headword_norm": "buy",
+  "tier": 1,
+  "freq_rank": 450,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3D48099ADD6F13F9D1DD8569E2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "653b5f716b777f241e8991645a996aa54a039f70b2607c51eb930f44c7862ab3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:04.973Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:buy#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/buy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "buy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to obtain something by paying money for it",
+          "formal_hindi": {
+            "devanagari": "ख़रीदना",
+            "transliteration_simple": "khareedna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क्रय करना",
+              "transliteration_simple": "kray karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खरीदना",
+              "roman": "khareedna",
+              "kind": "everyday",
+              "note": "Common spelling without the nuqta; identical in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बाज़ार से नई किताब ख़रीदी।",
+            "hindi_transliteration_simple": "usne bazaar se nayi kitab khareedi.",
+            "english": "She bought a new book from the market."
+          },
+          "usage_note": "The everyday verb for purchasing; क्रय करना is the formal register used in commerce and official writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to win someone over by giving money or gifts, especially dishonestly",
+          "formal_hindi": {
+            "devanagari": "रिश्वत देना",
+            "transliteration_simple": "rishvat dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "घूस देना",
+              "roman": "ghoos dena",
+              "kind": "everyday",
+              "note": "The common spoken phrase for offering a bribe."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अधिकारी को रिश्वत देकर काम निकाला।",
+            "hindi_transliteration_simple": "usne adhikari ko rishvat dekar kaam nikala.",
+            "english": "He got the work done by bribing the official."
+          },
+          "usage_note": "Used figuratively for buying influence or loyalty; रिश्वत देना is the standard formal expression."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "6DED7B10FCC39028D818F64581",
+  "headword": "income",
+  "headword_norm": "income",
+  "tier": 1,
+  "freq_rank": 1101,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E8B7206738401D4AD0821C686E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d2629f28957f2a2b5cc7522dbc80e3b6157aff84a24c5a6e0e7f11a5824d8027",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:45.913Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:income#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/income",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "income",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "money received regularly from work, business, or investments",
+          "formal_hindi": {
+            "devanagari": "आय",
+            "transliteration_simple": "aay",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आमदनी",
+              "transliteration_simple": "aamdani",
+              "gender": "f"
+            },
+            {
+              "devanagari": "अर्थागम",
+              "transliteration_simple": "arthagam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इनकम",
+              "roman": "inkam",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially in tax and salary contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी मासिक आय पर्याप्त है।",
+            "hindi_transliteration_simple": "uski masik aay paryapt hai.",
+            "english": "His monthly income is sufficient."
+          },
+          "usage_note": "Standard formal term for earnings from work or investments; आय is also used in official and tax contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "money coming into a fund, account, or organization",
+          "formal_hindi": {
+            "devanagari": "आगम",
+            "transliteration_simple": "aagam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आमद",
+              "transliteration_simple": "aamad",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इनकम",
+              "roman": "inkam",
+              "kind": "english_loan",
+              "note": "Used in informal speech for money coming in."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस माह कोष में आगम बढ़ा है।",
+            "hindi_transliteration_simple": "is maah kosh mein aagam badha hai.",
+            "english": "This month the income into the fund has increased."
+          },
+          "usage_note": "Used for inflows into a fund or account; less common in everyday speech than आय."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

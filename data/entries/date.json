@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "615131B29B56476F588F0EC322",
+  "headword": "date",
+  "headword_norm": "date",
+  "tier": 1,
+  "freq_rank": 575,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "80AEC31818A3A24237E8D1C431",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "83ce29fb6009c50679f9b418191c75b1f805e7e15ad53ea924dfb1f0a5b5b877",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:58:18.844Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:date#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/date",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "date",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the sweet, dark, dried fruit of the date palm",
+          "formal_hindi": {
+            "devanagari": "खजूर",
+            "transliteration_simple": "khajoor",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छुहारा",
+              "transliteration_simple": "chhuhara",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खुरमा",
+              "roman": "khurma",
+              "kind": "everyday",
+              "note": "Common in northern and central India for the dried fruit."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सर्दियों में खजूर खाना स्वास्थ्य के लिए अच्छा माना जाता है।",
+            "hindi_transliteration_simple": "sardiyon mein khajoor khana swasthya ke liye achha mana jata hai.",
+            "english": "Eating dates in winter is considered good for health."
+          },
+          "usage_note": "Standard everyday term for the fruit; छुहारा is a common formal variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular day of a month or year, often written in a specific order",
+          "formal_hindi": {
+            "devanagari": "तारीख",
+            "transliteration_simple": "taarikh",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दिनांक",
+              "transliteration_simple": "dinaank",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डेट",
+              "roman": "date",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for appointments or forms."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया इस पत्र पर आज की तारीख लिख दीजिए।",
+            "hindi_transliteration_simple": "kripya is patra par aaj ki taarikh likh dijiye.",
+            "english": "Please write today's date on this letter."
+          },
+          "usage_note": "तारीख is the everyday spoken and written term; दिनांक is preferred in formal and official writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

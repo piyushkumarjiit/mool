@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "entry_id": "D5C84E61C7D1ADAED7F20AAAA8",
+  "headword": "yoga",
+  "headword_norm": "yoga",
+  "tier": 1,
+  "freq_rank": 5091,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D01FA785AB0E32A1D668B78DDB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7fc0fa9e23665836d089106d03dd8f0be64ac957fcc269f4eb6776d565bae3db",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:50:16.245Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:yoga#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/yoga",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "yoga",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a system of physical postures and breathing exercises practiced for health and mental calm",
+          "formal_hindi": {
+            "devanagari": "योग",
+            "transliteration_simple": "yog",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "योगाभ्यास",
+              "transliteration_simple": "yogabhyas",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वह प्रतिदिन सुबह योग करता है।",
+            "hindi_transliteration_simple": "vah pratidin subah yog karta hai.",
+            "english": "He practices yoga every morning."
+          },
+          "usage_note": "The everyday sense in modern Hindi; योग is the standard term and needs no alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a traditional Indian spiritual discipline aimed at training the mind toward insight and tranquillity",
+          "formal_hindi": {
+            "devanagari": "योग",
+            "transliteration_simple": "yog",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "योग साधना",
+              "transliteration_simple": "yog sadhana",
+              "gender": "f"
+            },
+            {
+              "devanagari": "योग दर्शन",
+              "transliteration_simple": "yog darshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "प्राचीन ग्रंथों में योग का गहरा वर्णन मिलता है।",
+            "hindi_transliteration_simple": "prachin granthon mein yog ka gahra varnan milta hai.",
+            "english": "Ancient texts describe yoga in depth."
+          },
+          "usage_note": "Used for the philosophical and spiritual tradition; योग साधना and योग दर्शन are common formal variants."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

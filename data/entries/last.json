@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "62C87D4EAC16C3F09EA00ACEF1",
+  "headword": "last",
+  "headword_norm": "last",
+  "tier": 1,
+  "freq_rank": 134,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4D223A4FE64FD098F2B04A5DE9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "13361d09d9daeb9e52c5c24242d8a851717d47a10d1dc20227da7f524b088c5f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:51:05.282Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:last#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/last",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "last",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "coming after all others; final in a sequence",
+          "formal_hindi": {
+            "devanagari": "अंतिम",
+            "transliteration_simple": "antim",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आख़री",
+              "transliteration_simple": "aakhri",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लास्ट",
+              "roman": "last",
+              "kind": "english_loan",
+              "note": "Common in casual speech, especially among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह पुस्तक पंक्ति की अंतिम पुस्तक है।",
+            "hindi_transliteration_simple": "yah pustak pankti ki antim pustak hai.",
+            "english": "This book is the last book in the row."
+          },
+          "usage_note": "Standard formal adjective for 'final' in a sequence."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "most recent; latest so far",
+          "formal_hindi": {
+            "devanagari": "पिछला",
+            "transliteration_simple": "pichhla",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गत",
+              "transliteration_simple": "gat",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लास्ट",
+              "roman": "last",
+              "kind": "english_loan",
+              "note": "Frequently used in informal contexts for 'last time'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पिछले सप्ताह हमने यह समाचार सुना था।",
+            "hindi_transliteration_simple": "pichhle saptah hamne yah samachar suna tha.",
+            "english": "We heard this news last week."
+          },
+          "usage_note": "Used for the most recent occurrence in time."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "being the only one remaining of its class",
+          "formal_hindi": {
+            "devanagari": "अंतिम",
+            "transliteration_simple": "antim",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शेष",
+              "transliteration_simple": "shesh",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बचा हुआ",
+              "roman": "bacha hua",
+              "kind": "everyday",
+              "note": "Everyday phrase meaning 'left over' or 'remaining'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह अंतिम टुकड़ा है, इसे मत छोड़ो।",
+            "hindi_transliteration_simple": "yah antim tukda hai, ise mat chhodo.",
+            "english": "This is the last piece, don't leave it."
+          },
+          "usage_note": "Used when referring to the final remaining item."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

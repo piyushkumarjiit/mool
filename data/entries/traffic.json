@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "14C0DFDCE23A8576AF1D51F81C",
+  "headword": "traffic",
+  "headword_norm": "traffic",
+  "tier": 1,
+  "freq_rank": 1465,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6E7D1F9C14DFE4F276EADB64E3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b20be361c6551f2702c546e81746ce491ef8a97d3f029e27ddeb1373550753a5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:49:25.787Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:traffic#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/traffic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "traffic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the movement of vehicles and pedestrians along roads",
+          "formal_hindi": {
+            "devanagari": "यातायात",
+            "transliteration_simple": "yatayat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ट्रैफ़िक",
+              "transliteration_simple": "traffic",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्राफिक",
+              "roman": "traafik",
+              "kind": "english_loan",
+              "note": "Common spoken spelling variant of the loanword."
+            },
+            {
+              "devanagari": "आवागमन",
+              "roman": "aavagaman",
+              "kind": "everyday",
+              "note": "Used in formal and news contexts for coming and going."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सुबह के समय सड़क पर यातायात बहुत बढ़ जाता है।",
+            "hindi_transliteration_simple": "subah ke samay sadak par yatayat bahut badh jata hai.",
+            "english": "Traffic on the road increases greatly in the morning."
+          },
+          "usage_note": "Standard formal term for road traffic; the loanword is equally common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a line of vehicles moving slowly or stopped because of congestion",
+          "formal_hindi": {
+            "devanagari": "जाम",
+            "transliteration_simple": "jaam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ट्रैफ़िक जाम",
+              "transliteration_simple": "traffic jaam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्राफिक जाम",
+              "roman": "traafik jaam",
+              "kind": "english_loan",
+              "note": "Frequently used in everyday speech for a traffic jam."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोपहर में बाजार के पास भारी जाम लग गया।",
+            "hindi_transliteration_simple": "dopahar mein bazaar ke paas bhaari jaam lag gaya.",
+            "english": "A heavy traffic jam formed near the market at noon."
+          },
+          "usage_note": "Use जाम for the congestion itself; it is the natural formal Hindi equivalent."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the number of customers visiting a shop or website",
+          "formal_hindi": {
+            "devanagari": "ग्राहक संख्या",
+            "transliteration_simple": "grahak sankhya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ट्रैफ़िक",
+              "roman": "traffic",
+              "kind": "english_loan",
+              "note": "Common in retail and online contexts for visitor volume."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "त्योहारों के समय दुकान में ग्राहक संख्या बढ़ जाती है।",
+            "hindi_transliteration_simple": "tyohaaron ke samay dukaan mein grahak sankhya badh jati hai.",
+            "english": "Customer traffic at the shop increases during festivals."
+          },
+          "usage_note": "For shops and websites, ग्राहक संख्या is clearer than the loanword in formal writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

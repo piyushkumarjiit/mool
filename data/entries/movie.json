@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "FD13288EB62A2D0F5490C801A5",
+  "headword": "movie",
+  "headword_norm": "movie",
+  "tier": 1,
+  "freq_rank": 681,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "ABEA64DA9F602FC59A15D64A54",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f034134c7febccacffa5c43358fd7e38f910ebfc231481b5373821c4135414e0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:00:06.600Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:movie#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/movie",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "movie",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a motion picture shown in a cinema or on a screen",
+          "formal_hindi": {
+            "devanagari": "फ़िल्म",
+            "transliteration_simple": "film",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चलचित्र",
+              "transliteration_simple": "chalchitra",
+              "gender": "m"
+            },
+            {
+              "devanagari": "सिनेमा",
+              "transliteration_simple": "sinema",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पिक्चर",
+              "roman": "picture",
+              "kind": "everyday",
+              "note": "Very common in casual speech across North India."
+            },
+            {
+              "devanagari": "मूवी",
+              "roman": "movie",
+              "kind": "english_loan",
+              "note": "Common among younger urban speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमने कल शाम एक अच्छी फ़िल्म देखी।",
+            "hindi_transliteration_simple": "hamne kal shaam ek achchhi film dekhi.",
+            "english": "We watched a good movie yesterday evening."
+          },
+          "usage_note": "फ़िल्म is the standard formal term; चलचित्र is more literary and official, while पिक्चर is the everyday spoken word."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

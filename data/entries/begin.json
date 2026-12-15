@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "B1216D25C02530EFC0B2AD43D6",
+  "headword": "begin",
+  "headword_norm": "begin",
+  "tier": 1,
+  "freq_rank": 857,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E1C032AC4EF11BBFED6AF50914",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0cc6cc3faff2da666198b8c6aa1eda33ba234d39ced41d2a9a63c55937cd63de",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:03:23.595Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:begin#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/begin",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "begin",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to start doing something or to take the first step in an activity",
+          "formal_hindi": {
+            "devanagari": "आरंभ करना",
+            "transliteration_simple": "aarambh karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शुरू करना",
+              "transliteration_simple": "shuru karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चालू करना",
+              "roman": "chaalu karna",
+              "kind": "everyday",
+              "note": "Common in speech for starting a machine, task, or process."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बैठक आरंभ करने से पहले सभी को बुलाया।",
+            "hindi_transliteration_simple": "usne baithak aarambh karne se pehle sabhi ko bulaya.",
+            "english": "He called everyone before beginning the meeting."
+          },
+          "usage_note": "Used transitively with an object for starting an activity or process."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to come into existence or to start to happen",
+          "formal_hindi": {
+            "devanagari": "आरंभ होना",
+            "transliteration_simple": "aarambh hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शुरू होना",
+              "transliteration_simple": "shuru hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "छिड़ना",
+              "roman": "chhidna",
+              "kind": "everyday",
+              "note": "Often used for the start of a quarrel, argument, or sudden event."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वर्षा के साथ ही उत्सव आरंभ हो गया।",
+            "hindi_transliteration_simple": "varsha ke saath hi utsav aarambh ho gaya.",
+            "english": "The festival began as soon as the rain started."
+          },
+          "usage_note": "Used intransitively when an event, season, or process starts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

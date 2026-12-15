@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "3E7A22FF6BF05E5C87F6560C88",
+  "headword": "error",
+  "headword_norm": "error",
+  "tier": 1,
+  "freq_rank": 2672,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "27D4CD576315FA2036ECD0C66C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "58dcd3ec6049ad18fd10e906ee2cefedc6faab1c26ee250967998d50b07faed5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:48.495Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:error#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/error",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "error",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a mistake or something done incorrectly",
+          "formal_hindi": {
+            "devanagari": "त्रुटि",
+            "transliteration_simple": "truti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अशुद्धि",
+              "transliteration_simple": "ashuddhi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ग़लती",
+              "roman": "galati",
+              "kind": "everyday",
+              "note": "The most common spoken word for a mistake."
+            },
+            {
+              "devanagari": "भूल",
+              "roman": "bhool",
+              "kind": "everyday",
+              "note": "Common in everyday speech for an oversight or slip."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गणना में एक त्रुटि रह गई थी।",
+            "hindi_transliteration_simple": "ganana mein ek truti rah gayi thi.",
+            "english": "There was an error left in the calculation."
+          },
+          "usage_note": "Standard formal term for a mistake in writing, calculation, or process."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a fault or wrong action for which someone is blamed",
+          "formal_hindi": {
+            "devanagari": "अपराध",
+            "transliteration_simple": "aparadh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कुसूर",
+              "transliteration_simple": "kusoor",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क़सूर",
+              "roman": "qasoor",
+              "kind": "everyday",
+              "note": "Spoken variant of कुसूर, common in colloquial speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका अपराध सिद्ध नहीं हुआ।",
+            "hindi_transliteration_simple": "uska aparadh siddh nahin hua.",
+            "english": "His fault was not proven."
+          },
+          "usage_note": "Used for a fault or wrongdoing, often in moral or legal contexts."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a failure or malfunction in a device or system",
+          "formal_hindi": {
+            "devanagari": "ख़ता",
+            "transliteration_simple": "khata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एरर",
+              "roman": "error",
+              "kind": "english_loan",
+              "note": "Common in technical and computer contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यंत्र में ख़ता आने से काम रुक गया।",
+            "hindi_transliteration_simple": "yantra mein khata aane se kaam ruk gaya.",
+            "english": "The work stopped because an error occurred in the machine."
+          },
+          "usage_note": "Used for a fault or malfunction, especially in technical contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

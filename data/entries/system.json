@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "6A1D95AE9F19E74911D2DE62BA",
+  "headword": "system",
+  "headword_norm": "system",
+  "tier": 1,
+  "freq_rank": 234,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "33CC5CE054B2269210A5DDE35D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f8fce4621da1a4b0771ae8e6403928d256453f1a0743ca5f9a842fb7d74c17c0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:52:36.897Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:system#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/system",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "system",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a set of connected parts or procedures working together as a whole",
+          "formal_hindi": {
+            "devanagari": "प्रणाली",
+            "transliteration_simple": "pranali",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तंत्र",
+              "transliteration_simple": "tantra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सिस्टम",
+              "roman": "system",
+              "kind": "english_loan",
+              "note": "Widely used in everyday speech, especially for technical or organizational systems."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस विद्यालय की शिक्षा प्रणाली बहुत सरल है।",
+            "hindi_transliteration_simple": "is vidyalay ki shiksha pranali bahut saral hai.",
+            "english": "This school's education system is very simple."
+          },
+          "usage_note": "The standard formal term for an organized system or method; तंत्र is also common in technical and administrative contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the hardware and software that make a computer work",
+          "formal_hindi": {
+            "devanagari": "प्रणाली",
+            "transliteration_simple": "pranali",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सिस्टम",
+              "roman": "system",
+              "kind": "english_loan",
+              "note": "The usual spoken word for a computer system."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नई संगणक प्रणाली बहुत तेज़ चलती है।",
+            "hindi_transliteration_simple": "nayi sanganak pranali bahut tez chalti hai.",
+            "english": "The new computer system runs very fast."
+          },
+          "usage_note": "In computing contexts, प्रणाली is the formal term, while सिस्टम is the common everyday loanword."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

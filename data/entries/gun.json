@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "9E2299799A07B905B91903B4E7",
+  "headword": "gun",
+  "headword_norm": "gun",
+  "tier": 1,
+  "freq_rank": 1129,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4BF52DAFFB7A3B7E3B8D1BD869",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "51ecae7174722b1ca9f50fc026b75e3604174d234537d420d6ef85299377dc87",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:03.100Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:gun#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/gun",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "gun",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a portable firearm held and fired by hand, such as a pistol or revolver",
+          "formal_hindi": {
+            "devanagari": "बंदूक",
+            "transliteration_simple": "bandook",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पिस्तौल",
+              "transliteration_simple": "pistol",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गन",
+              "roman": "gan",
+              "kind": "english_loan",
+              "note": "Common in urban speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने उसकी जेब से एक छोटी बंदूक बरामद की।",
+            "hindi_transliteration_simple": "pulis ne uski jeb se ek chhoti bandook baramad ki.",
+            "english": "The police recovered a small gun from his pocket."
+          },
+          "usage_note": "बंदूक is the general everyday word for a hand-held firearm; पिस्तौल is more specific to a pistol."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a long firearm such as a rifle or shotgun",
+          "formal_hindi": {
+            "devanagari": "राइफल",
+            "transliteration_simple": "raifal",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बंदूक",
+              "transliteration_simple": "bandook",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गन",
+              "roman": "gan",
+              "kind": "english_loan",
+              "note": "Used loosely for any firearm in informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिकारी ने जंगल में अपनी राइफल संभाल कर रखी।",
+            "hindi_transliteration_simple": "shikari ne jangal mein apni raifal sambhal kar rakhi.",
+            "english": "The hunter kept his rifle carefully in the forest."
+          },
+          "usage_note": "राइफल is the standard term for a long gun; बंदूक can cover both handguns and long guns."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

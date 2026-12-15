@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "FBC98878054549843F4739593E",
+  "headword": "keyboard",
+  "headword_norm": "keyboard",
+  "tier": 1,
+  "freq_rank": 5881,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "817B8B759F653BB77174BB02B3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9f747765864cac2640f0d3d8b010da46e016d91db2f0fc2cd452bed6eaa1b89e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:10.804Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:keyboard#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/keyboard",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "keyboard",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a set of keys used for typing on a computer or typewriter",
+          "formal_hindi": {
+            "devanagari": "कुंजीपटल",
+            "transliteration_simple": "kunjipatal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कुंजी-पटल",
+              "transliteration_simple": "kunji-patal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कीबोर्ड",
+              "roman": "keyboard",
+              "kind": "english_loan",
+              "note": "The everyday spoken word in most contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने नया कुंजीपटल मेज पर रखा।",
+            "hindi_transliteration_simple": "usne naya kunjipatal mez par rakha.",
+            "english": "He placed the new keyboard on the table."
+          },
+          "usage_note": "Standard formal term for a computer or typewriter keyboard; the loanword कीबोर्ड dominates everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the row of keys on a piano or similar musical instrument",
+          "formal_hindi": {
+            "devanagari": "कुंजीपटल",
+            "transliteration_simple": "kunjipatal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कीबोर्ड",
+              "roman": "keyboard",
+              "kind": "english_loan",
+              "note": "Commonly used for the piano keys as well."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पियानो का कुंजीपटल साफ और चमकदार था।",
+            "hindi_transliteration_simple": "piyano ka kunjipatal saaf aur chamakdar tha.",
+            "english": "The piano keyboard was clean and shiny."
+          },
+          "usage_note": "Used for the key layout of musical instruments; in casual speech people usually say कीबोर्ड."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

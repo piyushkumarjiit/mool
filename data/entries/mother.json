@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "FA6F509E52AB5DF7C1AFE717EF",
+  "headword": "mother",
+  "headword_norm": "mother",
+  "tier": 1,
+  "freq_rank": 547,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "646CA28E85FD53C39262ADECF5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e11da7beb10cb50aecad54ccad38979ea64710904e344dd17bfbd5f35b440c1f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:57:51.186Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mother#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mother",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mother",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a female parent who raises or has given birth to a child",
+          "formal_hindi": {
+            "devanagari": "माता",
+            "transliteration_simple": "mata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जननी",
+              "transliteration_simple": "janani",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "माँ",
+              "roman": "maa",
+              "kind": "everyday",
+              "note": "The most common everyday word for mother."
+            },
+            {
+              "devanagari": "अम्मा",
+              "roman": "amma",
+              "kind": "everyday",
+              "note": "Common affectionate term, especially in northern and southern regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेरी माता हर दिन मेरी पढ़ाई में सहायता करती हैं।",
+            "hindi_transliteration_simple": "meri mata har din meri padhai mein sahayata karti hain.",
+            "english": "My mother helps me with my studies every day."
+          },
+          "usage_note": "माता is the standard formal term; माँ is the natural everyday spoken word."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a female ancestor or the source from which something originates",
+          "formal_hindi": {
+            "devanagari": "जननी",
+            "transliteration_simple": "janani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मूल",
+              "transliteration_simple": "mool",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "माँ",
+              "roman": "maa",
+              "kind": "everyday",
+              "note": "Used figuratively for the source or origin of something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह नदी इस क्षेत्र की जननी मानी जाती है।",
+            "hindi_transliteration_simple": "yah nadi is kshetra ki janani maani jaati hai.",
+            "english": "This river is regarded as the mother of this region."
+          },
+          "usage_note": "Used in formal or literary contexts for origin and ancestry."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

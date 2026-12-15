@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "A69F2D501A4B5E9F9F7277ABCD",
+  "headword": "control",
+  "headword_norm": "control",
+  "tier": 1,
+  "freq_rank": 361,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "17FADFD32A507B850506D01A68",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cff60b76a5fc05917664f2262d8d8dc9e4f904818d7e9d506c33ca22a91ffd42",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:41.566Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:control#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/control",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "control",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the power or ability to direct or restrain something",
+          "formal_hindi": {
+            "devanagari": "नियंत्रण",
+            "transliteration_simple": "niyantran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क़ाबू",
+              "transliteration_simple": "qaabu",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कंट्रोल",
+              "roman": "kontrol",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech, especially for devices and situations."
+            },
+            {
+              "devanagari": "अंकुश",
+              "roman": "ankush",
+              "kind": "everyday",
+              "note": "Often used for restraint or keeping something in check."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने क्रोध पर नियंत्रण रखा।",
+            "hindi_transliteration_simple": "usne apne krodh par niyantran rakha.",
+            "english": "He kept control over his anger."
+          },
+          "usage_note": "The standard formal noun for authority or restraint over something."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to direct or restrain the behavior of something",
+          "formal_hindi": {
+            "devanagari": "नियंत्रित करना",
+            "transliteration_simple": "niyantrit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "थामना",
+              "transliteration_simple": "thaamna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कंट्रोल करना",
+              "roman": "kontrol karna",
+              "kind": "english_loan",
+              "note": "Common spoken verb form in urban Hindi."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह यंत्र तापमान को नियंत्रित करता है।",
+            "hindi_transliteration_simple": "yah yantra taapmaan ko niyantrit karta hai.",
+            "english": "This device controls the temperature."
+          },
+          "usage_note": "Used for regulating machines, processes, or behavior."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

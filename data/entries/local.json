@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "06559C833139382A42752FB684",
+  "headword": "local",
+  "headword_norm": "local",
+  "tier": 1,
+  "freq_rank": 337,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "90EB7696070D50F7381CC808A2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "82cee0590fd7d69bddaf454bd3a15bbde2f2b44119e13d127b598911a735334e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:19.356Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:local#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/local",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "local",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "belonging to or coming from a nearby area",
+          "formal_hindi": {
+            "devanagari": "स्थानीय",
+            "transliteration_simple": "sthaniya",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आंचलिक",
+              "transliteration_simple": "aanchalik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लोकल",
+              "roman": "local",
+              "kind": "english_loan",
+              "note": "Widely used in speech, especially for local trains and shops."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह स्थानीय बाजार है।",
+            "hindi_transliteration_simple": "yah sthaniya bazaar hai.",
+            "english": "This is the local market."
+          },
+          "usage_note": "The standard formal adjective for something belonging to a particular place or area."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "stored on or connected to one computer rather than a network",
+          "formal_hindi": {
+            "devanagari": "स्थानीय",
+            "transliteration_simple": "sthaniya",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "लोकल",
+              "roman": "local",
+              "kind": "english_loan",
+              "note": "Common in everyday tech talk for files or storage on one device."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह संचिका स्थानीय संगणक में सुरक्षित है।",
+            "hindi_transliteration_simple": "yah sanchika sthaniya sanganyak mein surakshit hai.",
+            "english": "This file is saved on the local computer."
+          },
+          "usage_note": "Used in computing for data or settings kept on a single machine rather than a network."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

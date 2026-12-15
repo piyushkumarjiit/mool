@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "06769556A82557EE1B3267FB33",
+  "headword": "walk",
+  "headword_norm": "walk",
+  "tier": 1,
+  "freq_rank": 854,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B6E3C277506D5D0BD120FBC279",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dd8b73bc53ddb1cd4b9411bc5a15e3d4f17c160cdbb200f395e8403bc433b71f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:03:17.249Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:walk#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/walk",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "walk",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to move along on foot at a regular pace, lifting and setting down the feet alternately",
+          "formal_hindi": {
+            "devanagari": "चलना",
+            "transliteration_simple": "chalna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टहलना",
+              "transliteration_simple": "tahalna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "घूमना",
+              "roman": "ghoomna",
+              "kind": "everyday",
+              "note": "Common in casual speech for strolling or moving about."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह प्रतिदिन प्रातः उद्यान में चलता है।",
+            "hindi_transliteration_simple": "vah pratidin praatah udyaan mein chalta hai.",
+            "english": "He walks in the park every morning."
+          },
+          "usage_note": "The general verb for walking; टहलना is often used for a leisurely stroll."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a journey made on foot, especially for pleasure or exercise",
+          "formal_hindi": {
+            "devanagari": "टहल",
+            "transliteration_simple": "tahal",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सैर",
+              "transliteration_simple": "sair",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वॉक",
+              "roman": "walk",
+              "kind": "english_loan",
+              "note": "Common in urban speech for a morning or evening walk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमने नदी के किनारे लंबी सैर की।",
+            "hindi_transliteration_simple": "hamne nadi ke kinaare lambi sair ki.",
+            "english": "We took a long walk along the river."
+          },
+          "usage_note": "सैर is the most natural formal noun for a walk taken for pleasure or health."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

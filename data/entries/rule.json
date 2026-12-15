@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "9E7D5684E5231935BAD8F48C9A",
+  "headword": "rule",
+  "headword_norm": "rule",
+  "tier": 1,
+  "freq_rank": 895,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E4FA57E207007B5ABE0AE89B62",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b1cfe17a9baafc7a5b045a155507903fc215dde7da6c5b0919f3c460e87dd0ec",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:07:36.679Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rule#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rule",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rule",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an official instruction or guideline that says what must or must not be done",
+          "formal_hindi": {
+            "devanagari": "नियम",
+            "transliteration_simple": "niyam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क़ायदा",
+              "transliteration_simple": "qayda",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रूल",
+              "roman": "rule",
+              "kind": "english_loan",
+              "note": "Common in informal speech, especially among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यालय में देर से आने पर यह नियम लागू होता है।",
+            "hindi_transliteration_simple": "vidyalay mein der se aane par yah niyam lagu hota hai.",
+            "english": "This rule applies to arriving late at school."
+          },
+          "usage_note": "The standard everyday word for a rule or regulation; क़ायदा is a common Persian-origin alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the control or authority exercised by a ruler or government",
+          "formal_hindi": {
+            "devanagari": "शासन",
+            "transliteration_simple": "shasan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधिकार",
+              "transliteration_simple": "adhikar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हुकूमत",
+              "roman": "hukumat",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for rule or regime."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उस देश में लोकतांत्रिक शासन लंबे समय तक चला।",
+            "hindi_transliteration_simple": "us desh mein loktantrik shasan lambe samay tak chala.",
+            "english": "Democratic rule lasted a long time in that country."
+          },
+          "usage_note": "Used for political rule or governance; शासन is the neutral formal term."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a usual or normal state of affairs",
+          "formal_hindi": {
+            "devanagari": "प्रथा",
+            "transliteration_simple": "pratha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रीति",
+              "transliteration_simple": "riti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चलन",
+              "roman": "chalan",
+              "kind": "everyday",
+              "note": "Everyday word for a prevailing custom or norm."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव में यह प्रथा सदियों से चली आ रही है।",
+            "hindi_transliteration_simple": "gaanv mein yah pratha sadiyon se chali aa rahi hai.",
+            "english": "This custom has been the rule in the village for centuries."
+          },
+          "usage_note": "Covers the sense of a prevailing custom or normal condition; प्रथा and रीति are the standard formal choices."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "5C589D34C622B9B22EA64EA3EE",
+  "headword": "blood",
+  "headword_norm": "blood",
+  "tier": 1,
+  "freq_rank": 787,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9E8DC527325EC6836BD8DFA88B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ef5b8f107cd52e278a1588bbf337175368f87c03b88095ab09e4d2f63437e9d4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:43:07.873Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:blood#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/blood",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "blood",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the red liquid that circulates in the body and carries oxygen and nutrients",
+          "formal_hindi": {
+            "devanagari": "रक्त",
+            "transliteration_simple": "rakt",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ख़ून",
+              "transliteration_simple": "khoon",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ब्लड",
+              "roman": "blood",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially in medical contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रक्त शरीर के लिए अत्यंत आवश्यक है।",
+            "hindi_transliteration_simple": "rakt sharir ke liye atyant aavashyak hai.",
+            "english": "Blood is essential for the body."
+          },
+          "usage_note": "Standard formal term; ख़ून is equally common in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "family relationship by birth, as between siblings",
+          "formal_hindi": {
+            "devanagari": "रक्त संबंध",
+            "transliteration_simple": "rakt sambandh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ख़ून का रिश्ता",
+              "roman": "khoon ka rishta",
+              "kind": "everyday",
+              "note": "Common spoken phrase for a blood relationship."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भाई-बहन में रक्त संबंध होता है।",
+            "hindi_transliteration_simple": "bhai-bahan mein rakt sambandh hota hai.",
+            "english": "There is a blood relationship between brother and sister."
+          },
+          "usage_note": "Used for kinship by birth, contrasted with marriage or adoption."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

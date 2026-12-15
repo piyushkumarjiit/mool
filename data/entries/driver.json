@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "entry_id": "130F12443B2CE98BA989ADEFCA",
+  "headword": "driver",
+  "headword_norm": "driver",
+  "tier": 1,
+  "freq_rank": 1774,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1AE74F88FD7B1265277EACB172",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f2fe6cf2bc5fcee0403ef23495ad1f549c8ba8f07f825398637ca7bf7654d8da",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:35.256Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:driver#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/driver",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "driver",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who drives a motor vehicle such as a car, bus, or truck",
+          "formal_hindi": {
+            "devanagari": "चालक",
+            "transliteration_simple": "chaalak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ड्राइवर",
+              "roman": "driver",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech across India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बस का चालक बहुत सावधानी से गाड़ी चलाता है।",
+            "hindi_transliteration_simple": "bas ka chaalak bahut saavdhani se gaadi chalata hai.",
+            "english": "The bus driver drives the vehicle very carefully."
+          },
+          "usage_note": "Standard formal term for a vehicle driver; the loanword ड्राइवर dominates casual speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who operates a train or other rail vehicle",
+          "formal_hindi": {
+            "devanagari": "चालक",
+            "transliteration_simple": "chaalak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ड्राइवर",
+              "roman": "driver",
+              "kind": "english_loan",
+              "note": "Used informally for train drivers as well."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रेल का चालक समय पर गाड़ी पहुँचाता है।",
+            "hindi_transliteration_simple": "rel ka chaalak samay par gaadi pahunchata hai.",
+            "english": "The train driver brings the train in on time."
+          },
+          "usage_note": "Same formal term चालक covers rail operators; context clarifies the vehicle type."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "F69DAD3B82FE726F116F2ECB71",
+  "headword": "style",
+  "headword_norm": "style",
+  "tier": 1,
+  "freq_rank": 782,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6A5DC32160BBE52F965A5B1499",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1be0326257ef71518590d9e09d20ce1adf5dadf0b076a82c100d8c83794d5fc4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:01:56.058Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:style#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/style",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "style",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a distinctive manner of expression, design, or doing something",
+          "formal_hindi": {
+            "devanagari": "शैली",
+            "transliteration_simple": "shaili",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंदाज़",
+              "transliteration_simple": "andaaz",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टाइल",
+              "roman": "style",
+              "kind": "english_loan",
+              "note": "Very common in urban speech for fashion or personal manner."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी लेखन शैली बहुत सरल है।",
+            "hindi_transliteration_simple": "uski lekhan shaili bahut saral hai.",
+            "english": "Her writing style is very simple."
+          },
+          "usage_note": "Standard formal term for manner or style in writing, art, and design."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a fashionable manner of dress or appearance",
+          "formal_hindi": {
+            "devanagari": "फ़ैशन",
+            "transliteration_simple": "faishan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रचलन",
+              "transliteration_simple": "prachalan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टाइल",
+              "roman": "style",
+              "kind": "english_loan",
+              "note": "Common in casual speech about clothing and looks."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस वर्ष पुराना फ़ैशन फिर लौट आया है।",
+            "hindi_transliteration_simple": "is varsh purana faishan phir laut aaya hai.",
+            "english": "This year the old fashion has returned again."
+          },
+          "usage_note": "Used for fashion or prevailing trend in dress and appearance."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

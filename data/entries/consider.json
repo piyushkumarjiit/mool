@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "0C7961BECDE272DF4F4A4A187E",
+  "headword": "consider",
+  "headword_norm": "consider",
+  "tier": 1,
+  "freq_rank": 827,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F818930AA726B44E57648B4452",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "87c82e07aef4f02a50c8ec4b05cdb0ad0ef698e799842c932abccc6cd299babb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:02:46.319Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:consider#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/consider",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "consider",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to think about something seriously or carefully before deciding",
+          "formal_hindi": {
+            "devanagari": "विचार करना",
+            "transliteration_simple": "vichar karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मानना",
+              "transliteration_simple": "maanna",
+              "gender": null
+            },
+            {
+              "devanagari": "समझना",
+              "transliteration_simple": "samajhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सोचना",
+              "roman": "sochna",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for thinking something over."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया इस प्रस्ताव पर गंभीरता से विचार करें।",
+            "hindi_transliteration_simple": "kripya is prastav par gambhirta se vichar karen.",
+            "english": "Please consider this proposal seriously."
+          },
+          "usage_note": "The standard formal phrase for weighing a matter carefully; 'विचार करना' takes 'पर' with the thing being considered."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to regard or judge someone or something in a particular way",
+          "formal_hindi": {
+            "devanagari": "मानना",
+            "transliteration_simple": "maanna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समझना",
+              "transliteration_simple": "samajhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गिनना",
+              "roman": "ginna",
+              "kind": "everyday",
+              "note": "Used in the sense of counting someone as something, e.g. 'उसे मित्र गिनना'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हम उसे अपना मित्र मानते हैं।",
+            "hindi_transliteration_simple": "ham use apna mitra maante hain.",
+            "english": "We consider him our friend."
+          },
+          "usage_note": "Used with a complement noun or adjective to express how someone or something is regarded."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

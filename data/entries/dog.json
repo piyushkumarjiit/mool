@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "EC1DC08837B3D6D1B16DF6555F",
+  "headword": "dog",
+  "headword_norm": "dog",
+  "tier": 1,
+  "freq_rank": 790,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1AADB8572C68098E341A97462B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b2e856ce8793c264f92e69d90417a2ec0c476b1ab9d6b8736f871c8ec0b88666",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:02:01.462Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:dog#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/dog",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "dog",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a domesticated mammal kept as a pet or for guarding and work",
+          "formal_hindi": {
+            "devanagari": "कुत्ता",
+            "transliteration_simple": "kutta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कुकुर",
+              "transliteration_simple": "kukur",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डॉग",
+              "roman": "dog",
+              "kind": "english_loan",
+              "note": "Common in urban and younger speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उनके घर में एक बड़ा कुत्ता है।",
+            "hindi_transliteration_simple": "unke ghar mein ek bada kutta hai.",
+            "english": "There is a big dog at their house."
+          },
+          "usage_note": "The standard everyday Hindi word for a domestic dog; कुकुर is a more formal or literary variant."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

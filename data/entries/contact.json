@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "entry_id": "EFF0FCF26E55EB24D04C3F33AE",
+  "headword": "contact",
+  "headword_norm": "contact",
+  "tier": 1,
+  "freq_rank": 1063,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "51701A78D4F4D7F1D029B3DA01",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4c827a0cb3ece9187c6a27208d1a8f2845ad553ed400c4de26a28bef4e3ef716",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:10:14.236Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:contact#s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/contact",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "contact",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of touching physically",
+          "formal_hindi": {
+            "devanagari": "स्पर्श",
+            "transliteration_simple": "sparsh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छूना",
+              "transliteration_simple": "chhuna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "छुअन",
+              "roman": "chhuan",
+              "kind": "everyday",
+              "note": "Rural and colloquial word for a touch."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गर्म बर्तन के स्पर्श से हाथ जल गया।",
+            "hindi_transliteration_simple": "garm bartan ke sparsh se hath jal gaya.",
+            "english": "His hand got burned from the touch of the hot vessel."
+          },
+          "usage_note": "Standard formal noun for physical touch; छूना is the common verb form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "communication or connection with someone",
+          "formal_hindi": {
+            "devanagari": "संपर्क",
+            "transliteration_simple": "sampark",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कॉन्टैक्ट",
+              "roman": "contact",
+              "kind": "english_loan",
+              "note": "Common in urban speech for staying in touch."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया मुझसे संपर्क में रहिए।",
+            "hindi_transliteration_simple": "kripya mujhse sampark mein rahiye.",
+            "english": "Please stay in contact with me."
+          },
+          "usage_note": "The standard formal term for being in touch or communication."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a point or device for making an electrical connection",
+          "formal_hindi": {
+            "devanagari": "संपर्क",
+            "transliteration_simple": "sampark",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कॉन्टैक्ट",
+              "roman": "contact",
+              "kind": "english_loan",
+              "note": "Used for electrical contacts in technical speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "तार का संपर्क ढीला हो गया है।",
+            "hindi_transliteration_simple": "tar ka sampark dhila ho gaya hai.",
+            "english": "The wire's contact has become loose."
+          },
+          "usage_note": "Used for electrical or mechanical contact points; the same formal noun as sense 2."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

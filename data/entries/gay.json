@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "41ED017FB14570CE9AED37F5BB",
+  "headword": "gay",
+  "headword_norm": "gay",
+  "tier": 1,
+  "freq_rank": 1300,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7F03B09B655744C2BDAFB64649",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b3798d476951a89e75a671187ca1098d50b209f14094eeee7635ac7e7af2261d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:14:13.627Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:gay#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/gay",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "gay",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "sexually or romantically attracted to people of the same sex or gender",
+          "formal_hindi": {
+            "devanagari": "समलैंगिक",
+            "transliteration_simple": "samlaingik",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "गे",
+              "roman": "gay",
+              "kind": "english_loan",
+              "note": "Widely used in urban and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने परिवार को बताया कि वह समलैंगिक है।",
+            "hindi_transliteration_simple": "usne apne parivaar ko bataya ki vah samlaingik hai.",
+            "english": "He told his family that he is gay."
+          },
+          "usage_note": "Standard formal term; neutral and respectful in modern usage."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "cheerful, lively, or brightly colored in a lighthearted way",
+          "formal_hindi": {
+            "devanagari": "रंगीला",
+            "transliteration_simple": "rangila",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रँगीला",
+              "transliteration_simple": "rangila",
+              "gender": null
+            },
+            {
+              "devanagari": "रसिक",
+              "transliteration_simple": "rasik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रंगीन",
+              "roman": "rangeen",
+              "kind": "everyday",
+              "note": "Common for colorful or lively things."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी रंगीला शैली सभी को पसंद आई।",
+            "hindi_transliteration_simple": "uski rangila shaili sabhi ko pasand aayi.",
+            "english": "Everyone liked his cheerful style."
+          },
+          "usage_note": "Older sense meaning lively or colorful; now less common than the sexual-orientation sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

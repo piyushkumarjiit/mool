@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "568B07835DBF388A69E9343707",
+  "headword": "wifi",
+  "headword_norm": "wifi",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B8208113169562AF55C393E970",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e04480c27582bfe02eb486c7472884494bc067ebdb10bcb6ca566d5ffcad3d43",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:50:07.924Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:wifi#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/wifi",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "wifi",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a wireless technology that lets devices connect to the internet or a local network without cables",
+          "formal_hindi": {
+            "devanagari": "वाई-फाई",
+            "transliteration_simple": "vai-fai",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वाईफाई",
+              "transliteration_simple": "vaifai",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वायरलेस लोकल एरिया नेटवर्क",
+              "roman": "vayarles lokal eriya netavark",
+              "kind": "english_loan",
+              "note": "Full technical expansion, used mainly in formal or explanatory writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "घर में वाई-फाई चालू है, इसलिए मोबाइल से इंटरनेट चल रहा है।",
+            "hindi_transliteration_simple": "ghar mein vai-fai chalu hai, isliye mobile se internet chal raha hai.",
+            "english": "The wifi is on at home, so the internet is working on the phone."
+          },
+          "usage_note": "Established naturalized loanword; the hyphenated spelling is the usual formal form, and the unhyphenated spelling is a common variant."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

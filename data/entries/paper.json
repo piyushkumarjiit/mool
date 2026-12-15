@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "2CF6D10640E6BA41784A986D8A",
+  "headword": "paper",
+  "headword_norm": "paper",
+  "tier": 1,
+  "freq_rank": 873,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "89C75B48E9150D24E12E5B8C8B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3788c32e044575cda20ebe07e2f2ad36d7d79e02eee881e62647191d989922f9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:03:39.823Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:paper#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/paper",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "paper",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "thin sheet material used for writing, printing, or wrapping",
+          "formal_hindi": {
+            "devanagari": "काग़ज़",
+            "transliteration_simple": "kagaz",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कागद",
+              "transliteration_simple": "kagad",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पेपर",
+              "roman": "paper",
+              "kind": "english_loan",
+              "note": "Common in urban speech and shop talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने काग़ज़ पर अपना नाम लिखा।",
+            "hindi_transliteration_simple": "usne kagaz par apna naam likha.",
+            "english": "He wrote his name on the paper."
+          },
+          "usage_note": "Standard everyday term for the writing material; कागद is a common variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a newspaper",
+          "formal_hindi": {
+            "devanagari": "अख़बार",
+            "transliteration_simple": "akhbar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समाचारपत्र",
+              "transliteration_simple": "samacharpattra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "न्यूज़पेपर",
+              "roman": "nyuzpepar",
+              "kind": "english_loan",
+              "note": "Common in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पिताजी हर सुबह अख़बार पढ़ते हैं।",
+            "hindi_transliteration_simple": "pitaji har subah akhbar padhte hain.",
+            "english": "Father reads the newspaper every morning."
+          },
+          "usage_note": "Everyday short form for a newspaper; समाचारपत्र is the more formal register."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a written examination or academic article",
+          "formal_hindi": {
+            "devanagari": "प्रश्नपत्र",
+            "transliteration_simple": "prashnapattra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शोधपत्र",
+              "transliteration_simple": "shodhpattra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पेपर",
+              "roman": "paper",
+              "kind": "english_loan",
+              "note": "Very common for exam papers and research papers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "परीक्षा से पहले उसने प्रश्नपत्र का अभ्यास किया।",
+            "hindi_transliteration_simple": "pariksha se pahle usne prashnapattra ka abhyas kiya.",
+            "english": "Before the exam he practised the question paper."
+          },
+          "usage_note": "प्रश्नपत्र is used for an exam paper; शोधपत्र for a research paper."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

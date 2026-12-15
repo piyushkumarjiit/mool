@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "095F30D592BB64D8752275EF64",
+  "headword": "street",
+  "headword_norm": "street",
+  "tier": 1,
+  "freq_rank": 508,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C1A02505F566DC63BE0E4F4930",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ef1c9bab734cbe5eb822de79bac424277d153fb43a60942615e85f41867941c8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:57:01.503Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:street#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/street",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "street",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a public road in a town or city, typically with buildings along both sides",
+          "formal_hindi": {
+            "devanagari": "गली",
+            "transliteration_simple": "gali",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कूचा",
+              "transliteration_simple": "kucha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सड़क",
+              "roman": "sadak",
+              "kind": "everyday",
+              "note": "General everyday word for any road; often used where English says street."
+            },
+            {
+              "devanagari": "स्ट्रीट",
+              "roman": "street",
+              "kind": "english_loan",
+              "note": "Common in urban shop names and addresses."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे गली में खेल रहे हैं।",
+            "hindi_transliteration_simple": "bachche gali mein khel rahe hain.",
+            "english": "The children are playing in the street."
+          },
+          "usage_note": "गली is the standard everyday term for a narrow town street or lane; कूचा is a more literary alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

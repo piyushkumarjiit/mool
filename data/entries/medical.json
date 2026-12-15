@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "9682CF27AC12E20DBD92032517",
+  "headword": "medical",
+  "headword_norm": "medical",
+  "tier": 1,
+  "freq_rank": 680,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "260DCBDDEBFF69D6851B1D7C96",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "696cbfaa0fabfce1aa6ab470d6ef8af78dc73db41ffb93dbee2c16c173b61570",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:00:06.955Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:medical#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/medical",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "medical",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the practice of medicine or the treatment of illness",
+          "formal_hindi": {
+            "devanagari": "चिकित्सकीय",
+            "transliteration_simple": "chikitsakiy",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चिकित्सीय",
+              "transliteration_simple": "chikitsiy",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मेडिकल",
+              "roman": "medical",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech, especially for medical college or medical treatment."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे चिकित्सकीय सहायता की आवश्यकता है।",
+            "hindi_transliteration_simple": "use chikitsakiy sahayata ki aavashyakta hai.",
+            "english": "He needs medical assistance."
+          },
+          "usage_note": "Standard formal adjective for anything connected with medicine or treatment."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "intended to treat or cure an illness; medicinal",
+          "formal_hindi": {
+            "devanagari": "चिकित्सा",
+            "transliteration_simple": "chikitsa",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "औषधीय",
+              "transliteration_simple": "aushadhiy",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मेडिकल",
+              "roman": "medical",
+              "kind": "english_loan",
+              "note": "Common in phrases like medical store."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह चिकित्सा उपकरण अस्पताल में प्रयोग होता है।",
+            "hindi_transliteration_simple": "yah chikitsa upkaran aspatal mein prayog hota hai.",
+            "english": "This medical device is used in the hospital."
+          },
+          "usage_note": "Used attributively before nouns such as device, store, or treatment."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

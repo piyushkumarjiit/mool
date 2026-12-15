@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "31BA4C124B51614538212CAE17",
+  "headword": "master",
+  "headword_norm": "master",
+  "tier": 1,
+  "freq_rank": 1211,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "47115ECFFD459810C535E426F5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c3fa6c9c9987f298585c07d36722c36a22b74367eb13c57bb4051f31614625c0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:12:34.772Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:master#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/master",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "master",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who has control or authority over others",
+          "formal_hindi": {
+            "devanagari": "अधिपति",
+            "transliteration_simple": "adhipati",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्वामी",
+              "transliteration_simple": "swami",
+              "gender": "m"
+            },
+            {
+              "devanagari": "मालिक",
+              "transliteration_simple": "malik",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मास्टर",
+              "roman": "master",
+              "kind": "english_loan",
+              "note": "Common in spoken Hindi, especially for a teacher or boss."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव के अधिपति ने सभी को बुलाया।",
+            "hindi_transliteration_simple": "gaanv ke adhipati ne sabhi ko bulaya.",
+            "english": "The village master summoned everyone."
+          },
+          "usage_note": "Formal term for a person holding authority; स्वामी and मालिक are more common in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the owner of an animal or slave",
+          "formal_hindi": {
+            "devanagari": "स्वामी",
+            "transliteration_simple": "swami",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मालिक",
+              "transliteration_simple": "malik",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मास्टर",
+              "roman": "master",
+              "kind": "english_loan",
+              "note": "Used in urban speech for an owner or boss."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कुत्ते का स्वामी उसे रोज़ घुमाने ले जाता है।",
+            "hindi_transliteration_simple": "kutte ka swami use roz ghumane le jata hai.",
+            "english": "The dog's master takes it for a walk every day."
+          },
+          "usage_note": "Standard for an owner of an animal; मालिक is equally natural in speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a male head of a household",
+          "formal_hindi": {
+            "devanagari": "गृहस्वामी",
+            "transliteration_simple": "grihaswami",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गृहपति",
+              "transliteration_simple": "grihapati",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुखिया",
+              "roman": "mukhiya",
+              "kind": "everyday",
+              "note": "Common spoken word for the head of a household or group."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गृहस्वामी ने अतिथियों का स्वागत किया।",
+            "hindi_transliteration_simple": "grihaswami ne atithiyon ka swagat kiya.",
+            "english": "The master of the house welcomed the guests."
+          },
+          "usage_note": "Formal term for the male head of a household; मुखिया is common in everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

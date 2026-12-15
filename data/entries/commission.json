@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "4880C801B998B817B7478142E6",
+  "headword": "commission",
+  "headword_norm": "commission",
+  "tier": 1,
+  "freq_rank": 1260,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4802DB27CFE93FFA5125291415",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2f2a58bc94e024a1870ca345a8db37843ff351ce2cd6796f18cd0afb2f41db77",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:13:20.214Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:commission#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/commission",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "commission",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a payment to an agent or salesperson based on a percentage of the business they bring in",
+          "formal_hindi": {
+            "devanagari": "कमीशन",
+            "transliteration_simple": "kamishan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "दुकानदार ने बिक्री पर कमीशन दिया।",
+            "hindi_transliteration_simple": "dukandar ne bikri par kamishan diya.",
+            "english": "The shopkeeper paid a commission on the sale."
+          },
+          "usage_note": "Naturalized loanword used for sales or agent commission; no attested non-loan Hindi equivalent is in common use for this sense."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an official body or group appointed to carry out a particular function",
+          "formal_hindi": {
+            "devanagari": "आयोग",
+            "transliteration_simple": "aayog",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समिति",
+              "transliteration_simple": "samiti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कमेटी",
+              "roman": "kameti",
+              "kind": "everyday",
+              "note": "Common spoken word for a committee or appointed group."
+            },
+            {
+              "devanagari": "पैनल",
+              "roman": "painal",
+              "kind": "english_loan",
+              "note": "Used for a panel or appointed group, especially in official contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने जाँच के लिए एक आयोग बनाया।",
+            "hindi_transliteration_simple": "sarkar ne jaanch ke liye ek aayog banaya.",
+            "english": "The government set up a commission to investigate."
+          },
+          "usage_note": "Standard formal term for an official commission or appointed body."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

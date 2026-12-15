@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "C8724ECA9A0BCCD701B086C9FC",
+  "headword": "toll",
+  "headword_norm": "toll",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3D490A4B68D2D6F85EF7486025",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "253243a5c681cbf4bdbc10c0cfb54999ab3bf832a8d2d1a536ed0bd65eea6298",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:49:23.715Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:toll#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/toll",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "toll",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a fee paid for the right to pass over a bridge or along a highway",
+          "formal_hindi": {
+            "devanagari": "पथकर",
+            "transliteration_simple": "pathkar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चुंगी",
+              "transliteration_simple": "chungi",
+              "gender": "f"
+            },
+            {
+              "devanagari": "मार्गकर",
+              "transliteration_simple": "maargkar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टोल",
+              "roman": "toll",
+              "kind": "english_loan",
+              "note": "Very common on highway signs and in daily speech."
+            },
+            {
+              "devanagari": "राहदारी",
+              "roman": "raahdari",
+              "kind": "everyday",
+              "note": "Older everyday word for a passage fee."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुल पार करने के लिए वाहन चालकों को पथकर देना पड़ता है।",
+            "hindi_transliteration_simple": "pul paar karne ke liye vaahan chaalakon ko pathkar dena padta hai.",
+            "english": "Drivers have to pay a toll to cross the bridge."
+          },
+          "usage_note": "Standard formal term for a road or bridge toll; चुंगी is common in older usage."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the number of deaths or casualties caused by a disaster or war",
+          "formal_hindi": {
+            "devanagari": "हताहत संख्या",
+            "transliteration_simple": "hataahat sankhya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मृतक संख्या",
+              "transliteration_simple": "mritak sankhya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जनहानि",
+              "roman": "janhaani",
+              "kind": "everyday",
+              "note": "Common in news reports about disasters."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाढ़ से हुई हताहत संख्या अभी भी बढ़ रही है।",
+            "hindi_transliteration_simple": "baadh se hui hataahat sankhya abhi bhi badh rahi hai.",
+            "english": "The casualty toll from the flood is still rising."
+          },
+          "usage_note": "Used for the death or casualty count in disasters and conflicts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

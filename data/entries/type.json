@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "D6204043271B107A0B3ABD3F85",
+  "headword": "type",
+  "headword_norm": "type",
+  "tier": 1,
+  "freq_rank": 518,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "97C3748103A6E936E9A269DF7B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d3218115b9e71971ff85765557dbefc0624cd1234e46bf5ec8d8857a3095a05c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:57:18.054Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:type#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/type",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "type",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a category or class of things sharing common characteristics",
+          "formal_hindi": {
+            "devanagari": "प्रकार",
+            "transliteration_simple": "prakaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वर्ग",
+              "transliteration_simple": "varg",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तरह",
+              "roman": "tarah",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for 'kind' or 'sort'."
+            },
+            {
+              "devanagari": "क़िस्म",
+              "roman": "qism",
+              "kind": "everyday",
+              "note": "Common colloquial term for a variety or kind."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस दुकान में हर प्रकार की किताबें मिलती हैं।",
+            "hindi_transliteration_simple": "is dukaan mein har prakaar ki kitaabein milti hain.",
+            "english": "This shop has books of every type."
+          },
+          "usage_note": "Standard formal term for a category or kind; 'प्रकार' is the most natural choice in formal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a category of printed text distinguished by style or design",
+          "formal_hindi": {
+            "devanagari": "टाइप",
+            "transliteration_simple": "taip",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "इस पुस्तक में मोटे टाइप का प्रयोग किया गया है।",
+            "hindi_transliteration_simple": "is pustak mein mote taip ka prayog kiya gaya hai.",
+            "english": "Bold type has been used in this book."
+          },
+          "usage_note": "Naturalized loanword used for typefaces and printed type; standard in printing and publishing contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

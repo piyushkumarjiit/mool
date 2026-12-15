@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "2BE02247707E12C474E572BA09",
+  "headword": "battle",
+  "headword_norm": "battle",
+  "tier": 1,
+  "freq_rank": 1175,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7B6BF64CA44771EA223B03736E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c1d52aa36c348607a4abd919803712d5eeb6da4c556de616814f3313d1fdaa40",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:49.561Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:battle#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/battle",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "battle",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a fight or struggle between opposing sides",
+          "formal_hindi": {
+            "devanagari": "संघर्ष",
+            "transliteration_simple": "sangharsh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लड़ाई",
+              "transliteration_simple": "ladai",
+              "gender": "f"
+            },
+            {
+              "devanagari": "जंग",
+              "transliteration_simple": "jang",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बैटल",
+              "roman": "battle",
+              "kind": "english_loan",
+              "note": "Common in sports commentary and informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सैनिकों ने दुश्मन से संघर्ष किया।",
+            "hindi_transliteration_simple": "sainikon ne dushman se sangharsh kiya.",
+            "english": "The soldiers fought a battle against the enemy."
+          },
+          "usage_note": "Standard formal term for a fight or struggle; also used figuratively."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a hard effort or struggle to achieve something",
+          "formal_hindi": {
+            "devanagari": "जद्दोजहद",
+            "transliteration_simple": "jaddojahad",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संघर्ष",
+              "transliteration_simple": "sangharsh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जद्द-ओ-जहद",
+              "roman": "jadd-o-jahad",
+              "kind": "everyday",
+              "note": "Common colloquial variant of the same expression."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने सफलता के लिए बहुत जद्दोजहद की।",
+            "hindi_transliteration_simple": "usne safalta ke liye bahut jaddojahad ki.",
+            "english": "He made a great struggle for success."
+          },
+          "usage_note": "Used for personal or collective effort against difficulty."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

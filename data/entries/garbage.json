@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "DC1E550675C8ABEB48D3385F45",
+  "headword": "garbage",
+  "headword_norm": "garbage",
+  "tier": 1,
+  "freq_rank": 5235,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "61AB53E6B3EA9955516D5965E8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "99c49616b8a8b2b5ee26cb79986e96f4dc720b5cb018a37b4703d1c992755dec",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:20.907Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:garbage#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/garbage",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "garbage",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "household or general waste material that is thrown away",
+          "formal_hindi": {
+            "devanagari": "कचरा",
+            "transliteration_simple": "kachra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कूड़ा",
+              "transliteration_simple": "kuda",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गार्बेज",
+              "roman": "garbage",
+              "kind": "english_loan",
+              "note": "Heard in urban English-mixed speech, especially for municipal waste."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगरपालिका का वाहन हर सुबह कचरा उठाता है।",
+            "hindi_transliteration_simple": "nagarpalika ka vahan har subah kachra uthata hai.",
+            "english": "The municipal vehicle collects the garbage every morning."
+          },
+          "usage_note": "The standard everyday word for household or municipal waste; कूड़ा is equally common in northern speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "spoiled or discarded food scraps",
+          "formal_hindi": {
+            "devanagari": "जूठन",
+            "transliteration_simple": "juthan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उच्छिष्ट भोजन",
+              "transliteration_simple": "uchchhisht bhojan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जूठा",
+              "roman": "jutha",
+              "kind": "everyday",
+              "note": "Commonly used for food left on a plate after eating."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भोजन की जूठन को अलग पात्र में रखना चाहिए।",
+            "hindi_transliteration_simple": "bhojan ki juthan ko alag patra mein rakhna chahiye.",
+            "english": "Food scraps should be kept in a separate container."
+          },
+          "usage_note": "Used specifically for leftover or ritually impure food scraps, not for general household waste."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

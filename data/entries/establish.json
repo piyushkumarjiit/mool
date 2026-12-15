@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "61D36023D1069A242F833B57B1",
+  "headword": "establish",
+  "headword_norm": "establish",
+  "tier": 1,
+  "freq_rank": 1296,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5A6AA467A8193C4DC11C6980B2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c9561c567c2ff8f09ee0dcc4817a22d7bfaef492b08ec36d3989f8c3a4b47c65",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:14:11.355Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:establish#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/establish",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "establish",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to set up or found something such as an organization, business, or system",
+          "formal_hindi": {
+            "devanagari": "स्थापित करना",
+            "transliteration_simple": "sthapit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधिष्ठापित करना",
+              "transliteration_simple": "adhishthapit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बनाना",
+              "roman": "banana",
+              "kind": "everyday",
+              "note": "Common in casual speech for setting something up."
+            },
+            {
+              "devanagari": "शुरू करना",
+              "roman": "shuru karna",
+              "kind": "everyday",
+              "note": "Everyday way to say starting an organization or venture."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उन्होंने नगर में एक नया विद्यालय स्थापित किया।",
+            "hindi_transliteration_simple": "unhone nagar mein ek naya vidyalay sthapit kiya.",
+            "english": "They established a new school in the town."
+          },
+          "usage_note": "The standard formal verb for founding or setting up an institution or system."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to prove or show something to be true or certain",
+          "formal_hindi": {
+            "devanagari": "सिद्ध करना",
+            "transliteration_simple": "siddh karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रमाणित करना",
+              "transliteration_simple": "pramanit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "साबित करना",
+              "roman": "sabit karna",
+              "kind": "everyday",
+              "note": "Very common spoken equivalent for proving a fact."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शोधकर्ताओं ने अपने प्रयोग से यह सिद्ध किया कि वह विधि कारगर है।",
+            "hindi_transliteration_simple": "shodhkartaon ne apne prayog se yah siddh kiya ki vah vidhi kargar hai.",
+            "english": "The researchers established through their experiment that the method works."
+          },
+          "usage_note": "Used for proving a fact, claim, or truth in formal writing and speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

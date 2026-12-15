@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "CA65D5F989C4F94F62237DC44B",
+  "headword": "fear",
+  "headword_norm": "fear",
+  "tier": 1,
+  "freq_rank": 1145,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E586426CADA8A942C04457024D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ef5941ced866965ff71943604ff1f523b7b13edde7ff71d1c48bafcf7764c789",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:18.170Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fear#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fear",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fear",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a strong unpleasant feeling caused by danger or the threat of harm",
+          "formal_hindi": {
+            "devanagari": "भय",
+            "transliteration_simple": "bhay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "डर",
+              "transliteration_simple": "dar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़ौफ़",
+              "roman": "khauf",
+              "kind": "everyday",
+              "note": "Common in spoken Urdu-influenced Hindi, often for intense fear."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अंधेरे में अकेले रहने से उसे भय लगता है।",
+            "hindi_transliteration_simple": "andhere mein akele rehne se use bhay lagta hai.",
+            "english": "He feels fear when staying alone in the dark."
+          },
+          "usage_note": "भय is the standard formal noun; डर is the everyday spoken equivalent and is also widely used in writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to feel fear; to be afraid",
+          "formal_hindi": {
+            "devanagari": "डरना",
+            "transliteration_simple": "darna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भयभीत होना",
+              "transliteration_simple": "bhaybhit hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "बच्चे को कुत्ते से डरना नहीं चाहिए।",
+            "hindi_transliteration_simple": "bachche ko kutte se darna nahin chahiye.",
+            "english": "A child should not be afraid of dogs."
+          },
+          "usage_note": "डरना is the ordinary verb; भयभीत होना is a more formal phrase."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

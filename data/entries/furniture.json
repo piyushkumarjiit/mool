@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "4BB1ECF40F134A5BD5051A2626",
+  "headword": "furniture",
+  "headword_norm": "furniture",
+  "tier": 1,
+  "freq_rank": 4300,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DF64FAB1ACB633CF8434AA8D30",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0ceedb54314d5e840da0d1210a096e33b295866fb9ad855e1647d6ed89fee449",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:16.364Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:furniture#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/furniture",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "furniture",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "movable household items such as tables, chairs, and beds that make a room usable or comfortable",
+          "formal_hindi": {
+            "devanagari": "फ़र्निचर",
+            "transliteration_simple": "farnichar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फ़र्नीचर",
+              "transliteration_simple": "farnichar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सामान",
+              "roman": "saamaan",
+              "kind": "everyday",
+              "note": "Broad everyday word for household goods, including furniture."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नए घर के लिए हमने लकड़ी का फ़र्निचर खरीदा।",
+            "hindi_transliteration_simple": "naye ghar ke liye hamne lakdi ka farnichar kharida.",
+            "english": "We bought wooden furniture for the new house."
+          },
+          "usage_note": "The standard everyday Hindi term is the naturalized loanword फ़र्निचर; both spellings are common."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

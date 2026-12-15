@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "DC9DBA960FBAFC60BA1BB0BD9B",
+  "headword": "explain",
+  "headword_norm": "explain",
+  "tier": 1,
+  "freq_rank": 1325,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FE9F3315E1E5AB7764E2C2528F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e4ed72e795aacd3be7682c8a17fd1b4f101f7a2bc6162e92199af5b8fadc2ed9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:14:37.523Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:explain#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/explain",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "explain",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make something clear or easy to understand by describing it",
+          "formal_hindi": {
+            "devanagari": "समझाना",
+            "transliteration_simple": "samjhana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बताना",
+              "transliteration_simple": "batana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बतलाना",
+              "roman": "batalana",
+              "kind": "everyday",
+              "note": "Slightly more formal or literary in tone, but still common in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षक ने विद्यार्थियों को पाठ अच्छी तरह समझाया।",
+            "hindi_transliteration_simple": "shikshak ne vidyarthiyon ko paath achchhi tarah samjhaya.",
+            "english": "The teacher explained the lesson to the students well."
+          },
+          "usage_note": "The most common everyday verb for explaining or making something clear."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to give the reason or cause for something",
+          "formal_hindi": {
+            "devanagari": "कारण बताना",
+            "transliteration_simple": "karan batana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्पष्ट करना",
+              "transliteration_simple": "spasht karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वजह बताना",
+              "roman": "vajah batana",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi when asking someone to justify something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया अपनी देरी का कारण बताइए।",
+            "hindi_transliteration_simple": "kripya apni deri ka karan bataiye.",
+            "english": "Please explain the reason for your delay."
+          },
+          "usage_note": "Used when the focus is on justifying or accounting for something."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

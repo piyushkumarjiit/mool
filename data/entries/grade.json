@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "0AEFFDF2528E35A25B1AFC805F",
+  "headword": "grade",
+  "headword_norm": "grade",
+  "tier": 1,
+  "freq_rank": 1614,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5E5D08431CA112D4F5EE0B6C27",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "09514c54059df0e5a402bd4b96c92719aaab4bdd0f270b32ea70eaba49c1fdda",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:30.388Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:grade#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/grade",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "grade",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a mark or score given for schoolwork or an exam",
+          "formal_hindi": {
+            "devanagari": "अंक",
+            "transliteration_simple": "ank",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्राप्तांक",
+              "transliteration_simple": "praptank",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नंबर",
+              "roman": "number",
+              "kind": "english_loan",
+              "note": "Very common in spoken school talk."
+            },
+            {
+              "devanagari": "दर्जा",
+              "roman": "darja",
+              "kind": "everyday",
+              "note": "Used loosely for a rank or mark."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने गणित की परीक्षा में अच्छे अंक प्राप्त किए।",
+            "hindi_transliteration_simple": "usne ganit ki pariksha mein achchhe ank prapt kiye.",
+            "english": "She got good marks in the mathematics exam."
+          },
+          "usage_note": "Standard term for marks or scores in education."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a class or year level in school",
+          "formal_hindi": {
+            "devanagari": "कक्षा",
+            "transliteration_simple": "kaksha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दर्जा",
+              "transliteration_simple": "darja",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्लास",
+              "roman": "class",
+              "kind": "english_loan",
+              "note": "Common in urban speech for a school class."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेरी बहन पाँचवीं कक्षा में पढ़ती है।",
+            "hindi_transliteration_simple": "meri bahan paanchvin kaksha mein padhti hai.",
+            "english": "My sister studies in the fifth grade."
+          },
+          "usage_note": "Used for school class levels; कक्षा is the standard formal word."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a level of quality or rank on a scale",
+          "formal_hindi": {
+            "devanagari": "श्रेणी",
+            "transliteration_simple": "shreni",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दर्जा",
+              "transliteration_simple": "darja",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ग्रेड",
+              "roman": "grade",
+              "kind": "english_loan",
+              "note": "Common in product quality and job contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस चाय को उच्च श्रेणी का बताया गया है।",
+            "hindi_transliteration_simple": "is chay ko uchch shreni ka bataya gaya hai.",
+            "english": "This tea is described as being of high grade."
+          },
+          "usage_note": "Used for quality levels or ranks; श्रेणी is the standard formal term."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

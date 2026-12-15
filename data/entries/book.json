@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "9EE7BD6D97ED18792B55E21687",
+  "headword": "book",
+  "headword_norm": "book",
+  "tier": 1,
+  "freq_rank": 333,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9F0229A7A37426303C75841C75",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3dd8503e6dcfb6665a816c01176ecf68e6b151fdad40d637356450552f1ab350",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:17.477Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:book#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/book",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "book",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a bound collection of printed or written pages",
+          "formal_hindi": {
+            "devanagari": "पुस्तक",
+            "transliteration_simple": "pustak",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "किताब",
+              "transliteration_simple": "kitab",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बुक",
+              "roman": "book",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for notebooks and registers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ पर एक पुरानी पुस्तक रखी है।",
+            "hindi_transliteration_simple": "mez par ek purani pustak rakhi hai.",
+            "english": "An old book is lying on the table."
+          },
+          "usage_note": "Standard formal term for a book; किताब is equally common in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a major division of a long written work",
+          "formal_hindi": {
+            "devanagari": "खंड",
+            "transliteration_simple": "khand",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भाग",
+              "transliteration_simple": "bhag",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पार्ट",
+              "roman": "part",
+              "kind": "english_loan",
+              "note": "Often used informally for a section of a series."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस उपन्यास का दूसरा खंड अधिक रोचक है।",
+            "hindi_transliteration_simple": "is upanyas ka dusra khand adhik rochak hai.",
+            "english": "The second book of this novel is more interesting."
+          },
+          "usage_note": "Used for a volume or major section of a longer work."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to reserve in advance",
+          "formal_hindi": {
+            "devanagari": "आरक्षित करना",
+            "transliteration_simple": "aarakshit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बुक करना",
+              "transliteration_simple": "book karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आरक्षण",
+              "roman": "aarakshan",
+              "kind": "everyday",
+              "note": "Noun form commonly heard for a reservation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमने यात्रा के लिए कमरा आरक्षित कर लिया है।",
+            "hindi_transliteration_simple": "hamne yatra ke liye kamra aarakshit kar liya hai.",
+            "english": "We have booked a room for the trip."
+          },
+          "usage_note": "Formal verb phrase for reserving a seat, room, or ticket."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

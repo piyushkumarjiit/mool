@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "entry_id": "71D853306CC0DC7AF1ED199B13",
+  "headword": "page",
+  "headword_norm": "page",
+  "tier": 1,
+  "freq_rank": 756,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "36D3CA8B11F5D33299D7F8695E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "70e973164f2fa6fc3d00748e0fc09580f9ccb36ace3185e220824186b093ae3c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:01:27.743Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:page#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/page",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "page",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "one side of a sheet of paper in a book, notebook, or similar bound document",
+          "formal_hindi": {
+            "devanagari": "पृष्ठ",
+            "transliteration_simple": "prishth",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पेज",
+              "roman": "page",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech and informal writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "किताब का पहला पृष्ठ फटा हुआ था।",
+            "hindi_transliteration_simple": "kitab ka pehla prishth phata hua tha.",
+            "english": "The first page of the book was torn."
+          },
+          "usage_note": "Standard formal term for a page of a book or document; पेज is the usual spoken form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a memorable episode or period in someone's life or history",
+          "formal_hindi": {
+            "devanagari": "अध्याय",
+            "transliteration_simple": "adhyay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पन्ना",
+              "roman": "panna",
+              "kind": "everyday",
+              "note": "Used figuratively in phrases like turning a new leaf or page."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी जीवन का यह अध्याय बहुत यादगार रहा।",
+            "hindi_transliteration_simple": "uski jivan ka yah adhyay bahut yadgar raha.",
+            "english": "This chapter of his life was very memorable."
+          },
+          "usage_note": "Figurative use for a notable episode; अध्याय is the natural formal equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

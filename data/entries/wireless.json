@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "entry_id": "D1C3D0ED2E6C4241879E7E2CBC",
+  "headword": "wireless",
+  "headword_norm": "wireless",
+  "tier": 1,
+  "freq_rank": 5087,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0C5BD1799EDF684BA28A34AFD4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "946333c91d64265c4cc267e961e6dc1dd25de808908c509be4cd250436bfd5eb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:50:12.004Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:wireless#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/wireless",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "wireless",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "operating without wires or cables",
+          "formal_hindi": {
+            "devanagari": "बेतार",
+            "transliteration_simple": "betaar",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "वायरलेस",
+              "roman": "wireless",
+              "kind": "english_loan",
+              "note": "Common in everyday speech, especially for devices."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह बेतार यंत्र बिना तार के काम करता है।",
+            "hindi_transliteration_simple": "yah betaar yantra bina taar ke kaam karta hai.",
+            "english": "This wireless device works without wires."
+          },
+          "usage_note": "Standard formal adjective for devices that function without cables."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "radio communication or broadcasting",
+          "formal_hindi": {
+            "devanagari": "रेडियो",
+            "transliteration_simple": "rediyo",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बेतार संचार",
+              "transliteration_simple": "betaar sanchaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वायरलेस",
+              "roman": "wireless",
+              "kind": "english_loan",
+              "note": "Used in older or technical contexts for radio."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुराने जहाज़ बेतार संचार से संपर्क रखते थे।",
+            "hindi_transliteration_simple": "purane jahaaz betaar sanchaar se sampark rakhte the.",
+            "english": "Old ships kept in touch through wireless communication."
+          },
+          "usage_note": "In modern Hindi, रेडियो is the usual everyday term; बेतार संचार is the formal phrase."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "wireless internet or network connectivity",
+          "formal_hindi": {
+            "devanagari": "वायरलेस",
+            "transliteration_simple": "wireless",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "बेतार जाल",
+              "roman": "betaar jaal",
+              "kind": "everyday",
+              "note": "Used informally for a wireless network."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "होटल में वायरलेस की सुविधा उपलब्ध है।",
+            "hindi_transliteration_simple": "hotel mein wireless ki suvidha uplabdh hai.",
+            "english": "Wireless facility is available in the hotel."
+          },
+          "usage_note": "Naturalized loanword for Wi-Fi or wireless network access; widely used in signage and speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "85F3CC485851AC45311B509567",
+  "headword": "minute",
+  "headword_norm": "minute",
+  "tier": 1,
+  "freq_rank": 466,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D4332FDBC1444939F53BFC689A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "40f1340313198e1e72ba971da58ce4d2b72c83f0a9bf4ebecd5cb45556ec8a69",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:23.335Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:minute#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/minute",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "minute",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a unit of time equal to sixty seconds, one sixtieth of an hour",
+          "formal_hindi": {
+            "devanagari": "मिनट",
+            "transliteration_simple": "minat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क्षण",
+              "transliteration_simple": "kshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पल",
+              "roman": "pal",
+              "kind": "everyday",
+              "note": "Common in casual speech for a brief moment, though strictly a shorter unit."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया एक मिनट प्रतीक्षा करें।",
+            "hindi_transliteration_simple": "kripya ek minat pratiksha karen.",
+            "english": "Please wait for one minute."
+          },
+          "usage_note": "The naturalized loanword मिनट is the standard everyday term for the time unit; क्षण is more literary and often means a moment."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a short but unspecified period of time",
+          "formal_hindi": {
+            "devanagari": "क्षण",
+            "transliteration_simple": "kshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पल",
+              "transliteration_simple": "pal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "निमिष",
+              "roman": "nimish",
+              "kind": "everyday",
+              "note": "Literary or poetic word for a fleeting moment."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "एक क्षण रुकिए, मैं अभी आता हूँ।",
+            "hindi_transliteration_simple": "ek kshan rukiye, main abhi aata hoon.",
+            "english": "Wait a moment, I am coming right away."
+          },
+          "usage_note": "Used for an indefinite brief interval; क्षण and पल are the usual formal choices."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a formal written record of a meeting",
+          "formal_hindi": {
+            "devanagari": "कार्यवृत्त",
+            "transliteration_simple": "karyavritt",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वृत्तांत",
+              "transliteration_simple": "vrittant",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मिनट्स",
+              "roman": "minats",
+              "kind": "english_loan",
+              "note": "Common in office and committee contexts, usually in the plural."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बैठक का कार्यवृत्त सभी सदस्यों को भेजा गया।",
+            "hindi_transliteration_simple": "baithak ka karyavritt sabhi sadyon ko bheja gaya.",
+            "english": "The minutes of the meeting were sent to all members."
+          },
+          "usage_note": "In official contexts, कार्यवृत्त is the standard formal term for meeting minutes."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

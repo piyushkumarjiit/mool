@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "entry_id": "755C5BC0CA50CDBA5510C2B143",
+  "headword": "development",
+  "headword_norm": "development",
+  "tier": 1,
+  "freq_rank": 462,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "808FD37B36C4404510D2AE3583",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1cb37d65c40d6b377dc353a646f65fe858931489cbd7eb361e3e74859db0332b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:16.615Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:development#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/development",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "development",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the process of growth, progress, or gradual change toward a better or more advanced state",
+          "formal_hindi": {
+            "devanagari": "विकास",
+            "transliteration_simple": "vikas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उन्नति",
+              "transliteration_simple": "unnati",
+              "gender": "f"
+            },
+            {
+              "devanagari": "संवर्धन",
+              "transliteration_simple": "samvardhan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डेवलपमेंट",
+              "roman": "development",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for projects and progress."
+            },
+            {
+              "devanagari": "तरक्की",
+              "roman": "tarakki",
+              "kind": "everyday",
+              "note": "Everyday spoken word for personal or social progress."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "देश के विकास के लिए शिक्षा बहुत आवश्यक है।",
+            "hindi_transliteration_simple": "desh ke vikas ke liye shiksha bahut aavashyak hai.",
+            "english": "Education is very essential for the development of the country."
+          },
+          "usage_note": "The standard formal term for general growth and progress; widely used in official and everyday contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a planned project or piece of work, especially one involving buildings or land",
+          "formal_hindi": {
+            "devanagari": "परियोजना",
+            "transliteration_simple": "pariyojana",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विकास कार्य",
+              "transliteration_simple": "vikas kary",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डेवलपमेंट",
+              "roman": "development",
+              "kind": "english_loan",
+              "note": "Frequently used for housing and construction projects."
+            },
+            {
+              "devanagari": "प्रोजेक्ट",
+              "roman": "project",
+              "kind": "english_loan",
+              "note": "Common in business and construction talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगर में नई आवास परियोजना का कार्य शुरू हो गया है।",
+            "hindi_transliteration_simple": "nagar mein nayi aavas pariyojana ka kary shuru ho gaya hai.",
+            "english": "Work on the new housing development in the city has begun."
+          },
+          "usage_note": "Used for a planned project, especially housing or land development; परियोजना is the standard formal word."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

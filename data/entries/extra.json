@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "C2F9D2167EC287248CC546F41F",
+  "headword": "extra",
+  "headword_norm": "extra",
+  "tier": 1,
+  "freq_rank": 1080,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "46031C430B3324A3CAC81B2A7F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "110d97438d411537dd5303e1efb3369162bf6c90d3bb8edb4051de353a74b8b7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:10:31.160Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:extra#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/extra",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "extra",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "additional or more than what is usual or expected",
+          "formal_hindi": {
+            "devanagari": "अतिरिक्त",
+            "transliteration_simple": "atirikt",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधिक",
+              "transliteration_simple": "adhik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्स्ट्रा",
+              "roman": "extra",
+              "kind": "english_loan",
+              "note": "Common in informal speech, especially for extra charges or items."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस काम के लिए अतिरिक्त समय चाहिए।",
+            "hindi_transliteration_simple": "is kaam ke liye atirikt samay chahiye.",
+            "english": "Extra time is needed for this work."
+          },
+          "usage_note": "Standard formal term for additional or surplus; widely used in official and everyday contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an additional item or amount beyond what is usual or required",
+          "formal_hindi": {
+            "devanagari": "अतिरिक्त वस्तु",
+            "transliteration_simple": "atirikt vastu",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधिशेष",
+              "transliteration_simple": "adhishesh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्स्ट्रा",
+              "roman": "extra",
+              "kind": "english_loan",
+              "note": "Frequently used for an extra item or additional charge."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुकानदार ने अतिरिक्त वस्तु के लिए अलग शुल्क लिया।",
+            "hindi_transliteration_simple": "dukandaar ne atirikt vastu ke liye alag shulk liya.",
+            "english": "The shopkeeper charged separately for the extra item."
+          },
+          "usage_note": "Used when referring to an additional item or surplus amount; अधिशेष is more formal and often financial."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

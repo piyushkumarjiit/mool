@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "entry_id": "B7E5B75010BB39FD7FFFFF3B81",
+  "headword": "taxi",
+  "headword_norm": "taxi",
+  "tier": 1,
+  "freq_rank": 5181,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "14552FC4959A738DF656779E66",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f3d8f658e93cc4c8f65edce7a2989613659021fe629f43674d915f2bfe8504cc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:48:48.332Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:taxi#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/taxi",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "taxi",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a car that can be hired for a single journey, usually with a meter that calculates the fare",
+          "formal_hindi": {
+            "devanagari": "टैक्सी",
+            "transliteration_simple": "taiksi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "हमने स्टेशन से टैक्सी ली और सीधे घर पहुँचे।",
+            "hindi_transliteration_simple": "hamne steshan se taiksi li aur seedhe ghar pahunche.",
+            "english": "We took a taxi from the station and reached home directly."
+          },
+          "usage_note": "Established naturalized loanword; the standard everyday Hindi term for a hired car."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

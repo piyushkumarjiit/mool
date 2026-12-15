@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "EFC6B352351E5BC61921D5C60B",
+  "headword": "use",
+  "headword_norm": "use",
+  "tier": 1,
+  "freq_rank": 145,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "76AC4108A7CC55879640597C14",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "98eba66e31198146210650cc3ae0ecac68b9efbaaa5c3c04bee852d4064b8087",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:51:11.582Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:use#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/use",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "use",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of employing something for a purpose",
+          "formal_hindi": {
+            "devanagari": "उपयोग",
+            "transliteration_simple": "upyog",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रयोग",
+              "transliteration_simple": "prayog",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इस्तेमाल",
+              "roman": "istemal",
+              "kind": "everyday",
+              "note": "Very common in everyday speech, especially in northern India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस औजार का उपयोग बहुत सरल है।",
+            "hindi_transliteration_simple": "is aujar ka upyog bahut saral hai.",
+            "english": "The use of this tool is very simple."
+          },
+          "usage_note": "Standard formal noun for the act of using something; 'प्रयोग' is equally common in formal contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a purpose or point in doing something; usefulness",
+          "formal_hindi": {
+            "devanagari": "प्रयोजन",
+            "transliteration_simple": "prayojan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपयोगिता",
+              "transliteration_simple": "upyogita",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फायदा",
+              "roman": "fayda",
+              "kind": "everyday",
+              "note": "Common everyday word for benefit or usefulness."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पुरानी किताब का अब कोई प्रयोजन नहीं रहा।",
+            "hindi_transliteration_simple": "is purani kitab ka ab koi prayojan nahin raha.",
+            "english": "This old book no longer has any use."
+          },
+          "usage_note": "Used for the sense of purpose or point; 'उपयोगिता' emphasizes usefulness."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

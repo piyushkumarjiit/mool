@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "3B751DDD4889833ABE0DE2DD84",
+  "headword": "ball",
+  "headword_norm": "ball",
+  "tier": 1,
+  "freq_rank": 923,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F463E3EC3E1B720B30D8786EDD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4d296e2c1e69860517cd2c44be2ae331ee2a7ec197bb60d1a0de46767219bd7e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:01.488Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ball#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ball",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ball",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a round object used in games and sports",
+          "formal_hindi": {
+            "devanagari": "गेंद",
+            "transliteration_simple": "gend",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कंदुक",
+              "transliteration_simple": "kanduk",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बॉल",
+              "roman": "ball",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for sports equipment."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे मैदान में गेंद से खेल रहे हैं।",
+            "hindi_transliteration_simple": "bachche maidan mein gend se khel rahe hain.",
+            "english": "The children are playing with a ball in the field."
+          },
+          "usage_note": "The standard everyday word for a ball used in play or sports."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a spherical or rounded mass of any material",
+          "formal_hindi": {
+            "devanagari": "गोला",
+            "transliteration_simple": "gola",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "गोली",
+              "roman": "goli",
+              "kind": "everyday",
+              "note": "Used for small round objects such as pills or pellets."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने आटे का गोला बनाया।",
+            "hindi_transliteration_simple": "usne aate ka gola banaya.",
+            "english": "She made a ball of dough."
+          },
+          "usage_note": "Used for a rounded lump or sphere of material, not for sports equipment."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

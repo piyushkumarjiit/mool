@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "entry_id": "1A8B076F69B910B69BE29E0216",
+  "headword": "kettle",
+  "headword_norm": "kettle",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "991EDB6995CEECA5A9C4D666BC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d5fc1648f4cc384e54b1dd7297f4cb05a9c5341168e0816f31bc7851628bc8fc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:04.152Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:kettle#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/kettle",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "kettle",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a metal vessel with a lid and spout, used for boiling water",
+          "formal_hindi": {
+            "devanagari": "केतली",
+            "transliteration_simple": "ketali",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कैटल",
+              "roman": "kaitl",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for an electric kettle."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चाय बनाने के लिए केतली में पानी उबालो।",
+            "hindi_transliteration_simple": "chay banane ke liye ketali mein pani ubalo.",
+            "english": "Boil water in the kettle to make tea."
+          },
+          "usage_note": "The standard everyday Hindi word for a kettle; the English loan is also common for electric models."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the amount of liquid that a kettle holds",
+          "formal_hindi": {
+            "devanagari": "केतली भर",
+            "transliteration_simple": "ketali bhar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने एक केतली भर पानी गरम किया।",
+            "hindi_transliteration_simple": "usne ek ketali bhar pani garam kiya.",
+            "english": "He heated a kettleful of water."
+          },
+          "usage_note": "Expressed naturally as a measure phrase rather than a single noun."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

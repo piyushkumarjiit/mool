@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "0154D879300EF0E69F1EBE39C1",
+  "headword": "mean",
+  "headword_norm": "mean",
+  "tier": 1,
+  "freq_rank": 256,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1ED01D3465AF47BC0505820FDE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1a46051e3d478a5d9ab4dc725c4f9c2de6f247a1d657eb7286e15d606ebb25d7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:53:00.670Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mean#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mean",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mean",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to intend or have as one's purpose",
+          "formal_hindi": {
+            "devanagari": "अर्थ होना",
+            "transliteration_simple": "arth hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तात्पर्य होना",
+              "transliteration_simple": "tatparya hona",
+              "gender": null
+            },
+            {
+              "devanagari": "अर्थ लगाना",
+              "transliteration_simple": "arth lagana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चाहना",
+              "roman": "chahna",
+              "kind": "everyday",
+              "note": "Common spoken verb for wanting or intending."
+            },
+            {
+              "devanagari": "मतलब होना",
+              "roman": "matlab hona",
+              "kind": "everyday",
+              "note": "Very frequent in conversation for 'to mean'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस वाक्य का अर्थ होना यही है कि वह देर से आएगा।",
+            "hindi_transliteration_simple": "is vakya ka arth hona yahi hai ki vah der se aayega.",
+            "english": "The meaning of this sentence is that he will come late."
+          },
+          "usage_note": "Used for expressing intention or significance; the everyday 'मतलब होना' is more conversational."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the average or middle value of a set of numbers",
+          "formal_hindi": {
+            "devanagari": "औसत",
+            "transliteration_simple": "ausat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "औसत राशि",
+              "transliteration_simple": "ausat rashi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मीन",
+              "roman": "mean",
+              "kind": "english_loan",
+              "note": "Used in statistics and mathematics contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इन संख्याओं का औसत निकालना आसान है।",
+            "hindi_transliteration_simple": "in sankhyaon ka ausat nikalna aasan hai.",
+            "english": "Finding the average of these numbers is easy."
+          },
+          "usage_note": "Standard mathematical term; 'औसत' is the everyday word for average."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

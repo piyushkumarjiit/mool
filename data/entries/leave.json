@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "549E87D83163393946E25452E7",
+  "headword": "leave",
+  "headword_norm": "leave",
+  "tier": 1,
+  "freq_rank": 202,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B41C64A79C5ECDE19292659BDE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e2e87a9da003b04a7f030d99ca04992d9b7698b6c844be512a76485e1a03e292",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:52:04.879Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:leave#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/leave",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "leave",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to go away from a place or person",
+          "formal_hindi": {
+            "devanagari": "छोड़ना",
+            "transliteration_simple": "chhodna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अलग होना",
+              "transliteration_simple": "alag hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चला जाना",
+              "roman": "chala jaana",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for departing."
+            },
+            {
+              "devanagari": "निकलना",
+              "roman": "nikalna",
+              "kind": "everyday",
+              "note": "Often used for setting out or leaving a place."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह सुबह जल्दी घर छोड़कर चला गया।",
+            "hindi_transliteration_simple": "vah subah jaldi ghar chhodkar chala gaya.",
+            "english": "He left home early in the morning."
+          },
+          "usage_note": "Standard verb for departing from a place; often paired with a destination or source."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "authorized time off from work or duty",
+          "formal_hindi": {
+            "devanagari": "अवकाश",
+            "transliteration_simple": "avkash",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छुट्टी",
+              "transliteration_simple": "chhutti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लीव",
+              "roman": "leave",
+              "kind": "english_loan",
+              "note": "Common in office and school contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बीमारी के कारण दो दिन का अवकाश लिया।",
+            "hindi_transliteration_simple": "usne bimari ke karan do din ka avkash liya.",
+            "english": "He took two days of leave because of illness."
+          },
+          "usage_note": "अवकाश is the formal term; छुट्टी is the everyday equivalent."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to let something remain in a particular state or place",
+          "formal_hindi": {
+            "devanagari": "रहने देना",
+            "transliteration_simple": "rahne dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छोड़ देना",
+              "transliteration_simple": "chhod dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "छोड़ना",
+              "roman": "chhodna",
+              "kind": "everyday",
+              "note": "Used in everyday speech for leaving something as it is."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया दरवाजा खुला रहने दें।",
+            "hindi_transliteration_simple": "kripya darvaja khula rahne den.",
+            "english": "Please leave the door open."
+          },
+          "usage_note": "Used with a state or condition to mean allowing something to remain."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

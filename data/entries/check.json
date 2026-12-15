@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "entry_id": "DD3F04F6A3CA2C3C16FA680DB6",
+  "headword": "check",
+  "headword_norm": "check",
+  "tier": 1,
+  "freq_rank": 461,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AB1872B446AD6A9FB46CC0CCC8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c73b0e2d26174a2f395eb414a1ae525c23bd0ad797a73bff8017d99be9332bd8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:16.162Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:check#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/check",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "check",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an inspection or examination to verify something",
+          "formal_hindi": {
+            "devanagari": "जाँच",
+            "transliteration_simple": "jaanch",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परीक्षण",
+              "transliteration_simple": "parikshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चेक",
+              "roman": "check",
+              "kind": "english_loan",
+              "note": "Common in urban speech for verification."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया दस्तावेज़ों की जाँच कर लें।",
+            "hindi_transliteration_simple": "kripya dastavezon ki jaanch kar len.",
+            "english": "Please check the documents."
+          },
+          "usage_note": "Standard everyday term for verification or inspection."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a written order to a bank to pay a sum of money",
+          "formal_hindi": {
+            "devanagari": "चेक",
+            "transliteration_simple": "chek",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने दुकानदार को चेक दिया।",
+            "hindi_transliteration_simple": "usne dukandar ko chek diya.",
+            "english": "He gave the shopkeeper a check."
+          },
+          "usage_note": "Naturalized loanword used universally in banking."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a mark used to indicate correctness or approval",
+          "formal_hindi": {
+            "devanagari": "सही का निशान",
+            "transliteration_simple": "sahi ka nishan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टिक",
+              "transliteration_simple": "tik",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चेक मार्क",
+              "roman": "check mark",
+              "kind": "english_loan",
+              "note": "Common in schools and forms."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सही उत्तर पर सही का निशान लगाएँ।",
+            "hindi_transliteration_simple": "sahi uttar par sahi ka nishan lagayen.",
+            "english": "Put a check mark on the correct answer."
+          },
+          "usage_note": "Everyday term for a tick or approval mark."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

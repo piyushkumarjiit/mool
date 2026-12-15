@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "FFC0E7441D7BDB7203CA484AD9",
+  "headword": "report",
+  "headword_norm": "report",
+  "tier": 1,
+  "freq_rank": 455,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DA42C1B7751E65D748093499A0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "bba7f9d4f71de915643537628847c0738f1dd2407b5d223b563d7a58cf2e1112",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:48:00.329Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:report#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/report",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "report",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a written or spoken account of an event, situation, or investigation",
+          "formal_hindi": {
+            "devanagari": "प्रतिवेदन",
+            "transliteration_simple": "prativedan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रिपोर्ट",
+              "transliteration_simple": "riport",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रपट",
+              "roman": "rapat",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, especially for news or police reports."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समिति ने अपना प्रतिवेदन सरकार को सौंप दिया।",
+            "hindi_transliteration_simple": "samiti ne apna prativedan sarkar ko saump diya.",
+            "english": "The committee submitted its report to the government."
+          },
+          "usage_note": "प्रतिवेदन is the formal term for an official or written report; रिपोर्ट is widely used in everyday and media contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to give an account of an event or incident to someone",
+          "formal_hindi": {
+            "devanagari": "सूचित करना",
+            "transliteration_simple": "suchit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विवरण देना",
+              "transliteration_simple": "vivaran dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिपोर्ट करना",
+              "roman": "riport karna",
+              "kind": "english_loan",
+              "note": "Very common in spoken and media Hindi."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस को घटना के बारे में सूचित किया गया।",
+            "hindi_transliteration_simple": "pulis ko ghatna ke baare mein suchit kiya gaya.",
+            "english": "The police were informed of the incident."
+          },
+          "usage_note": "In formal Hindi, the verb is usually expressed with सूचित करना or विवरण देना rather than a direct verb form of प्रतिवेदन."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a formal record of a student's progress or performance",
+          "formal_hindi": {
+            "devanagari": "प्रगति पत्र",
+            "transliteration_simple": "pragati patra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रिपोर्ट कार्ड",
+              "transliteration_simple": "riport kard",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिपोर्ट",
+              "roman": "riport",
+              "kind": "english_loan",
+              "note": "Common shorthand in schools and colleges."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षक ने छात्र को उसका प्रगति पत्र दिखाया।",
+            "hindi_transliteration_simple": "shikshak ne chhatra ko uska pragati patra dikhaya.",
+            "english": "The teacher showed the student his progress report."
+          },
+          "usage_note": "प्रगति पत्र is the standard formal term for a school report card; रिपोर्ट कार्ड is also widely used."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

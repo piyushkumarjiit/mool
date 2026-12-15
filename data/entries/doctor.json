@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "687427B79AE1D4DF6F15C4D8D9",
+  "headword": "doctor",
+  "headword_norm": "doctor",
+  "tier": 1,
+  "freq_rank": 1292,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2868CA5A8CA8B516B654B38F18",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9f0acd409acb4d9bca1aa4fb1d9e1fadbbe3e80f70901d1c00f33ea3fc85a0f7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:14:02.790Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:doctor#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/doctor",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "doctor",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person trained and licensed to treat sick or injured people; a physician",
+          "formal_hindi": {
+            "devanagari": "चिकित्सक",
+            "transliteration_simple": "chikitsak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चिकित्सा शास्त्री",
+              "transliteration_simple": "chikitsa shastri",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डॉक्टर",
+              "roman": "doctor",
+              "kind": "english_loan",
+              "note": "The most common spoken word for a doctor across India."
+            },
+            {
+              "devanagari": "वैद्य",
+              "roman": "vaidya",
+              "kind": "everyday",
+              "note": "Traditional term still used for a physician, especially in Ayurvedic contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बुखार होने पर उसने चिकित्सक से परामर्श लिया।",
+            "hindi_transliteration_simple": "bukhar hone par usne chikitsak se paramarsh liya.",
+            "english": "When he had a fever, he consulted a doctor."
+          },
+          "usage_note": "Standard formal term for a medical practitioner; the loanword डॉक्टर dominates everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who holds the highest academic degree from a university",
+          "formal_hindi": {
+            "devanagari": "डॉक्टर",
+            "transliteration_simple": "doctor",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने विश्वविद्यालय से डॉक्टर की उपाधि प्राप्त की।",
+            "hindi_transliteration_simple": "usne vishvavidyalay se doctor ki upadhi prapt ki.",
+            "english": "He obtained a doctoral degree from the university."
+          },
+          "usage_note": "Used for holders of a doctorate (Ph.D., etc.); the same loanword serves both the medical and academic senses."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

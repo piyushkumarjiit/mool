@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "8922A4315C7CD08057A9234AE1",
+  "headword": "activity",
+  "headword_norm": "activity",
+  "tier": 1,
+  "freq_rank": 1251,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "49A10DBE621990E0359B76650E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "37b843800e4382641c93eac9ea92cf2d1be88e8cb22294e54b13c404b7ba89f7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:13:13.161Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:activity#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/activity",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "activity",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the state of being active or busy; the quality of doing things",
+          "formal_hindi": {
+            "devanagari": "सक्रियता",
+            "transliteration_simple": "sakriyata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क्रियाशीलता",
+              "transliteration_simple": "kriyashilta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्टिविटी",
+              "roman": "activity",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially in school and office contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चों में सक्रियता बढ़ाने के लिए खेल ज़रूरी हैं।",
+            "hindi_transliteration_simple": "bachchon mein sakriyata badhane ke liye khel zaroori hain.",
+            "english": "Games are necessary to increase activity in children."
+          },
+          "usage_note": "Used for the general quality or state of being active, not for a specific event."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "something that a person does, especially for work, study, or recreation",
+          "formal_hindi": {
+            "devanagari": "गतिविधि",
+            "transliteration_simple": "gatividhi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कार्यकलाप",
+              "transliteration_simple": "karyakalap",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्टिविटी",
+              "roman": "activity",
+              "kind": "english_loan",
+              "note": "Very common in schools, offices, and event announcements."
+            },
+            {
+              "devanagari": "हरकत",
+              "roman": "harkat",
+              "kind": "everyday",
+              "note": "Spoken word for a movement or action, often informal."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यालय में सांस्कृतिक गतिविधि का आयोजन किया गया।",
+            "hindi_transliteration_simple": "vidyalay mein sanskritik gatividhi ka ayojan kiya gaya.",
+            "english": "A cultural activity was organized at the school."
+          },
+          "usage_note": "The standard term for an organized or purposeful activity; कार्यकलाप is common in official and educational writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

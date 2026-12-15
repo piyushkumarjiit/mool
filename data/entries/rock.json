@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "5EC27E78BB827B91506693A973",
+  "headword": "rock",
+  "headword_norm": "rock",
+  "tier": 1,
+  "freq_rank": 963,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "566D26E0CB99A116019BC0CD6B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b5ead21a5e699781ac0e305aeeb5284c650b77477eb4cd3a3aa5070c5f368c1f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:32.999Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rock#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rock",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rock",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large natural mass of stone, especially one projecting from the ground or water",
+          "formal_hindi": {
+            "devanagari": "चट्टान",
+            "transliteration_simple": "chattan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पाषाण",
+              "transliteration_simple": "pashan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पत्थर",
+              "roman": "patthar",
+              "kind": "everyday",
+              "note": "The most common everyday word for stone or rock."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नदी के किनारे एक बड़ी चट्टान खड़ी है।",
+            "hindi_transliteration_simple": "nadi ke kinare ek badi chattan khadi hai.",
+            "english": "A large rock stands by the riverbank."
+          },
+          "usage_note": "Standard formal term for a large rock or cliff-like mass; पत्थर is the everyday spoken word."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the solid mineral material that forms part of the earth's surface",
+          "formal_hindi": {
+            "devanagari": "शिला",
+            "transliteration_simple": "shila",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पाषाण",
+              "transliteration_simple": "pashan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पत्थर",
+              "roman": "patthar",
+              "kind": "everyday",
+              "note": "Common in everyday speech for rock material."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पहाड़ी की शिला बहुत कठोर है।",
+            "hindi_transliteration_simple": "is pahadi ki shila bahut kathor hai.",
+            "english": "The rock of this hill is very hard."
+          },
+          "usage_note": "Used for rock as geological material; शिला is formal and common in written Hindi."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

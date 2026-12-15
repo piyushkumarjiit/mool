@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "F1C97022760E996CFE1330E374",
+  "headword": "way",
+  "headword_norm": "way",
+  "tier": 1,
+  "freq_rank": 98,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3190FCABA37099594B5D8E797E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f3707dad4eddd9f2217f633d7a0da930de62087f42b92e54be03dffd52f35c6f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:50:50.288Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:way#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/way",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "way",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a method or manner of doing something",
+          "formal_hindi": {
+            "devanagari": "उपाय",
+            "transliteration_simple": "upay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तरीका",
+              "transliteration_simple": "tarika",
+              "gender": "m"
+            },
+            {
+              "devanagari": "विधि",
+              "transliteration_simple": "vidhi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ढंग",
+              "roman": "dhang",
+              "kind": "everyday",
+              "note": "Common in casual speech for manner or style."
+            },
+            {
+              "devanagari": "जुगत",
+              "roman": "jugat",
+              "kind": "everyday",
+              "note": "Informal, often for a clever or makeshift method."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस समस्या का कोई सरल उपाय बताइए।",
+            "hindi_transliteration_simple": "is samasya ka koi saral upay bataiye.",
+            "english": "Tell me a simple way to solve this problem."
+          },
+          "usage_note": "Standard formal term for a means or method; common in both speech and writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a road, route, or path leading from one place to another",
+          "formal_hindi": {
+            "devanagari": "मार्ग",
+            "transliteration_simple": "marg",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रास्ता",
+              "transliteration_simple": "raasta",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "राह",
+              "roman": "raah",
+              "kind": "everyday",
+              "note": "Common in everyday and literary speech for a path or route."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह मार्ग सीधे बाज़ार तक जाता है।",
+            "hindi_transliteration_simple": "yah marg seedhe bazaar tak jata hai.",
+            "english": "This route goes straight to the market."
+          },
+          "usage_note": "Formal term for a road or route; रास्ता is the more conversational equivalent."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a roughly defined area or direction",
+          "formal_hindi": {
+            "devanagari": "दिशा",
+            "transliteration_simple": "disha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ओर",
+              "transliteration_simple": "or",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तरफ़",
+              "roman": "taraf",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for direction or side."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह उसी दिशा में चला गया।",
+            "hindi_transliteration_simple": "vah usi disha mein chala gaya.",
+            "english": "He went off in that direction."
+          },
+          "usage_note": "Used for direction or general area; तरफ़ is the everyday spoken form."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

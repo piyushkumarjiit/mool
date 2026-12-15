@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "61C7E8C97839007A102EB2DA39",
+  "headword": "true",
+  "headword_norm": "true",
+  "tier": 1,
+  "freq_rank": 370,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C71ECE8E1CF663A8C27890EDC9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "80cfe250a1bd4c444cdb333af7ae7ca34db881eb495004f72aaf09af2cf668c8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:53.614Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:true#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/true",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "true",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "conforming to fact or reality; factually correct",
+          "formal_hindi": {
+            "devanagari": "सत्य",
+            "transliteration_simple": "satya",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सच्चा",
+              "transliteration_simple": "sachcha",
+              "gender": null
+            },
+            {
+              "devanagari": "यथार्थ",
+              "transliteration_simple": "yatharth",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सच",
+              "roman": "sach",
+              "kind": "everyday",
+              "note": "The most common spoken word for 'true' in everyday conversation."
+            },
+            {
+              "devanagari": "सही",
+              "roman": "sahi",
+              "kind": "everyday",
+              "note": "Frequently used to mean 'correct' or 'right' in casual speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह कथन पूर्णतः सत्य है।",
+            "hindi_transliteration_simple": "yah kathan purnatah satya hai.",
+            "english": "This statement is completely true."
+          },
+          "usage_note": "Standard formal term for truth or factual correctness; common in writing and formal speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "accurate or exact; conforming to a rule or standard",
+          "formal_hindi": {
+            "devanagari": "सही",
+            "transliteration_simple": "sahi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ठीक",
+              "transliteration_simple": "thik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बिल्कुल सही",
+              "roman": "bilkul sahi",
+              "kind": "everyday",
+              "note": "Common emphatic phrase meaning 'exactly right'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका उत्तर सही था।",
+            "hindi_transliteration_simple": "uska uttar sahi tha.",
+            "english": "His answer was correct."
+          },
+          "usage_note": "Used for correctness or accuracy in answers, measurements, and judgments."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

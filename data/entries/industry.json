@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "5686F914462519F2F154822794",
+  "headword": "industry",
+  "headword_norm": "industry",
+  "tier": 1,
+  "freq_rank": 624,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "209C29D3137945D20BA709FA9E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6ca7afabd3ac90af1cedc74d48b33b2acfb82ff4be5d168caae5f71ce8cdbf26",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:59:11.799Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:industry#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/industry",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "industry",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the businesses of a particular type considered as a whole; a branch of trade or manufacturing",
+          "formal_hindi": {
+            "devanagari": "उद्योग",
+            "transliteration_simple": "udyog",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्यम",
+              "transliteration_simple": "udyam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंडस्ट्री",
+              "roman": "industry",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for entertainment or film industries."
+            },
+            {
+              "devanagari": "उद्योग-धंधा",
+              "roman": "udyog-dhandha",
+              "kind": "everyday",
+              "note": "Colloquial compound used for business and industry collectively."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भारत में सूचना प्रौद्योगिकी उद्योग तेज़ी से बढ़ रहा है।",
+            "hindi_transliteration_simple": "bharat mein suchna praudyogiki udyog tezi se badh raha hai.",
+            "english": "The information technology industry is growing rapidly in India."
+          },
+          "usage_note": "The standard formal term for a branch of trade or manufacturing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the sector of the economy consisting of large-scale production of goods",
+          "formal_hindi": {
+            "devanagari": "उद्योग",
+            "transliteration_simple": "udyog",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "इंडस्ट्री",
+              "roman": "industry",
+              "kind": "english_loan",
+              "note": "Frequently used in news and business talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने उद्योग के विकास के लिए नई योजना शुरू की।",
+            "hindi_transliteration_simple": "sarkar ne udyog ke vikas ke liye nayi yojana shuru ki.",
+            "english": "The government launched a new scheme for the development of industry."
+          },
+          "usage_note": "Used in the broad economic sense of industrial production as opposed to services."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "steady, persistent effort or hard work",
+          "formal_hindi": {
+            "devanagari": "परिश्रम",
+            "transliteration_simple": "parishram",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्यम",
+              "transliteration_simple": "udyam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मेहनत",
+              "roman": "mehnat",
+              "kind": "everyday",
+              "note": "The most common everyday word for hard work."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सफलता के लिए निरंतर परिश्रम आवश्यक है।",
+            "hindi_transliteration_simple": "safalta ke liye nirantar parishram avashyak hai.",
+            "english": "Persistent hard work is necessary for success."
+          },
+          "usage_note": "This sense of diligent effort is less common in modern usage than the business sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

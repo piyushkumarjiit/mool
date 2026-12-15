@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "1CF0BAA8990BF9F6D7ED484144",
+  "headword": "uniform",
+  "headword_norm": "uniform",
+  "tier": 1,
+  "freq_rank": 4052,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8323B06C66AB54E3F8182A18EF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e529a14ca6ff98ca15c3f88016c495e022e00dbddd62b8d7f883cf3079604cca",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:49:36.334Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:uniform#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/uniform",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "uniform",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a distinctive outfit worn by members of a group, such as schoolchildren or police",
+          "formal_hindi": {
+            "devanagari": "गणवेश",
+            "transliteration_simple": "ganvesh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिच्छद",
+              "transliteration_simple": "parichchhad",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वर्दी",
+              "roman": "vardi",
+              "kind": "everyday",
+              "note": "Very common in speech, especially for a police or security uniform."
+            },
+            {
+              "devanagari": "यूनिफार्म",
+              "roman": "uniform",
+              "kind": "english_loan",
+              "note": "Widely used in schools and offices."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यालय के सभी विद्यार्थी गणवेश पहनते हैं।",
+            "hindi_transliteration_simple": "vidyalay ke sabhi vidyarthi ganvesh pahante hain.",
+            "english": "All the students at the school wear a uniform."
+          },
+          "usage_note": "गणवेश is the standard formal term for an institutional uniform; वर्दी is the everyday spoken word, especially for police or security dress."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "the same in all parts or cases; not varying",
+          "formal_hindi": {
+            "devanagari": "एकरूप",
+            "transliteration_simple": "ekroop",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समान",
+              "transliteration_simple": "samaan",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक जैसा",
+              "roman": "ek jaisa",
+              "kind": "everyday",
+              "note": "Common spoken way to say that things are alike or the same."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस कपड़े का रंग पूरे टुकड़े में एकरूप है।",
+            "hindi_transliteration_simple": "is kapde ka rang poore tukde mein ekroop hai.",
+            "english": "The colour of this cloth is uniform throughout the piece."
+          },
+          "usage_note": "Used for things that are the same throughout or follow one standard; समान is a broader synonym."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

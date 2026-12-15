@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "F99B11F62AB4778F7DB4A72FD4",
+  "headword": "file",
+  "headword_norm": "file",
+  "tier": 1,
+  "freq_rank": 1778,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A8F6EF0DC2C5A842941ADA1ED3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ea8ff3215056a8fd653516bd4d4eb08097a9f2fdf11c173c661605e6e7211f2e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:11.703Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:file#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/file",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "file",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a folder or collection of papers kept together for record",
+          "formal_hindi": {
+            "devanagari": "फाइल",
+            "transliteration_simple": "phail",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संचिका",
+              "transliteration_simple": "sanchika",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़ाइल",
+              "roman": "faail",
+              "kind": "everyday",
+              "note": "Common spelling with nuqta in spoken and written Hindi."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया मेरी फाइल मेज पर रख दीजिए।",
+            "hindi_transliteration_simple": "kripya meri phail mez par rakh dijiye.",
+            "english": "Please put my file on the desk."
+          },
+          "usage_note": "Standard term for a paper file or folder; संचिका is the formal administrative alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a named collection of data stored on a computer",
+          "formal_hindi": {
+            "devanagari": "संचिका",
+            "transliteration_simple": "sanchika",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फाइल",
+              "transliteration_simple": "phail",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़ाइल",
+              "roman": "faail",
+              "kind": "everyday",
+              "note": "Everyday spoken form in computer contexts."
+            },
+            {
+              "devanagari": "डेटाफाइल",
+              "roman": "detafaail",
+              "kind": "english_loan",
+              "note": "Occasional technical loanword for a data file."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने संचिका का नाम बदल दिया।",
+            "hindi_transliteration_simple": "usne sanchika ka naam badal diya.",
+            "english": "He changed the name of the file."
+          },
+          "usage_note": "संचिका is the preferred formal computing term; फाइल is widely understood in everyday speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to submit a document formally, as to an office or court",
+          "formal_hindi": {
+            "devanagari": "दाखिल करना",
+            "transliteration_simple": "dakhil karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दायर करना",
+              "transliteration_simple": "dayar karna",
+              "gender": null
+            },
+            {
+              "devanagari": "दर्ज करना",
+              "transliteration_simple": "darj karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फाइल करना",
+              "roman": "phail karna",
+              "kind": "everyday",
+              "note": "Common colloquial verb for submitting paperwork."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अदालत में अपना आवेदन दाखिल किया।",
+            "hindi_transliteration_simple": "usne adalat mein apna aavedan dakhil kiya.",
+            "english": "He filed his application in court."
+          },
+          "usage_note": "Used for formal submission of documents; दाखिल करना and दायर करना are standard in official and legal contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

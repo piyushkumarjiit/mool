@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "58DB94323A677B6F214EB8AE80",
+  "headword": "printer",
+  "headword_norm": "printer",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "70DC5850689939E8E44919CE4F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d3c09d021d8b6c6d8247b0307867f8aa97e1e41d88e9f735612f0a48dc3d5dda",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:40.131Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:printer#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/printer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "printer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a device connected to a computer that prints text or images onto paper",
+          "formal_hindi": {
+            "devanagari": "प्रिंटर",
+            "transliteration_simple": "printar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मुद्रक",
+              "transliteration_simple": "mudrak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "छापनेवाला यंत्र",
+              "roman": "chhapnevala yantra",
+              "kind": "everyday",
+              "note": "Descriptive phrase sometimes used in speech for a printing device."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कागज़ फँसने के कारण प्रिंटर ने काम करना बंद कर दिया।",
+            "hindi_transliteration_simple": "kagaz phansne ke karan printar ne kaam karna band kar diya.",
+            "english": "The printer stopped working because the paper got jammed."
+          },
+          "usage_note": "The naturalized loanword प्रिंटर is the usual everyday and formal term for a computer printer; मुद्रक is a more traditional formal equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person or business that prints books, newspapers, or other material",
+          "formal_hindi": {
+            "devanagari": "मुद्रक",
+            "transliteration_simple": "mudrak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "प्रिंटर",
+              "roman": "printar",
+              "kind": "english_loan",
+              "note": "Common in urban speech for the owner or operator of a printing press."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पुस्तक का मुद्रक नगर का एक पुराना प्रतिष्ठान है।",
+            "hindi_transliteration_simple": "is pustak ka mudrak nagar ka ek purana pratishthan hai.",
+            "english": "The printer of this book is an old establishment in the city."
+          },
+          "usage_note": "मुद्रक is the standard formal word for a person or firm that prints publications; it also covers the operator of a printing press."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

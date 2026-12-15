@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "C599D0997C08508455D73B3B81",
+  "headword": "train",
+  "headword_norm": "train",
+  "tier": 1,
+  "freq_rank": 652,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8CFF57F4830818E0DFB0B640FE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c9ce8feef6c5e8334d9e77b409592d628bdd260155a0885ed86e08fd5f7554a0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:49:22.920Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:train#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/train",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "train",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a connected series of railway carriages pulled by an engine for carrying passengers or goods",
+          "formal_hindi": {
+            "devanagari": "रेलगाड़ी",
+            "transliteration_simple": "relgadi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गाड़ी",
+              "transliteration_simple": "gadi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्रेन",
+              "roman": "train",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech across India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रेलगाड़ी स्टेशन पर समय पर पहुँची।",
+            "hindi_transliteration_simple": "relgadi station par samay par pahunchi.",
+            "english": "The train reached the station on time."
+          },
+          "usage_note": "Standard formal term for a railway train; the loanword ट्रेन is equally common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a long line of people, animals, or vehicles moving together",
+          "formal_hindi": {
+            "devanagari": "काफ़िला",
+            "transliteration_simple": "kafila",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कारवाँ",
+              "transliteration_simple": "karvam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कतार",
+              "roman": "katar",
+              "kind": "everyday",
+              "note": "Common everyday word for a line or queue of people or things."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "ऊँटों का काफ़िला रेगिस्तान में धीरे-धीरे आगे बढ़ रहा था।",
+            "hindi_transliteration_simple": "oonton ka kafila registan mein dheere-dheere aage badh raha tha.",
+            "english": "The caravan of camels was moving slowly through the desert."
+          },
+          "usage_note": "Used for a procession or caravan of people or animals; less common for modern vehicle convoys."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

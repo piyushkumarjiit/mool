@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "4F25FB9BBE8E2C0C2DD5C53990",
+  "headword": "business",
+  "headword_norm": "business",
+  "tier": 1,
+  "freq_rank": 231,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "88BA07A4F3D1169B88D2B6B048",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fb7b1904cf6cc27ad09b361a6f2e60ef7d3a1870c8ac1b0bdc28f2c4449057fb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:52:33.847Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:business#s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/business",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "business",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "commercial activity of buying and selling goods or services",
+          "formal_hindi": {
+            "devanagari": "व्यापार",
+            "transliteration_simple": "vyapar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कारोबार",
+              "transliteration_simple": "karobar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बिज़नेस",
+              "roman": "biznes",
+              "kind": "english_loan",
+              "note": "Very common in urban speech for business in general."
+            },
+            {
+              "devanagari": "धंधा",
+              "roman": "dhandha",
+              "kind": "everyday",
+              "note": "Colloquial and widely used for a trade or business."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उनका व्यापार अब पूरे देश में फैला है।",
+            "hindi_transliteration_simple": "unka vyapar ab poore desh mein phaila hai.",
+            "english": "Their business has now spread across the whole country."
+          },
+          "usage_note": "The standard formal term for commercial trade or business activity."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person's occupation, work, or trade",
+          "formal_hindi": {
+            "devanagari": "आजीविका",
+            "transliteration_simple": "ajivika",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्यम",
+              "transliteration_simple": "udyam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "काम-धंधा",
+              "roman": "kaam-dhandha",
+              "kind": "everyday",
+              "note": "Common colloquial phrase for one's work or livelihood."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मछली पकड़ना उसकी आजीविका का साधन है।",
+            "hindi_transliteration_simple": "machhli pakadna uski ajivika ka sadhan hai.",
+            "english": "Fishing is the means of his livelihood."
+          },
+          "usage_note": "Used when business means one's means of living or occupation."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a commercial enterprise or establishment",
+          "formal_hindi": {
+            "devanagari": "उद्यम",
+            "transliteration_simple": "udyam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रतिष्ठान",
+              "transliteration_simple": "pratishthan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दुकान",
+              "roman": "dukaan",
+              "kind": "everyday",
+              "note": "Everyday word for a shop or small commercial establishment."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने शहर में एक छोटा उद्यम शुरू किया।",
+            "hindi_transliteration_simple": "usne shahar mein ek chhota udyam shuru kiya.",
+            "english": "He started a small business in the city."
+          },
+          "usage_note": "Refers to a specific commercial venture or establishment."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

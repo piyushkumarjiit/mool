@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "entry_id": "5F884729B1F77665A15280AB0A",
+  "headword": "datum",
+  "headword_norm": "datum",
+  "tier": 1,
+  "freq_rank": 430,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7155E12C766ACE53736EB30E87",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c1f3572b61f9c5cd7cd761b251c37377dc567949a602dc28cf9cde197e62aa98",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:47.178Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/datum",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "datum",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a single piece of recorded information or fact used as a basis for reasoning",
+          "formal_hindi": {
+            "devanagari": "तथ्य",
+            "transliteration_simple": "tathya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आँकड़ा",
+              "transliteration_simple": "aankda",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डेटा",
+              "roman": "data",
+              "kind": "english_loan",
+              "note": "Common in technical and office contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वैज्ञानिक ने प्रत्येक तथ्य को ध्यान से दर्ज किया।",
+            "hindi_transliteration_simple": "vaigyanik ne pratyek tathya ko dhyan se darj kiya.",
+            "english": "The scientist carefully recorded each datum."
+          },
+          "usage_note": "In everyday Hindi, the plural 'data' is usually rendered as आँकड़े; the singular is rarely distinguished."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a fixed reference point or level from which measurements are taken",
+          "formal_hindi": {
+            "devanagari": "संदर्भ बिंदु",
+            "transliteration_simple": "sandarbh bindu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आधार बिंदु",
+              "transliteration_simple": "aadhar bindu",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डेटम",
+              "roman": "datum",
+              "kind": "english_loan",
+              "note": "Used in surveying and engineering."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नक्शे में ऊँचाई मापने के लिए एक संदर्भ बिंदु चुना गया।",
+            "hindi_transliteration_simple": "nakshse mein oonchai maapne ke liye ek sandarbh bindu chuna gaya.",
+            "english": "A reference point was chosen for measuring elevation on the map."
+          },
+          "usage_note": "Technical sense used in surveying and geography; the loanword is also common among engineers."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+  },
+  "revision_history": []
+}

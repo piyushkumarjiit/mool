@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "entry_id": "4D7A6A90EFC5CF1BB01AA6E34B",
+  "headword": "balcony",
+  "headword_norm": "balcony",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E3610536278F591F76A5763591",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "98a916d51fa62444982bd0aafa4b13219079ca5a41db949dee2294e3399cef39",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:42:54.467Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:balcony#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/balcony",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "balcony",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a raised platform projecting from the outside wall of a building, usually with a railing",
+          "formal_hindi": {
+            "devanagari": "बालकनी",
+            "transliteration_simple": "baalakani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बाल्कनी",
+              "transliteration_simple": "baalkani",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वह हर सुबह बालकनी में खड़ी होकर चाय पीती है।",
+            "hindi_transliteration_simple": "vah har subah baalakani mein khadi hokar chay peeti hai.",
+            "english": "She stands on the balcony every morning and drinks tea."
+          },
+          "usage_note": "Standard term for a building balcony; both spellings are common in print."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an upper-level seating area in a theatre or hall overlooking the stage",
+          "formal_hindi": {
+            "devanagari": "बालकनी",
+            "transliteration_simple": "baalakani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बाल्कनी",
+              "transliteration_simple": "baalkani",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "हमारी सीटें रंगमंच की बालकनी में हैं।",
+            "hindi_transliteration_simple": "hamari seeten rangmanch ki baalakani mein hain.",
+            "english": "Our seats are in the balcony of the theatre."
+          },
+          "usage_note": "Used for upper-tier seating in theatres and auditoriums."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

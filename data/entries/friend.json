@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "1A70D01BC4E60D684FAB196E0C",
+  "headword": "friend",
+  "headword_norm": "friend",
+  "tier": 1,
+  "freq_rank": 335,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "240A630D3B35C5C9026F0B5068",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1571fff4bac103902430c9adfc196fea07757e0545798f08cb530515c9b8605c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:18.104Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:friend#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/friend",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "friend",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person one likes and enjoys spending time with, not a family member or romantic partner",
+          "formal_hindi": {
+            "devanagari": "मित्र",
+            "transliteration_simple": "mitra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सखा",
+              "transliteration_simple": "sakha",
+              "gender": "m"
+            },
+            {
+              "devanagari": "साथी",
+              "transliteration_simple": "saathi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दोस्त",
+              "roman": "dost",
+              "kind": "everyday",
+              "note": "The most common spoken word for a friend across Hindi-speaking regions."
+            },
+            {
+              "devanagari": "यार",
+              "roman": "yaar",
+              "kind": "everyday",
+              "note": "Casual and affectionate, very frequent among young speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेरा मित्र रोहन बहुत विश्वसनीय है।",
+            "hindi_transliteration_simple": "mera mitra rohan bahut vishvasniya hai.",
+            "english": "My friend Rohan is very trustworthy."
+          },
+          "usage_note": "मित्र is the standard formal term; दोस्त and यार dominate everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who supports or backs a cause, group, or person",
+          "formal_hindi": {
+            "devanagari": "पक्षधर",
+            "transliteration_simple": "pakshdhar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समर्थक",
+              "transliteration_simple": "samarthak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हिमायती",
+              "roman": "himayati",
+              "kind": "everyday",
+              "note": "Common in speech and journalism for someone who backs a side."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह संस्था का पक्षधर बनकर आगे आया।",
+            "hindi_transliteration_simple": "vah sanstha ka pakshdhar bankar aage aaya.",
+            "english": "He came forward as a supporter of the organization."
+          },
+          "usage_note": "Used for a supporter or well-wisher rather than a close personal companion."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

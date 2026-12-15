@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "33414CF34EA757AF2269218A67",
+  "headword": "emergency",
+  "headword_norm": "emergency",
+  "tier": 1,
+  "freq_rank": 1887,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9FA35448B2EF648BC17F20FEC0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a5a6aa879b1944ba95618c8e4cd8071478780908bb6119ac2ce552b07d40f35e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:40.717Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:emergency#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/emergency",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "emergency",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a sudden dangerous situation that needs immediate action",
+          "formal_hindi": {
+            "devanagari": "आपात स्थिति",
+            "transliteration_simple": "aapat sthiti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आकस्मिकी",
+              "transliteration_simple": "aakasmiki",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इमर्जन्सी",
+              "roman": "emergency",
+              "kind": "english_loan",
+              "note": "Common in spoken urban Hindi, especially in hospital and office contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाढ़ के कारण गाँव में आपात स्थिति उत्पन्न हो गई।",
+            "hindi_transliteration_simple": "baadh ke karan gaanv mein aapat sthiti utpann ho gayi.",
+            "english": "The flood created an emergency situation in the village."
+          },
+          "usage_note": "Standard formal term for an urgent crisis; widely used in news and official language."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the hospital department that treats urgent cases",
+          "formal_hindi": {
+            "devanagari": "आपात विभाग",
+            "transliteration_simple": "aapat vibhag",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "इमर्जन्सी",
+              "roman": "emergency",
+              "kind": "english_loan",
+              "note": "Everyday spoken term for the hospital emergency ward."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मरीज़ को तुरंत आपात विभाग में ले जाया गया।",
+            "hindi_transliteration_simple": "mareez ko turant aapat vibhag mein le jaya gaya.",
+            "english": "The patient was taken to the emergency department immediately."
+          },
+          "usage_note": "Used for the hospital unit; the loanword is more common in casual speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

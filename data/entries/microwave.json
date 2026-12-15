@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "4F2D419A20CEA7DA37CA76A910",
+  "headword": "microwave",
+  "headword_norm": "microwave",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5E3DC4912F032111ECA380EC66",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "14ef2642689e88a2600e301a1d90693f12c940cc84b504119b96a90fcd205a5e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:45.637Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:microwave#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/microwave",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "microwave",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an oven that cooks or heats food quickly using microwaves",
+          "formal_hindi": {
+            "devanagari": "माइक्रोवेव ओवन",
+            "transliteration_simple": "maikrovev ovan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "माइक्रोवेव",
+              "transliteration_simple": "maikrovev",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने माइक्रोवेव ओवन में खाना गरम किया।",
+            "hindi_transliteration_simple": "usne maikrovev ovan mein khana garam kiya.",
+            "english": "She heated the food in the microwave oven."
+          },
+          "usage_note": "Naturalized loanword; the full form is standard in formal writing, while the short form is common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an electromagnetic wave with a wavelength between infrared light and radio waves",
+          "formal_hindi": {
+            "devanagari": "सूक्ष्म तरंग",
+            "transliteration_simple": "sukshm tarang",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "माइक्रोवेव",
+              "roman": "maikrovev",
+              "kind": "english_loan",
+              "note": "Common in technical and everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सूक्ष्म तरंगें भोजन को जल्दी गरम करती हैं।",
+            "hindi_transliteration_simple": "sukshm tarangen bhojan ko jaldi garam karti hain.",
+            "english": "Microwaves heat food quickly."
+          },
+          "usage_note": "Standard scientific term for the electromagnetic wave; the loanword is also widely used."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to cook or heat something in a microwave oven",
+          "formal_hindi": {
+            "devanagari": "माइक्रोवेव में पकाना",
+            "transliteration_simple": "maikrovev mein pakana",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "मैंने सब्जी को माइक्रोवेव में पकाया।",
+            "hindi_transliteration_simple": "maine sabzi ko maikrovev mein pakaya.",
+            "english": "I cooked the vegetables in the microwave."
+          },
+          "usage_note": "Expressed as a phrase in Hindi rather than a single verb."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

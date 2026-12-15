@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "FDE54B818682040472D4BC5B9E",
+  "headword": "centre",
+  "headword_norm": "centre",
+  "tier": 1,
+  "freq_rank": 1141,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FB71516B541CB7F17CA63E29DE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f09247adbb0d6c979d9477a1b722828c1a4b57c746ede2b6eadb54ab8901bd19",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:12.804Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:centre#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/centre",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "centre",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the middle point or central part of something",
+          "formal_hindi": {
+            "devanagari": "केंद्र",
+            "transliteration_simple": "kendra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मध्य",
+              "transliteration_simple": "madhya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बीच",
+              "roman": "beech",
+              "kind": "everyday",
+              "note": "Common in everyday speech for the middle of something."
+            },
+            {
+              "devanagari": "सेंटर",
+              "roman": "center",
+              "kind": "english_loan",
+              "note": "Widely used in urban speech, especially for buildings and facilities."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कमरे के केंद्र में एक मेज रखी है।",
+            "hindi_transliteration_simple": "kamre ke kendra mein ek mez rakhi hai.",
+            "english": "A table is placed in the centre of the room."
+          },
+          "usage_note": "Standard formal term for the middle point or central part of a place or object."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a place or building where a particular activity or service is based",
+          "formal_hindi": {
+            "devanagari": "केंद्र",
+            "transliteration_simple": "kendra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सेंटर",
+              "roman": "center",
+              "kind": "english_loan",
+              "note": "Very common for commercial and service facilities."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह स्वास्थ्य केंद्र सुबह आठ बजे खुलता है।",
+            "hindi_transliteration_simple": "yah swasthya kendra subah aath baje khulta hai.",
+            "english": "This health centre opens at eight in the morning."
+          },
+          "usage_note": "Used in compound names for facilities such as health centres and training centres."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

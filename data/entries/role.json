@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "59D7BCFCE603D990EF4E5077AC",
+  "headword": "role",
+  "headword_norm": "role",
+  "tier": 1,
+  "freq_rank": 687,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BDBC4A152CA18D2C478DEF94B8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c3824ca132f82c86737af5948952c8f2dfe1f8c57facba3cb5ec80191f0ee046",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:00:20.931Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:role#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/role",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "role",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a character or part played by an actor in a film or play",
+          "formal_hindi": {
+            "devanagari": "भूमिका",
+            "transliteration_simple": "bhumika",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "किरदार",
+              "transliteration_simple": "kiradar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रोल",
+              "roman": "role",
+              "kind": "english_loan",
+              "note": "Common in film and theatre talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने इस नाटक में मुख्य भूमिका निभाई।",
+            "hindi_transliteration_simple": "usne is natak mein mukhya bhumika nibhai.",
+            "english": "She played the main role in this play."
+          },
+          "usage_note": "Standard term for an actor's part; किरदार is equally common in film contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the function or expected part of a person or thing in a situation",
+          "formal_hindi": {
+            "devanagari": "भूमिका",
+            "transliteration_simple": "bhumika",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "रोल",
+              "roman": "role",
+              "kind": "english_loan",
+              "note": "Frequent in workplace and social discussion."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षक की भूमिका समाज में बहुत महत्वपूर्ण है।",
+            "hindi_transliteration_simple": "shikshak ki bhumika samaj mein bahut mahatvapurn hai.",
+            "english": "The role of a teacher in society is very important."
+          },
+          "usage_note": "Used for a person's function or expected part in a group or process."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

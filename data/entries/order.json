@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "A43BEED27EF4C2902DAE31789D",
+  "headword": "order",
+  "headword_norm": "order",
+  "tier": 1,
+  "freq_rank": 289,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2773ACC8701EC3EC03EC06EA59",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ebe43ae8eabe5d0c3939a1fd4db9fe67ff7582ca0e6afe94081217b39136e7e6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:12.166Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:order#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/order",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "order",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an instruction or command telling someone to do something",
+          "formal_hindi": {
+            "devanagari": "आदेश",
+            "transliteration_simple": "aadesh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आज्ञा",
+              "transliteration_simple": "aagya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऑर्डर",
+              "roman": "order",
+              "kind": "english_loan",
+              "note": "Very common in shops, restaurants, and daily speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अधिकारी ने कर्मचारियों को स्पष्ट आदेश दिया।",
+            "hindi_transliteration_simple": "adhikari ne karmachariyon ko spasht aadesh diya.",
+            "english": "The officer gave a clear order to the employees."
+          },
+          "usage_note": "Standard formal term for a command or directive; आज्ञा is common in respectful or traditional contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a request for goods or food to be supplied",
+          "formal_hindi": {
+            "devanagari": "आदेश",
+            "transliteration_simple": "aadesh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ऑर्डर",
+              "roman": "order",
+              "kind": "english_loan",
+              "note": "The usual spoken word for placing a purchase or food request."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमने दुकान में नए कपड़ों का आदेश दिया।",
+            "hindi_transliteration_simple": "hamne dukaan mein naye kapdon ka aadesh diya.",
+            "english": "We placed an order for new clothes at the shop."
+          },
+          "usage_note": "In commercial contexts, आदेश is used formally, while ऑर्डर dominates everyday speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the arrangement of things in a particular sequence or pattern",
+          "formal_hindi": {
+            "devanagari": "क्रम",
+            "transliteration_simple": "kram",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "व्यवस्था",
+              "transliteration_simple": "vyavastha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तरतीब",
+              "roman": "tarteeb",
+              "kind": "everyday",
+              "note": "Common spoken word for orderly arrangement."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुस्तकों को सही क्रम में रखें।",
+            "hindi_transliteration_simple": "pustakon ko sahi kram mein rakhen.",
+            "english": "Keep the books in the correct order."
+          },
+          "usage_note": "क्रम is the standard formal term for sequence or arrangement; व्यवस्था emphasizes orderly organization."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

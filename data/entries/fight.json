@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "2A4012BD13DBFBA556C03AC1FD",
+  "headword": "fight",
+  "headword_norm": "fight",
+  "tier": 1,
+  "freq_rank": 556,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F95FD327EF0F4395D7BFD612BF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1dd09fb3dd3c8f7d388f10111d8b76d93937e0f7f34b6312e50d985e5e67b61c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:57:59.746Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fight#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fight",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fight",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a physical struggle or violent confrontation between people",
+          "formal_hindi": {
+            "devanagari": "लड़ाई",
+            "transliteration_simple": "ladai",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मारपीट",
+              "transliteration_simple": "marpit",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "झगड़ा",
+              "roman": "jhagda",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a quarrel that turns physical."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाजार में दो समूहों के बीच लड़ाई हो गई।",
+            "hindi_transliteration_simple": "bazaar mein do samoohon ke beech ladai ho gayi.",
+            "english": "A fight broke out between two groups in the market."
+          },
+          "usage_note": "The standard everyday noun for a physical fight; मारपीट emphasizes the exchange of blows."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to take part in a physical struggle against someone",
+          "formal_hindi": {
+            "devanagari": "लड़ना",
+            "transliteration_simple": "ladna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "झगड़ना",
+              "roman": "jhagadna",
+              "kind": "everyday",
+              "note": "Spoken alternative stressing a noisy quarrel."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सिपाही ने कहा कि वे आपस में नहीं लड़ेंगे।",
+            "hindi_transliteration_simple": "sipahi ne kaha ki ve aapas mein nahin ladenge.",
+            "english": "The soldier said that they would not fight among themselves."
+          },
+          "usage_note": "Standard verb for engaging in a fight; used for both individuals and groups."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a determined effort to oppose or overcome something, such as injustice",
+          "formal_hindi": {
+            "devanagari": "संघर्ष",
+            "transliteration_simple": "sangharsh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रतिद्वंद्विता",
+              "transliteration_simple": "pratidvandvita",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लड़ाई",
+              "roman": "ladai",
+              "kind": "everyday",
+              "note": "Often used loosely for a campaign or struggle, as in a fight for rights."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अन्याय के विरुद्ध संघर्ष जारी रखा।",
+            "hindi_transliteration_simple": "usne anyay ke viruddh sangharsh jaari rakha.",
+            "english": "He continued the fight against injustice."
+          },
+          "usage_note": "Used for figurative struggles; संघर्ष is the formal choice, while लड़ाई is common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

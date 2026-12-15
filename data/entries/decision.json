@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "4A90EA23D88F1EC7625CCB06EA",
+  "headword": "decision",
+  "headword_norm": "decision",
+  "tier": 1,
+  "freq_rank": 810,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "053949E732079107B4B44F95A5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b6dbe2f15f803334787832fd7df36acdf8431e523a96673a712ba388fe567f21",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:02:30.357Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:decision#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/decision",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "decision",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a choice or judgement reached after considering options",
+          "formal_hindi": {
+            "devanagari": "निर्णय",
+            "transliteration_simple": "nirnay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निश्चय",
+              "transliteration_simple": "nishchay",
+              "gender": "m"
+            },
+            {
+              "devanagari": "फ़ैसला",
+              "transliteration_simple": "faisla",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डिसीज़न",
+              "roman": "decision",
+              "kind": "english_loan",
+              "note": "Common in urban and workplace speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समिति ने बैठक में महत्वपूर्ण निर्णय लिया।",
+            "hindi_transliteration_simple": "samiti ne baithak mein mahatvapurn nirnay liya.",
+            "english": "The committee made an important decision in the meeting."
+          },
+          "usage_note": "The standard formal term for a choice or judgement; निश्चय emphasizes firmness of resolve."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "firmness of conviction or resolve",
+          "formal_hindi": {
+            "devanagari": "दृढ़ता",
+            "transliteration_simple": "dridhta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संकल्प",
+              "transliteration_simple": "sankalp",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने अपने लक्ष्य पर दृढ़ता से काम किया।",
+            "hindi_transliteration_simple": "usne apne lakshya par dridhta se kaam kiya.",
+            "english": "He worked with firmness of purpose toward his goal."
+          },
+          "usage_note": "Used for the quality of being firm or resolute rather than a single choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "302536DCEA3EA987C0AF851F5F",
+  "headword": "piece",
+  "headword_norm": "piece",
+  "tier": 1,
+  "freq_rank": 937,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3A03618A6A83958D1D652D2EEB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "34a7b165337bf58d331784bb919bb8012471b6857c7a20b1e0a7afa627af2307",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:13.901Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:piece#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/piece",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "piece",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a part separated or broken off from a larger whole",
+          "formal_hindi": {
+            "devanagari": "टुकड़ा",
+            "transliteration_simple": "tukda",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भाग",
+              "transliteration_simple": "bhag",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पीस",
+              "roman": "piece",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for a slice or single item."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ पर केक का एक टुकड़ा रखा है।",
+            "hindi_transliteration_simple": "mez par kek ka ek tukda rakha hai.",
+            "english": "A piece of cake is lying on the table."
+          },
+          "usage_note": "The standard everyday word for a fragment or portion of something."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a single item of a particular kind or set",
+          "formal_hindi": {
+            "devanagari": "नग",
+            "transliteration_simple": "nag",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वस्तु",
+              "transliteration_simple": "vastu",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पीस",
+              "roman": "piece",
+              "kind": "english_loan",
+              "note": "Frequently used when counting individual items."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुकानदार ने फल के दो नग दिए।",
+            "hindi_transliteration_simple": "dukandar ne phal ke do nag diye.",
+            "english": "The shopkeeper gave two pieces of fruit."
+          },
+          "usage_note": "Used as a counting word for individual items, especially in shops and markets."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a small object used as a playing token in board games",
+          "formal_hindi": {
+            "devanagari": "गोटी",
+            "transliteration_simple": "goti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मोहरा",
+              "transliteration_simple": "mohra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पीस",
+              "roman": "piece",
+              "kind": "english_loan",
+              "note": "Used in urban speech for a chess or board-game piece."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शतरंज में उसने एक गोटी आगे बढ़ाई।",
+            "hindi_transliteration_simple": "shatranj mein usne ek goti aage badhai.",
+            "english": "He moved one piece forward in chess."
+          },
+          "usage_note": "गोटी is the everyday word for a game token; मोहरा is common for chess pieces."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

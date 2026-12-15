@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "04EC23DC1B32277542874FFAA5",
+  "headword": "congress",
+  "headword_norm": "congress",
+  "tier": 1,
+  "freq_rank": 1288,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "73C1DDEEC8F5839C1E33F06FAD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "682b5d649e16f611f611cc22e2608f9b433b487b6cc6311a88e1a646e46afc54",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:14:06.886Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:congress#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/congress",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "congress",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a formal meeting or conference of representatives to discuss and decide on common matters",
+          "formal_hindi": {
+            "devanagari": "कांग्रेस",
+            "transliteration_simple": "kangres",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सम्मेलन",
+              "transliteration_simple": "sammelan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अधिवेशन",
+              "transliteration_simple": "adhiveshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "काँग्रेस",
+              "roman": "kaangres",
+              "kind": "everyday",
+              "note": "Common variant spelling with a nasalized vowel."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वार्षिक कांग्रेस में सभी प्रतिनिधि सम्मिलित हुए।",
+            "hindi_transliteration_simple": "varshik kangres mein sabhi pratinidhi sammilit hue.",
+            "english": "All representatives attended the annual congress."
+          },
+          "usage_note": "Used for formal conferences and representative assemblies; सम्मेलन and अधिवेशन are common formal alternatives."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a national legislative body, especially the legislature of the United States",
+          "formal_hindi": {
+            "devanagari": "कांग्रेस",
+            "transliteration_simple": "kangres",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विधानमंडल",
+              "transliteration_simple": "vidhanmandal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "काँग्रेस",
+              "roman": "kaangres",
+              "kind": "everyday",
+              "note": "Common variant spelling with a nasalized vowel."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अमेरिकी कांग्रेस ने नया विधेयक पारित किया।",
+            "hindi_transliteration_simple": "ameriki kangres ne naya vidheyak parit kiya.",
+            "english": "The American Congress passed the new bill."
+          },
+          "usage_note": "In political contexts, कांग्रेस is the established term for the U.S. legislature; विधानमंडल is a general formal term for a legislature."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "an association of organizations or interest groups",
+          "formal_hindi": {
+            "devanagari": "संघ",
+            "transliteration_simple": "sangh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "महासंघ",
+              "transliteration_simple": "mahasangh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कांग्रेस",
+              "roman": "kangres",
+              "kind": "everyday",
+              "note": "Often used in names of associations and federations."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "श्रमिक संघों का महासंघ बना।",
+            "hindi_transliteration_simple": "shramik sanghon ka mahasangh bana.",
+            "english": "A federation of labor unions was formed."
+          },
+          "usage_note": "For an association of associations, संघ or महासंघ is clearer in formal Hindi; कांग्रेस is common in organization names."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

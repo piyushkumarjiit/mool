@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "entry_id": "019C16D475F1417BD7EB296E84",
+  "headword": "student",
+  "headword_norm": "student",
+  "tier": 1,
+  "freq_rank": 536,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "13C8D3997BDCCFD750D9393698",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "884465044ffe356952d64c9cc3b5fa243f6daea773ac99c460dadb4d5ca7522a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:57:38.091Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:student#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/student",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "student",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who is enrolled at a school, college, or university and is studying there",
+          "formal_hindi": {
+            "devanagari": "विद्यार्थी",
+            "transliteration_simple": "vidyarthi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छात्र",
+              "transliteration_simple": "chhatra",
+              "gender": "m"
+            },
+            {
+              "devanagari": "विद्यार्थिनी",
+              "transliteration_simple": "vidyarthini",
+              "gender": "f"
+            },
+            {
+              "devanagari": "छात्रा",
+              "transliteration_simple": "chhatra",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टूडेंट",
+              "roman": "student",
+              "kind": "english_loan",
+              "note": "Very common in casual urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह विद्यालय का एक मेधावी विद्यार्थी है।",
+            "hindi_transliteration_simple": "vah vidyalay ka ek medhavi vidyarthi hai.",
+            "english": "He is a bright student at the school."
+          },
+          "usage_note": "The standard formal term for a school or college student; the feminine forms are used when the gender is specified."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who studies or learns a particular subject or skill under a teacher",
+          "formal_hindi": {
+            "devanagari": "शिष्य",
+            "transliteration_simple": "shishya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अध्येता",
+              "transliteration_simple": "adhyeta",
+              "gender": "m"
+            },
+            {
+              "devanagari": "शिक्षार्थी",
+              "transliteration_simple": "shiksharthi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने अपने गुरु के साथ वर्षों तक शिष्य के रूप में अध्ययन किया।",
+            "hindi_transliteration_simple": "usne apne guru ke saath varshon tak shishya ke roop mein adhyayan kiya.",
+            "english": "He studied for years as a disciple with his teacher."
+          },
+          "usage_note": "Used for a learner in a traditional teacher-disciple relationship or for a serious student of a subject."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

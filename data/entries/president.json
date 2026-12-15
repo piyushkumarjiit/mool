@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "097782915F68868C2C45FACDD6",
+  "headword": "president",
+  "headword_norm": "president",
+  "tier": 1,
+  "freq_rank": 320,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "269FF3D7A186CC8F0EAA801743",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f0a02825002db31dd2f075defd32d5deb213db844d6d54fdc0c8848cdff192a5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:02.082Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:president#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/president",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "president",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the head of state of a republic",
+          "formal_hindi": {
+            "devanagari": "राष्ट्रपति",
+            "transliteration_simple": "rashtrapati",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अध्यक्ष",
+              "transliteration_simple": "adhyaksh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रेज़िडेंट",
+              "roman": "president",
+              "kind": "english_loan",
+              "note": "Common in informal speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "राष्ट्रपति ने देश के नाम संदेश दिया।",
+            "hindi_transliteration_simple": "rashtrapati ne desh ke naam sandesh diya.",
+            "english": "The president addressed the nation."
+          },
+          "usage_note": "Standard formal term for the head of state of a republic."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who presides over a meeting or organization",
+          "formal_hindi": {
+            "devanagari": "सभापति",
+            "transliteration_simple": "sabhapati",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अध्यक्ष",
+              "transliteration_simple": "adhyaksh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चेयरमैन",
+              "roman": "chairman",
+              "kind": "english_loan",
+              "note": "Common for a presiding officer of a committee or company."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सभापति ने बैठक की अध्यक्षता की।",
+            "hindi_transliteration_simple": "sabhapati ne baithak ki adhyakshta ki.",
+            "english": "The president presided over the meeting."
+          },
+          "usage_note": "Used for a presiding officer of a meeting or organization."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

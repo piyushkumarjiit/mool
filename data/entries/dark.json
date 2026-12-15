@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "64EB5A6116A0AE462E463A09C7",
+  "headword": "dark",
+  "headword_norm": "dark",
+  "tier": 1,
+  "freq_rank": 928,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F12BDC904FAB991E9DA52A4E59",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "125e262a4622c2cb97a0f65f90bd00571b59b6e1035c2445d0b02ea1dd701c9e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:07.235Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:dark#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/dark",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "dark",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "having little or no light",
+          "formal_hindi": {
+            "devanagari": "अंधकारपूर्ण",
+            "transliteration_simple": "andhkaarpurn",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंधेरा",
+              "transliteration_simple": "andhera",
+              "gender": null
+            },
+            {
+              "devanagari": "अंधकारमय",
+              "transliteration_simple": "andhkaarmay",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अँधेरा",
+              "roman": "andhera",
+              "kind": "everyday",
+              "note": "The most common spoken form, with a nasalized initial vowel."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कमरा बहुत अंधकारपूर्ण था।",
+            "hindi_transliteration_simple": "kamra bahut andhkaarpurn tha.",
+            "english": "The room was very dark."
+          },
+          "usage_note": "Used for places or conditions with little light; अंधेरा is the everyday spoken adjective."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the absence of light; darkness",
+          "formal_hindi": {
+            "devanagari": "अंधकार",
+            "transliteration_simple": "andhkaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तमस",
+              "transliteration_simple": "tamas",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अँधेरा",
+              "roman": "andhera",
+              "kind": "everyday",
+              "note": "Common in speech for darkness in a room or at night."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रात होते ही अंधकार फैल गया।",
+            "hindi_transliteration_simple": "raat hote hi andhkaar phail gaya.",
+            "english": "As soon as night fell, darkness spread."
+          },
+          "usage_note": "Standard noun for darkness; तमस is more literary."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "deep in color; not light",
+          "formal_hindi": {
+            "devanagari": "गहरा",
+            "transliteration_simple": "gahra",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "श्यामल",
+              "transliteration_simple": "shyaamal",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डार्क",
+              "roman": "dark",
+              "kind": "english_loan",
+              "note": "Common in urban speech for dark colors or shades."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने गहरे नीले रंग का कुर्ता पहना।",
+            "hindi_transliteration_simple": "usne gahre neele rang ka kurta pehna.",
+            "english": "He wore a dark blue kurta."
+          },
+          "usage_note": "For color shades, गहरा is the natural formal choice; श्यामल is more literary."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

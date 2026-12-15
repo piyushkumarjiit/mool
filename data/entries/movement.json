@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "66AD34BDEB85E6985DFFFE4D3E",
+  "headword": "movement",
+  "headword_norm": "movement",
+  "tier": 1,
+  "freq_rank": 1105,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D4F4CD695152BA2D68D59DCA8B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5610b65a608468cf882e5f0bdf084c0cffdea6342567a11e9d24dd46fcc0599b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:10:50.536Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:movement#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/movement",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "movement",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act or process of moving; physical motion from one place or position to another",
+          "formal_hindi": {
+            "devanagari": "गति",
+            "transliteration_simple": "gati",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चाल",
+              "transliteration_simple": "chaal",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मूवमेंट",
+              "roman": "movement",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for planned or organized motion."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पहाड़ पर उसकी गति धीमी थी।",
+            "hindi_transliteration_simple": "pahad par uski gati dheemi thi.",
+            "english": "His movement on the mountain was slow."
+          },
+          "usage_note": "Standard formal term for physical motion or speed of motion."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an organized campaign or group effort to bring about social or political change",
+          "formal_hindi": {
+            "devanagari": "आंदोलन",
+            "transliteration_simple": "aandolan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभियान",
+              "transliteration_simple": "abhiyan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मूवमेंट",
+              "roman": "movement",
+              "kind": "english_loan",
+              "note": "Frequently used in media and urban conversation for social movements."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उस आंदोलन ने नए कानून की मांग की।",
+            "hindi_transliteration_simple": "us aandolan ne naye kanoon ki maang ki.",
+            "english": "That movement demanded a new law."
+          },
+          "usage_note": "Standard term for a social or political movement; अभियान often suggests a campaign."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a trend or developing tendency in a field such as art, music, or fashion",
+          "formal_hindi": {
+            "devanagari": "प्रवृत्ति",
+            "transliteration_simple": "pravritti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "धारा",
+              "transliteration_simple": "dhaara",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्रेंड",
+              "roman": "trend",
+              "kind": "english_loan",
+              "note": "Common in fashion and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कला में यह नई प्रवृत्ति तेजी से फैल रही है।",
+            "hindi_transliteration_simple": "kala mein yah nayi pravritti teji se phail rahi hai.",
+            "english": "This new movement in art is spreading quickly."
+          },
+          "usage_note": "Used for a trend or tendency in art, culture, or fashion."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

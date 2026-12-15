@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "A2F69230157BC4CEB6F120DEF6",
+  "headword": "customs",
+  "headword_norm": "customs",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2BF5C8A9749C10D030F8D43673",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2d23c0be2c4925dcfa5bdf1f9330e1f54c287af1fdbe968fa980248095d2971d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:12.569Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:customs#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/customs",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "customs",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the duties or taxes charged on goods brought into or sent out of a country",
+          "formal_hindi": {
+            "devanagari": "सीमा शुल्क",
+            "transliteration_simple": "seema shulk",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सीमा कर",
+              "transliteration_simple": "seema kar",
+              "gender": "m"
+            },
+            {
+              "devanagari": "सीमाशुल्क",
+              "transliteration_simple": "seemashulk",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कस्टम",
+              "roman": "kastam",
+              "kind": "english_loan",
+              "note": "Widely used in speech for the duty itself."
+            },
+            {
+              "devanagari": "कस्टम ड्यूटी",
+              "roman": "kastam dyooti",
+              "kind": "english_loan",
+              "note": "Common in trade and travel talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आयातित वस्तुओं पर सीमा शुल्क लगता है।",
+            "hindi_transliteration_simple": "aayatit vastuon par seema shulk lagta hai.",
+            "english": "Customs duty is charged on imported goods."
+          },
+          "usage_note": "Standard formal term for the tax; the loanword कस्टम is the usual spoken shorthand."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the government department that collects these duties at borders and ports",
+          "formal_hindi": {
+            "devanagari": "सीमा शुल्क विभाग",
+            "transliteration_simple": "seema shulk vibhag",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कस्टम विभाग",
+              "roman": "kastam vibhag",
+              "kind": "english_loan",
+              "note": "Everyday spoken name for the department."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सीमा शुल्क विभाग ने माल जब्त कर लिया।",
+            "hindi_transliteration_simple": "seema shulk vibhag ne maal jabt kar liya.",
+            "english": "The customs department seized the goods."
+          },
+          "usage_note": "Used when customs refers to the agency rather than the tax."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the inspection of luggage and goods at a border or airport checkpoint",
+          "formal_hindi": {
+            "devanagari": "सीमा शुल्क जाँच",
+            "transliteration_simple": "seema shulk jaanch",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कस्टम जाँच",
+              "roman": "kastam jaanch",
+              "kind": "english_loan",
+              "note": "Common in airport and border contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यात्रियों को सीमा शुल्क जाँच से गुजरना पड़ा।",
+            "hindi_transliteration_simple": "yaatriyon ko seema shulk jaanch se gujarna pada.",
+            "english": "The travellers had to go through customs inspection."
+          },
+          "usage_note": "Refers to the checking process at a border or airport, not the tax."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

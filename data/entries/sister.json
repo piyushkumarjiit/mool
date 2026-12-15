@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "921D9868D617FBEEDB0F629ABA",
+  "headword": "sister",
+  "headword_norm": "sister",
+  "tier": 1,
+  "freq_rank": 1168,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "82602804F9293A3C631573EFA3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b24dbcdbf115f13a182883562f7bc45a38426dc3b52382d33032fd62815a92f1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:39.984Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sister#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sister",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sister",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a female sibling sharing the same parents",
+          "formal_hindi": {
+            "devanagari": "बहन",
+            "transliteration_simple": "bahan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भगिनी",
+              "transliteration_simple": "bhagini",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बहिन",
+              "roman": "bahin",
+              "kind": "everyday",
+              "note": "Common regional variant in spoken Hindi."
+            },
+            {
+              "devanagari": "दीदी",
+              "roman": "didi",
+              "kind": "everyday",
+              "note": "Respectful everyday address for an elder sister."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेरी बहन दिल्ली में रहती है।",
+            "hindi_transliteration_simple": "meri bahan dilli mein rahti hai.",
+            "english": "My sister lives in Delhi."
+          },
+          "usage_note": "The standard everyday word for a female sibling; भगिनी is more formal or literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a female member of a religious order",
+          "formal_hindi": {
+            "devanagari": "धर्मबहन",
+            "transliteration_simple": "dharmabahan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भगिनी",
+              "transliteration_simple": "bhagini",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सिस्टर",
+              "roman": "sistar",
+              "kind": "english_loan",
+              "note": "Common in Christian institutional contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह अस्पताल में धर्मबहन के रूप में सेवा करती है।",
+            "hindi_transliteration_simple": "vah aspatal mein dharmabahan ke roop mein seva karti hai.",
+            "english": "She serves as a religious sister in the hospital."
+          },
+          "usage_note": "Used for a nun or member of a religious order; सिस्टर is common in church-run institutions."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

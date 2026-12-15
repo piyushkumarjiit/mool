@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "B620D567FB44BA65FE65A11731",
+  "headword": "center",
+  "headword_norm": "center",
+  "tier": 1,
+  "freq_rank": 617,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CF3681A6709EBCAAD9F2B20D78",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "49390d8a7baaa8151548d24dcd4b3046300b3380753d3be2e7938b69bb1460b8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:59:04.406Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:center#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/center",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "center",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the middle point or part of something, equally distant from its edges",
+          "formal_hindi": {
+            "devanagari": "केंद्र",
+            "transliteration_simple": "kendra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मध्य",
+              "transliteration_simple": "madhy",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मरकज़",
+              "roman": "markaz",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, especially in northern India."
+            },
+            {
+              "devanagari": "सेंटर",
+              "roman": "center",
+              "kind": "english_loan",
+              "note": "Widely used in urban speech for shops, sports, and locations."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वृत्त का केंद्र उसके सभी बिंदुओं से समान दूरी पर होता है।",
+            "hindi_transliteration_simple": "vritt ka kendra uske sabhi binduon se saman doori par hota hai.",
+            "english": "The center of a circle is equidistant from all its points."
+          },
+          "usage_note": "Standard formal term for the middle point of a shape or area; also used for institutions and hubs."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a place or building where a particular activity or service is concentrated",
+          "formal_hindi": {
+            "devanagari": "केंद्र",
+            "transliteration_simple": "kendra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "केंद्र स्थल",
+              "transliteration_simple": "kendra sthal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सेंटर",
+              "roman": "center",
+              "kind": "english_loan",
+              "note": "Very common for commercial and community facilities."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह शहर का प्रमुख व्यापारिक केंद्र है।",
+            "hindi_transliteration_simple": "yah shahar ka pramukh vyaparik kendra hai.",
+            "english": "This is the city's main commercial center."
+          },
+          "usage_note": "Used for activity hubs such as shopping, health, or education centers."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

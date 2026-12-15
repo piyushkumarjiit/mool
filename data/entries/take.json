@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "2FBD0500745D3A7B12F2F8B7A0",
+  "headword": "take",
+  "headword_norm": "take",
+  "tier": 1,
+  "freq_rank": 123,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F9B5B17C609DBC2E5ACD09BF5E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3c3126834f9e3e0a78c8d07c4bae5161f3af02479594e4f0205c4a281d57c2af",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:50:57.544Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:take#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/take",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "take",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to get something into one's hands or possession",
+          "formal_hindi": {
+            "devanagari": "लेना",
+            "transliteration_simple": "lena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ग्रहण करना",
+              "transliteration_simple": "grahan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ले लेना",
+              "roman": "le lena",
+              "kind": "everyday",
+              "note": "Common spoken form emphasizing completion of the action."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया मेज़ से वह पुस्तक ले लीजिए।",
+            "hindi_transliteration_simple": "kripya mez se vah pustak le lijiye.",
+            "english": "Please take that book from the table."
+          },
+          "usage_note": "The basic everyday verb for taking or receiving something; 'ग्रहण करना' is more formal."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to accept or adopt something such as a suggestion or habit",
+          "formal_hindi": {
+            "devanagari": "अपनाना",
+            "transliteration_simple": "apnana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंगीकार करना",
+              "transliteration_simple": "angikar karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मान लेना",
+              "roman": "maan lena",
+              "kind": "everyday",
+              "note": "Common in speech for accepting an idea or advice."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मेरी सलाह अपना ली।",
+            "hindi_transliteration_simple": "usne meri salah apna li.",
+            "english": "He took my advice."
+          },
+          "usage_note": "Used for adopting a habit, idea, or suggestion; 'अंगीकार करना' is more formal."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to require or need a certain amount of time",
+          "formal_hindi": {
+            "devanagari": "लगना",
+            "transliteration_simple": "lagna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "समय लेना",
+              "roman": "samay lena",
+              "kind": "everyday",
+              "note": "Everyday phrasing for something requiring time."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस काम में दो घंटे लगेंगे।",
+            "hindi_transliteration_simple": "is kaam mein do ghante lagenge.",
+            "english": "This work will take two hours."
+          },
+          "usage_note": "In Hindi, duration is usually expressed with 'लगना' rather than a literal translation of 'take'."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

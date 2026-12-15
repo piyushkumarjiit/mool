@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "entry_id": "AC93575C6BFEBAB1A56998133E",
+  "headword": "software",
+  "headword_norm": "software",
+  "tier": 1,
+  "freq_rank": 1729,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AF6E3FEBA7748171412A863D48",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d053edc1800ba1099dd7647e6c2fcff294eedbe95860b596322caf2f7abd615b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:48:32.860Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:software#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/software",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "software",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "computer programs and the instructions that make a computer work",
+          "formal_hindi": {
+            "devanagari": "सॉफ़्टवेयर",
+            "transliteration_simple": "software",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साफ्टवेयर",
+              "transliteration_simple": "saaftaveyar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "इस संगणक में नया सॉफ़्टवेयर स्थापित करना है।",
+            "hindi_transliteration_simple": "is sanganak mein naya software sthapit karna hai.",
+            "english": "New software has to be installed on this computer."
+          },
+          "usage_note": "Established naturalized loanword used across formal and everyday Hindi for computer programs; the spelling साफ्टवेयर also appears in reference lists."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

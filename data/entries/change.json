@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "5DE011AAAECE777E9F6F215378",
+  "headword": "change",
+  "headword_norm": "change",
+  "tier": 1,
+  "freq_rank": 243,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "562D3DA017D076DA8EB5EA9514",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2338bf636b2487c3b2a1f5ceb920897d52a174667d82c13b86f53ff4b3806b1b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:52:46.175Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:change#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/change",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "change",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make something different or become different",
+          "formal_hindi": {
+            "devanagari": "बदलना",
+            "transliteration_simple": "badalna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिवर्तन करना",
+              "transliteration_simple": "parivartan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चेंज करना",
+              "roman": "change karna",
+              "kind": "english_loan",
+              "note": "Common in urban speech for making a change."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी योजना बदल दी।",
+            "hindi_transliteration_simple": "usne apni yojana badal di.",
+            "english": "He changed his plan."
+          },
+          "usage_note": "The most general everyday verb for altering or becoming different."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to replace one thing with another",
+          "formal_hindi": {
+            "devanagari": "बदलना",
+            "transliteration_simple": "badalna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तब्दील करना",
+              "transliteration_simple": "tabdeel karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चेंज करना",
+              "roman": "change karna",
+              "kind": "english_loan",
+              "note": "Often used for swapping or replacing items."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया गीले कपड़े बदल दीजिए।",
+            "hindi_transliteration_simple": "kripya geele kapde badal dijiye.",
+            "english": "Please change the wet clothes."
+          },
+          "usage_note": "Used when substituting or swapping one item for another."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "money returned as the difference after paying",
+          "formal_hindi": {
+            "devanagari": "छुट्टा",
+            "transliteration_simple": "chhutta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खुदरा",
+              "transliteration_simple": "khudra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चेंज",
+              "roman": "change",
+              "kind": "english_loan",
+              "note": "Very common in shops and daily transactions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुकानदार ने मुझे पचास रुपये का छुट्टा दिया।",
+            "hindi_transliteration_simple": "dukandar ne mujhe pachas rupaye ka chhutta diya.",
+            "english": "The shopkeeper gave me fifty rupees in change."
+          },
+          "usage_note": "Refers to small-denomination money or the balance returned after payment."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

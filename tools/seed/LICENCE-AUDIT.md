@@ -15,3 +15,8 @@
 
 - **cstt** (Commission for Scientific and Technical Terminology (CSTT) / Shabd Portal) — Ministry of Education, Government of India | https://shabd.education.gov.in/ | `LicenseRef-CSTT-Permission` | Blessing date: 2026-12-13 | Channel: Direct maintainer inquiry (word lookup/dictionary app using CSTT as helper to filter incorrect translations) | Conditions stated: None stated; voluntary thank-you acknowledgement included in repo, app, and snapshot ATTRIBUTION.md; raw glossaries not redistributed. | Redistribution: `lookup_filter_only_no_bulk_copy`
 - **iitb_hindi_wordnet** (Hindi WordNet / IndoWordNet) — Center for Indian Language Technology (CFILT), IIT Bombay | https://www.cfilt.iitb.ac.in/wordnet/webhwn/ | `LicenseRef-IITB-HWN-Permission` | Blessing date: 2026-12-13 | Channel: Direct maintainer inquiry (word lookup/dictionary app using Hindi WordNet as helper to verify accurate Hindi equivalents) | Conditions stated: None stated; voluntary thank-you acknowledgement included in repo, app, and snapshot ATTRIBUTION.md; raw WordNet synsets/glosses/examples not redistributed. | Redistribution: `lookup_filter_only_no_bulk_copy`
+
+## AI Drafting Provenance (Data PR D2)
+
+- **D2 AI-drafted entries:** Drafted by `deepseek-v4.1-flash` via the OpenCode Go paid API plan.
+- **Publication licence:** `CC-BY-SA-4.0` — upstream terms confirmed by the project owner on `2026-12-14` for `CC-BY-SA-4.0` publication.

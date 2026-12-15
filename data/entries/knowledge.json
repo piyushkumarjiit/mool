@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "A4C86E3FA6808933D7D3B2D822",
+  "headword": "knowledge",
+  "headword_norm": "knowledge",
+  "tier": 1,
+  "freq_rank": 1133,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A9C040D283A4064E452C1C9336",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3356ee8a109bed3d9a93141d354fd9686d4c4e0b9f25b60af2da8a666bc638a5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:06.647Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:knowledge#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/knowledge",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "knowledge",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "general understanding or familiarity with a subject, place, or situation",
+          "formal_hindi": {
+            "devanagari": "ज्ञान",
+            "transliteration_simple": "gyan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जानकारी",
+              "transliteration_simple": "jaankari",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नॉलेज",
+              "roman": "knowledge",
+              "kind": "english_loan",
+              "note": "Common in urban and student speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे इस विषय का अच्छा ज्ञान है।",
+            "hindi_transliteration_simple": "use is vishay ka achha gyan hai.",
+            "english": "He has good knowledge of this subject."
+          },
+          "usage_note": "The standard formal term for knowledge or understanding of a subject."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "awareness of a particular fact or situation",
+          "formal_hindi": {
+            "devanagari": "जानकारी",
+            "transliteration_simple": "jaankari",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सूचना",
+              "transliteration_simple": "soochna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खबर",
+              "roman": "khabar",
+              "kind": "everyday",
+              "note": "Everyday word for being informed about something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मुझे इस घटना की जानकारी नहीं थी।",
+            "hindi_transliteration_simple": "mujhe is ghatna ki jaankari nahin thi.",
+            "english": "I had no knowledge of this incident."
+          },
+          "usage_note": "Used when referring to being informed or aware of a fact."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

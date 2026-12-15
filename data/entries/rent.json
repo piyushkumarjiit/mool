@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "D01C3682A4EE2997BAF766733A",
+  "headword": "rent",
+  "headword_norm": "rent",
+  "tier": 1,
+  "freq_rank": 2535,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2DF7F53B9188E44158A35FD372",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a859daf721ce819a2cd69f442f3581c3bf90dd792117f3154184dce72c315d97",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:59.193Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rent#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rent",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rent",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a regular payment made by a tenant to use a property",
+          "formal_hindi": {
+            "devanagari": "किराया",
+            "transliteration_simple": "kiraya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भाड़ा",
+              "transliteration_simple": "bhaada",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेंट",
+              "roman": "rent",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for housing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मकान मालिक हर महीने किराया मांगता है।",
+            "hindi_transliteration_simple": "makaan malik har mahine kiraya maangta hai.",
+            "english": "The landlord asks for the rent every month."
+          },
+          "usage_note": "The standard everyday term for housing or property rent; भाड़ा is common for transport or equipment hire."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a payment for the use of equipment, a vehicle, or a service",
+          "formal_hindi": {
+            "devanagari": "भाड़ा",
+            "transliteration_simple": "bhaada",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "किराया",
+              "transliteration_simple": "kiraya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेंट",
+              "roman": "rent",
+              "kind": "english_loan",
+              "note": "Used in urban speech for hired vehicles or equipment."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने गाड़ी का भाड़ा अग्रिम रूप से चुकाया।",
+            "hindi_transliteration_simple": "usne gaadi ka bhaada agrim roop se chukaya.",
+            "english": "He paid the vehicle rent in advance."
+          },
+          "usage_note": "भाड़ा is the usual term for hire charges on vehicles, tools, or equipment."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to pay to use property or an item belonging to someone else",
+          "formal_hindi": {
+            "devanagari": "किराये पर लेना",
+            "transliteration_simple": "kiraye par lena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भाड़े पर लेना",
+              "transliteration_simple": "bhaade par lena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेंट पर लेना",
+              "roman": "rent par lena",
+              "kind": "english_loan",
+              "note": "Colloquial urban phrasing mixing the English loanword with Hindi."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उन्होंने शहर में एक छोटा मकान किराये पर लिया।",
+            "hindi_transliteration_simple": "unhone shahar mein ek chhota makaan kiraye par liya.",
+            "english": "They rented a small house in the city."
+          },
+          "usage_note": "Hindi expresses this verb sense with the phrase किराये पर लेना rather than a single verb."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

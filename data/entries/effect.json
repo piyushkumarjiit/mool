@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "87772FFE6C51C81F31F38B54A3",
+  "headword": "effect",
+  "headword_norm": "effect",
+  "tier": 1,
+  "freq_rank": 976,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F26C82970036D792C6A7518029",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9a522f1123f582cae10fe8f9ecfebded5afc93f6f908ea292fb47e5a9a6ba897",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:45.499Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:effect#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/effect",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "effect",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a result or consequence produced by a cause",
+          "formal_hindi": {
+            "devanagari": "प्रभाव",
+            "transliteration_simple": "prabhav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "असर",
+              "transliteration_simple": "asar",
+              "gender": "m"
+            },
+            {
+              "devanagari": "परिणाम",
+              "transliteration_simple": "parinaam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इफेक्ट",
+              "roman": "effect",
+              "kind": "english_loan",
+              "note": "Common in informal urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दवा का प्रभाव जल्दी दिखने लगा।",
+            "hindi_transliteration_simple": "dava ka prabhav jaldi dikhne laga.",
+            "english": "The effect of the medicine became visible quickly."
+          },
+          "usage_note": "Standard formal term for a result or influence; 'असर' is the most common everyday equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an impression left on the mind or a sensation produced",
+          "formal_hindi": {
+            "devanagari": "छाप",
+            "transliteration_simple": "chhaap",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुभाव",
+              "transliteration_simple": "anubhaav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "असर",
+              "roman": "asar",
+              "kind": "everyday",
+              "note": "Frequently used for a lasting impression."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बातों ने मन पर गहरी छाप छोड़ी।",
+            "hindi_transliteration_simple": "uski baaton ne man par gahri chhaap chhodi.",
+            "english": "His words left a deep impression on the mind."
+          },
+          "usage_note": "Used for the impression or feeling produced on someone."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

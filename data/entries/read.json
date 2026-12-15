@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "99BC322308FEBD319CB640B8C6",
+  "headword": "read",
+  "headword_norm": "read",
+  "tier": 1,
+  "freq_rank": 250,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BE567ED6900C09B2D0A525458C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ae287af0edf506db8544e5d697316aba9919f8f0fc37ba3dc73e12984b4e8c4f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:52:53.689Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:read#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/read",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "read",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to look at written or printed words and understand their meaning",
+          "formal_hindi": {
+            "devanagari": "पढ़ना",
+            "transliteration_simple": "padhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बाँचना",
+              "transliteration_simple": "baanchana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उचरना",
+              "roman": "ucharna",
+              "kind": "everyday",
+              "note": "Regional spoken form, especially in eastern Hindi speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चा हर रोज़ कहानी की किताब पढ़ता है।",
+            "hindi_transliteration_simple": "bachcha har roz kahani ki kitab padhta hai.",
+            "english": "The child reads a storybook every day."
+          },
+          "usage_note": "The standard everyday verb for reading written material."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to speak written words aloud for others to hear",
+          "formal_hindi": {
+            "devanagari": "पढ़ना",
+            "transliteration_simple": "padhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सुनाना",
+              "transliteration_simple": "sunana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उचरना",
+              "roman": "ucharna",
+              "kind": "everyday",
+              "note": "Used in some regions for reciting aloud."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षक ने कक्षा में कविता पढ़कर सुनाई।",
+            "hindi_transliteration_simple": "shikshak ne kaksha mein kavita padhkar sunai.",
+            "english": "The teacher read the poem aloud to the class."
+          },
+          "usage_note": "Often expressed with पढ़कर सुनाना when the aloud aspect is emphasized."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to understand or interpret something such as a situation or a person's mood",
+          "formal_hindi": {
+            "devanagari": "समझना",
+            "transliteration_simple": "samajhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पढ़ना",
+              "transliteration_simple": "padhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "भाँपना",
+              "roman": "bhaanpna",
+              "kind": "everyday",
+              "note": "Colloquial for sensing or sizing up a situation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मेरे चेहरे से ही सब समझ लिया।",
+            "hindi_transliteration_simple": "usne mere chehre se hi sab samajh liya.",
+            "english": "He understood everything just from my face."
+          },
+          "usage_note": "In this figurative sense, समझना is the natural formal choice; पढ़ना appears in phrases like चेहरा पढ़ना."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

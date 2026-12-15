@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "F0AF08C65E9DCE90402B0B1734",
+  "headword": "officer",
+  "headword_norm": "officer",
+  "tier": 1,
+  "freq_rank": 956,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "22C3A4EDD18C8ABFC2D12FF05B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "075cee4224d538dc153d7ed6516016584fe3e4646ae734c9a43e8fc376b832f3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:27.112Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:officer#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/officer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "officer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person holding a position of authority in a government, police, or military organization",
+          "formal_hindi": {
+            "devanagari": "अधिकारी",
+            "transliteration_simple": "adhikari",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अफ़सर",
+              "transliteration_simple": "afsar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऑफिसर",
+              "roman": "officer",
+              "kind": "english_loan",
+              "note": "Widely used in urban speech, especially for police and military ranks."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगर के वरिष्ठ अधिकारी ने नई योजना की घोषणा की।",
+            "hindi_transliteration_simple": "nagar ke varshishth adhikari ne nayi yojana ki ghoshna ki.",
+            "english": "The city's senior officer announced the new scheme."
+          },
+          "usage_note": "The standard formal term for an official or officer in government and administrative contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a respectful form of address for a police officer",
+          "formal_hindi": {
+            "devanagari": "आरक्षी",
+            "transliteration_simple": "arakshi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पुलिस अधिकारी",
+              "transliteration_simple": "pulis adhikari",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अफ़सर जी",
+              "roman": "afsar ji",
+              "kind": "everyday",
+              "note": "Common respectful address in everyday conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आरक्षी ने वाहन को रोककर दस्तावेज़ माँगे।",
+            "hindi_transliteration_simple": "arakshi ne vahan ko rokkar dastavez maange.",
+            "english": "The police officer stopped the vehicle and asked for documents."
+          },
+          "usage_note": "Used when addressing or referring to a police officer respectfully."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

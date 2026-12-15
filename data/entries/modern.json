@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "54877FE58DB980F21BE80E49D2",
+  "headword": "modern",
+  "headword_norm": "modern",
+  "tier": 1,
+  "freq_rank": 871,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "98E4AC89079CC05D5A7F949890",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9437b8d6c486ba7078fd1006b4e246f504eddb6d67f5c3be607ad666d4969ee2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:03:36.694Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:modern#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/modern",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "modern",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the present or recent times and current style",
+          "formal_hindi": {
+            "devanagari": "आधुनिक",
+            "transliteration_simple": "aadhunik",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "माडर्न",
+              "roman": "maadarn",
+              "kind": "english_loan",
+              "note": "Common in informal speech, especially for modern style or fashion."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह भवन आधुनिक शैली में बनाया गया है।",
+            "hindi_transliteration_simple": "yah bhavan aadhunik shaili mein banaya gaya hai.",
+            "english": "This building has been made in a modern style."
+          },
+          "usage_note": "The standard adjective for contemporary or up-to-date things; the loanword is informal."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who lives in present-day times",
+          "formal_hindi": {
+            "devanagari": "आधुनिक मनुष्य",
+            "transliteration_simple": "aadhunik manushya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आधुनिक व्यक्ति",
+              "transliteration_simple": "aadhunik vyakti",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "आधुनिक मनुष्य तकनीक पर बहुत निर्भर है।",
+            "hindi_transliteration_simple": "aadhunik manushya taknik par bahut nirbhar hai.",
+            "english": "The modern person depends heavily on technology."
+          },
+          "usage_note": "Used when referring to a contemporary person; the adjective alone is more common in everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

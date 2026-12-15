@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "AC173C27483F0999DF1BCD5841",
+  "headword": "juice",
+  "headword_norm": "juice",
+  "tier": 1,
+  "freq_rank": 3815,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A0233565ACA72CF87758B59C1E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f33403020e05fc9a327677307fe9c837e58b9bc7f7adcc184de5f0f137851092",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:05.531Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:juice#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/juice",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "juice",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the liquid naturally contained in fruit or vegetables",
+          "formal_hindi": {
+            "devanagari": "रस",
+            "transliteration_simple": "ras",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अर्क",
+              "transliteration_simple": "ark",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जूस",
+              "roman": "juice",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech, especially for packaged or fresh fruit juice."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सुबह नाश्ते में संतरे का ताज़ा रस पीना अच्छा लगता है।",
+            "hindi_transliteration_simple": "subah nashte mein santre ka taza ras peena achha lagta hai.",
+            "english": "Drinking fresh orange juice at breakfast feels good."
+          },
+          "usage_note": "रस is the standard formal word for the natural liquid of fruits and vegetables; जूस is the common spoken loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a drink made from fruit juice, often sold in bottles or cartons",
+          "formal_hindi": {
+            "devanagari": "फलरस",
+            "transliteration_simple": "phalras",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रस",
+              "transliteration_simple": "ras",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जूस",
+              "roman": "juice",
+              "kind": "english_loan",
+              "note": "The usual everyday word for a bottled or freshly made fruit drink."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुकान पर आम का फलरस बोतल में मिलता है।",
+            "hindi_transliteration_simple": "dukan par aam ka phalras botal mein milta hai.",
+            "english": "Mango juice is available in bottles at the shop."
+          },
+          "usage_note": "फलरस is a clear formal term for a fruit-based drink; रस also works when the context is clear."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

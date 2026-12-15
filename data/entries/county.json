@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "entry_id": "13FF454514C2DFFDDEE50BF324",
+  "headword": "county",
+  "headword_norm": "county",
+  "tier": 1,
+  "freq_rank": 618,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "406C67FD593EDD92E42BF54A25",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dab08ca9818b9371ac3f45256e64e0a344683b954e3eee7aa6dbfbb7f16f541a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:59:02.231Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:county#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/county",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "county",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an administrative or geographical region in various countries, especially in the United States and the United Kingdom",
+          "formal_hindi": {
+            "devanagari": "काउंटी",
+            "transliteration_simple": "kaunti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रमंडल",
+              "transliteration_simple": "pramandal",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रमण्डल",
+              "transliteration_simple": "pramandal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह काउंटी राज्य के उत्तर में स्थित है।",
+            "hindi_transliteration_simple": "yah kaunti rajya ke uttar mein sthit hai.",
+            "english": "This county is located in the north of the state."
+          },
+          "usage_note": "The naturalized loanword काउंटी is the standard term for foreign administrative counties; प्रमंडल is a formal administrative alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

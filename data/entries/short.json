@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "4ECB9DCAC93344166883F8EBE7",
+  "headword": "short",
+  "headword_norm": "short",
+  "tier": 1,
+  "freq_rank": 446,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D2C73AF24F2926E9E4B62EFB46",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "55f1f1a9acbc6a96126a8e1f68868668a6a270add3a3094ceb54503230c85680",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:03.017Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:short#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/short",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "short",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "having a small length or height",
+          "formal_hindi": {
+            "devanagari": "छोटा",
+            "transliteration_simple": "chhota",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नाटा",
+              "transliteration_simple": "nata",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शॉर्ट",
+              "roman": "short",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for clothing sizes and duration."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह रस्सी बहुत छोटी है।",
+            "hindi_transliteration_simple": "yah rassi bahut chhoti hai.",
+            "english": "This rope is very short."
+          },
+          "usage_note": "General everyday adjective for small length or height; 'नाटा' is used mainly for people."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "lasting only a little time",
+          "formal_hindi": {
+            "devanagari": "अल्प",
+            "transliteration_simple": "alp",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "थोड़ा",
+              "transliteration_simple": "thoda",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कम",
+              "roman": "kam",
+              "kind": "everyday",
+              "note": "Everyday word for little or less, often used for time."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी यात्रा बहुत अल्प थी।",
+            "hindi_transliteration_simple": "uski yatra bahut alp thi.",
+            "english": "His trip was very short."
+          },
+          "usage_note": "Used for brief duration; 'अल्प' is more formal than 'थोड़ा'."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

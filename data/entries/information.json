@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "F86A66017B2833B2F838BD7B9D",
+  "headword": "information",
+  "headword_norm": "information",
+  "tier": 1,
+  "freq_rank": 336,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "251F2F98CE7877C8480389FA41",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2dca96c7e1edaea008567894d813fee65f7f66e86254c1dc610b7f5213fa5518",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:19.479Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:information#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/information",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "information",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "facts or details known about a topic or situation",
+          "formal_hindi": {
+            "devanagari": "जानकारी",
+            "transliteration_simple": "jaankari",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सूचना",
+              "transliteration_simple": "soochna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़बर",
+              "roman": "khabar",
+              "kind": "everyday",
+              "note": "Common in casual speech for news or details."
+            },
+            {
+              "devanagari": "इन्फॉर्मेशन",
+              "roman": "information",
+              "kind": "english_loan",
+              "note": "Frequent in urban and office settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया मुझे इस विषय की पूरी जानकारी दीजिए।",
+            "hindi_transliteration_simple": "kripya mujhe is vishay ki poori jaankari dijiye.",
+            "english": "Please give me complete information on this topic."
+          },
+          "usage_note": "The most common neutral term for general information; सूचना is slightly more formal or official."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an official notice or announcement conveying news",
+          "formal_hindi": {
+            "devanagari": "सूचना",
+            "transliteration_simple": "soochna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इत्तिला",
+              "transliteration_simple": "ittila",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़बर",
+              "roman": "khabar",
+              "kind": "everyday",
+              "note": "Everyday word for a piece of news."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कार्यालय ने सभी कर्मचारियों को सूचना भेज दी है।",
+            "hindi_transliteration_simple": "karyalay ne sabhi karmachariyon ko soochna bhej di hai.",
+            "english": "The office has sent the notice to all employees."
+          },
+          "usage_note": "Used for official notices and announcements; इत्तिला is more literary or formal."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

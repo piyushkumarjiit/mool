@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "C432C620112302CCFE3A39ECEE",
+  "headword": "degree",
+  "headword_norm": "degree",
+  "tier": 1,
+  "freq_rank": 1178,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "04D14B7ED0191970C8B89C3DF1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7052962db6edad05ca5613947d1c3196263fa1b88ae10aef1301b413e9acbddb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:18.089Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:degree#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/degree",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "degree",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an academic qualification awarded after completing a course of study at a university or college",
+          "formal_hindi": {
+            "devanagari": "उपाधि",
+            "transliteration_simple": "upadhi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विद्या उपाधि",
+              "transliteration_simple": "vidya upadhi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डिग्री",
+              "roman": "digri",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech for any university degree."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने विश्वविद्यालय से विज्ञान में स्नातक उपाधि प्राप्त की।",
+            "hindi_transliteration_simple": "usne vishvavidyalay se vigyan mein snatak upadhi prapt ki.",
+            "english": "She obtained a bachelor's degree in science from the university."
+          },
+          "usage_note": "Standard formal term for an academic degree; the loanword डिग्री dominates casual speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a unit of measurement for temperature or angle",
+          "formal_hindi": {
+            "devanagari": "डिग्री",
+            "transliteration_simple": "digri",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंश",
+              "transliteration_simple": "ansh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "आज तापमान चालीस डिग्री तक पहुँच गया है।",
+            "hindi_transliteration_simple": "aaj taapmaan chalis digri tak pahunch gaya hai.",
+            "english": "Today the temperature has reached forty degrees."
+          },
+          "usage_note": "Naturalized loanword used for both temperature and angle measurement; अंश is the traditional formal term for angular degrees."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

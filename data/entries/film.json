@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "325B3761EE562FBD0C1A84251D",
+  "headword": "film",
+  "headword_norm": "film",
+  "tier": 1,
+  "freq_rank": 602,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5FFB919CAC95756895E2B3848D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c661ee2505d9ca1ef159276d831a0df8ec94e013946cb4cbab5b2d2ceed89ef2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:58:48.276Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:film#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/film",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "film",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a motion picture; a story told through moving images shown in a cinema or on a screen",
+          "formal_hindi": {
+            "devanagari": "चलचित्र",
+            "transliteration_simple": "chalchitra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फ़िल्म",
+              "transliteration_simple": "film",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पिक्चर",
+              "roman": "picture",
+              "kind": "everyday",
+              "note": "Very common in casual speech for a movie."
+            },
+            {
+              "devanagari": "सिनेमा",
+              "roman": "cinema",
+              "kind": "everyday",
+              "note": "Used for the art form and the movie theatre."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह चलचित्र एक साधारण परिवार की कहानी कहता है।",
+            "hindi_transliteration_simple": "yah chalchitra ek sadharan parivar ki kahani kahta hai.",
+            "english": "This film tells the story of an ordinary family."
+          },
+          "usage_note": "चलचित्र is the formal term; फ़िल्म is equally standard in modern writing and speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a thin flexible strip coated with light-sensitive material used in a camera to record images",
+          "formal_hindi": {
+            "devanagari": "फ़िल्म",
+            "transliteration_simple": "film",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "पुराने कैमरे में फ़िल्म डालनी पड़ती थी।",
+            "hindi_transliteration_simple": "purane camera mein film dalni padti thi.",
+            "english": "Old cameras required loading a film."
+          },
+          "usage_note": "Naturalized loanword; the standard Hindi term for photographic film."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

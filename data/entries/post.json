@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "335FFFA8ECC90355F5D24B0099",
+  "headword": "post",
+  "headword_norm": "post",
+  "tier": 1,
+  "freq_rank": 339,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "197722755D81A504B7806A816A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "06a5ace3130db4060024e7b4c2fbe97869f9aa85cc5cf0aea4ec88310ff37ba5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:25.712Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:post#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/post",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "post",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a vertical pole fixed in the ground, used to support something or mark a place",
+          "formal_hindi": {
+            "devanagari": "खंभा",
+            "transliteration_simple": "khambha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्तंभ",
+              "transliteration_simple": "stambh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पोस्ट",
+              "roman": "post",
+              "kind": "english_loan",
+              "note": "Common in urban speech for a fence or lamp post."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाड़ के बाहर लकड़ी का एक मजबूत खंभा गाड़ा गया है।",
+            "hindi_transliteration_simple": "baad ke bahar lakdi ka ek majboot khambha gaada gaya hai.",
+            "english": "A strong wooden post has been fixed outside the fence."
+          },
+          "usage_note": "Standard term for a physical upright pole; स्तंभ is a more formal synonym."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a job or position of employment, especially an official one",
+          "formal_hindi": {
+            "devanagari": "पद",
+            "transliteration_simple": "pad",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ओहदा",
+              "transliteration_simple": "ohada",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पोस्ट",
+              "roman": "post",
+              "kind": "english_loan",
+              "note": "Widely used in office and recruitment contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे कंपनी में एक वरिष्ठ पद पर नियुक्त किया गया।",
+            "hindi_transliteration_simple": "use kampani mein ek varishth pad par niyukt kiya gaya.",
+            "english": "He was appointed to a senior post in the company."
+          },
+          "usage_note": "पद is the standard formal word for a position or rank; ओहदा is common in speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the mail service or letters sent through it",
+          "formal_hindi": {
+            "devanagari": "डाक",
+            "transliteration_simple": "daak",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "डाक सेवा",
+              "transliteration_simple": "daak seva",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पोस्ट",
+              "roman": "post",
+              "kind": "english_loan",
+              "note": "Common in phrases like 'post office' and 'by post'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैंने पत्र डाक से भेज दिया है।",
+            "hindi_transliteration_simple": "maine patra daak se bhej diya hai.",
+            "english": "I have sent the letter by post."
+          },
+          "usage_note": "डाक is the standard term for mail; डाक सेवा refers to the postal service itself."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

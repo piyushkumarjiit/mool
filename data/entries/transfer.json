@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "76F480B80E7FE34679A21D2A9D",
+  "headword": "transfer",
+  "headword_norm": "transfer",
+  "tier": 1,
+  "freq_rank": 1923,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F1634E979D95BA4721C578DBC3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "489df180fde92209c541ace2693ef9de65d7d8d9374a8a5c9101505eb35041c0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:49:31.590Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:transfer#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/transfer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "transfer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of moving something or someone from one place, person, or position to another",
+          "formal_hindi": {
+            "devanagari": "स्थानांतरण",
+            "transliteration_simple": "sthanantaran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंतरण",
+              "transliteration_simple": "antaran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्रांसफर",
+              "roman": "transfer",
+              "kind": "english_loan",
+              "note": "Very common in office, banking, and travel contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कर्मचारी का स्थानांतरण दूसरे कार्यालय में हो गया है।",
+            "hindi_transliteration_simple": "karmachari ka sthanantaran doosre karyalay mein ho gaya hai.",
+            "english": "The employee's transfer to another office has been completed."
+          },
+          "usage_note": "Standard formal term for a transfer of a person, post, or asset; अंतरण is common in banking and technical contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to move or pass something from one place, person, or account to another",
+          "formal_hindi": {
+            "devanagari": "अंतरित करना",
+            "transliteration_simple": "antarit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्थानांतरित करना",
+              "transliteration_simple": "sthanantarit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्रांसफर करना",
+              "roman": "transfer karna",
+              "kind": "english_loan",
+              "note": "Everyday spoken form, especially for money and files."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने खाते से दूसरे खाते में धन अंतरित किया।",
+            "hindi_transliteration_simple": "usne apne khate se doosre khate mein dhan antarith kiya.",
+            "english": "He transferred money from his account to another account."
+          },
+          "usage_note": "Used as a verb phrase with करना; अंतरित करना is the standard formal choice for funds and data."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a change from one vehicle or route to another during a journey",
+          "formal_hindi": {
+            "devanagari": "आवागमन",
+            "transliteration_simple": "aavagaman",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंतरण",
+              "transliteration_simple": "antaran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्रांसफर",
+              "roman": "transfer",
+              "kind": "english_loan",
+              "note": "Common in bus and train travel talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यात्री को अगली बस के लिए आवागमन करना पड़ा।",
+            "hindi_transliteration_simple": "yatri ko agli bas ke liye aavagaman karna pada.",
+            "english": "The passenger had to transfer to the next bus."
+          },
+          "usage_note": "In travel contexts, आवागमन is used for changing vehicles or routes; ट्रांसफर is the everyday spoken equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

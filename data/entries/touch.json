@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "4DBA3B180B2C50EB56C6F89488",
+  "headword": "touch",
+  "headword_norm": "touch",
+  "tier": 1,
+  "freq_rank": 1284,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "559E89447A644FC403C128FDA4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e6e866680af6307be15a73ba924f6ab35074598628a107b4b95602c635f7a7ac",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:13:50.856Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:touch#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/touch",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "touch",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make physical contact with something, especially with the hand",
+          "formal_hindi": {
+            "devanagari": "छूना",
+            "transliteration_simple": "chhuna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्पर्श करना",
+              "transliteration_simple": "sparsh karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हाथ लगाना",
+              "roman": "haath lagana",
+              "kind": "everyday",
+              "note": "Common spoken phrase for touching something with the hand."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे ने गिलास को छुआ।",
+            "hindi_transliteration_simple": "bachche ne gilas ko chhua.",
+            "english": "The child touched the glass."
+          },
+          "usage_note": "The everyday verb for physical contact; स्पर्श करना is the more formal equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the sense or act of physical contact",
+          "formal_hindi": {
+            "devanagari": "स्पर्श",
+            "transliteration_simple": "sparsh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संपर्क",
+              "transliteration_simple": "sampark",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "छू",
+              "roman": "chhu",
+              "kind": "everyday",
+              "note": "Spoken noun form used in phrases like 'छू नहीं'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "ठंडे पानी का स्पर्श सुखद था।",
+            "hindi_transliteration_simple": "thande paani ka sparsh sukhad tha.",
+            "english": "The touch of cold water was pleasant."
+          },
+          "usage_note": "स्पर्श is the standard formal noun; संपर्क is also used but often implies contact or connection more broadly."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to come into contact with or reach something",
+          "formal_hindi": {
+            "devanagari": "लगना",
+            "transliteration_simple": "lagna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पहुँचना",
+              "transliteration_simple": "pahunchana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टच करना",
+              "roman": "touch karna",
+              "kind": "english_loan",
+              "note": "Common in modern contexts such as touching a screen."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका हाथ दीवार से लगा।",
+            "hindi_transliteration_simple": "uska haath deewar se laga.",
+            "english": "His hand touched the wall."
+          },
+          "usage_note": "लगना is used for incidental or involuntary contact; पहुँचना emphasizes reaching or arriving at contact."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

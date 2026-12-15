@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "44B3165BD477C53DD581EC903F",
+  "headword": "term",
+  "headword_norm": "term",
+  "tier": 1,
+  "freq_rank": 571,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E6FA8EF0C517052E3CBAEAC89E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7c7b40a8934ada8ea6a3a2c963be042075a7661402d1c19623a885d85807ac26",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:58:14.181Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:term#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/term",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "term",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a condition or stipulation attached to an agreement or offer",
+          "formal_hindi": {
+            "devanagari": "शर्त",
+            "transliteration_simple": "shart",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निबंधन",
+              "transliteration_simple": "nibandhan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रतिबंध",
+              "roman": "pratibandh",
+              "kind": "everyday",
+              "note": "Common in formal speech for a restriction or condition."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस अनुबंध की शर्तें दोनों पक्षों को माननी होंगी।",
+            "hindi_transliteration_simple": "is anubandh ki sharten dono pakshon ko maanni hongi.",
+            "english": "Both parties must accept the terms of this agreement."
+          },
+          "usage_note": "Most natural everyday Hindi word for a condition in a deal or contract."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a fixed period of time, such as a school or office term",
+          "formal_hindi": {
+            "devanagari": "कार्यकाल",
+            "transliteration_simple": "karyakaal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सत्र",
+              "transliteration_simple": "satra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सेशन",
+              "roman": "session",
+              "kind": "english_loan",
+              "note": "Widely used in schools and colleges for an academic term."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नया शैक्षणिक सत्र अगले सप्ताह से शुरू होगा।",
+            "hindi_transliteration_simple": "naya shaikshnik satra agle saptah se shuru hoga.",
+            "english": "The new academic term will begin next week."
+          },
+          "usage_note": "कार्यकाल is the standard formal term for a tenure or fixed period; सत्र is common for academic or legislative sessions."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

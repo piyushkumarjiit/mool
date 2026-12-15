@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "3D18B1429661C816E4B74CDBAB",
+  "headword": "duty",
+  "headword_norm": "duty",
+  "tier": 1,
+  "freq_rank": 1946,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "55F61401A1C52296A8878DF45D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "44a1bd2588fdcb9877e8ca402fa078097b111c92e9f857f997d576b58f827e30",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:44.367Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:duty#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/duty",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "duty",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a moral or legal obligation; something one is required to do",
+          "formal_hindi": {
+            "devanagari": "कर्तव्य",
+            "transliteration_simple": "kartavya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फ़र्ज़",
+              "transliteration_simple": "farz",
+              "gender": "m"
+            },
+            {
+              "devanagari": "धर्म",
+              "transliteration_simple": "dharm",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ड्यूटी",
+              "roman": "duty",
+              "kind": "english_loan",
+              "note": "Common in spoken Hindi, especially for work responsibilities."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अपने परिवार की देखभाल करना उसका कर्तव्य है।",
+            "hindi_transliteration_simple": "apne parivar ki dekhbhal karna uska kartavya hai.",
+            "english": "Taking care of his family is his duty."
+          },
+          "usage_note": "Standard formal term for moral or legal obligation; फ़र्ज़ is common in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a period of work or the responsibilities assigned at work",
+          "formal_hindi": {
+            "devanagari": "कार्यभार",
+            "transliteration_simple": "karyabhar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "काम",
+              "transliteration_simple": "kaam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ड्यूटी",
+              "roman": "duty",
+              "kind": "english_loan",
+              "note": "Very common for a work shift or assigned task."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आज रात उसकी कार्यभार पर नियुक्ति है।",
+            "hindi_transliteration_simple": "aaj raat uski karyabhar par niyukti hai.",
+            "english": "He is assigned to work duty tonight."
+          },
+          "usage_note": "In work contexts, कर्तव्य or काम is formal; ड्यूटी is the usual spoken loanword."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

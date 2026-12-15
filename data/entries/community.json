@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "D4DEC8DE732FF60A3E2F98FF14",
+  "headword": "community",
+  "headword_norm": "community",
+  "tier": 1,
+  "freq_rank": 429,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "667C19B53E6ADA080242BDD0D9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4c9b768f0fd0121f3c937bb0c4d61f1446b5d2d3aefbcd5d08108a5dbfc2a486",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:44.420Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:community#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/community",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "community",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a group of people living in the same area or sharing a common identity, language, or tradition",
+          "formal_hindi": {
+            "devanagari": "समुदाय",
+            "transliteration_simple": "samuday",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समाज",
+              "transliteration_simple": "samaj",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कम्युनिटी",
+              "roman": "community",
+              "kind": "english_loan",
+              "note": "Common in urban and media speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस समुदाय के लोग मिलकर सफाई अभियान चलाते हैं।",
+            "hindi_transliteration_simple": "is samuday ke log milkar safai abhiyan chalate hain.",
+            "english": "The people of this community run a cleanliness drive together."
+          },
+          "usage_note": "The standard formal term for a local or shared-identity group; समाज is broader and often means society as a whole."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a group of people who interact online around shared interests or purposes",
+          "formal_hindi": {
+            "devanagari": "समुदाय",
+            "transliteration_simple": "samuday",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कम्युनिटी",
+              "roman": "community",
+              "kind": "english_loan",
+              "note": "Frequent in social-media and tech contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह ऑनलाइन समुदाय नए सदस्यों की मदद करता है।",
+            "hindi_transliteration_simple": "yah online samuday naye sadyon ki madad karta hai.",
+            "english": "This online community helps new members."
+          },
+          "usage_note": "Used for virtual or interest-based groups; the same formal word समुदाय covers both physical and online communities."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

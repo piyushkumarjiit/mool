@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "0284A85E3A0D8ABBD0930F28D9",
+  "headword": "package",
+  "headword_norm": "package",
+  "tier": 1,
+  "freq_rank": 3183,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0FA6ADA5FC5FAE82E868E7F1CB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4155e6d1b08bb1bb4f96e895bf4e8743796aba0d24d6c15f8849f9b8b662428b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:15.083Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:package#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/package",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "package",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "something wrapped or boxed for sending or carrying, such as a parcel",
+          "formal_hindi": {
+            "devanagari": "पार्सल",
+            "transliteration_simple": "parsal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पुलिंदा",
+              "transliteration_simple": "pulinda",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पैकेट",
+              "roman": "paiket",
+              "kind": "english_loan",
+              "note": "Common in shops and everyday speech."
+            },
+            {
+              "devanagari": "बंडल",
+              "roman": "bandal",
+              "kind": "everyday",
+              "note": "Used for a tied bundle of items."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "डाकघर में मेरा पार्सल सुरक्षित पहुँच गया।",
+            "hindi_transliteration_simple": "daakghar mein mera parsal surakshit pahunch gaya.",
+            "english": "My parcel reached the post office safely."
+          },
+          "usage_note": "Standard term for a wrapped parcel sent by post or courier."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a set of related items or software sold or supplied together",
+          "formal_hindi": {
+            "devanagari": "संकुल",
+            "transliteration_simple": "sankul",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पैकेज",
+              "roman": "paikej",
+              "kind": "english_loan",
+              "note": "Very common for software or travel packages."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने कर्मचारियों के लिए नया सुविधा संकुल जारी किया।",
+            "hindi_transliteration_simple": "kampani ne karmachariyon ke liye naya suvidha sankul jari kiya.",
+            "english": "The company released a new benefits package for employees."
+          },
+          "usage_note": "Used for a bundled set of services, benefits, or software components."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

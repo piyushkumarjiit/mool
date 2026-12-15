@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "954EE3096BDDA0418EBB4F2258",
+  "headword": "vote",
+  "headword_norm": "vote",
+  "tier": 1,
+  "freq_rank": 784,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9E9201A99CB0F6961ABF1BB457",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f358a98bf29071e38f735831174eb5139894cfc6b3596bcade50eda148ce9596",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:01:57.510Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:vote#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/vote",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "vote",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a formal choice made in an election or meeting, or the act of making such a choice",
+          "formal_hindi": {
+            "devanagari": "मत",
+            "transliteration_simple": "mat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मताधिकार",
+              "transliteration_simple": "matadhikar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वोट",
+              "roman": "vote",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चुनाव में उसने अपना मत गुप्त रूप से दिया।",
+            "hindi_transliteration_simple": "chunav mein usne apna mat gupt roop se diya.",
+            "english": "He cast his vote secretly in the election."
+          },
+          "usage_note": "मत is the standard formal term for a vote or ballot choice; मताधिकार emphasizes the right to vote."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to formally express a choice in an election or meeting",
+          "formal_hindi": {
+            "devanagari": "मत देना",
+            "transliteration_simple": "mat dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "वोट देना",
+              "roman": "vote dena",
+              "kind": "english_loan",
+              "note": "Common spoken form in urban and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सभी सदस्यों ने प्रस्ताव पर मत दिया।",
+            "hindi_transliteration_simple": "sabhi sadyon ne prastav par mat diya.",
+            "english": "All members voted on the proposal."
+          },
+          "usage_note": "The verb is expressed as the compound मत देना in formal Hindi."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "69A0572C9630BD39AE129F7A25",
+  "headword": "model",
+  "headword_norm": "model",
+  "tier": 1,
+  "freq_rank": 741,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7E07B9F7BDDA81B5E41F298DD7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "56c1262d95b8c2291f726919433d08b15042146675f4fe65b8256742fcf75b74",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:01:18.361Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:model#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/model",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "model",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who poses for an artist or photographer, or who displays clothing and products to promote them",
+          "formal_hindi": {
+            "devanagari": "मॉडल",
+            "transliteration_simple": "model",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वह फैशन शो में मॉडल बनकर नए वस्त्र दिखा रही है।",
+            "hindi_transliteration_simple": "vah fashion sho mein model bankar naye vastra dikha rahi hai.",
+            "english": "She is acting as a model at the fashion show, displaying new clothes."
+          },
+          "usage_note": "Naturalized loanword used for fashion and photographic models; the same form covers both posing and product display."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a small-scale or simplified representation of an object, system, or design used for study or demonstration",
+          "formal_hindi": {
+            "devanagari": "प्रतिरूप",
+            "transliteration_simple": "pratirup",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नमूना",
+              "transliteration_simple": "namuna",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मॉडल",
+              "roman": "model",
+              "kind": "english_loan",
+              "note": "Very common in technical and everyday speech for a scale model or design."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यार्थियों ने पुल का प्रतिरूप बनाया।",
+            "hindi_transliteration_simple": "vidyarthiyon ne pul ka pratirup banaya.",
+            "english": "The students made a model of the bridge."
+          },
+          "usage_note": "Standard formal term for a scale model or simplified representation; the loanword is common in speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a particular type or version of a product, especially a vehicle or machine",
+          "formal_hindi": {
+            "devanagari": "मॉडल",
+            "transliteration_simple": "model",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "इस कार का नया मॉडल बाजार में आ गया है।",
+            "hindi_transliteration_simple": "is kar ka naya model bazar mein aa gaya hai.",
+            "english": "The new model of this car has arrived in the market."
+          },
+          "usage_note": "Naturalized loanword; standard for product versions and vehicle models."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

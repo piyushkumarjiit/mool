@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "85A9DAB4AD5B6BB36CB1CF229D",
+  "headword": "collection",
+  "headword_norm": "collection",
+  "tier": 1,
+  "freq_rank": 1122,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0EBD06EF238ED50CBE0B3EB3CA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "31993ea5cf67f7492bc7f13568d740877e28a61e9895722d78af863253544e5d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:01.485Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:collection#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/collection",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "collection",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a group of items gathered together, such as books, stamps, or art",
+          "formal_hindi": {
+            "devanagari": "संग्रह",
+            "transliteration_simple": "sangrah",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संकलन",
+              "transliteration_simple": "sankalan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कलेक्शन",
+              "roman": "collection",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for fashion or music collections."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके पास पुरानी मुद्राओं का बड़ा संग्रह है।",
+            "hindi_transliteration_simple": "uske paas purani mudraon ka bada sangrah hai.",
+            "english": "He has a large collection of old coins."
+          },
+          "usage_note": "Standard term for a curated or accumulated set of objects."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the activity or process of gathering things together",
+          "formal_hindi": {
+            "devanagari": "संग्रहण",
+            "transliteration_simple": "sangrahan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "एकत्रीकरण",
+              "transliteration_simple": "ekatrikaran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बटोरना",
+              "roman": "batorna",
+              "kind": "everyday",
+              "note": "Everyday verb-like noun for gathering things informally."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "धन संग्रहण के लिए उसने एक समिति बनाई।",
+            "hindi_transliteration_simple": "dhan sangrahan ke liye usne ek samiti banai.",
+            "english": "He formed a committee for the collection of funds."
+          },
+          "usage_note": "Used for the act of collecting, especially funds or data."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

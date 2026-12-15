@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "504559940B9D932DC31FB6B643",
+  "headword": "main",
+  "headword_norm": "main",
+  "tier": 1,
+  "freq_rank": 545,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "32C18AF92F76A27C9EE4196FF8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d197809929b312506518db6e5ff3554a1991733a84677bb97a6c25b2a0967ffc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:57:46.898Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:main#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/main",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "main",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "most important or principal",
+          "formal_hindi": {
+            "devanagari": "मुख्य",
+            "transliteration_simple": "mukhya",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रमुख",
+              "transliteration_simple": "pramukh",
+              "gender": null
+            },
+            {
+              "devanagari": "प्रधान",
+              "transliteration_simple": "pradhan",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मेन",
+              "roman": "main",
+              "kind": "english_loan",
+              "note": "Very common in spoken Hindi, especially before nouns like road or gate."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह इस नगर का मुख्य मार्ग है।",
+            "hindi_transliteration_simple": "yah is nagar ka mukhya marg hai.",
+            "english": "This is the main road of this town."
+          },
+          "usage_note": "Use मुख्य before a noun for the principal or leading item; it is the standard formal choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a principal pipe or conduit carrying water or gas",
+          "formal_hindi": {
+            "devanagari": "मुख्य नली",
+            "transliteration_simple": "mukhya nali",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मेन पाइप",
+              "transliteration_simple": "men paip",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मेन लाइन",
+              "roman": "main lain",
+              "kind": "english_loan",
+              "note": "Common in everyday talk about water or gas supply lines."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मुख्य नली में रिसाव होने से सड़क पर पानी भर गया।",
+            "hindi_transliteration_simple": "mukhya nali mein risav hone se sadak par pani bhar gaya.",
+            "english": "Because of a leak in the main pipe, water flooded the road."
+          },
+          "usage_note": "मुख्य नली is the formal term for a principal supply pipe; मेन पाइप is also widely understood."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

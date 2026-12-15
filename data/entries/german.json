@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "F09C456911BB99D1D735609681",
+  "headword": "german",
+  "headword_norm": "german",
+  "tier": 1,
+  "freq_rank": 1148,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5C378BC8FDB72B26138C26315D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "59e29bd189b4d2115e07a89a64c5a918928309cd7e96ceb3264c8d193fb02aa4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:23.937Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:german#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/german",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "german",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a native or inhabitant of Germany; a person of German nationality",
+          "formal_hindi": {
+            "devanagari": "जर्मन",
+            "transliteration_simple": "jarman",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जर्मनीवासी",
+              "transliteration_simple": "jarmaanivaasi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जर्मनी वासी",
+              "roman": "jarmani vaasi",
+              "kind": "everyday",
+              "note": "Spaced variant often seen in speech and informal writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह जर्मन मूल का लेखक है।",
+            "hindi_transliteration_simple": "vah jarman mool ka lekhak hai.",
+            "english": "He is a writer of German origin."
+          },
+          "usage_note": "Standard noun for a German person; also used adjectivally before nouns."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the official language of Germany and Austria",
+          "formal_hindi": {
+            "devanagari": "जर्मन भाषा",
+            "transliteration_simple": "jarman bhaasha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जर्मन",
+              "transliteration_simple": "jarman",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसे जर्मन भाषा बोलनी आती है।",
+            "hindi_transliteration_simple": "use jarman bhaasha bolni aati hai.",
+            "english": "She knows how to speak German."
+          },
+          "usage_note": "Use the full form जर्मन भाषा when clarity is needed; जर्मन alone is common in context."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "of or relating to Germany, its people, or its language",
+          "formal_hindi": {
+            "devanagari": "जर्मन",
+            "transliteration_simple": "jarman",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "जर्मन संगीत की परंपरा बहुत समृद्ध है।",
+            "hindi_transliteration_simple": "jarman sangeet ki parampara bahut samriddh hai.",
+            "english": "The tradition of German music is very rich."
+          },
+          "usage_note": "Invariable adjective placed before the noun it modifies."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

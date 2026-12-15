@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "6075793A26112D73617BF04669",
+  "headword": "know",
+  "headword_norm": "know",
+  "tier": 1,
+  "freq_rank": 81,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FA17C1CE39DA304C2411B86ACF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "647d483b69f1a8adbcabf27da031f2a97ef7bcf736b9479a15ce08184094fd74",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:50:31.591Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:know#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/know",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "know",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to have information or awareness about something",
+          "formal_hindi": {
+            "devanagari": "जानना",
+            "transliteration_simple": "jaanna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ज्ञात होना",
+              "transliteration_simple": "gyaat hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पता होना",
+              "roman": "pata hona",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for 'to know' a fact."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मुझे उसकी बात सच है, यह जानना है।",
+            "hindi_transliteration_simple": "mujhe uski baat sach hai, yah jaanna hai.",
+            "english": "I need to know that what he said is true."
+          },
+          "usage_note": "The standard verb for knowing a fact or having knowledge of something."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to be acquainted with a person or place",
+          "formal_hindi": {
+            "devanagari": "परिचित होना",
+            "transliteration_simple": "parichit hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जानना",
+              "transliteration_simple": "jaanna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जान-पहचान होना",
+              "roman": "jaan-pehchaan hona",
+              "kind": "everyday",
+              "note": "Common spoken phrase for being acquainted with someone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैं उस व्यक्ति को परिचित होना चाहता हूँ।",
+            "hindi_transliteration_simple": "main us vyakti ko parichit hona chahta hoon.",
+            "english": "I want to be acquainted with that person."
+          },
+          "usage_note": "Used for familiarity with people or places; 'जानना' also works but 'परिचित होना' is more precise."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "44CD6B492D7B53FCEB0DACF2FD",
+  "headword": "family",
+  "headword_norm": "family",
+  "tier": 1,
+  "freq_rank": 192,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F9DBA983D2E9352CB66E0824CB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "93f95f3aa51c8d77fb2fb03c846a4dfb8a563451bbc0aa56e11cc2e73cae8048",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:51:52.247Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:family#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/family",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "family",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a group of people closely related by blood, marriage, or adoption, especially parents and their children",
+          "formal_hindi": {
+            "devanagari": "परिवार",
+            "transliteration_simple": "parivar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कुटुंब",
+              "transliteration_simple": "kutumb",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़ानदान",
+              "roman": "khandaan",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, often with a sense of lineage or extended household."
+            },
+            {
+              "devanagari": "घराना",
+              "roman": "gharana",
+              "kind": "everyday",
+              "note": "Everyday term, often used for a family with a shared tradition or reputation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका परिवार शहर में रहता है।",
+            "hindi_transliteration_simple": "uska parivar shahar mein rehta hai.",
+            "english": "His family lives in the city."
+          },
+          "usage_note": "The standard everyday term for a family unit; कुटुंब is a close formal synonym."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a group of related animals or plants, such as a mother and her offspring",
+          "formal_hindi": {
+            "devanagari": "कुल",
+            "transliteration_simple": "kul",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "शेरों का यह कुल जंगल में रहता है।",
+            "hindi_transliteration_simple": "sheron ka yah kul jangal mein rehta hai.",
+            "english": "This family of lions lives in the forest."
+          },
+          "usage_note": "Used for biological groupings of animals or plants; कुल also appears in taxonomic contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "4E4AE973FFD782B9AA2584B1E5",
+  "headword": "sale",
+  "headword_norm": "sale",
+  "tier": 1,
+  "freq_rank": 989,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "86864E98C1F22EB0F89CC3D452",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7f13167f5ecdef1992e41809dbea1cbc73fb2bfe261fc5c7a8c2294814b5ec5c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:57.465Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sale#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sale",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sale",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of selling something, or an instance of goods being sold",
+          "formal_hindi": {
+            "devanagari": "बिक्री",
+            "transliteration_simple": "bikri",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विक्रय",
+              "transliteration_simple": "vikray",
+              "gender": "m"
+            },
+            {
+              "devanagari": "फरोख़्त",
+              "transliteration_simple": "farokht",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सेल",
+              "roman": "sell",
+              "kind": "english_loan",
+              "note": "Common in shop signs and retail talk."
+            },
+            {
+              "devanagari": "बेचना",
+              "roman": "bechna",
+              "kind": "everyday",
+              "note": "The everyday verb form used for selling."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस दुकान पर कपड़ों की बिक्री बहुत तेज़ है।",
+            "hindi_transliteration_simple": "is dukaan par kapdon ki bikri bahut tez hai.",
+            "english": "Clothing sales at this shop are very fast."
+          },
+          "usage_note": "बिक्री is the standard everyday noun for a sale; विक्रय is more formal and common in official or commercial writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a period when a shop sells goods at reduced prices",
+          "formal_hindi": {
+            "devanagari": "छूट बिक्री",
+            "transliteration_simple": "chhoot bikri",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सेल",
+              "roman": "sell",
+              "kind": "english_loan",
+              "note": "Widely used for discount sales in shops and advertisements."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "त्योहारों पर दुकानों में छूट बिक्री चलती है।",
+            "hindi_transliteration_simple": "tyoharon par dukaano mein chhoot bikri chalti hai.",
+            "english": "Discount sales run in shops during festivals."
+          },
+          "usage_note": "छूट बिक्री is a clear standard phrase for a reduced-price sale; the English loan सेल is very common in retail contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

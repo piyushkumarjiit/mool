@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "889C43E2C04BB7CF85012868DE",
+  "headword": "scholarship",
+  "headword_norm": "scholarship",
+  "tier": 1,
+  "freq_rank": 5529,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "952690AA6AC0758BF55BDCCC97",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dd09fb041f9445b6e96eee7285940285e438d794e0ccc77a041f86fc5d5f76ce",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:15:24.433Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:scholarship#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/scholarship",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "scholarship",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a grant of money given to a student to help pay for their studies",
+          "formal_hindi": {
+            "devanagari": "छात्रवृत्ति",
+            "transliteration_simple": "chhatravritti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वज़ीफ़ा",
+              "transliteration_simple": "vazifa",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्कॉलरशिप",
+              "roman": "scholarship",
+              "kind": "english_loan",
+              "note": "Common in urban speech and college notices."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे विश्वविद्यालय से छात्रवृत्ति मिली।",
+            "hindi_transliteration_simple": "use vishvavidyalay se chhatravritti mili.",
+            "english": "She received a scholarship from the university."
+          },
+          "usage_note": "The standard formal term for a study grant; वज़ीफ़ा is also widely used, especially for a monthly stipend."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "serious academic learning or the knowledge of a scholar",
+          "formal_hindi": {
+            "devanagari": "विद्वत्ता",
+            "transliteration_simple": "vidvatta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पांडित्य",
+              "transliteration_simple": "panditya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पंडिताई",
+              "roman": "panditai",
+              "kind": "everyday",
+              "note": "Colloquial and sometimes mildly ironic for bookish learning."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उनकी विद्वत्ता का लोहा सभी मानते हैं।",
+            "hindi_transliteration_simple": "unki vidvatta ka loha sabhi mante hain.",
+            "english": "Everyone acknowledges his scholarship."
+          },
+          "usage_note": "Used for deep academic learning or scholarly distinction, not for a money grant."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

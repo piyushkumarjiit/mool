@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "EFEE8B11668179EDB3DEF84EDE",
+  "headword": "budget",
+  "headword_norm": "budget",
+  "tier": 1,
+  "freq_rank": 1548,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "76B7C2D4CD65DDE9FFEF865EF0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4c8998755338ff29214ea456e3f3142fea7877452012fdd4cf97d025fdf03cd0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:43:20.498Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:budget#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/budget",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "budget",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an itemized plan of expected income and intended spending for a period",
+          "formal_hindi": {
+            "devanagari": "बजट",
+            "transliteration_simple": "bajat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आय-व्यय पत्रक",
+              "transliteration_simple": "aay-vyay patrak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अनुमानपत्र",
+              "roman": "anumaanpatra",
+              "kind": "everyday",
+              "note": "Formal-sounding alternative used in administrative writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने इस वर्ष का बजट संसद में प्रस्तुत किया।",
+            "hindi_transliteration_simple": "sarkaar ne is varsh ka bajat sansad mein prastut kiya.",
+            "english": "The government presented this year's budget in parliament."
+          },
+          "usage_note": "The naturalized loanword बजट is the standard everyday term for a financial plan; आय-व्यय पत्रक is a more formal descriptive alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the amount of money set aside for a particular purpose or period",
+          "formal_hindi": {
+            "devanagari": "बजट",
+            "transliteration_simple": "bajat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "आयव्ययक",
+              "roman": "aayavyayak",
+              "kind": "everyday",
+              "note": "Rare formal variant found in older administrative usage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस परियोजना के लिए सीमित बजट निर्धारित किया गया है।",
+            "hindi_transliteration_simple": "is pariyojana ke liye seemit bajat nirdharit kiya gaya hai.",
+            "english": "A limited budget has been set for this project."
+          },
+          "usage_note": "Used for an allocated sum of money, especially in planning and project contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "9E867DF742441393BAF01E8AAD",
+  "headword": "fever",
+  "headword_norm": "fever",
+  "tier": 1,
+  "freq_rank": 4856,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0FB69967EDF55EA680B29BCD44",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b55a0121f1f7a6b25210d6eca9c423494e52b7fb8365d48c4d614abb7ac0dd89",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:03.054Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fever#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fever",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fever",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an abnormally high body temperature, usually caused by illness",
+          "formal_hindi": {
+            "devanagari": "ज्वर",
+            "transliteration_simple": "jvar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बुखार",
+              "transliteration_simple": "bukhaar",
+              "gender": "m"
+            },
+            {
+              "devanagari": "ताप",
+              "transliteration_simple": "taap",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जर",
+              "roman": "jar",
+              "kind": "everyday",
+              "note": "Colloquial shortening heard in casual speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे को कल रात से तेज़ ज्वर है।",
+            "hindi_transliteration_simple": "bachche ko kal raat se tez jvar hai.",
+            "english": "The child has had a high fever since last night."
+          },
+          "usage_note": "ज्वर is the standard formal term; बुखार is equally common in everyday speech and is accepted in formal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a state of intense excitement or agitation",
+          "formal_hindi": {
+            "devanagari": "उत्तेजना",
+            "transliteration_simple": "uttejna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बेचैनी",
+              "transliteration_simple": "bechaini",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जोश",
+              "roman": "josh",
+              "kind": "everyday",
+              "note": "Common for excited enthusiasm in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चुनाव के नतीजों से पहले शहर में उत्तेजना फैली हुई थी।",
+            "hindi_transliteration_simple": "chunav ke nateejon se pehle shahar mein uttejna phaili hui thi.",
+            "english": "There was a fever of excitement in the city before the election results."
+          },
+          "usage_note": "Used figuratively for heightened excitement; उत्तेजना is the natural formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

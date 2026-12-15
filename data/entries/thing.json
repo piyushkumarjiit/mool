@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "09E9A093EAFF0CF5ABCBFD3782",
+  "headword": "thing",
+  "headword_norm": "thing",
+  "tier": 1,
+  "freq_rank": 168,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "20995933ABCEED04C04683F566",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6550fb6e75986d28d43d67e53501f931e09b646abfd45044cabae5d314b66fe8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:51:25.458Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:thing#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/thing",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "thing",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a separate object or entity that can be seen or touched",
+          "formal_hindi": {
+            "devanagari": "वस्तु",
+            "transliteration_simple": "vastu",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चीज़",
+              "transliteration_simple": "cheez",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "थिंग",
+              "roman": "thing",
+              "kind": "english_loan",
+              "note": "Occasional in casual urban speech, especially among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ पर रखी यह वस्तु बहुत भारी है।",
+            "hindi_transliteration_simple": "mez par rakhi yah vastu bahut bhaari hai.",
+            "english": "This object kept on the table is very heavy."
+          },
+          "usage_note": "The general formal word for a physical object; चीज़ is equally common in speech and informal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an unspecified matter, affair, or situation",
+          "formal_hindi": {
+            "devanagari": "मामला",
+            "transliteration_simple": "mamla",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बात",
+              "transliteration_simple": "baat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुआमला",
+              "roman": "muaamla",
+              "kind": "everyday",
+              "note": "Common spoken variant, often used for a dispute or issue."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह पूरा मामला मुझे समझ में नहीं आ रहा है।",
+            "hindi_transliteration_simple": "yah poora mamla mujhe samajh mein nahin aa raha hai.",
+            "english": "I am not able to understand this whole matter."
+          },
+          "usage_note": "Used for an abstract issue or affair rather than a physical object."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

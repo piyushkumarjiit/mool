@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "3037312594535F5CAAA4EB8459",
+  "headword": "sense",
+  "headword_norm": "sense",
+  "tier": 1,
+  "freq_rank": 633,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "11D3B4C724C38342C4DC1B9537",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0b8a078d9d3c140859883007512bb0e40ba0062efa17907a408d131fa5230c44",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:59:18.768Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sense#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sense",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sense",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "any of the faculties such as sight, hearing, smell, taste, or touch by which living beings perceive the physical world",
+          "formal_hindi": {
+            "devanagari": "इंद्रिय",
+            "transliteration_simple": "indriya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ज्ञानेंद्रिय",
+              "transliteration_simple": "gyanendriya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंद्री",
+              "roman": "indri",
+              "kind": "everyday",
+              "note": "Colloquial shortening heard in casual speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दृष्टि मनुष्य की सबसे महत्वपूर्ण इंद्रियों में से एक है।",
+            "hindi_transliteration_simple": "drishti manushya ki sabse mahatvapurn indriyon mein se ek hai.",
+            "english": "Sight is one of the most important senses of a human being."
+          },
+          "usage_note": "Standard formal term for a physical sense organ or faculty; commonly used in the plural for the five senses."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a feeling or awareness of something",
+          "formal_hindi": {
+            "devanagari": "अनुभूति",
+            "transliteration_simple": "anubhuti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बोध",
+              "transliteration_simple": "bodh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एहसास",
+              "roman": "ehsaas",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for a felt awareness."
+            },
+            {
+              "devanagari": "अहसास",
+              "roman": "ahsaas",
+              "kind": "everyday",
+              "note": "Variant spelling widely used in everyday writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे अपनी गलती का अनुभूति हुआ।",
+            "hindi_transliteration_simple": "use apni galti ka anubhuti hua.",
+            "english": "He had a sense of his mistake."
+          },
+          "usage_note": "Used for an inner feeling or awareness rather than a physical organ."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "sound practical judgment or good reasoning",
+          "formal_hindi": {
+            "devanagari": "विवेक",
+            "transliteration_simple": "vivek",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समझ",
+              "transliteration_simple": "samajh",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अक्ल",
+              "roman": "akl",
+              "kind": "everyday",
+              "note": "Common colloquial word for practical intelligence."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने विवेक से काम लिया और सही निर्णय लिया।",
+            "hindi_transliteration_simple": "usne vivek se kaam liya aur sahi nirnay liya.",
+            "english": "He used good sense and made the right decision."
+          },
+          "usage_note": "Formal term for practical wisdom or balanced judgment."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

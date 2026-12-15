@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "0099F19D234CE8BC33D47FFBCC",
+  "headword": "marry",
+  "headword_norm": "marry",
+  "tier": 1,
+  "freq_rank": 955,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "877306F753B49E679BC62E6D57",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "eadd107580156a37582588ce8ee9666497047b58a5dde95ed9ba0dc617ae995f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:27.578Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:marry#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/marry",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "marry",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to enter into marriage; to take a husband or wife",
+          "formal_hindi": {
+            "devanagari": "विवाह करना",
+            "transliteration_simple": "vivah karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ब्याह करना",
+              "transliteration_simple": "byah karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शादी करना",
+              "roman": "shaadi karna",
+              "kind": "everyday",
+              "note": "Very common in everyday speech across North India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उन्होंने पिछले वर्ष विवाह किया।",
+            "hindi_transliteration_simple": "unhone pichhle varsh vivah kiya.",
+            "english": "They got married last year."
+          },
+          "usage_note": "Standard formal verb for getting married; the everyday spoken equivalent is often शादी करना."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to take someone as a husband or wife",
+          "formal_hindi": {
+            "devanagari": "ब्याहना",
+            "transliteration_simple": "byahna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बियाहना",
+              "transliteration_simple": "biyahna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हाथ थामना",
+              "roman": "haath thaamna",
+              "kind": "everyday",
+              "note": "Idiomatic expression for taking someone as a spouse, common in songs and speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने साथी को जीवनसाथी के रूप में ब्याहा।",
+            "hindi_transliteration_simple": "usne apne saathi ko jeevansaathi ke roop mein byaha.",
+            "english": "He married his partner as his life companion."
+          },
+          "usage_note": "Transitive verb used when someone takes another person as spouse; ब्याहना is the standard form."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to arrange the marriage of someone; to give a person in marriage",
+          "formal_hindi": {
+            "devanagari": "विवाह कराना",
+            "transliteration_simple": "vivah karana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ब्याह कराना",
+              "transliteration_simple": "byah karana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शादी कराना",
+              "roman": "shaadi karana",
+              "kind": "everyday",
+              "note": "Common spoken phrase for arranging someone's marriage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माता-पिता ने अपनी पुत्री का विवाह कराया।",
+            "hindi_transliteration_simple": "mata-pita ne apni putri ka vivah karaya.",
+            "english": "The parents arranged their daughter's marriage."
+          },
+          "usage_note": "Causative form used when parents or guardians arrange a marriage."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

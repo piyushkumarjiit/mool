@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "240F79174A57BAED0D37DF8F4A",
+  "headword": "political",
+  "headword_norm": "political",
+  "tier": 1,
+  "freq_rank": 490,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4DDDB9E08FD489BE3FCB231364",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "67eb5c1f0accb410e5b297612c8162d0a17db7c5e671aa8c4c2dfc105165f4d8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:43.259Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:political#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/political",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "political",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to politics, government, or public affairs",
+          "formal_hindi": {
+            "devanagari": "राजनीतिक",
+            "transliteration_simple": "rajnitik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "राजनैतिक",
+              "transliteration_simple": "rajnaitik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सियासी",
+              "roman": "siyaasi",
+              "kind": "everyday",
+              "note": "Common in informal speech and media."
+            },
+            {
+              "devanagari": "पॉलिटिकल",
+              "roman": "political",
+              "kind": "english_loan",
+              "note": "Frequent in urban conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह एक राजनीतिक मुद्दा है।",
+            "hindi_transliteration_simple": "yah ek rajnitik mudda hai.",
+            "english": "This is a political issue."
+          },
+          "usage_note": "Standard adjective for matters of politics and governance."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "motivated by calculation or advantage in elections or power struggles",
+          "formal_hindi": {
+            "devanagari": "राजनीतिक",
+            "transliteration_simple": "rajnitik",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सियासती",
+              "roman": "siyaasati",
+              "kind": "everyday",
+              "note": "Often used for opportunistic political behavior."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका यह निर्णय राजनीतिक लाभ के लिए लिया गया।",
+            "hindi_transliteration_simple": "uska yah nirnay rajnitik laabh ke liye liya gaya.",
+            "english": "This decision of his was taken for political gain."
+          },
+          "usage_note": "Used when describing actions driven by electoral or power considerations."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

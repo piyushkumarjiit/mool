@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "68875E3A9CB293412F0C7E8098",
+  "headword": "patient",
+  "headword_norm": "patient",
+  "tier": 1,
+  "freq_rank": 1276,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "760EE1A47BB580E9BF958DD29D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "224f04f273f2813e1a9e3e08788b4ec6dc68435c831a7e6f3ab9df19cc4ea4a0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:13:37.310Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:patient#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/patient",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "patient",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person receiving medical care from a doctor or hospital",
+          "formal_hindi": {
+            "devanagari": "रोगी",
+            "transliteration_simple": "rogi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मरीज़",
+              "transliteration_simple": "mariz",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पेशेंट",
+              "roman": "peshent",
+              "kind": "english_loan",
+              "note": "Common in urban hospital settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रोगी को दवा दिन में दो बार लेनी है।",
+            "hindi_transliteration_simple": "rogi ko dava din mein do baar leni hai.",
+            "english": "The patient has to take the medicine twice a day."
+          },
+          "usage_note": "Standard term for a person under medical care; मरीज़ is equally common in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "able to wait calmly without getting angry or upset",
+          "formal_hindi": {
+            "devanagari": "धैर्यवान",
+            "transliteration_simple": "dhairyavan",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "धीरज वाला",
+              "transliteration_simple": "dheeraj vala",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सब्र करने वाला",
+              "roman": "sabr karne vala",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for someone who endures patiently."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "धैर्यवान व्यक्ति कठिन समय में भी शांत रहता है।",
+            "hindi_transliteration_simple": "dhairyavan vyakti kathin samay mein bhi shant rahta hai.",
+            "english": "A patient person stays calm even in difficult times."
+          },
+          "usage_note": "Used for a person who bears delay or trouble calmly."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

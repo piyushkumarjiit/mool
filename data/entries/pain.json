@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "20BA9C439DF140BE2B22AFB23E",
+  "headword": "pain",
+  "headword_norm": "pain",
+  "tier": 1,
+  "freq_rank": 957,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "57D9DCA72A8777CF0CCC40A44F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "33f85461ba7e8c5e34945e4a71a83528647d40d9048db3917ad8669799b4ee47",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:27.123Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:pain#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/pain",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "pain",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "physical suffering or an unpleasant bodily sensation caused by injury or illness",
+          "formal_hindi": {
+            "devanagari": "दर्द",
+            "transliteration_simple": "dard",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पीड़ा",
+              "transliteration_simple": "peeda",
+              "gender": "f"
+            },
+            {
+              "devanagari": "व्यथा",
+              "transliteration_simple": "vyatha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तकलीफ",
+              "roman": "takleef",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for discomfort or pain."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके घुटने में लगातार दर्द रहता है।",
+            "hindi_transliteration_simple": "uske ghutne mein lagatar dard rahta hai.",
+            "english": "He has constant pain in his knee."
+          },
+          "usage_note": "The most common everyday Hindi noun for physical pain; पीड़ा and व्यथा are more formal or literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "mental or emotional suffering, distress, or anguish",
+          "formal_hindi": {
+            "devanagari": "पीड़ा",
+            "transliteration_simple": "peeda",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "व्यथा",
+              "transliteration_simple": "vyatha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कष्ट",
+              "roman": "kasht",
+              "kind": "everyday",
+              "note": "Common for hardship or emotional distress."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी आँखों में गहरी पीड़ा दिखाई दे रही थी।",
+            "hindi_transliteration_simple": "uski aankhon mein gahri peeda dikhai de rahi thi.",
+            "english": "Deep pain was visible in her eyes."
+          },
+          "usage_note": "Used for emotional or mental suffering; दर्द can also be used informally for emotional pain."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

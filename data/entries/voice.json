@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "507A184CBFACF97FA896B9508F",
+  "headword": "voice",
+  "headword_norm": "voice",
+  "tier": 1,
+  "freq_rank": 881,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B12299D67C6C446EF46E6B80B8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "efb73f8615b5df6412fc9031d3334901aae8b271febe5a922b82db53141c4066",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:03:49.198Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:voice#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/voice",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "voice",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the sound produced by a person when speaking or singing",
+          "formal_hindi": {
+            "devanagari": "स्वर",
+            "transliteration_simple": "svar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वाणी",
+              "transliteration_simple": "vaani",
+              "gender": "f"
+            },
+            {
+              "devanagari": "आवाज़",
+              "transliteration_simple": "aavaz",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आवाज",
+              "roman": "aavaj",
+              "kind": "everyday",
+              "note": "Common spoken form without the final dot."
+            },
+            {
+              "devanagari": "बोली",
+              "roman": "boli",
+              "kind": "everyday",
+              "note": "Used for a person's manner of speaking."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका स्वर बहुत मधुर है।",
+            "hindi_transliteration_simple": "uska svar bahut madhur hai.",
+            "english": "Her voice is very sweet."
+          },
+          "usage_note": "स्वर is the standard formal term for a human voice; आवाज़ is the most common everyday word."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the right or opportunity to express an opinion or take part in a decision",
+          "formal_hindi": {
+            "devanagari": "मत",
+            "transliteration_simple": "mat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "राय",
+              "transliteration_simple": "raay",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वोट",
+              "roman": "vot",
+              "kind": "english_loan",
+              "note": "Common in elections and meetings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बैठक में हर सदस्य को अपनी राय रखने का अधिकार है।",
+            "hindi_transliteration_simple": "baithak mein har sadasya ko apni raay rakhne ka adhikar hai.",
+            "english": "In the meeting, every member has the right to express their opinion."
+          },
+          "usage_note": "Used for having a say or expressing an opinion in a group decision."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the sound produced by an object or instrument",
+          "formal_hindi": {
+            "devanagari": "ध्वनि",
+            "transliteration_simple": "dhvani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नाद",
+              "transliteration_simple": "naad",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आवाज़",
+              "roman": "aavaz",
+              "kind": "everyday",
+              "note": "Used for any sound an object makes."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वाद्य यंत्र की ध्वनि दूर तक सुनाई दी।",
+            "hindi_transliteration_simple": "vadya yantra ki dhvani door tak sunai di.",
+            "english": "The sound of the instrument could be heard from far away."
+          },
+          "usage_note": "ध्वनि is the general formal word for a sound emitted by an object or instrument."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

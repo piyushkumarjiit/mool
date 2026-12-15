@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "C7EA747C11972E21EAA3FCAE00",
+  "headword": "infection",
+  "headword_norm": "infection",
+  "tier": 1,
+  "freq_rank": 4014,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "81DC61BBDD9A4EFD710EDFC8B9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "447245e1bb5fd2316ab33afb99f7eb6b069a6717027b6e042227202cb628c9e8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:46.235Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:infection#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/infection",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "infection",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a disease or condition caused by harmful germs entering the body",
+          "formal_hindi": {
+            "devanagari": "संक्रमण",
+            "transliteration_simple": "sankraman",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सङ्क्रमण",
+              "transliteration_simple": "sankraman",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंफेक्शन",
+              "roman": "infection",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech and media."
+            },
+            {
+              "devanagari": "छूत",
+              "roman": "chhoot",
+              "kind": "everyday",
+              "note": "Common in colloquial speech, especially for contagious infection."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "घाव में संक्रमण होने से बुखार आ गया।",
+            "hindi_transliteration_simple": "ghaav mein sankraman hone se bukhar aa gaya.",
+            "english": "The wound became infected and caused a fever."
+          },
+          "usage_note": "Standard formal term for infection in medical and general contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the process of germs entering and multiplying in the body or a wound",
+          "formal_hindi": {
+            "devanagari": "संक्रमण",
+            "transliteration_simple": "sankraman",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "इंफेक्शन",
+              "roman": "infection",
+              "kind": "english_loan",
+              "note": "Commonly used for both the process and the resulting illness."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "साफ सफाई से संक्रमण का खतरा कम होता है।",
+            "hindi_transliteration_simple": "saaf safai se sankraman ka khatra kam hota hai.",
+            "english": "Cleanliness reduces the risk of infection."
+          },
+          "usage_note": "Used for the process of infection as well as the condition."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

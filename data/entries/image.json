@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "6ED2596E777A96E1B33A255889",
+  "headword": "image",
+  "headword_norm": "image",
+  "tier": 1,
+  "freq_rank": 1186,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C46ADD2721AAF95E0A8261683E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "58b8acfa7db70836290fe547559893a0f0623f6b7bf5898e9003332487b338f0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:12:04.796Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:image#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/image",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "image",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a picture, photograph, or visual representation of something",
+          "formal_hindi": {
+            "devanagari": "चित्र",
+            "transliteration_simple": "chitra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तस्वीर",
+              "transliteration_simple": "tasveer",
+              "gender": "f"
+            },
+            {
+              "devanagari": "छवि",
+              "transliteration_simple": "chhavi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़ोटो",
+              "roman": "photo",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech for a photograph."
+            },
+            {
+              "devanagari": "अक्स",
+              "roman": "aks",
+              "kind": "everyday",
+              "note": "Poetic or literary word for a reflected image."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दीवार पर एक सुंदर चित्र टँगा है।",
+            "hindi_transliteration_simple": "deewar par ek sundar chitra tanga hai.",
+            "english": "A beautiful picture is hanging on the wall."
+          },
+          "usage_note": "चित्र is the standard formal term for a picture or visual representation; तस्वीर is equally common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a digital picture or graphics file on a computer",
+          "formal_hindi": {
+            "devanagari": "छवि",
+            "transliteration_simple": "chhavi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चित्र",
+              "transliteration_simple": "chitra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इमेज",
+              "roman": "image",
+              "kind": "english_loan",
+              "note": "Common in computing and mobile contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संगणक में एक स्पष्ट छवि सुरक्षित की गई।",
+            "hindi_transliteration_simple": "sanganak mein ek spasht chhavi surakshit ki gayi.",
+            "english": "A clear image was saved on the computer."
+          },
+          "usage_note": "छवि is the standard formal term for a digital or displayed image."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the general impression or reputation that a person or group presents to others",
+          "formal_hindi": {
+            "devanagari": "प्रतिबिंब",
+            "transliteration_simple": "pratibimb",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छवि",
+              "transliteration_simple": "chhavi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इमेज",
+              "roman": "image",
+              "kind": "english_loan",
+              "note": "Frequent in media and public-relations talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने प्रतिबिंब को सुधारने का प्रयास किया।",
+            "hindi_transliteration_simple": "usne apne pratibimb ko sudharne ka prayas kiya.",
+            "english": "He tried to improve his public image."
+          },
+          "usage_note": "प्रतिबिंब is used formally for a reflected or public image; छवि is also common."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

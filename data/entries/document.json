@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "820C372A1EF4D93FF50DEDC190",
+  "headword": "document",
+  "headword_norm": "document",
+  "tier": 1,
+  "freq_rank": 2236,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "27D04172099AA98F7EB3BD1A71",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6501eba35f896c8a7989f8fa1379d77a5edead5b6aa44e8d1e50bd22c05a6e6e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:30.424Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:document#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/document",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "document",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an official paper or written record that serves as proof or evidence",
+          "formal_hindi": {
+            "devanagari": "दस्तावेज़",
+            "transliteration_simple": "dastavez",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभिलेख",
+              "transliteration_simple": "abhilekh",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रलेख",
+              "transliteration_simple": "pralekh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "काग़ज़",
+              "roman": "kaagaz",
+              "kind": "everyday",
+              "note": "Common everyday word for any paper document."
+            },
+            {
+              "devanagari": "डॉक्यूमेंट",
+              "roman": "document",
+              "kind": "english_loan",
+              "note": "Widely used in offices and digital contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया इस दस्तावेज़ पर हस्ताक्षर करें।",
+            "hindi_transliteration_simple": "kripya is dastavez par hastakshar karein.",
+            "english": "Please sign this document."
+          },
+          "usage_note": "The standard formal term for an official or evidentiary paper; अभिलेख is common in archival and administrative contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a computer file containing text or other information",
+          "formal_hindi": {
+            "devanagari": "दस्तावेज़",
+            "transliteration_simple": "dastavez",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फ़ाइल",
+              "roman": "file",
+              "kind": "english_loan",
+              "note": "Everyday term for a computer file."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपना दस्तावेज़ सुरक्षित स्थान पर सहेजा।",
+            "hindi_transliteration_simple": "usne apna dastavez surakshit sthan par saheja.",
+            "english": "He saved his document in a safe place."
+          },
+          "usage_note": "In computing, दस्तावेज़ is the standard formal term; फ़ाइल is the common spoken equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

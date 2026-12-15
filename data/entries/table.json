@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "69A865584C7F6552238CCF9360",
+  "headword": "table",
+  "headword_norm": "table",
+  "tier": 1,
+  "freq_rank": 920,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9395F994C9107F6078F8C563F7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "437863c2cb82fd55fcb69b32368b3ae8eeee53155f96f2bbb21c29fcf3eebe25",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:07:55.523Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:table#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/table",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "table",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a piece of furniture with a flat top supported by legs, used for eating, writing, or placing things",
+          "formal_hindi": {
+            "devanagari": "मेज़",
+            "transliteration_simple": "mez",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टेबल",
+              "transliteration_simple": "tebal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टेबिल",
+              "roman": "tebil",
+              "kind": "everyday",
+              "note": "Common spoken variant in northern India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भोजन मेज़ पर रखा है।",
+            "hindi_transliteration_simple": "bhojan mez par rakha hai.",
+            "english": "The food is kept on the table."
+          },
+          "usage_note": "मेज़ is the standard formal term for a piece of furniture; टेबल is a widely accepted naturalized loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a set of facts or figures arranged in rows and columns",
+          "formal_hindi": {
+            "devanagari": "तालिका",
+            "transliteration_simple": "talika",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सारणी",
+              "transliteration_simple": "sarani",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टेबल",
+              "roman": "tebal",
+              "kind": "english_loan",
+              "note": "Common in office and computing contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "परिणाम तालिका में दिए गए हैं।",
+            "hindi_transliteration_simple": "parinam talika mein diye gaye hain.",
+            "english": "The results are given in the table."
+          },
+          "usage_note": "तालिका is the standard formal term for a data table; सारणी is also used in formal writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

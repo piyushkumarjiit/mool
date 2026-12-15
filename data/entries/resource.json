@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "3B6D772ACCACC60D5F3BCBA566",
+  "headword": "resource",
+  "headword_norm": "resource",
+  "tier": 1,
+  "freq_rank": 1277,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1C1AD59D01C4888529D44919E2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0b2729b209f1afe3b3b813facf3c2a548910f18b36068f02d9dad8681b6f0697",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:13:40.464Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:resource#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/resource",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "resource",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "something useful, such as material, money, or people, that helps you achieve a goal",
+          "formal_hindi": {
+            "devanagari": "संसाधन",
+            "transliteration_simple": "sansadhan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साधन",
+              "transliteration_simple": "sadhan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "स्रोत",
+              "transliteration_simple": "srot",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिसोर्स",
+              "roman": "resource",
+              "kind": "english_loan",
+              "note": "Common in offices and technology talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस परियोजना के लिए हमें अधिक संसाधन चाहिए।",
+            "hindi_transliteration_simple": "is pariyojana ke liye hamein adhik sansadhan chahiye.",
+            "english": "We need more resources for this project."
+          },
+          "usage_note": "The standard formal term for material, financial, or human resources."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a book, website, or other source that provides information or help",
+          "formal_hindi": {
+            "devanagari": "स्रोत",
+            "transliteration_simple": "srot",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संदर्भ",
+              "transliteration_simple": "sandarbh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "संसाधन",
+              "roman": "sansadhan",
+              "kind": "everyday",
+              "note": "Often used loosely for learning materials."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षक के लिए यह पुस्तक एक उपयोगी स्रोत है।",
+            "hindi_transliteration_simple": "shikshak ke liye yah pustak ek upyogi srot hai.",
+            "english": "This book is a useful resource for teachers."
+          },
+          "usage_note": "Used for information sources such as books, libraries, and reference material."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a file, device, or service available on a computer or network",
+          "formal_hindi": {
+            "devanagari": "संसाधन",
+            "transliteration_simple": "sansadhan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "रिसोर्स",
+              "roman": "resource",
+              "kind": "english_loan",
+              "note": "Frequent in software and networking contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नेटवर्क पर यह संसाधन सभी को उपलब्ध है।",
+            "hindi_transliteration_simple": "network par yah sansadhan sabhi ko uplabdh hai.",
+            "english": "This resource is available to everyone on the network."
+          },
+          "usage_note": "Standard in computing for shared files, devices, and services."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

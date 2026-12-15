@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "9FBBD6783DED81E559DF4CEFC3",
+  "headword": "fridge",
+  "headword_norm": "fridge",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6D53C652F910450DFFCBD49990",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "38aa9c55c227b71f03f7371d7eea758448d463d879225040ca203c0060c62dba",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:15.388Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fridge#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fridge",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fridge",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a household appliance that keeps food and drinks cold",
+          "formal_hindi": {
+            "devanagari": "प्रशीतक",
+            "transliteration_simple": "prashitak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रशीतक यंत्र",
+              "transliteration_simple": "prashitak yantra",
+              "gender": "m"
+            },
+            {
+              "devanagari": "शीतलक",
+              "transliteration_simple": "shitalak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़्रिज",
+              "roman": "frij",
+              "kind": "english_loan",
+              "note": "Everyday spoken form, very common in homes and shops."
+            },
+            {
+              "devanagari": "रिफ्रिजरेटर",
+              "roman": "rifrijaretar",
+              "kind": "english_loan",
+              "note": "Full loanword, common in urban speech and advertising."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दूध को प्रशीतक में रखो, वरना वह खराब हो जाएगा।",
+            "hindi_transliteration_simple": "doodh ko prashitak mein rakho, varna vah kharab ho jayega.",
+            "english": "Keep the milk in the fridge, otherwise it will spoil."
+          },
+          "usage_note": "Standard formal term for the household appliance; the loanword फ़्रिज dominates everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "entry_id": "54689E084EB1640236108EA06C",
+  "headword": "mattress",
+  "headword_norm": "mattress",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D0EB36A4D2F63A48B692334244",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fabf9aee5e8c28e73ce32bef1150eb1a716d0bcc13275484fed423e81d139f8c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:34.260Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mattress#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mattress",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mattress",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a thick padded cushion used for sleeping on, typically placed on a bed frame",
+          "formal_hindi": {
+            "devanagari": "गद्दा",
+            "transliteration_simple": "gadda",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गदेला",
+              "transliteration_simple": "gadela",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "नया गद्दा बहुत मुलायम है।",
+            "hindi_transliteration_simple": "naya gadda bahut mulayam hai.",
+            "english": "The new mattress is very soft."
+          },
+          "usage_note": "Standard everyday term for a sleeping mattress; गदेला is a common variant, especially for a thinner or lighter pad."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

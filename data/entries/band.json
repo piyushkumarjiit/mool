@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "entry_id": "E51E6F52535442245F7848E928",
+  "headword": "band",
+  "headword_norm": "band",
+  "tier": 1,
+  "freq_rank": 1223,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "70FD06246A257CBF4A84AFD837",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "653bad8ae427782bc82f95390edee17cd03ea23a68f068eef545f4a279d7560e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:12:48.264Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:band#s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/band",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "band",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a strip of material wrapped around something to hold it together",
+          "formal_hindi": {
+            "devanagari": "पट्टी",
+            "transliteration_simple": "patti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बंधनी",
+              "transliteration_simple": "bandhani",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बैंड",
+              "roman": "band",
+              "kind": "english_loan",
+              "note": "Common in urban speech for a strap or band."
+            },
+            {
+              "devanagari": "फीता",
+              "roman": "phita",
+              "kind": "everyday",
+              "note": "Everyday word for a narrow strip or ribbon."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने पुस्तकों को बाँधने के लिए मज़बूत पट्टी का उपयोग किया।",
+            "hindi_transliteration_simple": "usne pustakon ko bandhne ke liye mazboot patti ka upyog kiya.",
+            "english": "He used a strong band to tie the books together."
+          },
+          "usage_note": "Standard term for a strip used to bind or fasten things."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a ring worn on a finger",
+          "formal_hindi": {
+            "devanagari": "अँगूठी",
+            "transliteration_simple": "anguthi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छल्ला",
+              "transliteration_simple": "chhalla",
+              "gender": "m"
+            },
+            {
+              "devanagari": "मुँदरी",
+              "transliteration_simple": "mundri",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिंग",
+              "roman": "ring",
+              "kind": "english_loan",
+              "note": "Common in urban speech for a finger ring."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने सोने की अँगूठी पहनी हुई थी।",
+            "hindi_transliteration_simple": "usne sone ki anguthi pahni hui thi.",
+            "english": "She was wearing a gold ring."
+          },
+          "usage_note": "Standard everyday word for a finger ring."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a group of people who play music together",
+          "formal_hindi": {
+            "devanagari": "मंडली",
+            "transliteration_simple": "mandali",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दल",
+              "transliteration_simple": "dal",
+              "gender": "m"
+            },
+            {
+              "devanagari": "टोली",
+              "transliteration_simple": "toli",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बैंड",
+              "roman": "band",
+              "kind": "english_loan",
+              "note": "Very common for a music band."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विवाह समारोह में मंडली ने सुंदर संगीत प्रस्तुत किया।",
+            "hindi_transliteration_simple": "vivah samaroh mein mandali ne sundar sangeet prastut kiya.",
+            "english": "The band performed beautiful music at the wedding ceremony."
+          },
+          "usage_note": "Standard term for a group of musicians or performers."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

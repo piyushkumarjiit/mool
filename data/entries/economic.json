@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "entry_id": "20D8E609829E1EE7D38CE48DAF",
+  "headword": "economic",
+  "headword_norm": "economic",
+  "tier": 1,
+  "freq_rank": 791,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2AA5806B47E98B1B47187317B0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "755e22e5935a628118ca1840a8c0feca547b6482e9c8228f9f19f1f401bcc76d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:02:04.257Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:economic#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/economic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "economic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the economy, trade, or the country's financial condition",
+          "formal_hindi": {
+            "devanagari": "आर्थिक",
+            "transliteration_simple": "aarthik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अर्थशास्त्रीय",
+              "transliteration_simple": "arthashastriya",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "देश की आर्थिक स्थिति धीरे-धीरे सुधर रही है।",
+            "hindi_transliteration_simple": "desh ki aarthik sthiti dheere-dheere sudhar rahi hai.",
+            "english": "The country's economic condition is gradually improving."
+          },
+          "usage_note": "The standard everyday adjective for anything connected with the economy; अर्थशास्त्रीय is the more academic variant tied to economics as a discipline."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "relating to the study of money, production, and markets as a subject",
+          "formal_hindi": {
+            "devanagari": "अर्थशास्त्रीय",
+            "transliteration_simple": "arthashastriya",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आर्थिक",
+              "transliteration_simple": "aarthik",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने अर्थशास्त्रीय सिद्धांतों पर एक लेख लिखा।",
+            "hindi_transliteration_simple": "usne arthashastriya siddhanton par ek lekh likha.",
+            "english": "He wrote an article on economic theories."
+          },
+          "usage_note": "Used when referring to economics as an academic field; आर्थिक is also acceptable in this sense in modern usage."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "8DD4302A34D2A12DBC65469C2D",
+  "headword": "privacy",
+  "headword_norm": "privacy",
+  "tier": 1,
+  "freq_rank": 3823,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "36DECE72ADC9C855ED1380A632",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0be8e0b5ab054c3a6f1f712fa997dcdb78e8934d1a042f1bc441acde7e7cca78",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:40.876Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:privacy#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/privacy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "privacy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the state of being free from the observation or knowledge of others",
+          "formal_hindi": {
+            "devanagari": "गोपनीयता",
+            "transliteration_simple": "gopaniyata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गुप्तता",
+              "transliteration_simple": "guptata",
+              "gender": "f"
+            },
+            {
+              "devanagari": "गुह्यता",
+              "transliteration_simple": "guhyata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्राइवेसी",
+              "roman": "privacy",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially about digital matters."
+            },
+            {
+              "devanagari": "निजता",
+              "roman": "nijata",
+              "kind": "everyday",
+              "note": "Widely used in modern writing and speech for personal privacy."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हर व्यक्ति को अपनी गोपनीयता का अधिकार है।",
+            "hindi_transliteration_simple": "har vyakti ko apni gopaniyata ka adhikar hai.",
+            "english": "Every person has a right to their own privacy."
+          },
+          "usage_note": "The standard formal term for privacy in general and legal contexts; निजता is a common everyday alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "freedom from unwanted intrusion into one's personal life or personal information",
+          "formal_hindi": {
+            "devanagari": "निजता",
+            "transliteration_simple": "nijata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गोपनीयता",
+              "transliteration_simple": "gopaniyata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्राइवेसी",
+              "roman": "privacy",
+              "kind": "english_loan",
+              "note": "Frequent in discussions of online privacy and data protection."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अपने व्यक्तिगत विवरण की निजता की रक्षा करनी चाहिए।",
+            "hindi_transliteration_simple": "apne vyaktigat vivaran ki nijata ki raksha karni chahiye.",
+            "english": "One should protect the privacy of one's personal details."
+          },
+          "usage_note": "निजता is the natural choice when speaking of personal life and personal data."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

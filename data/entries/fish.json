@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "062E4973F36DD530ED735CA5D0",
+  "headword": "fish",
+  "headword_norm": "fish",
+  "tier": 1,
+  "freq_rank": 1299,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D8D97CC00AF9ED29FCC4DE8E3B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f2a6f3c695902426e01b4f96731ba2ddc0f063ea4e9ff5f234604867ec51cf56",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:14:12.579Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fish#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fish",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fish",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a cold-blooded water animal that breathes with gills and swims using fins",
+          "formal_hindi": {
+            "devanagari": "मछली",
+            "transliteration_simple": "machhli",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मत्स्य",
+              "transliteration_simple": "matsya",
+              "gender": "m"
+            },
+            {
+              "devanagari": "मीन",
+              "transliteration_simple": "meen",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मच्छी",
+              "roman": "machhchi",
+              "kind": "everyday",
+              "note": "Colloquial spoken variant common in northern speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "तालाब में बहुत सारी मछलियाँ तैर रही हैं।",
+            "hindi_transliteration_simple": "talab mein bahut saari machhliyan tair rahi hain.",
+            "english": "Many fish are swimming in the pond."
+          },
+          "usage_note": "मछली is the ordinary everyday word; मत्स्य and मीन are more literary or formal."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "fish as food served on a plate",
+          "formal_hindi": {
+            "devanagari": "मछली",
+            "transliteration_simple": "machhli",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मत्स्य",
+              "transliteration_simple": "matsya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "आज भोजन में मछली और चावल है।",
+            "hindi_transliteration_simple": "aaj bhojan mein machhli aur chawal hai.",
+            "english": "Today the meal is fish and rice."
+          },
+          "usage_note": "The same word covers the animal and the food; context makes the meaning clear."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "2AD47B4775D493FF0C60BC310B",
+  "headword": "goal",
+  "headword_norm": "goal",
+  "tier": 1,
+  "freq_rank": 888,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7991C5646CC3D4A9564A53F83F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ecb09d13eb9f2d726a32c5afabaecc5aae493501046530bdb5e58a11d3520dd3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:07:30.496Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:goal#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/goal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "goal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the result or outcome that a person is trying to achieve",
+          "formal_hindi": {
+            "devanagari": "उद्देश्य",
+            "transliteration_simple": "uddeshya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लक्ष्य",
+              "transliteration_simple": "lakshya",
+              "gender": "m"
+            },
+            {
+              "devanagari": "आशय",
+              "transliteration_simple": "aashay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गोल",
+              "roman": "goal",
+              "kind": "english_loan",
+              "note": "Common in informal speech, especially for targets in work or study."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका मुख्य उद्देश्य गरीब बच्चों की शिक्षा में सहायता करना है।",
+            "hindi_transliteration_simple": "uska mukhya uddeshya garib bachchon ki shiksha mein sahayata karna hai.",
+            "english": "Her main goal is to help poor children get an education."
+          },
+          "usage_note": "Standard formal term for an aim or objective; लक्ष्य is equally common in modern formal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "in sports, the frame or area into which players try to send the ball",
+          "formal_hindi": {
+            "devanagari": "गोल",
+            "transliteration_simple": "gol",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "गेंद सीधे गोल के भीतर चली गई।",
+            "hindi_transliteration_simple": "gend seedhe gol ke bhitar chali gayi.",
+            "english": "The ball went straight into the goal."
+          },
+          "usage_note": "Naturalized loanword used universally for the sports goal frame; no non-loan Hindi equivalent is in common use."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a point scored by sending the ball into the goal in sports",
+          "formal_hindi": {
+            "devanagari": "गोल",
+            "transliteration_simple": "gol",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने अंतिम मिनट में एक गोल किया।",
+            "hindi_transliteration_simple": "usne antim minute mein ek gol kiya.",
+            "english": "He scored a goal in the final minute."
+          },
+          "usage_note": "Same naturalized loanword as the sports frame sense; used for the scoring event or point."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

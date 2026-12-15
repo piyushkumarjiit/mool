@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "03C486AB3A3EB76E4E93A2A489",
+  "headword": "diagnosis",
+  "headword_norm": "diagnosis",
+  "tier": 1,
+  "freq_rank": 5031,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "27BA66BC5F4AB3B24BCF3C841D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "47c350d20b482fcaa605b380f1c12337b02fb2cf3ec19307e9d7fe04837ca62c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:24.817Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:diagnosis#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/diagnosis",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "diagnosis",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the identification of the nature and cause of a medical condition or illness",
+          "formal_hindi": {
+            "devanagari": "निदान",
+            "transliteration_simple": "nidaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रोगनिदान",
+              "transliteration_simple": "rognidaan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "रोगनिर्णय",
+              "transliteration_simple": "rognirnay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तश्ख़ीस",
+              "roman": "tashkhees",
+              "kind": "everyday",
+              "note": "Common in Urdu-influenced speech, especially in informal medical talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चिकित्सक ने जाँच के बाद रोग का निदान किया।",
+            "hindi_transliteration_simple": "chikitsak ne jaanch ke baad rog ka nidaan kiya.",
+            "english": "The doctor made a diagnosis of the illness after the examination."
+          },
+          "usage_note": "The standard formal term for medical diagnosis; रोगनिदान and रोगनिर्णय are more explicit clinical variants."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the identification of the nature and cause of a problem or situation of any kind",
+          "formal_hindi": {
+            "devanagari": "निदान",
+            "transliteration_simple": "nidaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "तश्ख़ीस",
+              "roman": "tashkhees",
+              "kind": "everyday",
+              "note": "Used informally for identifying the cause of a problem."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समस्या का सही निदान करने के बाद ही उपाय सफल हुआ।",
+            "hindi_transliteration_simple": "samasya ka sahi nidaan karne ke baad hi upay safal hua.",
+            "english": "The remedy succeeded only after the problem was correctly diagnosed."
+          },
+          "usage_note": "Used figuratively for diagnosing problems in general, not only medical ones."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

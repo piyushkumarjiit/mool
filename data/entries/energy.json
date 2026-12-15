@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "AFB66C74D411EB62F545555A1D",
+  "headword": "energy",
+  "headword_norm": "energy",
+  "tier": 1,
+  "freq_rank": 555,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "92BB7C01FC565F027287932D25",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "000b86a8713abbf5b2f9281aae6d595127edc503bfb435d647ed02485e128021",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:57:55.846Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:energy#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/energy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "energy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the physical capacity to do work or cause motion",
+          "formal_hindi": {
+            "devanagari": "ऊर्जा",
+            "transliteration_simple": "urja",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एनर्जी",
+              "roman": "energy",
+              "kind": "english_loan",
+              "note": "Common in casual speech, especially for personal stamina."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सूर्य से हमें ऊर्जा मिलती है।",
+            "hindi_transliteration_simple": "surya se hamein urja milti hai.",
+            "english": "We get energy from the sun."
+          },
+          "usage_note": "Standard scientific and everyday term for physical energy."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "personal vigor or liveliness",
+          "formal_hindi": {
+            "devanagari": "ऊर्जा",
+            "transliteration_simple": "urja",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्फूर्ति",
+              "transliteration_simple": "sphurti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एनर्जी",
+              "roman": "energy",
+              "kind": "english_loan",
+              "note": "Very common for a person's liveliness or stamina."
+            },
+            {
+              "devanagari": "जोश",
+              "roman": "josh",
+              "kind": "everyday",
+              "note": "Everyday word for enthusiasm or drive."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चों में बहुत ऊर्जा है।",
+            "hindi_transliteration_simple": "bachchon mein bahut urja hai.",
+            "english": "The children have a lot of energy."
+          },
+          "usage_note": "Used for a person's liveliness; स्फूर्ति is a slightly more formal alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

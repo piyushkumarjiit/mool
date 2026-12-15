@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "79F5803C695382E2BA163CCC72",
+  "headword": "need",
+  "headword_norm": "need",
+  "tier": 1,
+  "freq_rank": 107,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6EC03188F47AD49E02A81EFE47",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "31f952a3637a49b5df2b0b3dd5d9c1b0c8bed0200a517196c7848c15aa3d3c37",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:50:48.134Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:need#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/need",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "need",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a requirement for something essential; something that is necessary",
+          "formal_hindi": {
+            "devanagari": "आवश्यकता",
+            "transliteration_simple": "aavashyakta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ज़रूरत",
+              "transliteration_simple": "zaroorat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जरूरत",
+              "roman": "jaroorat",
+              "kind": "everyday",
+              "note": "Spelling without the nuqta, very common in informal writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षा हर बच्चे की मूल आवश्यकता है।",
+            "hindi_transliteration_simple": "shiksha har bachche ki mool aavashyakta hai.",
+            "english": "Education is a basic need of every child."
+          },
+          "usage_note": "Standard formal noun for a necessity or requirement; ज़रूरत is the everyday spoken equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to require something absolutely; to be in want of",
+          "formal_hindi": {
+            "devanagari": "आवश्यकता होना",
+            "transliteration_simple": "aavashyakta hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ज़रूरत होना",
+              "transliteration_simple": "zaroorat hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जरूरत पड़ना",
+              "roman": "jaroorat padna",
+              "kind": "everyday",
+              "note": "Common spoken phrasing for needing something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मुझे नई किताब की आवश्यकता है।",
+            "hindi_transliteration_simple": "mujhe nayi kitab ki aavashyakta hai.",
+            "english": "I need a new book."
+          },
+          "usage_note": "Used as a verb phrase with the dative subject (मुझे ... आवश्यकता है); ज़रूरत होना is the everyday alternative."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a state of poverty or lack of basic means",
+          "formal_hindi": {
+            "devanagari": "निर्धनता",
+            "transliteration_simple": "nirdhanta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गरीबी",
+              "transliteration_simple": "gareebi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तंगी",
+              "roman": "tangi",
+              "kind": "everyday",
+              "note": "Colloquial for financial hardship or scarcity."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव में निर्धनता के कारण लोग पलायन कर रहे हैं।",
+            "hindi_transliteration_simple": "gaanv mein nirdhanta ke karan log palayan kar rahe hain.",
+            "english": "People are migrating from the village because of poverty."
+          },
+          "usage_note": "Formal term for poverty or destitution; गरीबी is the more common everyday word."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

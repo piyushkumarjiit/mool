@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "9F7923A8D8F065FC68F7764C92",
+  "headword": "professor",
+  "headword_norm": "professor",
+  "tier": 1,
+  "freq_rank": 1310,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D06C5D2662F713C0CFE09C5F68",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4654e56cff90c2d9058c16f64fb2d6064f3c5dff339f6de36a8c082077c1ebb3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:14:17.862Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:professor#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/professor",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "professor",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a senior teacher or faculty member at a college or university",
+          "formal_hindi": {
+            "devanagari": "प्राध्यापक",
+            "transliteration_simple": "pradhyapak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रोफ़ेसर",
+              "transliteration_simple": "profesar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रफेसर",
+              "roman": "prafesar",
+              "kind": "english_loan",
+              "note": "Common informal spoken pronunciation of the loanword."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विश्वविद्यालय ने उसे भौतिकी का प्राध्यापक नियुक्त किया।",
+            "hindi_transliteration_simple": "vishvavidyalay ne use bhautiki ka pradhyapak niyukt kiya.",
+            "english": "The university appointed him as a professor of physics."
+          },
+          "usage_note": "प्राध्यापक is the standard formal Hindi term for a university teacher; प्रोफ़ेसर is widely used as a naturalized loanword."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

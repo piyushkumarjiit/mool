@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "entry_id": "9687A6CB43AF42A29CE440FFCC",
+  "headword": "couple",
+  "headword_norm": "couple",
+  "tier": 1,
+  "freq_rank": 619,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A1BC0BF6D4D1624AB1989D75DB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "937b75cc599c30908dff800a5d443efa04a8ef84573c7be35ab0d7d7d95d38d9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:59:22.875Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:couple#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/couple",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "couple",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "two people or things considered together as a pair",
+          "formal_hindi": {
+            "devanagari": "जोड़ी",
+            "transliteration_simple": "jodi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "युग्म",
+              "transliteration_simple": "yugm",
+              "gender": "m"
+            },
+            {
+              "devanagari": "जोड़ा",
+              "transliteration_simple": "joda",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कपल",
+              "roman": "kapal",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for romantic pairs."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ पर जोड़ी में दो कप रखे हैं।",
+            "hindi_transliteration_simple": "mez par jodi mein do kap rakhe hain.",
+            "english": "Two cups are placed as a pair on the table."
+          },
+          "usage_note": "General everyday term for a pair of people or objects."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "two people in a romantic relationship",
+          "formal_hindi": {
+            "devanagari": "युगल",
+            "transliteration_simple": "yugal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जोड़ी",
+              "transliteration_simple": "jodi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कपल",
+              "roman": "kapal",
+              "kind": "english_loan",
+              "note": "Widely used in informal modern Hindi."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह युगल बहुत सुखी है।",
+            "hindi_transliteration_simple": "vah yugal bahut sukhi hai.",
+            "english": "That couple is very happy."
+          },
+          "usage_note": "Used for a romantic pair; युगल is more formal than जोड़ी."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a small number, usually two or a few",
+          "formal_hindi": {
+            "devanagari": "दो-चार",
+            "transliteration_simple": "do-char",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कुछ",
+              "transliteration_simple": "kuchh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "मुझे दो-चार दिन और रुकना है।",
+            "hindi_transliteration_simple": "mujhe do-char din aur rukna hai.",
+            "english": "I need to stay a few more days."
+          },
+          "usage_note": "Used informally to mean a small number; दो-चार is the natural spoken form."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

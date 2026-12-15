@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "C8EAD825BE8976AF43B4700957",
+  "headword": "war",
+  "headword_norm": "war",
+  "tier": 1,
+  "freq_rank": 312,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2AB684E0EDE8AD9987379CDD23",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c55e6d105ba525419e931c71398eaf4d411600cc40851903f5c676c1680873ce",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:53:57.721Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:war#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/war",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "war",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "organized armed conflict between countries or large groups",
+          "formal_hindi": {
+            "devanagari": "युद्ध",
+            "transliteration_simple": "yuddh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संग्राम",
+              "transliteration_simple": "sangram",
+              "gender": "m"
+            },
+            {
+              "devanagari": "समर",
+              "transliteration_simple": "samar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जंग",
+              "roman": "jang",
+              "kind": "everyday",
+              "note": "Very common in everyday speech and news headlines."
+            },
+            {
+              "devanagari": "लड़ाई",
+              "roman": "ladai",
+              "kind": "everyday",
+              "note": "Everyday word for a fight or conflict, also used for war."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों देशों के बीच लंबा युद्ध चला।",
+            "hindi_transliteration_simple": "dono deshon ke beech lamba yuddh chala.",
+            "english": "A long war was fought between the two countries."
+          },
+          "usage_note": "Standard formal term for armed conflict between nations or large groups."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular conflict or campaign of this kind",
+          "formal_hindi": {
+            "devanagari": "युद्ध",
+            "transliteration_simple": "yuddh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संग्राम",
+              "transliteration_simple": "sangram",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जंग",
+              "roman": "jang",
+              "kind": "everyday",
+              "note": "Common in spoken references to a specific conflict."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उस युद्ध में अनेक सैनिक शहीद हुए।",
+            "hindi_transliteration_simple": "us yuddh mein anek sainik shaheed hue.",
+            "english": "Many soldiers were martyred in that war."
+          },
+          "usage_note": "Used for a named or specific conflict, often with a modifier."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "protracted armed conflict against irregular forces",
+          "formal_hindi": {
+            "devanagari": "गुरिल्ला युद्ध",
+            "transliteration_simple": "gurilla yuddh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "छापामार युद्ध",
+              "roman": "chhapamar yuddh",
+              "kind": "everyday",
+              "note": "Common alternative for guerrilla-style warfare."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पहाड़ी क्षेत्र में गुरिल्ला युद्ध लंबे समय तक चला।",
+            "hindi_transliteration_simple": "pahadi kshetra mein gurilla yuddh lambe samay tak chala.",
+            "english": "Guerrilla warfare continued for a long time in the hilly region."
+          },
+          "usage_note": "Attested term for irregular, protracted armed conflict."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

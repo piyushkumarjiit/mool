@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "EFDDEE4AB81DFE683049C47D17",
+  "headword": "stock",
+  "headword_norm": "stock",
+  "tier": 1,
+  "freq_rank": 1216,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B6BBE73060A59D637ED2EF9F43",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e3123a468b9f215404c5d9a11fb4f72491b6ce9c08d4039ef18558a330eef4aa",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:12:39.386Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:stock#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/stock",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "stock",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "goods kept on hand for sale in a shop or warehouse",
+          "formal_hindi": {
+            "devanagari": "भंडार",
+            "transliteration_simple": "bhandar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "माल",
+              "roman": "maal",
+              "kind": "everyday",
+              "note": "Commonly used by shopkeepers for goods in stock."
+            },
+            {
+              "devanagari": "स्टॉक",
+              "roman": "stock",
+              "kind": "english_loan",
+              "note": "Widely used in retail and business."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुकानदार ने नया भंडार मंगवाया।",
+            "hindi_transliteration_simple": "dukandar ne naya bhandar mangvaya.",
+            "english": "The shopkeeper ordered fresh stock."
+          },
+          "usage_note": "The naturalized loanword is the usual term in retail and business; भंडार is a standard formal alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a supply of something kept ready for future use",
+          "formal_hindi": {
+            "devanagari": "भंडार",
+            "transliteration_simple": "bhandar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संचय",
+              "transliteration_simple": "sanchay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टॉक",
+              "roman": "stock",
+              "kind": "english_loan",
+              "note": "Common in business and household contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सर्दियों के लिए हमने अनाज का भंडार रखा है।",
+            "hindi_transliteration_simple": "sardiyon ke liye hamne anaj ka bhandar rakha hai.",
+            "english": "We have kept a stock of grain for the winter."
+          },
+          "usage_note": "Used for a reserve of goods or materials; संचय is a more formal alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

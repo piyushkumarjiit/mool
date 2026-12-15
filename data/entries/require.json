@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "239867347D5DA3F41467242E98",
+  "headword": "require",
+  "headword_norm": "require",
+  "tier": 1,
+  "freq_rank": 988,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6134B44E0F1F733570E748F837",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c8d81a33759fb2df1e9f51ff34ab3c1172b6ab900c8516663c055e85669e694d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:53.562Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:require#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/require",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "require",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to need something as necessary",
+          "formal_hindi": {
+            "devanagari": "आवश्यकता होना",
+            "transliteration_simple": "aavashyakta hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आवश्यकता पड़ना",
+              "transliteration_simple": "aavashyakta padna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ज़रूरत होना",
+              "roman": "zaroorat hona",
+              "kind": "everyday",
+              "note": "Very common in everyday speech."
+            },
+            {
+              "devanagari": "ज़रूरत पड़ना",
+              "roman": "zaroorat padna",
+              "kind": "everyday",
+              "note": "Common spoken variant, especially for situations."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस काम के लिए धैर्य की आवश्यकता होती है।",
+            "hindi_transliteration_simple": "is kaam ke liye dhairya ki aavashyakta hoti hai.",
+            "english": "This work requires patience."
+          },
+          "usage_note": "Standard formal expression for needing something as a necessity."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to demand or insist on something as a rule or condition",
+          "formal_hindi": {
+            "devanagari": "माँग होना",
+            "transliteration_simple": "maang hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अपेक्षा होना",
+              "transliteration_simple": "apeksha hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "माँग करना",
+              "roman": "maang karna",
+              "kind": "everyday",
+              "note": "Common spoken phrasing for demanding something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नियम के अनुसार प्रमाणपत्र की माँग होती है।",
+            "hindi_transliteration_simple": "niyam ke anusaar pramaanpatra ki maang hoti hai.",
+            "english": "The rule requires a certificate."
+          },
+          "usage_note": "Used when something is demanded as a condition or entitlement."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

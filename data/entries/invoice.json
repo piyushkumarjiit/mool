@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "entry_id": "019A6014D4184957E58B42CE81",
+  "headword": "invoice",
+  "headword_norm": "invoice",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DAA38B12D49BBCB5B1E771C548",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "aba58fa572277a8447d5bc949e8a8a87f8fdd9fcde8335b6ef13d43240b07e0a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:59.220Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/invoice",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "invoice",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a commercial document from a seller to a buyer listing goods or services, quantities, and agreed prices, showing the amount due",
+          "formal_hindi": {
+            "devanagari": "बीजक",
+            "transliteration_simple": "beejak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चालान",
+              "transliteration_simple": "chaalan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इनवॉइस",
+              "roman": "invoice",
+              "kind": "english_loan",
+              "note": "Common in business and billing contexts."
+            },
+            {
+              "devanagari": "बिल",
+              "roman": "bil",
+              "kind": "everyday",
+              "note": "Everyday spoken word for a bill or invoice."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विक्रेता ने खरीदार को बीजक भेजा।",
+            "hindi_transliteration_simple": "vikreta ne khareedar ko beejak bheja.",
+            "english": "The seller sent the invoice to the buyer."
+          },
+          "usage_note": "Standard formal term for a commercial invoice; चालान is also widely used in trade and shipping paperwork."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+  },
+  "revision_history": []
+}

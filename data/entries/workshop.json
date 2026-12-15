@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "entry_id": "0A75FB618F2CFBA18DD8998A5D",
+  "headword": "workshop",
+  "headword_norm": "workshop",
+  "tier": 1,
+  "freq_rank": 5554,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "463DBE008C4D448B90AEF2BBA6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "914f1fe84177445e922236394a091f0958715fe017c86dec1516456870d70c0e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:50:11.081Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:workshop#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/workshop",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "workshop",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a room or building where small-scale manufacturing, repair, or craft work is done",
+          "formal_hindi": {
+            "devanagari": "कार्यशाला",
+            "transliteration_simple": "karyashala",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "वर्कशॉप",
+              "roman": "workshop",
+              "kind": "english_loan",
+              "note": "Common in urban speech for both the workplace and training senses."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बढ़ई ने अपनी कार्यशाला में नई मेज़ बनाई।",
+            "hindi_transliteration_simple": "badhai ne apni karyashala mein nayi mez banayi.",
+            "english": "The carpenter made a new table in his workshop."
+          },
+          "usage_note": "Standard formal term for a small industrial or craft workplace; the loanword is frequent in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a short, intensive training session for a small group with practical activities",
+          "formal_hindi": {
+            "devanagari": "कार्यशाला",
+            "transliteration_simple": "karyashala",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "वर्कशॉप",
+              "roman": "workshop",
+              "kind": "english_loan",
+              "note": "Widely used for training events in schools, offices, and colleges."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षकों के लिए दो दिन की कार्यशाला आयोजित की गई।",
+            "hindi_transliteration_simple": "shikshakon ke liye do din ki karyashala aayojit ki gayi.",
+            "english": "A two-day workshop was held for the teachers."
+          },
+          "usage_note": "The same formal term covers both the physical workplace and the training-event sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

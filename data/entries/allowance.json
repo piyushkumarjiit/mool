@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "1EA5F8D15331FA338016C7734E",
+  "headword": "allowance",
+  "headword_norm": "allowance",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "098A686CA12C26462BB2D5D262",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "391422cb0de351846ec1d331a0ee7c9feb7d31545f5f27b80d4d7c541044a815",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:42:38.578Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:allowance#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/allowance",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "allowance",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a fixed sum of money given regularly for a particular purpose, such as travel or daily expenses",
+          "formal_hindi": {
+            "devanagari": "भत्ता",
+            "transliteration_simple": "bhatta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एलाउन्स",
+              "roman": "elauns",
+              "kind": "english_loan",
+              "note": "Common in office and payroll speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने उसे यात्रा का भत्ता दिया।",
+            "hindi_transliteration_simple": "kampani ne use yatra ka bhatta diya.",
+            "english": "The company gave him a travel allowance."
+          },
+          "usage_note": "Standard term for an official or regular monetary allowance."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a small regular sum of money given to a child or family member for personal spending",
+          "formal_hindi": {
+            "devanagari": "जेबखर्च",
+            "transliteration_simple": "jebkharch",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भत्ता",
+              "transliteration_simple": "bhatta",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पॉकेट मनी",
+              "roman": "pocket money",
+              "kind": "english_loan",
+              "note": "Frequently used in urban families."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पिता ने बेटे को हर महीने जेबखर्च दिया।",
+            "hindi_transliteration_simple": "pita ne bete ko har mahine jebkharch diya.",
+            "english": "The father gave his son pocket money every month."
+          },
+          "usage_note": "Everyday term for money given to a child or dependent for personal use."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

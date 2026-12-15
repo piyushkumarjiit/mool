@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "515C8DC06090C8D6A8B4EEE99B",
+  "headword": "listen",
+  "headword_norm": "listen",
+  "tier": 1,
+  "freq_rank": 892,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F9F96B154AD1C59B74766D0193",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "17b13fb87e4b88f92179b1aca74140cd6cbaf6e27459b767c76e0b84b5245917",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:07:27.783Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:listen#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/listen",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "listen",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to pay attention to a sound or to someone speaking",
+          "formal_hindi": {
+            "devanagari": "सुनना",
+            "transliteration_simple": "sunna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सुन",
+              "roman": "sun",
+              "kind": "everyday",
+              "note": "Short imperative form commonly used in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया ध्यान से सुनिए।",
+            "hindi_transliteration_simple": "kripya dhyan se suniye.",
+            "english": "Please listen carefully."
+          },
+          "usage_note": "The standard everyday verb for hearing with attention; the imperative form is very common in conversation."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to accept advice or follow an instruction",
+          "formal_hindi": {
+            "devanagari": "मानना",
+            "transliteration_simple": "maanna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सुनना",
+              "transliteration_simple": "sunna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मान",
+              "roman": "maan",
+              "kind": "everyday",
+              "note": "Common short form in spoken advice."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बड़ों की बात माननी चाहिए।",
+            "hindi_transliteration_simple": "badon ki baat maanni chahiye.",
+            "english": "One should listen to one's elders."
+          },
+          "usage_note": "Used when 'listen' means to heed or obey; सुनना also works in this sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "AF38BA0C33199BB33BC8F1B01D",
+  "headword": "fuel",
+  "headword_norm": "fuel",
+  "tier": 1,
+  "freq_rank": 1894,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0228828F23C812D920C62E4FC9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4b15b2616b4c561a1e8416fc09994f3bf553952a10331b6239191365c77167a9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:17.902Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fuel#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fuel",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fuel",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a substance burned or reacted to produce energy, such as for engines or cooking",
+          "formal_hindi": {
+            "devanagari": "ईंधन",
+            "transliteration_simple": "indhan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इंधन",
+              "transliteration_simple": "indhan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ्यूल",
+              "roman": "fyool",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for vehicle fuel."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाड़ी में ईंधन भरवाना पड़ेगा।",
+            "hindi_transliteration_simple": "gaadi mein indhan bharvana padega.",
+            "english": "The car will need to be filled with fuel."
+          },
+          "usage_note": "The standard everyday noun for fuel; the spelling इंधन is also seen."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to supply something with fuel",
+          "formal_hindi": {
+            "devanagari": "ईंधन देना",
+            "transliteration_simple": "indhan dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फ्यूल भरना",
+              "roman": "fyool bharna",
+              "kind": "english_loan",
+              "note": "Colloquial phrasing heard at petrol pumps and garages."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कर्मचारियों ने वाहन को ईंधन दिया।",
+            "hindi_transliteration_simple": "karmachariyon ne vahan ko indhan diya.",
+            "english": "The workers supplied the vehicle with fuel."
+          },
+          "usage_note": "Usually expressed as a verb phrase with देना rather than a single verb."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

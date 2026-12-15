@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "entry_id": "88893D5C4CFE3ACD8E98A1F062",
+  "headword": "clinic",
+  "headword_norm": "clinic",
+  "tier": 1,
+  "freq_rank": 4925,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "10007291DFD2D52653C03229EC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c03a59877994141dc9eaba6016f539899262aa6cdd9a0d7b442c7a36e0e1f3f3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:43:53.619Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/clinic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "clinic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a small medical facility where outpatients receive treatment and diagnosis",
+          "formal_hindi": {
+            "devanagari": "चिकित्सालय",
+            "transliteration_simple": "chikitsalay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क्लिनिक",
+              "transliteration_simple": "klinik",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दवाखाना",
+              "roman": "davakhana",
+              "kind": "everyday",
+              "note": "Common everyday word for a small clinic or dispensary."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव के नए चिकित्सालय में बाह्य रोगियों की जाँच होती है।",
+            "hindi_transliteration_simple": "gaanv ke naye chikitsalay mein bahya rogiyon ki jaanch hoti hai.",
+            "english": "Outpatients are examined at the village's new clinic."
+          },
+          "usage_note": "चिकित्सालय is the standard formal term; क्लिनिक is the widely used naturalized loanword for a small outpatient facility."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a scheduled session at a hospital or health centre for examining and treating patients",
+          "formal_hindi": {
+            "devanagari": "परामर्श",
+            "transliteration_simple": "paramarsh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जाँच",
+              "transliteration_simple": "jaanch",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ओपीडी",
+              "roman": "opd",
+              "kind": "english_loan",
+              "note": "Hospital abbreviation for the outpatient department session."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सोमवार को अस्पताल में बाह्य रोगी परामर्श होगा।",
+            "hindi_transliteration_simple": "somvaar ko aspatal mein bahya rogi paramarsh hoga.",
+            "english": "The outpatient clinic session will be held at the hospital on Monday."
+          },
+          "usage_note": "In hospital contexts, परामर्श or जाँच is used for the scheduled session; ओपीडी is common in urban speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+  },
+  "revision_history": []
+}

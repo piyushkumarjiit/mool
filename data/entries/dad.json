@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "E99A140DB64CE2FA29E2A16D22",
+  "headword": "dad",
+  "headword_norm": "dad",
+  "tier": 1,
+  "freq_rank": 1143,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E3903B0B21315D469B78EF72E5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "19ae9221be57814d4c46c7d9b990614e5dd5f963cba68559c8abec4c31bf4ca2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:16.824Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:dad#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/dad",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "dad",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a father; a male parent",
+          "formal_hindi": {
+            "devanagari": "पिता",
+            "transliteration_simple": "pita",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पिताजी",
+              "transliteration_simple": "pitaji",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पापा",
+              "roman": "papa",
+              "kind": "everyday",
+              "note": "Very common affectionate address for father, especially in urban families."
+            },
+            {
+              "devanagari": "डैड",
+              "roman": "dad",
+              "kind": "english_loan",
+              "note": "English loanword used in urban and English-speaking households."
+            },
+            {
+              "devanagari": "बापू",
+              "roman": "bapu",
+              "kind": "everyday",
+              "note": "Affectionate term often used for father, especially in some regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेरे पिता हर रविवार बाजार जाते हैं।",
+            "hindi_transliteration_simple": "mere pita har ravivaar bazaar jaate hain.",
+            "english": "My father goes to the market every Sunday."
+          },
+          "usage_note": "पिता is the neutral formal term; पिताजी is a respectful form used in address and reference."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an informal way of addressing one's father",
+          "formal_hindi": {
+            "devanagari": "पिताजी",
+            "transliteration_simple": "pitaji",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पापा",
+              "roman": "papa",
+              "kind": "everyday",
+              "note": "Common spoken address form for father."
+            },
+            {
+              "devanagari": "डैडी",
+              "roman": "daddy",
+              "kind": "english_loan",
+              "note": "English loanword used as an affectionate address form."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पिताजी, क्या मैं आज देर से घर आ सकता हूँ?",
+            "hindi_transliteration_simple": "pitaji, kya main aaj der se ghar aa sakta hoon?",
+            "english": "Dad, may I come home late today?"
+          },
+          "usage_note": "Used when speaking directly to one's father; पिताजी is respectful and widely acceptable."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

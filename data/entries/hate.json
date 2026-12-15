@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "93D6E8E9EDF6B68F7885FE54BE",
+  "headword": "hate",
+  "headword_norm": "hate",
+  "tier": 1,
+  "freq_rank": 772,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "523E594264B81FC11ED07CE011",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f3cb73ae281b4e64722ed2ada8eb9cf2221da3cbc3ec6165b2b4aad5267abcba",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:01:47.935Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hate#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/hate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "hate",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a strong feeling of dislike or hostility toward someone or something",
+          "formal_hindi": {
+            "devanagari": "घृणा",
+            "transliteration_simple": "ghrina",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नफ़रत",
+              "transliteration_simple": "nafrat",
+              "gender": "f"
+            },
+            {
+              "devanagari": "द्वेष",
+              "transliteration_simple": "dvesh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अरुचि",
+              "roman": "aruchi",
+              "kind": "everyday",
+              "note": "Common in speech for a strong aversion to something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके मन में झूठ के प्रति गहरी घृणा है।",
+            "hindi_transliteration_simple": "uske man mein jhooth ke prati gahri ghrina hai.",
+            "english": "He has a deep hatred for lies."
+          },
+          "usage_note": "Standard formal noun for intense dislike; द्वेष is common in literary and moral contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to dislike someone or something very strongly",
+          "formal_hindi": {
+            "devanagari": "घृणा करना",
+            "transliteration_simple": "ghrina karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नफ़रत करना",
+              "transliteration_simple": "nafrat karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नापसंद करना",
+              "roman": "napasand karna",
+              "kind": "everyday",
+              "note": "Milder everyday expression for disliking something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह हिंसा से घृणा करता है।",
+            "hindi_transliteration_simple": "vah hinsa se ghrina karta hai.",
+            "english": "He hates violence."
+          },
+          "usage_note": "Verb phrase formed with करना; नफ़रत करना is equally common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "7A7B4CD3CABDA452723E19B155",
+  "headword": "mine",
+  "headword_norm": "mine",
+  "tier": 1,
+  "freq_rank": 933,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "70C8096C6EEF59895C0798D586",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a7de8e9c0d4e97996544749fbb7e8ce449570c3188783febc2c9e262340b3364",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:06.606Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mine#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mine",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mine",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an excavation or underground site from which coal, metal, or other minerals are extracted",
+          "formal_hindi": {
+            "devanagari": "खदान",
+            "transliteration_simple": "khadaan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खान",
+              "transliteration_simple": "khaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "माइन",
+              "roman": "main",
+              "kind": "english_loan",
+              "note": "Common in industrial and news contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस खदान से कोयला निकाला जाता है।",
+            "hindi_transliteration_simple": "is khadaan se koyla nikala jata hai.",
+            "english": "Coal is extracted from this mine."
+          },
+          "usage_note": "Standard everyday term for a mineral or coal mine; खान is also widely understood."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "pronoun",
+          "english_gloss": "the thing or things belonging to me",
+          "formal_hindi": {
+            "devanagari": "मेरा",
+            "transliteration_simple": "mera",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मेरी",
+              "transliteration_simple": "meri",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह पुस्तक मेरी है।",
+            "hindi_transliteration_simple": "yah pustak meri hai.",
+            "english": "This book is mine."
+          },
+          "usage_note": "Hindi uses possessive forms agreeing with the noun rather than a single standalone pronoun."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}
