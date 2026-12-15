@@ -1,10 +1,25 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
-import { pathToFileURL } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { loadKaikkiHints, loadOfficialHints } from "./attestation.js";
 import { parseSeedContent, runDraftPipeline } from "./draft.js";
 import { createProviderFromEnv } from "./provider.js";
 import type { DraftMode, DraftRunSummary, SeedInput } from "./types.js";
+
+const DEFAULT_STOPLIST = fileURLToPath(
+  new URL("../../seed/stoplist-editorial.txt", import.meta.url),
+);
+
+const stopKey = (word: string) => word.normalize("NFC").trim().toLowerCase();
+
+function loadStoplist(path: string): Set<string> {
+  return new Set(
+    readFileSync(path, "utf8")
+      .split(/\r?\n/)
+      .map(stopKey)
+      .filter((w) => w && !w.startsWith("#")),
+  );
+}
 
 function parseNonNegInt(flag: string, raw: string, min = 0, max = Number.MAX_SAFE_INTEGER): number {
   const n = Number(raw);
@@ -31,6 +46,7 @@ function parseArgs(argv: string[]) {
     failedOut: "",
     unattestedOut: "",
     usageOut: "",
+    stoplist: DEFAULT_STOPLIST,
     attestationRetry: true,
     verbose: false,
   };
@@ -62,7 +78,8 @@ function parseArgs(argv: string[]) {
       arg === "--official-hints" ||
       arg === "--failed-out" ||
       arg === "--unattested-out" ||
-      arg === "--usage-out"
+      arg === "--usage-out" ||
+      arg === "--stoplist"
     ) {
       const next = argv[i + 1];
       if (next === undefined) throw new Error(`Missing value for ${arg}`);
@@ -82,6 +99,7 @@ function parseArgs(argv: string[]) {
       else if (arg === "--official-hints") opts.officialHints = next;
       else if (arg === "--failed-out") opts.failedOut = next;
       else if (arg === "--unattested-out") opts.unattestedOut = next;
+      else if (arg === "--stoplist") opts.stoplist = next;
       else opts.usageOut = next;
       continue;
     }
@@ -108,10 +126,12 @@ export async function runCli(argv: string[]): Promise<DraftRunSummary> {
   ];
   if (allSeeds.length === 0) throw new Error("Provide --input <path> or --words <w1,w2,...>");
 
-  const seeds =
+  const stoplist = loadStoplist(resolve(opts.stoplist));
+  const seeds = (
     opts.limit !== undefined
       ? allSeeds.slice(opts.offset, opts.offset + opts.limit)
-      : allSeeds.slice(opts.offset);
+      : allSeeds.slice(opts.offset)
+  ).filter((s) => !stoplist.has(stopKey(s.headword)));
 
   const hints = opts.hints ? loadKaikkiHints(resolve(opts.hints)) : undefined;
   const officialHints = opts.officialHints

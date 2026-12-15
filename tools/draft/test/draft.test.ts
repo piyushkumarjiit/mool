@@ -584,6 +584,46 @@ describe("@mool/draft", () => {
     expect(readFileSync(unattestedPath, "utf8").trim().split("\n")).toHaveLength(2);
   });
 
+  it("skips seed rows listed in the editorial stoplist after --offset/--limit slicing", async () => {
+    const dir = makeTempDir();
+    const seedPath = join(dir, "seeds.jsonl");
+    writeFileSync(
+      seedPath,
+      [
+        '{"headword":"water","tier":1,"freq_rank":1}',
+        '{"headword":"Bitch","tier":2,"freq_rank":1738}',
+        '{"headword":"book","tier":2,"freq_rank":1739}',
+        '{"headword":"lmao","tier":2,"freq_rank":4382}',
+        '{"headword":"house","tier":2,"freq_rank":4383}',
+      ].join("\n"),
+    );
+    const s = await runCli([
+      "--input",
+      seedPath,
+      "--offset",
+      "1",
+      "--mode",
+      "entry",
+      "--out-dir",
+      join(dir, "out"),
+    ]);
+    expect(s).toMatchObject({ total: 2, created: 2, failed: 0 });
+    expect(readdirSync(join(dir, "out")).sort()).toEqual(["book.json", "house.json"]);
+
+    const customStop = join(dir, "stop.txt");
+    writeFileSync(customStop, "# custom\nhouse\n");
+    const s2 = await runCli([
+      "--input",
+      seedPath,
+      "--stoplist",
+      customStop,
+      "--dry-run",
+      "--out-dir",
+      join(dir, "out2"),
+    ]);
+    expect(s2.results.map((r) => r.headword)).toEqual(["water", "Bitch", "book", "lmao"]);
+  });
+
   it("writes exactly the failed seeds to --failed-out", async () => {
     const dir = makeTempDir();
     const seedPath = join(dir, "seeds.jsonl");
