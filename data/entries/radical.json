@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "entry_id": "DB8FC03216A94CCFA7D0752FC3",
+  "headword": "radical",
+  "headword_norm": "radical",
+  "tier": 2,
+  "freq_rank": 4033,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "668FC91D802461F1BE6D12F59B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "451a2532871eb0d219208092bef2ddb5498261ccf352ceb807352bcf68912e7f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:21:50.987Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:radical#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/radical",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "radical",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who holds extreme political or social views",
+          "formal_hindi": {
+            "devanagari": "उग्रवादी",
+            "transliteration_simple": "ugravaadi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चरमपंथी",
+              "transliteration_simple": "charampanthi",
+              "gender": "m"
+            },
+            {
+              "devanagari": "उग्रपंथी",
+              "transliteration_simple": "ugrapanthi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेडिकल",
+              "roman": "radical",
+              "kind": "english_loan",
+              "note": "Common in political commentary and journalism."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने भाषण में उग्रवादी विचारों का समर्थन किया।",
+            "hindi_transliteration_simple": "usne apne bhashan mein ugravaadi vicharon ka samarthan kiya.",
+            "english": "He supported radical views in his speech."
+          },
+          "usage_note": "Used for a person with extreme political or social views; the noun is masculine."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "relating to the root of a plant or word",
+          "formal_hindi": {
+            "devanagari": "आमूल",
+            "transliteration_simple": "aamool",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मूल",
+              "roman": "mool",
+              "kind": "everyday",
+              "note": "Everyday word for root; used in compound expressions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भाषाविज्ञान में आमूल परिवर्तन को ध्यान से समझना चाहिए।",
+            "hindi_transliteration_simple": "bhashavigyan mein aamool parivartan ko dhyan se samajhna chahiye.",
+            "english": "In linguistics, radical change should be understood carefully."
+          },
+          "usage_note": "Formal adjective for root-related meanings; in everyday speech मूल is more common."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a chemical group or atom that behaves as a unit in reactions",
+          "formal_hindi": {
+            "devanagari": "मूलक",
+            "transliteration_simple": "moolak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "रेडिकल",
+              "roman": "radical",
+              "kind": "english_loan",
+              "note": "Common in chemistry classrooms and textbooks."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रसायन विज्ञान में मूलक की पहचान अभिक्रिया से होती है।",
+            "hindi_transliteration_simple": "rasayan vigyan mein moolak ki pahchan abhikriya se hoti hai.",
+            "english": "In chemistry, a radical is identified through its reaction."
+          },
+          "usage_note": "Standard chemistry term; the English loanword is also widely used."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

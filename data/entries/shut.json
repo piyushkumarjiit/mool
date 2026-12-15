@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "156B5C87D7DF3EF8B787103DC2",
+  "headword": "shut",
+  "headword_norm": "shut",
+  "tier": 2,
+  "freq_rank": 1692,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C386F77AE442AC42F3F4D48E68",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "502d8339d1a8cfa485f911a6e13bf3089c85be1d406f7d6e046b84d3274f9378",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:42:04.735Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:shut#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/shut",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "shut",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to close something such as a door, window, or lid",
+          "formal_hindi": {
+            "devanagari": "बंद करना",
+            "transliteration_simple": "band karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मूँदना",
+              "transliteration_simple": "moondna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बंद",
+              "roman": "band",
+              "kind": "everyday",
+              "note": "Short form often used in casual speech, as in 'darwaza band'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया दरवाज़ा बंद करें।",
+            "hindi_transliteration_simple": "kripya darwaza band karen.",
+            "english": "Please shut the door."
+          },
+          "usage_note": "The standard everyday verb for closing doors, windows, shops, and containers."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to stop operating or close a business, shop, or venue",
+          "formal_hindi": {
+            "devanagari": "बंद करना",
+            "transliteration_simple": "band karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "बंद होना",
+              "roman": "band hona",
+              "kind": "everyday",
+              "note": "Used when a shop or office closes for the day."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुकान आज जल्दी बंद कर दी गई।",
+            "hindi_transliteration_simple": "dukaan aaj jaldi band kar di gayi.",
+            "english": "The shop was shut early today."
+          },
+          "usage_note": "Common for closing shops, offices, or venues, either temporarily or permanently."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "61AE84B25572F0232AD7444E16",
+  "headword": "slip",
+  "headword_norm": "slip",
+  "tier": 2,
+  "freq_rank": 4406,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "583FF0C1D2EE01CDCA2B47195D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "496fd36790326d1b61e4889003758c005740d35ff6b1193f7b30d4c49167530c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:29:13.813Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:slip#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/slip",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "slip",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to slide accidentally on a slippery surface and lose balance",
+          "formal_hindi": {
+            "devanagari": "फिसलना",
+            "transliteration_simple": "phisalna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फिसल जाना",
+              "transliteration_simple": "phisal jana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सरकना",
+              "roman": "sarakna",
+              "kind": "everyday",
+              "note": "Common in everyday speech for sliding or slipping."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गीले फर्श पर पैर फिसलने से वह गिर गया।",
+            "hindi_transliteration_simple": "gile farsh par pair phisalne se vah gir gaya.",
+            "english": "He fell because his foot slipped on the wet floor."
+          },
+          "usage_note": "The standard verb for losing traction on a slippery surface."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a small mistake or minor error",
+          "formal_hindi": {
+            "devanagari": "चूक",
+            "transliteration_simple": "chuk",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गलती",
+              "transliteration_simple": "galti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्लिप",
+              "roman": "slip",
+              "kind": "english_loan",
+              "note": "Used in informal speech, especially for a small oversight."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "लेखन में एक छोटी चूक हो गई।",
+            "hindi_transliteration_simple": "lekhan mein ek chhoti chuk ho gayi.",
+            "english": "A small slip occurred in the writing."
+          },
+          "usage_note": "Used for a minor oversight or mistake, not for a serious offense."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to say something unintentionally or reveal a secret by accident",
+          "formal_hindi": {
+            "devanagari": "चूकना",
+            "transliteration_simple": "chukna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मुँह से निकल जाना",
+              "roman": "munh se nikal jana",
+              "kind": "everyday",
+              "note": "Everyday phrasing for saying something without meaning to."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बातचीत में उससे रहस्य चूक गया।",
+            "hindi_transliteration_simple": "baatcheet mein usse rahasya chuk gaya.",
+            "english": "He accidentally let the secret slip during the conversation."
+          },
+          "usage_note": "Often used with secrets or remarks that escape unintentionally."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

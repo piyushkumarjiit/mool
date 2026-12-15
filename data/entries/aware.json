@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "3B2BD790B3C56EE3D64720D949",
+  "headword": "aware",
+  "headword_norm": "aware",
+  "tier": 2,
+  "freq_rank": 1666,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6F6111D55F6C9FAF83FB377B17",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b015356d683239445db77bffdf33a483ce1ba4e525f61ca277ea2278be899410",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:41:27.460Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:aware#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/aware",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "aware",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "having knowledge or consciousness of something",
+          "formal_hindi": {
+            "devanagari": "जागरूक",
+            "transliteration_simple": "jaagarook",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवगत",
+              "transliteration_simple": "avagat",
+              "gender": null
+            },
+            {
+              "devanagari": "सजग",
+              "transliteration_simple": "sajag",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वाकिफ",
+              "roman": "vaakif",
+              "kind": "everyday",
+              "note": "Common in speech, often followed by 'se' for 'of'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह अपने अधिकारों के प्रति पूरी तरह जागरूक है।",
+            "hindi_transliteration_simple": "vah apne adhikaaron ke prati poori tarah jaagarook hai.",
+            "english": "She is fully aware of her rights."
+          },
+          "usage_note": "जागरूक is the standard everyday adjective for being alert or informed; अवगत is more formal and usually appears with 'se'."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "alert and watchful, especially against possible danger",
+          "formal_hindi": {
+            "devanagari": "सतर्क",
+            "transliteration_simple": "satark",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चौकन्ना",
+              "transliteration_simple": "chaukanna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अलर्ट",
+              "roman": "alert",
+              "kind": "english_loan",
+              "note": "Frequent in news and everyday warnings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यात्रियों को ठगों से सतर्क रहना चाहिए।",
+            "hindi_transliteration_simple": "yaatriyon ko thagon se satark rahna chahiye.",
+            "english": "Travellers should stay aware of swindlers."
+          },
+          "usage_note": "सतर्क emphasizes vigilance and caution rather than mere knowledge."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

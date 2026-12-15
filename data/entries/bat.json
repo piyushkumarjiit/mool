@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "CE0472B4B662B4DB1749F663B0",
+  "headword": "bat",
+  "headword_norm": "bat",
+  "tier": 2,
+  "freq_rank": 4204,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "10148F07CE1879AD83EAF4C93F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c1553587a3d5abd4e473eb346ca08096926495b45cfa22d1b5e3111f0f723ddc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:25:20.739Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bat#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bat",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bat",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a small nocturnal flying mammal",
+          "formal_hindi": {
+            "devanagari": "चमगादड़",
+            "transliteration_simple": "chamgadad",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चिमगादड़",
+              "transliteration_simple": "chimgadad",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बैट",
+              "roman": "bait",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शाम को चमगादड़ गुफा से बाहर निकले।",
+            "hindi_transliteration_simple": "shaam ko chamgadad gufa se bahar nikle.",
+            "english": "In the evening, the bats came out of the cave."
+          },
+          "usage_note": "The standard everyday Hindi word for the flying mammal; 'बैट' is also widely understood as a loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a wooden or metal club used to hit the ball in cricket or baseball",
+          "formal_hindi": {
+            "devanagari": "बल्ला",
+            "transliteration_simple": "balla",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "बैट",
+              "roman": "bait",
+              "kind": "english_loan",
+              "note": "Very common in sports commentary and everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "खिलाड़ी ने नया बल्ला खरीदा।",
+            "hindi_transliteration_simple": "khiladi ne naya balla kharida.",
+            "english": "The player bought a new bat."
+          },
+          "usage_note": "Used for the sports implement; 'बैट' is the common loanword in cricket contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

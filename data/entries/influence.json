@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "6AAD1BD9FDA1A2B071BAD131F2",
+  "headword": "influence",
+  "headword_norm": "influence",
+  "tier": 2,
+  "freq_rank": 1679,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "71B47E965A86B5281D7A610363",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "83928ada343bec1b750023587caa25f2faba16cdb32cc012217a21b9f6aae3a6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:41:37.830Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:influence#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/influence",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "influence",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the power to affect someone's actions, thoughts, or decisions",
+          "formal_hindi": {
+            "devanagari": "प्रभाव",
+            "transliteration_simple": "prabhaav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रुतबा",
+              "transliteration_simple": "rutba",
+              "gender": "m"
+            },
+            {
+              "devanagari": "दबदबा",
+              "transliteration_simple": "dabdaba",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "धाक",
+              "roman": "dhaak",
+              "kind": "everyday",
+              "note": "Common in speech for having clout over others."
+            },
+            {
+              "devanagari": "बोलबाला",
+              "roman": "bolbaala",
+              "kind": "everyday",
+              "note": "Everyday for someone's sway or dominance."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका अपने सहकर्मियों पर गहरा प्रभाव है।",
+            "hindi_transliteration_simple": "uska apne sahkarmiyon par gehra prabhaav hai.",
+            "english": "He has a deep influence over his colleagues."
+          },
+          "usage_note": "The most standard and widely used term for influence in general."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the effect that something has on a situation or person",
+          "formal_hindi": {
+            "devanagari": "असर",
+            "transliteration_simple": "asar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "प्रभाव",
+              "roman": "prabhaav",
+              "kind": "everyday",
+              "note": "Also used for this sense, especially in writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नई नीति का बाजार पर सीधा असर पड़ा।",
+            "hindi_transliteration_simple": "nai niti ka bazaar par seedha asar pada.",
+            "english": "The new policy had a direct effect on the market."
+          },
+          "usage_note": "Everyday word for the effect something produces."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to affect or sway someone's decisions or behaviour",
+          "formal_hindi": {
+            "devanagari": "प्रभावित करना",
+            "transliteration_simple": "prabhaavit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "असर डालना",
+              "roman": "asar daalna",
+              "kind": "everyday",
+              "note": "Common spoken phrasing for having an effect on someone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने भाषण से सभी को प्रभावित किया।",
+            "hindi_transliteration_simple": "usne apne bhaashan se sabhi ko prabhaavit kiya.",
+            "english": "He influenced everyone with his speech."
+          },
+          "usage_note": "Standard verb form; the noun प्रभाव plus करना is the usual way to express the action."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

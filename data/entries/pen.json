@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "9758AF6B6767056605C91EB1C2",
+  "headword": "pen",
+  "headword_norm": "pen",
+  "tier": 2,
+  "freq_rank": 3703,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "74A3FEC5BC25F3FC1386F7FDA4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "be5f44cae937442f6f04845978f447b13228753e9dd8dcb08d8117661da3f9d3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:15:22.564Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:pen#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/pen",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "pen",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a small hand-held instrument that writes with ink",
+          "formal_hindi": {
+            "devanagari": "क़लम",
+            "transliteration_simple": "qalam",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लेखनी",
+              "transliteration_simple": "lekhani",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पेन",
+              "roman": "pen",
+              "kind": "english_loan",
+              "note": "The everyday spoken word in most of India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने कागज़ पर क़लम से अपना नाम लिखा।",
+            "hindi_transliteration_simple": "usne kaagaz par qalam se apna naam likha.",
+            "english": "He wrote his name on the paper with a pen."
+          },
+          "usage_note": "क़लम is the standard formal word for a writing pen; पेन is the common spoken loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a fenced enclosure for keeping farm animals such as sheep or cattle",
+          "formal_hindi": {
+            "devanagari": "बाड़ा",
+            "transliteration_simple": "baada",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दड़बा",
+              "transliteration_simple": "dadba",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पशुबाड़ा",
+              "roman": "pashubaada",
+              "kind": "everyday",
+              "note": "Common in rural speech for an animal enclosure."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भेड़ें रात को बाड़े में रहती हैं।",
+            "hindi_transliteration_simple": "bheden raat ko baade mein rahti hain.",
+            "english": "The sheep stay in the pen at night."
+          },
+          "usage_note": "बाड़ा is the usual formal term for a livestock enclosure; the prison sense is not everyday in Hindi and is omitted."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

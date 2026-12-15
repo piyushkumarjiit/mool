@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "5E21E79BA83E9E28EE063E43EB",
+  "headword": "teach",
+  "headword_norm": "teach",
+  "tier": 2,
+  "freq_rank": 1921,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1116A7B3189C5363D6F9F46FFB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "18a641c9894cd47d67c49c74bdfb8a2b5b03751cf6eb261838e19066631e769d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:40.769Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:teach#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/teach",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "teach",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to pass on knowledge or skill to someone",
+          "formal_hindi": {
+            "devanagari": "सिखाना",
+            "transliteration_simple": "sikhana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पढ़ाना",
+              "transliteration_simple": "padhana",
+              "gender": null
+            },
+            {
+              "devanagari": "शिक्षा देना",
+              "transliteration_simple": "shiksha dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सिखलाना",
+              "roman": "sikhlana",
+              "kind": "everyday",
+              "note": "Common in rural and informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षक बच्चों को अक्षर सिखाते हैं।",
+            "hindi_transliteration_simple": "shikshak bachchon ko akshar sikhate hain.",
+            "english": "The teacher teaches the children letters."
+          },
+          "usage_note": "The most general everyday verb for imparting knowledge or a skill."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to work as a teacher or give lessons in a subject",
+          "formal_hindi": {
+            "devanagari": "पढ़ाना",
+            "transliteration_simple": "padhana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अध्यापन करना",
+              "transliteration_simple": "adhyapan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्यूशन पढ़ाना",
+              "roman": "tuition padhana",
+              "kind": "english_loan",
+              "note": "Widely used for private coaching."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह विद्यालय में गणित पढ़ाती है।",
+            "hindi_transliteration_simple": "vah vidyalay mein ganit padhati hai.",
+            "english": "She teaches mathematics at the school."
+          },
+          "usage_note": "Standard verb when referring to teaching a subject professionally."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to make someone understand a lesson through experience or warning",
+          "formal_hindi": {
+            "devanagari": "सबक सिखाना",
+            "transliteration_simple": "sabak sikhana",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सीख देना",
+              "roman": "seekh dena",
+              "kind": "everyday",
+              "note": "Often used for giving a moral lesson."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मुझे धैर्य का सबक सिखाया।",
+            "hindi_transliteration_simple": "usne mujhe dhairya ka sabak sikhaya.",
+            "english": "He taught me a lesson in patience."
+          },
+          "usage_note": "Used in the idiomatic sense of teaching someone a lesson or moral."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

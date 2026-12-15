@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "74F133461098A906FFF7D5F343",
+  "headword": "documentary",
+  "headword_norm": "documentary",
+  "tier": 2,
+  "freq_rank": 4148,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1920CA01CA5F8A19F85D0259F9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2e932e2fe15c8347b401d7157267f8247d8cc432944a066cf030313b816d7581",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:24:12.983Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:documentary#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/documentary",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "documentary",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a film or television program that presents factual information about a real subject",
+          "formal_hindi": {
+            "devanagari": "वृत्तचित्र",
+            "transliteration_simple": "vrittachitra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दस्तावेज़ी फिल्म",
+              "transliteration_simple": "dastavezi film",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डॉक्यूमेंटरी",
+              "roman": "dokyumentari",
+              "kind": "english_loan",
+              "note": "Widely used in everyday speech and media listings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने वन्यजीवों पर एक वृत्तचित्र देखा।",
+            "hindi_transliteration_simple": "usne vanyajivon par ek vrittachitra dekha.",
+            "english": "He watched a documentary about wildlife."
+          },
+          "usage_note": "वृत्तचित्र is the standard formal term; the loanword डॉक्यूमेंटरी is common in casual conversation."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "based on or presenting factual records rather than fiction",
+          "formal_hindi": {
+            "devanagari": "दस्तावेज़ी",
+            "transliteration_simple": "dastavezi",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "डॉक्यूमेंटरी",
+              "roman": "dokyumentari",
+              "kind": "english_loan",
+              "note": "Used adjectivally before nouns such as film or series."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह दस्तावेज़ी श्रृंखला ऐतिहासिक घटनाओं पर आधारित है।",
+            "hindi_transliteration_simple": "yah dastavezi shrrinkhala aitihasik ghatnaon par aadharit hai.",
+            "english": "This documentary series is based on historical events."
+          },
+          "usage_note": "Used attributively for works grounded in factual documentation."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "entry_id": "19BBF65EB050D071778FF0F314",
+  "headword": "finger",
+  "headword_norm": "finger",
+  "tier": 2,
+  "freq_rank": 2932,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "39BFBF22B6C688F843049B6AFC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c0d150e1fd3fc6d7c41c4bf14f0c799f69783bb1dfa30564af3662d04f82e77a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:45.708Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:finger#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/finger",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "finger",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "one of the long, jointed parts at the end of the hand, usually excluding the thumb",
+          "formal_hindi": {
+            "devanagari": "उंगली",
+            "transliteration_simple": "ungli",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंगुली",
+              "transliteration_simple": "anguli",
+              "gender": "f"
+            },
+            {
+              "devanagari": "अंगुल",
+              "transliteration_simple": "angul",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अंगुश्त",
+              "roman": "angusht",
+              "kind": "everyday",
+              "note": "Common in Urdu-influenced speech and poetry."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने उंगली से दरवाज़ा दिखाया।",
+            "hindi_transliteration_simple": "usne ungli se darvaza dikhaya.",
+            "english": "He pointed at the door with his finger."
+          },
+          "usage_note": "The everyday word for a finger; अंगुली is a slightly more formal variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a finger-like part or projection on an object, such as a glove or a mechanical part",
+          "formal_hindi": {
+            "devanagari": "उंगली",
+            "transliteration_simple": "ungli",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "दस्ताने की उंगली फट गई है।",
+            "hindi_transliteration_simple": "dastane ki ungli phat gayi hai.",
+            "english": "The finger of the glove has torn."
+          },
+          "usage_note": "Used for the finger-shaped part of gloves and similar objects."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

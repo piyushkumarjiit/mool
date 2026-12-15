@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "BB433D8161916E5CEBFEF2654E",
+  "headword": "ward",
+  "headword_norm": "ward",
+  "tier": 2,
+  "freq_rank": 3779,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D39886360A6162FE742C9209F0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "716d2185ccf05554400cca88e56c6af96f812fc7908d84ae91a090f21e1f35c6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:17:02.825Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ward#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ward",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ward",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a separate room or section in a hospital for patients",
+          "formal_hindi": {
+            "devanagari": "वार्ड",
+            "transliteration_simple": "vard",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रोगी कक्ष",
+              "transliteration_simple": "rogi kaksh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "मरीज़ को सामान्य वार्ड में भर्ती किया गया।",
+            "hindi_transliteration_simple": "mariz ko samanya vard mein bharti kiya gaya.",
+            "english": "The patient was admitted to the general ward."
+          },
+          "usage_note": "The naturalized loanword वार्ड is the standard term in hospital contexts; रोगी कक्ष is a formal alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a division of a city or town for local administration",
+          "formal_hindi": {
+            "devanagari": "मोहल्ला",
+            "transliteration_simple": "mohalla",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टोला",
+              "transliteration_simple": "tola",
+              "gender": "m"
+            },
+            {
+              "devanagari": "पाड़ा",
+              "transliteration_simple": "para",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वार्ड",
+              "roman": "vard",
+              "kind": "english_loan",
+              "note": "Common in municipal and electoral contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगरपालिका ने इस मोहल्ले में नई सड़क बनवाई।",
+            "hindi_transliteration_simple": "nagarpalika ne is mohalle mein nayi sadak banwai.",
+            "english": "The municipality built a new road in this ward."
+          },
+          "usage_note": "मोहल्ला is the everyday formal term for a neighborhood division; वार्ड is common in official municipal usage."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

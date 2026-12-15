@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "F107A3733AF2B21FC4FF472AB6",
+  "headword": "bathroom",
+  "headword_norm": "bathroom",
+  "tier": 2,
+  "freq_rank": 2715,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CBAB2C4D82980FEE5BEFB7C5FF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d0b4ac27f4c7dc1b23e21a6964b30d5884b7ba8f814a042363963ee11bb83b2c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:58:57.811Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bathroom#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bathroom",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bathroom",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a room in a home with a shower or bathtub, usually also containing a toilet",
+          "formal_hindi": {
+            "devanagari": "स्नानघर",
+            "transliteration_simple": "snaanghar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्नान-गृह",
+              "transliteration_simple": "snaan-grih",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रसाधन गृह",
+              "transliteration_simple": "prasaadhan grih",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाथरूम",
+              "roman": "bathroom",
+              "kind": "english_loan",
+              "note": "The everyday spoken word in most homes and cities."
+            },
+            {
+              "devanagari": "गुसलखाना",
+              "roman": "gusalkhana",
+              "kind": "everyday",
+              "note": "Common in older urban speech and some regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने स्नानघर की मरम्मत करवाई।",
+            "hindi_transliteration_simple": "usne snaanghar ki marmmat karvaai.",
+            "english": "He had the bathroom repaired."
+          },
+          "usage_note": "Standard formal term for a domestic bathing room; the loanword बाथरूम dominates casual speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a room with a toilet, especially in a public place",
+          "formal_hindi": {
+            "devanagari": "शौचालय",
+            "transliteration_simple": "shauchaalay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शौच स्थान",
+              "transliteration_simple": "shauch sthaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टॉयलेट",
+              "roman": "toilet",
+              "kind": "english_loan",
+              "note": "Standard spoken word for a toilet in public and private settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "स्टेशन पर शौचालय की सफाई ठीक नहीं थी।",
+            "hindi_transliteration_simple": "steshan par shauchaalay ki safaai theek nahin thi.",
+            "english": "The toilet at the station was not clean."
+          },
+          "usage_note": "Use शौचालय for a toilet facility; avoid it when the sense is purely a bathing room."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

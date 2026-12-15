@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "636D4045D0D4B74C35563DF0C5",
+  "headword": "lower",
+  "headword_norm": "lower",
+  "tier": 2,
+  "freq_rank": 776,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "10DD9F3221858B91500BB067F4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "155f87f226b9e1329c5d89c3bf35016fa3928ead027e9b673c01ba56dd198f7e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:28:43.613Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:lower#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/lower",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "lower",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "situated below something else or nearer the bottom",
+          "formal_hindi": {
+            "devanagari": "निचला",
+            "transliteration_simple": "nichla",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निम्न",
+              "transliteration_simple": "nimn",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नीचे वाला",
+              "roman": "neeche wala",
+              "kind": "everyday",
+              "note": "Common in casual speech for the one below."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "किताब निचले खाने में रखी है।",
+            "hindi_transliteration_simple": "kitab nichle khane mein rakhi hai.",
+            "english": "The book is kept in the lower shelf."
+          },
+          "usage_note": "Standard adjective for position; निम्न is more formal or literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to move something down to a lower position",
+          "formal_hindi": {
+            "devanagari": "उतारना",
+            "transliteration_simple": "utarna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नीचे करना",
+              "transliteration_simple": "neeche karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नीचे उतारना",
+              "roman": "neeche utarna",
+              "kind": "everyday",
+              "note": "Common spoken phrasing for bringing something down."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मज़दूर ने बोझा धीरे-धीरे उतारा।",
+            "hindi_transliteration_simple": "mazdoor ne bojha dheere-dheere utara.",
+            "english": "The worker lowered the load slowly."
+          },
+          "usage_note": "Used for physically bringing something down; for prices or levels, नीचे करना is also natural."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

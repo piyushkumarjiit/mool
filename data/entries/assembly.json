@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "DDA5FD96F8E15D1141117784CC",
+  "headword": "assembly",
+  "headword_norm": "assembly",
+  "tier": 2,
+  "freq_rank": 2370,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E468536C7876F3FC8C364A4EEB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "afecbd8b7806d19a8d23b96570b405fc693defc87c384acf155fe0d9e3324a42",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:52:51.571Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:assembly#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/assembly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "assembly",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a gathering of people in one place for a shared purpose",
+          "formal_hindi": {
+            "devanagari": "सभा",
+            "transliteration_simple": "sabha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जनसभा",
+              "transliteration_simple": "janasabha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गोष्ठी",
+              "roman": "goshthi",
+              "kind": "everyday",
+              "note": "Often used for a smaller discussion meeting."
+            },
+            {
+              "devanagari": "असोसिएशन",
+              "roman": "asosieshan",
+              "kind": "english_loan",
+              "note": "Common in organizational names."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव की सभा में सभी लोग एकत्र हुए।",
+            "hindi_transliteration_simple": "gaanv ki sabha mein sabhi log ekatr hue.",
+            "english": "Everyone gathered at the village assembly."
+          },
+          "usage_note": "Standard term for a public or formal gathering."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a legislative body or house",
+          "formal_hindi": {
+            "devanagari": "सदन",
+            "transliteration_simple": "sadan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विधानसभा",
+              "transliteration_simple": "vidhanasabha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "असेम्बली",
+              "roman": "assembly",
+              "kind": "english_loan",
+              "note": "Used in some institutional or political contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "राज्य सदन में नया विधेयक प्रस्तुत किया गया।",
+            "hindi_transliteration_simple": "rajya sadan mein naya vidheyak prastut kiya gaya.",
+            "english": "A new bill was presented in the state assembly."
+          },
+          "usage_note": "Formal term for a legislative house or assembly."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the act of putting together parts to form a whole",
+          "formal_hindi": {
+            "devanagari": "संयोजन",
+            "transliteration_simple": "sanyojan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जोड़ाई",
+              "transliteration_simple": "jodai",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "असेम्बली",
+              "roman": "assembly",
+              "kind": "english_loan",
+              "note": "Common in technical or manufacturing contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मशीन के पुर्जों का संयोजन ध्यान से करें।",
+            "hindi_transliteration_simple": "machine ke purjon ka sanyojan dhyan se karen.",
+            "english": "Assemble the machine parts carefully."
+          },
+          "usage_note": "Standard term for the process of joining parts together."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

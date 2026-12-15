@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "1B7A81E9DCC08F9ABC1D809C25",
+  "headword": "shock",
+  "headword_norm": "shock",
+  "tier": 2,
+  "freq_rank": 3194,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E6B04CBC1FB2E00AF55EC8011B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "02b7340c275fda45b8f0c16436ce578c0c964353c6d41bae5ad5ead339a624b3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:06:50.019Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:shock#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/shock",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "shock",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a sudden, violent jolt or impact, or the physical jolt felt from one",
+          "formal_hindi": {
+            "devanagari": "झटका",
+            "transliteration_simple": "jhatka",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आघात",
+              "transliteration_simple": "aaghat",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शॉक",
+              "roman": "shock",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for electric or medical shock."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाड़ी के अचानक रुकने पर उसे ज़ोर का झटका लगा।",
+            "hindi_transliteration_simple": "gaadi ke achaanak rukne par use zor ka jhatka laga.",
+            "english": "He felt a strong jolt when the vehicle stopped suddenly."
+          },
+          "usage_note": "The standard everyday noun for a sudden physical jolt; also used for an electric shock."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a sudden strong feeling of surprise or distress caused by bad news or an unexpected event",
+          "formal_hindi": {
+            "devanagari": "सदमा",
+            "transliteration_simple": "sadma",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आघात",
+              "transliteration_simple": "aaghat",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शॉक",
+              "roman": "shock",
+              "kind": "english_loan",
+              "note": "Frequently used in news and conversation for emotional shock."
+            },
+            {
+              "devanagari": "धक्का",
+              "roman": "dhakka",
+              "kind": "everyday",
+              "note": "Spoken for a sudden emotional blow, as in a setback."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बुरी ख़बर सुनकर उसे गहरा सदमा पहुँचा।",
+            "hindi_transliteration_simple": "buri khabar sunkar use gahra sadma pahuncha.",
+            "english": "He suffered a deep shock on hearing the bad news."
+          },
+          "usage_note": "Standard term for an emotional or psychological shock; common in news and everyday speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to surprise or startle someone suddenly",
+          "formal_hindi": {
+            "devanagari": "चौंकाना",
+            "transliteration_simple": "chaunkaana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चकित करना",
+              "transliteration_simple": "chakit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शॉक देना",
+              "roman": "shock dena",
+              "kind": "english_loan",
+              "note": "Colloquial hybrid used in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी अचानक आहट ने सबको चौंका दिया।",
+            "hindi_transliteration_simple": "uski achaanak aahat ne sabko chaunka diya.",
+            "english": "His sudden arrival startled everyone."
+          },
+          "usage_note": "Used as a verb for startling someone; the noun forms are more common in formal writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

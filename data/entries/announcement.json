@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "2DB774C68E4BFCA1FF58C789FC",
+  "headword": "announcement",
+  "headword_norm": "announcement",
+  "tier": 2,
+  "freq_rank": 4127,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D435E61BAEF5A02776DC311986",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a2777aa0afa9b0fc34b289478063b89e5e92a8a3fab857ffa2810cf9d9de4105",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:23:43.080Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:announcement#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/announcement",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "announcement",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a public or official statement that informs people about something",
+          "formal_hindi": {
+            "devanagari": "घोषणा",
+            "transliteration_simple": "ghoshna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्घोषणा",
+              "transliteration_simple": "udghoshna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एलान",
+              "roman": "elaan",
+              "kind": "everyday",
+              "note": "Very common in speech for a public declaration."
+            },
+            {
+              "devanagari": "ऐलान",
+              "roman": "ailaan",
+              "kind": "everyday",
+              "note": "Spoken variant of the same everyday word."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रधानमंत्री ने नई योजना की घोषणा की।",
+            "hindi_transliteration_simple": "pradhanmantri ne nayi yojana ki ghoshna ki.",
+            "english": "The prime minister made an announcement about the new scheme."
+          },
+          "usage_note": "The standard formal noun for an official or public announcement; एलान is the usual spoken alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the text or message that is announced, such as a notice read out or posted",
+          "formal_hindi": {
+            "devanagari": "सूचना",
+            "transliteration_simple": "soochna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घोषणा",
+              "transliteration_simple": "ghoshna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नोटिस",
+              "roman": "notis",
+              "kind": "english_loan",
+              "note": "Common for a written notice or posted announcement."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "स्टेशन पर यात्रियों के लिए एक सूचना पढ़ी गई।",
+            "hindi_transliteration_simple": "station par yatriyon ke liye ek soochna padhi gayi.",
+            "english": "An announcement was read out for passengers at the station."
+          },
+          "usage_note": "Used when the focus is on the announced message or notice rather than the act of announcing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

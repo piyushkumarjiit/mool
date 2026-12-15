@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "6B6E44828A8A10B20668CBB027",
+  "headword": "anyway",
+  "headword_norm": "anyway",
+  "tier": 2,
+  "freq_rank": 1254,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "42CB8C03647F15DC9BACE7BCE7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2e6a7ad29f53b610cab238fcd1d048778e5bbe4a74b99343c9481d58cefce111",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:29:36.882Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:anyway#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/anyway",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "anyway",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "regardless of what has happened or what the circumstances are; in any case",
+          "formal_hindi": {
+            "devanagari": "बहरहाल",
+            "transliteration_simple": "baharhaal",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "किसी भी दशा में",
+              "transliteration_simple": "kisi bhi dasha mein",
+              "gender": null
+            },
+            {
+              "devanagari": "हर हालत में",
+              "transliteration_simple": "har haalat mein",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़ैर",
+              "roman": "khair",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi to mean 'in any case' or 'well then'."
+            },
+            {
+              "devanagari": "एनीवे",
+              "roman": "enive",
+              "kind": "english_loan",
+              "note": "Frequent in urban informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बारिश हो रही है, बहरहाल हमें जाना ही होगा।",
+            "hindi_transliteration_simple": "baarish ho rahi hai, baharhaal hamein jaana hi hoga.",
+            "english": "It is raining, but anyway we will have to go."
+          },
+          "usage_note": "Used to signal that the following statement holds regardless of the preceding situation."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "used to change the subject or return to a main point",
+          "formal_hindi": {
+            "devanagari": "बहरहाल",
+            "transliteration_simple": "baharhaal",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ख़ैर",
+              "transliteration_simple": "khair",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एनीवे",
+              "roman": "enive",
+              "kind": "english_loan",
+              "note": "Common in informal conversation when shifting topics."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बहरहाल, हम अपनी मूल बात पर लौटते हैं।",
+            "hindi_transliteration_simple": "baharhaal, ham apni mool baat par lautte hain.",
+            "english": "Anyway, let us return to our main point."
+          },
+          "usage_note": "Functions as a discourse marker to shift or resume a topic."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

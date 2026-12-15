@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "0252D78398B7D911F6EE07B94E",
+  "headword": "frequently",
+  "headword_norm": "frequently",
+  "tier": 2,
+  "freq_rank": 2620,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "22DEC235EBC3FBAA142BDF7902",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1c2066a5ef0725461966429259141d4c2974587009869683aea7a8f2cc1511d7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:57:10.466Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:frequently#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/frequently",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "frequently",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "at short or repeated intervals; often",
+          "formal_hindi": {
+            "devanagari": "प्रायः",
+            "transliteration_simple": "praayah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अक्सर",
+              "transliteration_simple": "aksar",
+              "gender": null
+            },
+            {
+              "devanagari": "अधिकतर",
+              "transliteration_simple": "adhiktar",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ज़्यादातर",
+              "roman": "zyaadatar",
+              "kind": "everyday",
+              "note": "Common in casual speech for 'most of the time'."
+            },
+            {
+              "devanagari": "आम तौर पर",
+              "roman": "aam taur par",
+              "kind": "everyday",
+              "note": "Everyday phrase meaning 'generally' or 'usually'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह प्रायः सुबह की सैर पर जाता है।",
+            "hindi_transliteration_simple": "vah praayah subah ki sair par jaata hai.",
+            "english": "He frequently goes for a morning walk."
+          },
+          "usage_note": "Standard formal adverb for repeated occurrence; अक्सर is equally common in neutral and spoken registers."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

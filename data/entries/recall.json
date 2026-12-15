@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "entry_id": "D101D0A05DC222F31CF8A4A86E",
+  "headword": "recall",
+  "headword_norm": "recall",
+  "tier": 2,
+  "freq_rank": 3580,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8B14FFAC051548126CE0A2BF91",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fd8c88c373e3088f1beec19df8bc3a5937bae64c094e07e7b18eb77efb4e4873",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:13:32.560Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:recall#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/recall",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "recall",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to remember or bring back something to mind",
+          "formal_hindi": {
+            "devanagari": "स्मरण करना",
+            "transliteration_simple": "smaran karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "याद करना",
+              "transliteration_simple": "yaad karna",
+              "gender": null
+            },
+            {
+              "devanagari": "अनुस्मरण",
+              "transliteration_simple": "anusmaran",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "याद होना",
+              "roman": "yaad hona",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for remembering."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "क्या आप उस घटना का स्मरण कर सकते हैं?",
+            "hindi_transliteration_simple": "kya aap us ghatna ka smaran kar sakte hain?",
+            "english": "Can you recall that incident?"
+          },
+          "usage_note": "Used for remembering a fact, event, or person; common in both formal and everyday contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to withdraw or revoke a statement, order, or product",
+          "formal_hindi": {
+            "devanagari": "वापस बुलाना",
+            "transliteration_simple": "vaapas bulana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वापस लेना",
+              "transliteration_simple": "vaapas lena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिकॉल",
+              "roman": "recall",
+              "kind": "english_loan",
+              "note": "Common in product and official contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने दोषपूर्ण उत्पाद वापस बुलाने की घोषणा की।",
+            "hindi_transliteration_simple": "kampani ne doshpurn utpad vaapas bulane ki ghoshna ki.",
+            "english": "The company announced the recall of the defective product."
+          },
+          "usage_note": "Used for revoking orders, statements, or recalling defective products."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to summon someone back to a place or duty",
+          "formal_hindi": {
+            "devanagari": "वापस बुलाना",
+            "transliteration_simple": "vaapas bulana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पुनः बुलाना",
+              "transliteration_simple": "punah bulana",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "अधिकारी ने सैनिक को वापस बुलाया।",
+            "hindi_transliteration_simple": "adhikari ne sainik ko vaapas bulaya.",
+            "english": "The officer recalled the soldier."
+          },
+          "usage_note": "Used when calling someone back to a place or duty."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

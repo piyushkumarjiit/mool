@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "8FE6F5981EBCE1855ADD158BD9",
+  "headword": "initially",
+  "headword_norm": "initially",
+  "tier": 2,
+  "freq_rank": 3005,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8CFF252CCCBD1FA33710000AD3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d440df05b008dce9e81e7316e56d7c9ad162a5b4d3672c69e8d69b00088b8a11",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:03:54.740Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:initially#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/initially",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "initially",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "at the beginning; at first",
+          "formal_hindi": {
+            "devanagari": "प्रारंभ में",
+            "transliteration_simple": "prarambh mein",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आरंभ में",
+              "transliteration_simple": "aarambh mein",
+              "gender": null
+            },
+            {
+              "devanagari": "प्रथमतः",
+              "transliteration_simple": "prathamtah",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शुरू में",
+              "roman": "shuru mein",
+              "kind": "everyday",
+              "note": "The most common spoken way to say 'at first'."
+            },
+            {
+              "devanagari": "पहले",
+              "roman": "pahle",
+              "kind": "everyday",
+              "note": "Everyday adverb meaning 'first' or 'before'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रारंभ में यह योजना केवल दो नगरों में लागू थी।",
+            "hindi_transliteration_simple": "prarambh mein yah yojana keval do nagaron mein laagu thi.",
+            "english": "Initially, this scheme was implemented in only two cities."
+          },
+          "usage_note": "Used for the first stage of an event or process; the everyday spoken equivalents are far more frequent in conversation."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

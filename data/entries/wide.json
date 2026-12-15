@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "4E88823245D76563CD39780132",
+  "headword": "wide",
+  "headword_norm": "wide",
+  "tier": 2,
+  "freq_rank": 1138,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8249B118425EC8D026BA0A614C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "95a44d210fc9b80acd997b37fc8da1cbd69ebc6e80755db03eb0587b4aaf1374",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:29:23.063Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:wide#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/wide",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "wide",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "having a large extent from one side to the other",
+          "formal_hindi": {
+            "devanagari": "चौड़ा",
+            "transliteration_simple": "chauda",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विस्तीर्ण",
+              "transliteration_simple": "vistirn",
+              "gender": null
+            },
+            {
+              "devanagari": "विस्तृत",
+              "transliteration_simple": "vistrit",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वाइड",
+              "roman": "wide",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for screens and roads."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह सड़क बहुत चौड़ी है।",
+            "hindi_transliteration_simple": "yah sadak bahut chaudi hai.",
+            "english": "This road is very wide."
+          },
+          "usage_note": "The everyday adjective for physical breadth; agrees with the noun it modifies."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "covering a large range or scope",
+          "formal_hindi": {
+            "devanagari": "व्यापक",
+            "transliteration_simple": "vyapak",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विस्तृत",
+              "transliteration_simple": "vistrit",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वाइड",
+              "roman": "wide",
+              "kind": "english_loan",
+              "note": "Heard in phrases like a wide range in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस विषय पर उनका ज्ञान व्यापक है।",
+            "hindi_transliteration_simple": "is vishay par unka gyaan vyapak hai.",
+            "english": "His knowledge of this subject is wide."
+          },
+          "usage_note": "Used for abstract breadth such as range, knowledge, or choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

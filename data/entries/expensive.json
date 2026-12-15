@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "E01129876E1CC710B7CB6C9BF7",
+  "headword": "expensive",
+  "headword_norm": "expensive",
+  "tier": 2,
+  "freq_rank": 2019,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A86E838E563E83345E4F75A8F4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fb2a669499147d6449517814b26df286803971e9ad1e70e7294b9779a91487f0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:18.868Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:expensive#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/expensive",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "expensive",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "costing a lot of money; having a high price",
+          "formal_hindi": {
+            "devanagari": "महँगा",
+            "transliteration_simple": "mahanga",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "महंगा",
+              "transliteration_simple": "mahanga",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तेज़",
+              "roman": "tez",
+              "kind": "everyday",
+              "note": "Common in colloquial speech for a high price, especially in some regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह कपड़ा बहुत महँगा है।",
+            "hindi_transliteration_simple": "yah kapda bahut mahanga hai.",
+            "english": "This cloth is very expensive."
+          },
+          "usage_note": "The standard everyday adjective for a high price; both spellings महँगा and महंगा are widely seen."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

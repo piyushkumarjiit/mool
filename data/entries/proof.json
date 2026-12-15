@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "AEE61D637D6085B2D00CA800B8",
+  "headword": "proof",
+  "headword_norm": "proof",
+  "tier": 2,
+  "freq_rank": 2001,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B7EE90B4D627A459C4534C3897",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2d48a411536d543f637c3a6f03a89e2010aec9ab8c6c4c619b38ed56b006ee02",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:01.999Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:proof#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/proof",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "proof",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "evidence or facts that establish the truth of something",
+          "formal_hindi": {
+            "devanagari": "प्रमाण",
+            "transliteration_simple": "pramaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साक्ष्य",
+              "transliteration_simple": "saakshya",
+              "gender": "m"
+            },
+            {
+              "devanagari": "उपपत्ति",
+              "transliteration_simple": "upapatti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सबूत",
+              "roman": "saboot",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for evidence."
+            },
+            {
+              "devanagari": "सुबूत",
+              "roman": "suboot",
+              "kind": "everyday",
+              "note": "Common variant pronunciation of सबूत."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अदालत में उसने अपने दावे का प्रमाण प्रस्तुत किया।",
+            "hindi_transliteration_simple": "adalat mein usne apne daave ka pramaan prastut kiya.",
+            "english": "He presented proof of his claim in court."
+          },
+          "usage_note": "Standard formal term for evidence or proof; साक्ष्य is common in legal and official contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a test or trial to establish a fact or truth",
+          "formal_hindi": {
+            "devanagari": "परीक्षण",
+            "transliteration_simple": "parikshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जाँच",
+              "transliteration_simple": "jaanch",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टेस्ट",
+              "roman": "test",
+              "kind": "english_loan",
+              "note": "Common in informal and technical contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस सिद्धांत का परीक्षण प्रयोगशाला में किया गया।",
+            "hindi_transliteration_simple": "is siddhant ka parikshan prayogshala mein kiya gaya.",
+            "english": "This theory was put to the test in the laboratory."
+          },
+          "usage_note": "Used for a test or trial that verifies something; जाँच is more everyday."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

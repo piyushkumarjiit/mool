@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "entry_id": "D7DF79664FF78177E10598AFF4",
+  "headword": "tale",
+  "headword_norm": "tale",
+  "tier": 2,
+  "freq_rank": 4334,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B5DBEAE06E4AB674C4A05050F3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ad6914e9ee142e50ac71770039c87d9376211acb89b47f44d2d183c08da81fb2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:28:02.191Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tale#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tale",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tale",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a story or narrative, especially an imaginative or traditional one",
+          "formal_hindi": {
+            "devanagari": "कहानी",
+            "transliteration_simple": "kahani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कथा",
+              "transliteration_simple": "katha",
+              "gender": "f"
+            },
+            {
+              "devanagari": "आख्यान",
+              "transliteration_simple": "aakhyan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क़िस्सा",
+              "roman": "qissa",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a tale or anecdote."
+            },
+            {
+              "devanagari": "अफ़साना",
+              "roman": "afsana",
+              "kind": "everyday",
+              "note": "Often used for a short imaginative story."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दादी ने बच्चों को एक पुरानी कहानी सुनाई।",
+            "hindi_transliteration_simple": "dadi ne bachchon ko ek purani kahani sunai.",
+            "english": "Grandmother told the children an old tale."
+          },
+          "usage_note": "The most general everyday word for a story or tale; कथा and आख्यान are more formal or literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an account of events or a report, often implying gossip or rumor",
+          "formal_hindi": {
+            "devanagari": "वृत्तांत",
+            "transliteration_simple": "vrittant",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विवरण",
+              "transliteration_simple": "vivaran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खबर",
+              "roman": "khabar",
+              "kind": "everyday",
+              "note": "Common for a report or piece of news."
+            },
+            {
+              "devanagari": "गपशप",
+              "roman": "gapshap",
+              "kind": "everyday",
+              "note": "Used when the account is idle gossip."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने पूरे घटनाक्रम का वृत्तांत सुनाया।",
+            "hindi_transliteration_simple": "usne poore ghatnakram ka vrittant sunaya.",
+            "english": "He recounted the whole tale of events."
+          },
+          "usage_note": "Used for a report or account of events; in informal speech it can suggest gossip."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

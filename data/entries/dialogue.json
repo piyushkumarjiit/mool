@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "E5C2D90BE22C25B01125243397",
+  "headword": "dialogue",
+  "headword_norm": "dialogue",
+  "tier": 2,
+  "freq_rank": 4285,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "61F3E5872CDA4B0749FC3E7F7E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "96b1bd8e8662155ad05675d7e9be86424cc000c2180ec34ecc5c3ef7f2110cf9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:26:59.393Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:dialogue#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/dialogue",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "dialogue",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a conversation between two or more people",
+          "formal_hindi": {
+            "devanagari": "संभाषण",
+            "transliteration_simple": "sambhaashan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कथोपकथन",
+              "transliteration_simple": "kathopakathan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बातचीत",
+              "roman": "baatcheet",
+              "kind": "everyday",
+              "note": "The most common everyday word for a conversation."
+            },
+            {
+              "devanagari": "डायलॉग",
+              "roman": "dialogue",
+              "kind": "english_loan",
+              "note": "Frequent in film and media talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों नेताओं के बीच शांतिपूर्ण संभाषण हुआ।",
+            "hindi_transliteration_simple": "dono netaon ke beech shantipoorn sambhaashan hua.",
+            "english": "A peaceful dialogue took place between the two leaders."
+          },
+          "usage_note": "Standard formal term for an exchange of speech between people."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the spoken lines of a play, film, or script",
+          "formal_hindi": {
+            "devanagari": "संवाद",
+            "transliteration_simple": "samvaad",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "डायलॉग",
+              "roman": "dialogue",
+              "kind": "english_loan",
+              "note": "Very common in cinema and theatre contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नाटक के संवाद बहुत प्रभावशाली हैं।",
+            "hindi_transliteration_simple": "natak ke samvaad bahut prabhavshali hain.",
+            "english": "The dialogue of the play is very impressive."
+          },
+          "usage_note": "The usual term for an actor's spoken lines in drama or film."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

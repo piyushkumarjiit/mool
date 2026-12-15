@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "F7E75A96C16404BA7025A12C99",
+  "headword": "injury",
+  "headword_norm": "injury",
+  "tier": 2,
+  "freq_rank": 1817,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "620BD6CE379753190989ED581B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4ece01738d6da8e1a777f3d13f38514f16123cf196324d9c088266e822c76745",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:09.777Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:injury#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/injury",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "injury",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "physical harm or damage to the body",
+          "formal_hindi": {
+            "devanagari": "चोट",
+            "transliteration_simple": "chot",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घाव",
+              "transliteration_simple": "ghaav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंजरी",
+              "roman": "injari",
+              "kind": "english_loan",
+              "note": "Common in sports and medical contexts."
+            },
+            {
+              "devanagari": "ज़ख़्म",
+              "roman": "zakhm",
+              "kind": "everyday",
+              "note": "Often used for a cut or wound."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "खेल के दौरान उसके पैर में चोट लगी।",
+            "hindi_transliteration_simple": "khel ke dauran uske pair mein chot lagi.",
+            "english": "He got an injury on his leg during the game."
+          },
+          "usage_note": "Standard term for physical injury; commonly used for minor to moderate harm."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "psychological or emotional harm",
+          "formal_hindi": {
+            "devanagari": "आघात",
+            "transliteration_simple": "aaghaat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "चोट",
+              "roman": "chot",
+              "kind": "everyday",
+              "note": "Used metaphorically for emotional hurt."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बातों से मुझे मानसिक आघात पहुँचा।",
+            "hindi_transliteration_simple": "uski baaton se mujhe maansik aaghaat pahuncha.",
+            "english": "His words caused me psychological injury."
+          },
+          "usage_note": "Formal term for psychological or emotional injury; often used with 'मानसिक' (mental)."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "C4B25E0550D301F973967A056D",
+  "headword": "something",
+  "headword_norm": "something",
+  "tier": 2,
+  "freq_rank": 144,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FBD498C0C5A73EA582864999B0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "bdc42fafa70d5d347a2a26a3d919ce795c2814934690288d8a262ef8637903a9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:27:43.495Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:something#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/something",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "something",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "pronoun",
+          "english_gloss": "an unspecified or unknown thing",
+          "formal_hindi": {
+            "devanagari": "कुछ",
+            "transliteration_simple": "kuch",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कोई वस्तु",
+              "transliteration_simple": "koi vastu",
+              "gender": null
+            },
+            {
+              "devanagari": "कोई चीज़",
+              "transliteration_simple": "koi cheez",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कुछ चीज़",
+              "roman": "kuch cheez",
+              "kind": "everyday",
+              "note": "Common in casual speech for an unspecified item."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मुझे कुछ चाहिए जो ठंडा हो।",
+            "hindi_transliteration_simple": "mujhe kuch chahiye jo thanda ho.",
+            "english": "I want something that is cold."
+          },
+          "usage_note": "The everyday pronoun for an unspecified thing; also used in questions and offers."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

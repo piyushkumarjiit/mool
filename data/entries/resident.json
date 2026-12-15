@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "094F625BD6ADA953FAC140A903",
+  "headword": "resident",
+  "headword_norm": "resident",
+  "tier": 2,
+  "freq_rank": 2256,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3157E9A377A79C25F8158B666A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e6c08b9ed4937a469f95b9894200a20c826b89eae32243c80387fd1b55e903b0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:50:52.601Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:resident#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/resident",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "resident",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who lives in a particular place",
+          "formal_hindi": {
+            "devanagari": "निवासी",
+            "transliteration_simple": "nivasi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रहनेवाला",
+              "transliteration_simple": "rahnevala",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेसिडेंट",
+              "roman": "resident",
+              "kind": "english_loan",
+              "note": "Used in official forms and urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस क्षेत्र के निवासी शांतिपूर्ण जीवन जीते हैं।",
+            "hindi_transliteration_simple": "is kshetra ke nivasi shantipurn jeevan jeete hain.",
+            "english": "The residents of this area live a peaceful life."
+          },
+          "usage_note": "Standard term for a person living in a place."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a doctor receiving advanced training in a hospital",
+          "formal_hindi": {
+            "devanagari": "आवासी चिकित्सक",
+            "transliteration_simple": "aavasi chikitsak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आवासीय चिकित्सक",
+              "transliteration_simple": "aavasiya chikitsak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेसिडेंट डॉक्टर",
+              "roman": "resident doctor",
+              "kind": "english_loan",
+              "note": "Common in hospital settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आवासी चिकित्सक ने रोगी की जाँच की।",
+            "hindi_transliteration_simple": "aavasi chikitsak ne rogi ki jaanch ki.",
+            "english": "The resident doctor examined the patient."
+          },
+          "usage_note": "Used for a doctor in postgraduate training."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "A6FF9ABA6CDC4F12C1FB973C27",
+  "headword": "simply",
+  "headword_norm": "simply",
+  "tier": 2,
+  "freq_rank": 850,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6E718F574E06FF32F7D96CDC36",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2a775c43c772c5f7150e846ce38f939e216ef9e2ded668230296df3c56e6a1f8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:28:54.222Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:simply#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/simply",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "simply",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "merely; only; nothing more than",
+          "formal_hindi": {
+            "devanagari": "केवल",
+            "transliteration_simple": "keval",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मात्र",
+              "transliteration_simple": "matra",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सिर्फ़",
+              "roman": "sirf",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for 'only'."
+            },
+            {
+              "devanagari": "बस",
+              "roman": "bas",
+              "kind": "everyday",
+              "note": "Colloquial particle meaning 'just' or 'only'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैंने केवल एक प्रश्न पूछा था।",
+            "hindi_transliteration_simple": "maine keval ek prashn poochha tha.",
+            "english": "I had simply asked one question."
+          },
+          "usage_note": "Use for the 'merely/only' sense; the reference candidates अतिरिक्त, अलावा, बिना, सिवा belong to the 'without' sense and do not fit here."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "in a plain, straightforward, or uncomplicated way",
+          "formal_hindi": {
+            "devanagari": "सरलता से",
+            "transliteration_simple": "saralta se",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सादगी से",
+              "transliteration_simple": "saadgi se",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आसानी से",
+              "roman": "aasani se",
+              "kind": "everyday",
+              "note": "Common spoken equivalent for 'easily' or 'simply'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने सरलता से पूरी बात समझा दी।",
+            "hindi_transliteration_simple": "usne saralta se poori baat samjha di.",
+            "english": "She explained the whole matter simply."
+          },
+          "usage_note": "Covers the 'plainly, without complication' sense; सादगी से leans toward plainness of style or manner."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adverb",
+          "english_gloss": "without anything added; by itself",
+          "formal_hindi": {
+            "devanagari": "बिना",
+            "transliteration_simple": "bina",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सिवा",
+              "transliteration_simple": "siva",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बग़ैर",
+              "roman": "bagair",
+              "kind": "everyday",
+              "note": "Common spoken form of 'without', especially in northern usage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह काम बिना किसी सहायता के पूरा हुआ।",
+            "hindi_transliteration_simple": "yah kaam bina kisi sahayata ke poora hua.",
+            "english": "This work was completed simply, without any help."
+          },
+          "usage_note": "Matches the reference candidates for the 'without addition' sense; बिना is the most natural formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "BD0B8F23432FC0C88DACCEC679",
+  "headword": "arsenal",
+  "headword_norm": "arsenal",
+  "tier": 2,
+  "freq_rank": 4129,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9F566A084941B22A9DB17E8B4D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b9a0feee3a63cbf1b98977ef45a8b75214ed5d3e84f97ee6e7fff6a01a7bed57",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:23:47.025Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:arsenal#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/arsenal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "arsenal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a place where weapons and ammunition are stored",
+          "formal_hindi": {
+            "devanagari": "शस्त्रागार",
+            "transliteration_simple": "shastragar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आयुधागार",
+              "transliteration_simple": "ayudhagar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अस्त्रागार",
+              "roman": "astragar",
+              "kind": "everyday",
+              "note": "Common in formal and literary contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सैनिकों ने शस्त्रागार की सुरक्षा बढ़ा दी।",
+            "hindi_transliteration_simple": "sainikon ne shastragar ki suraksha badha di.",
+            "english": "The soldiers increased security at the arsenal."
+          },
+          "usage_note": "Standard formal term for a weapons store or armoury."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a large stock or supply of weapons",
+          "formal_hindi": {
+            "devanagari": "अस्त्र-शस्त्र",
+            "transliteration_simple": "astra-shastra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शस्त्रास्त्र",
+              "transliteration_simple": "shastrastra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हथियार",
+              "roman": "hathiyar",
+              "kind": "everyday",
+              "note": "Everyday word for weapons in general."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "देश ने अपने अस्त्र-शस्त्र का भंडार बढ़ाया।",
+            "hindi_transliteration_simple": "desh ne apne astra-shastra ka bhandar badhaya.",
+            "english": "The country expanded its stock of weapons."
+          },
+          "usage_note": "Used for a nation's collective weapons stock."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

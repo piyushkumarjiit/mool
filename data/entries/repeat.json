@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "780636D8C7E1C893F536FA2872",
+  "headword": "repeat",
+  "headword_norm": "repeat",
+  "tier": 2,
+  "freq_rank": 3017,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6BFA36D61C19AD7F98C43F3D90",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cd254b571f9857d71975c8568d7dab9c1a777c5542a25b02c68b107a17b6525e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:04:09.456Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:repeat#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/repeat",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "repeat",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to say or do something again",
+          "formal_hindi": {
+            "devanagari": "दोहराना",
+            "transliteration_simple": "doharana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दुहराना",
+              "transliteration_simple": "duharana",
+              "gender": null
+            },
+            {
+              "devanagari": "पुनरावृत्ति करना",
+              "transliteration_simple": "punaravritti karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दोबारा करना",
+              "roman": "dobara karna",
+              "kind": "everyday",
+              "note": "Common spoken phrasing for doing something a second time."
+            },
+            {
+              "devanagari": "रिपीट",
+              "roman": "repeat",
+              "kind": "english_loan",
+              "note": "Frequent in informal speech, especially for repeating words or actions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया अपना प्रश्न एक बार फिर दोहराइए।",
+            "hindi_transliteration_simple": "kripya apna prashn ek baar phir doharaiye.",
+            "english": "Please repeat your question once more."
+          },
+          "usage_note": "The standard formal verb for saying or doing something again; दोहराना is the most widely used form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to happen again; to recur",
+          "formal_hindi": {
+            "devanagari": "दोहराना",
+            "transliteration_simple": "doharana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पुनरावृत्ति करना",
+              "transliteration_simple": "punaravritti karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फिर होना",
+              "roman": "phir hona",
+              "kind": "everyday",
+              "note": "Plain spoken way to say that something happens again."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह घटना हर वर्ष दोहराई जाती है।",
+            "hindi_transliteration_simple": "yah ghatna har varsh doharai jati hai.",
+            "english": "This event repeats every year."
+          },
+          "usage_note": "Used for events or patterns that occur again; often appears in the passive form दोहराया जाना."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

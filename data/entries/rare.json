@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "B596F5883D597396DE7A15CD21",
+  "headword": "rare",
+  "headword_norm": "rare",
+  "tier": 2,
+  "freq_rank": 1726,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CB72668F4BF9BDC652915D1F20",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0199c5bbf6fd8ba96b0665d278206f3b0b95e3e058f61da65d4923c33a3e3e72",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:42:27.318Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rare#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rare",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rare",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "very uncommon or scarce; not found often",
+          "formal_hindi": {
+            "devanagari": "दुर्लभ",
+            "transliteration_simple": "durlabh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विरला",
+              "transliteration_simple": "virla",
+              "gender": null
+            },
+            {
+              "devanagari": "अलभ्य",
+              "transliteration_simple": "alabhya",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेयर",
+              "roman": "rare",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for rare items or events."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस जंगल में ऐसा पक्षी दुर्लभ है।",
+            "hindi_transliteration_simple": "is jangal mein aisa pakshi durlabh hai.",
+            "english": "Such a bird is rare in this forest."
+          },
+          "usage_note": "Standard formal adjective for something scarce or seldom seen."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "occurring infrequently; not happening often",
+          "formal_hindi": {
+            "devanagari": "विरला",
+            "transliteration_simple": "virla",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दुर्लभ",
+              "transliteration_simple": "durlabh",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कभी-कभार",
+              "roman": "kabhi-kabhaar",
+              "kind": "everyday",
+              "note": "Everyday adverb-like phrase used for occasional occurrences."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस क्षेत्र में बारिश विरला ही होती है।",
+            "hindi_transliteration_simple": "is kshetra mein baarish virla hi hoti hai.",
+            "english": "Rain occurs only rarely in this region."
+          },
+          "usage_note": "Used for events or occurrences that happen only occasionally."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

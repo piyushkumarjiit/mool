@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "D1140D418E8CD43757A6479764",
+  "headword": "investor",
+  "headword_norm": "investor",
+  "tier": 2,
+  "freq_rank": 3948,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "77CC411794BB2696F26AC83342",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e3c722053ec0b3cddb858b99ef10418045daed38729fe944b8492d1111322556",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:20:09.689Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:investor#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/investor",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "investor",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who puts money into a business or asset hoping to earn a profit",
+          "formal_hindi": {
+            "devanagari": "निवेशक",
+            "transliteration_simple": "niveshak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पूँजी निवेशक",
+              "transliteration_simple": "poonji niveshak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इन्वेस्टर",
+              "roman": "investar",
+              "kind": "english_loan",
+              "note": "Common in informal business talk and media headlines."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह एक सतर्क निवेशक है और हर योजना की जाँच करता है।",
+            "hindi_transliteration_simple": "vah ek satark niveshak hai aur har yojana ki jaanch karta hai.",
+            "english": "He is a cautious investor and checks every plan."
+          },
+          "usage_note": "Standard term for someone who invests capital; widely used in finance and business writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

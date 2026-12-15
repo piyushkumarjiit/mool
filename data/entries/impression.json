@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "0C43DF0C64E2A60EFB42B78A72",
+  "headword": "impression",
+  "headword_norm": "impression",
+  "tier": 2,
+  "freq_rank": 3873,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7EEDFC1F027560F6075E03A9E5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d5a5f1f68d581fe70c3d8ab713dcec3a4b627f86198a2aa84bbafbf082e8618c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:18:37.623Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:impression#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/impression",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "impression",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the overall effect or feeling that something or someone produces on a person",
+          "formal_hindi": {
+            "devanagari": "छाप",
+            "transliteration_simple": "chhaap",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रभाव",
+              "transliteration_simple": "prabhaav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इम्प्रेशन",
+              "roman": "impression",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially about people or performances."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके भाषण ने श्रोताओं पर गहरी छाप छोड़ी।",
+            "hindi_transliteration_simple": "uske bhaashan ne shrotaon par gahri chhaap chhodi.",
+            "english": "His speech left a deep impression on the audience."
+          },
+          "usage_note": "छाप is the standard formal term for the effect left on someone; प्रभाव is a close synonym."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a mark or indentation made by pressing one object into another",
+          "formal_hindi": {
+            "devanagari": "निशान",
+            "transliteration_simple": "nishaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छाप",
+              "transliteration_simple": "chhaap",
+              "gender": "f"
+            },
+            {
+              "devanagari": "मुहर",
+              "transliteration_simple": "muhar",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "छापा",
+              "roman": "chhaapa",
+              "kind": "everyday",
+              "note": "Spoken for a stamped or pressed mark."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गीली मिट्टी पर पैरों का निशान साफ दिख रहा था।",
+            "hindi_transliteration_simple": "gili mitti par pairon ka nishaan saaf dikh raha tha.",
+            "english": "The impression of feet was clearly visible on the wet soil."
+          },
+          "usage_note": "निशान is the general formal word for a physical mark; मुहर is used for a seal or stamp impression."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a vague idea, belief, or recollection about something",
+          "formal_hindi": {
+            "devanagari": "धारणा",
+            "transliteration_simple": "dhaarna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवधारणा",
+              "transliteration_simple": "avdhaarna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "विचार-धारा",
+              "roman": "vichaar-dhaara",
+              "kind": "everyday",
+              "note": "Used for a line of thought or general notion."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मुझे उसकी बातों से यह धारणा बनी कि वह सहमत है।",
+            "hindi_transliteration_simple": "mujhe uski baaton se yah dhaarna bani ki vah sahmat hai.",
+            "english": "From his words I formed the impression that he agrees."
+          },
+          "usage_note": "धारणा is the standard formal term for a notion or belief; अवधारणा is slightly more conceptual."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

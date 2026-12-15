@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "B105697871A2BD023AD29644A4",
+  "headword": "festival",
+  "headword_norm": "festival",
+  "tier": 2,
+  "freq_rank": 1892,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7BA3B2CF1BF21B61F8F1607346",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "237a5b80ceb14a64c38f2f0c10e3967066ad74878770b77e42ad14bf7a329ce8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:05.243Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:festival#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/festival",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "festival",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a day or period of celebration marked by feasting, rituals, or public festivities",
+          "formal_hindi": {
+            "devanagari": "त्योहार",
+            "transliteration_simple": "tyohar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उत्सव",
+              "transliteration_simple": "utsav",
+              "gender": "m"
+            },
+            {
+              "devanagari": "पर्व",
+              "transliteration_simple": "parv",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फेस्टिवल",
+              "roman": "festival",
+              "kind": "english_loan",
+              "note": "Common in urban and media speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दीपावली हमारा सबसे बड़ा त्योहार है।",
+            "hindi_transliteration_simple": "dipavali hamara sabse bada tyohar hai.",
+            "english": "Diwali is our biggest festival."
+          },
+          "usage_note": "त्योहार is the everyday word for a religious or seasonal festival; उत्सव is slightly more formal and also covers celebratory events."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an organized series of public events, often held regularly, centred on a theme or community",
+          "formal_hindi": {
+            "devanagari": "उत्सव",
+            "transliteration_simple": "utsav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "महोत्सव",
+              "transliteration_simple": "mahotsav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फेस्टिवल",
+              "roman": "festival",
+              "kind": "english_loan",
+              "note": "Frequent for cultural and film festivals."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगर में हर वर्ष संगीत उत्सव होता है।",
+            "hindi_transliteration_simple": "nagar mein har varsh sangeet utsav hota hai.",
+            "english": "A music festival is held in the city every year."
+          },
+          "usage_note": "For organized cultural or thematic events, उत्सव or महोत्सव is preferred over त्योहार."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

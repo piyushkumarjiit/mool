@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "D998CDF4FC87ACBD1387FDE68C",
+  "headword": "virgin",
+  "headword_norm": "virgin",
+  "tier": 2,
+  "freq_rank": 3915,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FCDFBF095D7BDAD3C225BDABCA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "311fab3f025fee0e6d652d185ee48295d8e09bf2f3c422b856b0123a8eac50bc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:19:40.120Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:virgin#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/virgin",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "virgin",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who has never had sexual intercourse",
+          "formal_hindi": {
+            "devanagari": "कुँवारी",
+            "transliteration_simple": "kunwari",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कन्या",
+              "transliteration_simple": "kanya",
+              "gender": "f"
+            },
+            {
+              "devanagari": "अक्षता",
+              "transliteration_simple": "akshata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कँवारी",
+              "roman": "kanwari",
+              "kind": "everyday",
+              "note": "Common spoken variant with nasalized first syllable."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव की वह कुँवारी लड़की पढ़ाई में बहुत आगे है।",
+            "hindi_transliteration_simple": "gaanv ki vah kunwari ladki padhai mein bahut aage hai.",
+            "english": "That unmarried girl in the village is far ahead in her studies."
+          },
+          "usage_note": "Standard formal term for an unmarried or sexually inexperienced woman; कन्या is more literary and also means daughter."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who has never used or experienced a particular thing",
+          "formal_hindi": {
+            "devanagari": "अनुभवहीन",
+            "transliteration_simple": "anubhavheen",
+            "gender": "mf"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नौसिखिया",
+              "transliteration_simple": "nausikhiya",
+              "gender": "mf"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कच्चा",
+              "roman": "kachcha",
+              "kind": "everyday",
+              "note": "Colloquial for someone new to a task or experience."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह इस काम में पूरी तरह अनुभवहीन है।",
+            "hindi_transliteration_simple": "vah is kaam mein poori tarah anubhavheen hai.",
+            "english": "He is completely inexperienced in this work."
+          },
+          "usage_note": "Used figuratively for a newcomer to an activity; the English phrase 'virgin to' is often rendered with अनुभवहीन or नौसिखिया."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

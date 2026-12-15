@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "32CD07F3A1798F46247BD49FD5",
+  "headword": "parallel",
+  "headword_norm": "parallel",
+  "tier": 2,
+  "freq_rank": 4462,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9F4C258BB7316A67F91AE69E8E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7e8245087915c59e97caf3466b0ac983ad1a46dd03e35d7d263f6144e081ac4d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:30:07.016Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:parallel#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/parallel",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "parallel",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "of lines or surfaces, always the same distance apart and never meeting",
+          "formal_hindi": {
+            "devanagari": "समानांतर",
+            "transliteration_simple": "samaanantar",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समांतर",
+              "transliteration_simple": "samaantar",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "इस चित्र में दो समानांतर रेखाएँ खींची गई हैं।",
+            "hindi_transliteration_simple": "is chitra mein do samaanantar rekhaayein khinchi gayi hain.",
+            "english": "Two parallel lines have been drawn in this picture."
+          },
+          "usage_note": "The standard geometry and everyday term; both spellings are widely seen."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "similar in nature or happening at the same time, often compared with another thing",
+          "formal_hindi": {
+            "devanagari": "समानांतर",
+            "transliteration_simple": "samaanantar",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "दोनों देशों की विकास यात्रा समानांतर चल रही है।",
+            "hindi_transliteration_simple": "dono deshon ki vikas yatra samaanantar chal rahi hai.",
+            "english": "The development journeys of the two countries are running in parallel."
+          },
+          "usage_note": "Used figuratively for comparable or simultaneous processes."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "of computing, involving several tasks or operations carried out at the same time",
+          "formal_hindi": {
+            "devanagari": "समानांतर",
+            "transliteration_simple": "samaanantar",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "नया संगणक समानांतर प्रक्रमण कर सकता है।",
+            "hindi_transliteration_simple": "naya sanganyak samaanantar prakraman kar sakta hai.",
+            "english": "The new computer can perform parallel processing."
+          },
+          "usage_note": "Common in technical contexts such as parallel processing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

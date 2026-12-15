@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "5B894A5E9BE685B00503BDAFBE",
+  "headword": "toy",
+  "headword_norm": "toy",
+  "tier": 2,
+  "freq_rank": 4260,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EB2A9C6DBD5A9A9CAA767821CB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1ca41be32b2bf9e80dc70f88e01aef15fe0ed609fe1dcd2ce86504a166d4795c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:26:25.612Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:toy#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/toy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "toy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an object made for children to play with",
+          "formal_hindi": {
+            "devanagari": "खिलौना",
+            "transliteration_simple": "khilauna",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खिलवाड़",
+              "transliteration_simple": "khilvaad",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टॉय",
+              "roman": "toy",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for imported or branded toys."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे ने मेले से एक रंगीन खिलौना खरीदा।",
+            "hindi_transliteration_simple": "bachche ne mele se ek rangeen khilauna khareeda.",
+            "english": "The child bought a colorful toy at the fair."
+          },
+          "usage_note": "The standard everyday word for a child's plaything; खिलवाड़ is a close formal variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "something treated as a mere plaything or of little serious value",
+          "formal_hindi": {
+            "devanagari": "खिलौना",
+            "transliteration_simple": "khilauna",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तुच्छ वस्तु",
+              "transliteration_simple": "tuchchh vastu",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खेलवाड़",
+              "roman": "khelvaad",
+              "kind": "everyday",
+              "note": "Used in speech for something taken lightly or as a game."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके लिए यह गंभीर मामला नहीं, केवल एक खिलौना है।",
+            "hindi_transliteration_simple": "uske liye yah gambheer maamla nahin, keval ek khilauna hai.",
+            "english": "For him this serious matter is nothing but a toy."
+          },
+          "usage_note": "Figurative use of खिलौना for something trivial or not taken seriously."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

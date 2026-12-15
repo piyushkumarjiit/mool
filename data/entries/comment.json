@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "1A46F534F7A4EC649DF2DDEE8D",
+  "headword": "comment",
+  "headword_norm": "comment",
+  "tier": 2,
+  "freq_rank": 1350,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "71F9AFC8483C8E663C716D77E1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a019c11291974db599d2dbc2df3a390394f50b604ac2c87b960137fd0dffc11d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:29:56.643Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:comment#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/comment",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "comment",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a spoken or written remark expressing an opinion or reaction",
+          "formal_hindi": {
+            "devanagari": "टिप्पणी",
+            "transliteration_simple": "tippani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आलोक",
+              "transliteration_simple": "aalok",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कमेंट",
+              "roman": "comment",
+              "kind": "english_loan",
+              "note": "Very common in social media and casual conversation."
+            },
+            {
+              "devanagari": "बात",
+              "roman": "baat",
+              "kind": "everyday",
+              "note": "Used loosely for a remark in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मेरे काम पर सकारात्मक टिप्पणी की।",
+            "hindi_transliteration_simple": "usne mere kaam par sakaratmak tippani ki.",
+            "english": "She made a positive comment on my work."
+          },
+          "usage_note": "Standard formal noun for a remark or observation; 'टिप्पणी' is the most widely used formal choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to express an opinion or reaction in speech or writing",
+          "formal_hindi": {
+            "devanagari": "टिप्पणी करना",
+            "transliteration_simple": "tippani karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कमेंट करना",
+              "roman": "comment karna",
+              "kind": "english_loan",
+              "note": "Common in online and informal contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया इस विषय पर टिप्पणी करने से पहले तथ्य जाँच लें।",
+            "hindi_transliteration_simple": "kripya is vishay par tippani karne se pahle tathy jaanch len.",
+            "english": "Please verify the facts before commenting on this matter."
+          },
+          "usage_note": "Verbal use is expressed with the noun plus 'करना'; avoid treating 'टिप्पणी' alone as a verb."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a note embedded in source code that is ignored by the compiler or interpreter",
+          "formal_hindi": {
+            "devanagari": "टिप्पणी",
+            "transliteration_simple": "tippani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कमेंट",
+              "roman": "comment",
+              "kind": "english_loan",
+              "note": "Standard in programming discussions in Hindi."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया इस फलन के ऊपर एक टिप्पणी जोड़ें।",
+            "hindi_transliteration_simple": "kripya is phalan ke upar ek tippani joden.",
+            "english": "Please add a comment above this function."
+          },
+          "usage_note": "In programming contexts 'टिप्पणी' is understood, though the English loan 'कमेंट' is also frequent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

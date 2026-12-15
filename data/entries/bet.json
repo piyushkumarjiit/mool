@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "27046FAF3142D30A5569B006BA",
+  "headword": "bet",
+  "headword_norm": "bet",
+  "tier": 2,
+  "freq_rank": 1638,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "22433C36F84FC5CF529426C90A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "93cc893724bbe0cb7243511c8e85b31eb380c5d161c594e528e515ddc76dff68",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:41:05.875Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bet#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bet",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bet",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an agreement to risk money on the outcome of an event, with the money going to whoever predicted correctly",
+          "formal_hindi": {
+            "devanagari": "शर्त",
+            "transliteration_simple": "shart",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दांव",
+              "transliteration_simple": "daanv",
+              "gender": "m"
+            },
+            {
+              "devanagari": "बाज़ी",
+              "transliteration_simple": "baazi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सट्टा",
+              "roman": "satta",
+              "kind": "everyday",
+              "note": "Common for betting or gambling in general."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मैच के नतीजे पर पचास रुपये की शर्त लगाई।",
+            "hindi_transliteration_simple": "usne match ke nateeje par pachaas rupaye ki shart lagai.",
+            "english": "He placed a fifty-rupee bet on the match result."
+          },
+          "usage_note": "The standard everyday noun for a wager; दांव and बाज़ी are equally common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to risk money on the outcome of an event or race",
+          "formal_hindi": {
+            "devanagari": "शर्त लगाना",
+            "transliteration_simple": "shart lagana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दांव लगाना",
+              "transliteration_simple": "daanv lagana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सट्टा लगाना",
+              "roman": "satta lagana",
+              "kind": "everyday",
+              "note": "Everyday phrasing, often for informal or illegal betting."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह घुड़दौड़ में अपने पसंदीदा घोड़े पर शर्त लगाना चाहता है।",
+            "hindi_transliteration_simple": "vah ghuddaud mein apne pasandeeda ghode par shart lagana chahta hai.",
+            "english": "He wants to bet on his favourite horse in the race."
+          },
+          "usage_note": "Hindi expresses the verb with a light-verb phrase; शर्त लगाना is the neutral standard form."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a strong expectation that something is likely to happen or be true",
+          "formal_hindi": {
+            "devanagari": "अनुमान",
+            "transliteration_simple": "anumaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संभावना",
+              "transliteration_simple": "sambhavna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उम्मीद",
+              "roman": "ummeed",
+              "kind": "everyday",
+              "note": "Everyday word for hope or expectation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेरा अनुमान है कि कल बारिश होगी।",
+            "hindi_transliteration_simple": "mera anumaan hai ki kal baarish hogi.",
+            "english": "My bet is that it will rain tomorrow."
+          },
+          "usage_note": "Used for confident predictions; अनुमान is the standard formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

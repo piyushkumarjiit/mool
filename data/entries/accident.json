@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "4F348F9FBA8B52C4C464E3F015",
+  "headword": "accident",
+  "headword_norm": "accident",
+  "tier": 2,
+  "freq_rank": 1931,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2A39510940D532FFC99E5531CA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8a2fa8dd69f1f6842c4c6b5ce1b1bc019e5c729a890c74a1103c5ebe60e3e280",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:49.837Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:accident#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/accident",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "accident",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an unfortunate incident that happens unexpectedly and unintentionally, typically resulting in damage or injury",
+          "formal_hindi": {
+            "devanagari": "दुर्घटना",
+            "transliteration_simple": "durghatna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हादसा",
+              "transliteration_simple": "haadsa",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्सीडेंट",
+              "roman": "eksident",
+              "kind": "english_loan",
+              "note": "Common in urban speech and media."
+            },
+            {
+              "devanagari": "वारदात",
+              "roman": "vaardaat",
+              "kind": "everyday",
+              "note": "Often used for a mishap or crime incident."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "राजमार्ग पर एक भीषण दुर्घटना हुई।",
+            "hindi_transliteration_simple": "rajmarg par ek bhishan durghatna hui.",
+            "english": "A severe accident occurred on the highway."
+          },
+          "usage_note": "Standard term for an unexpected mishap causing harm."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a crash involving vehicles or other forms of transportation",
+          "formal_hindi": {
+            "devanagari": "दुर्घटना",
+            "transliteration_simple": "durghatna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "टक्कर",
+              "roman": "takkar",
+              "kind": "everyday",
+              "note": "Colloquial for a collision."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बस और कार की टक्कर में कई लोग घायल हुए।",
+            "hindi_transliteration_simple": "bas aur car ki takkar mein kai log ghayal hue.",
+            "english": "Several people were injured in the bus and car collision."
+          },
+          "usage_note": "Used specifically for transportation-related crashes."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

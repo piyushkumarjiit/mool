@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "6CC19D78E311F836AF1AC0533A",
+  "headword": "characteristic",
+  "headword_norm": "characteristic",
+  "tier": 2,
+  "freq_rank": 4349,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E7371F20C32298AAED56EC7E2A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7b2980a2ff3b295c1f22a9e579e1ac4a71168563ba4eef0c31083e7550f0e8d2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:28:19.179Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:characteristic#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/characteristic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "characteristic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a distinguishing feature or quality of a person or thing",
+          "formal_hindi": {
+            "devanagari": "विशेषता",
+            "transliteration_simple": "visheshta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ख़ासियत",
+              "transliteration_simple": "khaasiyat",
+              "gender": "f"
+            },
+            {
+              "devanagari": "गुण",
+              "transliteration_simple": "gun",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फीचर",
+              "roman": "feature",
+              "kind": "english_loan",
+              "note": "Common in informal speech, especially for product features."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी सबसे बड़ी विशेषता उसकी ईमानदारी है।",
+            "hindi_transliteration_simple": "uski sabse badi visheshta uski imaandari hai.",
+            "english": "His greatest characteristic is his honesty."
+          },
+          "usage_note": "Standard formal noun for a distinguishing quality; ख़ासियत is a common everyday alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "typical of or distinctive to a particular person or thing",
+          "formal_hindi": {
+            "devanagari": "विशिष्ट",
+            "transliteration_simple": "vishisht",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभिलाक्षणिक",
+              "transliteration_simple": "abhilaakshanik",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह उसकी विशिष्ट शैली है।",
+            "hindi_transliteration_simple": "yah uski vishisht shaili hai.",
+            "english": "This is her characteristic style."
+          },
+          "usage_note": "Adjectival use meaning distinctive or typical; अभिलाक्षणिक is more formal and technical."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

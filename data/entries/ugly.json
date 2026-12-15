@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "E51E594CA0DA493C91D93F89FE",
+  "headword": "ugly",
+  "headword_norm": "ugly",
+  "tier": 2,
+  "freq_rank": 3466,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F4FEBFC778922B4DA5994E3503",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cac420e2e6c5cb00310e571e192ffbe0d978a20cee0af64ae63be1235ebc0e39",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:11:16.845Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ugly#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ugly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ugly",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "unpleasant or unattractive to look at",
+          "formal_hindi": {
+            "devanagari": "कुरूप",
+            "transliteration_simple": "kuroop",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "असुंदर",
+              "transliteration_simple": "asundar",
+              "gender": null
+            },
+            {
+              "devanagari": "भद्दा",
+              "transliteration_simple": "bhadda",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बदसूरत",
+              "roman": "badsurat",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for an unattractive appearance."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उस पुराने भवन की दीवारें बहुत कुरूप लग रही थीं।",
+            "hindi_transliteration_simple": "us purane bhavan ki deevarein bahut kuroop lag rahi theen.",
+            "english": "The walls of that old building looked very ugly."
+          },
+          "usage_note": "Standard formal adjective for something visually unattractive; 'बदसूरत' is the usual spoken equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "morally offensive or unpleasant in character",
+          "formal_hindi": {
+            "devanagari": "घृणित",
+            "transliteration_simple": "ghrinit",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नीच",
+              "transliteration_simple": "neech",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गंदा",
+              "roman": "ganda",
+              "kind": "everyday",
+              "note": "Used colloquially for something morally dirty or despicable."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका व्यवहार सचमुच घृणित था।",
+            "hindi_transliteration_simple": "uska vyavhar sachmuch ghrinit tha.",
+            "english": "His behavior was truly ugly."
+          },
+          "usage_note": "Used for moral ugliness or despicable conduct rather than physical appearance."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

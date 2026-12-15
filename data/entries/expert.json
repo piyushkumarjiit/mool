@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "D52D54AA20722737C20754AB3F",
+  "headword": "expert",
+  "headword_norm": "expert",
+  "tier": 2,
+  "freq_rank": 2619,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "95E4387C7F6AA72F17E9CF213F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "796e764223b3b2d5dc9e9adb7aa9c09489ac9584706dc9e7504277f0aafbcfe7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:57:10.667Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:expert#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/expert",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "expert",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person with deep knowledge or skill in a particular subject",
+          "formal_hindi": {
+            "devanagari": "विशेषज्ञ",
+            "transliteration_simple": "visheshagya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निपुण",
+              "transliteration_simple": "nipun",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्सपर्ट",
+              "roman": "expert",
+              "kind": "english_loan",
+              "note": "Widely used in informal speech and media."
+            },
+            {
+              "devanagari": "स्पेशलिस्ट",
+              "roman": "specialist",
+              "kind": "english_loan",
+              "note": "Common for medical or technical specialists."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह इस विषय का विशेषज्ञ है।",
+            "hindi_transliteration_simple": "vah is vishay ka visheshagya hai.",
+            "english": "He is an expert in this subject."
+          },
+          "usage_note": "Standard formal noun for a knowledgeable or skilled person."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "having or showing great skill or knowledge",
+          "formal_hindi": {
+            "devanagari": "विशेषज्ञ",
+            "transliteration_simple": "visheshagya",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निपुण",
+              "transliteration_simple": "nipun",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्सपर्ट",
+              "roman": "expert",
+              "kind": "english_loan",
+              "note": "Common in colloquial descriptions of skill."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी विशेषज्ञ सलाह से काम आसान हो गया।",
+            "hindi_transliteration_simple": "uski visheshagya salah se kaam aasan ho gaya.",
+            "english": "His expert advice made the work easy."
+          },
+          "usage_note": "Used attributively before nouns such as advice or opinion."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "CF6ABCA5541550BB9D917CF1C8",
+  "headword": "residential",
+  "headword_norm": "residential",
+  "tier": 2,
+  "freq_rank": 4036,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AD5A67FDB0F03EE493459B6BE4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b4db5a48f22fe28d980da201df40f2b55a8a81d97f6db2636072529f20fe7378",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:21:49.444Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:residential#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/residential",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "residential",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to a place where people live, such as a house or neighborhood",
+          "formal_hindi": {
+            "devanagari": "आवासीय",
+            "transliteration_simple": "aavasiy",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रिहायशी",
+              "transliteration_simple": "rihaayashi",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेसिडेंशियल",
+              "roman": "residential",
+              "kind": "english_loan",
+              "note": "Common in urban real-estate talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह इलाका पूरी तरह आवासीय है।",
+            "hindi_transliteration_simple": "yah ilaaka poori tarah aavasiy hai.",
+            "english": "This area is entirely residential."
+          },
+          "usage_note": "Standard formal adjective for housing-related areas and buildings."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "used as a place to live rather than for business or other purposes",
+          "formal_hindi": {
+            "devanagari": "आवासीय",
+            "transliteration_simple": "aavasiy",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रहाइशी",
+              "transliteration_simple": "rahaaishi",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिहायशी",
+              "roman": "rihaayashi",
+              "kind": "everyday",
+              "note": "Widely used in speech for residential use."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस भवन का आवासीय उपयोग किया जाता है।",
+            "hindi_transliteration_simple": "is bhavan ka aavasiy upyog kiya jaata hai.",
+            "english": "This building is used for residential purposes."
+          },
+          "usage_note": "Used when distinguishing residential use from commercial or other use."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

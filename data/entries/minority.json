@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "644FA7A58A4314E09EF32286A9",
+  "headword": "minority",
+  "headword_norm": "minority",
+  "tier": 2,
+  "freq_rank": 3503,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3C1D51F04875E7360C17A6E5B1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "69a3caba9ddde9ac8ff539d74d36a40c3e851e55c0a13a90fa9e6b82d6c154d1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:12:00.876Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:minority#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/minority",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "minority",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a group that is smaller in number than the rest of a population, especially one with a distinct identity",
+          "formal_hindi": {
+            "devanagari": "अल्पसंख्यक",
+            "transliteration_simple": "alp sankhyak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अल्पसंख्यक वर्ग",
+              "transliteration_simple": "alp sankhyak varg",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "माइनॉरिटी",
+              "roman": "minority",
+              "kind": "english_loan",
+              "note": "Common in urban and media speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस क्षेत्र में अल्पसंख्यक समुदाय को विशेष सुविधाएँ दी गई हैं।",
+            "hindi_transliteration_simple": "is kshetra mein alp sankhyak samuday ko vishesh suvidhaen di gayi hain.",
+            "english": "In this region, the minority community has been given special facilities."
+          },
+          "usage_note": "The standard term for a numerically or socially distinct minority group."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the smaller number of votes or members in a decision-making body, as opposed to the majority",
+          "formal_hindi": {
+            "devanagari": "अल्पमत",
+            "transliteration_simple": "alp mat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "प्रस्ताव के पक्ष में अल्पमत था, इसलिए उसे स्वीकार नहीं किया गया।",
+            "hindi_transliteration_simple": "prastav ke paksh mein alp mat tha, isliye use svikar nahin kiya gaya.",
+            "english": "There was a minority in favour of the proposal, so it was not accepted."
+          },
+          "usage_note": "Used specifically for the smaller side in a vote or assembly."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

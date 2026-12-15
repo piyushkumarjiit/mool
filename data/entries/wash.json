@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "DFAE01CE80887C785335BF24DF",
+  "headword": "wash",
+  "headword_norm": "wash",
+  "tier": 2,
+  "freq_rank": 3205,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8C5AD8B307B66BC0F8519789E1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "52832447d35c268dc555169e9d42cadacec04ea48457702d08d0fcc6f13123cc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:07:02.442Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:wash#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/wash",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "wash",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to clean something with water",
+          "formal_hindi": {
+            "devanagari": "धोना",
+            "transliteration_simple": "dhona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रक्षालन",
+              "transliteration_simple": "prakshalan",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "धुलाई",
+              "roman": "dhulai",
+              "kind": "everyday",
+              "note": "Common noun form used for the act of washing clothes or utensils."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माँ ने बर्तन धोए और मेज़ साफ़ की।",
+            "hindi_transliteration_simple": "maa ne bartan dhoe aur mez saaf ki.",
+            "english": "Mother washed the dishes and cleaned the table."
+          },
+          "usage_note": "The standard everyday verb for washing clothes, dishes, or objects with water."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to be carried away or eroded by moving water",
+          "formal_hindi": {
+            "devanagari": "बह जाना",
+            "transliteration_simple": "bah jana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अपवाहित होना",
+              "transliteration_simple": "apvahit hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बहना",
+              "roman": "bahna",
+              "kind": "everyday",
+              "note": "Everyday verb for flowing or being swept along by water."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "तेज़ बाढ़ में पुल का किनारा बह गया।",
+            "hindi_transliteration_simple": "tez baadh mein pul ka kinara bah gaya.",
+            "english": "The edge of the bridge was washed away in the strong flood."
+          },
+          "usage_note": "Used for soil, roads, or objects being eroded or swept away by water."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to clean oneself with water",
+          "formal_hindi": {
+            "devanagari": "स्नान करना",
+            "transliteration_simple": "snan karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नहाना",
+              "transliteration_simple": "nahana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "धुलना",
+              "roman": "dhulna",
+              "kind": "everyday",
+              "note": "Common for washing oneself or being washed."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे ने खेल के बाद स्नान किया।",
+            "hindi_transliteration_simple": "bachche ne khel ke baad snan kiya.",
+            "english": "The child washed himself after playing."
+          },
+          "usage_note": "Formal term for bathing or washing oneself; नहाना is the everyday spoken verb."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

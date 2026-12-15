@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "7664BFEDB765142C05BDC811F2",
+  "headword": "yard",
+  "headword_norm": "yard",
+  "tier": 2,
+  "freq_rank": 2596,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5D25226EE3307C529CB69677E1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "75d4527d17d56cfb2dc1517185aaf9e7ceb518932efe13637e1b0bbad3c58621",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:44.554Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:yard#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/yard",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "yard",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an enclosed outdoor area around or beside a house or building",
+          "formal_hindi": {
+            "devanagari": "आँगन",
+            "transliteration_simple": "aangan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रांगण",
+              "transliteration_simple": "prangan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाड़ा",
+              "roman": "baada",
+              "kind": "everyday",
+              "note": "Common in rural speech for an enclosed yard."
+            },
+            {
+              "devanagari": "यार्ड",
+              "roman": "yard",
+              "kind": "english_loan",
+              "note": "Frequent in urban and railway contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे आँगन में खेल रहे हैं।",
+            "hindi_transliteration_simple": "bachche aangan mein khel rahe hain.",
+            "english": "The children are playing in the yard."
+          },
+          "usage_note": "Refers to the open space adjoining a house; for a fenced farm or railway yard, बाड़ा or यार्ड is more usual."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an enclosed area set aside for a particular activity, such as storing goods or keeping animals",
+          "formal_hindi": {
+            "devanagari": "बाड़ा",
+            "transliteration_simple": "baada",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रांगण",
+              "transliteration_simple": "prangan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "यार्ड",
+              "roman": "yard",
+              "kind": "english_loan",
+              "note": "Standard in railway and industrial usage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मालगाड़ी बाड़े में खड़ी है।",
+            "hindi_transliteration_simple": "maalgadi baade mein khadi hai.",
+            "english": "The goods train is standing in the yard."
+          },
+          "usage_note": "Used for enclosed functional areas such as railway yards or cattle yards."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a unit of length equal to three feet",
+          "formal_hindi": {
+            "devanagari": "गज़",
+            "transliteration_simple": "gaz",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "यार्ड",
+              "roman": "yard",
+              "kind": "english_loan",
+              "note": "Used in technical and sports measurements."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कपड़े की लंबाई दस गज़ है।",
+            "hindi_transliteration_simple": "kapde ki lambai das gaz hai.",
+            "english": "The length of the cloth is ten yards."
+          },
+          "usage_note": "गज़ is the everyday Hindi term for this unit of length."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

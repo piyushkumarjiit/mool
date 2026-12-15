@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "133ED9893832F1739B35F436C3",
+  "headword": "capture",
+  "headword_norm": "capture",
+  "tier": 2,
+  "freq_rank": 3287,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "680BCF1179251F7533A9B0F7E3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c5a78c16e0aabb003fd8c74060799aa87f98efded13e4c49edbcb8f096964640",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:08:25.187Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:capture#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/capture",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "capture",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of catching or seizing someone or something by force",
+          "formal_hindi": {
+            "devanagari": "गिरफ़्तारी",
+            "transliteration_simple": "giraftaari",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवहरण",
+              "transliteration_simple": "avaharan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क़ब्ज़ा",
+              "roman": "qabza",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for taking control or possession."
+            },
+            {
+              "devanagari": "पकड़",
+              "roman": "pakad",
+              "kind": "everyday",
+              "note": "Everyday word for a catch or grip."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने चोर की गिरफ़्तारी कर ली।",
+            "hindi_transliteration_simple": "pulis ne chor ki giraftaari kar li.",
+            "english": "The police captured the thief."
+          },
+          "usage_note": "Used for the act of catching a person or animal, especially by authorities."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the recording or storing of images, sound, or data for later use",
+          "formal_hindi": {
+            "devanagari": "अभिलेखन",
+            "transliteration_simple": "abhilekhan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आहरण",
+              "transliteration_simple": "aaharan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कैप्चर",
+              "roman": "capture",
+              "kind": "english_loan",
+              "note": "Common in camera and software settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कैमरे में दृश्य का अभिलेखन किया गया।",
+            "hindi_transliteration_simple": "camera mein drishya ka abhilekhan kiya gaya.",
+            "english": "The scene was captured on camera."
+          },
+          "usage_note": "Used for recording images, sound, or data in technical and everyday contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "F1BDC68789B7584F1E96CBB12F",
+  "headword": "retail",
+  "headword_norm": "retail",
+  "tier": 2,
+  "freq_rank": 2698,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "13C1F9C6DC3A274D43D38CC5BD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cca5e049d8f65f29a99d2164bf975bbabd103988cf78d0599a96876e44f3534b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:58:41.073Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:retail#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/retail",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "retail",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the sale of goods directly to consumers, as in shops or online stores",
+          "formal_hindi": {
+            "devanagari": "खुदरा",
+            "transliteration_simple": "khudra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फुटकर",
+              "transliteration_simple": "phutkar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिटेल",
+              "roman": "retail",
+              "kind": "english_loan",
+              "note": "Common in business and urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह दुकान खुदरा व्यापार करती है।",
+            "hindi_transliteration_simple": "yah dukaan khudra vyapar karti hai.",
+            "english": "This shop does retail business."
+          },
+          "usage_note": "Standard formal term for selling goods directly to consumers."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "relating to the sale of goods directly to individual customers",
+          "formal_hindi": {
+            "devanagari": "खुदरा",
+            "transliteration_simple": "khudra",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फुटकर",
+              "transliteration_simple": "phutkar",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिटेल",
+              "roman": "retail",
+              "kind": "english_loan",
+              "note": "Frequently used before nouns such as price or store."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "खुदरा मूल्य में कर शामिल नहीं है।",
+            "hindi_transliteration_simple": "khudra mulya mein kar shamil nahin hai.",
+            "english": "The retail price does not include tax."
+          },
+          "usage_note": "Used attributively before nouns such as price, market, or trade."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

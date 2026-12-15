@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "AC7635D28EF2B66D24A3EDF386",
+  "headword": "basis",
+  "headword_norm": "basis",
+  "tier": 2,
+  "freq_rank": 1580,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "519B3DEFDA2C91E2ABC5FCA624",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dcf631f0d2095c5b8755db106bb7ffaa01894eaebfcd3173d177ed2c2a10e868",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:33:34.729Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:basis#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/basis",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "basis",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the underlying foundation or starting point for an argument, idea, or system",
+          "formal_hindi": {
+            "devanagari": "आधार",
+            "transliteration_simple": "aadhaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मूल",
+              "transliteration_simple": "mool",
+              "gender": "m"
+            },
+            {
+              "devanagari": "बुनियाद",
+              "transliteration_simple": "buniyaad",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बेसिस",
+              "roman": "basis",
+              "kind": "english_loan",
+              "note": "Heard in urban and academic speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस तर्क का आधार बहुत मजबूत है।",
+            "hindi_transliteration_simple": "is tark ka aadhaar bahut majboot hai.",
+            "english": "The basis of this argument is very strong."
+          },
+          "usage_note": "Standard formal term for the foundation of an argument or system."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a physical base or foundation on which something rests",
+          "formal_hindi": {
+            "devanagari": "नींव",
+            "transliteration_simple": "neenv",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जड़",
+              "transliteration_simple": "jad",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नीव",
+              "roman": "neev",
+              "kind": "everyday",
+              "note": "Common spoken variant for a building foundation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मकान की नींव पत्थर से बनी है।",
+            "hindi_transliteration_simple": "makaan ki neenv patthar se bani hai.",
+            "english": "The foundation of the house is made of stone."
+          },
+          "usage_note": "Used for the physical foundation of a structure."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a regular frequency or pattern at which something occurs",
+          "formal_hindi": {
+            "devanagari": "आवृत्ति",
+            "transliteration_simple": "aavritti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फ्रीक्वेंसी",
+              "roman": "frequency",
+              "kind": "english_loan",
+              "note": "Common in technical and everyday contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह काम साप्ताहिक आवृत्ति पर होता है।",
+            "hindi_transliteration_simple": "yah kaam saaptahik aavritti par hota hai.",
+            "english": "This work is done on a weekly basis."
+          },
+          "usage_note": "Formal term for frequency or regular occurrence."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

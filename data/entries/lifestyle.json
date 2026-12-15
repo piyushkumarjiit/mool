@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "E89D108DEB640B81EE8390EACA",
+  "headword": "lifestyle",
+  "headword_norm": "lifestyle",
+  "tier": 2,
+  "freq_rank": 4308,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C30F9344738B6BAF19983E7F31",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a5bcc3df4cf05ef78af4d97053bba314b6083304f584ff619763aceaab0e0e49",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:27:31.662Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:lifestyle#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/lifestyle",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "lifestyle",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the way a person or group lives, including habits, attitudes, and values",
+          "formal_hindi": {
+            "devanagari": "जीवनशैली",
+            "transliteration_simple": "jivanshaili",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जीवन शैली",
+              "transliteration_simple": "jivan shaili",
+              "gender": "f"
+            },
+            {
+              "devanagari": "जीवनचर्या",
+              "transliteration_simple": "jivancharya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लाइफ़स्टाइल",
+              "roman": "lifestyle",
+              "kind": "english_loan",
+              "note": "Common in urban speech and advertising."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी जीवनशैली बहुत सादी और संयमित है।",
+            "hindi_transliteration_simple": "uski jivanshaili bahut saadi aur sanyamit hai.",
+            "english": "Her lifestyle is very simple and disciplined."
+          },
+          "usage_note": "Standard formal term for a person's or group's way of living; widely used in health, social, and media contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

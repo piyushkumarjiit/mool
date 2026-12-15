@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "6362192B24DA9847A30977CF0A",
+  "headword": "implementation",
+  "headword_norm": "implementation",
+  "tier": 2,
+  "freq_rank": 4160,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FD74CD92CB10688C21626B3DE0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f679d27278fd6f032f184425d0759a344f09a9bb7cb53599a028b72d6a3ab576",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:24:31.087Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:implementation#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/implementation",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "implementation",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act or process of putting a plan, idea, or decision into practice",
+          "formal_hindi": {
+            "devanagari": "कार्यान्वयन",
+            "transliteration_simple": "karyanvayan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अमलीकरण",
+              "transliteration_simple": "amlikaran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इम्प्लीमेंटेशन",
+              "roman": "implementation",
+              "kind": "english_loan",
+              "note": "Common in workplace and project discussions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नई योजना का कार्यान्वयन अगले महीने शुरू होगा।",
+            "hindi_transliteration_simple": "nayi yojana ka karyanvayan agle mahine shuru hoga.",
+            "english": "The implementation of the new plan will begin next month."
+          },
+          "usage_note": "Standard formal term for carrying out a plan or policy; widely used in administrative and project contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a finished product, system, or device that results from putting a design into practice",
+          "formal_hindi": {
+            "devanagari": "कार्यान्वित रूप",
+            "transliteration_simple": "karyanvit roop",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "इम्प्लीमेंटेशन",
+              "roman": "implementation",
+              "kind": "english_loan",
+              "note": "Used for a completed build or deployed system, especially in software."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह मशीन उस नए डिज़ाइन का कार्यान्वित रूप है।",
+            "hindi_transliteration_simple": "yah mashin us naye dizain ka karyanvit roop hai.",
+            "english": "This machine is the implemented form of that new design."
+          },
+          "usage_note": "Used when referring to the concrete result or deployed version of a design; less common than the process sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

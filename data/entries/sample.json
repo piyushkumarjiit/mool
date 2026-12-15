@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "29BBC8E6CA6D0F9FDBB15CEAF2",
+  "headword": "sample",
+  "headword_norm": "sample",
+  "tier": 2,
+  "freq_rank": 2798,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0903B31D972FB3CE0F3E1EA1B5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c32ddf3146578e0311a4ce16b81e218658268ab19399b737a516e9f6f94c746f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:00:33.619Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sample#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sample",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sample",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a small part or piece shown to represent the quality of the whole",
+          "formal_hindi": {
+            "devanagari": "नमूना",
+            "transliteration_simple": "namuna",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रतिदर्श",
+              "transliteration_simple": "pratidarsh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सैंपल",
+              "roman": "sample",
+              "kind": "english_loan",
+              "note": "Common in shops and informal speech."
+            },
+            {
+              "devanagari": "बानगी",
+              "roman": "baangi",
+              "kind": "everyday",
+              "note": "Used for a small taste or example of something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुकानदार ने कपड़े का नमूना दिखाया।",
+            "hindi_transliteration_simple": "dukandaar ne kapde ka namuna dikhaya.",
+            "english": "The shopkeeper showed a sample of the cloth."
+          },
+          "usage_note": "The standard everyday term for a specimen or small representative piece."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a small amount of food given for tasting",
+          "formal_hindi": {
+            "devanagari": "नमूना",
+            "transliteration_simple": "namuna",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "बानगी",
+              "roman": "baangi",
+              "kind": "everyday",
+              "note": "Often used for a free taste of food."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मिठाई की दुकान पर मुफ्त नमूना मिल रहा था।",
+            "hindi_transliteration_simple": "mithai ki dukaan par muft namuna mil raha tha.",
+            "english": "A free sample was being given at the sweet shop."
+          },
+          "usage_note": "Used for a free taste portion, especially in food shops."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a selected group used to represent a larger population in a survey",
+          "formal_hindi": {
+            "devanagari": "प्रतिदर्श",
+            "transliteration_simple": "pratidarsh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नमूना",
+              "transliteration_simple": "namuna",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सैंपल",
+              "roman": "sample",
+              "kind": "english_loan",
+              "note": "Frequently used in survey and research contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सर्वेक्षण के लिए गाँव से एक प्रतिदर्श चुना गया।",
+            "hindi_transliteration_simple": "sarvekshan ke liye gaanv se ek pratidarsh chuna gaya.",
+            "english": "A sample was selected from the village for the survey."
+          },
+          "usage_note": "The more formal term for a statistical sample; नमूना is also widely understood."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

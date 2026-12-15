@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "DD4C67E153A3312EA8B93463B3",
+  "headword": "navy",
+  "headword_norm": "navy",
+  "tier": 2,
+  "freq_rank": 2574,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "960D58873C1471B8253292C82F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ff7fff3fc2734a5f679686a22356302280ba5bec9294ad820c48beeb2d52ffc3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:12.611Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:navy#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/navy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "navy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a country's maritime military force, including its ships and personnel",
+          "formal_hindi": {
+            "devanagari": "नौसेना",
+            "transliteration_simple": "nausena",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जलसेना",
+              "transliteration_simple": "jalsena",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नेवी",
+              "roman": "nevi",
+              "kind": "english_loan",
+              "note": "Common in news headlines and casual speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भारतीय नौसेना ने समुद्र में बचाव अभियान चलाया।",
+            "hindi_transliteration_simple": "bharatiya nausena ne samudra mein bachav abhiyan chalaya.",
+            "english": "The Indian navy carried out a rescue operation at sea."
+          },
+          "usage_note": "Standard formal term for a country's naval force; जलसेना is a less common formal variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a dark blue colour, usually called navy blue",
+          "formal_hindi": {
+            "devanagari": "गहरा नीला",
+            "transliteration_simple": "gahra neela",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गहरा नील",
+              "transliteration_simple": "gahra neel",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नेवी ब्लू",
+              "roman": "nevi blu",
+              "kind": "english_loan",
+              "note": "Common in clothing and paint contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने गहरे नीले रंग का कोट पहना।",
+            "hindi_transliteration_simple": "usne gahre neele rang ka coat pehna.",
+            "english": "He wore a dark blue coat."
+          },
+          "usage_note": "Used for the colour; the English loan phrase नेवी ब्लू is also common."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

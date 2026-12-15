@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "24A4A4559D740838FEE0720047",
+  "headword": "tradition",
+  "headword_norm": "tradition",
+  "tier": 2,
+  "freq_rank": 2969,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FB9337A25657E85C89BB82F041",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9cd3707ef7d1d45fb20ac1ed40fcbb2dcd5b8d04e69c9796a9109d9449878d07",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:03:17.942Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tradition#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tradition",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tradition",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a custom or belief passed down from generation to generation within a culture or family",
+          "formal_hindi": {
+            "devanagari": "परंपरा",
+            "transliteration_simple": "parampara",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिपाटी",
+              "transliteration_simple": "paripati",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिवाज",
+              "roman": "rivaaj",
+              "kind": "everyday",
+              "note": "Common in speech for a customary practice."
+            },
+            {
+              "devanagari": "ट्रेडिशन",
+              "roman": "tradition",
+              "kind": "english_loan",
+              "note": "Heard in urban and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमारे परिवार में त्योहार मनाने की पुरानी परंपरा है।",
+            "hindi_transliteration_simple": "hamare parivar mein tyohar manane ki purani parampara hai.",
+            "english": "Our family has an old tradition of celebrating festivals."
+          },
+          "usage_note": "The standard and most widely used Hindi term for cultural tradition."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an established custom or usual way of doing things in a group or institution",
+          "formal_hindi": {
+            "devanagari": "रिवाज",
+            "transliteration_simple": "rivaaj",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दस्तूर",
+              "transliteration_simple": "dastoor",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चलन",
+              "roman": "chalan",
+              "kind": "everyday",
+              "note": "Used for a prevailing practice or trend."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस संस्था में हर वर्ष सम्मेलन करने का रिवाज है।",
+            "hindi_transliteration_simple": "is sanstha mein har varsh sammelan karne ka rivaaj hai.",
+            "english": "It is the custom in this institution to hold a conference every year."
+          },
+          "usage_note": "Refers to an established practice or customary rule within a group."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

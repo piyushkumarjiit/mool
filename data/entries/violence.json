@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "7409628C943F9BF8D3543FB24B",
+  "headword": "violence",
+  "headword_norm": "violence",
+  "tier": 2,
+  "freq_rank": 1800,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "976053674DEDB9F5C27B7EF747",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f6b3f091285fe59570f708eda0aa6c7d599acef60bf9370e831067e3bafcb742",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:43:38.852Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:violence#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/violence",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "violence",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "physical force that causes harm, injury, or suffering",
+          "formal_hindi": {
+            "devanagari": "हिंसा",
+            "transliteration_simple": "hinsa",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मारपीट",
+              "roman": "maarpeet",
+              "kind": "everyday",
+              "note": "Common spoken word for physical fighting or beating."
+            },
+            {
+              "devanagari": "वायलेंस",
+              "roman": "violence",
+              "kind": "english_loan",
+              "note": "Occasional urban loanword, especially in media discussion."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "किसी भी प्रकार की हिंसा समाज के लिए हानिकारक है।",
+            "hindi_transliteration_simple": "kisi bhi prakar ki hinsa samaj ke liye hanikarak hai.",
+            "english": "Any kind of violence is harmful to society."
+          },
+          "usage_note": "The standard formal term for physical violence in general."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "widespread fighting or conflict, especially in a public or political setting",
+          "formal_hindi": {
+            "devanagari": "हिंसा",
+            "transliteration_simple": "hinsa",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दंगा",
+              "transliteration_simple": "danga",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फसाद",
+              "roman": "fasaad",
+              "kind": "everyday",
+              "note": "Common in spoken and news language for communal or public unrest."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चुनाव के बाद शहर में हिंसा फैल गई।",
+            "hindi_transliteration_simple": "chunav ke baad shahar mein hinsa phail gayi.",
+            "english": "Violence spread in the city after the election."
+          },
+          "usage_note": "Used for public unrest or group conflict; दंगा is more specific to riots."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

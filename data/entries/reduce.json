@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "8CCF59BE41AFE22F561BCD34A4",
+  "headword": "reduce",
+  "headword_norm": "reduce",
+  "tier": 2,
+  "freq_rank": 1868,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "660DE4D62159AEE33FB220A533",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "effc9d3fc32b91861d923641e0be94601ca3382903396b3f7c3104c111892376",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:45.678Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:reduce#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/reduce",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "reduce",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make something smaller in size, amount, or degree",
+          "formal_hindi": {
+            "devanagari": "कम करना",
+            "transliteration_simple": "kam karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घटाना",
+              "transliteration_simple": "ghatana",
+              "gender": null
+            },
+            {
+              "devanagari": "कटौती करना",
+              "transliteration_simple": "katauti karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कमी करना",
+              "roman": "kami karna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for lowering an amount."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने कीमतें कम कर दीं।",
+            "hindi_transliteration_simple": "kampani ne keematein kam kar deen.",
+            "english": "The company reduced the prices."
+          },
+          "usage_note": "The most general and widely used formal term for lowering size, amount, or degree."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to lose weight, especially intentionally",
+          "formal_hindi": {
+            "devanagari": "वज़न घटाना",
+            "transliteration_simple": "vazan ghatana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भार घटाना",
+              "transliteration_simple": "bhar ghatana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वज़न कम करना",
+              "roman": "vazan kam karna",
+              "kind": "everyday",
+              "note": "Very common in everyday health talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने संतुलित भोजन से वज़न घटाया।",
+            "hindi_transliteration_simple": "usne santulit bhojan se vazan ghataya.",
+            "english": "He lost weight through a balanced diet."
+          },
+          "usage_note": "Used for body weight; the everyday variant with 'कम करना' is equally natural."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

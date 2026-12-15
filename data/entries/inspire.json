@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "B156C82A9329EC76CDACCCB606",
+  "headword": "inspire",
+  "headword_norm": "inspire",
+  "tier": 2,
+  "freq_rank": 2297,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EF93688270356ADDCDFB6044FC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5ec9c86a42c40c3aab3c16de2e3a3ab2476cf354c467fd8d6d4720c2c5960a77",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:51:29.789Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:inspire#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/inspire",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "inspire",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to encourage or motivate someone to do something, especially something creative or ambitious",
+          "formal_hindi": {
+            "devanagari": "प्रेरित करना",
+            "transliteration_simple": "prerit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रेरणा देना",
+              "transliteration_simple": "prerna dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हौसला बढ़ाना",
+              "roman": "hausla badhana",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for boosting someone's morale."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षक ने विद्यार्थियों को नए विचारों के लिए प्रेरित किया।",
+            "hindi_transliteration_simple": "shikshak ne vidyarthiyon ko naye vicharon ke liye prerit kiya.",
+            "english": "The teacher inspired the students to pursue new ideas."
+          },
+          "usage_note": "Standard formal term for motivating or encouraging someone."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to be the cause of a feeling or reaction in someone",
+          "formal_hindi": {
+            "devanagari": "जगाना",
+            "transliteration_simple": "jagana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उत्पन्न करना",
+              "transliteration_simple": "utpann karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पैदा करना",
+              "roman": "paida karna",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for causing a feeling."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी कहानी ने सबके मन में साहस जगाया।",
+            "hindi_transliteration_simple": "uski kahani ne sabke man mein sahas jagaya.",
+            "english": "Her story inspired courage in everyone's heart."
+          },
+          "usage_note": "Used when something evokes a feeling or response in people."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

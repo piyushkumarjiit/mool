@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "3D80BB40AA447AE5C129543064",
+  "headword": "rain",
+  "headword_norm": "rain",
+  "tier": 2,
+  "freq_rank": 1963,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E4F219F1863E2CE6ACD1E822C4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6a646a293cd638f0c76722b9b151affbd3a37385f0394e9bf62b19972be72d7b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:46:21.906Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rain#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rain",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rain",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "water that falls from clouds in drops",
+          "formal_hindi": {
+            "devanagari": "वर्षा",
+            "transliteration_simple": "varsha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बारिश",
+              "transliteration_simple": "baarish",
+              "gender": "f"
+            },
+            {
+              "devanagari": "बरसात",
+              "transliteration_simple": "barsaat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बरखा",
+              "roman": "barkha",
+              "kind": "everyday",
+              "note": "Poetic and rural everyday word for rain."
+            },
+            {
+              "devanagari": "पावस",
+              "roman": "paavas",
+              "kind": "everyday",
+              "note": "Literary everyday word, often for the rainy season."
+            },
+            {
+              "devanagari": "मेह",
+              "roman": "meh",
+              "kind": "everyday",
+              "note": "Short everyday word used in rural speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आज सुबह से लगातार वर्षा हो रही है।",
+            "hindi_transliteration_simple": "aaj subah se lagatar varsha ho rahi hai.",
+            "english": "It has been raining continuously since this morning."
+          },
+          "usage_note": "वर्षा is the standard formal word; बारिश and बरसात are the most common spoken forms."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "for water to fall from the sky",
+          "formal_hindi": {
+            "devanagari": "बरसना",
+            "transliteration_simple": "barasna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पड़ना",
+              "roman": "padna",
+              "kind": "everyday",
+              "note": "Used in the everyday phrase बारिश पड़ना for rain falling."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बादल छाने लगे और वर्षा होने लगी।",
+            "hindi_transliteration_simple": "baadal chhaane lage aur varsha hone lagi.",
+            "english": "Clouds gathered and it began to rain."
+          },
+          "usage_note": "बरसना is the everyday verb for rain falling; formal prose often uses the noun phrase वर्षा होना."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

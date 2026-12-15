@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "4F1F7253F2431169A6B9B785A9",
+  "headword": "upset",
+  "headword_norm": "upset",
+  "tier": 2,
+  "freq_rank": 2415,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BCEEE9B58F196F455D095890C5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fde7fa901a9b8dd55d62fb95f04e4b3ad43497927411b078196de45b0f0cba59",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:17.068Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:upset#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/upset",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "upset",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "sad, worried, or unhappy because something bad has happened",
+          "formal_hindi": {
+            "devanagari": "अचैन",
+            "transliteration_simple": "achain",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुपशांत",
+              "transliteration_simple": "anupashant",
+              "gender": null
+            },
+            {
+              "devanagari": "अवसन्न",
+              "transliteration_simple": "avasann",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "परेशान",
+              "roman": "pareshaan",
+              "kind": "everyday",
+              "note": "The most common everyday word for being troubled or upset."
+            },
+            {
+              "devanagari": "उदास",
+              "roman": "udaas",
+              "kind": "everyday",
+              "note": "Used when the feeling is more sadness than worry."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "परीक्षा के परिणाम से वह बहुत अचैन है।",
+            "hindi_transliteration_simple": "pariksha ke parinaam se vah bahut achain hai.",
+            "english": "He is very upset about the exam results."
+          },
+          "usage_note": "Formal writing often prefers अचैन or अवसन्न; in speech परेशान dominates."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to make someone worried, unhappy, or disturbed",
+          "formal_hindi": {
+            "devanagari": "व्याकुल करना",
+            "transliteration_simple": "vyaakul karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अशांत करना",
+              "transliteration_simple": "ashant karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "परेशान करना",
+              "roman": "pareshaan karna",
+              "kind": "everyday",
+              "note": "Standard spoken way to say to upset someone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस खबर ने पूरे परिवार को व्याकुल कर दिया।",
+            "hindi_transliteration_simple": "is khabar ne poore parivaar ko vyaakul kar diya.",
+            "english": "This news upset the whole family."
+          },
+          "usage_note": "Used as a verb meaning to distress or disturb someone."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a surprising win by the side that was not expected to win",
+          "formal_hindi": {
+            "devanagari": "अप्रत्याशित विजय",
+            "transliteration_simple": "apratyaashit vijay",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चौंकाने वाली जीत",
+              "transliteration_simple": "chaunkaane vaali jeet",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उलटफेर",
+              "roman": "ulatfer",
+              "kind": "everyday",
+              "note": "Common in sports and election talk for an unexpected result."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "निचली रैंक वाली टीम की अप्रत्याशित विजय ने सबको चौंका दिया।",
+            "hindi_transliteration_simple": "nichli raink vaali team ki apratyaashit vijay ne sabko chaunka diya.",
+            "english": "The lower-ranked team's upset surprised everyone."
+          },
+          "usage_note": "In sports and elections, उलटफेर is the usual spoken term; formal prose uses अप्रत्याशित विजय."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

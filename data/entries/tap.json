@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "F1341F04B2FC430362D2AD7525",
+  "headword": "tap",
+  "headword_norm": "tap",
+  "tier": 2,
+  "freq_rank": 4414,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "174C8350313F266A56A52CDC1F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3aaf6c6712b91686a26bb7a3ad1827f8a2d0256339cecaa9ec99e600bcdc3a4b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:29:21.959Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tap#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tap",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tap",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a device, usually with a handle or spout, for controlling the flow of water or gas from a pipe",
+          "formal_hindi": {
+            "devanagari": "नल",
+            "transliteration_simple": "nal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टोंटी",
+              "transliteration_simple": "tonti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टैप",
+              "roman": "taip",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for beer taps or modern fittings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रसोई का नल बंद कर दो, पानी बह रहा है।",
+            "hindi_transliteration_simple": "rasoi ka nal band kar do, pani bah raha hai.",
+            "english": "Turn off the kitchen tap, water is running."
+          },
+          "usage_note": "The standard everyday word for a water tap; टोंटी is also common for the spout itself."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to strike lightly and quickly, often with a finger or a small object",
+          "formal_hindi": {
+            "devanagari": "खटखटाना",
+            "transliteration_simple": "khatkhatana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ठकठकाना",
+              "transliteration_simple": "thakthakana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टैप करना",
+              "roman": "taip karna",
+              "kind": "english_loan",
+              "note": "Very common in mobile and touchscreen contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने दरवाज़े पर हल्की खटखट की।",
+            "hindi_transliteration_simple": "usne darvaze par halki khatkhat ki.",
+            "english": "He gave a light tap on the door."
+          },
+          "usage_note": "Used for a light knocking or tapping action; for touchscreens, the loan phrase टैप करना is usual."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

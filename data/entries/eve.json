@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "entry_id": "133FD14818B31E683FEC69FB80",
+  "headword": "eve",
+  "headword_norm": "eve",
+  "tier": 2,
+  "freq_rank": 4076,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4335ACF86DD5915D52E1E3E5C3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e0287529488c02f920ebf62b0394e752d3ab300988ff262cd076d505feb371a5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:22:37.529Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:eve#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/eve",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "eve",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the evening or day immediately before a holiday or special event",
+          "formal_hindi": {
+            "devanagari": "पूर्वसंध्या",
+            "transliteration_simple": "poorvasandhya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संध्या",
+              "transliteration_simple": "sandhya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ईव",
+              "roman": "eve",
+              "kind": "english_loan",
+              "note": "Used in phrases like Christmas Eve in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "त्योहार की पूर्वसंध्या पर घर में दीप जलाए गए।",
+            "hindi_transliteration_simple": "tyohaar ki poorvasandhya par ghar mein deep jalaye gaye.",
+            "english": "Lamps were lit at home on the eve of the festival."
+          },
+          "usage_note": "Standard formal term for the evening or day before a festival or event."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the evening or night time",
+          "formal_hindi": {
+            "devanagari": "शाम",
+            "transliteration_simple": "shaam",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संध्या",
+              "transliteration_simple": "sandhya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ईव",
+              "roman": "eve",
+              "kind": "english_loan",
+              "note": "Occurs in literary or translated contexts for evening."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शाम होते ही बाजार में भीड़ बढ़ गई।",
+            "hindi_transliteration_simple": "shaam hote hi bazaar mein bheed badh gayi.",
+            "english": "As evening fell, the crowd in the market increased."
+          },
+          "usage_note": "Everyday formal word for evening; 'eve' in this sense is mostly literary in Hindi."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the moment just before something happens or is introduced",
+          "formal_hindi": {
+            "devanagari": "पूर्वसंध्या",
+            "transliteration_simple": "poorvasandhya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवसान",
+              "transliteration_simple": "avasaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "नए युग की पूर्वसंध्या पर देश में उत्साह था।",
+            "hindi_transliteration_simple": "naye yug ki poorvasandhya par desh mein utsaah tha.",
+            "english": "On the eve of a new era, there was excitement in the country."
+          },
+          "usage_note": "Used figuratively for the period immediately before a major change or event."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

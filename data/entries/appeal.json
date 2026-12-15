@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "entry_id": "FDC579E614E4A2ACB1E5DBBDBA",
+  "headword": "appeal",
+  "headword_norm": "appeal",
+  "tier": 2,
+  "freq_rank": 2089,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7E921952E4AA0372B0CB26AA6F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "31b4fb243b4012792fb021a3a3a51505635ce44ac3e2bca007d0a5c431943a57",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:48:08.715Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:appeal#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/appeal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "appeal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an earnest request for something, such as help or a favour",
+          "formal_hindi": {
+            "devanagari": "अनुरोध",
+            "transliteration_simple": "anurodh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रार्थना",
+              "transliteration_simple": "prarthana",
+              "gender": "f"
+            },
+            {
+              "devanagari": "विनती",
+              "transliteration_simple": "vinati",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गुजारिश",
+              "roman": "gujaarish",
+              "kind": "everyday",
+              "note": "Common in spoken requests, slightly polite and informal."
+            },
+            {
+              "devanagari": "अपील",
+              "roman": "apeel",
+              "kind": "everyday",
+              "note": "Often used for a public or emotional plea."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने सभी से शांति बनाए रखने का अनुरोध किया।",
+            "hindi_transliteration_simple": "usne sabhi se shaanti banaye rakhne ka anurodh kiya.",
+            "english": "He made a request to everyone to maintain peace."
+          },
+          "usage_note": "The standard formal word for a polite or earnest request."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a formal request asking a higher court to review and change a lower court's decision",
+          "formal_hindi": {
+            "devanagari": "अपील",
+            "transliteration_simple": "apeel",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पुनर्विचार याचिका",
+              "transliteration_simple": "punarvichaar yaachika",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "दोषी ने उच्च न्यायालय में अपील दायर की।",
+            "hindi_transliteration_simple": "doshee ne uchch nyayalay mein apeel daayar ki.",
+            "english": "The convict filed an appeal in the high court."
+          },
+          "usage_note": "Standard legal term for a review request to a higher court."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the quality of being attractive or interesting to people",
+          "formal_hindi": {
+            "devanagari": "आकर्षण",
+            "transliteration_simple": "aakarshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लुभाव",
+              "transliteration_simple": "lubhaav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "इस पुराने बाजार का अपना अलग आकर्षण है।",
+            "hindi_transliteration_simple": "is puraane baazaar ka apna alag aakarshan hai.",
+            "english": "This old market has its own special appeal."
+          },
+          "usage_note": "Used for the charm or pull that something has on people."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

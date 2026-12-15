@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "A00E069A0CE67523F00ABA66F6",
+  "headword": "behaviour",
+  "headword_norm": "behaviour",
+  "tier": 2,
+  "freq_rank": 3789,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "72E4A6CF856EB7E9EAF123632D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5186291c3ceeedfcfa386bdc2bdf6af053deedee808cf4fb4c2a36e0d8fc8349",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:17:13.052Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:behaviour#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/behaviour",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "behaviour",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the way a person or animal acts or conducts themselves",
+          "formal_hindi": {
+            "devanagari": "आचरण",
+            "transliteration_simple": "aacharan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "व्यवहार",
+              "transliteration_simple": "vyavhaar",
+              "gender": "m"
+            },
+            {
+              "devanagari": "चरित्र",
+              "transliteration_simple": "charitra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बर्ताव",
+              "roman": "bartaav",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for someone's manner toward others."
+            },
+            {
+              "devanagari": "चाल-चलन",
+              "roman": "chaal-chalan",
+              "kind": "everyday",
+              "note": "Everyday phrase for general conduct or habits."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षक ने विद्यार्थी के आचरण की प्रशंसा की।",
+            "hindi_transliteration_simple": "shikshak ne vidyarthi ke aacharan ki prashansa ki.",
+            "english": "The teacher praised the student's behaviour."
+          },
+          "usage_note": "Standard formal term for conduct or manner of behaving; 'व्यवहार' is equally common in formal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the way a machine, substance, or system acts under particular conditions",
+          "formal_hindi": {
+            "devanagari": "व्यवहार",
+            "transliteration_simple": "vyavhaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कार्यप्रणाली",
+              "transliteration_simple": "karyapranali",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बर्ताव",
+              "roman": "bartaav",
+              "kind": "everyday",
+              "note": "Used informally for how a thing or person responds."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गर्मी में इस धातु का व्यवहार बदल जाता है।",
+            "hindi_transliteration_simple": "garmi mein is dhatu ka vyavhaar badal jata hai.",
+            "english": "The behaviour of this metal changes in heat."
+          },
+          "usage_note": "Used for the observed response or functioning of objects and systems; 'कार्यप्रणाली' is more technical."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "BEC89C47330F4705734040B0EF",
+  "headword": "poll",
+  "headword_norm": "poll",
+  "tier": 2,
+  "freq_rank": 3892,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7873720C3D1F8098E4B99951A2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "05238e8eaa9e4e683a0e0b7825a08d956e9c1c0f9847e5154e78df8a1e01169d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:19:04.378Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:poll#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/poll",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "poll",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a survey of people's opinions, often analyzed statistically",
+          "formal_hindi": {
+            "devanagari": "मतगणना",
+            "transliteration_simple": "matganana",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मत गणना",
+              "transliteration_simple": "mat ganana",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पोल",
+              "roman": "poll",
+              "kind": "english_loan",
+              "note": "Common in media and urban speech for opinion polls."
+            },
+            {
+              "devanagari": "सर्वे",
+              "roman": "sarve",
+              "kind": "english_loan",
+              "note": "Everyday shorthand for a survey, especially in news."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समाचार पत्र ने चुनाव से पहले जनमत की मतगणना कराई।",
+            "hindi_transliteration_simple": "samachar patra ne chunav se pahle janmat ki matganana karai.",
+            "english": "The newspaper commissioned an opinion poll before the election."
+          },
+          "usage_note": "Used for opinion surveys; in formal Hindi, मतगणना is the standard term, while पोल is common in media contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a formal vote to find out the most popular choice",
+          "formal_hindi": {
+            "devanagari": "मतदान",
+            "transliteration_simple": "matdan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मतगणना",
+              "transliteration_simple": "matganana",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वोटिंग",
+              "roman": "voting",
+              "kind": "english_loan",
+              "note": "Common in informal speech for the act of voting."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कक्षा में नए नेता के लिए मतदान हुआ।",
+            "hindi_transliteration_simple": "kaksha mein naye neta ke liye matdan hua.",
+            "english": "A vote was held in the class for the new leader."
+          },
+          "usage_note": "Refers to the voting event itself; मतदान is the standard formal term."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the total number of votes recorded",
+          "formal_hindi": {
+            "devanagari": "मतगणना",
+            "transliteration_simple": "matganana",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मत गणना",
+              "transliteration_simple": "mat ganana",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पोल",
+              "roman": "poll",
+              "kind": "english_loan",
+              "note": "Used in news for the vote count or result."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चुनाव के बाद मतगणना का परिणाम घोषित किया गया।",
+            "hindi_transliteration_simple": "chunav ke baad matganana ka parinam ghoshit kiya gaya.",
+            "english": "After the election, the poll result was announced."
+          },
+          "usage_note": "Used for the count or result of votes; मतगणना is the standard formal term."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

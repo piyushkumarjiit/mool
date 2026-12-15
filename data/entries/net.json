@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "238411857628C41027A94892D3",
+  "headword": "net",
+  "headword_norm": "net",
+  "tier": 2,
+  "freq_rank": 1753,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0E9518BE87D00A9E66D7D94A10",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "737efd550e3307f09367b7bf5de34cf3c6bf24823cd140f0149507e052fe1422",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:42:44.348Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:net#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/net",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "net",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a mesh of string or rope used for catching fish or other things",
+          "formal_hindi": {
+            "devanagari": "जाल",
+            "transliteration_simple": "jaal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जाली",
+              "transliteration_simple": "jaali",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नेट",
+              "roman": "net",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for sports or fishing gear."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मछुआरे ने नदी में जाल डाला।",
+            "hindi_transliteration_simple": "machhuare ne nadi mein jaal daala.",
+            "english": "The fisherman cast a net into the river."
+          },
+          "usage_note": "The standard everyday word for a fishing or trapping net."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the internet",
+          "formal_hindi": {
+            "devanagari": "अंतरजाल",
+            "transliteration_simple": "antarjaal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इंटरनेट",
+              "transliteration_simple": "internet",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नेट",
+              "roman": "net",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech for the internet."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अंतरजाल पर जानकारी खोजी।",
+            "hindi_transliteration_simple": "usne antarjaal par jaankari khoji.",
+            "english": "He searched for information on the internet."
+          },
+          "usage_note": "Used for the internet; अंतरजाल is the formal Hindi term, while इंटरनेट is also standard."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

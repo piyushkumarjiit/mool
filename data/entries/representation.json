@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "0B6B18C80EFF3A38972927192A",
+  "headword": "representation",
+  "headword_norm": "representation",
+  "tier": 2,
+  "freq_rank": 3966,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "13DC5F6CDBA44E565F16693533",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "79eea00b7b67d4b079c78e09f1eec7c8f783f53302563f15a612aaaf68ab697a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:20:28.351Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:representation#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/representation",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "representation",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of speaking or acting on behalf of someone or something",
+          "formal_hindi": {
+            "devanagari": "प्रतिनिधित्व",
+            "transliteration_simple": "pratinidhitv",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "प्रतिनिधि",
+              "roman": "pratinidhi",
+              "kind": "everyday",
+              "note": "Commonly used for a person who represents others."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संसद में उनका प्रतिनिधित्व एक अनुभवी नेता कर रहे हैं।",
+            "hindi_transliteration_simple": "sansad mein unka pratinidhitv ek anubhavi neta kar rahe hain.",
+            "english": "An experienced leader is representing them in parliament."
+          },
+          "usage_note": "Standard formal term for representation in public or official contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a depiction or portrayal of someone or something in art, media, or writing",
+          "formal_hindi": {
+            "devanagari": "चित्रण",
+            "transliteration_simple": "chitran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रतिरूपण",
+              "transliteration_simple": "pratirupan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रस्तुतीकरण",
+              "roman": "prastutikaran",
+              "kind": "everyday",
+              "note": "Often used for how something is presented in media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस चित्र में गाँव के जीवन का सुंदर चित्रण है।",
+            "hindi_transliteration_simple": "is chitra mein gaanv ke jeevan ka sundar chitran hai.",
+            "english": "This painting gives a beautiful portrayal of village life."
+          },
+          "usage_note": "Used for artistic or media depiction; चित्रण is the most natural formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "ACBB36B5830AEC7308EC0C8811",
+  "headword": "planet",
+  "headword_norm": "planet",
+  "tier": 2,
+  "freq_rank": 2070,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "54EE0DBF703BB11D76E073590F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "94815b6b6ac5f23e07d2bcc1d82bd5a5854dba3e65ea6dec5996f0b8675b0d63",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:58.535Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:planet#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/planet",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "planet",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large round body in space that moves around a star, such as Earth or Mars",
+          "formal_hindi": {
+            "devanagari": "ग्रह",
+            "transliteration_simple": "grah",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खग",
+              "transliteration_simple": "khag",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्लैनेट",
+              "roman": "planet",
+              "kind": "english_loan",
+              "note": "Occasionally used in casual speech, especially by younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बृहस्पति सौरमंडल का सबसे बड़ा ग्रह है।",
+            "hindi_transliteration_simple": "brihaspati saurmandal ka sabse bada grah hai.",
+            "english": "Jupiter is the largest planet in the solar system."
+          },
+          "usage_note": "The standard everyday Hindi term for a planet; 'खग' is a more literary alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

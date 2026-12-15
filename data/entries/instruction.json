@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "1C09DD56902CD7006E3A94CC74",
+  "headword": "instruction",
+  "headword_norm": "instruction",
+  "tier": 2,
+  "freq_rank": 3746,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "22F8124752DF54EBA2B1853DDB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7f7c6b0703e0f2a0bf8bb720a5ad4ac3b97e98210e8ccbfe3aa37b4eeeb28530",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:16:15.348Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:instruction#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/instruction",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "instruction",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a direction or order telling someone what to do",
+          "formal_hindi": {
+            "devanagari": "निर्देश",
+            "transliteration_simple": "nirdesh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुदेश",
+              "transliteration_simple": "anudesh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हिदायत",
+              "roman": "hidayat",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a firm instruction or warning."
+            },
+            {
+              "devanagari": "इंस्ट्रक्शन",
+              "roman": "instruction",
+              "kind": "english_loan",
+              "note": "Frequent in urban speech, especially for technical or formal directions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अध्यापक ने विद्यार्थियों को स्पष्ट निर्देश दिए।",
+            "hindi_transliteration_simple": "adhyapak ne vidyarthiyon ko spasht nirdesh diye.",
+            "english": "The teacher gave the students clear instructions."
+          },
+          "usage_note": "The standard formal term for an instruction or direction; अनुदेश is a close formal synonym."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a set of directions for using a product or service",
+          "formal_hindi": {
+            "devanagari": "निर्देश",
+            "transliteration_simple": "nirdesh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुदेश",
+              "transliteration_simple": "anudesh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंस्ट्रक्शन",
+              "roman": "instruction",
+              "kind": "english_loan",
+              "note": "Very common for product manuals and device directions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नए उपकरण के साथ दिए गए निर्देश ध्यान से पढ़ें।",
+            "hindi_transliteration_simple": "naye upkaran ke saath diye gaye nirdesh dhyan se padhen.",
+            "english": "Read the instructions supplied with the new device carefully."
+          },
+          "usage_note": "Used in the plural for written directions accompanying a product."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

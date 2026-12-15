@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "6AA67635DA8BF000C4CD78A75A",
+  "headword": "tissue",
+  "headword_norm": "tissue",
+  "tier": 2,
+  "freq_rank": 4115,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E2A70D75FB6BB2EF140F7D93B8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5e5951ee13768c2f0788f647dd19979db5e0cd1ac15278281886bd866dec8f60",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:23:28.816Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tissue#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tissue",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tissue",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a soft, absorbent paper used for wiping or wrapping",
+          "formal_hindi": {
+            "devanagari": "ऊतक",
+            "transliteration_simple": "ootak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "टिशू",
+              "roman": "tishu",
+              "kind": "english_loan",
+              "note": "Everyday spoken form, especially for facial tissues."
+            },
+            {
+              "devanagari": "रुमाल",
+              "roman": "rumaal",
+              "kind": "everyday",
+              "note": "Used loosely for a handkerchief or tissue in casual speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मेज़ पर गिरा पानी ऊतक से पोंछा।",
+            "hindi_transliteration_simple": "usne mez par gira paani ootak se ponchha.",
+            "english": "She wiped the spilled water on the table with a tissue."
+          },
+          "usage_note": "ऊतक is the standard formal term for tissue paper; टिशू is the common spoken loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a group of similar cells that perform a particular function in a living body",
+          "formal_hindi": {
+            "devanagari": "ऊतक",
+            "transliteration_simple": "ootak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "टिशू",
+              "roman": "tishu",
+              "kind": "english_loan",
+              "note": "Common in informal health and biology talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चिकित्सक ने कहा कि मांसपेशी ऊतक में सूजन है।",
+            "hindi_transliteration_simple": "chikitsak ne kaha ki maanspeshi ootak mein soojan hai.",
+            "english": "The doctor said there is swelling in the muscle tissue."
+          },
+          "usage_note": "Standard biological term; the same formal word ऊतक is used for both paper and body tissue."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

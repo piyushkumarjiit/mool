@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "3E34BA5BAC646C4AB640427B6C",
+  "headword": "exercise",
+  "headword_norm": "exercise",
+  "tier": 2,
+  "freq_rank": 2057,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "179622EF107FAF47B43B9B11EF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fe6d05796eac0545b4d863e154117473e9842b2c4db8c87318288eb291b9b0f2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:48.491Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:exercise#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/exercise",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "exercise",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "physical activity done to stay fit and healthy",
+          "formal_hindi": {
+            "devanagari": "व्यायाम",
+            "transliteration_simple": "vyaayam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कसरत",
+              "transliteration_simple": "kasarat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वर्ज़िश",
+              "roman": "varzish",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, especially in northern India."
+            },
+            {
+              "devanagari": "एक्सरसाइज़",
+              "roman": "exercise",
+              "kind": "english_loan",
+              "note": "Frequently used in urban gym and fitness contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "स्वस्थ रहने के लिए प्रतिदिन व्यायाम करना चाहिए।",
+            "hindi_transliteration_simple": "svasth rehne ke liye pratidin vyaayam karna chahiye.",
+            "english": "One should exercise daily to stay healthy."
+          },
+          "usage_note": "Standard formal term for physical exercise; कसरत is a common everyday alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a task or activity practiced to develop a skill",
+          "formal_hindi": {
+            "devanagari": "अभ्यास",
+            "transliteration_simple": "abhyaas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुशीलन",
+              "transliteration_simple": "anushilan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रैक्टिस",
+              "roman": "practice",
+              "kind": "english_loan",
+              "note": "Very common in spoken Hindi for repeated practice."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गणित के अभ्यास से समस्या हल करना आसान होता है।",
+            "hindi_transliteration_simple": "ganit ke abhyaas se samasya hal karna aasan hota hai.",
+            "english": "Practicing mathematics makes problem-solving easier."
+          },
+          "usage_note": "Used for exercises in learning or skill practice, such as textbook exercises."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

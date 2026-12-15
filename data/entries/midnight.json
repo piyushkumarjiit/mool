@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "0A1532173DA0C68C0AA564EC8B",
+  "headword": "midnight",
+  "headword_norm": "midnight",
+  "tier": 2,
+  "freq_rank": 4172,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FA7F428EECD1DED466FE9BCBC2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "64d79b7105e34cd28451546fd3ab175bfc3d7e32fbdd68752541fa1e45c4b14f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:24:37.357Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:midnight#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/midnight",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "midnight",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the middle of the night, especially twelve o'clock at night",
+          "formal_hindi": {
+            "devanagari": "मध्यरात्रि",
+            "transliteration_simple": "madhyaratri",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अर्धरात्रि",
+              "transliteration_simple": "ardharatri",
+              "gender": "f"
+            },
+            {
+              "devanagari": "अधरात",
+              "transliteration_simple": "adharat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आधी रात",
+              "roman": "aadhi raat",
+              "kind": "everyday",
+              "note": "The most common spoken way to say midnight."
+            },
+            {
+              "devanagari": "मध्य रात्रि",
+              "roman": "madhya ratri",
+              "kind": "everyday",
+              "note": "Spaced variant often seen in news and formal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रेलगाड़ी मध्यरात्रि के बाद स्टेशन पहुँची।",
+            "hindi_transliteration_simple": "relgaadi madhyaratri ke baad station pahunchi.",
+            "english": "The train reached the station after midnight."
+          },
+          "usage_note": "Standard formal term for the middle of the night; common in news, announcements, and written Hindi."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

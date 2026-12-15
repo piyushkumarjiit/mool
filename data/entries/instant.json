@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "DC408D23B29265AC50CCF521FB",
+  "headword": "instant",
+  "headword_norm": "instant",
+  "tier": 2,
+  "freq_rank": 3947,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2A49988347A6938B8F27CDE573",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fbecdeddc2d9173ff56f471823397d1d79bad4576aed172c358b44a4e8091b53",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:20:12.010Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:instant#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/instant",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "instant",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a very short period of time; a moment",
+          "formal_hindi": {
+            "devanagari": "पल",
+            "transliteration_simple": "pal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क्षण",
+              "transliteration_simple": "kshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दम",
+              "roman": "dam",
+              "kind": "everyday",
+              "note": "Common in spoken phrases like 'ek dam' for a brief moment."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "एक पल रुको, मैं अभी आता हूँ।",
+            "hindi_transliteration_simple": "ek pal ruko, main abhi aata hoon.",
+            "english": "Wait a moment, I am coming right now."
+          },
+          "usage_note": "Standard everyday noun for a brief moment; 'क्षण' is a more formal synonym."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "pre-processed to reduce preparation time, especially of food or drink",
+          "formal_hindi": {
+            "devanagari": "तत्काल",
+            "transliteration_simple": "tatkaal",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तुरंत",
+              "transliteration_simple": "turant",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंस्टेंट",
+              "roman": "instant",
+              "kind": "english_loan",
+              "note": "Widely used for instant coffee and packaged foods."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह तत्काल कॉफी पानी में जल्दी घुल जाती है।",
+            "hindi_transliteration_simple": "yah tatkaal coffee paani mein jaldi ghul jaati hai.",
+            "english": "This instant coffee dissolves quickly in water."
+          },
+          "usage_note": "Used attributively for quick-preparation products; the loanword 'इंस्टेंट' is also common."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

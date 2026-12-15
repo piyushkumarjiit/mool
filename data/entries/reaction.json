@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "2297AD8E7FC0FC6EA953F8E737",
+  "headword": "reaction",
+  "headword_norm": "reaction",
+  "tier": 2,
+  "freq_rank": 1867,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "81F69F16024A027C73CBF60995",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "56a18a3731cd0375ef09ec361eccb492e6a39d6cb9794bc916fbbe6a48a09f62",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:42.300Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:reaction#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/reaction",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "reaction",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a response to something that has happened or been said",
+          "formal_hindi": {
+            "devanagari": "प्रतिक्रिया",
+            "transliteration_simple": "pratikriya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभिक्रिया",
+              "transliteration_simple": "abhikriya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिएक्शन",
+              "roman": "riaction",
+              "kind": "english_loan",
+              "note": "Very common in casual speech, especially for people's responses."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बात पर सबकी प्रतिक्रिया अलग थी।",
+            "hindi_transliteration_simple": "uski baat par sabki pratikriya alag thi.",
+            "english": "Everyone's reaction to what he said was different."
+          },
+          "usage_note": "The standard everyday word for a response to an event or remark."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a process in chemistry in which substances change into new substances",
+          "formal_hindi": {
+            "devanagari": "अभिक्रिया",
+            "transliteration_simple": "abhikriya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रासायनिक अभिक्रिया",
+              "transliteration_simple": "rasayanik abhikriya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिएक्शन",
+              "roman": "riaction",
+              "kind": "english_loan",
+              "note": "Used by students and in labs alongside the Hindi term."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दो पदार्थों की अभिक्रिया से नया पदार्थ बना।",
+            "hindi_transliteration_simple": "do padarthon ki abhikriya se naya padarth bana.",
+            "english": "A new substance formed from the reaction of two substances."
+          },
+          "usage_note": "Standard school and science term; प्रतिक्रिया is generally avoided here to keep the chemical sense distinct."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

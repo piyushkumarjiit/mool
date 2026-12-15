@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "entry_id": "8F6ED7F1FFFEF6843148AC7698",
+  "headword": "hip",
+  "headword_norm": "hip",
+  "tier": 2,
+  "freq_rank": 3172,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "355272F4C0AC74DD81D3B9710B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0e45f6c9ac6ad64bbce5e2015c23024edd837e3ea672c4dcb5d0be869fff958d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:06:25.716Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hip#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/hip",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "hip",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the side of the body below the waist, where the leg joins the pelvis",
+          "formal_hindi": {
+            "devanagari": "कूल्हा",
+            "transliteration_simple": "koolha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "हिप",
+              "roman": "hip",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially in fitness and medical contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके दाहिने कूल्हे में दर्द है।",
+            "hindi_transliteration_simple": "uske dahine koolhe mein dard hai.",
+            "english": "He has pain in his right hip."
+          },
+          "usage_note": "Standard everyday term for the body part; the loanword is also widely understood."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

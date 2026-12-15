@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "ECE0DE32A9CC915ED909CE63D7",
+  "headword": "lucky",
+  "headword_norm": "lucky",
+  "tier": 2,
+  "freq_rank": 1720,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9592DE224DAB6BE0BAE02CE135",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cf1a32aa95ae85e16061c5c853bfedc99ed02909a0b0a411557f530146a7cdd7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:42:24.095Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:lucky#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/lucky",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "lucky",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "having or bringing good fortune; fortunate",
+          "formal_hindi": {
+            "devanagari": "भाग्यशाली",
+            "transliteration_simple": "bhagyashali",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भाग्यवान",
+              "transliteration_simple": "bhagyavan",
+              "gender": null
+            },
+            {
+              "devanagari": "सौभाग्यशाली",
+              "transliteration_simple": "saubhagyashali",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़ुशक़िस्मत",
+              "roman": "khushkismat",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi, especially in informal conversation."
+            },
+            {
+              "devanagari": "नसीब वाला",
+              "roman": "naseeb wala",
+              "kind": "everyday",
+              "note": "Colloquial phrase often used for a person who is fortunate."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह भाग्यशाली है कि उसे अच्छा अवसर मिला।",
+            "hindi_transliteration_simple": "vah bhagyashali hai ki use achha avsar mila.",
+            "english": "He is lucky to have received a good opportunity."
+          },
+          "usage_note": "Standard formal adjective for a person who is fortunate; common in both speech and writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "bringing or resulting in good fortune",
+          "formal_hindi": {
+            "devanagari": "शुभ",
+            "transliteration_simple": "shubh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मंगलकारी",
+              "transliteration_simple": "mangalkari",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लकी",
+              "roman": "lucky",
+              "kind": "english_loan",
+              "note": "English loanword used informally, especially for lucky charms or numbers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह शुभ अवसर सबके लिए लाभदायक सिद्ध हुआ।",
+            "hindi_transliteration_simple": "yah shubh avsar sabke liye labhdayak siddh hua.",
+            "english": "This lucky occasion proved beneficial for everyone."
+          },
+          "usage_note": "Used for things, occasions, or numbers believed to bring good fortune."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

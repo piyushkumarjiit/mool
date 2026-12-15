@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "BD2714E8FD671E738C05C46943",
+  "headword": "mike",
+  "headword_norm": "mike",
+  "tier": 2,
+  "freq_rank": 1619,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6B4BF07F9AE1917C57614B55C1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "25a5ecef383ee989da8b7d58e538910cb7e10cc60273449cf9c53c41502e859d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:40:46.800Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mike#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mike",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mike",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a device that converts sound into an electrical signal for recording or amplification; a microphone",
+          "formal_hindi": {
+            "devanagari": "माइक्रोफोन",
+            "transliteration_simple": "maikrophon",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ध्वनिग्राही",
+              "transliteration_simple": "dhvanigraahi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "माइक",
+              "roman": "maik",
+              "kind": "english_loan",
+              "note": "Short informal form, very common in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मंच पर बोलने से पहले उसने माइक्रोफोन ठीक किया।",
+            "hindi_transliteration_simple": "manch par bolne se pehle usne maikrophon theek kiya.",
+            "english": "He adjusted the microphone before speaking on stage."
+          },
+          "usage_note": "Standard term for the sound device; the short form 'mike' is informal English."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

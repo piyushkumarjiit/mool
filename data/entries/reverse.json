@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "876F33D89FF25EA8C6435B62A3",
+  "headword": "reverse",
+  "headword_norm": "reverse",
+  "tier": 2,
+  "freq_rank": 3768,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6F39FE91D6F0A5B4A21985CA17",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5f8398b4687d44539b86deb8f5bcf2bb8b5e6a439527f4c83bdadc4a516d73d8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:16:41.599Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:reverse#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/reverse",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "reverse",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "going or pointing in the opposite direction",
+          "formal_hindi": {
+            "devanagari": "उल्टा",
+            "transliteration_simple": "ulta",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विपरीत",
+              "transliteration_simple": "vipreet",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिवर्स",
+              "roman": "reverse",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for vehicle gear."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाड़ी को उल्टी दिशा में मोड़ना मना है।",
+            "hindi_transliteration_simple": "gaadi ko ulti disha mein modna mana hai.",
+            "english": "Turning the vehicle in the reverse direction is prohibited."
+          },
+          "usage_note": "Used for direction, order, or orientation opposite to the usual one."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the gear or setting that makes a vehicle move backward",
+          "formal_hindi": {
+            "devanagari": "पश्च गियर",
+            "transliteration_simple": "pashch giyar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "रिवर्स",
+              "roman": "reverse",
+              "kind": "english_loan",
+              "note": "Everyday term among drivers and in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने गाड़ी को पश्च गियर में डाला।",
+            "hindi_transliteration_simple": "usne gaadi ko pashch giyar mein dala.",
+            "english": "He put the vehicle into reverse gear."
+          },
+          "usage_note": "Refers to the backward-motion gear in a vehicle."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to turn something the opposite way or undo a decision",
+          "formal_hindi": {
+            "devanagari": "पलटना",
+            "transliteration_simple": "palatna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उलटना",
+              "transliteration_simple": "ulatna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिवर्स करना",
+              "roman": "reverse karna",
+              "kind": "english_loan",
+              "note": "Common in urban and official contexts for reversing a decision."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "न्यायालय ने पिछला आदेश पलट दिया।",
+            "hindi_transliteration_simple": "nyayalay ne pichhla aadesh palat diya.",
+            "english": "The court reversed the earlier order."
+          },
+          "usage_note": "Used for reversing a decision, order, or physical direction."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

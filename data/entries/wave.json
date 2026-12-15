@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "54804BE62C4A6AED8CCC87C699",
+  "headword": "wave",
+  "headword_norm": "wave",
+  "tier": 2,
+  "freq_rank": 2368,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C8D5F4A0340F70A0C0F64A5E7C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "58218acbd11d46b4157dcbd1a7c593709184e71f138534147ebf9c555a3e7230",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:52:47.517Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:wave#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/wave",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "wave",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a raised ridge of water moving across the surface of the sea or a lake",
+          "formal_hindi": {
+            "devanagari": "तरंग",
+            "transliteration_simple": "tarang",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लहर",
+              "transliteration_simple": "lahar",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऊर्मि",
+              "roman": "urmi",
+              "kind": "everyday",
+              "note": "Poetic and literary, used for gentle waves."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समुद्र की ऊँची तरंगें किनारे से टकरा रही थीं।",
+            "hindi_transliteration_simple": "samudra ki unchi tarangen kinare se takra rahi thin.",
+            "english": "The high waves of the sea were striking the shore."
+          },
+          "usage_note": "Standard everyday word for a water wave; लहर is equally common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to move the hand back and forth, especially in greeting or to signal someone",
+          "formal_hindi": {
+            "devanagari": "हाथ हिलाना",
+            "transliteration_simple": "haath hilana",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "इशारा करना",
+              "roman": "ishara karna",
+              "kind": "everyday",
+              "note": "Common for signaling or beckoning with the hand."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने दूर से अपने मित्र को हाथ हिलाकर बुलाया।",
+            "hindi_transliteration_simple": "usne door se apne mitra ko haath hilakar bulaya.",
+            "english": "She waved her hand from afar to call her friend."
+          },
+          "usage_note": "Natural verb phrase for waving the hand; no single formal verb is standard."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

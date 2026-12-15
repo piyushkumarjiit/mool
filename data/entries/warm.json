@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "A92CEFFD9F40F7AD0645B35644",
+  "headword": "warm",
+  "headword_norm": "warm",
+  "tier": 2,
+  "freq_rank": 1975,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F3404FFB4D9EC6364EC66F2D0A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "bc438b1eda5833c3c842d456625d30658c990463651efbd3ef598300e9f9b1ca",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:46:30.472Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:warm#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/warm",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "warm",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "having a moderately high temperature, often in a pleasant way",
+          "formal_hindi": {
+            "devanagari": "गरम",
+            "transliteration_simple": "garam",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गर्म",
+              "transliteration_simple": "garm",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तप्त",
+              "roman": "tapt",
+              "kind": "everyday",
+              "note": "More literary; usually suggests intense heat rather than mild warmth."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सुबह की गरम चाय मन को शांत करती है।",
+            "hindi_transliteration_simple": "subah ki garam chai man ko shaant karti hai.",
+            "english": "A warm cup of morning tea calms the mind."
+          },
+          "usage_note": "The everyday adjective for mild to moderate heat; used for food, drinks, weather, and clothing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "friendly, affectionate, and welcoming in manner",
+          "formal_hindi": {
+            "devanagari": "स्नेही",
+            "transliteration_simple": "snehi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सनेही",
+              "transliteration_simple": "sanehi",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गरम",
+              "roman": "garam",
+              "kind": "everyday",
+              "note": "Colloquially used for a hearty, friendly welcome, as in a warm reception."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उनका स्नेही स्वभाव सबको प्रिय है।",
+            "hindi_transliteration_simple": "unka snehi svabhav sabko priya hai.",
+            "english": "His warm nature is dear to everyone."
+          },
+          "usage_note": "Used for people, greetings, and hospitality; distinct from the temperature sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

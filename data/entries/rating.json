@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "380D92E975B0B4F0AEE1882E2F",
+  "headword": "rating",
+  "headword_norm": "rating",
+  "tier": 2,
+  "freq_rank": 3263,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2399C0F4B6058A8E22C3AD0A79",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ff715ffa1eeae6488ddb515fa24e51a11398506cf1f7e228c28dafccc4df473a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:07:55.487Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:rating#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/rating",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "rating",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a score or grade given to something to show how good it is",
+          "formal_hindi": {
+            "devanagari": "मूल्यांकन",
+            "transliteration_simple": "mulyankan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंकन",
+              "transliteration_simple": "ankan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेटिंग",
+              "roman": "rating",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech, especially for films, products, and apps."
+            },
+            {
+              "devanagari": "अंक",
+              "roman": "ank",
+              "kind": "everyday",
+              "note": "Used when talking about the score itself, as in marks or points."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस चलचित्र को दर्शकों से अच्छा मूल्यांकन मिला।",
+            "hindi_transliteration_simple": "is chalachitra ko darshakon se achha mulyankan mila.",
+            "english": "This film received a good rating from the audience."
+          },
+          "usage_note": "मूल्यांकन is the standard formal word for an evaluation or score; रेटिंग is the usual spoken loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a level or position on a scale, such as a credit or popularity ranking",
+          "formal_hindi": {
+            "devanagari": "श्रेणी",
+            "transliteration_simple": "shreni",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्तर",
+              "transliteration_simple": "star",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेटिंग",
+              "roman": "rating",
+              "kind": "english_loan",
+              "note": "Common for credit ratings, popularity ratings, and similar rankings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उस कंपनी की साख श्रेणी पिछले वर्ष सुधरी।",
+            "hindi_transliteration_simple": "us kampani ki sakh shreni pichhle varsh sudhri.",
+            "english": "That company's credit rating improved last year."
+          },
+          "usage_note": "Use श्रेणी or स्तर when rating means a rank or level on a scale rather than a numerical score."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

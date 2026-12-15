@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "D41F4D518420A8EC42CBB855A0",
+  "headword": "tie",
+  "headword_norm": "tie",
+  "tier": 2,
+  "freq_rank": 2907,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D164B30AF23CD2D020ADC49E18",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3fdc12907304f4bc6cc5a63da37196dbb46597988328171dce8aa31eb2e35263",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:26.245Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tie#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tie",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tie",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a strip of cloth worn around the neck and knotted at the front, especially with a shirt",
+          "formal_hindi": {
+            "devanagari": "टाई",
+            "transliteration_simple": "taai",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गलबंध",
+              "transliteration_simple": "galbandh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नेकटाई",
+              "roman": "nektai",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने कार्यालय के लिए नीली टाई पहनी।",
+            "hindi_transliteration_simple": "usne karyalay ke liye nili taai pahni.",
+            "english": "He wore a blue tie to the office."
+          },
+          "usage_note": "The naturalized loanword टाई is the standard everyday term; गलबंध is a formal literary alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a knot or fastening made by looping and pulling string, rope, or cloth",
+          "formal_hindi": {
+            "devanagari": "गाँठ",
+            "transliteration_simple": "gaanth",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बंधन",
+              "transliteration_simple": "bandhan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टाई",
+              "roman": "taai",
+              "kind": "english_loan",
+              "note": "Used for a tied fastening in sports and everyday contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रस्सी में मजबूत गाँठ लगाओ।",
+            "hindi_transliteration_simple": "rassi mein majboot gaanth lagao.",
+            "english": "Make a strong knot in the rope."
+          },
+          "usage_note": "गाँठ is the ordinary word for a knot; बंधन is more formal and abstract."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a result in which two sides or competitors finish with equal scores",
+          "formal_hindi": {
+            "devanagari": "बराबरी",
+            "transliteration_simple": "baraabari",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समानता",
+              "transliteration_simple": "samaanata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टाई",
+              "roman": "taai",
+              "kind": "english_loan",
+              "note": "Very common in sports commentary and match reports."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैच बराबरी पर समाप्त हुआ।",
+            "hindi_transliteration_simple": "match baraabari par samaapt hua.",
+            "english": "The match ended in a tie."
+          },
+          "usage_note": "बराबरी is the standard formal term for an equal-score result; टाई is common in sports usage."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

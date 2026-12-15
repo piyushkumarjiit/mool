@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "9E1D8A82C428C204BFD5B5B2EF",
+  "headword": "childhood",
+  "headword_norm": "childhood",
+  "tier": 2,
+  "freq_rank": 2868,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D59591CE60A6F8F22761684A15",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6d1d74624fb1b822b2940bc581e50f5229172eef480afd0e6ac7f477439660c9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:01:41.997Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:childhood#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/childhood",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "childhood",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the period of life when someone is a child, before adolescence",
+          "formal_hindi": {
+            "devanagari": "बचपन",
+            "transliteration_simple": "bachpan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बाल्यकाल",
+              "transliteration_simple": "balyakal",
+              "gender": "m"
+            },
+            {
+              "devanagari": "बालपन",
+              "transliteration_simple": "balpan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "छुटपन",
+              "roman": "chhutpan",
+              "kind": "everyday",
+              "note": "Common in informal speech, especially in northern India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका बचपन गाँव में बीता।",
+            "hindi_transliteration_simple": "uska bachpan gaanv mein bita.",
+            "english": "He spent his childhood in a village."
+          },
+          "usage_note": "The most common everyday Hindi word for the period of being a child."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the state or quality of being a child",
+          "formal_hindi": {
+            "devanagari": "बालकपन",
+            "transliteration_simple": "balakpan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बालकता",
+              "transliteration_simple": "balakta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसकी बातों में अब भी बालकपन झलकता है।",
+            "hindi_transliteration_simple": "uski baaton mein ab bhi balakpan jhalakta hai.",
+            "english": "A childlike quality still shows in his words."
+          },
+          "usage_note": "Used for the abstract quality of being childlike rather than a specific life period."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

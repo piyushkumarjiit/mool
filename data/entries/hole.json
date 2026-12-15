@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "6E3E7EB1BD57C2810002CD2E5C",
+  "headword": "hole",
+  "headword_norm": "hole",
+  "tier": 2,
+  "freq_rank": 2152,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4E3C6BA7DC6467798E3D46A82A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0cfc28be275b8f3c0b0efc770cee9cb60380b745fcee5321870a8d122f695da0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:48:03.521Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hole#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/hole",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "hole",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an opening or perforation that goes through a solid surface",
+          "formal_hindi": {
+            "devanagari": "छेद",
+            "transliteration_simple": "chhed",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छिद्र",
+              "transliteration_simple": "chhidra",
+              "gender": "m"
+            },
+            {
+              "devanagari": "रंध्र",
+              "transliteration_simple": "randhra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "होल",
+              "roman": "hol",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for a puncture or gap."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दीवार में एक छोटा छेद है।",
+            "hindi_transliteration_simple": "deewar mein ek chhota chhed hai.",
+            "english": "There is a small hole in the wall."
+          },
+          "usage_note": "Standard term for a physical opening or perforation."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a hollow pit or depression in the ground",
+          "formal_hindi": {
+            "devanagari": "गड्ढा",
+            "transliteration_simple": "gaddha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गर्त",
+              "transliteration_simple": "gart",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "होल",
+              "roman": "hol",
+              "kind": "english_loan",
+              "note": "Used informally for a pit or dug-out spot."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैदान में एक गहरा गड्ढा है।",
+            "hindi_transliteration_simple": "maidan mein ek gehra gaddha hai.",
+            "english": "There is a deep hole in the field."
+          },
+          "usage_note": "Common everyday word for a pit or dug-out depression."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a small cavity or opening in a golf course where the ball is aimed",
+          "formal_hindi": {
+            "devanagari": "छेद",
+            "transliteration_simple": "chhed",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "होल",
+              "roman": "hol",
+              "kind": "english_loan",
+              "note": "Standard in golf terminology."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गोल्फ खिलाड़ी ने गेंद को छेद में डाल दिया।",
+            "hindi_transliteration_simple": "golf khiladi ne gend ko chhed mein daal diya.",
+            "english": "The golfer put the ball into the hole."
+          },
+          "usage_note": "Used in golf contexts; the loanword is also common."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

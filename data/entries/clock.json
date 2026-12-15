@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "entry_id": "F442F31460FC3720D7D1810CA2",
+  "headword": "clock",
+  "headword_norm": "clock",
+  "tier": 2,
+  "freq_rank": 3346,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "319D904084407617BB41B72BB6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "596412e6e8ae636ce5562fdaf5a338928c887e2d67f57260f9bde98bf4b4ab2a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:09:22.962Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:clock#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/clock",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "clock",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a device that shows the time of day, usually with hands or a digital display",
+          "formal_hindi": {
+            "devanagari": "घड़ी",
+            "transliteration_simple": "ghadi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "क्लॉक",
+              "roman": "klock",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for wall or digital clocks."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दीवार पर लगी घड़ी दस बजे रही है।",
+            "hindi_transliteration_simple": "deewar par lagi ghadi das baje rahi hai.",
+            "english": "The clock on the wall shows ten o'clock."
+          },
+          "usage_note": "The standard everyday Hindi word for any clock or watch; context usually clarifies whether it is a wall clock or a wristwatch."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a device used to record working hours, as at a workplace entrance",
+          "formal_hindi": {
+            "devanagari": "घड़ी",
+            "transliteration_simple": "ghadi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "टाइम क्लॉक",
+              "roman": "time klock",
+              "kind": "english_loan",
+              "note": "Used in workplace contexts for a time-recording clock."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कर्मचारी आने पर घड़ी में अपना समय दर्ज करते हैं।",
+            "hindi_transliteration_simple": "karmachari aane par ghadi mein apna samay darj karte hain.",
+            "english": "Employees record their time in the clock when they arrive."
+          },
+          "usage_note": "In this sense the same word घड़ी is used; the workplace context makes the meaning clear."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

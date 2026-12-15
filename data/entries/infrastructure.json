@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "8B3984E15F4D596E39255E2A46",
+  "headword": "infrastructure",
+  "headword_norm": "infrastructure",
+  "tier": 2,
+  "freq_rank": 3175,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2E8FEDDCDC78EF94F5DA64A3C6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "be429124abf5307aacf212eb3c8e3c6bbff03998bf6fe7c0762962c9fde7b0a0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:06:30.244Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:infrastructure#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/infrastructure",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "infrastructure",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the basic facilities, services, and installations needed for a community or society to function",
+          "formal_hindi": {
+            "devanagari": "अवसंरचना",
+            "transliteration_simple": "avsanrachna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आधारभूत संरचना",
+              "transliteration_simple": "aadharbhoot sanrachna",
+              "gender": "f"
+            },
+            {
+              "devanagari": "बुनियादी ढाँचा",
+              "transliteration_simple": "buniyadi dhaancha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंफ्रास्ट्रक्चर",
+              "roman": "infrastructure",
+              "kind": "english_loan",
+              "note": "Widely used in urban and business speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "देश की अवसंरचना में सड़कें, बिजली और जल व्यवस्था शामिल हैं।",
+            "hindi_transliteration_simple": "desh ki avsanrachna mein sadken, bijli aur jal vyavastha shaamil hain.",
+            "english": "A country's infrastructure includes roads, electricity, and water systems."
+          },
+          "usage_note": "Standard formal term for public and civic infrastructure; आधारभूत संरचना is a common fuller variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the underlying base or foundation of a building, organization, or system",
+          "formal_hindi": {
+            "devanagari": "मूल संरचना",
+            "transliteration_simple": "mool sanrachna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आधारिक संरचना",
+              "transliteration_simple": "aadharik sanrachna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "इस संगठन की मूल संरचना मजबूत है।",
+            "hindi_transliteration_simple": "is sangathan ki mool sanrachna majboot hai.",
+            "english": "The underlying structure of this organization is strong."
+          },
+          "usage_note": "Used for the foundational structure of an organization or system rather than public facilities."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

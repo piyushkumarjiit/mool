@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "EB54E523A12DCC0C56C2A73669",
+  "headword": "researcher",
+  "headword_norm": "researcher",
+  "tier": 2,
+  "freq_rank": 3648,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3302A197AC71225A98055FA872",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "24833034dd726b3df61f07f6ce5fe720e6e76216f813b976978f7463125a169b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:14:30.897Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:researcher#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/researcher",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "researcher",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who conducts research, especially in a scholarly or scientific field",
+          "formal_hindi": {
+            "devanagari": "अनुसंधानकर्ता",
+            "transliteration_simple": "anusandhaankarta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अन्वेषक",
+              "transliteration_simple": "anveshak",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अनुसंधानी",
+              "transliteration_simple": "anusandhaani",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिसर्चर",
+              "roman": "risarchar",
+              "kind": "english_loan",
+              "note": "Common in informal and academic speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह विश्वविद्यालय में एक प्रतिष्ठित अनुसंधानकर्ता हैं।",
+            "hindi_transliteration_simple": "vah vishvavidyalay mein ek pratishthit anusandhaankarta hain.",
+            "english": "He is a respected researcher at the university."
+          },
+          "usage_note": "Standard formal term for a person engaged in research; अन्वेषक is also widely used, especially for explorers or investigators."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

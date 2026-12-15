@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "5EE8585669E7D8C74C332C8454",
+  "headword": "circuit",
+  "headword_norm": "circuit",
+  "tier": 2,
+  "freq_rank": 3090,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6F3D87FACB312D46F9EF305BC0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "430eca4925732fc7bdca6568484b1302a08de11d465591c4389a43bfc0a91bdc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:14.659Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:circuit#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/circuit",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "circuit",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a closed path through which electric current flows, as in a device or wiring",
+          "formal_hindi": {
+            "devanagari": "विद्युत परिपथ",
+            "transliteration_simple": "vidyut paripath",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिपथ",
+              "transliteration_simple": "paripath",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सर्किट",
+              "roman": "sarkit",
+              "kind": "english_loan",
+              "note": "Common in everyday speech and technical talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मरम्मत के बाद विद्युत परिपथ फिर से काम करने लगा।",
+            "hindi_transliteration_simple": "marammat ke baad vidyut paripath phir se kaam karne laga.",
+            "english": "After the repair, the electric circuit started working again."
+          },
+          "usage_note": "Standard term for an electrical circuit; the shorter form परिपथ is also widely used."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a roughly circular route or journey that returns to the starting point",
+          "formal_hindi": {
+            "devanagari": "परिभ्रमण",
+            "transliteration_simple": "paribhraman",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिपथ",
+              "transliteration_simple": "paripath",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चक्कर",
+              "roman": "chakkar",
+              "kind": "everyday",
+              "note": "Common for a round or loop in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमने उद्यान का पूरा परिभ्रमण पैदल किया।",
+            "hindi_transliteration_simple": "hamne udyaan ka poora paribhraman paidal kiya.",
+            "english": "We walked the full circuit of the garden."
+          },
+          "usage_note": "Used for a roundabout route or tour; परिपथ also appears in formal writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

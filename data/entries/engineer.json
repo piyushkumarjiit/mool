@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "4C403C22E8671DC79DE6B43FD7",
+  "headword": "engineer",
+  "headword_norm": "engineer",
+  "tier": 2,
+  "freq_rank": 2928,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "371252CB0EB1B1BDBBD9D8A2D3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "15770aef1c1406b4c2f0ab520c5a4a52a4f5cc6de30b27109539d20d91d59e49",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:40.258Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:engineer#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/engineer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "engineer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person professionally trained in the design and construction of machines, structures, or systems",
+          "formal_hindi": {
+            "devanagari": "अभियंता",
+            "transliteration_simple": "abhiyanta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इंजीनियर",
+              "transliteration_simple": "engineer",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंजिनियर",
+              "roman": "injiniyar",
+              "kind": "english_loan",
+              "note": "Common informal spelling in speech and writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका भाई एक कुशल अभियंता है।",
+            "hindi_transliteration_simple": "uska bhai ek kushal abhiyanta hai.",
+            "english": "His brother is a skilled engineer."
+          },
+          "usage_note": "अभियंता is the standard formal term; इंजीनियर is widely used in everyday speech and official contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

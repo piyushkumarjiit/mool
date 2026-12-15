@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "01205102CF2F9AB1EE017D7306",
+  "headword": "owner",
+  "headword_norm": "owner",
+  "tier": 2,
+  "freq_rank": 1526,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BCDB3B3FAED339ABE13A2EB6FC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5b997927790678488545ffbd2444b4a9f46f03fb47faf183ee37bd8d1ac3f7ac",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:32:32.844Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:owner#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/owner",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "owner",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who owns something, such as a house, vehicle, or business",
+          "formal_hindi": {
+            "devanagari": "मालिक",
+            "transliteration_simple": "malik",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्वामी",
+              "transliteration_simple": "swami",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ओनर",
+              "roman": "onar",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for vehicle and property owners."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस दुकान का मालिक बहुत ईमानदार है।",
+            "hindi_transliteration_simple": "is dukaan ka malik bahut imaandar hai.",
+            "english": "The owner of this shop is very honest."
+          },
+          "usage_note": "The standard everyday term for a person who owns property, a vehicle, or a business."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

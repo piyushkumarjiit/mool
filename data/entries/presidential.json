@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "C414E7F2305D827C876060A1A5",
+  "headword": "presidential",
+  "headword_norm": "presidential",
+  "tier": 2,
+  "freq_rank": 2843,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D868F84EA67BB05D596C635EF6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "568f1581cbe8ac3227b60ebd2d93644de87c31abeba1394074fc0b145cd0dbe0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:01:11.301Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:presidential#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/presidential",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "presidential",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to a president or the office of a president",
+          "formal_hindi": {
+            "devanagari": "अध्यक्षीय",
+            "transliteration_simple": "adhyakshiya",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "राष्ट्रपति का",
+              "roman": "rashtrapati ka",
+              "kind": "everyday",
+              "note": "Common spoken way to express the same idea in everyday Hindi."
+            },
+            {
+              "devanagari": "प्रेसिडेंशियल",
+              "roman": "presidential",
+              "kind": "english_loan",
+              "note": "Heard in urban and media contexts as a direct English loanword."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उन्होंने अध्यक्षीय भवन का दौरा किया।",
+            "hindi_transliteration_simple": "unhone adhyakshiya bhavan ka daura kiya.",
+            "english": "He visited the presidential building."
+          },
+          "usage_note": "Standard formal adjective for matters connected with a president or presidency."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

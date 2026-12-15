@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "8A2625BFEA708809CF91F60E5B",
+  "headword": "concentration",
+  "headword_norm": "concentration",
+  "tier": 2,
+  "freq_rank": 4431,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CFEAD19D3271AF0C45879BA0CB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "10f6a723a2630af5c50fe04e6f44abee92a66e148cf0640067207530a20638ad",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:29:34.422Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:concentration#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/concentration",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "concentration",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the ability to focus one's attention closely on a task or subject",
+          "formal_hindi": {
+            "devanagari": "एकाग्रता",
+            "transliteration_simple": "ekagrata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवधान",
+              "transliteration_simple": "avdhan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कंसंट्रेशन",
+              "roman": "kansantreshan",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially among students."
+            },
+            {
+              "devanagari": "ध्यान",
+              "roman": "dhyan",
+              "kind": "everyday",
+              "note": "Everyday word for attention or focus."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पढ़ाई में एकाग्रता बनाए रखना आवश्यक है।",
+            "hindi_transliteration_simple": "padhai mein ekagrata banaye rakhna aavashyak hai.",
+            "english": "It is necessary to maintain concentration while studying."
+          },
+          "usage_note": "The standard formal term for mental focus; ध्यान is the everyday equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the amount of a substance present in a given volume of liquid or mixture",
+          "formal_hindi": {
+            "devanagari": "सांद्रता",
+            "transliteration_simple": "saandrata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घनत्व",
+              "transliteration_simple": "ghanatv",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कंसंट्रेशन",
+              "roman": "kansantreshan",
+              "kind": "english_loan",
+              "note": "Frequently used in laboratories and classrooms."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस घोल की सांद्रता बहुत अधिक है।",
+            "hindi_transliteration_simple": "is ghol ki saandrata bahut adhik hai.",
+            "english": "The concentration of this solution is very high."
+          },
+          "usage_note": "Standard scientific term for the strength or density of a dissolved substance."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

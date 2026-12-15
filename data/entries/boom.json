@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "FA13BBFDEA528BA1EB7ABA4F28",
+  "headword": "boom",
+  "headword_norm": "boom",
+  "tier": 2,
+  "freq_rank": 3984,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7954325924FF978F52CAF6CD24",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "44f26d055b1da6c46a05455957442ac7ea412210515b060d13cb34c8fbf3573d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:20:50.949Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:boom#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/boom",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "boom",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a loud, deep, hollow sound, such as thunder or a heavy explosion",
+          "formal_hindi": {
+            "devanagari": "गर्जन",
+            "transliteration_simple": "garjan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गर्जना",
+              "transliteration_simple": "garjana",
+              "gender": "f"
+            },
+            {
+              "devanagari": "गाज",
+              "transliteration_simple": "gaaj",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गरज",
+              "roman": "garaj",
+              "kind": "everyday",
+              "note": "Common in speech for the rumble of thunder."
+            },
+            {
+              "devanagari": "बूम",
+              "roman": "boom",
+              "kind": "english_loan",
+              "note": "Used for a sudden loud blast or bass sound."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दूर बादलों की गर्जन सुनाई दी।",
+            "hindi_transliteration_simple": "door baadalon ki garjan sunai di.",
+            "english": "The rumble of the clouds was heard in the distance."
+          },
+          "usage_note": "Used for thunder, cannon fire, or any deep resonant noise."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a period of rapid economic growth or a sudden surge in popularity",
+          "formal_hindi": {
+            "devanagari": "तेज़ी",
+            "transliteration_simple": "tezi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उछाल",
+              "transliteration_simple": "uchhaal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बूम",
+              "roman": "boom",
+              "kind": "english_loan",
+              "note": "Standard in business news for a market boom."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाजार में अचानक तेज़ी आ गई।",
+            "hindi_transliteration_simple": "bazaar mein achaanak tezi aa gayi.",
+            "english": "The market suddenly experienced a boom."
+          },
+          "usage_note": "Often used in business and real-estate contexts for a sharp rise."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to make a loud, deep, resonant sound",
+          "formal_hindi": {
+            "devanagari": "गरजना",
+            "transliteration_simple": "garajna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गूँजना",
+              "transliteration_simple": "goonjna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बूम करना",
+              "roman": "boom karna",
+              "kind": "english_loan",
+              "note": "Colloquial for a loud blast or speaker sound."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आतिशबाज़ी की आवाज़ आकाश में गरजी।",
+            "hindi_transliteration_simple": "aatishbaazi ki aawaz aakaash mein garji.",
+            "english": "The sound of fireworks boomed in the sky."
+          },
+          "usage_note": "Used for thunder, explosions, or a deep echoing voice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

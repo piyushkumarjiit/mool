@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "020C36E2E638F28ACC8F9D1D9D",
+  "headword": "somehow",
+  "headword_norm": "somehow",
+  "tier": 2,
+  "freq_rank": 2802,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "925710DCA455F6CC35DADCD285",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "706165a4e35202bc91731a9415fdf2f38e70396ed283dc86aea7c2a2730a81a9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:00:37.235Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:somehow#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/somehow",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "somehow",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "in one way or another; by some means, often when the exact method is unknown or unimportant",
+          "formal_hindi": {
+            "devanagari": "किसी तरह",
+            "transliteration_simple": "kisi tarah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "किसी प्रकार",
+              "transliteration_simple": "kisi prakar",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "किसी न किसी तरह",
+              "roman": "kisi na kisi tarah",
+              "kind": "everyday",
+              "note": "Common emphatic spoken form."
+            },
+            {
+              "devanagari": "जैसे-तैसे",
+              "roman": "jaise-taise",
+              "kind": "everyday",
+              "note": "Everyday idiom suggesting difficulty or improvisation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हम किसी तरह स्टेशन पहुँच गए।",
+            "hindi_transliteration_simple": "ham kisi tarah station pahunch gaye.",
+            "english": "We somehow reached the station."
+          },
+          "usage_note": "Neutral everyday adverb for achieving something by an unspecified means."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "with great difficulty; only just managing to do something",
+          "formal_hindi": {
+            "devanagari": "बड़ी मुश्किल से",
+            "transliteration_simple": "badi mushkil se",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कठिनाई से",
+              "transliteration_simple": "kathinai se",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गिरते-पड़ते",
+              "roman": "girte-padte",
+              "kind": "everyday",
+              "note": "Spoken idiom for barely managing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बड़ी मुश्किल से उसने परीक्षा उत्तीर्ण की।",
+            "hindi_transliteration_simple": "badi mushkil se usne pariksha uttirn ki.",
+            "english": "He somehow passed the examination."
+          },
+          "usage_note": "Use when the emphasis is on difficulty rather than an unknown method."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

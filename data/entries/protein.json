@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "BAE957B2263A7E06ADDE6BB835",
+  "headword": "protein",
+  "headword_norm": "protein",
+  "tier": 2,
+  "freq_rank": 2790,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F984EE32118BDFA7DF1705A8C4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b3f6b6bf9deb13c3c0bfd27b72bb4cce7da422a72f26b8dec228e338b354011d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:00:21.864Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:protein#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/protein",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "protein",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large complex molecule made of amino acid chains, found in living things",
+          "formal_hindi": {
+            "devanagari": "प्रोटीन",
+            "transliteration_simple": "protein",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "शरीर की वृद्धि के लिए प्रोटीन आवश्यक है।",
+            "hindi_transliteration_simple": "sharir ki vriddhi ke liye protein aavashyak hai.",
+            "english": "Protein is essential for the body's growth."
+          },
+          "usage_note": "Established naturalized loanword used as the standard term in science and everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a major nutrient class found in foods such as meat, eggs, pulses and dairy",
+          "formal_hindi": {
+            "devanagari": "प्रोटीन",
+            "transliteration_simple": "protein",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "दाल और अंडे प्रोटीन के अच्छे स्रोत हैं।",
+            "hindi_transliteration_simple": "daal aur ande protein ke achchhe srot hain.",
+            "english": "Pulses and eggs are good sources of protein."
+          },
+          "usage_note": "Same term covers the nutrient sense; no separate everyday Hindi word is in common use."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

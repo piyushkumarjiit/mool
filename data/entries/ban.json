@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "entry_id": "D06DEDF533387C2871BAF1F7FC",
+  "headword": "ban",
+  "headword_norm": "ban",
+  "tier": 2,
+  "freq_rank": 2656,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A48C5B5BC2608F2F47E2D31601",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "bf3fc24791b0e9a606579a6cf693f25940e8b4f263538dfd699feea7b3e76dff",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:57:51.157Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ban#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ban",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ban",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an official order forbidding something or barring someone from participation",
+          "formal_hindi": {
+            "devanagari": "प्रतिबंध",
+            "transliteration_simple": "pratibandh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पाबंदी",
+              "transliteration_simple": "paabandi",
+              "gender": "f"
+            },
+            {
+              "devanagari": "निषेध",
+              "transliteration_simple": "nishedh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बैन",
+              "roman": "bain",
+              "kind": "english_loan",
+              "note": "Widely used in news and casual speech."
+            },
+            {
+              "devanagari": "रोक",
+              "roman": "rok",
+              "kind": "everyday",
+              "note": "Common in everyday conversation for a restriction."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने उस पदार्थ पर प्रतिबंध लगा दिया।",
+            "hindi_transliteration_simple": "sarkaar ne us padaarth par pratibandh laga diya.",
+            "english": "The government imposed a ban on that substance."
+          },
+          "usage_note": "Standard formal noun for an official prohibition; 'बैन' is the common spoken loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to officially forbid or prohibit something",
+          "formal_hindi": {
+            "devanagari": "प्रतिबंधित करना",
+            "transliteration_simple": "pratibandhit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निषिद्ध करना",
+              "transliteration_simple": "nishiddh karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बैन करना",
+              "roman": "bain karna",
+              "kind": "english_loan",
+              "note": "Common in media and informal speech."
+            },
+            {
+              "devanagari": "रोक लगाना",
+              "roman": "rok lagana",
+              "kind": "everyday",
+              "note": "Everyday phrasing for putting a stop to something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगरपालिका ने प्लास्टिक की थैलियों को प्रतिबंधित कर दिया।",
+            "hindi_transliteration_simple": "nagarpalika ne plaastik ki thailiyon ko pratibandhit kar diya.",
+            "english": "The municipality banned plastic bags."
+          },
+          "usage_note": "Verbal use is normally expressed with 'करना' attached to the formal adjective."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

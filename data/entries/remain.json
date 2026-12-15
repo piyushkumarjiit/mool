@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "80BD215125A3AFB3CE145DA7C6",
+  "headword": "remain",
+  "headword_norm": "remain",
+  "tier": 2,
+  "freq_rank": 1530,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C273B5EC11A98F542C9EF92135",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f083ec08b5f0385ab120d19462bb98b386feeceeceb2afde1dfacf204d082fd6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:32:38.422Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:remain#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/remain",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "remain",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to stay in the same place or condition; to continue to be",
+          "formal_hindi": {
+            "devanagari": "रहना",
+            "transliteration_simple": "rahna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ठहरना",
+              "transliteration_simple": "thaharna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रुकना",
+              "roman": "rukna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for staying or stopping somewhere."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया यहीं रहिए।",
+            "hindi_transliteration_simple": "kripya yahin rahiye.",
+            "english": "Please remain here."
+          },
+          "usage_note": "Used for continuing to stay in a place or state."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to be left over; to continue to exist after something else is gone",
+          "formal_hindi": {
+            "devanagari": "शेष रहना",
+            "transliteration_simple": "shesh rahna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बाकी रहना",
+              "transliteration_simple": "baaki rahna",
+              "gender": null
+            },
+            {
+              "devanagari": "अवशिष्ट रहना",
+              "transliteration_simple": "avashisht rahna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बचना",
+              "roman": "bachna",
+              "kind": "everyday",
+              "note": "Everyday spoken form for something being left over."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भोजन के बाद कुछ फल शेष रह गए।",
+            "hindi_transliteration_simple": "bhojan ke baad kuchh phal shesh rah gaye.",
+            "english": "After the meal, some fruit remained."
+          },
+          "usage_note": "Used when something is left over or still exists."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

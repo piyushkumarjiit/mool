@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "20A7353F655023C0C0244842BD",
+  "headword": "narrative",
+  "headword_norm": "narrative",
+  "tier": 2,
+  "freq_rank": 3636,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EB01602F8CEE79547F22DF288E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "91dbce7b200ca5792b7d60136226d6f83e1231b6ae0f82ac628c7c083d6da2bf",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:14:21.086Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:narrative#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/narrative",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "narrative",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a story or account of events, real or imagined",
+          "formal_hindi": {
+            "devanagari": "कथानक",
+            "transliteration_simple": "kathanak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आख्यान",
+              "transliteration_simple": "aakhyan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "कथा",
+              "transliteration_simple": "katha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कहानी",
+              "roman": "kahani",
+              "kind": "everyday",
+              "note": "The most common everyday word for a story."
+            },
+            {
+              "devanagari": "क़िस्सा",
+              "roman": "qissa",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a tale or anecdote."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस उपन्यास का कथानक बहुत रोचक है।",
+            "hindi_transliteration_simple": "is upanyas ka kathanak bahut rochak hai.",
+            "english": "The narrative of this novel is very interesting."
+          },
+          "usage_note": "कथानक is the standard formal term for the story or plot of a literary work; आख्यान is used for a broader narrative account."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the act or process of narrating or recounting events",
+          "formal_hindi": {
+            "devanagari": "वर्णन",
+            "transliteration_simple": "varnan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कथन",
+              "transliteration_simple": "kathan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बयान",
+              "roman": "bayan",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for an account or statement."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने घटनाओं का वर्णन विस्तार से किया।",
+            "hindi_transliteration_simple": "usne ghatnaon ka varnan vistar se kiya.",
+            "english": "He gave a detailed narrative of the events."
+          },
+          "usage_note": "वर्णन is the natural formal term when narrative means the recounting or description of events."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

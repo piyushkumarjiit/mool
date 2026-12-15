@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "711080A4F7D8E30951E4427B5C",
+  "headword": "mouth",
+  "headword_norm": "mouth",
+  "tier": 2,
+  "freq_rank": 1525,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "906383BD7F4D444DC459337BBC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d35fe221b8176dc20132dd5decd71ee85efd7be53f6da88688713a4a7080bee7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:32:35.866Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mouth#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mouth",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mouth",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the opening in the face through which food is taken in and speech is produced",
+          "formal_hindi": {
+            "devanagari": "मुँह",
+            "transliteration_simple": "munh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आस्य",
+              "transliteration_simple": "aasya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुख",
+              "roman": "mukh",
+              "kind": "everyday",
+              "note": "Common in formal speech and compounds."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे ने मुँह खोलकर दवा ली।",
+            "hindi_transliteration_simple": "bachche ne munh kholkar dava li.",
+            "english": "The child opened his mouth and took the medicine."
+          },
+          "usage_note": "The everyday standard word for the body part; मुख is common in formal and literary contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the place where a river flows into a larger body of water",
+          "formal_hindi": {
+            "devanagari": "मुहाना",
+            "transliteration_simple": "muhana",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मुँह",
+              "roman": "munh",
+              "kind": "everyday",
+              "note": "Used informally for a river mouth."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नदी का मुहाना समुद्र के पास है।",
+            "hindi_transliteration_simple": "nadi ka muhana samudra ke paas hai.",
+            "english": "The river mouth is near the sea."
+          },
+          "usage_note": "Standard geographical term for the mouth of a river."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "an opening or entrance to a container, cave, or other hollow space",
+          "formal_hindi": {
+            "devanagari": "मुख",
+            "transliteration_simple": "mukh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "द्वार",
+              "transliteration_simple": "dvaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुँह",
+              "roman": "munh",
+              "kind": "everyday",
+              "note": "Common in everyday speech for an opening."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गुफा का मुख बहुत संकरा था।",
+            "hindi_transliteration_simple": "gufa ka mukh bahut sankra tha.",
+            "english": "The mouth of the cave was very narrow."
+          },
+          "usage_note": "Used for openings of caves, vessels, and similar hollow objects."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

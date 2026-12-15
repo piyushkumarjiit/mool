@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "C232699B4AE452E9B7D5E594B3",
+  "headword": "kind",
+  "headword_norm": "kind",
+  "tier": 2,
+  "freq_rank": 317,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6CEBAE9D6C9C874C0BE76A0A0C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "21796afde00b33f9f8d356bd1533d8891778fce1caa1f5164b71336f231918f9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:27:59.755Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:kind#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/kind",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "kind",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a type or category of thing",
+          "formal_hindi": {
+            "devanagari": "प्रकार",
+            "transliteration_simple": "prakaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भेद",
+              "transliteration_simple": "bhed",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तरह",
+              "roman": "tarah",
+              "kind": "everyday",
+              "note": "The most common spoken word for 'kind' or 'sort'."
+            },
+            {
+              "devanagari": "किस्म",
+              "roman": "kism",
+              "kind": "everyday",
+              "note": "Very common in bazaars and everyday talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस दुकान में हर प्रकार की मिठाई मिलती है।",
+            "hindi_transliteration_simple": "is dukaan mein har prakaar ki mithai milti hai.",
+            "english": "Every kind of sweet is available in this shop."
+          },
+          "usage_note": "Standard formal noun for a type or category; तरह is the usual spoken choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person's nature or character",
+          "formal_hindi": {
+            "devanagari": "स्वभाव",
+            "transliteration_simple": "svabhaav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रकृति",
+              "transliteration_simple": "prakriti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तबीयत",
+              "roman": "tabiyat",
+              "kind": "everyday",
+              "note": "Used loosely for one's disposition or mood."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका स्वभाव बहुत शांत है।",
+            "hindi_transliteration_simple": "uska svabhaav bahut shaant hai.",
+            "english": "His nature is very calm."
+          },
+          "usage_note": "Used for someone's inherent character or disposition."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

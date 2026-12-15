@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "8D1645D9EC1CBB712E8DF0DF73",
+  "headword": "web",
+  "headword_norm": "web",
+  "tier": 2,
+  "freq_rank": 1835,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "44BBF0CABE635306DBF720A1FB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5b00115dc4aa2b9e658e31e0c9ecd5090c54b82719c6851d75d61edd359a6df6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:23.995Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:web#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/web",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "web",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the network of interconnected pages and resources accessed through the internet",
+          "formal_hindi": {
+            "devanagari": "वेब",
+            "transliteration_simple": "web",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वर्ल्ड वाइड वेब",
+              "transliteration_simple": "world wide web",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंटरनेट",
+              "roman": "internet",
+              "kind": "english_loan",
+              "note": "Often used loosely for the web in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने वेब पर एक नया लेख पढ़ा।",
+            "hindi_transliteration_simple": "usne web par ek naya lekh padha.",
+            "english": "He read a new article on the web."
+          },
+          "usage_note": "The naturalized loanword is the standard everyday term for the World Wide Web; the full expansion is used mainly in formal or technical contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a fine net spun by a spider to catch prey",
+          "formal_hindi": {
+            "devanagari": "जाल",
+            "transliteration_simple": "jaal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जाली",
+              "transliteration_simple": "jaali",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मकड़ी का जाला",
+              "roman": "makdi ka jaala",
+              "kind": "everyday",
+              "note": "Common spoken phrase for a spider's web."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मकड़ी ने कोने में जाल बुन दिया।",
+            "hindi_transliteration_simple": "makdi ne kone mein jaal bun diya.",
+            "english": "The spider spun a web in the corner."
+          },
+          "usage_note": "Standard term for a spider's web; the everyday phrase with 'makdi' is also very common."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

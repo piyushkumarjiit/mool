@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "entry_id": "0179B2E0A91F83A34BB11D5678",
+  "headword": "bell",
+  "headword_norm": "bell",
+  "tier": 2,
+  "freq_rank": 2459,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "26CDAEE412690874828DC912D3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fa931dd6028b4ff2f4fc137050ef120bab2dcf298815df53de7e5472cb179951",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:57.629Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bell#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bell",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bell",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a hollow metal object that makes a ringing sound when struck, used as a signal or alarm",
+          "formal_hindi": {
+            "devanagari": "घंटी",
+            "transliteration_simple": "ghanti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घंटा",
+              "transliteration_simple": "ghanta",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बेल",
+              "roman": "bel",
+              "kind": "english_loan",
+              "note": "Common in urban contexts, especially for doorbells or bicycle bells."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मंदिर में घंटी बज रही है।",
+            "hindi_transliteration_simple": "mandir mein ghanti baj rahi hai.",
+            "english": "The bell is ringing in the temple."
+          },
+          "usage_note": "Standard term for a bell, especially a small one; घंटा is used for larger bells."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a bell on a bicycle used to warn others",
+          "formal_hindi": {
+            "devanagari": "घंटी",
+            "transliteration_simple": "ghanti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "बेल",
+              "roman": "bel",
+              "kind": "english_loan",
+              "note": "Often used for bicycle bells in informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "साइकिल की घंटी बजाकर उसने राहगीरों को सचेत किया।",
+            "hindi_transliteration_simple": "saikil ki ghanti bajakar usne rahgeeron ko sachet kiya.",
+            "english": "He alerted the pedestrians by ringing the bicycle bell."
+          },
+          "usage_note": "Same as the general term for bell; context clarifies it's a bicycle bell."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the sound of a bell as a signal",
+          "formal_hindi": {
+            "devanagari": "घंटी",
+            "transliteration_simple": "ghanti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घंटनाद",
+              "transliteration_simple": "ghantanaad",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "विद्यालय में घंटी की आवाज़ सुनकर छात्र कक्षाओं में चले गए।",
+            "hindi_transliteration_simple": "vidyalay mein ghanti ki aavaz sunkar chhatra kakshaon mein chale gaye.",
+            "english": "Hearing the bell, the students went to their classrooms."
+          },
+          "usage_note": "Refers to the sound itself, often used in school or temple contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

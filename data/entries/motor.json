@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "F3F257D68A3EFA056BAE1DCA92",
+  "headword": "motor",
+  "headword_norm": "motor",
+  "tier": 2,
+  "freq_rank": 2783,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2BF9493D0FF2BCC50880776ADC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "905ff17ee96c04d81a1980394362dbedd360f2f8c6ae741475553333c476a294",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:00:12.230Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:motor#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/motor",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "motor",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a machine that converts energy into mechanical motion",
+          "formal_hindi": {
+            "devanagari": "मोटर",
+            "transliteration_simple": "motor",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रेरक",
+              "transliteration_simple": "prerak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "इस मशीन की मोटर बहुत शक्तिशाली है।",
+            "hindi_transliteration_simple": "is machine ki motor bahut shaktishali hai.",
+            "english": "The motor of this machine is very powerful."
+          },
+          "usage_note": "मोटर is the everyday and technical term for an electric or mechanical motor; प्रेरक is a more formal synonym."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a motor car or automobile",
+          "formal_hindi": {
+            "devanagari": "मोटर",
+            "transliteration_simple": "motor",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मोटर गाड़ी",
+              "transliteration_simple": "motor gaadi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गाड़ी",
+              "roman": "gaadi",
+              "kind": "everyday",
+              "note": "General everyday word for a car or vehicle."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने नई मोटर खरीदी।",
+            "hindi_transliteration_simple": "usne nayi motor kharidi.",
+            "english": "He bought a new motor car."
+          },
+          "usage_note": "In this sense मोटर is a naturalized loanword used for a car; मोटर गाड़ी is a fuller formal variant."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

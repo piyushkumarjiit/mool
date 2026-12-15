@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "50779EE88A6A1DB0BF961E2229",
+  "headword": "belt",
+  "headword_norm": "belt",
+  "tier": 2,
+  "freq_rank": 3402,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8F598EE47684D08232D4B57DAA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "bd51d02014aca65d9866477f21c397516d8375e684ca30f244e7eb9528ee640a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:10:21.204Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:belt#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/belt",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "belt",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a band worn around the waist to hold up clothing or as an accessory",
+          "formal_hindi": {
+            "devanagari": "कमरबंद",
+            "transliteration_simple": "kamarband",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पट्टा",
+              "transliteration_simple": "patta",
+              "gender": "m"
+            },
+            {
+              "devanagari": "पेटी",
+              "transliteration_simple": "peti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बेल्ट",
+              "roman": "belt",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech across all regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी पतलून के लिए नया कमरबंद खरीदा।",
+            "hindi_transliteration_simple": "usne apni patloon ke liye naya kamarband kharida.",
+            "english": "He bought a new belt for his trousers."
+          },
+          "usage_note": "कमरबंद is the standard formal term for a waist belt; पट्टा and पेटी are also used but can refer to straps or boxes in other contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a strap used to restrain or secure a person, especially in a vehicle",
+          "formal_hindi": {
+            "devanagari": "पट्टा",
+            "transliteration_simple": "patta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कमरबंद",
+              "transliteration_simple": "kamarband",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बेल्ट",
+              "roman": "belt",
+              "kind": "english_loan",
+              "note": "Common in phrases like 'seat belt' in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाड़ी चलाने से पहले सुरक्षा पट्टा बाँधना ज़रूरी है।",
+            "hindi_transliteration_simple": "gaadi chalane se pehle suraksha patta baandhna zaroori hai.",
+            "english": "It is necessary to fasten the safety belt before driving."
+          },
+          "usage_note": "पट्टा is the general formal word for a strap or belt used for restraint; in vehicle contexts it often appears as सुरक्षा पट्टा."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a continuous band in a machine that transfers motion or power",
+          "formal_hindi": {
+            "devanagari": "पट्टा",
+            "transliteration_simple": "patta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कमानी",
+              "transliteration_simple": "kamani",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बेल्ट",
+              "roman": "belt",
+              "kind": "english_loan",
+              "note": "Frequently used in technical and workshop settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मशीन का पट्टा ढीला होने से पहिया नहीं घूम रहा।",
+            "hindi_transliteration_simple": "mashin ka patta dheela hone se pahiya nahin ghoom raha.",
+            "english": "The wheel is not turning because the machine belt is loose."
+          },
+          "usage_note": "In mechanical contexts, पट्टा is the standard formal term; कमानी is also attested but less common for drive belts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

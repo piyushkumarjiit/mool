@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "entry_id": "68BAA1000C1EA50C887FBC6E23",
+  "headword": "epic",
+  "headword_norm": "epic",
+  "tier": 2,
+  "freq_rank": 3864,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D7BE75ED142A76F26F466BA227",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "890451be0243d5d5e69953b699fec93629fc5a896f207cdde7ccd94306b4cffd",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:18:22.509Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:epic#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/epic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "epic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a long narrative poem or story celebrating the deeds of a hero or legend",
+          "formal_hindi": {
+            "devanagari": "महाकाव्य",
+            "transliteration_simple": "mahakavya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "महा काव्य",
+              "transliteration_simple": "maha kavya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एपिक",
+              "roman": "epic",
+              "kind": "english_loan",
+              "note": "Common in film and media discussions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रामायण भारतीय साहित्य का प्रसिद्ध महाकाव्य है।",
+            "hindi_transliteration_simple": "ramayan bharatiya sahitya ka prasiddh mahakavya hai.",
+            "english": "The Ramayana is a famous epic of Indian literature."
+          },
+          "usage_note": "Standard literary term for a heroic narrative poem or epic story."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a long film, book, or other work with heroic adventures and grand scale",
+          "formal_hindi": {
+            "devanagari": "महाकाव्य",
+            "transliteration_simple": "mahakavya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एपिक",
+              "roman": "epic",
+              "kind": "english_loan",
+              "note": "Frequently used for large-scale films and series."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह फिल्म एक भव्य महाकाव्य के समान है।",
+            "hindi_transliteration_simple": "yah film ek bhavya mahakavya ke saman hai.",
+            "english": "This film is like a grand epic."
+          },
+          "usage_note": "Used figuratively for large-scale heroic works in film and literature."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "grand, heroic, or impressive in scale",
+          "formal_hindi": {
+            "devanagari": "महाकाव्यात्मक",
+            "transliteration_simple": "mahakavyatmaka",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एपिक",
+              "roman": "epic",
+              "kind": "english_loan",
+              "note": "Common in informal speech for something grand or impressive."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी यात्रा महाकाव्यात्मक थी।",
+            "hindi_transliteration_simple": "uski yatra mahakavyatmaka thi.",
+            "english": "His journey was epic."
+          },
+          "usage_note": "Adjectival use for something grand or heroic in scale."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

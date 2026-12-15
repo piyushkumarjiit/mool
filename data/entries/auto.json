@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "FB885371A67EE781799E27789F",
+  "headword": "auto",
+  "headword_norm": "auto",
+  "tier": 2,
+  "freq_rank": 3036,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5ABFA7DE6B00B25E69942B91E4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "28037e969c06a6183e313098f90dbac474e74178d8af1a96943188f6441841f6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:04:28.611Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:auto#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/auto",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "auto",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a car, especially in everyday speech",
+          "formal_hindi": {
+            "devanagari": "कार",
+            "transliteration_simple": "kaar",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मोटर कार",
+              "transliteration_simple": "motor kaar",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऑटो",
+              "roman": "auto",
+              "kind": "english_loan",
+              "note": "Common in urban speech for a car or auto-rickshaw."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बाजार जाने के लिए नई कार खरीदी।",
+            "hindi_transliteration_simple": "usne bazaar jaane ke liye nayi kaar kharidi.",
+            "english": "He bought a new car to go to the market."
+          },
+          "usage_note": "In English, 'auto' is a clipped, informal word for a car; in Hindi, कार is the standard formal term."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an automatic gearbox or a car with automatic transmission",
+          "formal_hindi": {
+            "devanagari": "स्वचालित गियरबॉक्स",
+            "transliteration_simple": "svachalit giyarboks",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ऑटोमैटिक",
+              "roman": "automatic",
+              "kind": "english_loan",
+              "note": "Everyday shorthand for an automatic transmission."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस गाड़ी में स्वचालित गियरबॉक्स लगा है।",
+            "hindi_transliteration_simple": "is gaadi mein svachalit giyarboks laga hai.",
+            "english": "This car has an automatic gearbox."
+          },
+          "usage_note": "Used for the transmission setting or the vehicle type; the full Hindi phrase is more formal than the clipped English 'auto'."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

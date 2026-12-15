@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "02301BEA4439C50150C0E6DA08",
+  "headword": "usually",
+  "headword_norm": "usually",
+  "tier": 2,
+  "freq_rank": 710,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FB8C59649D7D7F3841462FCC34",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9c396ba6ae8a3ba70707f69592a9ca4481396145c69b7e05076a6e5b7da665d4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:28:34.483Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:usually#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/usually",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "usually",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "most of the time; in the majority of cases",
+          "formal_hindi": {
+            "devanagari": "सामान्यतः",
+            "transliteration_simple": "samanyatah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अमूमन",
+              "transliteration_simple": "amuman",
+              "gender": null
+            },
+            {
+              "devanagari": "साधारणतः",
+              "transliteration_simple": "sadharanatah",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आम तौर पर",
+              "roman": "aam taur par",
+              "kind": "everyday",
+              "note": "Very common in everyday speech and informal writing."
+            },
+            {
+              "devanagari": "आमतौर पर",
+              "roman": "aamtaur par",
+              "kind": "everyday",
+              "note": "Spoken variant written as one word."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह सामान्यतः सुबह सात बजे उठता है।",
+            "hindi_transliteration_simple": "vah samanyatah subah saat baje uthta hai.",
+            "english": "He usually gets up at seven in the morning."
+          },
+          "usage_note": "Standard formal adverb for habitual frequency; the everyday spoken equivalents are more frequent in conversation."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "under normal conditions or in the ordinary course of things",
+          "formal_hindi": {
+            "devanagari": "सामान्यतया",
+            "transliteration_simple": "samanyataya",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साधारणतया",
+              "transliteration_simple": "sadharanataya",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सामान्य तौर पर",
+              "roman": "samanya taur par",
+              "kind": "everyday",
+              "note": "Common spoken phrase for 'normally'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सामान्यतया दुकानें रात नौ बजे बंद हो जाती हैं।",
+            "hindi_transliteration_simple": "samanyataya dukanein raat nau baje band ho jati hain.",
+            "english": "Normally the shops close at nine at night."
+          },
+          "usage_note": "Used when describing what happens under ordinary circumstances rather than as a strict rule."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

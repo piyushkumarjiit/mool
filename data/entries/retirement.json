@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "2F56FE0A35A1407980585114A5",
+  "headword": "retirement",
+  "headword_norm": "retirement",
+  "tier": 2,
+  "freq_rank": 2797,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2290CA5A80B6C26538A3F3105B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ae1a08367957c3246edf39866e407bf634e1cc30d5d73b738e1d70c4231a6c0d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:00:27.042Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:retirement#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/retirement",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "retirement",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of permanently leaving one's job or career, typically at pensionable age",
+          "formal_hindi": {
+            "devanagari": "सेवानिवृत्ति",
+            "transliteration_simple": "sevanivritti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवकाशग्रहण",
+              "transliteration_simple": "avakashgrahan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिटायरमेंट",
+              "roman": "retirement",
+              "kind": "english_loan",
+              "note": "Widely used in informal and urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उनकी सेवानिवृत्ति अगले वर्ष होगी।",
+            "hindi_transliteration_simple": "unki sevanivritti agle varsh hogi.",
+            "english": "His retirement will take place next year."
+          },
+          "usage_note": "Standard formal term for leaving service or employment."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the period of life after leaving one's career",
+          "formal_hindi": {
+            "devanagari": "सेवानिवृत्ति",
+            "transliteration_simple": "sevanivritti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "रिटायरमेंट",
+              "roman": "retirement",
+              "kind": "english_loan",
+              "note": "Common in everyday conversation about post-work life."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सेवानिवृत्ति के बाद वे गाँव में रहते हैं।",
+            "hindi_transliteration_simple": "sevanivritti ke baad ve gaanv mein rahte hain.",
+            "english": "After retirement, he lives in the village."
+          },
+          "usage_note": "Used for the post-career phase of life."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

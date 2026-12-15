@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "entry_id": "C55AD16080BF7581BB626D8C5D",
+  "headword": "gene",
+  "headword_norm": "gene",
+  "tier": 2,
+  "freq_rank": 3808,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3864117606C2FC23594B20CCA2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "47f93b099a7a2778d791641b2f62565823f16edf3bbcb90464f0212de16f074d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:17:29.197Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:gene#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/gene",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "gene",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a unit of heredity that carries information from parents to offspring and influences traits such as eye or hair color",
+          "formal_hindi": {
+            "devanagari": "जीन",
+            "transliteration_simple": "jeen",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पित्रैक",
+              "transliteration_simple": "pitraik",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "आँखों का रंग जीन से निर्धारित होता है।",
+            "hindi_transliteration_simple": "aankhon ka rang jeen se nirdharit hota hai.",
+            "english": "Eye color is determined by genes."
+          },
+          "usage_note": "The naturalized loanword जीन is the standard everyday term in Hindi for a hereditary unit; पित्रैक is a rarer formal synonym."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

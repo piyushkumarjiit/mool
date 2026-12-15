@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "415F3B4466C1644850BBC9C2AF",
+  "headword": "restaurant",
+  "headword_norm": "restaurant",
+  "tier": 2,
+  "freq_rank": 2072,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F584A4CA3B08446E99B31645E0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "95fbde6a59dc87da77ede667d1cec507cb4ef22001420b1e3d744c40dfab8d1d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:59.365Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:restaurant#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/restaurant",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "restaurant",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an eating establishment where meals are served to customers",
+          "formal_hindi": {
+            "devanagari": "भोजनालय",
+            "transliteration_simple": "bhojanalay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जलपान गृह",
+              "transliteration_simple": "jalpan grih",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेस्टोरेंट",
+              "roman": "restaurant",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday urban speech."
+            },
+            {
+              "devanagari": "होटल",
+              "roman": "hotel",
+              "kind": "everyday",
+              "note": "Often used informally for small eateries, especially in northern India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमने शाम को भोजनालय में खाना खाया।",
+            "hindi_transliteration_simple": "hamne shaam ko bhojanalay mein khana khaya.",
+            "english": "We ate dinner at a restaurant in the evening."
+          },
+          "usage_note": "भोजनालय is the standard formal term; the English loanword रेस्टोरेंट is the most common spoken form."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

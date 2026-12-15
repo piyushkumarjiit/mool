@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "712573B64170BC082F3CA39B50",
+  "headword": "jazz",
+  "headword_norm": "jazz",
+  "tier": 2,
+  "freq_rank": 4163,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "352DA22C2928F761541D65468E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a6f68839414fda6562fec9f27bb3e2cdcb4cd83d3db0d5670adef50d79cadc31",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:24:30.547Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:jazz#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/jazz",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "jazz",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a genre of music originating in African American communities, known for improvisation, syncopation, and swing",
+          "formal_hindi": {
+            "devanagari": "जैज़ संगीत",
+            "transliteration_simple": "jaiz sangeet",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जैज़",
+              "transliteration_simple": "jaiz",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसे जैज़ संगीत सुनना बहुत पसंद है।",
+            "hindi_transliteration_simple": "use jaiz sangeet sunna bahut pasand hai.",
+            "english": "He likes listening to jazz music very much."
+          },
+          "usage_note": "Standard term for the music genre; the shorter form जैज़ is also common."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "lively energy or excitement",
+          "formal_hindi": {
+            "devanagari": "जोश",
+            "transliteration_simple": "josh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उत्साह",
+              "transliteration_simple": "utsah",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जैज़",
+              "roman": "jaiz",
+              "kind": "english_loan",
+              "note": "Used informally in English-influenced speech for liveliness."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उत्सव में बहुत जोश था।",
+            "hindi_transliteration_simple": "utsav mein bahut josh tha.",
+            "english": "There was a lot of energy at the festival."
+          },
+          "usage_note": "In this sense, standard Hindi words like जोश or उत्साह are more natural than the loanword."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "87F7047420A002FD62B6F66D01",
+  "headword": "opera",
+  "headword_norm": "opera",
+  "tier": 2,
+  "freq_rank": 4460,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FA4251239DC6D66FE1F30AEE76",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "77b440c5043b1368f29d42626c94bacfa2d08d25644b752f6ac7f00f178fd1d1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:30:05.094Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:opera#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/opera",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "opera",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a dramatic stage work in which the text is sung to orchestral music",
+          "formal_hindi": {
+            "devanagari": "ओपेरा",
+            "transliteration_simple": "opera",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ऑपेरा",
+              "transliteration_simple": "opera",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने संगीत विद्यालय में ओपेरा का अध्ययन किया।",
+            "hindi_transliteration_simple": "usne sangeet vidyalay mein opera ka adhyayan kiya.",
+            "english": "She studied opera at the music school."
+          },
+          "usage_note": "Established naturalized loanword used for both the art form and individual works; the spelling with the initial long vowel is the more common formal form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a building where operas are performed",
+          "formal_hindi": {
+            "devanagari": "ओपेरा भवन",
+            "transliteration_simple": "opera bhavan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ओपेरा हाउस",
+              "roman": "opera house",
+              "kind": "english_loan",
+              "note": "Common in city listings and cultural event announcements."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगर के नए ओपेरा भवन में आज संगीत संध्या है।",
+            "hindi_transliteration_simple": "nagar ke naye opera bhavan mein aaj sangeet sandhya hai.",
+            "english": "There is a musical evening today at the city's new opera house."
+          },
+          "usage_note": "For the venue, Hindi commonly adds भवन to the loanword; the English phrase is also widely heard."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

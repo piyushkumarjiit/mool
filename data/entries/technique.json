@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "DFD1954384A129DE8D6D3C35FA",
+  "headword": "technique",
+  "headword_norm": "technique",
+  "tier": 2,
+  "freq_rank": 2906,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F9DC798C68E66572498335409E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cc6046801b3f9452d0e68f754cede0ae35ca86fb98996ad25b2a2b796f2dfa02",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:21.709Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:technique#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/technique",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "technique",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a particular way or method of doing something, especially one that needs skill",
+          "formal_hindi": {
+            "devanagari": "तकनीक",
+            "transliteration_simple": "takneek",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "टेक्नीक",
+              "roman": "tekneek",
+              "kind": "english_loan",
+              "note": "Common in informal speech and media, closer to the English pronunciation."
+            },
+            {
+              "devanagari": "तरीका",
+              "roman": "tareeka",
+              "kind": "everyday",
+              "note": "General everyday word for a way or method."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चित्रकार ने रंग भरने की नई तकनीक सिखाई।",
+            "hindi_transliteration_simple": "chitrakar ne rang bharne ki nayi takneek sikhayi.",
+            "english": "The painter taught a new technique for filling in colour."
+          },
+          "usage_note": "The standard formal term for a skilled method or procedure; widely used in education, art, and technical writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "practical skill in a particular field or activity",
+          "formal_hindi": {
+            "devanagari": "कौशल",
+            "transliteration_simple": "kaushal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दक्षता",
+              "transliteration_simple": "dakshata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हुनर",
+              "roman": "hunar",
+              "kind": "everyday",
+              "note": "Common spoken word for practical skill or craft."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बुनाई की तकनीक बहुत प्रशंसनीय है।",
+            "hindi_transliteration_simple": "uski bunai ki takneek bahut prashansaneey hai.",
+            "english": "Her knitting technique is very admirable."
+          },
+          "usage_note": "Used when the emphasis is on practical ability rather than on a specific procedure."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

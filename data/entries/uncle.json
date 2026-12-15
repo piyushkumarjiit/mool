@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "entry_id": "69FF9488072786736E9AD17B47",
+  "headword": "uncle",
+  "headword_norm": "uncle",
+  "tier": 2,
+  "freq_rank": 3276,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AFBACC41BB259CE68AAE0F07F6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0870e85868a83598d322f6b2769b343db2a5b059acdc6b7a56246378d7b91e14",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:08:06.789Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:uncle#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/uncle",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "uncle",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the brother of one's father or mother",
+          "formal_hindi": {
+            "devanagari": "चाचा",
+            "transliteration_simple": "chacha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मामा",
+              "transliteration_simple": "mama",
+              "gender": "m"
+            },
+            {
+              "devanagari": "ताऊ",
+              "transliteration_simple": "tau",
+              "gender": "m"
+            },
+            {
+              "devanagari": "फूफा",
+              "transliteration_simple": "phupha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अंकल",
+              "roman": "ankal",
+              "kind": "english_loan",
+              "note": "Widely used in urban and informal speech for any uncle."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेरे चाचा हर रविवार हमारे घर आते हैं।",
+            "hindi_transliteration_simple": "mere chacha har ravivaar hamare ghar aate hain.",
+            "english": "My uncle comes to our house every Sunday."
+          },
+          "usage_note": "Hindi distinguishes paternal and maternal uncles by specific kinship terms; चाचा is the father's younger brother, while मामा is the mother's brother."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the husband of one's aunt",
+          "formal_hindi": {
+            "devanagari": "फूफा",
+            "transliteration_simple": "phupha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मामा",
+              "transliteration_simple": "mama",
+              "gender": "m"
+            },
+            {
+              "devanagari": "चाचा",
+              "transliteration_simple": "chacha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अंकल",
+              "roman": "ankal",
+              "kind": "english_loan",
+              "note": "Common informal address for an uncle by marriage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "फूफा जी ने हमें बाजार से मिठाई लाकर दी।",
+            "hindi_transliteration_simple": "phupha ji ne hamein bazaar se mithai laakar di.",
+            "english": "Uncle brought us sweets from the market."
+          },
+          "usage_note": "The exact term depends on which aunt is meant: फूफा is the father's sister's husband, while मामा can also refer to the mother's sister's husband in some regions."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a polite title for an older man who is a close friend of one's parents",
+          "formal_hindi": {
+            "devanagari": "चाचा",
+            "transliteration_simple": "chacha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "काका",
+              "transliteration_simple": "kaka",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अंकल",
+              "roman": "ankal",
+              "kind": "english_loan",
+              "note": "The usual informal title for a family friend in cities."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पिताजी के मित्र को हम चाचा कहकर बुलाते हैं।",
+            "hindi_transliteration_simple": "pitaji ke mitra ko hum chacha kahkar bulaate hain.",
+            "english": "We call our father's friend uncle."
+          },
+          "usage_note": "Used as a respectful fictive kinship title; काका is common in western India."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

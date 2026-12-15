@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "6BF342B3E96C57D4228BD2A764",
+  "headword": "wood",
+  "headword_norm": "wood",
+  "tier": 2,
+  "freq_rank": 1697,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "525DFC0929EB3C099BD672A6F3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f224274431847d7677fac9c1f40dbc59d89e0a2abd9ed1ac475a2d156f165c47",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:42:04.795Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:wood#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/wood",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "wood",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the hard material that forms the trunk and branches of a tree, used for building and making things",
+          "formal_hindi": {
+            "devanagari": "काष्ठ",
+            "transliteration_simple": "kaashth",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लकड़ी",
+              "transliteration_simple": "lakadi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "काठ",
+              "roman": "kaath",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for wood as a material."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ काष्ठ से बनी है।",
+            "hindi_transliteration_simple": "mez kaashth se bani hai.",
+            "english": "The table is made of wood."
+          },
+          "usage_note": "Standard term for wood as a material; लकड़ी is equally common in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a forested or wooded area",
+          "formal_hindi": {
+            "devanagari": "वन",
+            "transliteration_simple": "van",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जंगल",
+              "transliteration_simple": "jangal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वन में बहुत से पेड़ हैं।",
+            "hindi_transliteration_simple": "van mein bahut se ped hain.",
+            "english": "There are many trees in the wood."
+          },
+          "usage_note": "In this sense, वन is formal and जंगल is the everyday word."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

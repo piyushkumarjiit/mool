@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "entry_id": "0987D6C68314170B8B8E3B62CF",
+  "headword": "routine",
+  "headword_norm": "routine",
+  "tier": 2,
+  "freq_rank": 3769,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "27995DAD3691A83856D046BD49",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a3398975052941396567f28a14466cd06ec9a847c1ca5e1276cb6a03f9195b15",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "gemini-4-hydrogen",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T03:00:00.000Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "neon-d3-review#s4",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "routine",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a regular sequence of actions followed every day",
+          "formal_hindi": {
+            "devanagari": "दिनचर्या",
+            "transliteration_simple": "dincharya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नित्यक्रम",
+              "transliteration_simple": "nityakram",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रूटीन",
+              "roman": "routine",
+              "kind": "english_loan",
+              "note": "Very common in urban and workplace speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सुबह टहलना उसकी दिनचर्या का हिस्सा है।",
+            "hindi_transliteration_simple": "subah tahalna uski dincharya ka hissa hai.",
+            "english": "Morning walking is part of his daily routine."
+          },
+          "usage_note": "दिनचर्या refers specifically to a daily schedule or set of habits."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "done regularly as part of normal procedure",
+          "formal_hindi": {
+            "devanagari": "नियमित",
+            "transliteration_simple": "niyamit",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "डॉक्टर ने नियमित जाँच की सलाह दी।",
+            "hindi_transliteration_simple": "doctor ne niyamit jaanch ki salah di.",
+            "english": "The doctor advised a routine checkup."
+          },
+          "usage_note": "Used before nouns for regular, scheduled, or standard tasks."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "AI-drafted from reviewer-specified values (Neon D3 review s4), replacing failed DeepSeek draft."
+  },
+  "revision_history": []
+}

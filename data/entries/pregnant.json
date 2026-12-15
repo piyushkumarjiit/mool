@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "0350AFD2072B1DFD25FB7CD069",
+  "headword": "pregnant",
+  "headword_norm": "pregnant",
+  "tier": 2,
+  "freq_rank": 2637,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "72DC10412AF4620139D5877686",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ce75d95c0b259acc6061b1dddef355db710acefaccb57fb61aa972b714abc461",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:57:31.718Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:pregnant#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/pregnant",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "pregnant",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "carrying a developing baby in the body",
+          "formal_hindi": {
+            "devanagari": "गर्भवती",
+            "transliteration_simple": "garbhavati",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गर्भिणी",
+              "transliteration_simple": "garbhini",
+              "gender": null
+            },
+            {
+              "devanagari": "अंतर्वती",
+              "transliteration_simple": "antarvati",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रेग्नेंट",
+              "roman": "pregnant",
+              "kind": "english_loan",
+              "note": "Common in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गर्भवती महिला को नियमित जाँच करानी चाहिए।",
+            "hindi_transliteration_simple": "garbhavati mahila ko niyamit jaanch karani chahiye.",
+            "english": "A pregnant woman should get regular checkups."
+          },
+          "usage_note": "Standard and respectful term for a pregnant woman; गर्भिणी is more literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "full of meaning or hidden significance",
+          "formal_hindi": {
+            "devanagari": "अर्थगर्भित",
+            "transliteration_simple": "arthagarbhit",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भावपूर्ण",
+              "transliteration_simple": "bhavpurn",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसका मौन संदेश अर्थगर्भित था।",
+            "hindi_transliteration_simple": "uska maun sandesh arthagarbhit tha.",
+            "english": "His silent message was full of meaning."
+          },
+          "usage_note": "Used for speech, writing, or a pause that carries deep or implied meaning."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

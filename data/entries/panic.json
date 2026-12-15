@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "36ACE5C19CDF1A32BBC31D1248",
+  "headword": "panic",
+  "headword_norm": "panic",
+  "tier": 2,
+  "freq_rank": 4535,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B4481952B37AE5B2570FB4E672",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b261dc6f1eb90404c5cf8c3821472ff0572abd99ff8981051edacbbefcbbbf5a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:31:21.735Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:panic#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/panic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "panic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a sudden, overwhelming feeling of fear, especially one that spreads quickly among many people",
+          "formal_hindi": {
+            "devanagari": "घबराहट",
+            "transliteration_simple": "ghabrahat",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दहशत",
+              "transliteration_simple": "dahshat",
+              "gender": "f"
+            },
+            {
+              "devanagari": "आतंक",
+              "transliteration_simple": "aatank",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पैनिक",
+              "roman": "panic",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially in news and crowd situations."
+            },
+            {
+              "devanagari": "घबराना",
+              "roman": "ghabrana",
+              "kind": "everyday",
+              "note": "Verb form often used informally to describe the reaction."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भीड़ में अचानक घबराहट फैल गई।",
+            "hindi_transliteration_simple": "bheed mein achaanak ghabrahat phail gayi.",
+            "english": "Panic suddenly spread through the crowd."
+          },
+          "usage_note": "घबराहट is the most natural everyday noun for sudden fear; दहशत and आतंक are stronger and often used for widespread or terror-like fear."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to feel or cause sudden overwhelming fear",
+          "formal_hindi": {
+            "devanagari": "घबराना",
+            "transliteration_simple": "ghabrana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भयभीत होना",
+              "transliteration_simple": "bhaybheet hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सकपकाना",
+              "roman": "sakpakana",
+              "kind": "everyday",
+              "note": "Informal, suggests flustered confusion rather than pure fear."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शोर सुनकर लोग घबराने लगे।",
+            "hindi_transliteration_simple": "shor sunkar log ghabrane lage.",
+            "english": "Hearing the noise, people began to panic."
+          },
+          "usage_note": "Used as an intransitive verb for losing one's composure from fear; भयभीत होना is more formal and literal."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

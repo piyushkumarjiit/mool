@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "711802B2D6863F3CFEA5EBF216",
+  "headword": "propose",
+  "headword_norm": "propose",
+  "tier": 2,
+  "freq_rank": 1961,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2C9B1938C00A104F8AC17FBAF3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1c663027ec507ac735765c7a68990878982665756317a3e41b2b1dfa0a9623c2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:46:29.536Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:propose#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/propose",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "propose",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to suggest a plan or course of action for others to consider",
+          "formal_hindi": {
+            "devanagari": "प्रस्ताव रखना",
+            "transliteration_simple": "prastav rakhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सुझाव देना",
+              "transliteration_simple": "sujhav dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रपोज़ करना",
+              "roman": "propose karna",
+              "kind": "english_loan",
+              "note": "Common in urban and office speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अध्यापक ने कक्षा में एक नया विचार प्रस्तावित किया।",
+            "hindi_transliteration_simple": "adhyapak ne kaksha mein ek naya vichar prastavit kiya.",
+            "english": "The teacher proposed a new idea in class."
+          },
+          "usage_note": "The everyday verb is usually phrased as प्रस्ताव रखना; the single-word प्रस्तावित करना is common in formal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to ask someone to marry you",
+          "formal_hindi": {
+            "devanagari": "विवाह प्रस्ताव रखना",
+            "transliteration_simple": "vivah prastav rakhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "प्रपोज़ करना",
+              "roman": "propose karna",
+              "kind": "english_loan",
+              "note": "Widely used among younger speakers for a romantic proposal."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी साथी से विवाह प्रस्ताव रखा।",
+            "hindi_transliteration_simple": "usne apni saathi se vivah prastav rakha.",
+            "english": "He proposed marriage to his partner."
+          },
+          "usage_note": "Standard phrasing for a marriage proposal; the English loan is common in casual talk."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

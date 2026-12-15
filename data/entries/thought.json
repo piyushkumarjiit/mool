@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "8885AC8D7CC227A88EFA13B8A3",
+  "headword": "thought",
+  "headword_norm": "thought",
+  "tier": 2,
+  "freq_rank": 1796,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "62BCFFBC1EB713A62DB2C134E9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a87400b4f480f9860834fbfac4a82c6b6e24e8cf767f8a49c237ebb27195311f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:43:30.103Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:thought#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/thought",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "thought",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an idea or opinion that comes to mind",
+          "formal_hindi": {
+            "devanagari": "विचार",
+            "transliteration_simple": "vichaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ख़याल",
+              "transliteration_simple": "khayaal",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अभिमत",
+              "transliteration_simple": "abhimat",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आइडिया",
+              "roman": "idea",
+              "kind": "english_loan",
+              "note": "Very common in casual urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके मन में एक नया विचार आया।",
+            "hindi_transliteration_simple": "uske man mein ek naya vichaar aaya.",
+            "english": "A new thought came to his mind."
+          },
+          "usage_note": "The most general and neutral word for an idea or opinion in everyday Hindi."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the process or act of thinking",
+          "formal_hindi": {
+            "devanagari": "चिंतन",
+            "transliteration_simple": "chintan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुशीलन",
+              "transliteration_simple": "anushilan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सोच",
+              "roman": "soch",
+              "kind": "everyday",
+              "note": "Everyday spoken word for thinking or reflection."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गहन चिंतन से ही समाधान मिलता है।",
+            "hindi_transliteration_simple": "gahan chintan se hi samaadhaan milta hai.",
+            "english": "A solution comes only from deep thought."
+          },
+          "usage_note": "Formal term for sustained or reflective thinking; common in writing and speeches."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

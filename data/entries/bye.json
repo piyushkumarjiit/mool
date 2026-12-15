@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "8DED78466583483B78A445934D",
+  "headword": "bye",
+  "headword_norm": "bye",
+  "tier": 2,
+  "freq_rank": 3604,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C5BE0F49A2AC1933501FE8CD04",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "381af34f40423ae1d00252467b8b0a31d109140fbcda855facfecb37b75597df",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:13:47.170Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bye#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bye",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bye",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "interjection",
+          "english_gloss": "a casual farewell said when leaving or ending a conversation",
+          "formal_hindi": {
+            "devanagari": "अलविदा",
+            "transliteration_simple": "alvida",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विदा",
+              "transliteration_simple": "vida",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाय",
+              "roman": "bye",
+              "kind": "english_loan",
+              "note": "Extremely common in casual spoken Hindi, especially among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अब मुझे जाना है, अलविदा।",
+            "hindi_transliteration_simple": "ab mujhe jaana hai, alvida.",
+            "english": "I have to go now, goodbye."
+          },
+          "usage_note": "Used as a parting word; the loanword बाय is more casual and frequent in speech, while अलविदा is the standard formal equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

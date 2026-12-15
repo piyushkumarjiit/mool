@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "E6E79DF858DAEEDCE1340FA41C",
+  "headword": "surround",
+  "headword_norm": "surround",
+  "tier": 2,
+  "freq_rank": 3028,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8CF3A1C617DD894C9F4C1A88C9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9219eb95d04962f61e0956dd238c29f0c9972cf12268d5eb5dfa0226d3d06623",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:04:17.232Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:surround#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/surround",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "surround",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to encircle something or extend around it on all sides",
+          "formal_hindi": {
+            "devanagari": "घेरना",
+            "transliteration_simple": "gherna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घेरे हुए होना",
+              "transliteration_simple": "ghere hue hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "घेर लेना",
+              "roman": "gher lena",
+              "kind": "everyday",
+              "note": "Common spoken form emphasizing the completed action."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चों ने मेज़ को कुर्सियों से घेर लिया।",
+            "hindi_transliteration_simple": "bachchon ne mez ko kursiyon se gher liya.",
+            "english": "The children surrounded the table with chairs."
+          },
+          "usage_note": "The most general everyday verb for encircling or being all around something."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to enclose or confine on all sides so as to prevent escape",
+          "formal_hindi": {
+            "devanagari": "छेंकना",
+            "transliteration_simple": "chhenkna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घेरना",
+              "transliteration_simple": "gherna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "घेराबंदी करना",
+              "roman": "gherabandi karna",
+              "kind": "everyday",
+              "note": "Common in news and everyday speech for cordoning off an area."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने इलाके को छेंक लिया।",
+            "hindi_transliteration_simple": "pulis ne ilake ko chhenk liya.",
+            "english": "The police cordoned off the area."
+          },
+          "usage_note": "Used when the surrounding action blocks movement or escape, often by authorities."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

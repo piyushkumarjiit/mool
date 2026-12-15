@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "2DB9CE70A9AF1C8D8D4F87C30A",
+  "headword": "conflict",
+  "headword_norm": "conflict",
+  "tier": 2,
+  "freq_rank": 2230,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9FF0D5468AF5FD545758DD6B06",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4f10ae1e6115fa09bd81e03c8a470605500cd7ee05b9d70055991f793d506a77",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:50:29.441Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:conflict#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/conflict",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "conflict",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a serious disagreement or clash between opposing groups or people",
+          "formal_hindi": {
+            "devanagari": "विवाद",
+            "transliteration_simple": "vivaad",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रतिद्वंद्व",
+              "transliteration_simple": "pratidvandv",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टकराव",
+              "roman": "takaraav",
+              "kind": "everyday",
+              "note": "Very common in news and everyday speech for a clash."
+            },
+            {
+              "devanagari": "कॉन्फ्लिक्ट",
+              "roman": "conflict",
+              "kind": "english_loan",
+              "note": "Used in urban and workplace talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों दलों के बीच विवाद बढ़ता जा रहा है।",
+            "hindi_transliteration_simple": "dono dalon ke beech vivaad badhta ja raha hai.",
+            "english": "The conflict between the two parties keeps growing."
+          },
+          "usage_note": "Standard formal term for a dispute or clash between groups."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a situation in which two things cannot both be true or cannot both be done",
+          "formal_hindi": {
+            "devanagari": "असंगति",
+            "transliteration_simple": "asangati",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विरोधाभास",
+              "transliteration_simple": "virodhaabhaas",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टकराव",
+              "roman": "takaraav",
+              "kind": "everyday",
+              "note": "Also used for ideas or schedules that clash."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समय-सारणी में असंगति के कारण बैठक टालनी पड़ी।",
+            "hindi_transliteration_simple": "samay-saarani mein asangati ke karan baithak taalni padi.",
+            "english": "The meeting had to be postponed because of a conflict in the schedule."
+          },
+          "usage_note": "Used for logical or practical incompatibility, not for armed clashes."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

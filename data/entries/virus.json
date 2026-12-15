@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "06DF1EEE63B59DA52FD1A38C43",
+  "headword": "virus",
+  "headword_norm": "virus",
+  "tier": 2,
+  "freq_rank": 3468,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A4A539CFC6513655739DECA12D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f14c9c016c5d44328b93c677c1d41dc34d8457afda0925f19490e484021e8945",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:48:24.716Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:virus#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/virus",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "virus",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a tiny infectious agent that reproduces inside living cells and can cause disease",
+          "formal_hindi": {
+            "devanagari": "विषाणु",
+            "transliteration_simple": "vishanu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वायरस",
+              "transliteration_simple": "vayaras",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वाइरस",
+              "roman": "vairas",
+              "kind": "everyday",
+              "note": "Common spelling variant in everyday speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह विषाणु श्वसन तंत्र को प्रभावित करता है।",
+            "hindi_transliteration_simple": "yah vishanu shvasan tantra ko prabhavit karta hai.",
+            "english": "This virus affects the respiratory system."
+          },
+          "usage_note": "Standard formal term in biology and health writing; the loanword is also widely used."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a harmful computer program that spreads and damages files or systems",
+          "formal_hindi": {
+            "devanagari": "कंप्यूटर वायरस",
+            "transliteration_simple": "kampyutar vayaras",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कंप्यूटर वाइरस",
+              "transliteration_simple": "kampyutar vairas",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वायरस",
+              "roman": "vayaras",
+              "kind": "everyday",
+              "note": "Used alone in context for computer malware."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंप्यूटर वायरस ने उसकी सारी फ़ाइलें खराब कर दीं।",
+            "hindi_transliteration_simple": "kampyutar vayaras ne uski saari failein kharab kar din.",
+            "english": "The computer virus corrupted all his files."
+          },
+          "usage_note": "Common in computing contexts; the full compound is clearer when the biological sense is also possible."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

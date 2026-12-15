@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "ABD36E96DDA0FB07E43F88FDA6",
+  "headword": "coat",
+  "headword_norm": "coat",
+  "tier": 2,
+  "freq_rank": 3792,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7D155F77F161CA62E32BE7E2C5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "58786512286271300f0d3f405a98d91a6e3f16db26c7651eb0a5ede860a3a228",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:17:11.954Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:coat#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/coat",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "coat",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an outer garment with sleeves worn over other clothes to cover the upper body",
+          "formal_hindi": {
+            "devanagari": "कोट",
+            "transliteration_simple": "kot",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "जैकेट",
+              "roman": "jacket",
+              "kind": "english_loan",
+              "note": "Used for a shorter, lighter outer garment rather than a full coat."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सर्दी में उसने ऊनी कोट पहना।",
+            "hindi_transliteration_simple": "sardi mein usne ooni kot pehna.",
+            "english": "In the cold, he wore a woollen coat."
+          },
+          "usage_note": "The standard everyday word for a coat; the same form serves as both formal and spoken Hindi."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a layer of paint or other material applied over a surface",
+          "formal_hindi": {
+            "devanagari": "लेप",
+            "transliteration_simple": "lep",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आलेप",
+              "transliteration_simple": "aalep",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रलेप",
+              "transliteration_simple": "pralep",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "परत",
+              "roman": "parat",
+              "kind": "everyday",
+              "note": "Common spoken word for a layer of paint or coating."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दीवार पर रंग का दूसरा लेप लगाया गया।",
+            "hindi_transliteration_simple": "deewar par rang ka doosra lep lagaya gaya.",
+            "english": "A second coat of paint was applied to the wall."
+          },
+          "usage_note": "Used for a layer of paint, plaster, or similar material; 'परत' is the everyday spoken alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

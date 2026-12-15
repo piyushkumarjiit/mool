@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "D50D0F2EDB827164DA58C6BB2F",
+  "headword": "yellow",
+  "headword_norm": "yellow",
+  "tier": 2,
+  "freq_rank": 2045,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0F8E64CB3327DCC262FDC2764D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2e3764ab32f03e581cac24a805bd71c58d72554ac85d465539bbd6239b5b82bf",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:42.497Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:yellow#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/yellow",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "yellow",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "having the color of lemons or sunflower petals",
+          "formal_hindi": {
+            "devanagari": "पीला",
+            "transliteration_simple": "peela",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पीत",
+              "transliteration_simple": "peet",
+              "gender": null
+            },
+            {
+              "devanagari": "ज़र्द",
+              "transliteration_simple": "zard",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पीला रंग",
+              "roman": "peela rang",
+              "kind": "everyday",
+              "note": "Common spoken phrase for the color itself."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सूरजमुखी की पंखुड़ियाँ पीली होती हैं।",
+            "hindi_transliteration_simple": "soorajmukhi ki pankhudiyan peeli hoti hain.",
+            "english": "Sunflower petals are yellow."
+          },
+          "usage_note": "Standard everyday adjective for the color; agrees with the noun in gender and number."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the color of lemons and sunflower petals",
+          "formal_hindi": {
+            "devanagari": "पीला रंग",
+            "transliteration_simple": "peela rang",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पीत",
+              "transliteration_simple": "peet",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पीला",
+              "roman": "peela",
+              "kind": "everyday",
+              "note": "Often used alone to mean the color in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने दीवार पर पीला रंग लगाया।",
+            "hindi_transliteration_simple": "usne deevar par peela rang lagaya.",
+            "english": "He applied yellow paint to the wall."
+          },
+          "usage_note": "As a noun, the color name is usually expressed with रंग."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the middle light of a traffic signal, warning drivers to slow or stop",
+          "formal_hindi": {
+            "devanagari": "पीली बत्ती",
+            "transliteration_simple": "peeli batti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "येलो लाइट",
+              "roman": "yellow light",
+              "kind": "english_loan",
+              "note": "Common urban loan phrase for the traffic signal."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पीली बत्ती जलते ही वाहन धीमा कर देना चाहिए।",
+            "hindi_transliteration_simple": "peeli batti jalte hi vahan dheema kar dena chahiye.",
+            "english": "As soon as the yellow light comes on, vehicles should slow down."
+          },
+          "usage_note": "Everyday term for the caution light at a traffic signal."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "BCF6C3C948F557B33B94C0E5AB",
+  "headword": "gift",
+  "headword_norm": "gift",
+  "tier": 2,
+  "freq_rank": 1675,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C0A878375F5FF3B79AA3FAD8E5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "703ec3b72d2332b1ccc811b5ae174a65d5b74fbe30e31bdd4ae8d473d13b3a71",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:41:33.099Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:gift#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/gift",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "gift",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "something given to someone voluntarily, often on a special occasion",
+          "formal_hindi": {
+            "devanagari": "उपहार",
+            "transliteration_simple": "upahaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भेंट",
+              "transliteration_simple": "bhent",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गिफ्ट",
+              "roman": "gift",
+              "kind": "english_loan",
+              "note": "Extremely common in casual speech, especially among younger speakers."
+            },
+            {
+              "devanagari": "तोहफा",
+              "roman": "tohfa",
+              "kind": "everyday",
+              "note": "Warm everyday word, common in spoken Hindi and in gift-giving contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने जन्मदिन पर मुझे एक सुंदर उपहार दिया।",
+            "hindi_transliteration_simple": "usne janmadin par mujhe ek sundar upahaar diya.",
+            "english": "She gave me a lovely gift on my birthday."
+          },
+          "usage_note": "The standard formal word for a present; भेंट is a close formal alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a natural talent or ability",
+          "formal_hindi": {
+            "devanagari": "प्रतिभा",
+            "transliteration_simple": "pratibha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गुण",
+              "transliteration_simple": "gun",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हुनर",
+              "roman": "hunar",
+              "kind": "everyday",
+              "note": "Common in speech for a skill or knack."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसमें संगीत की विशेष प्रतिभा है।",
+            "hindi_transliteration_simple": "usmein sangeet ki vishesh pratibha hai.",
+            "english": "She has a special gift for music."
+          },
+          "usage_note": "Used for an inborn talent; प्रतिभा is the usual formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

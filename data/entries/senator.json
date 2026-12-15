@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "entry_id": "0A4C50CBFBFB1B808AA375710E",
+  "headword": "senator",
+  "headword_norm": "senator",
+  "tier": 2,
+  "freq_rank": 2541,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1252FF5E93E4DBE29B5B9A56F9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "32b7485b77d8f4e930606e850a9b93968f6abb92b1c95d7d92f103c3c5f7ee6a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:55:36.163Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:senator#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/senator",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "senator",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a member of a senate, the upper chamber of a legislature",
+          "formal_hindi": {
+            "devanagari": "सीनेटर",
+            "transliteration_simple": "sineitar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "राज्यसभा सदस्य",
+              "transliteration_simple": "rajyasabha sadasya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उस देश के सीनेटर ने नया विधेयक प्रस्तुत किया।",
+            "hindi_transliteration_simple": "us desh ke sineitar ne naya vidheyak prastut kiya.",
+            "english": "The senator of that country introduced a new bill."
+          },
+          "usage_note": "सीनेटर is the naturalized loanword used for members of senates in other countries; राज्यसभा सदस्य is the specific Indian term for a member of the Rajya Sabha."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

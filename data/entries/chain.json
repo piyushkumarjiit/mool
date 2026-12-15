@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "8DDE7A2BB691CFB1A9B034A033",
+  "headword": "chain",
+  "headword_norm": "chain",
+  "tier": 2,
+  "freq_rank": 2189,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F6F7438F4B9AB5FC7FA3D5003F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d54471def91ee2ec47bac95611ab599cd318d426f133879ea13c2adcae97e8ed",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:51.308Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:chain#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/chain",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "chain",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a series of connected metal links used for pulling, fastening, or securing",
+          "formal_hindi": {
+            "devanagari": "ज़ंजीर",
+            "transliteration_simple": "zanjeer",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "श्रृंखला",
+              "transliteration_simple": "shrinkhala",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चेन",
+              "roman": "chain",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech, especially for a bicycle or door chain."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने साइकिल की ज़ंजीर तेल से चिकनी की।",
+            "hindi_transliteration_simple": "usne saikil ki zanjeer tel se chikni ki.",
+            "english": "He oiled the bicycle chain."
+          },
+          "usage_note": "Standard everyday word for a physical chain of metal links."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a sequence of connected events, things, or people",
+          "formal_hindi": {
+            "devanagari": "श्रृंखला",
+            "transliteration_simple": "shrinkhala",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सिलसिला",
+              "transliteration_simple": "silsila",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "घटनाओं की श्रृंखला ने सबको चौंका दिया।",
+            "hindi_transliteration_simple": "ghatnaon ki shrinkhala ne sabko chaunka diya.",
+            "english": "The chain of events surprised everyone."
+          },
+          "usage_note": "Used for abstract sequences such as events, stores, or mountains."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

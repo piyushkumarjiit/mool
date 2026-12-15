@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "A56A8157B39B6C3E29E537DBF1",
+  "headword": "novel",
+  "headword_norm": "novel",
+  "tier": 2,
+  "freq_rank": 2305,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0AE90247F4E1B9826FEE24006E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a35695de7bad6e129886724f16209c29219e9125a628ed71f3811416856484a2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:51:39.472Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:novel#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/novel",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "novel",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a long work of prose fiction, typically book-length",
+          "formal_hindi": {
+            "devanagari": "उपन्यास",
+            "transliteration_simple": "upanyas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "नॉवेल",
+              "roman": "novel",
+              "kind": "english_loan",
+              "note": "Common in casual speech and bookshop talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने पुस्तकालय से एक नया उपन्यास लिया।",
+            "hindi_transliteration_simple": "usne pustakalay se ek naya upanyas liya.",
+            "english": "She borrowed a new novel from the library."
+          },
+          "usage_note": "Standard term for the literary genre; used in schools, publishing, and literary criticism."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "new, original, and not seen before",
+          "formal_hindi": {
+            "devanagari": "नवीन",
+            "transliteration_simple": "navin",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभिनव",
+              "transliteration_simple": "abhinav",
+              "gender": null
+            },
+            {
+              "devanagari": "नूतन",
+              "transliteration_simple": "nootan",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नया",
+              "roman": "naya",
+              "kind": "everyday",
+              "note": "The most common everyday word for 'new'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी सोच बहुत नवीन है।",
+            "hindi_transliteration_simple": "uski soch bahut navin hai.",
+            "english": "His thinking is very novel."
+          },
+          "usage_note": "Used for fresh or original ideas; नवीन is common in formal writing, while नया dominates speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

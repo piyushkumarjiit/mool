@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "2565D0BB7EC1F4086BB167F901",
+  "headword": "twice",
+  "headword_norm": "twice",
+  "tier": 2,
+  "freq_rank": 1503,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E22693140733B6F1BA161DAEEF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e1fded65743371eee58094471791c4bfc3508789af4a75fa124d77a67b318ef1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:32:10.962Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:twice#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/twice",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "twice",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "two times; on two occasions",
+          "formal_hindi": {
+            "devanagari": "दो बार",
+            "transliteration_simple": "do baar",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "द्विबार",
+              "transliteration_simple": "dvibaar",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दुगना",
+              "roman": "dugna",
+              "kind": "everyday",
+              "note": "Spoken in counting contexts, though strictly it means 'double' rather than 'two times'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैंने उसे दो बार फोन किया।",
+            "hindi_transliteration_simple": "maine use do baar phone kiya.",
+            "english": "I called him twice."
+          },
+          "usage_note": "The ordinary adverbial way to say 'twice' in Hindi is the phrase 'do baar'; the single-word form 'dvibaar' is more formal and bookish."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "to double the amount or degree; twofold",
+          "formal_hindi": {
+            "devanagari": "दोगुना",
+            "transliteration_simple": "doguna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दुगुना",
+              "transliteration_simple": "duguna",
+              "gender": null
+            },
+            {
+              "devanagari": "द्विगुण",
+              "transliteration_simple": "dvigun",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दूना",
+              "roman": "doona",
+              "kind": "everyday",
+              "note": "Common in speech for 'double', especially with quantities."
+            },
+            {
+              "devanagari": "दोहरा",
+              "roman": "dohra",
+              "kind": "everyday",
+              "note": "Everyday word for 'twofold' or 'repeated'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस साल की फसल पिछले साल से दोगुनी हुई।",
+            "hindi_transliteration_simple": "is saal ki fasal pichhle saal se doguni hui.",
+            "english": "This year's crop was twice that of last year."
+          },
+          "usage_note": "Used when 'twice' means 'double in quantity or degree'; 'doguna' and 'duguna' are the standard forms, while 'doona' and 'dohra' are common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

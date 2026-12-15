@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "09046B40ECCC92B99211C30DD7",
+  "headword": "refer",
+  "headword_norm": "refer",
+  "tier": 2,
+  "freq_rank": 2405,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B99D638B980EC1905B24661145",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6e9d16083e054b32f2c5b0c51155c3039865869265fa331b7f271613b9d80cc7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:10.535Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:refer#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/refer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "refer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to mention or direct attention to something",
+          "formal_hindi": {
+            "devanagari": "उल्लेख करना",
+            "transliteration_simple": "ullekh karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ज़िक्र करना",
+              "transliteration_simple": "zikr karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बात करना",
+              "roman": "baat karna",
+              "kind": "everyday",
+              "note": "Common in casual conversation for mentioning something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी बात में पुरानी घटना का उल्लेख किया।",
+            "hindi_transliteration_simple": "usne apni baat mein purani ghatna ka ullekh kiya.",
+            "english": "He referred to the old incident in his talk."
+          },
+          "usage_note": "Standard formal term for mentioning or alluding to something."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to send someone to another person or place for help or information",
+          "formal_hindi": {
+            "devanagari": "भेजना",
+            "transliteration_simple": "bhejna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रेषित करना",
+              "transliteration_simple": "preshit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेफर करना",
+              "roman": "refer karna",
+              "kind": "english_loan",
+              "note": "Common in medical and professional contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "डॉक्टर ने रोगी को विशेषज्ञ के पास भेजा।",
+            "hindi_transliteration_simple": "doctor ne rogi ko visheshagya ke paas bheja.",
+            "english": "The doctor referred the patient to a specialist."
+          },
+          "usage_note": "Used when directing someone to another authority or expert."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

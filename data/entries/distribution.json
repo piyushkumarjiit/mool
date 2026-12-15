@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "C01BA99CC852C716CB1FE1F6EB",
+  "headword": "distribution",
+  "headword_norm": "distribution",
+  "tier": 2,
+  "freq_rank": 2235,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "86840F2B8FF9C6F4AB3D602DDF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3ff22cb3ed314c8f048ddcfba1984c5a58648e493cafa2d1a992f96c05513dce",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:50:36.183Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:distribution#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/distribution",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "distribution",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of giving out or spreading something among people or places",
+          "formal_hindi": {
+            "devanagari": "वितरण",
+            "transliteration_simple": "vitaran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बँटवारा",
+              "transliteration_simple": "bantvara",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाँटना",
+              "roman": "baantna",
+              "kind": "everyday",
+              "note": "Common verb for handing things out."
+            },
+            {
+              "devanagari": "डिस्ट्रीब्यूशन",
+              "roman": "distribution",
+              "kind": "english_loan",
+              "note": "Used in business and logistics contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने राहत सामग्री का वितरण गाँवों में किया।",
+            "hindi_transliteration_simple": "sarkar ne raahat samagri ka vitaran gaon mein kiya.",
+            "english": "The government distributed relief material in the villages."
+          },
+          "usage_note": "Standard formal term for distribution of goods, resources, or information."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the way goods reach consumers, including storage, selling, shipping, and advertising",
+          "formal_hindi": {
+            "devanagari": "वितरण",
+            "transliteration_simple": "vitaran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "डिस्ट्रीब्यूशन",
+              "roman": "distribution",
+              "kind": "english_loan",
+              "note": "Frequent in business and marketing talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी का वितरण तंत्र बहुत मजबूत है।",
+            "hindi_transliteration_simple": "company ka vitaran tantra bahut majboot hai.",
+            "english": "The company's distribution network is very strong."
+          },
+          "usage_note": "Used in business and logistics for the channel through which goods reach consumers."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

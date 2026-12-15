@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "306D1D27848B39EF769CD9D539",
+  "headword": "moral",
+  "headword_norm": "moral",
+  "tier": 2,
+  "freq_rank": 3180,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D0E3862A80D7E8ABCD051ACD27",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "de33c5a4db4f91d8d4e59c3decbb0a9e7ab71cb43857f7da3d795c8d9fa3deca",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:06:32.579Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:moral#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/moral",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "moral",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "concerned with the principles of right and wrong behaviour",
+          "formal_hindi": {
+            "devanagari": "नैतिक",
+            "transliteration_simple": "naitik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नीतिपूर्ण",
+              "transliteration_simple": "nitipurn",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मॉरल",
+              "roman": "moral",
+              "kind": "english_loan",
+              "note": "Common in informal speech, especially in phrases about morale or moral support."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह एक नैतिक प्रश्न है जिस पर सबको विचार करना चाहिए।",
+            "hindi_transliteration_simple": "yah ek naitik prashn hai jis par sabko vichar karna chahiye.",
+            "english": "This is a moral question that everyone should think about."
+          },
+          "usage_note": "The standard adjective for ethical or moral matters; नैतिक is the most common formal choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a lesson about right behaviour that can be drawn from a story or event",
+          "formal_hindi": {
+            "devanagari": "सबक़",
+            "transliteration_simple": "sabaq",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शिक्षा",
+              "transliteration_simple": "shiksha",
+              "gender": "f"
+            },
+            {
+              "devanagari": "नसीहत",
+              "transliteration_simple": "nasihit",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सीख",
+              "roman": "seekh",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for the lesson of a story."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस कहानी का सबक़ यह है कि सच बोलना चाहिए।",
+            "hindi_transliteration_simple": "is kahani ka sabaq yah hai ki sach bolna chahiye.",
+            "english": "The moral of this story is that one should speak the truth."
+          },
+          "usage_note": "Used for the lesson or takeaway of a story, fable, or incident."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "E4FB64019BA3DC4E8D9041C9B4",
+  "headword": "iron",
+  "headword_norm": "iron",
+  "tier": 2,
+  "freq_rank": 1818,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FAD21DEFB17A3E3049E3AD89D9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dea8243c2c0e4a5128808b5a83baa7082eae2de64c5e3f875a904c6edd0fcd05",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:08.471Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:iron#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/iron",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "iron",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a common hard grey metal used to make steel and many tools",
+          "formal_hindi": {
+            "devanagari": "लोहा",
+            "transliteration_simple": "loha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लोह",
+              "transliteration_simple": "loh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आयरन",
+              "roman": "aayaran",
+              "kind": "english_loan",
+              "note": "Common in shops and modern speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह द्वार मजबूत लोहे का बना है।",
+            "hindi_transliteration_simple": "yah dvaar majboot lohe ka bana hai.",
+            "english": "This gate is made of strong iron."
+          },
+          "usage_note": "The everyday word for the metal; the standard term in general prose."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an electrical appliance with a flat heated base used to press wrinkles out of clothes",
+          "formal_hindi": {
+            "devanagari": "इस्तरी",
+            "transliteration_simple": "istari",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "प्रेस",
+              "roman": "press",
+              "kind": "english_loan",
+              "note": "Heard in urban households for the same appliance."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने कमीज पर इस्तरी फेरी।",
+            "hindi_transliteration_simple": "usne kameez par istari pheri.",
+            "english": "She ran the iron over the shirt."
+          },
+          "usage_note": "Standard household word for the clothes iron."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "B335EF5CA07B3A5AA302C56063",
+  "headword": "nation",
+  "headword_norm": "nation",
+  "tier": 2,
+  "freq_rank": 1358,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6ABF391D6405E48BAF05B78643",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "08a64dff9b03129fe320e7d0687558ff15fe9eb529adef1408dc377babbe2c31",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:30:00.839Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:nation#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/nation",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "nation",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large community of people sharing a common territory, history, language, or culture, usually organized as a sovereign state",
+          "formal_hindi": {
+            "devanagari": "राष्ट्र",
+            "transliteration_simple": "rashtra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "देश",
+              "transliteration_simple": "desh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुल्क",
+              "roman": "mulk",
+              "kind": "everyday",
+              "note": "Common in speech and in Urdu-influenced Hindi."
+            },
+            {
+              "devanagari": "वतन",
+              "roman": "vatan",
+              "kind": "everyday",
+              "note": "Familiar in poetry and patriotic speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हर राष्ट्र को अपनी एकता बनाए रखनी चाहिए।",
+            "hindi_transliteration_simple": "har rashtra ko apni ekta banaye rakhni chahiye.",
+            "english": "Every nation should maintain its unity."
+          },
+          "usage_note": "The standard formal term for a nation as a political and cultural community; देश is the more everyday synonym."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a group of people united by a shared identity such as language, religion, or ethnicity, even without a state of their own",
+          "formal_hindi": {
+            "devanagari": "क़ौम",
+            "transliteration_simple": "qaum",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समाज",
+              "transliteration_simple": "samaj",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मिल्लत",
+              "roman": "millat",
+              "kind": "everyday",
+              "note": "Used especially for a religious community."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह क़ौम अपनी भाषा और परंपरा को सहेजती है।",
+            "hindi_transliteration_simple": "yah qaum apni bhasha aur parampara ko sajheti hai.",
+            "english": "This community preserves its language and tradition."
+          },
+          "usage_note": "Used for a people or community bound by shared identity rather than a formal state."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

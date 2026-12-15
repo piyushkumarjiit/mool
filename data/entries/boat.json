@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "15106555F1BD50B17346C072EE",
+  "headword": "boat",
+  "headword_norm": "boat",
+  "tier": 2,
+  "freq_rank": 1938,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B6703E8980808C1ACB9F8E5865",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "140b6972f0e89de111bf31f0a1c218356ed3de95f5a2534d6cd54f96e9d17053",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:53.629Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:boat#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/boat",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "boat",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a small open craft for travelling on water, moved by oars, motor, or wind",
+          "formal_hindi": {
+            "devanagari": "नाव",
+            "transliteration_simple": "naav",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नौका",
+              "transliteration_simple": "nauka",
+              "gender": "f"
+            },
+            {
+              "devanagari": "कश्ती",
+              "transliteration_simple": "kashti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नैया",
+              "roman": "naiya",
+              "kind": "everyday",
+              "note": "Common in folk songs and everyday speech."
+            },
+            {
+              "devanagari": "बोट",
+              "roman": "boat",
+              "kind": "english_loan",
+              "note": "Frequently used in urban and tourist contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नदी के किनारे एक छोटी नाव खड़ी है।",
+            "hindi_transliteration_simple": "nadi ke kinare ek chhoti naav khadi hai.",
+            "english": "A small boat is moored at the riverbank."
+          },
+          "usage_note": "The standard everyday Hindi word for a small watercraft; नौका and कश्ती are common formal alternatives."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

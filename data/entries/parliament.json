@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "ECB0B40A9249B4E46D5213F4C4",
+  "headword": "parliament",
+  "headword_norm": "parliament",
+  "tier": 2,
+  "freq_rank": 1826,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4D14EA21AC406DC8558E40C09F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f2df9089dccfc0e861bf2d3689a0abfb6b217328da8e259a075d895bfa0cfd1c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:15.616Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:parliament#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/parliament",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "parliament",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the national legislative body that makes laws",
+          "formal_hindi": {
+            "devanagari": "संसद",
+            "transliteration_simple": "sansad",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "व्यवस्थापिका",
+              "transliteration_simple": "vyavasthapika",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पार्लियामेंट",
+              "roman": "parliament",
+              "kind": "english_loan",
+              "note": "Common in media and urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संसद में नया विधेयक पेश किया गया।",
+            "hindi_transliteration_simple": "sansad mein naya vidheyak pesh kiya gaya.",
+            "english": "A new bill was introduced in parliament."
+          },
+          "usage_note": "Standard term for the national legislature."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular session or assembly of a parliament",
+          "formal_hindi": {
+            "devanagari": "संसद सत्र",
+            "transliteration_simple": "sansad satra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "शीतकालीन संसद सत्र अगले सप्ताह शुरू होगा।",
+            "hindi_transliteration_simple": "sheetkalin sansad satra agle saptah shuru hoga.",
+            "english": "The winter parliament session will begin next week."
+          },
+          "usage_note": "Used for a specific session or meeting period of a parliament."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

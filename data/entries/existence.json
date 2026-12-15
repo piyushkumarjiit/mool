@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "7E14CD0AD125F148FB734AC26A",
+  "headword": "existence",
+  "headword_norm": "existence",
+  "tier": 2,
+  "freq_rank": 2673,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "297360C240CCCDA304FF15595D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "020cc849babdfd78787a1b34fb4389123207f1f47ebc772a1d66d0100f971bfc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:58:12.387Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:existence#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/existence",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "existence",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the state or fact of being alive or real",
+          "formal_hindi": {
+            "devanagari": "अस्तित्व",
+            "transliteration_simple": "astitva",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अस्ति",
+              "transliteration_simple": "asti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वजूद",
+              "roman": "vajood",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, especially in phrases about having a presence."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हर जीव का अपना अस्तित्व होता है।",
+            "hindi_transliteration_simple": "har jeev ka apna astitva hota hai.",
+            "english": "Every living being has its own existence."
+          },
+          "usage_note": "The standard everyday noun for being or existence; used in both formal and general contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the physical world and everything in it",
+          "formal_hindi": {
+            "devanagari": "ब्रह्मांड",
+            "transliteration_simple": "brahmand",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ब्रह्माण्ड",
+              "transliteration_simple": "brahmand",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सृष्टि",
+              "roman": "srishti",
+              "kind": "everyday",
+              "note": "Common in everyday and religious speech for the created world."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वैज्ञानिक ब्रह्मांड की उत्पत्ति पर शोध कर रहे हैं।",
+            "hindi_transliteration_simple": "vaigyanik brahmand ki utpatti par shodh kar rahe hain.",
+            "english": "Scientists are researching the origin of the universe."
+          },
+          "usage_note": "Used for the universe as empirical reality; the spelling ब्रह्माण्ड is also standard."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

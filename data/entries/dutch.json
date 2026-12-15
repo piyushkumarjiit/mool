@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "BEC219294DEE6A0FA8567054A6",
+  "headword": "dutch",
+  "headword_norm": "dutch",
+  "tier": 2,
+  "freq_rank": 3489,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "32FE2B2A8A607087A2E1369095",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "100632cc2b1bf5f420f206ab52d1f75950b27234332c40016af33d97a0ca758f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:11:43.942Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:dutch#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/dutch",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "dutch",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the language spoken in the Netherlands",
+          "formal_hindi": {
+            "devanagari": "डच",
+            "transliteration_simple": "dach",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "डच भाषा",
+              "transliteration_simple": "dach bhasha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वह नीदरलैंड में डच सीख रहा है।",
+            "hindi_transliteration_simple": "vah nidarland mein dach seekh raha hai.",
+            "english": "He is learning Dutch in the Netherlands."
+          },
+          "usage_note": "The standard Hindi name for the language; 'डच भाषा' is the fuller formal variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person from the Netherlands",
+          "formal_hindi": {
+            "devanagari": "नीदरलैंडवासी",
+            "transliteration_simple": "nidarlandvasi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नीदरलैंडी",
+              "transliteration_simple": "nidarlandi",
+              "gender": "mf"
+            },
+            {
+              "devanagari": "हालैंडवासी",
+              "transliteration_simple": "halandvasi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डच",
+              "roman": "dach",
+              "kind": "everyday",
+              "note": "Commonly used for both the language and the people."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह एक नीदरलैंडवासी पर्यटक से बात कर रहा था।",
+            "hindi_transliteration_simple": "vah ek nidarlandvasi paryatak se baat kar raha tha.",
+            "english": "He was talking to a Dutch tourist."
+          },
+          "usage_note": "Used for a national of the Netherlands; 'डच' is the everyday short form."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

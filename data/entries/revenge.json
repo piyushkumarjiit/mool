@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "90FD0257894E61F166BF73150F",
+  "headword": "revenge",
+  "headword_norm": "revenge",
+  "tier": 2,
+  "freq_rank": 4402,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "072699357D0D846C99371B9A81",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "efd89b81a0796ab212635f6696a65858169a789c985eaa050fc96cf1ce9f8024",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:29:09.744Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:revenge#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/revenge",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "revenge",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "harm or punishment inflicted on someone in return for a wrong they caused",
+          "formal_hindi": {
+            "devanagari": "प्रतिशोध",
+            "transliteration_simple": "pratishodh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बदला",
+              "transliteration_simple": "badla",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रतिकार",
+              "transliteration_simple": "pratikar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंतक़ाम",
+              "roman": "intaqaam",
+              "kind": "everyday",
+              "note": "Common in spoken and film Hindi, often with a dramatic tone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने भाई के अपमान का प्रतिशोध लिया।",
+            "hindi_transliteration_simple": "usne apne bhai ke apmaan ka pratishodh liya.",
+            "english": "He took revenge for the insult to his brother."
+          },
+          "usage_note": "The standard formal noun; commonly paired with the verb लेना."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to inflict harm in return for a wrong; to avenge",
+          "formal_hindi": {
+            "devanagari": "प्रतिशोध लेना",
+            "transliteration_simple": "pratishodh lena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बदला लेना",
+              "transliteration_simple": "badla lena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंतक़ाम लेना",
+              "roman": "intaqaam lena",
+              "kind": "everyday",
+              "note": "Frequent in colloquial speech and popular media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह अपने साथ हुए अन्याय का प्रतिशोध लेना चाहता था।",
+            "hindi_transliteration_simple": "vah apne saath hue anyaay ka pratishodh lena chahta tha.",
+            "english": "He wanted to take revenge for the injustice done to him."
+          },
+          "usage_note": "Expressed as a verb phrase with लेना; the noun alone does not carry verbal force."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

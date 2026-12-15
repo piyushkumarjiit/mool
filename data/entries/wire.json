@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "E88919B09AD51E5188819DFC17",
+  "headword": "wire",
+  "headword_norm": "wire",
+  "tier": 2,
+  "freq_rank": 3392,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8B0A7FCE5DCB2C87FED3955FBC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "953301caab6a7ddec3d6b883289ed460fbb29e1d112f6d6c9277920bea671576",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:10:05.979Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:wire#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/wire",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "wire",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a thin flexible strand or rod of metal",
+          "formal_hindi": {
+            "devanagari": "तार",
+            "transliteration_simple": "taar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तंतु",
+              "transliteration_simple": "tantu",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वायर",
+              "roman": "wire",
+              "kind": "english_loan",
+              "note": "Common in urban and technical speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बिजली के तार को मत छुओ।",
+            "hindi_transliteration_simple": "bijli ke taar ko mat chhuo.",
+            "english": "Do not touch the electrical wire."
+          },
+          "usage_note": "The standard everyday term for metal wire, including electrical wire."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a metal conductor that carries electricity",
+          "formal_hindi": {
+            "devanagari": "विद्युत तार",
+            "transliteration_simple": "vidyut taar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बिजली का तार",
+              "transliteration_simple": "bijli ka taar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वायर",
+              "roman": "wire",
+              "kind": "english_loan",
+              "note": "Frequent in informal technical contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मिस्त्री ने विद्युत तार को ठीक से जोड़ा।",
+            "hindi_transliteration_simple": "mistri ne vidyut taar ko theek se joda.",
+            "english": "The electrician connected the electrical wire properly."
+          },
+          "usage_note": "Used when the electrical function of the wire is emphasized."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a fence made of wire, often barbed",
+          "formal_hindi": {
+            "devanagari": "कंटीला तार",
+            "transliteration_simple": "kantila taar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तार की बाड़",
+              "transliteration_simple": "taar ki baad",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वायर फेंसिंग",
+              "roman": "wire fencing",
+              "kind": "english_loan",
+              "note": "Common in rural and construction contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "खेत के चारों ओर कंटीला तार लगाया गया है।",
+            "hindi_transliteration_simple": "khet ke charon or kantila taar lagaya gaya hai.",
+            "english": "Barbed wire has been put around the field."
+          },
+          "usage_note": "Refers specifically to wire fencing, especially barbed wire."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

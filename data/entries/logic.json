@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "A5E3EDB78C9EEC2FAB3D67ED48",
+  "headword": "logic",
+  "headword_norm": "logic",
+  "tier": 2,
+  "freq_rank": 3817,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B255E26B55E92EB28944E9FC23",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2d82e91daf7d128560bb3a233c2845730470388492488cce772963f17c4bb8a7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:17:43.641Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:logic#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/logic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "logic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the study of the principles of valid reasoning and inference",
+          "formal_hindi": {
+            "devanagari": "तर्कशास्त्र",
+            "transliteration_simple": "tarkashastra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तर्क-शास्त्र",
+              "transliteration_simple": "tark-shastra",
+              "gender": "m"
+            },
+            {
+              "devanagari": "हेतुविद्या",
+              "transliteration_simple": "hetuvidya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तर्क",
+              "roman": "tark",
+              "kind": "everyday",
+              "note": "Commonly used in everyday speech for reasoning in general."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह विश्वविद्यालय में तर्कशास्त्र पढ़ता है।",
+            "hindi_transliteration_simple": "vah vishvavidyalay mein tarkashastra padhta hai.",
+            "english": "He studies logic at the university."
+          },
+          "usage_note": "Standard formal term for the academic discipline of logic."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a way of reasoning that follows clear, step-by-step principles",
+          "formal_hindi": {
+            "devanagari": "तर्क",
+            "transliteration_simple": "tark",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "युक्ति",
+              "transliteration_simple": "yukti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लॉजिक",
+              "roman": "logic",
+              "kind": "english_loan",
+              "note": "Frequently used in informal and technical conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बात में स्पष्ट तर्क है।",
+            "hindi_transliteration_simple": "uski baat mein spasht tark hai.",
+            "english": "There is clear logic in his argument."
+          },
+          "usage_note": "Everyday sense referring to sound reasoning rather than the formal subject."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

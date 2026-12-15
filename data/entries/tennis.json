@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "2C648033B776D5370D3BA12923",
+  "headword": "tennis",
+  "headword_norm": "tennis",
+  "tier": 2,
+  "freq_rank": 3909,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F21530E9B033F7DB694C1317EE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4c4f82edc139003c70586c702cdea3ffc8aa397093609aef42f483363d65077f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:19:29.615Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tennis#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tennis",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tennis",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a sport in which players strike a ball over a net with racquets",
+          "formal_hindi": {
+            "devanagari": "टेनिस",
+            "transliteration_simple": "tenis",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लॉन टेनिस",
+              "transliteration_simple": "lon tenis",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टैनिस",
+              "roman": "tainis",
+              "kind": "everyday",
+              "note": "Common spelling variant in speech and informal writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह हर शाम टेनिस खेलता है।",
+            "hindi_transliteration_simple": "vah har shaam tenis khelta hai.",
+            "english": "He plays tennis every evening."
+          },
+          "usage_note": "The standard Hindi name for the sport; the longer form is used mainly for the grass-court game."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a single match or game of tennis",
+          "formal_hindi": {
+            "devanagari": "टेनिस",
+            "transliteration_simple": "tenis",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "कल का टेनिस बहुत रोमांचक था।",
+            "hindi_transliteration_simple": "kal ka tenis bahut romanchak tha.",
+            "english": "Yesterday's tennis match was very exciting."
+          },
+          "usage_note": "Used without a separate word for match when the context makes it clear."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

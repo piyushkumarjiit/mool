@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "9E3215CD01919E3F5E008528C4",
+  "headword": "diet",
+  "headword_norm": "diet",
+  "tier": 2,
+  "freq_rank": 2565,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BECA417940B467E55C0A8BE242",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "86faa97496cb5f91b6b9db9b1404b5056be8f7894ed718a3a6bf6fb6fe85a86a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:04.086Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:diet#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/diet",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "diet",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the food and drink a person or animal regularly consumes",
+          "formal_hindi": {
+            "devanagari": "आहार",
+            "transliteration_simple": "aahar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भोजन",
+              "transliteration_simple": "bhojan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खाना",
+              "roman": "khana",
+              "kind": "everyday",
+              "note": "Everyday spoken word for food in general."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "स्वस्थ रहने के लिए संतुलित आहार आवश्यक है।",
+            "hindi_transliteration_simple": "svasth rahne ke liye santulit aahar aavashyak hai.",
+            "english": "A balanced diet is necessary to stay healthy."
+          },
+          "usage_note": "Standard formal term for the habitual food intake of a person or animal."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a controlled eating plan followed to lose weight or improve health",
+          "formal_hindi": {
+            "devanagari": "पथ्य",
+            "transliteration_simple": "pathy",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मिताहार",
+              "transliteration_simple": "mitahar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डाइटिंग",
+              "roman": "daiting",
+              "kind": "english_loan",
+              "note": "Common spoken loanword for following a weight-loss diet."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चिकित्सक ने उसे पथ्य का पालन करने की सलाह दी।",
+            "hindi_transliteration_simple": "chikitsak ne use pathy ka palan karne ki salah di.",
+            "english": "The doctor advised him to follow a diet."
+          },
+          "usage_note": "Used for a regulated or medically advised eating regimen."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

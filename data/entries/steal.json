@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "entry_id": "85DDA2878A07560E38456B7508",
+  "headword": "steal",
+  "headword_norm": "steal",
+  "tier": 2,
+  "freq_rank": 3516,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "38CBBC38513B0202D5FCB90B97",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4c79bfc9d33fc34c7bc8a35b419e9b0b759e775cd896482c92c5f0e68df5ceb9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:12:19.139Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:steal#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/steal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "steal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to take something that belongs to someone else without permission and without intending to return it",
+          "formal_hindi": {
+            "devanagari": "चुराना",
+            "transliteration_simple": "churana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उड़ाना",
+              "transliteration_simple": "udana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चोरी करना",
+              "roman": "chori karna",
+              "kind": "everyday",
+              "note": "Very common spoken phrase for the act of stealing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने दुकान से एक घड़ी चुराई।",
+            "hindi_transliteration_simple": "usne dukaan se ek ghadi churai.",
+            "english": "He stole a watch from the shop."
+          },
+          "usage_note": "The standard everyday verb for taking someone else's property unlawfully."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to use someone else's idea or work as one's own without giving credit",
+          "formal_hindi": {
+            "devanagari": "चुराना",
+            "transliteration_simple": "churana",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "चोरी करना",
+              "roman": "chori karna",
+              "kind": "everyday",
+              "note": "Used informally for copying someone's idea or work without credit."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मेरी कविता की पंक्तियाँ चुरा लीं।",
+            "hindi_transliteration_simple": "usne meri kavita ki panktiyan chura lin.",
+            "english": "He stole lines from my poem."
+          },
+          "usage_note": "Common in discussions of plagiarism and intellectual credit."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to get something at an unusually low price",
+          "formal_hindi": {
+            "devanagari": "सस्ते में पाना",
+            "transliteration_simple": "saste mein pana",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मोल-भाव करके लेना",
+              "roman": "mol-bhav karke lena",
+              "kind": "everyday",
+              "note": "Everyday phrasing for bargaining a price down."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बाजार से यह कुर्ता बहुत सस्ते में पाया।",
+            "hindi_transliteration_simple": "usne bazaar se yah kurta bahut saste mein paya.",
+            "english": "He got this kurta from the market at a very low price."
+          },
+          "usage_note": "Informal sense; Hindi usually expresses it with a phrase rather than a single verb."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

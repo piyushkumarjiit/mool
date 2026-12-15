@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "892586694F215FD35AB9D03359",
+  "headword": "scope",
+  "headword_norm": "scope",
+  "tier": 2,
+  "freq_rank": 4546,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D982043CBCC8924BD0C5790C4C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "88e87e1bf21b94daa2b001c835d99b5f2b7005f963db812ee2e4e7b9eb63a52d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:31:34.280Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:scope#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/scope",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "scope",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the extent of a subject, activity, or responsibility; the range within which something applies",
+          "formal_hindi": {
+            "devanagari": "क्षेत्र",
+            "transliteration_simple": "kshetra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कार्यक्षेत्र",
+              "transliteration_simple": "karyakshetra",
+              "gender": "m"
+            },
+            {
+              "devanagari": "परिधि",
+              "transliteration_simple": "paridhi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्कोप",
+              "roman": "skop",
+              "kind": "english_loan",
+              "note": "Common in workplace and project discussions."
+            },
+            {
+              "devanagari": "दायरा",
+              "roman": "daayra",
+              "kind": "everyday",
+              "note": "Everyday spoken word for the range or extent of something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस परियोजना का क्षेत्र बहुत व्यापक है।",
+            "hindi_transliteration_simple": "is pariyojana ka kshetra bahut vyapak hai.",
+            "english": "The scope of this project is very broad."
+          },
+          "usage_note": "Use क्षेत्र or कार्यक्षेत्र for the range of a task, subject, or responsibility; दायरा is the natural spoken alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the opportunity or freedom to act or decide",
+          "formal_hindi": {
+            "devanagari": "अवसर",
+            "transliteration_simple": "avsar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गुंजाइश",
+              "transliteration_simple": "gunjaish",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्कोप",
+              "roman": "skop",
+              "kind": "english_loan",
+              "note": "Heard in informal professional talk about room to act."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सुधार के लिए अभी भी अवसर है।",
+            "hindi_transliteration_simple": "sudhaar ke liye abhi bhi avsar hai.",
+            "english": "There is still scope for improvement."
+          },
+          "usage_note": "In the sense of room or opportunity, गुंजाइश is especially natural in speech and writing."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the region of a program in which a name or variable is valid",
+          "formal_hindi": {
+            "devanagari": "क्षेत्र",
+            "transliteration_simple": "kshetra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कार्यक्षेत्र",
+              "transliteration_simple": "karyakshetra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्कोप",
+              "roman": "skop",
+              "kind": "english_loan",
+              "note": "Standard in programming discussions among Hindi speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस चर का क्षेत्र केवल इसी फलन तक सीमित है।",
+            "hindi_transliteration_simple": "is char ka kshetra keval isi phalan tak simit hai.",
+            "english": "The scope of this variable is limited to this function only."
+          },
+          "usage_note": "In programming, क्षेत्र is the formal term, while स्कोप is widely used in practice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

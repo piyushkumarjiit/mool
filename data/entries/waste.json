@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "9AADD9A47DFB3C2EA2F455903A",
+  "headword": "waste",
+  "headword_norm": "waste",
+  "tier": 2,
+  "freq_rank": 1606,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9650C4D431D794F241743435D5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "17ae433c091b310626cb4af5eadb3d2afb2ef43bf2e3f6327174976c3abdf8d9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:34:05.938Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:waste#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/waste",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "waste",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "unwanted or unusable material; rubbish or garbage",
+          "formal_hindi": {
+            "devanagari": "कचरा",
+            "transliteration_simple": "kachra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अपशिष्ट",
+              "transliteration_simple": "apashisht",
+              "gender": "m"
+            },
+            {
+              "devanagari": "कूड़ा",
+              "transliteration_simple": "kuda",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वेस्ट",
+              "roman": "waste",
+              "kind": "english_loan",
+              "note": "Common in urban and industrial contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "घर का कचरा हर रोज़ बाहर फेंकना चाहिए।",
+            "hindi_transliteration_simple": "ghar ka kachra har roz bahar phenkna chahiye.",
+            "english": "Household waste should be thrown out every day."
+          },
+          "usage_note": "The most common everyday Hindi word for household or general waste; अपशिष्ट is the more formal term used in official and environmental contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "careless or excessive use of something valuable; squandering",
+          "formal_hindi": {
+            "devanagari": "अपव्यय",
+            "transliteration_simple": "apavyay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बरबादी",
+              "transliteration_simple": "barbaadi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इसराफ़",
+              "roman": "israaf",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, especially in the phrase for wasting money."
+            },
+            {
+              "devanagari": "फ़िज़ूलखर्ची",
+              "roman": "fizoolkharchi",
+              "kind": "everyday",
+              "note": "Everyday word for wasteful spending."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पानी का अपव्यय रोकना हमारी ज़िम्मेदारी है।",
+            "hindi_transliteration_simple": "paani ka apavyay rokna hamari zimmedari hai.",
+            "english": "Preventing the waste of water is our responsibility."
+          },
+          "usage_note": "Used for the abstract act of squandering resources such as money, water, or time; not for physical garbage."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

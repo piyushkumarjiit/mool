@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "E4B580320CAC38ACC56FF88C2B",
+  "headword": "margin",
+  "headword_norm": "margin",
+  "tier": 2,
+  "freq_rank": 4453,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "41B9B18179A51784B09D1489EB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6eaee9e17048e98ae8ed51cfe6cb7829866f6bcda67471ad9135c8bc8fc137cc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:29:58.159Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:margin#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/margin",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "margin",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the blank edge of a page, often used for notes",
+          "formal_hindi": {
+            "devanagari": "हाशिया",
+            "transliteration_simple": "haashiya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपान्त",
+              "transliteration_simple": "upaant",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मार्जिन",
+              "roman": "margin",
+              "kind": "english_loan",
+              "note": "Common in printing and page-layout contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने पन्ने के हाशिये पर कुछ टिप्पणियाँ लिखीं।",
+            "hindi_transliteration_simple": "usne panne ke haashiye par kuch tippaniyaan likhin.",
+            "english": "He wrote some notes in the margin of the page."
+          },
+          "usage_note": "Standard term for the blank border of a page; also used for the edge of a printed sheet."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the outer edge or border of a flat area",
+          "formal_hindi": {
+            "devanagari": "सीमांत",
+            "transliteration_simple": "seemaant",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "किनारा",
+              "transliteration_simple": "kinaara",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सरहद",
+              "roman": "sarhad",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a boundary or border."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "खेत के सीमांत पर एक पेड़ खड़ा है।",
+            "hindi_transliteration_simple": "khet ke seemaant par ek ped khada hai.",
+            "english": "A tree stands at the edge of the field."
+          },
+          "usage_note": "Used for the outer boundary of a surface or area; किनारा is the more everyday alternative."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a difference or gap between two amounts or scores",
+          "formal_hindi": {
+            "devanagari": "अंतर",
+            "transliteration_simple": "antar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंतराल",
+              "transliteration_simple": "antaraal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़र्क़",
+              "roman": "fark",
+              "kind": "everyday",
+              "note": "Very common in speech for a difference between two things."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों दलों के अंकों में बड़ा अंतर है।",
+            "hindi_transliteration_simple": "dono dalon ke ankon mein bada antar hai.",
+            "english": "There is a large margin between the scores of the two teams."
+          },
+          "usage_note": "Used for a numerical gap or difference, especially in results and scores."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

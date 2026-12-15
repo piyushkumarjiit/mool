@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "FB889020F897E931B5E038E543",
+  "headword": "supply",
+  "headword_norm": "supply",
+  "tier": 2,
+  "freq_rank": 1605,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "552DFC6EB91CF4D4E86984E618",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3d72767f11f412855568565c40688a725bb72149a93f76c47d8b271590bdf001",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:34:03.534Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:supply#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/supply",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "supply",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act or amount of providing something that is needed",
+          "formal_hindi": {
+            "devanagari": "आपूर्ति",
+            "transliteration_simple": "aapurti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पूर्ति",
+              "transliteration_simple": "purti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सप्लाई",
+              "roman": "supply",
+              "kind": "english_loan",
+              "note": "Common in business and shop talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाजार में अनाज की आपूर्ति पर्याप्त है।",
+            "hindi_transliteration_simple": "bazaar mein anaj ki aapurti paryapt hai.",
+            "english": "The supply of grain in the market is sufficient."
+          },
+          "usage_note": "Standard formal noun for the provision or stock of goods and services."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to provide or make something available",
+          "formal_hindi": {
+            "devanagari": "प्रदान करना",
+            "transliteration_simple": "pradan karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपलब्ध कराना",
+              "transliteration_simple": "upalabdh karana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "देना",
+              "roman": "dena",
+              "kind": "everyday",
+              "note": "Neutral everyday verb for giving or providing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ग्राहकों को बिजली प्रदान करती है।",
+            "hindi_transliteration_simple": "kampani grahakon ko bijli pradan karti hai.",
+            "english": "The company supplies electricity to customers."
+          },
+          "usage_note": "Formal verb phrase used for supplying goods, services, or utilities."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

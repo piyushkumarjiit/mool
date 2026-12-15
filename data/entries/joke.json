@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "C26549569DB882A79629CCFFDA",
+  "headword": "joke",
+  "headword_norm": "joke",
+  "tier": 2,
+  "freq_rank": 2065,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3FC69ACF12C118964C966A6BA9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d0ddd66eea98337eec41c19dafa4a6af5dfefe314e6de818d2cf4a503d760015",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:59.389Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:joke#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/joke",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "joke",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a short amusing story or remark told to make people laugh",
+          "formal_hindi": {
+            "devanagari": "चुटकुला",
+            "transliteration_simple": "chutkula",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चुटकला",
+              "transliteration_simple": "chutkala",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जोक",
+              "roman": "jok",
+              "kind": "english_loan",
+              "note": "Common in urban speech and media."
+            },
+            {
+              "devanagari": "मजाक",
+              "roman": "mazaak",
+              "kind": "everyday",
+              "note": "Everyday word for a joke or fun."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने सभा में एक मजेदार चुटकुला सुनाया।",
+            "hindi_transliteration_simple": "usne sabha mein ek majedaar chutkula sunaya.",
+            "english": "He told a funny joke at the gathering."
+          },
+          "usage_note": "Standard term for a short humorous story or remark."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "something said or done for amusement rather than seriously",
+          "formal_hindi": {
+            "devanagari": "मज़ाक",
+            "transliteration_simple": "mazaak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिहास",
+              "transliteration_simple": "parihaas",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हँसी",
+              "roman": "hansi",
+              "kind": "everyday",
+              "note": "Common in phrases about taking something lightly."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैंने यह बात मज़ाक में कही थी।",
+            "hindi_transliteration_simple": "maine yah baat mazaak mein kahi thi.",
+            "english": "I said this as a joke."
+          },
+          "usage_note": "Used for playful remarks or actions not meant seriously."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

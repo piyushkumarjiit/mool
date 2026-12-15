@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "459738F5C9504476D7E879D42E",
+  "headword": "tune",
+  "headword_norm": "tune",
+  "tier": 2,
+  "freq_rank": 4479,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AEF70A46F746A977D051250504",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "498f2021263397cd4bd5b72a41233e068b908bf955fb3685c710e27eb3cf65a7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:30:21.697Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tune#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tune",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tune",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a melody or short musical composition",
+          "formal_hindi": {
+            "devanagari": "धुन",
+            "transliteration_simple": "dhun",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लय",
+              "transliteration_simple": "lay",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्यून",
+              "roman": "tyoon",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for film or pop songs."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह पुरानी धुन आज भी लोगों को पसंद आती है।",
+            "hindi_transliteration_simple": "yah purani dhun aaj bhi logon ko pasand aati hai.",
+            "english": "This old tune is still liked by people today."
+          },
+          "usage_note": "The everyday Hindi word for a melody; 'लय' leans more toward rhythm or tempo."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the act of adjusting a musical instrument to the correct pitch",
+          "formal_hindi": {
+            "devanagari": "सुर-मिलान",
+            "transliteration_simple": "sur-milan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ट्यूनिंग",
+              "roman": "tyooning",
+              "kind": "english_loan",
+              "note": "Common among musicians and in technical contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संगीतकार ने वाद्य यंत्र का सुर-मिलान ध्यान से किया।",
+            "hindi_transliteration_simple": "sangeetkar ne vadya yantra ka sur-milan dhyan se kiya.",
+            "english": "The musician carefully tuned the instrument."
+          },
+          "usage_note": "Used for adjusting an instrument to the right pitch; the loanword 'ट्यूनिंग' is common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

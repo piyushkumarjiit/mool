@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "449E13F9D6A58FBA87DD212A5A",
+  "headword": "aspect",
+  "headword_norm": "aspect",
+  "tier": 2,
+  "freq_rank": 2916,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A0BE9E661352E304FF756A6BE4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b725154534b4178397593060c77d2729b8c2575d9d3d1f59fe09e176de3288cf",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:35.909Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:aspect#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/aspect",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "aspect",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a particular part, feature, or element of something",
+          "formal_hindi": {
+            "devanagari": "पहलू",
+            "transliteration_simple": "pahlu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पक्ष",
+              "transliteration_simple": "paksh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एस्पेक्ट",
+              "roman": "aspect",
+              "kind": "english_loan",
+              "note": "Common in technical and academic speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस समस्या के हर पहलू पर विचार करना आवश्यक है।",
+            "hindi_transliteration_simple": "is samasya ke har pahlu par vichar karna avashyak hai.",
+            "english": "It is necessary to consider every aspect of this problem."
+          },
+          "usage_note": "Standard everyday term for a side or feature of a matter."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the way something appears from a particular direction or point of view",
+          "formal_hindi": {
+            "devanagari": "दृश्य",
+            "transliteration_simple": "drishya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रूप",
+              "transliteration_simple": "rup",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नज़ारा",
+              "roman": "nazara",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a view or scene."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पहाड़ की चोटी से नगर का दृश्य सुंदर दिखता है।",
+            "hindi_transliteration_simple": "pahad ki choti se nagar ka drishya sundar dikhta hai.",
+            "english": "The view of the city from the hilltop looks beautiful."
+          },
+          "usage_note": "Used for the visible appearance or view of something."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

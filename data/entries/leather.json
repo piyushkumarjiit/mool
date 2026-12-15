@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "97AD56586D2918A626D9FBB952",
+  "headword": "leather",
+  "headword_norm": "leather",
+  "tier": 2,
+  "freq_rank": 3880,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "ECA4D631F4CA49105B3F177CF9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "907682e2fa66431f0a96e95b1c4195c62c56a02065ca4e6589c48906701a1c76",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:18:44.425Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:leather#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/leather",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "leather",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a tough material made from animal skin by tanning, used for clothing, shoes, and bags",
+          "formal_hindi": {
+            "devanagari": "चमड़ा",
+            "transliteration_simple": "chamda",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चर्म",
+              "transliteration_simple": "charm",
+              "gender": "m"
+            },
+            {
+              "devanagari": "खाल",
+              "transliteration_simple": "khaal",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लेदर",
+              "roman": "leather",
+              "kind": "english_loan",
+              "note": "Common in shops and urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस जूते का ऊपरी भाग असली चमड़े का बना है।",
+            "hindi_transliteration_simple": "is joote ka upri bhaag asli chamde ka bana hai.",
+            "english": "The upper part of this shoe is made of real leather."
+          },
+          "usage_note": "The standard everyday term for tanned animal hide; चर्म is more formal or literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a piece of leather used for polishing or cleaning",
+          "formal_hindi": {
+            "devanagari": "चमड़ा",
+            "transliteration_simple": "chamda",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पालिश का चमड़ा",
+              "roman": "polish ka chamda",
+              "kind": "everyday",
+              "note": "Descriptive everyday phrase for a polishing cloth or pad."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने जूते को चमड़े से रगड़कर चमकाया।",
+            "hindi_transliteration_simple": "usne joote ko chamde se ragadkar chamkaya.",
+            "english": "He rubbed the shoe with a piece of leather to make it shine."
+          },
+          "usage_note": "Usually understood from context; the same word चमड़ा is used for the material and the polishing piece."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

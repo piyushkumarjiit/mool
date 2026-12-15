@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "806CF1FB3237B6293855DFA330",
+  "headword": "nursing",
+  "headword_norm": "nursing",
+  "tier": 2,
+  "freq_rank": 4096,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4D728A60660173CCA38A480DB5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "50634fa9687bc7cd5ae266c6711b8a23ec74f182f02b27d1d7e2e80be7922fc6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:22:57.533Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:nursing#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/nursing",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "nursing",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the profession or work of caring for sick or injured patients",
+          "formal_hindi": {
+            "devanagari": "शुश्रूषा",
+            "transliteration_simple": "shushrusha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तीमारदारी",
+              "transliteration_simple": "timardari",
+              "gender": "f"
+            },
+            {
+              "devanagari": "सेवा-शुश्रूषा",
+              "transliteration_simple": "seva-shushrusha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नर्सिंग",
+              "roman": "nursing",
+              "kind": "english_loan",
+              "note": "The everyday spoken word for the profession, especially in urban and hospital settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अस्पताल में शुश्रूषा का प्रशिक्षण लिया।",
+            "hindi_transliteration_simple": "usne aspatal mein shushrusha ka prashikshan liya.",
+            "english": "She took training in nursing at the hospital."
+          },
+          "usage_note": "Standard formal term for the caregiving profession; the loanword नर्सिंग dominates casual speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the act of feeding a baby with breast milk",
+          "formal_hindi": {
+            "devanagari": "स्तनपान",
+            "transliteration_simple": "stanpaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्तन्यपान",
+              "transliteration_simple": "stanyapaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दूध पिलाना",
+              "roman": "doodh pilana",
+              "kind": "everyday",
+              "note": "Plain everyday phrasing used by most speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नवजात शिशु के लिए स्तनपान अत्यंत आवश्यक है।",
+            "hindi_transliteration_simple": "navjaat shishu ke liye stanpaan atyant aavashyak hai.",
+            "english": "Breastfeeding is essential for a newborn baby."
+          },
+          "usage_note": "Formal and health-context term; everyday speech usually says दूध पिलाना."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

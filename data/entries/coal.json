@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "3573AE0B7E3EBE8C4FBEE0DE14",
+  "headword": "coal",
+  "headword_norm": "coal",
+  "tier": 2,
+  "freq_rank": 2985,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B4A344F5A0A9422D19D006F0C1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c9869f82e3cf4638dbc2b96e5ed008be1ade0805adf51fe7c06709fa3d46ae8d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:03:37.160Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:coal#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/coal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "coal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a black or brownish-black rock formed from ancient plant remains, burned as fuel",
+          "formal_hindi": {
+            "devanagari": "कोयला",
+            "transliteration_simple": "koyla",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खनिज कोयला",
+              "transliteration_simple": "khanij koyla",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पत्थर का कोयला",
+              "roman": "patthar ka koyla",
+              "kind": "everyday",
+              "note": "Common spoken phrase distinguishing mineral coal from charcoal."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सर्दियों में गाँव के लोग कोयला जलाकर घर गर्म करते हैं।",
+            "hindi_transliteration_simple": "sardiyon mein gaanv ke log koyla jalakarke ghar garm karte hain.",
+            "english": "In winter, village people burn coal to heat their homes."
+          },
+          "usage_note": "The standard everyday Hindi word for mineral coal used as fuel."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a glowing or charred piece of coal or wood used for burning",
+          "formal_hindi": {
+            "devanagari": "अंगारा",
+            "transliteration_simple": "angara",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंगार",
+              "transliteration_simple": "angar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अलात",
+              "roman": "alat",
+              "kind": "everyday",
+              "note": "Regional spoken variant for a burning ember."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चूल्हे में अंगारा अभी भी दहक रहा था।",
+            "hindi_transliteration_simple": "chulhe mein angara abhi bhi dahak raha tha.",
+            "english": "The ember in the stove was still glowing."
+          },
+          "usage_note": "Used for a live, glowing ember rather than bulk coal fuel."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

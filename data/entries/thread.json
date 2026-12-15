@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "B1B5640352C15E76E3E694C3C1",
+  "headword": "thread",
+  "headword_norm": "thread",
+  "tier": 2,
+  "freq_rank": 3332,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0EE27C376B102088FA2EF96080",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2b87e1481c32fa0de3c21685afa72dbd993ec1165f735b60d2edd81e191f8340",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:09:17.019Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:thread#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/thread",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "thread",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a thin cord of spun fibers used for sewing or weaving",
+          "formal_hindi": {
+            "devanagari": "धागा",
+            "transliteration_simple": "dhaga",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तागा",
+              "transliteration_simple": "taga",
+              "gender": "m"
+            },
+            {
+              "devanagari": "सूत",
+              "transliteration_simple": "soot",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डोरा",
+              "roman": "dora",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a thin cord or string."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दर्जी ने कपड़े में मजबूत धागा लगाया।",
+            "hindi_transliteration_simple": "darji ne kapde mein majboot dhaga lagaya.",
+            "english": "The tailor used strong thread in the cloth."
+          },
+          "usage_note": "The standard everyday word for sewing thread; तागा and सूत are also common in formal and regional usage."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a fine filament or strand, as of a spiderweb or a manufactured fiber",
+          "formal_hindi": {
+            "devanagari": "तंतु",
+            "transliteration_simple": "tantu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रेशा",
+              "transliteration_simple": "resha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "धागा",
+              "roman": "dhaga",
+              "kind": "everyday",
+              "note": "Often used loosely for any thin strand."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मकड़ी के जाले का तंतु बहुत पतला होता है।",
+            "hindi_transliteration_simple": "makdi ke jaale ka tantu bahut patla hota hai.",
+            "english": "The filament of a spiderweb is very thin."
+          },
+          "usage_note": "तंतु is the formal term for a fine filament or fiber strand; रेशा is common for fiber."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

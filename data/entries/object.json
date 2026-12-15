@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "2D4AE61ADFBA1DDB4D986032F5",
+  "headword": "object",
+  "headword_norm": "object",
+  "tier": 2,
+  "freq_rank": 2631,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "75602DA75A4A9414C6421563A8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "83747e3e6a3c2d7397e40de88fadf57a2ae0a78547056c8e6dec3bd057ad50f8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:57:26.722Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:object#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/object",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "object",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a physical thing that can be seen or touched",
+          "formal_hindi": {
+            "devanagari": "वस्तु",
+            "transliteration_simple": "vastu",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पदार्थ",
+              "transliteration_simple": "padarth",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चीज़",
+              "roman": "cheez",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for a thing."
+            },
+            {
+              "devanagari": "ऑब्जेक्ट",
+              "roman": "object",
+              "kind": "english_loan",
+              "note": "Used in technical and urban contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ पर एक भारी वस्तु रखी है।",
+            "hindi_transliteration_simple": "mez par ek bhari vastu rakhi hai.",
+            "english": "A heavy object is placed on the table."
+          },
+          "usage_note": "Standard general term for a physical thing; पदार्थ is also common but can suggest material or substance."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a goal or purpose that someone is trying to achieve",
+          "formal_hindi": {
+            "devanagari": "उद्देश्य",
+            "transliteration_simple": "uddeshya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लक्ष्य",
+              "transliteration_simple": "lakshya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मक़सद",
+              "roman": "maqsad",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for aim or purpose."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस योजना का मुख्य उद्देश्य गरीबों की सहायता करना है।",
+            "hindi_transliteration_simple": "is yojana ka mukhya uddeshya garibon ki sahayata karna hai.",
+            "english": "The main object of this scheme is to help the poor."
+          },
+          "usage_note": "Used for an aim or purpose, especially in formal writing."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "in grammar, the noun or pronoun that receives the action of a verb or follows a preposition",
+          "formal_hindi": {
+            "devanagari": "कर्म",
+            "transliteration_simple": "karm",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कर्म कारक",
+              "transliteration_simple": "karm karak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऑब्जेक्ट",
+              "roman": "object",
+              "kind": "english_loan",
+              "note": "Common in English-medium grammar teaching."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वाक्य में क्रिया के बाद आने वाले शब्द को कर्म कहते हैं।",
+            "hindi_transliteration_simple": "vakya mein kriya ke baad aane wale shabd ko karm kahte hain.",
+            "english": "In a sentence, the word that comes after the verb is called the object."
+          },
+          "usage_note": "कर्म is the standard grammatical term; कर्म कारक is the more explicit case label."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

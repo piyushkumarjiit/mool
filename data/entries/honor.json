@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "9FA119F443A058612947B643F9",
+  "headword": "honor",
+  "headword_norm": "honor",
+  "tier": 2,
+  "freq_rank": 2024,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B53A091DD1286510F835BD08E6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5ecf39aab0390141024691cc2cea489a36b98dd70026c08c0be1a3eea16f1aef",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:25.980Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:honor#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/honor",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "honor",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "respect and admiration shown to someone for their character or achievements",
+          "formal_hindi": {
+            "devanagari": "सम्मान",
+            "transliteration_simple": "samman",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आदर",
+              "transliteration_simple": "aadar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इज़्ज़त",
+              "roman": "izzat",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for personal respect."
+            },
+            {
+              "devanagari": "ऑनर",
+              "roman": "onar",
+              "kind": "english_loan",
+              "note": "Used in formal or ceremonial contexts, especially in titles."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समाज में उसका सम्मान बहुत बढ़ गया है।",
+            "hindi_transliteration_simple": "samaj mein uska samman bahut badh gaya hai.",
+            "english": "His respect in society has increased greatly."
+          },
+          "usage_note": "The standard formal noun for respect or esteem; इज़्ज़त is the everyday spoken equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a mark of respect or recognition, such as an award or title",
+          "formal_hindi": {
+            "devanagari": "पुरस्कार",
+            "transliteration_simple": "puraskar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सम्मान",
+              "transliteration_simple": "samman",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इनाम",
+              "roman": "inaam",
+              "kind": "everyday",
+              "note": "Commonly used for a prize or reward."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे उसके काम के लिए विशेष पुरस्कार मिला।",
+            "hindi_transliteration_simple": "use uske kaam ke liye vishesh puraskar mila.",
+            "english": "He received a special award for his work."
+          },
+          "usage_note": "Used for an award or formal recognition; इनाम is the everyday word for a prize."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a sense of personal dignity and moral integrity",
+          "formal_hindi": {
+            "devanagari": "प्रतिष्ठा",
+            "transliteration_simple": "pratishtha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गौरव",
+              "transliteration_simple": "gaurav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इज़्ज़त",
+              "roman": "izzat",
+              "kind": "everyday",
+              "note": "Common in phrases about protecting one's dignity."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी प्रतिष्ठा बचाने के लिए सच बोला।",
+            "hindi_transliteration_simple": "usne apni pratishtha bachane ke liye sach bola.",
+            "english": "He told the truth to protect his dignity."
+          },
+          "usage_note": "Refers to personal dignity or social standing; गौरव emphasizes pride and prestige."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

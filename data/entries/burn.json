@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "entry_id": "F8EB577B9441B4C1EFC480A174",
+  "headword": "burn",
+  "headword_norm": "burn",
+  "tier": 2,
+  "freq_rank": 2761,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E94DF2B9C1BBDDFCD057449077",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "69bc6d8b0eb8b75843f5aa0fc46db00c4a1b8bc2438467cd3dadb1cc84868a63",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:59:46.841Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:burn#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/burn",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "burn",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a physical injury caused by heat, fire, or a hot surface",
+          "formal_hindi": {
+            "devanagari": "जलन",
+            "transliteration_simple": "jalan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दाह",
+              "transliteration_simple": "daah",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जलना",
+              "roman": "jalna",
+              "kind": "everyday",
+              "note": "Commonly used for the act or sensation of burning."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गरम पानी से उसके हाथ पर जलन हो गई।",
+            "hindi_transliteration_simple": "garam paani se uske haath par jalan ho gayi.",
+            "english": "He got a burn on his hand from the hot water."
+          },
+          "usage_note": "Standard noun for a burn injury; also used for a burning sensation."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to be on fire or to be damaged by fire or heat",
+          "formal_hindi": {
+            "devanagari": "जलना",
+            "transliteration_simple": "jalna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "जल जाना",
+              "roman": "jal jaana",
+              "kind": "everyday",
+              "note": "Common completive form meaning to get burned."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सूखी लकड़ी आग में जल गई।",
+            "hindi_transliteration_simple": "sookhi lakdi aag mein jal gayi.",
+            "english": "The dry wood burned in the fire."
+          },
+          "usage_note": "Intransitive verb for burning or being burned."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to set fire to something or to cause something to burn",
+          "formal_hindi": {
+            "devanagari": "जलाना",
+            "transliteration_simple": "jalana",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "आग लगाना",
+              "roman": "aag lagana",
+              "kind": "everyday",
+              "note": "Common phrase for setting something on fire."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने पुराने कागज जलाए।",
+            "hindi_transliteration_simple": "usne purane kaagaz jalaye.",
+            "english": "He burned the old papers."
+          },
+          "usage_note": "Transitive verb for causing something to burn."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

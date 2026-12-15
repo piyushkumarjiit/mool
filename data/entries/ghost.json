@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "621EDED73A9E7FA21091202804",
+  "headword": "ghost",
+  "headword_norm": "ghost",
+  "tier": 2,
+  "freq_rank": 3425,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "314DEF23FFEF0E0C35677A2DAE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7f4bb83058776168b06e143fdd81e0ce607b35d3a8b3b51be2f2d226337a4bf3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:10:41.463Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ghost#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ghost",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ghost",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the spirit of a dead person that appears to the living",
+          "formal_hindi": {
+            "devanagari": "प्रेत",
+            "transliteration_simple": "pret",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भूत",
+              "transliteration_simple": "bhoot",
+              "gender": "m"
+            },
+            {
+              "devanagari": "पिशाच",
+              "transliteration_simple": "pishach",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जिन",
+              "roman": "jin",
+              "kind": "everyday",
+              "note": "Common in folk stories and everyday speech."
+            },
+            {
+              "devanagari": "छाया",
+              "roman": "chhaya",
+              "kind": "everyday",
+              "note": "Used figuratively for a ghostly presence."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव के लोग उस पुराने घर में प्रेत का होना मानते हैं।",
+            "hindi_transliteration_simple": "gaanv ke log us purane ghar mein pret ka hona maante hain.",
+            "english": "The villagers believe there is a ghost in that old house."
+          },
+          "usage_note": "Standard formal term for a ghost or disembodied spirit; common in stories and religious contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a faint, shadowy image or trace of something",
+          "formal_hindi": {
+            "devanagari": "छाया",
+            "transliteration_simple": "chhaya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साया",
+              "transliteration_simple": "saaya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आसेब",
+              "roman": "aaseb",
+              "kind": "everyday",
+              "note": "Regional and literary use for a shadowy presence."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दूर से पहाड़ की केवल एक धुँधली छाया दिखाई देती है।",
+            "hindi_transliteration_simple": "door se pahaad ki keval ek dhundhli chhaya dikhai deti hai.",
+            "english": "From a distance, only a faint shadow of the mountain is visible."
+          },
+          "usage_note": "Used for a faint or shadowy semblance, not necessarily supernatural."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

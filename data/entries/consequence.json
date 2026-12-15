@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "F0E3A470F138A56D031216E64A",
+  "headword": "consequence",
+  "headword_norm": "consequence",
+  "tier": 2,
+  "freq_rank": 3094,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1A0B60204D022C666C87EF9FE1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f9662ba617770fde38455112f11f034e77562682c419fe4a28c1bbc9a8459883",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:20.939Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:consequence#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/consequence",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "consequence",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a result or outcome that follows from an action or cause",
+          "formal_hindi": {
+            "devanagari": "परिणाम",
+            "transliteration_simple": "parinaam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नतीजा",
+              "transliteration_simple": "nateeja",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "असर",
+              "roman": "asar",
+              "kind": "everyday",
+              "note": "Common in speech for an effect or impact."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके निर्णय का परिणाम सबको दिखाई दिया।",
+            "hindi_transliteration_simple": "uske nirnay ka parinaam sabko dikhai diya.",
+            "english": "The consequence of his decision was visible to everyone."
+          },
+          "usage_note": "The standard formal term for a result or outcome; widely used in both speech and writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an unwanted or unpleasant effect of something",
+          "formal_hindi": {
+            "devanagari": "दुष्प्रभाव",
+            "transliteration_simple": "dushprabhaav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कुप्रभाव",
+              "transliteration_simple": "kuprabhaav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "साइड इफेक्ट",
+              "roman": "side effect",
+              "kind": "english_loan",
+              "note": "Very common in health and medicine contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस दवा के दुष्प्रभाव भी हो सकते हैं।",
+            "hindi_transliteration_simple": "is dava ke dushprabhaav bhi ho sakte hain.",
+            "english": "This medicine can also have unpleasant consequences."
+          },
+          "usage_note": "Used for negative side effects, especially of medicines or actions."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "63A29AF27F85929C8685211DEF",
+  "headword": "intellectual",
+  "headword_norm": "intellectual",
+  "tier": 2,
+  "freq_rank": 4228,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "697974C280A37B531818FCE1BD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ed3c605f8142fa80732d6d057f4631107732c587b4059bcd25565186d5dc566f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:25:53.733Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:intellectual#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/intellectual",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "intellectual",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the mind or the ability to think and understand",
+          "formal_hindi": {
+            "devanagari": "बौद्धिक",
+            "transliteration_simple": "bauddhik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मानसिक",
+              "transliteration_simple": "maansik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दिमाग़ी",
+              "roman": "dimaagi",
+              "kind": "everyday",
+              "note": "Common in casual speech for mental or intellectual matters."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह पुस्तक बौद्धिक विकास में सहायक है।",
+            "hindi_transliteration_simple": "yah pustak bauddhik vikas mein sahayak hai.",
+            "english": "This book is helpful for intellectual development."
+          },
+          "usage_note": "Standard formal adjective for intellectual or cognitive matters."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "having a strong ability to think, understand, and reason",
+          "formal_hindi": {
+            "devanagari": "बुद्धिमान",
+            "transliteration_simple": "buddhimaan",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अकलमंद",
+              "transliteration_simple": "akalmand",
+              "gender": null
+            },
+            {
+              "devanagari": "ज़हीन",
+              "transliteration_simple": "zaheen",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दिमाग़दार",
+              "roman": "dimaagdaar",
+              "kind": "everyday",
+              "note": "Colloquial way to describe a clever or sharp person."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह एक बुद्धिमान विद्यार्थी है।",
+            "hindi_transliteration_simple": "vah ek buddhimaan vidyaarthi hai.",
+            "english": "He is an intelligent student."
+          },
+          "usage_note": "Used for a person with keen understanding or reasoning ability."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a person who thinks deeply and is interested in ideas and culture",
+          "formal_hindi": {
+            "devanagari": "बुद्धिजीवी",
+            "transliteration_simple": "buddhijeevi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "इंटेलेक्चुअल",
+              "roman": "intellectual",
+              "kind": "english_loan",
+              "note": "Common in urban and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह एक प्रसिद्ध बुद्धिजीवी हैं।",
+            "hindi_transliteration_simple": "vah ek prasiddh buddhijeevi hain.",
+            "english": "He is a well-known intellectual."
+          },
+          "usage_note": "Standard noun for an intellectual person; gender can vary by referent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

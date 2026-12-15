@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "825D49D80498AED5823F179A3F",
+  "headword": "jet",
+  "headword_norm": "jet",
+  "tier": 2,
+  "freq_rank": 4306,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "67C8BD1616BB9CA288346DF12C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "59d5b08f5610a2da576eb4b12a93eb9c5df33398cd81fddf587e80ee3e90ac02",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:27:33.922Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:jet#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/jet",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "jet",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a fast airplane powered by jet engines rather than propellers",
+          "formal_hindi": {
+            "devanagari": "जेट विमान",
+            "transliteration_simple": "jet vimaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जेट प्लेन",
+              "transliteration_simple": "jet plen",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जेट",
+              "roman": "jet",
+              "kind": "everyday",
+              "note": "Short form used constantly in speech and headlines."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह जेट विमान दिल्ली से मुंबई तक एक घंटे में पहुंचता है।",
+            "hindi_transliteration_simple": "yah jet vimaan dilli se mumbai tak ek ghante mein pahunchta hai.",
+            "english": "This jet airplane reaches Mumbai from Delhi in one hour."
+          },
+          "usage_note": "Standard term for a jet-engine aircraft; the bare word जेट is the usual spoken shorthand."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a strong, narrow stream of liquid or gas forced out of a small opening",
+          "formal_hindi": {
+            "devanagari": "प्रवाह",
+            "transliteration_simple": "pravaah",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फुहार",
+              "roman": "fuhaar",
+              "kind": "everyday",
+              "note": "Common for a spray or spurt of water."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पाइप में छेद होने से पानी का तेज़ प्रवाह बाहर निकल रहा है।",
+            "hindi_transliteration_simple": "paip mein chhed hone se paani ka tez pravaah bahar nikal raha hai.",
+            "english": "Because of a hole in the pipe, a strong jet of water is shooting out."
+          },
+          "usage_note": "Used for a forceful stream of fluid; for a fine spray, फुहार is more natural."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "entry_id": "E5EF1D1395484D2DB0584CC662",
+  "headword": "exception",
+  "headword_norm": "exception",
+  "tier": 2,
+  "freq_rank": 3865,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BE62398D9A62B8504093C83B89",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "bb4b79d4e27070d324d9c2bb6b5e39598fc0ed6b5976e9d85df3dd87035ccdc2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:18:21.720Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:exception#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/exception",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "exception",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person, thing, or case that does not follow a general rule or is left out of a group",
+          "formal_hindi": {
+            "devanagari": "अपवाद",
+            "transliteration_simple": "apvaad",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "छूट",
+              "roman": "chhoot",
+              "kind": "everyday",
+              "note": "Common in speech for an exemption or special allowance."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नियम सब पर लागू है, पर यह मामला अपवाद है।",
+            "hindi_transliteration_simple": "niyam sab par laagu hai, par yah maamla apvaad hai.",
+            "english": "The rule applies to everyone, but this case is an exception."
+          },
+          "usage_note": "Standard formal term for an exception to a rule or general statement."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the act of excluding something from a general statement or class",
+          "formal_hindi": {
+            "devanagari": "अपवाद",
+            "transliteration_simple": "apvaad",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "सभी विद्यार्थियों के लिए अनिवार्य है, बिना किसी अपवाद के।",
+            "hindi_transliteration_simple": "sabhi vidyaarthiyon ke liye anivarya hai, bina kisi apvaad ke.",
+            "english": "It is compulsory for all students, without any exception."
+          },
+          "usage_note": "Used in the fixed phrase 'बिना किसी अपवाद के' meaning without exception."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

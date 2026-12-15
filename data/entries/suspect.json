@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "0CF76B5C87C250834E64619457",
+  "headword": "suspect",
+  "headword_norm": "suspect",
+  "tier": 2,
+  "freq_rank": 2904,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "771270C1322EC23E95E332BB14",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8a781fee6c7f5d1cbe50184e2296e2cfdc6c3e352db683597b0e763fe58cbeb0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:21.616Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:suspect#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/suspect",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "suspect",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to think or believe something is likely true, without proof",
+          "formal_hindi": {
+            "devanagari": "संदेह करना",
+            "transliteration_simple": "sandesh karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शंका करना",
+              "transliteration_simple": "shanka karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शक करना",
+              "roman": "shak karna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for doubting or suspecting."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस को संदेह है कि चोरी रात में हुई।",
+            "hindi_transliteration_simple": "pulis ko sandesh hai ki chori raat mein hui.",
+            "english": "The police suspect that the theft happened at night."
+          },
+          "usage_note": "Used for forming a belief or doubt without firm proof."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to believe someone is guilty of something",
+          "formal_hindi": {
+            "devanagari": "दोषी मानना",
+            "transliteration_simple": "doshee maanna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभियुक्त मानना",
+              "transliteration_simple": "abhiyukt maanna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शकी मानना",
+              "roman": "shaki maanna",
+              "kind": "everyday",
+              "note": "Spoken phrasing for treating someone as a suspect."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अदालत ने उसे दोषी मानने से पहले प्रमाण माँगे।",
+            "hindi_transliteration_simple": "adalat ne use doshee maanne se pahle pramaan maange.",
+            "english": "The court asked for evidence before treating him as guilty."
+          },
+          "usage_note": "Used when a person is regarded as likely responsible for an offence."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a person believed to be involved in a crime or problem",
+          "formal_hindi": {
+            "devanagari": "प्रतिवादी",
+            "transliteration_simple": "prativadi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अपरपक्ष",
+              "transliteration_simple": "aparapaksh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "संदिग्ध",
+              "roman": "sandigdh",
+              "kind": "everyday",
+              "note": "Common in news and everyday speech for a suspected person."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने प्रतिवादी से पूछताछ की।",
+            "hindi_transliteration_simple": "pulis ne prativadi se poochhtaachh ki.",
+            "english": "The police questioned the suspect."
+          },
+          "usage_note": "Formal noun for a person suspected in a case; प्रतिवादी is the attested legal-style term."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

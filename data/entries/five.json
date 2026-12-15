@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "entry_id": "58C35DE2E96413C13FF7CB7B45",
+  "headword": "five",
+  "headword_norm": "five",
+  "tier": 2,
+  "freq_rank": 316,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4ADF6EB6BE160AE25EF17784C9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "abce3c860a65bdbcea1ebb285582e0f856e4d1fece253d0119d17000ead64e4f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "gemini-4-hydrogen",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T03:00:00.000Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "neon-d3-review#s4",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "five",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "amounting to 5 in number",
+          "formal_hindi": {
+            "devanagari": "पाँच",
+            "transliteration_simple": "paanch",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फ़ाइव",
+              "roman": "five",
+              "kind": "english_loan",
+              "note": "Heard in phone numbers, scores, and prices among English-influenced speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हाथ में पाँच उँगलियाँ होती हैं।",
+            "hindi_transliteration_simple": "haath mein paanch ungliyan hoti hain.",
+            "english": "A hand has five fingers."
+          },
+          "usage_note": "Used attributively before a noun to indicate a count of 5."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the number or quantity equal to 5",
+          "formal_hindi": {
+            "devanagari": "पाँच",
+            "transliteration_simple": "paanch",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "पाँच से दस के बीच कई संख्याएँ हैं।",
+            "hindi_transliteration_simple": "paanch se das ke beech kai sankhyaen hain.",
+            "english": "There are several numbers between five and ten."
+          },
+          "usage_note": "The everyday counting word for 5."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "AI-drafted from reviewer-specified values (Neon D3 review s4), replacing failed DeepSeek draft."
+  },
+  "revision_history": []
+}

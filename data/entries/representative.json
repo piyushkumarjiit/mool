@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "922D7D031115DA372653D06C1A",
+  "headword": "representative",
+  "headword_norm": "representative",
+  "tier": 2,
+  "freq_rank": 2584,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FD95DF85D8F8930D2AB95510D6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "551f0536d963530392506fc0a032603dd9507e26bf3e7faedbf2e753efd18506",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:27.894Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:representative#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/representative",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "representative",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person chosen to speak or act on behalf of a group, especially in a legislature or governing body",
+          "formal_hindi": {
+            "devanagari": "प्रतिनिधि",
+            "transliteration_simple": "pratinidhi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जनप्रतिनिधि",
+              "transliteration_simple": "janpratinidhi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नुमाइंदा",
+              "roman": "numainda",
+              "kind": "everyday",
+              "note": "Common in spoken and colloquial Hindi, especially in northern India."
+            },
+            {
+              "devanagari": "रेप्रेजेंटेटिव",
+              "roman": "representative",
+              "kind": "english_loan",
+              "note": "Used in urban and official English-influenced speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उन्होंने अपने क्षेत्र के प्रतिनिधि से समस्या बताई।",
+            "hindi_transliteration_simple": "unhone apne kshetra ke pratinidhi se samasya batayi.",
+            "english": "They told the problem to their area's representative."
+          },
+          "usage_note": "The standard formal term for an elected or appointed representative; जनप्रतिनिधि is common for an elected public representative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a typical example or specimen that stands for a whole group or class",
+          "formal_hindi": {
+            "devanagari": "नमूना",
+            "transliteration_simple": "namuna",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रतिमान",
+              "transliteration_simple": "pratiman",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मिसाल",
+              "roman": "misaal",
+              "kind": "everyday",
+              "note": "Common in everyday speech for an example or model."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह नमूना पूरे समूह का प्रतिनिधित्व करता है।",
+            "hindi_transliteration_simple": "yah namuna poore samuh ka pratinidhitva karta hai.",
+            "english": "This sample represents the whole group."
+          },
+          "usage_note": "Used when something serves as a typical sample or model of a larger set."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "typical of a group or class; serving as a good example of something",
+          "formal_hindi": {
+            "devanagari": "प्रतिनिधिक",
+            "transliteration_simple": "pratinidhik",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "आम",
+              "roman": "aam",
+              "kind": "everyday",
+              "note": "Used in everyday speech to mean typical or common."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह उदाहरण इस वर्ग के लिए प्रतिनिधिक है।",
+            "hindi_transliteration_simple": "yah udaharan is varg ke liye pratinidhik hai.",
+            "english": "This example is representative of this class."
+          },
+          "usage_note": "Adjectival use is formal and common in academic and descriptive writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

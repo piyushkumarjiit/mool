@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "entry_id": "6EC0F44D941403EC231457F932",
+  "headword": "false",
+  "headword_norm": "false",
+  "tier": 2,
+  "freq_rank": 2290,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0A2488CDF605A042C4CFE97437",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e85370764824ac259df6b03813cfcfb9d25e629aa0a9fff7be6622c666bcfec5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:51:24.918Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:false#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/false",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "false",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "not true or not based on facts",
+          "formal_hindi": {
+            "devanagari": "असत्य",
+            "transliteration_simple": "asatya",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मिथ्या",
+              "transliteration_simple": "mithya",
+              "gender": null
+            },
+            {
+              "devanagari": "झूठा",
+              "transliteration_simple": "jhootha",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ग़लत",
+              "roman": "galat",
+              "kind": "everyday",
+              "note": "Very common in speech for 'wrong' or 'incorrect'."
+            },
+            {
+              "devanagari": "फ़र्ज़ी",
+              "roman": "farzi",
+              "kind": "everyday",
+              "note": "Often used for fake or fabricated things."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बात असत्य साबित हुई।",
+            "hindi_transliteration_simple": "uski baat asatya saabit hui.",
+            "english": "His statement proved to be false."
+          },
+          "usage_note": "Standard formal adjective for untrue statements or claims."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "not genuine; artificial or fake",
+          "formal_hindi": {
+            "devanagari": "नक़ली",
+            "transliteration_simple": "naqli",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कृत्रिम",
+              "transliteration_simple": "kritrim",
+              "gender": null
+            },
+            {
+              "devanagari": "जाली",
+              "transliteration_simple": "jaali",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़र्ज़ी",
+              "roman": "farzi",
+              "kind": "everyday",
+              "note": "Common for forged documents or fake items."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह नक़ली दस्तावेज़ है।",
+            "hindi_transliteration_simple": "yah naqli dastavez hai.",
+            "english": "This is a false document."
+          },
+          "usage_note": "Used for counterfeit or artificial objects and documents."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

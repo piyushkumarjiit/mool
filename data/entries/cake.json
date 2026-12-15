@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "entry_id": "27189D0165965551EAF170C61F",
+  "headword": "cake",
+  "headword_norm": "cake",
+  "tier": 2,
+  "freq_rank": 2762,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C67B9CC1488581EEF72B4C2580",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "63dc30b7fe9bdf9f46a4a1fa2fc55c1833f7938ae03c2506cd6be507e471b186",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:59:48.787Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:cake#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/cake",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "cake",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a sweet baked dessert made from flour, sugar, and eggs, often frosted",
+          "formal_hindi": {
+            "devanagari": "केक",
+            "transliteration_simple": "kek",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "जन्मदिन पर उसने केक काटा।",
+            "hindi_transliteration_simple": "janmadin par usne kek kaata.",
+            "english": "He cut the cake on his birthday."
+          },
+          "usage_note": "Naturalized loanword; the standard Hindi term for the sweet baked dessert."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a small flat cake of fried or griddled batter, such as a pancake",
+          "formal_hindi": {
+            "devanagari": "पैनकेक",
+            "transliteration_simple": "painkek",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "चीला",
+              "roman": "cheela",
+              "kind": "everyday",
+              "note": "Common everyday word for a thin griddled batter cake."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नाश्ते में उसने पैनकेक खाया।",
+            "hindi_transliteration_simple": "naashte mein usne painkek khaaya.",
+            "english": "He ate a pancake for breakfast."
+          },
+          "usage_note": "Used for the Western griddled batter cake; चीला is the everyday Indian equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "AF4DA62D5BF810753682D3569A",
+  "headword": "flash",
+  "headword_norm": "flash",
+  "tier": 2,
+  "freq_rank": 3233,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "893A34A37EEE74DE3E19ADD614",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ac95d0e1e31f660aa8ec41ee80ed225b97881527960c1421771b519aa0b90e19",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:07:22.616Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:flash#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/flash",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "flash",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a sudden brief burst of bright light",
+          "formal_hindi": {
+            "devanagari": "चमक",
+            "transliteration_simple": "chamak",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कौंध",
+              "transliteration_simple": "kaundh",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़्लैश",
+              "roman": "flash",
+              "kind": "english_loan",
+              "note": "Common for camera flash and sudden light bursts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बिजली की चमक से पूरा कमरा रोशन हो गया।",
+            "hindi_transliteration_simple": "bijli ki chamak se poora kamra roshan ho gaya.",
+            "english": "The flash of lightning lit up the whole room."
+          },
+          "usage_note": "Standard everyday noun for a brief bright light; the loanword is common in camera contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to shine briefly or intermittently",
+          "formal_hindi": {
+            "devanagari": "चमकना",
+            "transliteration_simple": "chamakna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कौंधना",
+              "transliteration_simple": "kaundhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़्लैश होना",
+              "roman": "flash hona",
+              "kind": "english_loan",
+              "note": "Used for lights or camera flashes in informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संकेतक बत्ती हर कुछ सेकंड में चमकती है।",
+            "hindi_transliteration_simple": "sanketak batti har kuch second mein chamakti hai.",
+            "english": "The indicator light flashes every few seconds."
+          },
+          "usage_note": "Natural verb for lights blinking or shining briefly; avoid the loan verb in formal writing."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a very short moment",
+          "formal_hindi": {
+            "devanagari": "पल",
+            "transliteration_simple": "pal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क्षण",
+              "transliteration_simple": "kshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़्लैश",
+              "roman": "flash",
+              "kind": "english_loan",
+              "note": "Used in phrases like 'in a flash' in informal English-influenced speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह पल भर में गायब हो गया।",
+            "hindi_transliteration_simple": "vah pal bhar mein gayab ho gaya.",
+            "english": "He disappeared in a flash."
+          },
+          "usage_note": "Everyday sense for an instant; 'पल' is the natural spoken and formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

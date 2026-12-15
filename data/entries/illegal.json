@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "4B46275DCDB55E0B2BABD0AD7B",
+  "headword": "illegal",
+  "headword_norm": "illegal",
+  "tier": 2,
+  "freq_rank": 2063,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "42FC5F3FBC20F19B5F41FF3D3E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7ae148baec56242bc07bcc29b2121feeab141f1c2fed17d0079dc11986c9751d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:55.107Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:illegal#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/illegal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "illegal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "forbidden or not allowed by law",
+          "formal_hindi": {
+            "devanagari": "अवैध",
+            "transliteration_simple": "avaidh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गैरकानूनी",
+              "transliteration_simple": "gairkanooni",
+              "gender": null
+            },
+            {
+              "devanagari": "अविधिक",
+              "transliteration_simple": "avidhik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गैर-कानूनी",
+              "roman": "gair-kaanooni",
+              "kind": "everyday",
+              "note": "Common in speech and newspapers, often written with a hyphen."
+            },
+            {
+              "devanagari": "नाजायज़",
+              "roman": "naajaayaz",
+              "kind": "everyday",
+              "note": "Everyday word for something not permitted; also used loosely for unfair."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने अवैध निर्माण को गिरा दिया।",
+            "hindi_transliteration_simple": "pulis ne avaidh nirmaan ko gira diya.",
+            "english": "The police demolished the illegal construction."
+          },
+          "usage_note": "Standard formal adjective for anything against the law; pairs naturally with words like nirmaan, kaarobaar, and vasooli."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "against the established rules of a game or activity",
+          "formal_hindi": {
+            "devanagari": "नियमविरुद्ध",
+            "transliteration_simple": "niyamviruddh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवैध",
+              "transliteration_simple": "avaidh",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गलत",
+              "roman": "galat",
+              "kind": "everyday",
+              "note": "General spoken word for wrong or not allowed in play."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह चाल नियमविरुद्ध है।",
+            "hindi_transliteration_simple": "yah chaal niyamviruddh hai.",
+            "english": "This move is against the rules."
+          },
+          "usage_note": "Used for sports and games where the issue is rule-breaking rather than criminal law."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

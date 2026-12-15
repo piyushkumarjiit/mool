@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "2574FAF98C0F0D32D9E7222F98",
+  "headword": "steel",
+  "headword_norm": "steel",
+  "tier": 2,
+  "freq_rank": 1967,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "322E46690DA69A4DEA45B43354",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "47bb0d25ec40912a5e3203c11d4bd393cd075f952f0d56b813f300f0c3e17125",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:46:26.121Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:steel#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/steel",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "steel",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a strong hard metal made from iron and used for tools, machines, and buildings",
+          "formal_hindi": {
+            "devanagari": "इस्पात",
+            "transliteration_simple": "ispaat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इसपात",
+              "transliteration_simple": "ispaat",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टील",
+              "roman": "steel",
+              "kind": "english_loan",
+              "note": "Very common in shops and daily speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह चाकू मज़बूत इस्पात से बना है।",
+            "hindi_transliteration_simple": "yah chaaku mazboot ispaat se bana hai.",
+            "english": "This knife is made of strong steel."
+          },
+          "usage_note": "Standard everyday term for the metal; the loanword स्टील is also widely used."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "04FA3C44F67E8D6E1B4BF55519",
+  "headword": "solve",
+  "headword_norm": "solve",
+  "tier": 2,
+  "freq_rank": 3459,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8C9384CC1EBAB180702395E8AD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dc012f01729bc5df2b20d2dd1562b688252200ddef5f16f0f5b7ff39c8ab511c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:11:11.398Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:solve#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/solve",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "solve",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to find an answer or solution to a problem or question",
+          "formal_hindi": {
+            "devanagari": "हल करना",
+            "transliteration_simple": "hal karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समाधान करना",
+              "transliteration_simple": "samadhan karna",
+              "gender": null
+            },
+            {
+              "devanagari": "निराकरण करना",
+              "transliteration_simple": "nirakaran karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सुलझाना",
+              "roman": "suljhana",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for untangling a problem."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने गणित की समस्या हल कर ली।",
+            "hindi_transliteration_simple": "usne ganit ki samasya hal kar li.",
+            "english": "He solved the math problem."
+          },
+          "usage_note": "The most common formal verb for resolving a problem or question."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to find out who committed a crime or what caused a mystery",
+          "formal_hindi": {
+            "devanagari": "सुलझाना",
+            "transliteration_simple": "suljhana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पता लगाना",
+              "transliteration_simple": "pata lagana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हल निकालना",
+              "roman": "hal nikalna",
+              "kind": "everyday",
+              "note": "Spoken phrasing for working out a mystery."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने अपराध का रहस्य सुलझाया।",
+            "hindi_transliteration_simple": "pulis ne apradh ka rahasya suljhaya.",
+            "english": "The police solved the mystery of the crime."
+          },
+          "usage_note": "Used for clearing up a mystery or identifying a culprit."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to find the values of variables that satisfy an equation or system of equations",
+          "formal_hindi": {
+            "devanagari": "हल करना",
+            "transliteration_simple": "hal karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समाधान करना",
+              "transliteration_simple": "samadhan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हल निकालना",
+              "roman": "hal nikalna",
+              "kind": "everyday",
+              "note": "Common in classroom speech for working out an equation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षक ने समीकरण हल करने का तरीका बताया।",
+            "hindi_transliteration_simple": "shikshak ne samikaran hal karne ka tarika bataya.",
+            "english": "The teacher explained how to solve the equation."
+          },
+          "usage_note": "Standard in mathematics for working out an equation."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

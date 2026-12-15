@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "71A5E68011B2DF35CA02032455",
+  "headword": "engineering",
+  "headword_norm": "engineering",
+  "tier": 2,
+  "freq_rank": 1613,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "937383366550C0033F036DC197",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "21b68b0c74ed4c6d7c27207265539767b424d85a42c32927113ee20f3fa51ce4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:34:21.289Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:engineering#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/engineering",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "engineering",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the application of science and mathematics to design and build machines, structures, and systems",
+          "formal_hindi": {
+            "devanagari": "अभियांत्रिकी",
+            "transliteration_simple": "abhiyantriki",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभियंत्रण",
+              "transliteration_simple": "abhiyantran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंजीनियरिंग",
+              "roman": "engineering",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech and college talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अभियांत्रिकी की पढ़ाई पूरी की।",
+            "hindi_transliteration_simple": "usne abhiyantriki ki padhai puri ki.",
+            "english": "He completed his studies in engineering."
+          },
+          "usage_note": "Standard formal term for the field or profession; the loanword is the usual spoken form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the work or profession of an engineer",
+          "formal_hindi": {
+            "devanagari": "अभियांत्रिकी",
+            "transliteration_simple": "abhiyantriki",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "इंजीनियरिंग",
+              "roman": "engineering",
+              "kind": "english_loan",
+              "note": "Used for both the field and the job in casual speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह अभियांत्रिकी के क्षेत्र में काम करता है।",
+            "hindi_transliteration_simple": "vah abhiyantriki ke kshetra mein kaam karta hai.",
+            "english": "He works in the field of engineering."
+          },
+          "usage_note": "Same formal term covers the profession; context distinguishes it from the academic discipline."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

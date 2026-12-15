@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "8F8C92098E54BB510401A0CB9F",
+  "headword": "anywhere",
+  "headword_norm": "anywhere",
+  "tier": 2,
+  "freq_rank": 1934,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8E61F68CF8E30952C85A6F5E37",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1ca747778ec3ad2a47691fc55e151307df3b8b8bdf97cb80c6e1b5fb33ef556e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:53.125Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:anywhere#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/anywhere",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "anywhere",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "in or at any place",
+          "formal_hindi": {
+            "devanagari": "कहीं",
+            "transliteration_simple": "kahin",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कहीं भी",
+              "transliteration_simple": "kahin bhi",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कहूँ",
+              "roman": "kahoon",
+              "kind": "everyday",
+              "note": "Regional spoken variant, common in rural speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मुझे कहीं भी बैठने दो।",
+            "hindi_transliteration_simple": "mujhe kahin bhi baithne do.",
+            "english": "Let me sit anywhere."
+          },
+          "usage_note": "Standard adverb for any location; often paired with भी for emphasis."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "to any place or in any direction",
+          "formal_hindi": {
+            "devanagari": "कहीं",
+            "transliteration_simple": "kahin",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कहूँ",
+              "roman": "kahoon",
+              "kind": "everyday",
+              "note": "Spoken variant used in some dialects."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हम कहीं दूर जाना चाहते हैं।",
+            "hindi_transliteration_simple": "ham kahin door jaana chahte hain.",
+            "english": "We want to go somewhere far away."
+          },
+          "usage_note": "Used for direction or destination; context clarifies whether it means somewhere or anywhere."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

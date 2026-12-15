@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "entry_id": "4AE7FF859E828D02CCEE690D2B",
+  "headword": "compose",
+  "headword_norm": "compose",
+  "tier": 2,
+  "freq_rank": 4430,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5733C1FC167F43E1370C5B5F0A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "291b0807f7df5a4482484e45ca34767a8d9f97917126a3e408da4446d12d0f29",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:29:33.132Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:compose#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/compose",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "compose",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to create a literary or musical work",
+          "formal_hindi": {
+            "devanagari": "रचना",
+            "transliteration_simple": "rachna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लिखना",
+              "transliteration_simple": "likhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कंपोज़ करना",
+              "roman": "compose karna",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for music."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने एक सुंदर गीत रचा।",
+            "hindi_transliteration_simple": "usne ek sundar geet racha.",
+            "english": "He composed a beautiful song."
+          },
+          "usage_note": "Standard formal verb for creating a poem, song, or literary work."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to make something by putting parts together",
+          "formal_hindi": {
+            "devanagari": "बनाना",
+            "transliteration_simple": "banana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जोड़ना",
+              "transliteration_simple": "jodna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कंपोज़ करना",
+              "roman": "compose karna",
+              "kind": "english_loan",
+              "note": "Used in technical and everyday contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कलाकार ने टुकड़ों को जोड़कर एक चित्र बनाया।",
+            "hindi_transliteration_simple": "kalakar ne tukdon ko jodkar ek chitra banaya.",
+            "english": "The artist composed a picture by joining the pieces."
+          },
+          "usage_note": "Everyday sense of assembling parts into a whole."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to form or make up a whole",
+          "formal_hindi": {
+            "devanagari": "बनना",
+            "transliteration_simple": "banna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सम्मिलित होना",
+              "transliteration_simple": "sammilit hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह पुस्तक तीन भागों से बनी है।",
+            "hindi_transliteration_simple": "yah pustak teen bhaagon se bani hai.",
+            "english": "This book is composed of three parts."
+          },
+          "usage_note": "Used for constituting or making up a whole."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

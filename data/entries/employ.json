@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "6CB1D2C2C6D1794D44D26592C1",
+  "headword": "employ",
+  "headword_norm": "employ",
+  "tier": 2,
+  "freq_rank": 3417,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7F35B3DCA8AD5034C705C8604C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e13198a54cab1e94e78512fa61a7faaae81a43780a7ba1c812ce67f0939ec87b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:10:37.759Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:employ#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/employ",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "employ",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to hire someone and give them a job",
+          "formal_hindi": {
+            "devanagari": "नियुक्त करना",
+            "transliteration_simple": "niyukt karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नौकरी देना",
+              "transliteration_simple": "naukri dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रखना",
+              "roman": "rakhna",
+              "kind": "everyday",
+              "note": "Common in speech for taking someone on as staff."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने दो नए कर्मचारियों को नियुक्त किया।",
+            "hindi_transliteration_simple": "kampani ne do naye karmachariyon ko niyukt kiya.",
+            "english": "The company employed two new workers."
+          },
+          "usage_note": "The standard formal verb for hiring or taking on staff."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to use something for a particular purpose",
+          "formal_hindi": {
+            "devanagari": "प्रयोग करना",
+            "transliteration_simple": "prayog karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपयोग करना",
+              "transliteration_simple": "upayog karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इस्तेमाल करना",
+              "roman": "istemal karna",
+              "kind": "everyday",
+              "note": "Very common in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस काम में हम नई तकनीक का प्रयोग करते हैं।",
+            "hindi_transliteration_simple": "is kaam mein ham nayi taknik ka prayog karte hain.",
+            "english": "We employ new technology in this work."
+          },
+          "usage_note": "Formal equivalent of using a method, tool, or technique."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

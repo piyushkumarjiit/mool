@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "0202DCA3A26D6C1D44FCBE812A",
+  "headword": "summit",
+  "headword_norm": "summit",
+  "tier": 2,
+  "freq_rank": 4255,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5E360E693E4D5BAA3FD5DA3358",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1c7acb494e72f1d90a38d8d6501df006b1030014e003083436d98819772c03ae",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:26:17.716Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:summit#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/summit",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "summit",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the highest point of a mountain or hill",
+          "formal_hindi": {
+            "devanagari": "शिखर",
+            "transliteration_simple": "shikhar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चोटी",
+              "transliteration_simple": "choti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टॉप",
+              "roman": "top",
+              "kind": "english_loan",
+              "note": "Common in casual speech, especially for the top of a peak."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पर्वतारोही शिखर पर पहुँच गए।",
+            "hindi_transliteration_simple": "parvat aarohi shikhar par pahunch gaye.",
+            "english": "The mountaineers reached the summit."
+          },
+          "usage_note": "Standard term for the peak of a mountain or hill."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a meeting of heads of government or leaders",
+          "formal_hindi": {
+            "devanagari": "शिखर सम्मेलन",
+            "transliteration_simple": "shikhar sammelan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शिखर बैठक",
+              "transliteration_simple": "shikhar baithak",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "नेताओं ने शिखर सम्मेलन में महत्वपूर्ण विषयों पर चर्चा की।",
+            "hindi_transliteration_simple": "netaon ne shikhar sammelan mein mahatvapurn vishayon par charcha ki.",
+            "english": "The leaders discussed important issues at the summit."
+          },
+          "usage_note": "Attested formal term for a high-level political or diplomatic meeting."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

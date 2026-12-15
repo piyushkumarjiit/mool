@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "8DFF067A60877D8B73F43F9CBD",
+  "headword": "ratio",
+  "headword_norm": "ratio",
+  "tier": 2,
+  "freq_rank": 3762,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9C467337CA3569485CB3E53AAC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "517761c83aa13e1ca4a70fa056dde52ee08d7d321106ec27268218f3bbe72c11",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:16:21.219Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ratio#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ratio",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ratio",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the relation between two amounts showing how many times one contains the other",
+          "formal_hindi": {
+            "devanagari": "अनुपात",
+            "transliteration_simple": "anupaat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दर",
+              "transliteration_simple": "dar",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेशियो",
+              "roman": "reshiyo",
+              "kind": "english_loan",
+              "note": "Common in informal speech and online contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस कक्षा में लड़कों और लड़कियों का अनुपात दो अनुपात एक है।",
+            "hindi_transliteration_simple": "is kaksha mein ladkon aur ladkiyon ka anupaat do anupaat ek hai.",
+            "english": "In this class, the ratio of boys to girls is two to one."
+          },
+          "usage_note": "The standard formal term for a mathematical or comparative ratio."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

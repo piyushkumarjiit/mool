@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "A1FA11EEBEF512AA400588E721",
+  "headword": "transport",
+  "headword_norm": "transport",
+  "tier": 2,
+  "freq_rank": 2084,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EEC993A4B4A1104A2701ED6D9B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7e6f8c4aa742a9cc64e90fe2cb6c70b57e71204d37ad40803c03900b6abb1adb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:48:06.441Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:transport#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/transport",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "transport",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act or system of carrying people or goods from one place to another",
+          "formal_hindi": {
+            "devanagari": "परिवहन",
+            "transliteration_simple": "parivahan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ढुलाई",
+              "transliteration_simple": "dhulai",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्रांसपोर्ट",
+              "roman": "transport",
+              "kind": "english_loan",
+              "note": "Widely used in urban speech and business contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगर में सार्वजनिक परिवहन की सुविधा अच्छी है।",
+            "hindi_transliteration_simple": "nagar mein sarvajanik parivahan ki suvidha achchhi hai.",
+            "english": "The city has good public transport facilities."
+          },
+          "usage_note": "Standard formal term for transport as a system or activity."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to carry or move goods or people from one place to another",
+          "formal_hindi": {
+            "devanagari": "ढोना",
+            "transliteration_simple": "dhona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ले जाना",
+              "transliteration_simple": "le jaana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्रांसपोर्ट करना",
+              "roman": "transport karna",
+              "kind": "english_loan",
+              "note": "Common in informal and commercial speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मज़दूर सामान को गाड़ी तक ढोते हैं।",
+            "hindi_transliteration_simple": "mazdoor saamaan ko gaadi tak dhote hain.",
+            "english": "The laborers transport the goods to the truck."
+          },
+          "usage_note": "Everyday verb for carrying or hauling loads."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

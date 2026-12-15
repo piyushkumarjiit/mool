@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "8BA6C41B6E062EC14121913766",
+  "headword": "mill",
+  "headword_norm": "mill",
+  "tier": 2,
+  "freq_rank": 3697,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4A3B41D45EF77A1A01DFCBB3FB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "151d53e04b02190cf17f29fe1de96e091ae5990058c5315c7bb3f17cbef0c845",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:15:18.692Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mill#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mill",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mill",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a machine or apparatus for grinding grain or other substances",
+          "formal_hindi": {
+            "devanagari": "चक्की",
+            "transliteration_simple": "chakki",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पिसाई",
+              "transliteration_simple": "pisai",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मिल",
+              "roman": "mill",
+              "kind": "english_loan",
+              "note": "Common in urban and industrial contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव की चक्की पर गेहूँ पिसा जाता है।",
+            "hindi_transliteration_simple": "gaon ki chakki par gehun pisa jata hai.",
+            "english": "Wheat is ground at the village mill."
+          },
+          "usage_note": "Standard term for a grinding mill, especially a traditional or small-scale one."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a building or factory where a material is processed, such as grain or cloth",
+          "formal_hindi": {
+            "devanagari": "कारखाना",
+            "transliteration_simple": "karkhana",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मिल",
+              "transliteration_simple": "mill",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फैक्ट्री",
+              "roman": "factory",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech for any factory."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कपड़े की मिल में सैकड़ों लोग काम करते हैं।",
+            "hindi_transliteration_simple": "kapde ki mill mein saikdon log kaam karte hain.",
+            "english": "Hundreds of people work in the cloth mill."
+          },
+          "usage_note": "Used for a factory or processing building; 'मिल' is the naturalized loanword in compound names like 'कपड़े की मिल'."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "1930DE98A2046787BE71200B6F",
+  "headword": "stable",
+  "headword_norm": "stable",
+  "tier": 2,
+  "freq_rank": 3076,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3A8EA1E8F25DA27D121360C96E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "309167528fe7a6bbb9d95e2aef8d7b39b9787f1c5bf42b9cee2e47d395f0f29c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:03.419Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:stable#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/stable",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "stable",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a building where horses are kept and fed",
+          "formal_hindi": {
+            "devanagari": "अस्तबल",
+            "transliteration_simple": "astabal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अश्वशाला",
+              "transliteration_simple": "ashvashala",
+              "gender": "f"
+            },
+            {
+              "devanagari": "घुड़साल",
+              "transliteration_simple": "ghudsala",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तबेला",
+              "roman": "tabela",
+              "kind": "everyday",
+              "note": "Common spoken word for a horse stable."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "घोड़े अस्तबल में बंधे हैं।",
+            "hindi_transliteration_simple": "ghode astabal mein bandhe hain.",
+            "english": "The horses are tied in the stable."
+          },
+          "usage_note": "Standard formal term for a horse stable; अश्वशाला is more literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a group of racehorses belonging to one owner",
+          "formal_hindi": {
+            "devanagari": "अस्तबल",
+            "transliteration_simple": "astabal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "स्टेबल",
+              "roman": "stable",
+              "kind": "english_loan",
+              "note": "Used in racing and sports reporting."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके अस्तबल में दस घोड़े हैं।",
+            "hindi_transliteration_simple": "uske astabal mein das ghode hain.",
+            "english": "There are ten horses in his stable."
+          },
+          "usage_note": "Used in horse racing to refer to a trainer's or owner's collection of horses."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

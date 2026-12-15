@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "65EDE43C4A61E5801AFB5E3652",
+  "headword": "treat",
+  "headword_norm": "treat",
+  "tier": 2,
+  "freq_rank": 1797,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9E128A66B7A89B8672B1F41CA1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8db84750f50795c1d5fcf9763be533ed1cce6c999cc82664e14856f806491c1a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:43:32.578Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:treat#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/treat",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "treat",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to behave toward someone in a particular way, or to deal with something in a particular way",
+          "formal_hindi": {
+            "devanagari": "बरतना",
+            "transliteration_simple": "baratna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "व्यवहार करना",
+              "roman": "vyavhaar karna",
+              "kind": "everyday",
+              "note": "Common spoken phrasing for how one behaves toward someone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने सहकर्मियों के साथ सम्मान से बरतना सीखा।",
+            "hindi_transliteration_simple": "usne apne sahkarmiyon ke saath samman se baratna sikha.",
+            "english": "He learned to treat his colleagues with respect."
+          },
+          "usage_note": "Used for the manner of behaving toward people or handling a matter."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a special food or sweet given as a gift or reward",
+          "formal_hindi": {
+            "devanagari": "स्वादिष्ट आहार",
+            "transliteration_simple": "swadisht aahar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्वादिष्ट खाद्य",
+              "transliteration_simple": "swadisht khadya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मिठाई",
+              "roman": "mithai",
+              "kind": "everyday",
+              "note": "Everyday word for sweets given as a treat."
+            },
+            {
+              "devanagari": "ट्रीट",
+              "roman": "treat",
+              "kind": "english_loan",
+              "note": "Common in urban speech for a small gift or outing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "परीक्षा में अच्छे अंक पाने पर उसे स्वादिष्ट आहार मिला।",
+            "hindi_transliteration_simple": "pariksha mein achhe ank paane par use swadisht aahar mila.",
+            "english": "He received a tasty treat for scoring well in the exam."
+          },
+          "usage_note": "Formal term for a special food item; everyday speech often uses मिठाई or the loanword ट्रीट."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

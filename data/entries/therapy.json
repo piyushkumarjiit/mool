@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "entry_id": "CD8451927F27D737A875978A5D",
+  "headword": "therapy",
+  "headword_norm": "therapy",
+  "tier": 2,
+  "freq_rank": 2861,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C29C74A7198EA4884BA03D0971",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ee1fa4db2eee1276cfbce828deda0f68c2fbe8d53220838ac81bfc513811bcef",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:01:30.124Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/therapy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "therapy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "treatment intended to relieve or cure a health problem",
+          "formal_hindi": {
+            "devanagari": "चिकित्सा",
+            "transliteration_simple": "chikitsa",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपचार",
+              "transliteration_simple": "upchar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इलाज",
+              "roman": "ilaaj",
+              "kind": "everyday",
+              "note": "The most common spoken word for treatment or cure."
+            },
+            {
+              "devanagari": "थेरेपी",
+              "roman": "therapy",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for specific therapies."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी पीठ दर्द की चिकित्सा कई सप्ताह चली।",
+            "hindi_transliteration_simple": "uski peeth dard ki chikitsa kai saptah chali.",
+            "english": "His treatment for back pain continued for several weeks."
+          },
+          "usage_note": "General formal term for medical treatment; the IITB candidates काय-चिकित्सा and कायचिकित्सा are too specialized for this everyday sense."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "psychological counseling or treatment for mental or emotional difficulties",
+          "formal_hindi": {
+            "devanagari": "मनोचिकित्सा",
+            "transliteration_simple": "manochikitsa",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "थेरेपी",
+              "roman": "therapy",
+              "kind": "english_loan",
+              "note": "Widely used for counseling and psychotherapy in urban settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "तनाव कम करने के लिए उसने मनोचिकित्सा ली।",
+            "hindi_transliteration_simple": "tanav kam karne ke liye usne manochikitsa li.",
+            "english": "He took psychotherapy to reduce his stress."
+          },
+          "usage_note": "Standard formal term for psychotherapy or psychological therapy."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+  },
+  "revision_history": []
+}

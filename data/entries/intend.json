@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "7C86C1A3B65328AF0998D267C7",
+  "headword": "intend",
+  "headword_norm": "intend",
+  "tier": 2,
+  "freq_rank": 1994,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "896476ED6025F5F8983EC9B09F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "168f2c210992f26200787ce85ed6c948f0ba629e685073427fe16e31ba31621e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:46:52.985Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:intend#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/intend",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "intend",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to have a plan or purpose in mind; to mean to do something",
+          "formal_hindi": {
+            "devanagari": "अर्थ लगाना",
+            "transliteration_simple": "arth lagana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तात्पर्य होना",
+              "transliteration_simple": "tatparya hona",
+              "gender": null
+            },
+            {
+              "devanagari": "मतलब होना",
+              "transliteration_simple": "matlab hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इरादा रखना",
+              "roman": "iraada rakhna",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for having an intention."
+            },
+            {
+              "devanagari": "चाहना",
+              "roman": "chahna",
+              "kind": "everyday",
+              "note": "Broad everyday verb often used where English uses 'intend'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैं इस वर्ष नया कार्य आरंभ करने का अर्थ लगाता हूँ।",
+            "hindi_transliteration_simple": "main is varsh naya kary aarambh karne ka arth lagata hoon.",
+            "english": "I intend to start a new task this year."
+          },
+          "usage_note": "Used for stating an intention or purpose; in everyday speech 'इरादा रखना' is often more natural."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

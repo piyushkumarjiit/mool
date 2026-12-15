@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "455E8E2830AD863D4C1355E6FD",
+  "headword": "suddenly",
+  "headword_norm": "suddenly",
+  "tier": 2,
+  "freq_rank": 2037,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "81F337F38BD82DC467A477D6A1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b9f3a19bbc0d2d87399dda5d079bca477f53ab935800d1ada2a5a9b04665e0c0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:33.479Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:suddenly#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/suddenly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "suddenly",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "happening quickly and with little or no warning",
+          "formal_hindi": {
+            "devanagari": "अचानक",
+            "transliteration_simple": "achanak",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अकस्मात",
+              "transliteration_simple": "akasmaat",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एकाएक",
+              "roman": "ekaek",
+              "kind": "everyday",
+              "note": "Common in speech and writing for a sudden event."
+            },
+            {
+              "devanagari": "अचाका",
+              "roman": "achaka",
+              "kind": "everyday",
+              "note": "Colloquial variant heard in informal conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बारिश अचानक शुरू हो गई।",
+            "hindi_transliteration_simple": "barish achanak shuru ho gayi.",
+            "english": "The rain started suddenly."
+          },
+          "usage_note": "Standard adverb for unexpected or abrupt events; अकस्मात is more formal and literary."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

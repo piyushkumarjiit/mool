@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "C03866C8E4DA5FB714421EFA57",
+  "headword": "philosophy",
+  "headword_norm": "philosophy",
+  "tier": 2,
+  "freq_rank": 3014,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "745855DEE067C47A87FB212557",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a6f179ad4265f6fb1e89827c606ecb7eb1447e5437407da32c74c7bb019f52f2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:04:06.444Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:philosophy#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/philosophy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "philosophy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the academic study of fundamental questions about existence, knowledge, and reasoning",
+          "formal_hindi": {
+            "devanagari": "दर्शनशास्त्र",
+            "transliteration_simple": "darshanashastra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दर्शन",
+              "transliteration_simple": "darshan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "तत्वज्ञान",
+              "transliteration_simple": "tatvajyan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फिलॉसफी",
+              "roman": "philosophy",
+              "kind": "english_loan",
+              "note": "Common in informal speech and popular writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने विश्वविद्यालय में दर्शनशास्त्र की पढ़ाई की।",
+            "hindi_transliteration_simple": "usne vishvavidyalay mein darshanashastra ki padhai ki.",
+            "english": "He studied philosophy at the university."
+          },
+          "usage_note": "The standard formal term for the academic discipline; दर्शन is also widely used in the same sense."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a set of guiding beliefs or principles about life or conduct",
+          "formal_hindi": {
+            "devanagari": "दर्शन",
+            "transliteration_simple": "darshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जीवनदृष्टि",
+              "transliteration_simple": "jivanadrishti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सोच",
+              "roman": "soch",
+              "kind": "everyday",
+              "note": "Everyday word for one's outlook or way of thinking."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका जीवनदर्शन सादगी पर आधारित है।",
+            "hindi_transliteration_simple": "uska jivanadarshan sadagi par adharit hai.",
+            "english": "His philosophy of life is based on simplicity."
+          },
+          "usage_note": "Used for a personal or practical outlook, as in a philosophy of life or work."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

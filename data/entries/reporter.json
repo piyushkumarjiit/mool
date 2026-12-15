@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "D7E218E1515667F2DBF07760DA",
+  "headword": "reporter",
+  "headword_norm": "reporter",
+  "tier": 2,
+  "freq_rank": 3899,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BEBEC71B18E4895E2297AA4F62",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2ed9a3c65576093e78d20d6c24de8232651971de85ce3280f7cc6736df34bb65",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:19:10.524Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:reporter#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/reporter",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "reporter",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a journalist who gathers and presents news for a newspaper, radio, or television",
+          "formal_hindi": {
+            "devanagari": "संवाददाता",
+            "transliteration_simple": "samvaddata",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पत्रकार",
+              "transliteration_simple": "patrakar",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अख़बारनवीस",
+              "transliteration_simple": "akhbarnavis",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिपोर्टर",
+              "roman": "reporter",
+              "kind": "english_loan",
+              "note": "Widely used in spoken Hindi and media circles."
+            },
+            {
+              "devanagari": "ख़बरनवीस",
+              "roman": "khabarnavis",
+              "kind": "everyday",
+              "note": "Common in older or literary usage for a news writer."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संवाददाता ने घटना की सूचना तुरंत दी।",
+            "hindi_transliteration_simple": "samvaddata ne ghatna ki suchna turant di.",
+            "english": "The reporter gave the news of the incident immediately."
+          },
+          "usage_note": "Standard formal term for a news reporter; पत्रकार is broader and also covers commentators and editors."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "3986FCA10A736025D291188D96",
+  "headword": "knock",
+  "headword_norm": "knock",
+  "tier": 2,
+  "freq_rank": 3879,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "880BF054B51C28DFBEB0D1809A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "596661eff76c8ff5eb8e81c5b43661d27d2f0b3a60ba7bcbf4612da9dcddaa18",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:18:47.398Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:knock#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/knock",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "knock",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to strike a door or surface with a sharp rap, especially to get attention",
+          "formal_hindi": {
+            "devanagari": "खटखटाना",
+            "transliteration_simple": "khatkhatana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खटखट करना",
+              "transliteration_simple": "khatkhat karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नॉक करना",
+              "roman": "knock karna",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for knocking on a door."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया दरवाज़ा खटखटाकर अंदर आइए।",
+            "hindi_transliteration_simple": "kripya darvaza khatkhatakar andar aaiye.",
+            "english": "Please knock on the door before coming in."
+          },
+          "usage_note": "The standard verb for rapping on a door or hard surface."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a sharp rapping sound made by hitting a hard surface",
+          "formal_hindi": {
+            "devanagari": "खटखटाहट",
+            "transliteration_simple": "khatkhatahat",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खटखट",
+              "transliteration_simple": "khatkhat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नॉक",
+              "roman": "knock",
+              "kind": "english_loan",
+              "note": "Used in informal speech for the sound or act of knocking."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दरवाज़े पर तेज़ खटखटाहट सुनाई दी।",
+            "hindi_transliteration_simple": "darvaze par tez khatkhatahat sunai di.",
+            "english": "A loud knock was heard at the door."
+          },
+          "usage_note": "Refers to the sound or act of knocking; खटखट is also common."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a sudden blow or setback that causes difficulty",
+          "formal_hindi": {
+            "devanagari": "आघात",
+            "transliteration_simple": "aaghat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "धक्का",
+              "transliteration_simple": "dhakka",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "झटका",
+              "roman": "jhatka",
+              "kind": "everyday",
+              "note": "Common in everyday speech for a sudden setback."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी असफलता ने उसके आत्मविश्वास को बड़ा आघात पहुँचाया।",
+            "hindi_transliteration_simple": "uski asafalta ne uske aatmavishvas ko bada aaghat pahunchaya.",
+            "english": "His failure dealt a big blow to his confidence."
+          },
+          "usage_note": "Used figuratively for an emotional or practical setback."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

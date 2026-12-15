@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "1353C557CA111396AE00E672D9",
+  "headword": "ordinary",
+  "headword_norm": "ordinary",
+  "tier": 2,
+  "freq_rank": 3448,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3DE1329BAE5263AEDE0B6C383E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ac4f399db1b7f787001d3c945af648a824da10eaeed2e2c48b66f9abe9bc3fc2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:10:57.691Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ordinary#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ordinary",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ordinary",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "normal, usual, or not special in any way",
+          "formal_hindi": {
+            "devanagari": "साधारण",
+            "transliteration_simple": "sadharan",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मामूली",
+              "transliteration_simple": "mamooli",
+              "gender": null
+            },
+            {
+              "devanagari": "आम",
+              "transliteration_simple": "aam",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऑर्डिनरी",
+              "roman": "ordinary",
+              "kind": "english_loan",
+              "note": "Occasionally used in urban speech, especially by younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह एक साधारण दिन था, कुछ खास नहीं हुआ।",
+            "hindi_transliteration_simple": "yah ek sadharan din tha, kuch khaas nahin hua.",
+            "english": "It was an ordinary day, nothing special happened."
+          },
+          "usage_note": "The most common formal adjective for 'ordinary' in the sense of 'not special'; मामूली often implies 'trivial' or 'insignificant'."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "average in quality or rank; mediocre",
+          "formal_hindi": {
+            "devanagari": "औसत",
+            "transliteration_simple": "ausat",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मध्यम",
+              "transliteration_simple": "madhyam",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "साधारण",
+              "roman": "sadharan",
+              "kind": "everyday",
+              "note": "Frequently used in speech to mean 'just average'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी पढ़ाई औसत दर्जे की है, बहुत अच्छी नहीं।",
+            "hindi_transliteration_simple": "uski padhai ausat darje ki hai, bahut achchhi nahin.",
+            "english": "His studies are of average standard, not very good."
+          },
+          "usage_note": "औसत is the standard term for 'average' in quality or performance; मध्यम is slightly more formal."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

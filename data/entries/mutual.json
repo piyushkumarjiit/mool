@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "4E64CDAE905DEDA5164A3F5168",
+  "headword": "mutual",
+  "headword_norm": "mutual",
+  "tier": 2,
+  "freq_rank": 4530,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "78F8978CC1C6C51259675EBD00",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c86731bc726e2d1e688955f74e508eb3f0ea8b32a7142c0994f7afad156e5fdf",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:31:12.939Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mutual#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mutual",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mutual",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "shared or felt equally by two or more people",
+          "formal_hindi": {
+            "devanagari": "पारस्परिक",
+            "transliteration_simple": "parasparik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आपसी",
+              "transliteration_simple": "aapasi",
+              "gender": null
+            },
+            {
+              "devanagari": "इतरेतर",
+              "transliteration_simple": "itaretar",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "दोनों परिवारों के बीच पारस्परिक सहयोग रहा है।",
+            "hindi_transliteration_simple": "dono parivaron ke beech parasparik sahyog raha hai.",
+            "english": "There has been mutual cooperation between the two families."
+          },
+          "usage_note": "Standard formal adjective for shared or reciprocal feelings and actions; आपसी is the common everyday equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "held or owned in common by two or more parties",
+          "formal_hindi": {
+            "devanagari": "साझा",
+            "transliteration_simple": "saajha",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सामूहिक",
+              "transliteration_simple": "saamoohik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कॉमन",
+              "roman": "common",
+              "kind": "english_loan",
+              "note": "Common in informal speech for shared ownership or interests."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह भूमि दोनों भाइयों की साझा संपत्ति है।",
+            "hindi_transliteration_simple": "yah bhoomi dono bhaiyon ki saajha sampatti hai.",
+            "english": "This land is the mutual property of both brothers."
+          },
+          "usage_note": "Used when something is jointly held or shared; सामूहिक is more formal and collective in tone."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "A0518748014B2108FFE03AE913",
+  "headword": "forum",
+  "headword_norm": "forum",
+  "tier": 2,
+  "freq_rank": 3684,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "853D58D9EC48010591B2A2DE77",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3f21f9c9eade904a86d6a2f7cee103f57369f15a9b3a2e987b9d814bcdde7586",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:15:06.858Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:forum#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/forum",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "forum",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a meeting or gathering where people discuss a topic openly",
+          "formal_hindi": {
+            "devanagari": "गोष्ठी",
+            "transliteration_simple": "goshti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संगोष्ठी",
+              "transliteration_simple": "sangoshti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फोरम",
+              "roman": "forum",
+              "kind": "english_loan",
+              "note": "Common in urban and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यालय में शिक्षा पर एक गोष्ठी आयोजित की गई।",
+            "hindi_transliteration_simple": "vidyalay mein shiksha par ek goshti aayojit ki gayi.",
+            "english": "A forum on education was held at the school."
+          },
+          "usage_note": "Standard formal term for a discussion gathering or symposium."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an online message board where users post and discuss topics",
+          "formal_hindi": {
+            "devanagari": "फोरम",
+            "transliteration_simple": "forum",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने इस फोरम पर अपना प्रश्न पोस्ट किया।",
+            "hindi_transliteration_simple": "usne is forum par apna prashn post kiya.",
+            "english": "He posted his question on this forum."
+          },
+          "usage_note": "Naturalized loanword widely used for online discussion boards."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

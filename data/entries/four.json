@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "entry_id": "022B8BA883FCEC4C5FE9C693CB",
+  "headword": "four",
+  "headword_norm": "four",
+  "tier": 2,
+  "freq_rank": 254,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8A74F25C6D5591CD70BF0D0C01",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5bc2f6690a08a3f750595aadcd9dfd6048e05d6bfad3382bbdecbee1d4428971",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "gemini-4-hydrogen",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T03:00:00.000Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "neon-d3-review#s4",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "four",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "amounting to 4 in number",
+          "formal_hindi": {
+            "devanagari": "चार",
+            "transliteration_simple": "chaar",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फ़ोर",
+              "roman": "four",
+              "kind": "english_loan",
+              "note": "Heard in phone numbers, scores, and prices among English-influenced speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कमरे में चार कुर्सियाँ रखी हैं।",
+            "hindi_transliteration_simple": "kamre mein chaar kursiyan rakhi hain.",
+            "english": "There are four chairs in the room."
+          },
+          "usage_note": "Used attributively before a noun to indicate a count of 4."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the number or quantity equal to 4",
+          "formal_hindi": {
+            "devanagari": "चार",
+            "transliteration_simple": "chaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "चार एक सम संख्या है।",
+            "hindi_transliteration_simple": "chaar ek sam sankhya hai.",
+            "english": "Four is an even number."
+          },
+          "usage_note": "The everyday counting word for 4."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "AI-drafted from reviewer-specified values (Neon D3 review s4), replacing failed DeepSeek draft."
+  },
+  "revision_history": []
+}

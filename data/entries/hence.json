@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "8656D4D6ACF1016089E1E7FDBA",
+  "headword": "hence",
+  "headword_norm": "hence",
+  "tier": 2,
+  "freq_rank": 3687,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1E91E30619986D7972B2A5435E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9ac8ae733677f2a633f97f9745525d7844260b17577e15f5b597fcf14b740c09",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:15:10.472Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hence#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/hence",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "hence",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "for this reason; as a result",
+          "formal_hindi": {
+            "devanagari": "इसी कारण",
+            "transliteration_simple": "isi karan",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अतः",
+              "transliteration_simple": "atah",
+              "gender": null
+            },
+            {
+              "devanagari": "इसलिए",
+              "transliteration_simple": "isliye",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तभी",
+              "roman": "tabhi",
+              "kind": "everyday",
+              "note": "Spoken in some contexts to mean 'that is why', though it can also mean 'only then'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वर्षा हुई, इसी कारण मैदान गीला है।",
+            "hindi_transliteration_simple": "varsha hui, isi karan maidan geela hai.",
+            "english": "It rained; hence the ground is wet."
+          },
+          "usage_note": "Formal connective used to introduce a consequence; common in written and formal speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "from this place or point onward",
+          "formal_hindi": {
+            "devanagari": "यहाँ से",
+            "transliteration_simple": "yahaan se",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इस स्थान से",
+              "transliteration_simple": "is sthaan se",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यहाँ से आगे रास्ता बंद है।",
+            "hindi_transliteration_simple": "yahaan se aage raasta band hai.",
+            "english": "The road is closed from here onward."
+          },
+          "usage_note": "Used for physical or figurative departure from a point; less common than the causal sense in modern Hindi."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

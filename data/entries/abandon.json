@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "BDBE0D64B82445F66DE4C56071",
+  "headword": "abandon",
+  "headword_norm": "abandon",
+  "tier": 2,
+  "freq_rank": 3525,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1CE0B9CD1569917B494EDC34B7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "033a09e872b000902bd8732b2a9e2da379b822b4870c2438a3f6b09f44b3d967",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:12:27.861Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:abandon#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/abandon",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "abandon",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to leave a person, place, or thing behind, especially when you should stay",
+          "formal_hindi": {
+            "devanagari": "त्यागना",
+            "transliteration_simple": "tyaagna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छोड़ना",
+              "transliteration_simple": "chhodna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अबैंडन करना",
+              "roman": "abandon karna",
+              "kind": "english_loan",
+              "note": "Used in formal or official English-influenced speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपना घर त्याग दिया।",
+            "hindi_transliteration_simple": "usne apna ghar tyaag diya.",
+            "english": "He abandoned his home."
+          },
+          "usage_note": "Standard formal verb for leaving behind a place, person, or duty."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to stop doing or following something, such as a plan or habit",
+          "formal_hindi": {
+            "devanagari": "छोड़ना",
+            "transliteration_simple": "chhodna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "त्यागना",
+              "transliteration_simple": "tyaagna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "छोड़ देना",
+              "roman": "chhod dena",
+              "kind": "everyday",
+              "note": "Common spoken form for giving something up."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी योजना छोड़ दी।",
+            "hindi_transliteration_simple": "usne apni yojana chhod di.",
+            "english": "He abandoned his plan."
+          },
+          "usage_note": "Used for giving up an activity, plan, or habit."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a state of careless freedom from restraint",
+          "formal_hindi": {
+            "devanagari": "बेपरवाही",
+            "transliteration_simple": "beparvaahi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्वच्छंदता",
+              "transliteration_simple": "svachchhandata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अल्हड़पन",
+              "roman": "alhadpan",
+              "kind": "everyday",
+              "note": "Common spoken word for carefree behavior."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके व्यवहार में बेपरवाही झलकती है।",
+            "hindi_transliteration_simple": "uske vyavhaar mein beparvaahi jhalakti hai.",
+            "english": "Carelessness shows in his behavior."
+          },
+          "usage_note": "Noun sense referring to carefree or unrestrained behavior."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

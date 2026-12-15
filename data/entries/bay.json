@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "ABC750FDD2C2F4DB63A1C933E1",
+  "headword": "bay",
+  "headword_norm": "bay",
+  "tier": 2,
+  "freq_rank": 1841,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "69206916D721B53D921DC7AAFF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c36efb1e0a609776f19c734d141d8c7afd481cddd7c71a8056f5bc1f15c770db",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:28.510Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bay#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bay",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bay",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a part of the sea or a lake partly enclosed by a curved shoreline",
+          "formal_hindi": {
+            "devanagari": "खाड़ी",
+            "transliteration_simple": "khaadi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपसागर",
+              "transliteration_simple": "upsagar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खलीज",
+              "roman": "khaleej",
+              "kind": "everyday",
+              "note": "Borrowed from Arabic-Persian usage; heard in coastal and literary speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नाविकों ने शांत खाड़ी में लंगर डाला।",
+            "hindi_transliteration_simple": "naavikon ne shaant khaadi mein langar daala.",
+            "english": "The sailors dropped anchor in the calm bay."
+          },
+          "usage_note": "The standard everyday word for a coastal inlet; उपसागर is the more formal geographic term."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the dried leaf of the laurel tree, used as a cooking herb",
+          "formal_hindi": {
+            "devanagari": "तेजपत्ता",
+            "transliteration_simple": "tej patta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तमालपत्र",
+              "transliteration_simple": "tamal patra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बे पत्ती",
+              "roman": "bay patti",
+              "kind": "english_loan",
+              "note": "Kitchen and grocery usage, from English 'bay leaf'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलाव में दो तेजपत्ते डालकर उबालिए।",
+            "hindi_transliteration_simple": "pulaav mein do tejpatte daalkar ubaaliye.",
+            "english": "Add two bay leaves to the rice and let it boil."
+          },
+          "usage_note": "तेजपत्ता is the ordinary kitchen term; तमालपत्र appears mainly in older or Ayurvedic writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

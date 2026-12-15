@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "34AA6976C9670381535564ABC1",
+  "headword": "ownership",
+  "headword_norm": "ownership",
+  "tier": 2,
+  "freq_rank": 3573,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A51621F7C4D3F84501024860FC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d19b4d6cdc55303fe3dcc5a6cad0d4aa60d3cc0fcc5d4e7bf76fdef3d89e5350",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:13:13.368Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ownership#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ownership",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ownership",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the state or fact of having legal control or possession of something",
+          "formal_hindi": {
+            "devanagari": "स्वामित्व",
+            "transliteration_simple": "swamitva",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधिकारिता",
+              "transliteration_simple": "adhikarita",
+              "gender": "f"
+            },
+            {
+              "devanagari": "मिलकियत",
+              "transliteration_simple": "milikiyaat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ओनरशिप",
+              "roman": "onarship",
+              "kind": "english_loan",
+              "note": "Common in urban and business speech."
+            },
+            {
+              "devanagari": "मालिकी",
+              "roman": "maaliki",
+              "kind": "everyday",
+              "note": "Everyday spoken term for ownership of property or goods."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस भूमि का स्वामित्व उसके नाम दर्ज है।",
+            "hindi_transliteration_simple": "is bhoomi ka swamitva uske naam darj hai.",
+            "english": "The ownership of this land is registered in his name."
+          },
+          "usage_note": "Standard formal term for legal ownership of property, assets, or rights."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "responsibility for or control over something",
+          "formal_hindi": {
+            "devanagari": "अधिकार",
+            "transliteration_simple": "adhikaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रभुत्व",
+              "transliteration_simple": "prabhutva",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इख़्तियार",
+              "roman": "ikhtiyaar",
+              "kind": "everyday",
+              "note": "Common spoken word for authority or control."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "परियोजना पर उसका पूरा अधिकार है।",
+            "hindi_transliteration_simple": "pariyojana par uska poora adhikaar hai.",
+            "english": "He has full control over the project."
+          },
+          "usage_note": "Used for authority or control over a task, project, or responsibility."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

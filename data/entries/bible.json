@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "01AEBDAA0A2510BB99488696F3",
+  "headword": "bible",
+  "headword_norm": "bible",
+  "tier": 2,
+  "freq_rank": 2716,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A689C6CD16062A2093DFADCC98",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "58a7ec96ffa4836ba8cc6fd6b00ed352da6e0fee482da3e71dad9467208d22e2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:58:58.552Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bible#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bible",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bible",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the sacred scripture of Christianity",
+          "formal_hindi": {
+            "devanagari": "बाइबल",
+            "transliteration_simple": "baibal",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इंजील",
+              "transliteration_simple": "injeel",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाइबिल",
+              "roman": "baibil",
+              "kind": "everyday",
+              "note": "Common spoken variant, especially in older usage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बाइबल से एक प्रार्थना पढ़ी।",
+            "hindi_transliteration_simple": "usne baibal se ek prarthana padhi.",
+            "english": "She read a prayer from the Bible."
+          },
+          "usage_note": "The standard Hindi name for the Christian scripture; इंजील is also used, especially in Islamic and literary contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a foundational or authoritative reference work in a field",
+          "formal_hindi": {
+            "devanagari": "मार्गदर्शिका",
+            "transliteration_simple": "margdarshika",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रामाणिक ग्रंथ",
+              "transliteration_simple": "pramanik granth",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाइबल",
+              "roman": "baibal",
+              "kind": "english_loan",
+              "note": "Used figuratively in English-influenced speech for a definitive guide."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह पुस्तक इस विषय की मार्गदर्शिका मानी जाती है।",
+            "hindi_transliteration_simple": "yah pustak is vishay ki margdarshika mani jati hai.",
+            "english": "This book is regarded as the guide to this subject."
+          },
+          "usage_note": "Figurative use for an authoritative manual or reference work; the literal loanword is common in informal English-influenced speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

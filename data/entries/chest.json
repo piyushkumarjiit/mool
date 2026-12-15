@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "848D71D7B29DCBB6CF72EFE373",
+  "headword": "chest",
+  "headword_norm": "chest",
+  "tier": 2,
+  "freq_rank": 2821,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B514734FB79204A85A263D4BF5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ca5d1bf2b117868ded156931709401a274836b211ff4030cc97a57c5f1d2e981",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:00:52.633Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:chest#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/chest",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "chest",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the front part of the body between the neck and the abdomen",
+          "formal_hindi": {
+            "devanagari": "छाती",
+            "transliteration_simple": "chhati",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उर",
+              "transliteration_simple": "ur",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सीना",
+              "roman": "seena",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for the chest or bosom."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी छाती में तेज़ दर्द हो रहा है।",
+            "hindi_transliteration_simple": "uski chhati mein tez dard ho raha hai.",
+            "english": "He is having severe pain in his chest."
+          },
+          "usage_note": "The standard everyday word for the chest as a body part; उर is more literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a large strong box with a lid, used for storing valuables or goods",
+          "formal_hindi": {
+            "devanagari": "संदूक",
+            "transliteration_simple": "sandook",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पेटी",
+              "transliteration_simple": "peti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्रंक",
+              "roman": "trunk",
+              "kind": "english_loan",
+              "note": "Common for a large travel chest or trunk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दादी ने अपने गहने संदूक में रखे हैं।",
+            "hindi_transliteration_simple": "dadi ne apne gahne sandook mein rakhe hain.",
+            "english": "Grandmother keeps her jewellery in a chest."
+          },
+          "usage_note": "संदूक is the usual term for a storage chest; पेटी is common for a smaller box or trunk."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

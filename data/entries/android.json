@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "F0774ABB30665E9BB686E4EFDA",
+  "headword": "android",
+  "headword_norm": "android",
+  "tier": 2,
+  "freq_rank": 3396,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "32178BE7909DDDD2F6315FB543",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b1374cd645e9f7ef5fd5716493a4128ca04a2d656ccee24a6266123bb8c25463",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:10:10.138Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:android#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/android",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "android",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a robot built to resemble and behave like a human being",
+          "formal_hindi": {
+            "devanagari": "यंत्रमानव",
+            "transliteration_simple": "yantramaanav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "यंत्र-मानव",
+              "transliteration_simple": "yantra-maanav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रोबोट",
+              "roman": "robot",
+              "kind": "everyday",
+              "note": "Everyday word for any robot; often used loosely for humanoid ones too."
+            },
+            {
+              "devanagari": "एंड्रॉइड",
+              "roman": "android",
+              "kind": "english_loan",
+              "note": "Common in science-fiction and tech talk, though it also names the phone operating system."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विज्ञान कथा में यंत्रमानव मनुष्यों की तरह बात करता है।",
+            "hindi_transliteration_simple": "vigyan katha mein yantramaanav manushyon ki tarah baat karta hai.",
+            "english": "In the science-fiction story, the android talks like a human."
+          },
+          "usage_note": "Attested formal term for a human-shaped robot; the everyday word रोबोट is broader and does not imply a human form."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

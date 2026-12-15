@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "C989F2444BD6E290FE1C966ED2",
+  "headword": "ignore",
+  "headword_norm": "ignore",
+  "tier": 2,
+  "freq_rank": 3046,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E21DC06B209E6753B7E523755F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cfc361b2823fc9481ed7a59eb7443fb08fe3439b122387ca192b42aed3394170",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:04:37.006Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ignore#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ignore",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ignore",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to deliberately not listen to or pay attention to someone or something",
+          "formal_hindi": {
+            "devanagari": "उपेक्षा करना",
+            "transliteration_simple": "upeksha karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ध्यान न देना",
+              "transliteration_simple": "dhyan na dena",
+              "gender": null
+            },
+            {
+              "devanagari": "निरस्त करना",
+              "transliteration_simple": "nirast karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नजरअंदाज करना",
+              "roman": "nazarandaaz karna",
+              "kind": "everyday",
+              "note": "Very common in spoken and newspaper Hindi."
+            },
+            {
+              "devanagari": "इग्नोर करना",
+              "roman": "ignore karna",
+              "kind": "english_loan",
+              "note": "Frequent in casual urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मेरी बात को जानबूझकर उपेक्षा कर दी।",
+            "hindi_transliteration_simple": "usne meri baat ko jaanbujhkar upeksha kar di.",
+            "english": "She deliberately ignored what I said."
+          },
+          "usage_note": "Standard formal verb for deliberately withholding attention; takes the object with को or a possessive phrase."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to pretend not to notice someone or something",
+          "formal_hindi": {
+            "devanagari": "नजरंदाज करना",
+            "transliteration_simple": "nazarandaaz karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनदेखा करना",
+              "transliteration_simple": "andekha karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कन्नी काटना",
+              "roman": "kanni kaatna",
+              "kind": "everyday",
+              "note": "Idiomatic and informal, used for pointedly ignoring someone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मुझे देखकर भी नजरंदाज कर दिया।",
+            "hindi_transliteration_simple": "usne mujhe dekhkar bhi nazarandaaz kar diya.",
+            "english": "He saw me but pretended not to notice me."
+          },
+          "usage_note": "Used when someone is visibly present but is treated as if unseen."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to fail to notice or take into account something",
+          "formal_hindi": {
+            "devanagari": "छोड़ देना",
+            "transliteration_simple": "chhod dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रद्द कर देना",
+              "transliteration_simple": "radd kar dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़ारिज करना",
+              "roman": "khaarij karna",
+              "kind": "everyday",
+              "note": "Common in speech for setting something aside as not worth considering."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समीक्षक ने इस तथ्य को छोड़ दिया।",
+            "hindi_transliteration_simple": "samikshak ne is tathya ko chhod diya.",
+            "english": "The reviewer failed to take this fact into account."
+          },
+          "usage_note": "Used for overlooking a detail or leaving something out of consideration."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

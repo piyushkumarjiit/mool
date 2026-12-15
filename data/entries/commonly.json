@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "C7F5F42D9FA55F20ABB393C4DA",
+  "headword": "commonly",
+  "headword_norm": "commonly",
+  "tier": 2,
+  "freq_rank": 3673,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "10E53FA572E34927301912BA07",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f305d790385a9e7a401d9423a12c72c4f455d9eddbd7e1a7965f39d392fe2265",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:14:55.657Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:commonly#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/commonly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "commonly",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "usually; as a general rule",
+          "formal_hindi": {
+            "devanagari": "सामान्यतः",
+            "transliteration_simple": "samanyatah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आम तौर पर",
+              "transliteration_simple": "aam taur par",
+              "gender": null
+            },
+            {
+              "devanagari": "साधारणतः",
+              "transliteration_simple": "sadharanatah",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अमूमन",
+              "roman": "amuman",
+              "kind": "everyday",
+              "note": "Very common in spoken and informal writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सामान्यतः यह दुकान सुबह आठ बजे खुलती है।",
+            "hindi_transliteration_simple": "samanyatah yah dukaan subah aath baje khulti hai.",
+            "english": "This shop usually opens at eight in the morning."
+          },
+          "usage_note": "Standard formal adverb for 'usually' or 'as a rule'; common in both speech and writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

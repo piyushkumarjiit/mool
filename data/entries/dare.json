@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "181EF43994E7E5F3919609122C",
+  "headword": "dare",
+  "headword_norm": "dare",
+  "tier": 2,
+  "freq_rank": 4141,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1E17F1A4357AA1F87E5E6FF8C0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2b6af17cf3f2e20b3bac981ed33e12d598a62c1f0458349597d3b35f44428fb8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:23:57.723Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:dare#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/dare",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "dare",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to have enough courage to do something",
+          "formal_hindi": {
+            "devanagari": "हिम्मत करना",
+            "transliteration_simple": "himmat karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साहस करना",
+              "transliteration_simple": "sahas karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हिम्मत जुटाना",
+              "roman": "himmat jutana",
+              "kind": "everyday",
+              "note": "Common spoken variant meaning to muster courage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने सच बोलने की हिम्मत की।",
+            "hindi_transliteration_simple": "usne sach bolne ki himmat ki.",
+            "english": "He dared to speak the truth."
+          },
+          "usage_note": "Standard everyday expression for summoning courage; takes the infinitive or oblique verbal noun."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to challenge or defy someone to do something",
+          "formal_hindi": {
+            "devanagari": "चुनौती देना",
+            "transliteration_simple": "chunauti dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ललकारना",
+              "transliteration_simple": "lalkarna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ललकार",
+              "roman": "lalkar",
+              "kind": "everyday",
+              "note": "Spoken noun form used for a direct challenge."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मुझे दौड़ लगाने की चुनौती दी।",
+            "hindi_transliteration_simple": "usne mujhe daud lagane ki chunauti di.",
+            "english": "He dared me to run a race."
+          },
+          "usage_note": "Used for a direct challenge; चुनौती देना is the neutral formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

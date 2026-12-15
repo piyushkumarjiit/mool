@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "823753AB99F62494D8E9BF58CB",
+  "headword": "worship",
+  "headword_norm": "worship",
+  "tier": 2,
+  "freq_rank": 4341,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "793E845E388EBC8A52D5AE95AD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4c5dfb47ac95613f504c6550ac7ca5d5acbbf74570f020ecdb8cfed78667efd6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:28:09.483Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:worship#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/worship",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "worship",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "reverence and devotion shown to a deity or sacred being, especially through prayer and ritual",
+          "formal_hindi": {
+            "devanagari": "पूजा",
+            "transliteration_simple": "puja",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपासना",
+              "transliteration_simple": "upasana",
+              "gender": "f"
+            },
+            {
+              "devanagari": "अर्चना",
+              "transliteration_simple": "archana",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वंदना",
+              "roman": "vandana",
+              "kind": "everyday",
+              "note": "Common in devotional and poetic speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रतिदिन प्रातःकाल मंदिर में पूजा होती है।",
+            "hindi_transliteration_simple": "pratidin pratahkal mandir mein puja hoti hai.",
+            "english": "Worship is performed in the temple every morning."
+          },
+          "usage_note": "The most general everyday term for religious worship; उपासना is slightly more formal and abstract."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a religious ceremony or act of ritual devotion",
+          "formal_hindi": {
+            "devanagari": "अनुष्ठान",
+            "transliteration_simple": "anushthan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पूजा-पाठ",
+              "transliteration_simple": "puja-path",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पूजा",
+              "roman": "puja",
+              "kind": "everyday",
+              "note": "Used loosely for the whole ceremony in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उन्होंने घर में विशेष अनुष्ठान कराया।",
+            "hindi_transliteration_simple": "unhone ghar mein vishesh anushthan karaya.",
+            "english": "They had a special religious ceremony performed at home."
+          },
+          "usage_note": "अनुष्ठान refers to a formal ritual observance; पूजा-पाठ is the colloquial compound for routine worship."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "deep respect and admiration shown toward someone or something",
+          "formal_hindi": {
+            "devanagari": "श्रद्धा",
+            "transliteration_simple": "shraddha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आदर",
+              "transliteration_simple": "aadar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इज़्ज़त",
+              "roman": "izzat",
+              "kind": "everyday",
+              "note": "Everyday spoken word for respect, not specifically religious."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वे अपने गुरु के प्रति गहरी श्रद्धा रखते हैं।",
+            "hindi_transliteration_simple": "ve apne guru ke prati gahri shraddha rakhte hain.",
+            "english": "They hold deep reverence for their teacher."
+          },
+          "usage_note": "Used for secular or spiritual reverence; श्रद्धा implies heartfelt devotion rather than mere politeness."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

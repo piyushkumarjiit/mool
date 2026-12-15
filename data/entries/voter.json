@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "927F279D27814B5DC5036B4413",
+  "headword": "voter",
+  "headword_norm": "voter",
+  "tier": 2,
+  "freq_rank": 3204,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A016654DE98994E125CA898FAD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8116e0416a75f16f0924ed2dba166b7725b45f51129b635efe156a92fd4f7caf",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:06:58.503Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:voter#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/voter",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "voter",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who has the right to vote in an election",
+          "formal_hindi": {
+            "devanagari": "मतदाता",
+            "transliteration_simple": "matdata",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निर्वाचक",
+              "transliteration_simple": "nirvachak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वोटर",
+              "roman": "voter",
+              "kind": "english_loan",
+              "note": "Common in informal speech and media headlines."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हर मतदाता को मतदान केंद्र पर पहचान पत्र दिखाना होगा।",
+            "hindi_transliteration_simple": "har matdata ko matdan kendra par pahchan patra dikhana hoga.",
+            "english": "Every voter will have to show an identity card at the polling station."
+          },
+          "usage_note": "मतदाता is the standard everyday term; निर्वाचक is more formal and official."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

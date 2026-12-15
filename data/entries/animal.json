@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "96EE63F259C2C4DA634FF590C8",
+  "headword": "animal",
+  "headword_norm": "animal",
+  "tier": 2,
+  "freq_rank": 1474,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F18D9521FB5EB14C8B37615626",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fab63e948d6b9a8a9fc55248f70e9f042882211fdc0625b13191e2ba58166a9f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:31:43.586Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:animal#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/animal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "animal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a living creature that is not a plant or a human being, such as a dog, cow, or bird",
+          "formal_hindi": {
+            "devanagari": "जंतु",
+            "transliteration_simple": "jantu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जीवधारी",
+              "transliteration_simple": "jivdhari",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जानवर",
+              "roman": "jaanvar",
+              "kind": "everyday",
+              "note": "The most common spoken word for an animal in everyday conversation."
+            },
+            {
+              "devanagari": "पशु",
+              "roman": "pashu",
+              "kind": "everyday",
+              "note": "Common in speech and writing, especially for domestic or farm animals."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चों ने चिड़ियाघर में कई तरह के जंतु देखे।",
+            "hindi_transliteration_simple": "bachchon ne chidiyaghar mein kai tarah ke jantu dekhe.",
+            "english": "The children saw many kinds of animals at the zoo."
+          },
+          "usage_note": "जंतु is the standard formal term in textbooks and official writing; जानवर is the usual spoken word."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a wild creature living in nature, as opposed to a domesticated one",
+          "formal_hindi": {
+            "devanagari": "जंगली जानवर",
+            "transliteration_simple": "jangli jaanvar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जंगली जंतु",
+              "transliteration_simple": "jangli jantu",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वन्य प्राणी",
+              "roman": "vanya prani",
+              "kind": "everyday",
+              "note": "Heard in nature programmes and school lessons."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "जंगल में जंगली जानवरों को देखना सावधानी का काम है।",
+            "hindi_transliteration_simple": "jangal mein jangli jaanvaron ko dekhna savdhani ka kaam hai.",
+            "english": "Seeing wild animals in the forest requires caution."
+          },
+          "usage_note": "Used when the contrast with domestic animals matters; जंगली जानवर is the natural everyday phrasing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

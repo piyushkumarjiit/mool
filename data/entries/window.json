@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "7D19D4E620E4727B80EDCE05F6",
+  "headword": "window",
+  "headword_norm": "window",
+  "tier": 2,
+  "freq_rank": 1634,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "52752B79CF700E1F51B38BB9A0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "937b4ac73d402ef6115df0b92600514de88e0282654db0e1fdd1952567e801c6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:41:01.415Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:window#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/window",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "window",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an opening in a wall or vehicle fitted with glass to let in light and air",
+          "formal_hindi": {
+            "devanagari": "खिड़की",
+            "transliteration_simple": "khidki",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "झरोखा",
+              "transliteration_simple": "jharokha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जंगला",
+              "roman": "jangla",
+              "kind": "everyday",
+              "note": "Common in northern speech for a window frame or opening."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कमरे की खिड़की से सुबह की धूप आ रही है।",
+            "hindi_transliteration_simple": "kamre ki khidki se subah ki dhoop aa rahi hai.",
+            "english": "Morning sunlight is coming through the room's window."
+          },
+          "usage_note": "The standard everyday word for a house or vehicle window."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a glass-fronted opening in a shop for displaying goods to passers-by",
+          "formal_hindi": {
+            "devanagari": "प्रदर्शन खिड़की",
+            "transliteration_simple": "pradarshan khidki",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "शोकेस",
+              "roman": "shokais",
+              "kind": "english_loan",
+              "note": "Common in retail contexts for a display window."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुकान की प्रदर्शन खिड़की में नए कपड़े सजे हैं।",
+            "hindi_transliteration_simple": "dukan ki pradarshan khidki mein naye kapde saje hain.",
+            "english": "New clothes are displayed in the shop's display window."
+          },
+          "usage_note": "Used for a shop display window; the loanword is also common in retail."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a limited period of time in which an opportunity is available",
+          "formal_hindi": {
+            "devanagari": "अवसर",
+            "transliteration_simple": "avsar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मौका",
+              "transliteration_simple": "mauka",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "विंडो",
+              "roman": "vindo",
+              "kind": "english_loan",
+              "note": "Used in business and scheduling for a short available period."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आवेदन के लिए अवसर केवल तीन दिन तक उपलब्ध है।",
+            "hindi_transliteration_simple": "aavedan ke liye avsar keval teen din tak uplabdh hai.",
+            "english": "The opportunity to apply is available for only three days."
+          },
+          "usage_note": "In figurative time-window contexts, Hindi commonly uses अवसर or मौका rather than a literal window term."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

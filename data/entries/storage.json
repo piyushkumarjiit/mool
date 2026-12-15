@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "2B0570E6990700FD9DEA572F35",
+  "headword": "storage",
+  "headword_norm": "storage",
+  "tier": 2,
+  "freq_rank": 2588,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "743002CF4DD92CE36CA41C606A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "af2e162b3c5a3e50c570a3b866acd8d1010d84449a37971c71ffd45e56694617",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:32.149Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:storage#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/storage",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "storage",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of keeping goods or things in a place until they are needed",
+          "formal_hindi": {
+            "devanagari": "भंडारण",
+            "transliteration_simple": "bhandaran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संग्रहण",
+              "transliteration_simple": "sangrahan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टोरेज",
+              "roman": "storage",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for rented space."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अनाज का भंडारण सूखी जगह पर करना चाहिए।",
+            "hindi_transliteration_simple": "anaaj ka bhandaran sookhi jagah par karna chahiye.",
+            "english": "Grain should be stored in a dry place."
+          },
+          "usage_note": "Standard term for storing goods or materials; also used for warehouse space."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a place or space where things are kept, such as a warehouse or storeroom",
+          "formal_hindi": {
+            "devanagari": "भंडार",
+            "transliteration_simple": "bhandar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गोदाम",
+              "transliteration_simple": "godam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टोर",
+              "roman": "store",
+              "kind": "english_loan",
+              "note": "Used for a shop or storeroom in cities."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने नया भंडार शहर के बाहर बनाया।",
+            "hindi_transliteration_simple": "kampani ne naya bhandar shahar ke bahar banaya.",
+            "english": "The company built a new storage facility outside the city."
+          },
+          "usage_note": "Refers to the physical place or room used for keeping goods."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the capacity of a computer or device to hold data",
+          "formal_hindi": {
+            "devanagari": "संग्रहण क्षमता",
+            "transliteration_simple": "sangrahan kshamta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भंडारण क्षमता",
+              "transliteration_simple": "bhandaran kshamta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टोरेज",
+              "roman": "storage",
+              "kind": "english_loan",
+              "note": "Everyday term for phone or computer memory space."
+            },
+            {
+              "devanagari": "मेमोरी",
+              "roman": "memory",
+              "kind": "english_loan",
+              "note": "Commonly used for device memory."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस फोन की संग्रहण क्षमता बहुत अधिक है।",
+            "hindi_transliteration_simple": "is phone ki sangrahan kshamta bahut adhik hai.",
+            "english": "This phone has a very large storage capacity."
+          },
+          "usage_note": "Used for data storage capacity; the loanword is more common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

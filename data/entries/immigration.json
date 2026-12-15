@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "ACBB89310BEE5DD47319B2BB56",
+  "headword": "immigration",
+  "headword_norm": "immigration",
+  "tier": 2,
+  "freq_rank": 3108,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "39FD2208F31B0E28655E1AEA42",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "43e3d044bafe6b098212740a3bd8d61ebbca9f8992e05f9b8799b67071fcd6c6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:39.680Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:immigration#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/immigration",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "immigration",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of coming into a country to settle there permanently",
+          "formal_hindi": {
+            "devanagari": "आप्रवासन",
+            "transliteration_simple": "aapravasan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अप्रवासन",
+              "transliteration_simple": "apravasan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इमिग्रेशन",
+              "roman": "immigration",
+              "kind": "english_loan",
+              "note": "Common in urban and official contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कई परिवारों ने स्थायी निवास के लिए आप्रवासन किया।",
+            "hindi_transliteration_simple": "kai parivaaron ne sthayi nivas ke liye aapravasan kiya.",
+            "english": "Many families immigrated for permanent residence."
+          },
+          "usage_note": "Standard formal term for the process of settling permanently in another country."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the border procedure for checking people entering a country",
+          "formal_hindi": {
+            "devanagari": "आप्रवासन जाँच",
+            "transliteration_simple": "aapravasan jaanch",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "इमिग्रेशन",
+              "roman": "immigration",
+              "kind": "english_loan",
+              "note": "Often used for the airport or border desk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यात्रियों को सीमा पर आप्रवासन जाँच से गुजरना पड़ा।",
+            "hindi_transliteration_simple": "yaatriyon ko seema par aapravasan jaanch se guzarna pada.",
+            "english": "The travelers had to go through immigration checks at the border."
+          },
+          "usage_note": "Used for the border-control sense; the compound with जाँच makes the procedural meaning clear."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "A78989AA34BF57933D9EC57A6F",
+  "headword": "metal",
+  "headword_norm": "metal",
+  "tier": 2,
+  "freq_rank": 1562,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "97371683433145B99D413CFA2A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ef93e002d35079e3ef7178cf578b38e89309c7a1c12bc81b21abeb88bdfe82bd",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:33:11.846Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:metal#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/metal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "metal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a hard, shiny material such as iron, gold, or copper that conducts heat and electricity",
+          "formal_hindi": {
+            "devanagari": "धातु",
+            "transliteration_simple": "dhatu",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मेटल",
+              "roman": "metal",
+              "kind": "english_loan",
+              "note": "Common in casual speech and in music or industry contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "लोहा एक मज़बूत धातु है।",
+            "hindi_transliteration_simple": "loha ek mazboot dhatu hai.",
+            "english": "Iron is a strong metal."
+          },
+          "usage_note": "The standard everyday Hindi word for metal as a material."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a mixture of metals, such as brass or steel, made by combining them",
+          "formal_hindi": {
+            "devanagari": "मिश्र धातु",
+            "transliteration_simple": "mishra dhatu",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मिश्रधातु",
+              "transliteration_simple": "mishradhatu",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एलॉय",
+              "roman": "alloy",
+              "kind": "english_loan",
+              "note": "Used in technical and industrial contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पीतल एक मिश्र धातु है।",
+            "hindi_transliteration_simple": "peetal ek mishra dhatu hai.",
+            "english": "Brass is an alloy."
+          },
+          "usage_note": "Used when referring specifically to an alloy rather than a pure metal."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

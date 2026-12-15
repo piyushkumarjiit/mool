@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "34279EEF39F655558F948CC319",
+  "headword": "congratulation",
+  "headword_norm": "congratulation",
+  "tier": 2,
+  "freq_rank": 3541,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "098F5B31D1C856F2A18BD114C0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4a0c3733daebbd0d3c4590b9204f65ec4a1caa79775b7b09040dcb5d7b3dac55",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:12:43.937Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:congratulation#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/congratulation",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "congratulation",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an expression of praise or good wishes for someone's success or good fortune",
+          "formal_hindi": {
+            "devanagari": "बधाई",
+            "transliteration_simple": "badhai",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मुबारकबाद",
+              "transliteration_simple": "mubarakbad",
+              "gender": "f"
+            },
+            {
+              "devanagari": "शुभकामना",
+              "transliteration_simple": "shubhkamna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कंग्रैचुलेशन",
+              "roman": "congratulation",
+              "kind": "english_loan",
+              "note": "Common in informal urban speech, often used in the plural."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "परीक्षा में सफल होने पर उसे सबसे बधाई मिली।",
+            "hindi_transliteration_simple": "pariksha mein safal hone par use sabse badhai mili.",
+            "english": "He received congratulations from everyone on passing the exam."
+          },
+          "usage_note": "बधाई is the standard everyday term and is usually used in the plural form बधाइयाँ when offering congratulations."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

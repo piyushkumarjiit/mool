@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "138E98350BE7278C999845621C",
+  "headword": "possibly",
+  "headword_norm": "possibly",
+  "tier": 2,
+  "freq_rank": 1724,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4613CCE45C0BAE83C87BF0016B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a96878bd244ad1a8e7d1f77b050937f9a61723f63765e0537835394b024c7120",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:42:22.015Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:possibly#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/possibly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "possibly",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "used to say that something may be true or may happen, though it is not certain",
+          "formal_hindi": {
+            "devanagari": "संभवतः",
+            "transliteration_simple": "sambhavtah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शायद",
+              "transliteration_simple": "shayad",
+              "gender": null
+            },
+            {
+              "devanagari": "कदाचित",
+              "transliteration_simple": "kadachit",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पॉसिबली",
+              "roman": "possibly",
+              "kind": "english_loan",
+              "note": "Heard in casual urban speech, especially among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संभवतः वह कल आएगा।",
+            "hindi_transliteration_simple": "sambhavtah vah kal aayega.",
+            "english": "He will possibly come tomorrow."
+          },
+          "usage_note": "Standard formal adverb for expressing possibility; शायद is the most common everyday equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "C20C36E383B1BB52C95E365EA4",
+  "headword": "gap",
+  "headword_norm": "gap",
+  "tier": 2,
+  "freq_rank": 3102,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0F4A33A169DF9B88DD06E5F7DE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f9f50bc11d05638252c9059dea842ae467960795b9a5ecc4537e139a88365e65",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:33.648Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:gap#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/gap",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "gap",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an empty space or opening between two things",
+          "formal_hindi": {
+            "devanagari": "अंतर",
+            "transliteration_simple": "antar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "असमानता",
+              "transliteration_simple": "asamanta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़र्क़",
+              "roman": "fark",
+              "kind": "everyday",
+              "note": "Common in speech for a difference or gap between things."
+            },
+            {
+              "devanagari": "गैप",
+              "roman": "gap",
+              "kind": "english_loan",
+              "note": "Widely used in urban speech for a physical gap."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों तख्तों के बीच अंतर बहुत कम है।",
+            "hindi_transliteration_simple": "dono takhton ke beech antar bahut kam hai.",
+            "english": "The gap between the two boards is very small."
+          },
+          "usage_note": "Standard formal term for a space or difference between two things."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a break or vacant period in time",
+          "formal_hindi": {
+            "devanagari": "अवकाश",
+            "transliteration_simple": "avkash",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंतराल",
+              "transliteration_simple": "antaral",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गैप",
+              "roman": "gap",
+              "kind": "english_loan",
+              "note": "Common in urban speech for a break in time."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों सभाओं के बीच एक लंबा अवकाश है।",
+            "hindi_transliteration_simple": "dono sabhaon ke beech ek lamba avkash hai.",
+            "english": "There is a long gap between the two meetings."
+          },
+          "usage_note": "Used for a pause or interval in time; अंतराल is also common in formal writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

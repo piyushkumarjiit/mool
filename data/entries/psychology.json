@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "AC11AB09FDA7D73885B7315D22",
+  "headword": "psychology",
+  "headword_norm": "psychology",
+  "tier": 2,
+  "freq_rank": 4180,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "077A4B80F9ECC7E1D63E26AFC5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8bbcdd2370f83db6f132cfe29e4c3c3a242da555741f3f82a938e7e952173ba6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:24:47.744Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:psychology#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/psychology",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "psychology",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the scientific study of the mind and behavior",
+          "formal_hindi": {
+            "devanagari": "मनोविज्ञान",
+            "transliteration_simple": "manovigyan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मनोविद्या",
+              "transliteration_simple": "manovidya",
+              "gender": "f"
+            },
+            {
+              "devanagari": "मानस शास्त्र",
+              "transliteration_simple": "manas shastra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "साइकोलॉजी",
+              "roman": "saikolojee",
+              "kind": "english_loan",
+              "note": "Common in informal speech and college slang."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने विश्वविद्यालय में मनोविज्ञान की पढ़ाई की।",
+            "hindi_transliteration_simple": "usne vishvavidyalay mein manovigyan ki padhai ki.",
+            "english": "She studied psychology at the university."
+          },
+          "usage_note": "The standard academic term for the discipline."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the mental and emotional characteristics of a person or group",
+          "formal_hindi": {
+            "devanagari": "मनोवृत्ति",
+            "transliteration_simple": "manovritti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मानसिकता",
+              "transliteration_simple": "manasikta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सोच",
+              "roman": "soch",
+              "kind": "everyday",
+              "note": "Everyday word for mindset or way of thinking."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "टीम की मनोवृत्ति इस मैच में बदल गई।",
+            "hindi_transliteration_simple": "team ki manovritti is match mein badal gayi.",
+            "english": "The team's psychology changed in this match."
+          },
+          "usage_note": "Used for the collective mindset of a group or situation."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

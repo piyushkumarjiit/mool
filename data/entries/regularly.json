@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "E1FF162D8884580F91A55EC81F",
+  "headword": "regularly",
+  "headword_norm": "regularly",
+  "tier": 2,
+  "freq_rank": 2848,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4EAA71A1B9987021E914D24D3F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "37b86241d1996ae26e40d0a4f21ce2e44da25fdb3c8e47e8c9afeb24f560b218",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:01:19.960Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:regularly#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/regularly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "regularly",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "at fixed, repeated intervals; on a steady schedule",
+          "formal_hindi": {
+            "devanagari": "नियमित रूप से",
+            "transliteration_simple": "niyamit roop se",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नियमिततः",
+              "transliteration_simple": "niyamitatah",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नियम से",
+              "roman": "niyam se",
+              "kind": "everyday",
+              "note": "Common in speech for doing something by routine."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह नियमित रूप से प्रातःकाल टहलने जाता है।",
+            "hindi_transliteration_simple": "vah niyamit roop se pratahkaal tahalne jata hai.",
+            "english": "He goes for a walk regularly in the morning."
+          },
+          "usage_note": "The most natural formal choice for repeated routine activity; नियमिततः is more bookish."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adverb",
+          "english_gloss": "in the usual or normal way; ordinarily",
+          "formal_hindi": {
+            "devanagari": "नियमानुसार",
+            "transliteration_simple": "niyamanusar",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सामान्यतः",
+              "transliteration_simple": "samanyatah",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आम तौर पर",
+              "roman": "aam taur par",
+              "kind": "everyday",
+              "note": "Very common spoken phrase for 'usually'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नियमानुसार कार्यालय समय पर खुलता है।",
+            "hindi_transliteration_simple": "niyamanusar karyalay samay par khulta hai.",
+            "english": "As a rule, the office opens on time."
+          },
+          "usage_note": "Used when stressing conformity to a rule or usual pattern rather than frequency."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

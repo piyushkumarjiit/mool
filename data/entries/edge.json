@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "233C536A0B18004E23CF53C0D1",
+  "headword": "edge",
+  "headword_norm": "edge",
+  "tier": 2,
+  "freq_rank": 1810,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AF59BF41282A55E0DD6911A5E5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "50bad2ca26f1589a5421ec675914e84ff0fc49df98b8778548926f5bac5b605f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:00.486Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:edge#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/edge",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "edge",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the outer boundary or border of a surface or object",
+          "formal_hindi": {
+            "devanagari": "किनारा",
+            "transliteration_simple": "kinara",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छोर",
+              "transliteration_simple": "chhor",
+              "gender": "m"
+            },
+            {
+              "devanagari": "कोर",
+              "transliteration_simple": "kor",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "किनार",
+              "roman": "kinar",
+              "kind": "everyday",
+              "note": "Short everyday variant, very common in speech."
+            },
+            {
+              "devanagari": "एज",
+              "roman": "edge",
+              "kind": "english_loan",
+              "note": "Used in urban speech, especially for products and screens."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ का किनारा थोड़ा टूटा हुआ है।",
+            "hindi_transliteration_simple": "mez ka kinara thoda toota hua hai.",
+            "english": "The edge of the table is slightly broken."
+          },
+          "usage_note": "The most general everyday word for the rim or border of a thing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the sharp cutting side of a blade or tool",
+          "formal_hindi": {
+            "devanagari": "धार",
+            "transliteration_simple": "dhaar",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "तेज़ी",
+              "roman": "tezi",
+              "kind": "everyday",
+              "note": "Heard for the sharpness of a blade rather than the blade side itself."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चाकू की धार बहुत तेज़ है।",
+            "hindi_transliteration_simple": "chaaku ki dhaar bahut tez hai.",
+            "english": "The edge of the knife is very sharp."
+          },
+          "usage_note": "Standard word for the cutting side of a knife, sword, or axe."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "an advantage or slight superiority over others",
+          "formal_hindi": {
+            "devanagari": "बढ़त",
+            "transliteration_simple": "badhat",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लाभ",
+              "transliteration_simple": "laabh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एज",
+              "roman": "edge",
+              "kind": "english_loan",
+              "note": "Common in sports and business talk about having an advantage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नई तकनीक ने कंपनी को बाज़ार में बढ़त दी है।",
+            "hindi_transliteration_simple": "nai takneek ne kampani ko bazaar mein badhat di hai.",
+            "english": "The new technology has given the company an edge in the market."
+          },
+          "usage_note": "Everyday sense of having the upper hand; बढ़त is the natural formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

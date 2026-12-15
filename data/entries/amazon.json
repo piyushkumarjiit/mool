@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "CC36B4180C3D5A3CDCD1084182",
+  "headword": "amazon",
+  "headword_norm": "amazon",
+  "tier": 2,
+  "freq_rank": 2653,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4EC624221AA90FDFDFE943FBF8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "30d94f6dc91baba740c3259df07b1a54eea5c1600865a39b477163ae6ba88e5a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:57:45.746Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:amazon#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/amazon",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "amazon",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a tall, strong, athletic woman",
+          "formal_hindi": {
+            "devanagari": "वीरांगना",
+            "transliteration_simple": "veerangana",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वह अपनी लंबाई और शक्ति के कारण वीरांगना कहलाती है।",
+            "hindi_transliteration_simple": "vah apni lambai aur shakti ke karan veerangana kahlati hai.",
+            "english": "She is called an amazon because of her height and strength."
+          },
+          "usage_note": "Standard Hindi term for a strong, courageous woman; the English word itself is rarely used in Hindi."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a large tropical parrot, often green",
+          "formal_hindi": {
+            "devanagari": "अमेजन तोता",
+            "transliteration_simple": "amejan tota",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "अमेजन तोता हरे रंग का बड़ा तोता होता है।",
+            "hindi_transliteration_simple": "amejan tota hare rang ka bada tota hota hai.",
+            "english": "The amazon parrot is a large green parrot."
+          },
+          "usage_note": "Refers to the tropical parrot; the compound with तोता is the clear everyday Hindi form."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

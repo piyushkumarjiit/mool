@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "6A7BEAC94B0FA6CB59CBE290BD",
+  "headword": "buddy",
+  "headword_norm": "buddy",
+  "tier": 2,
+  "freq_rank": 3534,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EE50EC31AF4B517243AEBC0C99",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c521b7862c4cff8515a10c615b611463ebeae9c537319aa5dfbafde6078c9b58",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:12:40.497Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:buddy#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/buddy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "buddy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a close friend or companion",
+          "formal_hindi": {
+            "devanagari": "घनिष्ठ मित्र",
+            "transliteration_simple": "ghanisht mitra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंतरंग",
+              "transliteration_simple": "antarang",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अभिन्न मित्र",
+              "transliteration_simple": "abhinna mitra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दोस्त",
+              "roman": "dost",
+              "kind": "everyday",
+              "note": "The most common everyday word for a friend."
+            },
+            {
+              "devanagari": "यार",
+              "roman": "yaar",
+              "kind": "everyday",
+              "note": "Very common informal term among friends."
+            },
+            {
+              "devanagari": "बडी",
+              "roman": "buddy",
+              "kind": "english_loan",
+              "note": "Used as a casual English loanword in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह मेरा घनिष्ठ मित्र है और हर कठिन समय में साथ देता है।",
+            "hindi_transliteration_simple": "vah mera ghanisht mitra hai aur har kathin samay mein saath deta hai.",
+            "english": "He is my close friend and stands by me in every difficult time."
+          },
+          "usage_note": "Use for a close friend; in casual speech, दोस्त or यार is more common."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a partner or workmate assigned to work closely with another",
+          "formal_hindi": {
+            "devanagari": "सहयोगी",
+            "transliteration_simple": "sahyogi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साथी",
+              "transliteration_simple": "saathi",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पार्टनर",
+              "roman": "partner",
+              "kind": "english_loan",
+              "note": "Common in work and activity contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आज के अभ्यास में मेरा सहयोगी मेरे साथ काम करेगा।",
+            "hindi_transliteration_simple": "aaj ke abhyas mein mera sahyogi mere saath kaam karega.",
+            "english": "My partner will work with me in today's practice."
+          },
+          "usage_note": "Used for a partner in an activity or a workmate; साथी is the more general everyday choice."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "an informal friendly address to a stranger, usually a man",
+          "formal_hindi": {
+            "devanagari": "मित्र",
+            "transliteration_simple": "mitra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "भाई",
+              "roman": "bhai",
+              "kind": "everyday",
+              "note": "Common friendly address to a man in informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मित्र, क्या आप मुझे यह पता ढूँढने में सहायता कर सकते हैं?",
+            "hindi_transliteration_simple": "mitra, kya aap mujhe yah pata dhundhne mein sahayata kar sakte hain?",
+            "english": "Friend, could you help me find this address?"
+          },
+          "usage_note": "Used as a friendly form of address; in casual Hindi, भाई is more natural."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

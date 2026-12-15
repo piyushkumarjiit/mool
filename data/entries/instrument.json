@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "20F04897B8A732FD813F6EB1AA",
+  "headword": "instrument",
+  "headword_norm": "instrument",
+  "tier": 2,
+  "freq_rank": 4087,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5D433AAE40DF001799CF50A6D9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "172f312179f88337b4721e4e342ff67fc74736e4567d3061b1162d6018c0a4c0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:22:53.703Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:instrument#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/instrument",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "instrument",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a device or tool used for measuring, displaying, or doing precise work",
+          "formal_hindi": {
+            "devanagari": "उपकरण",
+            "transliteration_simple": "upkaran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "यन्त्र",
+              "transliteration_simple": "yantra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "औज़ार",
+              "roman": "auzaar",
+              "kind": "everyday",
+              "note": "Common in speech for a tool or implement."
+            },
+            {
+              "devanagari": "इंस्ट्रूमेंट",
+              "roman": "instrument",
+              "kind": "english_loan",
+              "note": "Frequent in technical and laboratory contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रयोगशाला में तापमान मापने का उपकरण रखा है।",
+            "hindi_transliteration_simple": "prayogshala mein taapmaan maapne ka upkaran rakha hai.",
+            "english": "A device for measuring temperature is kept in the laboratory."
+          },
+          "usage_note": "Standard formal term for a measuring or working device; यन्त्र is a common formal alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a device used to produce music",
+          "formal_hindi": {
+            "devanagari": "वाद्य",
+            "transliteration_simple": "vadya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वाद्ययंत्र",
+              "transliteration_simple": "vadyayantra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाजा",
+              "roman": "baaja",
+              "kind": "everyday",
+              "note": "Everyday spoken word for a musical instrument."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संगीत कक्ष में कई वाद्य रखे हुए हैं।",
+            "hindi_transliteration_simple": "sangeet kaksh mein kai vadya rakhe hue hain.",
+            "english": "Several musical instruments are kept in the music room."
+          },
+          "usage_note": "वाद्य is the standard formal term in music contexts; बाजा is the common spoken equivalent."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a means or agency used to achieve a purpose",
+          "formal_hindi": {
+            "devanagari": "साधन",
+            "transliteration_simple": "saadhan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपाय",
+              "transliteration_simple": "upaay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "शिक्षा समाज में बदलाव का प्रमुख साधन है।",
+            "hindi_transliteration_simple": "shiksha samaaj mein badlaav ka pramukh saadhan hai.",
+            "english": "Education is a major means of change in society."
+          },
+          "usage_note": "Used for an abstract means or agency; साधन is the natural formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "FEAD289ACF9EC1CE335371CD9F",
+  "headword": "framework",
+  "headword_norm": "framework",
+  "tier": 2,
+  "freq_rank": 4297,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "509F05F9670C4E73E9F41B1194",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "efacc641d43a9e08b5df9568c2c3b5c42cfb02907dd2bd9254824ff1484946cc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:27:25.246Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:framework#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/framework",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "framework",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a supporting structure of joined parts that holds something together or gives it shape",
+          "formal_hindi": {
+            "devanagari": "ढाँचा",
+            "transliteration_simple": "dhaancha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चौखटा",
+              "transliteration_simple": "chaukhta",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ्रेम",
+              "roman": "frame",
+              "kind": "english_loan",
+              "note": "Common in everyday speech for a physical frame or outline."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ का ढाँचा लकड़ी का बना है।",
+            "hindi_transliteration_simple": "mez ka dhaancha lakdi ka bana hai.",
+            "english": "The table's framework is made of wood."
+          },
+          "usage_note": "Standard term for a physical supporting structure; चौखटा is common for a rectangular frame."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a basic conceptual structure or set of guiding ideas",
+          "formal_hindi": {
+            "devanagari": "ढाँचा",
+            "transliteration_simple": "dhaancha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फ्रेमवर्क",
+              "roman": "framework",
+              "kind": "english_loan",
+              "note": "Frequent in academic, policy, and technical discussion."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नई नीति का ढाँचा अभी तैयार किया जा रहा है।",
+            "hindi_transliteration_simple": "nayi niti ka dhaancha abhi taiyar kiya ja raha hai.",
+            "english": "The framework of the new policy is still being prepared."
+          },
+          "usage_note": "Used for conceptual or policy structures; the English loanword is also widespread in formal contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "B21B4C9DD9403153644104BAC5",
+  "headword": "damn",
+  "headword_norm": "damn",
+  "tier": 2,
+  "freq_rank": 808,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "371DEC257C651A6F64B235425D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2fa46e8f6bf96f4a7cdca52d05ba900b038fe7955fd2cb14d0e25915692d4d83",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:28:46.264Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:damn#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/damn",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "damn",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to curse someone or wish evil upon them",
+          "formal_hindi": {
+            "devanagari": "शाप देना",
+            "transliteration_simple": "shaap dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कोसना",
+              "transliteration_simple": "kosna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गाली देना",
+              "roman": "gaali dena",
+              "kind": "everyday",
+              "note": "Common spoken phrase for cursing someone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने गुस्से में अपने पड़ोसी को शाप दिया।",
+            "hindi_transliteration_simple": "usne gusse mein apne padosi ko shaap diya.",
+            "english": "In anger, he cursed his neighbor."
+          },
+          "usage_note": "Used for the act of cursing or invoking misfortune on someone."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to strongly criticize or condemn as wrong or bad",
+          "formal_hindi": {
+            "devanagari": "निंदा करना",
+            "transliteration_simple": "ninda karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भर्त्सना करना",
+              "transliteration_simple": "bhartsana karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बुरा कहना",
+              "roman": "bura kahna",
+              "kind": "everyday",
+              "note": "Plain spoken way to say someone is bad or wrong."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समाज ने उसके अनैतिक कार्य की निंदा की।",
+            "hindi_transliteration_simple": "samaj ne uske anaitik kary ki ninda ki.",
+            "english": "Society condemned his immoral act."
+          },
+          "usage_note": "Used when declaring something morally wrong or worthy of disapproval."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

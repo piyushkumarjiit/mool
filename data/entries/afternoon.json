@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "B62542E56F179A68CB5B9F3CA6",
+  "headword": "afternoon",
+  "headword_norm": "afternoon",
+  "tier": 2,
+  "freq_rank": 1879,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "599FF1F1482EC36BFE14F16FEE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8ce03e4e45cfb37a1ae1b2ea08549e97d25381c2da639a80790a61a2e9be0edf",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:44:54.760Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:afternoon#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/afternoon",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "afternoon",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the part of the day between noon and evening",
+          "formal_hindi": {
+            "devanagari": "अपराह्न",
+            "transliteration_simple": "aparaahn",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तीसरा पहर",
+              "transliteration_simple": "teesra pahar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दोपहर बाद",
+              "roman": "dopahar baad",
+              "kind": "everyday",
+              "note": "Common spoken way to say the time after midday."
+            },
+            {
+              "devanagari": "शाम",
+              "roman": "shaam",
+              "kind": "everyday",
+              "note": "Often used loosely for late afternoon in casual speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अपराह्न में धूप तेज़ हो जाती है।",
+            "hindi_transliteration_simple": "aparaahn mein dhoop tez ho jaati hai.",
+            "english": "The sunshine grows strong in the afternoon."
+          },
+          "usage_note": "Standard written term; everyday speech more often uses time-of-day phrases."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

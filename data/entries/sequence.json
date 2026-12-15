@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "CDB87D7A343E8AADB7E9C4850D",
+  "headword": "sequence",
+  "headword_norm": "sequence",
+  "tier": 2,
+  "freq_rank": 3905,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1178F985A6A713ABEC63BF477E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8587041b839c8cbf22ef11bc838ddce7a8a7a809abc5c39184711b4fb30d8297",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:19:26.358Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sequence#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sequence",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sequence",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a set of things arranged one after another in a fixed order; a series",
+          "formal_hindi": {
+            "devanagari": "अनुक्रम",
+            "transliteration_simple": "anukram",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क्रम",
+              "transliteration_simple": "kram",
+              "gender": "m"
+            },
+            {
+              "devanagari": "शृंखला",
+              "transliteration_simple": "shrinkhala",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सिलसिला",
+              "roman": "silsila",
+              "kind": "everyday",
+              "note": "Common in speech for a continuous series of events."
+            },
+            {
+              "devanagari": "ताँता",
+              "roman": "taanta",
+              "kind": "everyday",
+              "note": "Colloquial, often for a long unbroken line of things."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुस्तक में घटनाओं का अनुक्रम ठीक से दिया गया है।",
+            "hindi_transliteration_simple": "pustak mein ghatnaon ka anukram theek se diya gaya hai.",
+            "english": "The sequence of events is given correctly in the book."
+          },
+          "usage_note": "Standard formal term for an ordered series; क्रम is the shorter everyday-formal alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the order in which one thing follows another; order of succession",
+          "formal_hindi": {
+            "devanagari": "आनुपूर्व",
+            "transliteration_simple": "aanupoorv",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुक्रम",
+              "transliteration_simple": "anukram",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्रम",
+              "roman": "kram",
+              "kind": "everyday",
+              "note": "Widely used in speech and writing for order."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस सूची में नामों का आनुपूर्व वर्णमाला के अनुसार है।",
+            "hindi_transliteration_simple": "is soochi mein naamon ka aanupoorv varnamala ke anusaar hai.",
+            "english": "The order of names in this list follows the alphabet."
+          },
+          "usage_note": "Formal term emphasizing the order of succession; less common in casual speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

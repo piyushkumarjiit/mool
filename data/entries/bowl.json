@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "E53F1FAE7EE8A5974CD0DF0911",
+  "headword": "bowl",
+  "headword_norm": "bowl",
+  "tier": 2,
+  "freq_rank": 2277,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "18DB6644E6C1DB6A14D15DFD4A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e574f858653405bc74479e56605488e88665f44b81362f79bf0382f808c7d52b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:51:14.198Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bowl#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bowl",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bowl",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a round, deep dish used for holding food or liquids",
+          "formal_hindi": {
+            "devanagari": "कटोरा",
+            "transliteration_simple": "katoura",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कटोरी",
+              "transliteration_simple": "katouri",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाउल",
+              "roman": "baaul",
+              "kind": "english_loan",
+              "note": "Common in urban households and restaurants."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ पर एक कटोरा रखा है।",
+            "hindi_transliteration_simple": "mez par ek katoura rakha hai.",
+            "english": "There is a bowl on the table."
+          },
+          "usage_note": "Standard everyday word for a bowl; कटोरी is the smaller or feminine form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the amount that a bowl can hold",
+          "formal_hindi": {
+            "devanagari": "कटोरा भर",
+            "transliteration_simple": "katoura bhar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने एक कटोरा भर चावल खाया।",
+            "hindi_transliteration_simple": "usne ek katoura bhar chawal khaya.",
+            "english": "He ate a bowlful of rice."
+          },
+          "usage_note": "Expressed as 'कटोरा भर' to mean a bowlful."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

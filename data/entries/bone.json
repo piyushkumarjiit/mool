@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "8CC87D787691A0BA8F032F286B",
+  "headword": "bone",
+  "headword_norm": "bone",
+  "tier": 2,
+  "freq_rank": 3085,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FB19BDA43FDB76150C0ABB96CA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "11c0b916fc6297fbc48598f01ec642b83dd6823ff39ddb0c284612e80eb4ecdb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:06.833Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bone#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bone",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bone",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a hard piece of the skeleton in humans and animals",
+          "formal_hindi": {
+            "devanagari": "अस्थि",
+            "transliteration_simple": "asthi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हड्डी",
+              "transliteration_simple": "haddi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हाड़",
+              "roman": "haad",
+              "kind": "everyday",
+              "note": "Common in everyday speech, especially in the plural."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी टाँग की अस्थि में चोट आई है।",
+            "hindi_transliteration_simple": "uski taang ki asthi mein chot aayi hai.",
+            "english": "The bone in his leg is injured."
+          },
+          "usage_note": "अस्थि is the formal term; हड्डी is the everyday word and is also acceptable in neutral contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

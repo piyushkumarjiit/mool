@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "entry_id": "743CF569611C6CEFE9691AB743",
+  "headword": "crash",
+  "headword_norm": "crash",
+  "tier": 2,
+  "freq_rank": 2663,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9E625E77EC361C964D409485BA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "256ba3db5e73ebf869d3051af5db513a884f797e947e6ddbdb41e5c3a4a441f8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:58:02.701Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:crash#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/crash",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "crash",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a sudden, violent collision or accident involving a vehicle",
+          "formal_hindi": {
+            "devanagari": "दुर्घटना",
+            "transliteration_simple": "durghatna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टक्कर",
+              "transliteration_simple": "takkara",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्रैश",
+              "roman": "crash",
+              "kind": "english_loan",
+              "note": "Common in news and informal speech for vehicle collisions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "राजमार्ग पर एक भीषण दुर्घटना हुई।",
+            "hindi_transliteration_simple": "rajmarg par ek bheeshan durghatna hui.",
+            "english": "A severe accident occurred on the highway."
+          },
+          "usage_note": "Use दुर्घटना for a general accident; टक्कर emphasizes the impact itself."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a sudden failure of a computer program or system",
+          "formal_hindi": {
+            "devanagari": "क्रैश",
+            "transliteration_simple": "crash",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "अनुप्रयोग में अचानक क्रैश हो गया।",
+            "hindi_transliteration_simple": "anuprayog mein achaanak crash ho gaya.",
+            "english": "The application suddenly crashed."
+          },
+          "usage_note": "Naturalized loanword used for software or system failure; no attested non-loan Hindi equivalent is in common use."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a sudden, loud, harsh sound",
+          "formal_hindi": {
+            "devanagari": "कड़ाका",
+            "transliteration_simple": "kadaka",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कड़कड़ाहट",
+              "transliteration_simple": "kadkadahat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कड़कड़",
+              "roman": "kadkad",
+              "kind": "everyday",
+              "note": "Often used for a repeated cracking or crashing sound."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बिजली गिरने पर भीषण कड़ाका हुआ।",
+            "hindi_transliteration_simple": "bijli girne par bheeshan kadaka hua.",
+            "english": "There was a loud crash when lightning struck."
+          },
+          "usage_note": "कड़ाका typically describes a single sharp loud sound; कड़कड़ाहट can suggest a more sustained crashing noise."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

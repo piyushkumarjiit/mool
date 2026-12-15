@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "entry_id": "6C52A7033BBE6884156EA15428",
+  "headword": "command",
+  "headword_norm": "command",
+  "tier": 2,
+  "freq_rank": 1981,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3EA5F4478875BF53CC3FDC722F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "010198e14f89798b3b8e169608b0179bf559bd0585e5bb3b8f8d2fa120db6820",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:46:42.404Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:command#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/command",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "command",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an authoritative order telling someone to do something",
+          "formal_hindi": {
+            "devanagari": "आदेश",
+            "transliteration_simple": "aadesh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आज्ञा",
+              "transliteration_simple": "aagya",
+              "gender": "f"
+            },
+            {
+              "devanagari": "हुक्म",
+              "transliteration_simple": "hukm",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कमांड",
+              "roman": "command",
+              "kind": "english_loan",
+              "note": "Common in technical and military-flavored speech."
+            },
+            {
+              "devanagari": "फ़रमान",
+              "roman": "farmaan",
+              "kind": "everyday",
+              "note": "Literary or royal-sounding in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सेनापति ने सैनिकों को तुरंत आगे बढ़ने का आदेश दिया।",
+            "hindi_transliteration_simple": "senapati ne sainikon ko turant aage badhne ka aadesh diya.",
+            "english": "The commander gave the soldiers an order to move forward at once."
+          },
+          "usage_note": "The standard formal noun for an order; आज्ञा is common in respectful or formal contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "authority or control over people or a situation",
+          "formal_hindi": {
+            "devanagari": "नियंत्रण",
+            "transliteration_simple": "niyantran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधिकार",
+              "transliteration_simple": "adhikaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कमान",
+              "roman": "kamaan",
+              "kind": "everyday",
+              "note": "Common in the phrase meaning to be in charge."
+            },
+            {
+              "devanagari": "पकड़",
+              "roman": "pakad",
+              "kind": "everyday",
+              "note": "Informal, used for a firm hold or grip on a situation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके पास पूरे विभाग का नियंत्रण है।",
+            "hindi_transliteration_simple": "uske paas poore vibhaag ka niyantran hai.",
+            "english": "He has control over the entire department."
+          },
+          "usage_note": "Used for authority or mastery over a group or situation; कमान is the everyday spoken choice."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a single instruction given to a computer",
+          "formal_hindi": {
+            "devanagari": "कमांड",
+            "transliteration_simple": "command",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निर्देश",
+              "transliteration_simple": "nirdesh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंस्ट्रक्शन",
+              "roman": "instruction",
+              "kind": "english_loan",
+              "note": "Common in technical conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संगणक को एक कमांड देकर फ़ाइल खोलें।",
+            "hindi_transliteration_simple": "sanganak ko ek command dekar file kholein.",
+            "english": "Open the file by giving the computer a command."
+          },
+          "usage_note": "Naturalized loanword standard in computing; निर्देश is the formal non-loan alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

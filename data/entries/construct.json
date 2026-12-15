@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "2042FB9E0E6B496D6559A8C113",
+  "headword": "construct",
+  "headword_norm": "construct",
+  "tier": 2,
+  "freq_rank": 4279,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "316A23BA7C437F0AD0BFD12E6C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "27a34821973e5246325ee5d62bee7bf13812126fd464007f569799ff02c59f44",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:27:01.679Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:construct#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/construct",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "construct",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to build or form something by putting parts together",
+          "formal_hindi": {
+            "devanagari": "बनाना",
+            "transliteration_simple": "banana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निर्माण करना",
+              "transliteration_simple": "nirman karna",
+              "gender": null
+            },
+            {
+              "devanagari": "रचना",
+              "transliteration_simple": "rachna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तैयार करना",
+              "roman": "taiyar karna",
+              "kind": "everyday",
+              "note": "Common in everyday speech for making or preparing something."
+            },
+            {
+              "devanagari": "खड़ा करना",
+              "roman": "khada karna",
+              "kind": "everyday",
+              "note": "Often used for setting up a structure or building."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मजदूरों ने मिलकर पुल बनाया।",
+            "hindi_transliteration_simple": "majduron ne milkar pul banaya.",
+            "english": "The workers built the bridge together."
+          },
+          "usage_note": "Standard verb for assembling or building something; निर्माण करना is more formal."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "something that has been built or put together from parts",
+          "formal_hindi": {
+            "devanagari": "निर्माण",
+            "transliteration_simple": "nirman",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रचना",
+              "transliteration_simple": "rachna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बनावट",
+              "roman": "banavat",
+              "kind": "everyday",
+              "note": "Everyday word for the make or structure of something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह भवन एक सुंदर निर्माण है।",
+            "hindi_transliteration_simple": "yah bhavan ek sundar nirman hai.",
+            "english": "This building is a beautiful construct."
+          },
+          "usage_note": "Used for a built object or structure; रचना is common for an artistic or literary creation."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "an idea or model formed in the mind",
+          "formal_hindi": {
+            "devanagari": "संकल्पना",
+            "transliteration_simple": "sankalpana",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विचार",
+              "transliteration_simple": "vichar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "धारणा",
+              "roman": "dharana",
+              "kind": "everyday",
+              "note": "Common for a notion or conception held in the mind."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह एक काल्पनिक संकल्पना है।",
+            "hindi_transliteration_simple": "yah ek kalpanik sankalpana hai.",
+            "english": "This is an imaginary construct."
+          },
+          "usage_note": "Used for an abstract idea or mental model; विचार is broader and more everyday."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

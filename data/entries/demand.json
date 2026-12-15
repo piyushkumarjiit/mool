@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "EFA9675D934E44C48940E64DB1",
+  "headword": "demand",
+  "headword_norm": "demand",
+  "tier": 2,
+  "freq_rank": 1480,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9AF35F44D48BBB549F695C2813",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cd60b96a91fcaaaa4a892e97d7be7edc4ccf8443fadad11173a9925f3cfd7f72",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:31:50.076Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:demand#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/demand",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "demand",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the desire of buyers for goods or services, or the amount of a product that people are willing to buy",
+          "formal_hindi": {
+            "devanagari": "माँग",
+            "transliteration_simple": "maang",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अपेक्षा",
+              "transliteration_simple": "apeksha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डिमांड",
+              "roman": "dimand",
+              "kind": "english_loan",
+              "note": "Common in business and market talk."
+            },
+            {
+              "devanagari": "ज़रूरत",
+              "roman": "zaroorat",
+              "kind": "everyday",
+              "note": "Used loosely for need or requirement."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाज़ार में इस उत्पाद की माँग बहुत बढ़ गई है।",
+            "hindi_transliteration_simple": "bazaar mein is utpaad ki maang bahut badh gayi hai.",
+            "english": "The demand for this product in the market has increased greatly."
+          },
+          "usage_note": "The standard economic and everyday term for buyer demand."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a forceful request or claim for something",
+          "formal_hindi": {
+            "devanagari": "माँग",
+            "transliteration_simple": "maang",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दावा",
+              "transliteration_simple": "daava",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ताक़ीद",
+              "roman": "taqeed",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for an insistence or pressing request."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कर्मचारियों ने वेतन वृद्धि की माँग रखी।",
+            "hindi_transliteration_simple": "karmchaariyon ne vetan vriddhi ki maang rakhi.",
+            "english": "The employees made a demand for a pay raise."
+          },
+          "usage_note": "Used for a firm request or claim, especially in public or workplace contexts."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a need or requirement that must be met",
+          "formal_hindi": {
+            "devanagari": "आवश्यकता",
+            "transliteration_simple": "aavashyakta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ज़रूरत",
+              "transliteration_simple": "zaroorat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दरकार",
+              "roman": "darkaar",
+              "kind": "everyday",
+              "note": "Somewhat formal or literary in spoken use."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस काम के लिए अधिक धन की आवश्यकता है।",
+            "hindi_transliteration_simple": "is kaam ke liye adhik dhan ki aavashyakta hai.",
+            "english": "This work requires more money."
+          },
+          "usage_note": "Used when demand means a practical need or requirement."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

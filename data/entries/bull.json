@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "0E3D3E574B5653CA99CCA00ED4",
+  "headword": "bull",
+  "headword_norm": "bull",
+  "tier": 2,
+  "freq_rank": 3928,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EA3024E45E20C60C907303D130",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "89c7bd283f2c091a9048c1e01461d525918d41451f442df000b3ff1c6e9f22c2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:19:55.424Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bull#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bull",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bull",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an adult male of cattle, especially one that has not been castrated",
+          "formal_hindi": {
+            "devanagari": "वृषभ",
+            "transliteration_simple": "vrishabh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वृष",
+              "transliteration_simple": "vrish",
+              "gender": "m"
+            },
+            {
+              "devanagari": "साँड़",
+              "transliteration_simple": "saand",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बैल",
+              "roman": "bail",
+              "kind": "everyday",
+              "note": "Everyday word for a bull or ox, often used for a working animal."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "खेत में एक मजबूत वृषभ खड़ा है।",
+            "hindi_transliteration_simple": "khet mein ek majboot vrishabh khada hai.",
+            "english": "A strong bull is standing in the field."
+          },
+          "usage_note": "वृषभ is the standard formal term for an adult male bovine; साँड़ is common in rural speech and often implies an uncastrated bull."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who buys shares hoping to sell them later at a higher price",
+          "formal_hindi": {
+            "devanagari": "तेजड़िया",
+            "transliteration_simple": "tejdiya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "बुल",
+              "roman": "bul",
+              "kind": "english_loan",
+              "note": "Used in market commentary and financial news."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "तेजड़िया को भाव बढ़ने की आशा है।",
+            "hindi_transliteration_simple": "tejdiya ko bhav badhne ki aasha hai.",
+            "english": "The bull expects prices to rise."
+          },
+          "usage_note": "In stock-market usage, तेजड़िया is the established Hindi term for a bullish speculator."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

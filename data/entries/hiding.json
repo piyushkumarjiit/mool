@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "C2562074F8A6527BF2E52230B1",
+  "headword": "hiding",
+  "headword_norm": "hiding",
+  "tier": 2,
+  "freq_rank": 4082,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "97BD0A529E4640FC4B5D188619",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d3e6652717d9b8eaec45c07c3512669bc4bdd98e128b664822e2a9d2438ad6bf",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:22:44.672Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hiding#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/hiding",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "hiding",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act or state of keeping something out of sight or concealed",
+          "formal_hindi": {
+            "devanagari": "छिपाव",
+            "transliteration_simple": "chhipaav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गोपन",
+              "transliteration_simple": "gopan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "छिपाना",
+              "roman": "chhipana",
+              "kind": "everyday",
+              "note": "The everyday verb form often used where English uses the noun."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सच को छिपाव में रखना कभी अच्छा नहीं होता।",
+            "hindi_transliteration_simple": "sach ko chhipaav mein rakhna kabhi achha nahin hota.",
+            "english": "Keeping the truth in concealment is never good."
+          },
+          "usage_note": "Standard formal noun for concealment; the everyday verb छिपाना is more common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a place where someone or something is concealed",
+          "formal_hindi": {
+            "devanagari": "छिपने का स्थान",
+            "transliteration_simple": "chhipne ka sthaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "छिपने की जगह",
+              "roman": "chhipne ki jagah",
+              "kind": "everyday",
+              "note": "Common spoken phrase for a hiding place."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे ने छिपने का स्थान ढूँढ लिया।",
+            "hindi_transliteration_simple": "bachche ne chhipne ka sthaan dhoondh liya.",
+            "english": "The child found a place to hide."
+          },
+          "usage_note": "Usually expressed as a phrase rather than a single noun in everyday Hindi."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

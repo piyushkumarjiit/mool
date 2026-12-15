@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "AC9B94721F48D9F674060D65EC",
+  "headword": "funeral",
+  "headword_norm": "funeral",
+  "tier": 2,
+  "freq_rank": 3737,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D619AE7321063052DE594BE2AB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9063d05feefbae6b88e96e14fa50e8ac72776d9af90bbc36097931607e608c00",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:15:57.825Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:funeral#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/funeral",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "funeral",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a ceremony held to honor and remember a deceased person, usually in the presence of the body",
+          "formal_hindi": {
+            "devanagari": "अंतिम संस्कार",
+            "transliteration_simple": "antim sanskar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंत्येष्टि",
+              "transliteration_simple": "antyeshti",
+              "gender": "f"
+            },
+            {
+              "devanagari": "अंत्यकर्म",
+              "transliteration_simple": "antyakarm",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ्यूनरल",
+              "roman": "fyunral",
+              "kind": "english_loan",
+              "note": "Occasional in urban English-mixed speech."
+            },
+            {
+              "devanagari": "क्रिया-कर्म",
+              "roman": "kriya-karm",
+              "kind": "everyday",
+              "note": "Common in everyday speech for the rites after a death."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "परिवार ने मृतक का अंतिम संस्कार गाँव में किया।",
+            "hindi_transliteration_simple": "parivaar ne mritak ka antim sanskar gaanv mein kiya.",
+            "english": "The family performed the deceased's funeral in the village."
+          },
+          "usage_note": "The most widely used formal term for the ceremony; अंत्येष्टि is common in formal and religious writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "986DD8CD19E91683655D83F5C4",
+  "headword": "premier",
+  "headword_norm": "premier",
+  "tier": 2,
+  "freq_rank": 2638,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "35E64D91A131D839BECB107234",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4fe6aeada4718ad6b088a90fcc7a82defb297176a96a1ef6b4687e990145d0c2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:57:36.216Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:premier#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/premier",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "premier",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the head of government in a parliamentary system; the prime minister",
+          "formal_hindi": {
+            "devanagari": "प्रधानमंत्री",
+            "transliteration_simple": "pradhanmantri",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रधान मंत्री",
+              "transliteration_simple": "pradhan mantri",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पीएम",
+              "roman": "piem",
+              "kind": "everyday",
+              "note": "Common informal abbreviation in news and conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रधानमंत्री ने संसद में नई योजना की घोषणा की।",
+            "hindi_transliteration_simple": "pradhanmantri ne sansad mein nayi yojana ki ghoshna ki.",
+            "english": "The prime minister announced a new scheme in parliament."
+          },
+          "usage_note": "In English, 'premier' is a formal synonym for prime minister, especially in parliamentary systems; Hindi uses the standard term प्रधानमंत्री."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "first in rank, importance, or quality; leading",
+          "formal_hindi": {
+            "devanagari": "प्रमुख",
+            "transliteration_simple": "pramukh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अग्रणी",
+              "transliteration_simple": "agrani",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सबसे बड़ा",
+              "roman": "sabse bada",
+              "kind": "everyday",
+              "note": "Everyday spoken way to say 'the biggest or leading one'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह देश का प्रमुख विश्वविद्यालय है।",
+            "hindi_transliteration_simple": "yah desh ka pramukh vishvavidyalay hai.",
+            "english": "This is the country's premier university."
+          },
+          "usage_note": "Used attributively before a noun to mean leading or top-ranked; प्रमुख is the natural formal Hindi equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

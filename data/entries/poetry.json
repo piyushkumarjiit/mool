@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "354DC3BF13A55CFBB52476B1C7",
+  "headword": "poetry",
+  "headword_norm": "poetry",
+  "tier": 2,
+  "freq_rank": 3576,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F34591934CF0DE45DEE38FB5DB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2d58aba1f48df94b8df382266e1f3ba9409deb99f4098ff78131d3845b293c2c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:13:17.861Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:poetry#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/poetry",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "poetry",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "literary writing composed in verse, with rhythm and patterned language",
+          "formal_hindi": {
+            "devanagari": "काव्य",
+            "transliteration_simple": "kavya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "काव्य रचना",
+              "transliteration_simple": "kavya rachna",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कविता",
+              "roman": "kavita",
+              "kind": "everyday",
+              "note": "The most common everyday word for a poem or for poetry in general."
+            },
+            {
+              "devanagari": "शायरी",
+              "roman": "shayari",
+              "kind": "everyday",
+              "note": "Widely used for Urdu-style verse, especially in conversation and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी नई पुस्तक में प्रेम पर सुंदर काव्य संग्रहित है।",
+            "hindi_transliteration_simple": "uski nayi pustak mein prem par sundar kavya sangrahit hai.",
+            "english": "Her new book contains beautiful poetry about love."
+          },
+          "usage_note": "काव्य is the standard formal term for poetry as a literary form; कविता is the everyday word and can mean either a single poem or poetry generally."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a quality of beauty or emotional expressiveness in any art or medium",
+          "formal_hindi": {
+            "devanagari": "काव्यात्मकता",
+            "transliteration_simple": "kavyatmakta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "काव्य भाव",
+              "roman": "kavya bhaav",
+              "kind": "everyday",
+              "note": "Used loosely for a poetic feeling or poetic quality in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उस चित्र में एक विशेष काव्यात्मकता है।",
+            "hindi_transliteration_simple": "us chitra mein ek vishesh kavyatmakta hai.",
+            "english": "There is a special poetic quality in that painting."
+          },
+          "usage_note": "Used for the abstract quality of being poetic, not for a specific poem; काव्यात्मकता is the natural formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

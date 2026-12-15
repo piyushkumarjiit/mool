@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "entry_id": "784846E0BB280CB6861DDA5A66",
+  "headword": "seven",
+  "headword_norm": "seven",
+  "tier": 2,
+  "freq_rank": 847,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AC466572BA8EAA4E7446956FC6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8b0a171566621dd436e1764fcbfebcf45d49a9f726897bd05fccb69c0ac19d3e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "gemini-4-hydrogen",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T03:00:00.000Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "neon-d3-review#s4",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "seven",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "amounting to 7 in number",
+          "formal_hindi": {
+            "devanagari": "सात",
+            "transliteration_simple": "saat",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सेवेन",
+              "roman": "seven",
+              "kind": "english_loan",
+              "note": "Heard in phone numbers, scores, and prices among English-influenced speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सप्ताह में सात दिन होते हैं।",
+            "hindi_transliteration_simple": "saptah mein saat din hote hain.",
+            "english": "There are seven days in a week."
+          },
+          "usage_note": "Used attributively before a noun to indicate a count of 7."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the number or quantity equal to 7",
+          "formal_hindi": {
+            "devanagari": "सात",
+            "transliteration_simple": "saat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "सात एक विषम संख्या है।",
+            "hindi_transliteration_simple": "saat ek visham sankhya hai.",
+            "english": "Seven is an odd number."
+          },
+          "usage_note": "The everyday counting word for 7."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "AI-drafted from reviewer-specified values (Neon D3 review s4), replacing failed DeepSeek draft."
+  },
+  "revision_history": []
+}

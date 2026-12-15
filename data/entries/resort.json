@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "entry_id": "D10FF69F69363E73CF98ED7B19",
+  "headword": "resort",
+  "headword_norm": "resort",
+  "tier": 2,
+  "freq_rank": 3766,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1D82B2BFB1763A554D3CA18F01",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "648600201449dada2340da17af4667da57fb398f513bc1c659da7d3913dd0cb6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:16:36.154Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:resort#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/resort",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "resort",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a place people visit for recreation, with lodging and leisure facilities",
+          "formal_hindi": {
+            "devanagari": "रिसॉर्ट",
+            "transliteration_simple": "risort",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "हम छुट्टियों में पहाड़ी रिसॉर्ट गए।",
+            "hindi_transliteration_simple": "ham chhuttiyon mein pahadi risort gaye.",
+            "english": "We went to a hill resort on holiday."
+          },
+          "usage_note": "Naturalized loanword widely used for holiday and leisure resorts; no attested non-loan Hindi equivalent fits this sense."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a source of help or support turned to in difficulty",
+          "formal_hindi": {
+            "devanagari": "आसरा",
+            "transliteration_simple": "aasra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सहारा",
+              "transliteration_simple": "sahara",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अवलंब",
+              "transliteration_simple": "avalamb",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आधार",
+              "roman": "aadhaar",
+              "kind": "everyday",
+              "note": "Common in the phrase meaning a last support."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मुसीबत में उसने अपने मित्र का आसरा लिया।",
+            "hindi_transliteration_simple": "musibat mein usne apne mitra ka aasra liya.",
+            "english": "In trouble, he turned to his friend for support."
+          },
+          "usage_note": "Formal sense of a refuge or support; in everyday speech सहारा is more frequent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "B7D2AA09CF4D19DF62E90D689D",
+  "headword": "pregnancy",
+  "headword_norm": "pregnancy",
+  "tier": 2,
+  "freq_rank": 4026,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "324080CE39AA2020E4E1C99420",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "47e036981c97594faa993e832ed24ec3580ce77293bae8308e3ebc89f60c2c0d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:21:36.887Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:pregnancy#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/pregnancy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "pregnancy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the condition or state of a woman or female animal carrying a developing baby",
+          "formal_hindi": {
+            "devanagari": "गर्भावस्था",
+            "transliteration_simple": "garbhavastha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गर्भ",
+              "transliteration_simple": "garbh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रेगनेंसी",
+              "roman": "pregnancy",
+              "kind": "english_loan",
+              "note": "Widely used in everyday urban speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गर्भावस्था के दौरान नियमित जाँच कराना आवश्यक है।",
+            "hindi_transliteration_simple": "garbhavastha ke dauran niyamit jaanch karana aavashyak hai.",
+            "english": "Regular checkups are necessary during pregnancy."
+          },
+          "usage_note": "Standard formal term for the condition of being pregnant; गर्भ is also common in formal and literary usage."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the period of time during which a woman or female animal is pregnant",
+          "formal_hindi": {
+            "devanagari": "गर्भकाल",
+            "transliteration_simple": "garbhkaal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "प्रेगनेंसी",
+              "roman": "pregnancy",
+              "kind": "english_loan",
+              "note": "Common in informal speech when referring to the duration."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गर्भकाल में उचित आहार और विश्राम जरूरी है।",
+            "hindi_transliteration_simple": "garbhkaal mein uchit aahar aur vishram jaruri hai.",
+            "english": "Proper diet and rest are important during the pregnancy period."
+          },
+          "usage_note": "Used when the focus is on the duration of pregnancy rather than the condition itself."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

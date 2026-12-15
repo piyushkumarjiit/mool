@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "entry_id": "673DD5A3551BEB7FC868C0BE6A",
+  "headword": "apple",
+  "headword_norm": "apple",
+  "tier": 2,
+  "freq_rank": 1735,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6C4D027417E28758784DBEBC60",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ec4cb15e362af2a61772c33fe9a69697d4c8e28c43c38d8445fc70e15791b04c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:42:29.741Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:apple#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/apple",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "apple",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a firm round fruit with red, green, or yellow skin, eaten fresh or cooked",
+          "formal_hindi": {
+            "devanagari": "सेब",
+            "transliteration_simple": "seb",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "बच्चा हर सुबह एक ताज़ा सेब खाता है।",
+            "hindi_transliteration_simple": "bachcha har subah ek taaza seb khaata hai.",
+            "english": "The child eats a fresh apple every morning."
+          },
+          "usage_note": "The standard everyday Hindi word for the fruit; no common loanword competes with it."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

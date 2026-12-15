@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "53BC83559142587819B7790572",
+  "headword": "discuss",
+  "headword_norm": "discuss",
+  "tier": 2,
+  "freq_rank": 2143,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8565D51EF002103F1F43130995",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fef5080305f4141053b3f68fae5c80a147489990bf7bfe7b61eb2dfdac0eb33c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:19.805Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:discuss#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/discuss",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "discuss",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to talk about a topic with others, sharing views and opinions",
+          "formal_hindi": {
+            "devanagari": "चर्चा करना",
+            "transliteration_simple": "charcha karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विचार-विमर्श करना",
+              "transliteration_simple": "vichaar-vimarsh karna",
+              "gender": null
+            },
+            {
+              "devanagari": "बहस करना",
+              "transliteration_simple": "bahas karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बात करना",
+              "roman": "baat karna",
+              "kind": "everyday",
+              "note": "Neutral everyday way to say you talked something over."
+            },
+            {
+              "devanagari": "डिस्कस करना",
+              "roman": "discuss karna",
+              "kind": "english_loan",
+              "note": "Common in offices and schools among English-influenced speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमने बैठक में नई योजना पर चर्चा की।",
+            "hindi_transliteration_simple": "hamne baithak mein nai yojana par charcha ki.",
+            "english": "We discussed the new plan in the meeting."
+          },
+          "usage_note": "The most standard and widely used formal verb for talking something over; takes the postposition पर for the topic."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to debate or argue a matter from opposing sides",
+          "formal_hindi": {
+            "devanagari": "वाद-विवाद करना",
+            "transliteration_simple": "vaad-vivaad karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तर्क करना",
+              "transliteration_simple": "tark karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बहस करना",
+              "roman": "bahas karna",
+              "kind": "everyday",
+              "note": "Everyday word for arguing a point, often with heat."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यार्थियों ने इस विषय पर वाद-विवाद किया।",
+            "hindi_transliteration_simple": "vidyarthiyon ne is vishay par vaad-vivaad kiya.",
+            "english": "The students debated this topic."
+          },
+          "usage_note": "Used when the exchange is argumentative or formal, as in debates and panel discussions."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "9D42E215DFEE47CB4F5A2CC579",
+  "headword": "threaten",
+  "headword_norm": "threaten",
+  "tier": 2,
+  "freq_rank": 3838,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6F53FBA74223B31CF6A0EA7537",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "892bca7524a72bc8a6d3c4da1599277c5a904b8b1a17c0664caac7af6be6f520",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:17:59.121Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:threaten#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/threaten",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "threaten",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to tell someone that you will harm them or cause trouble unless they do what you want",
+          "formal_hindi": {
+            "devanagari": "धमकाना",
+            "transliteration_simple": "dhamkana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भय दिखाना",
+              "transliteration_simple": "bhay dikhana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डराना",
+              "roman": "darana",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for scaring or intimidating someone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मुझे धमकाया कि अगर मैंने शिकायत की तो वह मुझे नुकसान पहुँचाएगा।",
+            "hindi_transliteration_simple": "usne mujhe dhamkaya ki agar maine shikayat ki to vah mujhe nuksan pahunchayega.",
+            "english": "He threatened me that if I complained, he would harm me."
+          },
+          "usage_note": "The standard verb for making a threat against a person; takes the person as the direct object."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to put something at risk of harm or loss",
+          "formal_hindi": {
+            "devanagari": "खतरे में डालना",
+            "transliteration_simple": "khatre mein dalna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दाँव पर रखना",
+              "transliteration_simple": "daanv par rakhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जोखिम में डालना",
+              "roman": "jokhim mein dalna",
+              "kind": "everyday",
+              "note": "Common in news and everyday discussion of risk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस तरह की लापरवाही पूरे काम को खतरे में डाल सकती है।",
+            "hindi_transliteration_simple": "is tarah ki laparvaahi poore kaam ko khatre mein dal sakti hai.",
+            "english": "Carelessness of this kind can threaten the whole project."
+          },
+          "usage_note": "Used for abstract things such as health, safety, jobs, or a plan being endangered."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

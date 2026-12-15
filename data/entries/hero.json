@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "4C1BFA1A267F4E8F4737C03657",
+  "headword": "hero",
+  "headword_norm": "hero",
+  "tier": 2,
+  "freq_rank": 2062,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3F134AEC9EF87A2BB045AD0633",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "116ee94a8e6f0521a5f2d3fe07b771eac4e52e9ea19122e6eafb9731a3b0723d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:47:55.901Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hero#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/hero",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "hero",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person admired for great courage and noble deeds",
+          "formal_hindi": {
+            "devanagari": "नायक",
+            "transliteration_simple": "nayak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वीर",
+              "transliteration_simple": "veer",
+              "gender": "m"
+            },
+            {
+              "devanagari": "बहादुर",
+              "transliteration_simple": "bahadur",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हीरो",
+              "roman": "hero",
+              "kind": "english_loan",
+              "note": "Extremely common in informal speech, especially for film and sports figures."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव के लोग उस बहादुर नायक की कहानी सुनाते हैं।",
+            "hindi_transliteration_simple": "gaanv ke log us bahadur nayak ki kahani sunate hain.",
+            "english": "The villagers tell the story of that brave hero."
+          },
+          "usage_note": "नायक is the standard formal term for a heroic figure; हीरो is the everyday loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the main character or protagonist in a story or film",
+          "formal_hindi": {
+            "devanagari": "नायक",
+            "transliteration_simple": "nayak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रधान पात्र",
+              "transliteration_simple": "pradhan paatr",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हीरो",
+              "roman": "hero",
+              "kind": "english_loan",
+              "note": "Common in film and entertainment talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस उपन्यास का नायक अंत में अपने गाँव लौट आता है।",
+            "hindi_transliteration_simple": "is upanyas ka nayak ant mein apne gaanv laut aata hai.",
+            "english": "The protagonist of this novel returns to his village at the end."
+          },
+          "usage_note": "Used for the central character in literature, drama, and cinema."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

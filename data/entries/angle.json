@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "entry_id": "715255912E10D7A40CEE8DAA6D",
+  "headword": "angle",
+  "headword_norm": "angle",
+  "tier": 2,
+  "freq_rank": 3665,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A8B721F1AD974D91DDFF25C5BE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ab5d17ee2fbabd0b8abccd13854ce79780f7a16b62fc5c2e61554b7de648704b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:14:54.756Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:angle#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/angle",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "angle",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the space or figure formed by two lines or surfaces meeting at a point, measured in degrees",
+          "formal_hindi": {
+            "devanagari": "कोण",
+            "transliteration_simple": "kon",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एंगल",
+              "roman": "angle",
+              "kind": "english_loan",
+              "note": "Common in informal speech, especially in geometry class and everyday chat."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस त्रिभुज का एक कोण समकोण है।",
+            "hindi_transliteration_simple": "is tribhuj ka ek kon samkon hai.",
+            "english": "One angle of this triangle is a right angle."
+          },
+          "usage_note": "Standard geometry term; widely used in school mathematics and everyday technical talk."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular way of looking at or presenting something; a point of view",
+          "formal_hindi": {
+            "devanagari": "दृष्टिकोण",
+            "transliteration_simple": "drishtikon",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पहलू",
+              "transliteration_simple": "pahlu",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नज़रिया",
+              "roman": "nazariya",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for a personal viewpoint."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमें इस समस्या को हर दृष्टिकोण से देखना चाहिए।",
+            "hindi_transliteration_simple": "hamein is samasya ko har drishtikon se dekhna chahiye.",
+            "english": "We should look at this problem from every angle."
+          },
+          "usage_note": "Used for figurative viewpoints in discussion, journalism, and everyday speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a corner where two walls or edges meet",
+          "formal_hindi": {
+            "devanagari": "कोना",
+            "transliteration_simple": "kona",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कोण",
+              "roman": "kon",
+              "kind": "everyday",
+              "note": "Sometimes used loosely for a corner in formal or technical contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ को कमरे के कोने में रखो।",
+            "hindi_transliteration_simple": "mez ko kamre ke kone mein rakho.",
+            "english": "Put the table in the corner of the room."
+          },
+          "usage_note": "Everyday word for a physical corner; distinct from the geometric sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

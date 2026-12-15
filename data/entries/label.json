@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "7967B30A123B536FF1DC417BC5",
+  "headword": "label",
+  "headword_norm": "label",
+  "tier": 2,
+  "freq_rank": 3368,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CDB156E2953B0EA3492A9C1686",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d0a57e0847755c74a517cb183b044b0f3c253c3f78019f9dcf73580257c2a5c8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:09:46.466Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:label#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/label",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "label",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a small piece of paper or sticker attached to something to give information about it",
+          "formal_hindi": {
+            "devanagari": "लेबल",
+            "transliteration_simple": "lebal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चिप्पी",
+              "transliteration_simple": "chippi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पर्ची",
+              "roman": "parchi",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a small slip or tag."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बोतल पर लगा लेबल फटा हुआ था।",
+            "hindi_transliteration_simple": "botal par laga lebal phata hua tha.",
+            "english": "The label on the bottle was torn."
+          },
+          "usage_note": "लेबल is the standard modern term for a product or package label; चिप्पी is a more traditional word for a small tag or slip."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a word or name used to describe or categorize someone or something",
+          "formal_hindi": {
+            "devanagari": "लेबल",
+            "transliteration_simple": "lebal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चिप्पी",
+              "transliteration_simple": "chippi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नाम",
+              "roman": "naam",
+              "kind": "everyday",
+              "note": "Used loosely in speech for a name or tag."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "लोगों ने उस पर कई लेबल लगा दिए।",
+            "hindi_transliteration_simple": "logon ne us par kai lebal laga diye.",
+            "english": "People put several labels on him."
+          },
+          "usage_note": "Used for social or descriptive categorization, often in a figurative sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

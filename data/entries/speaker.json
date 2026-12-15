@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "8F1E6D8E7216AFCC579AF11142",
+  "headword": "speaker",
+  "headword_norm": "speaker",
+  "tier": 2,
+  "freq_rank": 3025,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5286D6C1AEDE2857676860AB22",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7996a983788738b25bc5c5424a8493e7eaea92800ee3d8fde6179f87651d3d46",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:04:17.753Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:speaker#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/speaker",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "speaker",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who is speaking or gives a speech",
+          "formal_hindi": {
+            "devanagari": "वक्ता",
+            "transliteration_simple": "vakta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भाषक",
+              "transliteration_simple": "bhashak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्पीकर",
+              "roman": "speaker",
+              "kind": "english_loan",
+              "note": "Common in event announcements and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सम्मेलन में मुख्य वक्ता ने शिक्षा पर भाषण दिया।",
+            "hindi_transliteration_simple": "sammelan mein mukhya vakta ne shiksha par bhashan diya.",
+            "english": "The main speaker at the conference gave a speech on education."
+          },
+          "usage_note": "Standard formal term for a person who speaks or delivers a speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a device that produces sound from an audio signal",
+          "formal_hindi": {
+            "devanagari": "ध्वनि-विस्तारक",
+            "transliteration_simple": "dhvani-vistaarak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लाउडस्पीकर",
+              "transliteration_simple": "laudspeaker",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्पीकर",
+              "roman": "speaker",
+              "kind": "english_loan",
+              "note": "Everyday term for audio speakers."
+            },
+            {
+              "devanagari": "भोंपू",
+              "roman": "bhonpu",
+              "kind": "everyday",
+              "note": "Informal, often for a loud horn or loudspeaker."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संगीत को तेज़ सुनने के लिए उसने नया ध्वनि-विस्तारक लगाया।",
+            "hindi_transliteration_simple": "sangeet ko tez sunne ke liye usne naya dhvani-vistaarak lagaya.",
+            "english": "He installed a new speaker to listen to music loudly."
+          },
+          "usage_note": "Formal term for an audio speaker; the loanword is more common in daily speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the presiding officer of a legislative body",
+          "formal_hindi": {
+            "devanagari": "अध्यक्ष",
+            "transliteration_simple": "adhyaksh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सभापति",
+              "transliteration_simple": "sabhapati",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्पीकर",
+              "roman": "speaker",
+              "kind": "english_loan",
+              "note": "Common in parliamentary reporting."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विधानसभा के अध्यक्ष ने बैठक की अध्यक्षता की।",
+            "hindi_transliteration_simple": "vidhansabha ke adhyaksh ne baithak ki adhyakshta ki.",
+            "english": "The speaker of the legislative assembly presided over the meeting."
+          },
+          "usage_note": "Formal Hindi uses अध्यक्ष or सभापति for a presiding officer; स्पीकर is common in political news."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

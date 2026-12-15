@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "9DC417B096E9A49E9AA5AFC7E2",
+  "headword": "con",
+  "headword_norm": "con",
+  "tier": 2,
+  "freq_rank": 4352,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "87F66871F6C72F8040EDC63CB2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e8189ed5f69fce6d5979e6c8101fb7a0396f1529179752815df5dfe20cb08efb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:28:24.214Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:con#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/con",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "con",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a disadvantage or drawback, especially when weighed against the benefits",
+          "formal_hindi": {
+            "devanagari": "हानि",
+            "transliteration_simple": "haani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नुकसान",
+              "transliteration_simple": "nuksaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कमी",
+              "roman": "kami",
+              "kind": "everyday",
+              "note": "Common in everyday speech for a shortcoming or drawback."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस योजना की एक बड़ी हानि यह है कि इसमें बहुत समय लगता है।",
+            "hindi_transliteration_simple": "is yojana ki ek badi haani yah hai ki ismein bahut samay lagta hai.",
+            "english": "A major drawback of this plan is that it takes a lot of time."
+          },
+          "usage_note": "Used in the pros-and-cons sense; हानि and नुकसान are the standard formal choices."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to trick someone out of money or goods by deception",
+          "formal_hindi": {
+            "devanagari": "ठगना",
+            "transliteration_simple": "thagna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लूटना",
+              "transliteration_simple": "lootna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "धोखा देना",
+              "roman": "dhokha dena",
+              "kind": "everyday",
+              "note": "Everyday phrasing for deceiving someone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मुझे बहुत सारे पैसे देकर ठगा।",
+            "hindi_transliteration_simple": "usne mujhe bahut saare paise dekar thaga.",
+            "english": "He conned me out of a lot of money."
+          },
+          "usage_note": "The verb sense is informal in English; ठगना is the closest attested formal Hindi verb."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

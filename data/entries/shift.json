@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "349008A943501BBD38913966AC",
+  "headword": "shift",
+  "headword_norm": "shift",
+  "tier": 2,
+  "freq_rank": 2586,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D20EC3009C40F38E4BDF2BAD8F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cae25e3275433a56c90176e31dedb0ec884db5904771b3ea27f11758a2800ded",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:29.851Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:shift#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/shift",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "shift",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a scheduled period of work, especially in a factory or hospital",
+          "formal_hindi": {
+            "devanagari": "पारी",
+            "transliteration_simple": "paari",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पाली",
+              "transliteration_simple": "paali",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शिफ्ट",
+              "roman": "shift",
+              "kind": "english_loan",
+              "note": "Very common in workplaces and hospitals."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी रात की पारी समाप्त हो गई है।",
+            "hindi_transliteration_simple": "uski raat ki paari samaapt ho gayi hai.",
+            "english": "His night shift has ended."
+          },
+          "usage_note": "Standard term for a work shift; पाली is also widely used."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to move or change position slightly",
+          "formal_hindi": {
+            "devanagari": "खिसकना",
+            "transliteration_simple": "khisakna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सरकना",
+              "transliteration_simple": "sarakna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शिफ्ट होना",
+              "roman": "shift hona",
+              "kind": "english_loan",
+              "note": "Common in informal speech for changing position."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया कुर्सी को थोड़ा खिसकाइए।",
+            "hindi_transliteration_simple": "kripya kursi ko thoda khisakaiye.",
+            "english": "Please shift the chair a little."
+          },
+          "usage_note": "Used for slight physical movement or change of position."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a change or alteration in something",
+          "formal_hindi": {
+            "devanagari": "परिवर्तन",
+            "transliteration_simple": "parivartan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बदलाव",
+              "transliteration_simple": "badlaav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शिफ्ट",
+              "roman": "shift",
+              "kind": "english_loan",
+              "note": "Used in phrases like 'policy shift' in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नीति में एक बड़ा परिवर्तन आया है।",
+            "hindi_transliteration_simple": "neeti mein ek bada parivartan aaya hai.",
+            "english": "There has been a major shift in policy."
+          },
+          "usage_note": "Formal term for a change in policy, attitude, or direction."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

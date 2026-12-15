@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "1FE629777426C146C53F974B5D",
+  "headword": "crowd",
+  "headword_norm": "crowd",
+  "tier": 2,
+  "freq_rank": 1983,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C4D1B83D873E04E8000119F838",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f8626ba79ea3544753ae49c69ce69ac791fb5b52dc186babd4285d180feb45aa",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:46:40.351Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:crowd#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/crowd",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "crowd",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large number of people gathered together in one place",
+          "formal_hindi": {
+            "devanagari": "भीड़",
+            "transliteration_simple": "bheed",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जमावड़ा",
+              "transliteration_simple": "jamavda",
+              "gender": "m"
+            },
+            {
+              "devanagari": "जमघट",
+              "transliteration_simple": "jamaghat",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मजमा",
+              "roman": "majma",
+              "kind": "everyday",
+              "note": "Common in speech for a lively gathering of people."
+            },
+            {
+              "devanagari": "भीड़-भाड़",
+              "roman": "bheed-bhaad",
+              "kind": "everyday",
+              "note": "Reduplicated casual form used for a busy, packed place."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेले में लोगों की भीड़ बहुत बढ़ गई थी।",
+            "hindi_transliteration_simple": "mele mein logon ki bheed bahut badh gayi thi.",
+            "english": "The crowd of people at the fair had grown a lot."
+          },
+          "usage_note": "The most common everyday noun for a mass of people; works for both neutral and slightly negative contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to gather in large numbers and press closely together",
+          "formal_hindi": {
+            "devanagari": "उमड़ना",
+            "transliteration_simple": "umadna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इकट्ठा होना",
+              "transliteration_simple": "ikattha hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जमा होना",
+              "roman": "jama hona",
+              "kind": "everyday",
+              "note": "Everyday phrasing for people collecting in one spot."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "स्टेशन पर यात्री उमड़ पड़े।",
+            "hindi_transliteration_simple": "station par yatri umad pade.",
+            "english": "Passengers crowded together at the station."
+          },
+          "usage_note": "Used for people or things surging and collecting in a place; often appears with पड़ना."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

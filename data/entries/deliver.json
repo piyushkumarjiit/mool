@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "FB95A3BC3748D5415BFA877BCE",
+  "headword": "deliver",
+  "headword_norm": "deliver",
+  "tier": 2,
+  "freq_rank": 2331,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9B789C2EBBB45CA13F583F8AA5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9cfb807d6e30ea04869e9e8c12d462831a03d003dcf9d008655f46dfc2da0b10",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:52:12.297Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:deliver#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/deliver",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "deliver",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to take goods, letters, or packages to a person or place",
+          "formal_hindi": {
+            "devanagari": "पहुँचाना",
+            "transliteration_simple": "pahunchana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वितरित करना",
+              "transliteration_simple": "vitarit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डिलीवर करना",
+              "roman": "deliver karna",
+              "kind": "english_loan",
+              "note": "Common in urban and business contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "डाकिया ने पत्र समय पर पहुँचाया।",
+            "hindi_transliteration_simple": "daakiya ne patra samay par pahunchaya.",
+            "english": "The postman delivered the letter on time."
+          },
+          "usage_note": "Standard verb for delivering items to a destination."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to give birth to a baby",
+          "formal_hindi": {
+            "devanagari": "जन्म देना",
+            "transliteration_simple": "janm dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रसव करना",
+              "transliteration_simple": "prasav karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बच्चा देना",
+              "roman": "bachcha dena",
+              "kind": "everyday",
+              "note": "Colloquial expression for giving birth."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उस महिला ने स्वस्थ बच्चे को जन्म दिया।",
+            "hindi_transliteration_simple": "us mahila ne swasth bachche ko janm diya.",
+            "english": "That woman delivered a healthy baby."
+          },
+          "usage_note": "Formal term for childbirth; often used in medical or formal contexts."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to set free from restraint or danger",
+          "formal_hindi": {
+            "devanagari": "मुक्त करना",
+            "transliteration_simple": "mukt karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छुड़ाना",
+              "transliteration_simple": "chhudana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आज़ाद करना",
+              "roman": "aazaad karna",
+              "kind": "everyday",
+              "note": "Common in everyday speech for freeing someone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सैनिकों ने बंदियों को मुक्त किया।",
+            "hindi_transliteration_simple": "sainikon ne bandiyon ko mukt kiya.",
+            "english": "The soldiers delivered the prisoners."
+          },
+          "usage_note": "Formal term for releasing or rescuing from captivity."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "6A6664980C255D7BF3B9186B43",
+  "headword": "universe",
+  "headword_norm": "universe",
+  "tier": 2,
+  "freq_rank": 2507,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2E94D1347E98280199FAA95581",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1931e715ddf0fb8496c930502df52032de55e954375fe887008bf282913171fb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:55:00.232Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:universe#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/universe",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "universe",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "everything that exists in the cosmos, including all matter, space, and time",
+          "formal_hindi": {
+            "devanagari": "ब्रह्मांड",
+            "transliteration_simple": "brahmaand",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विश्व",
+              "transliteration_simple": "vishva",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "यूनिवर्स",
+              "roman": "universe",
+              "kind": "english_loan",
+              "note": "Common in casual and media speech, especially for the cosmic sense."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वैज्ञानिक ब्रह्मांड के विस्तार का अध्ययन कर रहे हैं।",
+            "hindi_transliteration_simple": "vaigyanik brahmaand ke vistaar ka adhyayan kar rahe hain.",
+            "english": "Scientists are studying the expansion of the universe."
+          },
+          "usage_note": "The standard formal term for the cosmos; विश्व is also widely used, often with a slightly broader everyday feel."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular field or whole range of things being considered",
+          "formal_hindi": {
+            "devanagari": "क्षेत्र",
+            "transliteration_simple": "kshetra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विश्व",
+              "transliteration_simple": "vishva",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दुनिया",
+              "roman": "duniya",
+              "kind": "everyday",
+              "note": "Everyday word often used loosely for a whole domain or sphere."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस विषय का क्षेत्र बहुत विस्तृत है।",
+            "hindi_transliteration_simple": "is vishay ka kshetra bahut vistrit hai.",
+            "english": "The universe of this subject is very wide."
+          },
+          "usage_note": "Used in phrases like 'the universe of ideas' where it means a domain or sphere rather than the cosmos."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

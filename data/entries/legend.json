@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "EE926284E297774C9DE1A3C571",
+  "headword": "legend",
+  "headword_norm": "legend",
+  "tier": 2,
+  "freq_rank": 3309,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "45F961073079A698CEEB792645",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e4b76af1dae744fcefcb0441a5e237849b05133cd1ca895ae8d222ff2e7c9c91",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:08:47.516Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:legend#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/legend",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "legend",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a traditional story of uncertain historical truth, often about a saint or hero",
+          "formal_hindi": {
+            "devanagari": "किंवदंती",
+            "transliteration_simple": "kimvadanti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दंतकथा",
+              "transliteration_simple": "dantkatha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लोककथा",
+              "roman": "lokakatha",
+              "kind": "everyday",
+              "note": "Common in speech for a folk tale or local legend."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस संत की किंवदंती गाँव-गाँव प्रचलित है।",
+            "hindi_transliteration_simple": "is sant ki kimvadanti gaanv-gaany prachalit hai.",
+            "english": "The legend of this saint is current from village to village."
+          },
+          "usage_note": "Standard formal term for a traditional legend; दंतकथा is a close literary alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a famous person admired for great achievements",
+          "formal_hindi": {
+            "devanagari": "महान व्यक्ति",
+            "transliteration_simple": "mahan vyakti",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रसिद्ध व्यक्ति",
+              "transliteration_simple": "prasiddh vyakti",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लीजेंड",
+              "roman": "legend",
+              "kind": "english_loan",
+              "note": "Common in sports and entertainment talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह खिलाड़ी अपने खेल का महान व्यक्ति माना जाता है।",
+            "hindi_transliteration_simple": "vah khiladi apne khel ka mahan vyakti mana jata hai.",
+            "english": "That player is regarded as a legend of his sport."
+          },
+          "usage_note": "Used for a celebrated figure; the English loan is frequent in informal speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

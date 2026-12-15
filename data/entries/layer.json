@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "ECCE9D7B17DC1CD362223434CF",
+  "headword": "layer",
+  "headword_norm": "layer",
+  "tier": 2,
+  "freq_rank": 3565,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4F01946D598754F290CAEFB81C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "386f4c35db55a1e3abde5b0303f4b4dda82086ec6a960255cd617395b6293133",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:13:06.926Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:layer#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/layer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "layer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a single thickness of material covering a surface or lying over something else",
+          "formal_hindi": {
+            "devanagari": "परत",
+            "transliteration_simple": "parat",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तह",
+              "transliteration_simple": "tah",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लेयर",
+              "roman": "layer",
+              "kind": "english_loan",
+              "note": "Common in technical and urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दीवार पर रंग की मोटी परत चढ़ी है।",
+            "hindi_transliteration_simple": "deevar par rang ki moti parat chadhi hai.",
+            "english": "A thick layer of paint covers the wall."
+          },
+          "usage_note": "The standard everyday term for a physical covering or coating."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a level or rank within a hierarchy or system",
+          "formal_hindi": {
+            "devanagari": "स्तर",
+            "transliteration_simple": "star",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तबक़",
+              "transliteration_simple": "tabaq",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लेयर",
+              "roman": "layer",
+              "kind": "english_loan",
+              "note": "Used in software and organizational contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रबंधन के हर स्तर पर सूचना पहुँचनी चाहिए।",
+            "hindi_transliteration_simple": "prabandhan ke har star par soochna pahunchi chahiye.",
+            "english": "Information should reach every layer of management."
+          },
+          "usage_note": "Used for social, organizational, or technical levels."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

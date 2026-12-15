@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "A4268529D212FB71E64910541E",
+  "headword": "bench",
+  "headword_norm": "bench",
+  "tier": 2,
+  "freq_rank": 3601,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "022584CD34DA056F4DD7C7BBAD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4fa50faa9136765050a801532792f19d59c5b9e463ec148806b2020feb71d989",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:13:43.159Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bench#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bench",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bench",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a long seat for several people, typically found in parks, schools, or waiting areas",
+          "formal_hindi": {
+            "devanagari": "बेंच",
+            "transliteration_simple": "bench",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तख़्त",
+              "transliteration_simple": "takht",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तख़्ता",
+              "roman": "takhta",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a wooden bench or plank seat."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे उद्यान की बेंच पर बैठ गए।",
+            "hindi_transliteration_simple": "bachche udyaan ki bench par baith gaye.",
+            "english": "The children sat down on the park bench."
+          },
+          "usage_note": "The naturalized loanword बेंच is the standard everyday term for a long seat; तख़्त is a more traditional alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the seat or body of judges in a court of law",
+          "formal_hindi": {
+            "devanagari": "न्यायपीठ",
+            "transliteration_simple": "nyayapeeth",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पीठ",
+              "transliteration_simple": "peeth",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बेंच",
+              "roman": "bench",
+              "kind": "english_loan",
+              "note": "Widely used in legal and news contexts for the judges' bench."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "न्यायाधीश ने न्यायपीठ से फैसला सुनाया।",
+            "hindi_transliteration_simple": "nyayadhish ne nyayapeeth se faisla sunaya.",
+            "english": "The judge delivered the verdict from the bench."
+          },
+          "usage_note": "न्यायपीठ is the formal term for the judicial bench; बेंच is common in legal reporting."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

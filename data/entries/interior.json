@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "entry_id": "F4C821D09BCEAA083616A97025",
+  "headword": "interior",
+  "headword_norm": "interior",
+  "tier": 2,
+  "freq_rank": 2678,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FF089F8A7074D91262CBBD1011",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e0dd6670cfd432975af7f3c1778f6ded39ac443ac1fed102ba60d0b01596935e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:58:18.252Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:interior#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/interior",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "interior",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the inside part of a building, room, or container",
+          "formal_hindi": {
+            "devanagari": "अंतर्भाग",
+            "transliteration_simple": "antarbhag",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आंतरिक भाग",
+              "transliteration_simple": "aantarik bhag",
+              "gender": "m"
+            },
+            {
+              "devanagari": "भीतर",
+              "transliteration_simple": "bhitar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंटीरियर",
+              "roman": "interior",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for home decor."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "घर का अंतर्भाग बहुत साफ और हवादार है।",
+            "hindi_transliteration_simple": "ghar ka antarbhag bahut saaf aur havadar hai.",
+            "english": "The interior of the house is very clean and airy."
+          },
+          "usage_note": "Standard formal term for the inside of a building or enclosed space."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the inland region of a country, far from the coast or border",
+          "formal_hindi": {
+            "devanagari": "आंतरिक क्षेत्र",
+            "transliteration_simple": "aantarik kshetra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भीतरी प्रदेश",
+              "transliteration_simple": "bhitari pradesh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "देश के आंतरिक क्षेत्र में सड़कें अभी भी कच्ची हैं।",
+            "hindi_transliteration_simple": "desh ke aantarik kshetra mein sadken abhi bhi kachchi hain.",
+            "english": "In the interior of the country, the roads are still unpaved."
+          },
+          "usage_note": "Used for the inland part of a country or region."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the ministry responsible for domestic affairs",
+          "formal_hindi": {
+            "devanagari": "गृह मंत्रालय",
+            "transliteration_simple": "grih mantralay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आंतरिक मंत्रालय",
+              "transliteration_simple": "aantarik mantralay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंटीरियर मिनिस्ट्री",
+              "roman": "interior ministry",
+              "kind": "english_loan",
+              "note": "Occasional in news translation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गृह मंत्रालय ने नई सुरक्षा योजना की घोषणा की।",
+            "hindi_transliteration_simple": "grih mantralay ne nayi suraksha yojana ki ghoshna ki.",
+            "english": "The interior ministry announced a new security plan."
+          },
+          "usage_note": "Standard Hindi term for the ministry handling domestic affairs."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "A3C23890C9B7A8F4828582FE28",
+  "headword": "species",
+  "headword_norm": "species",
+  "tier": 2,
+  "freq_rank": 1463,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C9BDC4BF5DAE627F836245D623",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "694179538f2b007fba393d96c354d47d0b135be601198b7b5355cf03f691ba09",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:31:36.001Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:species#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/species",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "species",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a group of living organisms that can breed with one another and produce fertile offspring",
+          "formal_hindi": {
+            "devanagari": "प्रजाति",
+            "transliteration_simple": "prajati",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जाति",
+              "transliteration_simple": "jati",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नस्ल",
+              "roman": "nasl",
+              "kind": "everyday",
+              "note": "Often used in everyday speech for breeds of animals or plants."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाघ भारत में पाई जाने वाली एक प्रमुख प्रजाति है।",
+            "hindi_transliteration_simple": "baagh bharat mein paai jaane wali ek pramukh prajati hai.",
+            "english": "The tiger is a prominent species found in India."
+          },
+          "usage_note": "The standard biological term in formal Hindi; जाति is also used but is broader and can mean caste or kind."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a kind or sort of thing or person",
+          "formal_hindi": {
+            "devanagari": "प्रकार",
+            "transliteration_simple": "prakar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जाति",
+              "transliteration_simple": "jati",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "किस्म",
+              "roman": "kism",
+              "kind": "everyday",
+              "note": "Common in casual speech for a type or variety."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह एक नई प्रकार की समस्या है।",
+            "hindi_transliteration_simple": "yah ek nai prakar ki samasya hai.",
+            "english": "This is a new kind of problem."
+          },
+          "usage_note": "Used in the general sense of kind or type; प्रजाति is reserved for biological species."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

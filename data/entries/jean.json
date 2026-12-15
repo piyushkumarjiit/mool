@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "4A8210CBE4F7580B8DB6E49F11",
+  "headword": "jean",
+  "headword_norm": "jean",
+  "tier": 2,
+  "freq_rank": 3814,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9BDA40DF151FF14B717383997F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b120b517170632f5b43f1edb14b210f84fed6bbd20f8def694a02f6c4c9fde3c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:17:37.759Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:jean#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/jean",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "jean",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a strong cotton twill cloth, usually blue, used for making trousers and jackets",
+          "formal_hindi": {
+            "devanagari": "जीन",
+            "transliteration_simple": "jeen",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जींस",
+              "transliteration_simple": "jeens",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डेनिम",
+              "roman": "denim",
+              "kind": "english_loan",
+              "note": "Common in shops and tailoring talk for the same cloth."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस कुर्ते के लिए मोटा जीन कपड़ा चाहिए।",
+            "hindi_transliteration_simple": "is kurte ke liye mota jeen kapda chahiye.",
+            "english": "Thick jean cloth is needed for this kurta."
+          },
+          "usage_note": "Refers to the fabric itself; for the garment, Hindi speakers usually say जींस."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

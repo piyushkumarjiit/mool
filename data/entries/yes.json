@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "76E5CB0045E04D3E54761220AF",
+  "headword": "yes",
+  "headword_norm": "yes",
+  "tier": 2,
+  "freq_rank": 283,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "39ACC1CE36DBBF4ED86B42859C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b8ae3cde35898d23c6fdc1b4e572d58e8b9aa5f8ed903d2ac20c10d6173b2ce2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:27:52.653Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:yes#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/yes",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "yes",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "interjection",
+          "english_gloss": "used to give an affirmative answer or show agreement",
+          "formal_hindi": {
+            "devanagari": "हाँ",
+            "transliteration_simple": "haan",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जी हाँ",
+              "transliteration_simple": "ji haan",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जी",
+              "roman": "ji",
+              "kind": "everyday",
+              "note": "Polite and very common, especially when addressing elders."
+            },
+            {
+              "devanagari": "यस",
+              "roman": "yes",
+              "kind": "english_loan",
+              "note": "Heard among urban English-influenced speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हाँ, मैं कल आपसे मिलने आऊँगा।",
+            "hindi_transliteration_simple": "haan, main kal aapse milne aaunga.",
+            "english": "Yes, I will come to meet you tomorrow."
+          },
+          "usage_note": "The plain everyday affirmative; add जी for politeness with elders or strangers."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "interjection",
+          "english_gloss": "used to express approval or pleasure",
+          "formal_hindi": {
+            "devanagari": "वाह",
+            "transliteration_simple": "vaah",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शाबाश",
+              "transliteration_simple": "shaabaash",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बहुत बढ़िया",
+              "roman": "bahut badhiya",
+              "kind": "everyday",
+              "note": "Common spoken praise meaning very good."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वाह! तुमने यह काम बहुत अच्छा किया।",
+            "hindi_transliteration_simple": "vaah! tumne yah kaam bahut achha kiya.",
+            "english": "Yes! You did this work very well."
+          },
+          "usage_note": "An exclamation of praise; वाह is the natural formal choice here rather than हाँ."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

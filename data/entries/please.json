@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "49AE11DBBC885E97EF984B14E1",
+  "headword": "please",
+  "headword_norm": "please",
+  "tier": 2,
+  "freq_rank": 195,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9ADD06EC28C3E49C6642729094",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "38a138f97ad7fd28d59e1c9952a478c87b6ce98ef975b1569966b3f8366a8b49",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:27:46.516Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:please#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/please",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "please",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "used to make a polite request",
+          "formal_hindi": {
+            "devanagari": "कृपया",
+            "transliteration_simple": "kripaya",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कृपा करके",
+              "transliteration_simple": "kripa karke",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्लीज़",
+              "roman": "pleez",
+              "kind": "english_loan",
+              "note": "Very common in casual urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया दरवाज़ा बंद कर दीजिए।",
+            "hindi_transliteration_simple": "kripaya darvaza band kar dijiye.",
+            "english": "Please close the door."
+          },
+          "usage_note": "The standard polite marker in formal Hindi; placed before the request."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to make someone happy or satisfied",
+          "formal_hindi": {
+            "devanagari": "प्रसन्न करना",
+            "transliteration_simple": "prasann karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ख़ुश करना",
+              "transliteration_simple": "khush karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिझाना",
+              "roman": "rijhana",
+              "kind": "everyday",
+              "note": "Everyday word for winning someone over or delighting them."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने माता-पिता को प्रसन्न करने का प्रयास किया।",
+            "hindi_transliteration_simple": "usne apne mata-pita ko prasann karne ka prayas kiya.",
+            "english": "He tried to please his parents."
+          },
+          "usage_note": "Used as a verb sense; the formal phrasing takes the object in the accusative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "545BB06506DE5925D835392407",
+  "headword": "throat",
+  "headword_norm": "throat",
+  "tier": 2,
+  "freq_rank": 4257,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "67DECE3423A60D4134C04B7457",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d6c21793d42992ac5120b0457ad947ecfde36ee00e28cf16ec9c4530af61c2cf",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:26:19.451Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:throat#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/throat",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "throat",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the front part of the neck",
+          "formal_hindi": {
+            "devanagari": "गला",
+            "transliteration_simple": "gala",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कंठ",
+              "transliteration_simple": "kanth",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "घाँटी",
+              "roman": "ghaanti",
+              "kind": "everyday",
+              "note": "Common in northern and eastern speech for the front of the neck."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "ठंड के कारण उसका गला दुख रहा है।",
+            "hindi_transliteration_simple": "thand ke karan uska gala dukh raha hai.",
+            "english": "His throat is sore because of the cold."
+          },
+          "usage_note": "The everyday word for the front of the neck and for throat pain."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the passage through which food and air travel",
+          "formal_hindi": {
+            "devanagari": "कंठ",
+            "transliteration_simple": "kanth",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गला",
+              "transliteration_simple": "gala",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हलक़",
+              "roman": "halaq",
+              "kind": "everyday",
+              "note": "Common in Urdu-influenced speech for the throat passage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भोजन कंठ से होकर पेट तक पहुँचता है।",
+            "hindi_transliteration_simple": "bhojan kanth se hokar pet tak pahunchta hai.",
+            "english": "Food passes through the throat to the stomach."
+          },
+          "usage_note": "Used for the internal passage, especially in formal or medical contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

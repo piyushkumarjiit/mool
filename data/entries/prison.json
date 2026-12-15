@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "45D34A33B93567DAD87866829E",
+  "headword": "prison",
+  "headword_norm": "prison",
+  "tier": 2,
+  "freq_rank": 1624,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "46A2CF0C7EF58C73E185C5230F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "49e14614620a990700ae5693c535078dc3076ac1a9eaec1de4bc5908db8b88cb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:40:48.079Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:prison#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/prison",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "prison",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a building or institution where people are kept as punishment for crimes",
+          "formal_hindi": {
+            "devanagari": "कारागार",
+            "transliteration_simple": "karagar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कारागृह",
+              "transliteration_simple": "karagrih",
+              "gender": "m"
+            },
+            {
+              "devanagari": "बंदी गृह",
+              "transliteration_simple": "bandi grih",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जेल",
+              "roman": "jail",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech."
+            },
+            {
+              "devanagari": "क़ैदख़ाना",
+              "roman": "qaidkhana",
+              "kind": "everyday",
+              "note": "Common informal term."
+            },
+            {
+              "devanagari": "हवालात",
+              "roman": "havalat",
+              "kind": "everyday",
+              "note": "Often refers to a police lockup."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अपराधी को कारागार में बंद कर दिया गया।",
+            "hindi_transliteration_simple": "apradhi ko karagar mein band kar diya gaya.",
+            "english": "The criminal was locked up in prison."
+          },
+          "usage_note": "Standard formal term for a prison; जेल is the most common everyday word."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the state of being confined in prison; imprisonment",
+          "formal_hindi": {
+            "devanagari": "कारावास",
+            "transliteration_simple": "karavas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "क़ैद",
+              "roman": "qaid",
+              "kind": "everyday",
+              "note": "Common word for confinement."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे दस वर्ष का कारावास मिला।",
+            "hindi_transliteration_simple": "use das varsh ka karavas mila.",
+            "english": "He was sentenced to ten years of imprisonment."
+          },
+          "usage_note": "Formal term for imprisonment; क़ैद is common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

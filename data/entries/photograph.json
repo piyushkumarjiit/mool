@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "F0B297CAA4A03F38C9ACBF02BC",
+  "headword": "photograph",
+  "headword_norm": "photograph",
+  "tier": 2,
+  "freq_rank": 3958,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2171FEC3865DE360233BECFFDD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "034d4ddf467a30d30bc92845d342c82680de8bbc51bae84c3c84b61ece1daa5c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:20:17.430Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:photograph#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/photograph",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "photograph",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a picture made by a camera, showing a person, place, or thing",
+          "formal_hindi": {
+            "devanagari": "छायाचित्र",
+            "transliteration_simple": "chhayachitra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तस्वीर",
+              "transliteration_simple": "tasveer",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फोटो",
+              "roman": "photo",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech across all regions."
+            },
+            {
+              "devanagari": "छवि",
+              "roman": "chhavi",
+              "kind": "everyday",
+              "note": "Used in literary and formal contexts for an image or likeness."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने दीवार पर पुराना छायाचित्र टाँगा।",
+            "hindi_transliteration_simple": "usne deewar par purana chhayachitra taanga.",
+            "english": "He hung an old photograph on the wall."
+          },
+          "usage_note": "छायाचित्र is the standard formal term; तस्वीर is equally common in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to take a picture of someone or something with a camera",
+          "formal_hindi": {
+            "devanagari": "छायाचित्र लेना",
+            "transliteration_simple": "chhayachitra lena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तस्वीर लेना",
+              "transliteration_simple": "tasveer lena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फोटो खींचना",
+              "roman": "photo kheenchana",
+              "kind": "english_loan",
+              "note": "Common colloquial expression for taking a photo."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने स्मारक का छायाचित्र लिया।",
+            "hindi_transliteration_simple": "usne smarak ka chhayachitra liya.",
+            "english": "He took a photograph of the monument."
+          },
+          "usage_note": "The verb phrase छायाचित्र लेना is formal; फोटो खींचना is the everyday spoken equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

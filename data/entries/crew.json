@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "F432F41D9ED1DF5B9D05956C49",
+  "headword": "crew",
+  "headword_norm": "crew",
+  "tier": 2,
+  "freq_rank": 1982,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "92691260915A3C2276FCB48C67",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d819ba60d6a6786f1c9570d6acb167ea42712b9bcd49f2efa8be3641d1bd7f61",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:46:39.712Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:crew#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/crew",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "crew",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the group of people who operate a ship, aircraft, or other large vehicle",
+          "formal_hindi": {
+            "devanagari": "चालक दल",
+            "transliteration_simple": "chaalak dal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चालक जत्था",
+              "transliteration_simple": "chaalak jattha",
+              "gender": "m"
+            },
+            {
+              "devanagari": "चालक टीम",
+              "transliteration_simple": "chaalak team",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्रू",
+              "roman": "kroo",
+              "kind": "english_loan",
+              "note": "Common in spoken Hindi, especially for ship and flight staff."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "जहाज का चालक दल यात्रियों की सुरक्षा का ध्यान रखता है।",
+            "hindi_transliteration_simple": "jahaaj ka chaalak dal yaatriyon ki suraksha ka dhyaan rakhta hai.",
+            "english": "The ship's crew takes care of the passengers' safety."
+          },
+          "usage_note": "Standard formal term for the operating staff of a ship or aircraft."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a small group of people working together on a particular task",
+          "formal_hindi": {
+            "devanagari": "दल",
+            "transliteration_simple": "dal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टीम",
+              "transliteration_simple": "team",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्रू",
+              "roman": "kroo",
+              "kind": "english_loan",
+              "note": "Used informally for a work group, especially in media and events."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "निर्माण दल ने काम समय पर पूरा किया।",
+            "hindi_transliteration_simple": "nirman dal ne kaam samay par poora kiya.",
+            "english": "The construction crew finished the work on time."
+          },
+          "usage_note": "General word for a working group; context makes the task clear."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

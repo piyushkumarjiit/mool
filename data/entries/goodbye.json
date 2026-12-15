@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "1157D20A1A1F9FEC03B180304C",
+  "headword": "goodbye",
+  "headword_norm": "goodbye",
+  "tier": 2,
+  "freq_rank": 4223,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0E134036D7C836BBB5BDEDBDA0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "55a1d464f0095619a668d683d7ea8d00241ff57a620144337a2752503044ed17",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:25:40.620Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:goodbye#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/goodbye",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "goodbye",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "interjection",
+          "english_gloss": "a farewell said when someone is leaving",
+          "formal_hindi": {
+            "devanagari": "अलविदा",
+            "transliteration_simple": "alvida",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "गुडबाय",
+              "roman": "goodbye",
+              "kind": "english_loan",
+              "note": "Common in urban and informal speech."
+            },
+            {
+              "devanagari": "फिर मिलेंगे",
+              "roman": "phir milenge",
+              "kind": "everyday",
+              "note": "Warm everyday parting phrase meaning we will meet again."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैंने उससे अलविदा कहा और घर चला आया।",
+            "hindi_transliteration_simple": "maine usse alvida kaha aur ghar chala aaya.",
+            "english": "I said goodbye to him and came home."
+          },
+          "usage_note": "Standard formal farewell; the everyday phrase फिर मिलेंगे is often preferred in friendly conversation."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

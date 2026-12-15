@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "A75EA8F2CFCCBE5EA1EF2E26ED",
+  "headword": "cabinet",
+  "headword_norm": "cabinet",
+  "tier": 2,
+  "freq_rank": 2981,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9A5AB0E0B0816D98BC703F4C7F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "eec19b3ba38225eb5c5fbe9aeba5baae22957c55efe4d14fc7308d38021b05f8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:03:26.147Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:cabinet#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/cabinet",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "cabinet",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a piece of furniture with shelves or drawers for storing things",
+          "formal_hindi": {
+            "devanagari": "अलमारी",
+            "transliteration_simple": "almaari",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कैबिनेट",
+              "roman": "cabinet",
+              "kind": "english_loan",
+              "note": "Used for kitchen and office storage units in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अलमारी में किताबें और कागज़ रखे हैं।",
+            "hindi_transliteration_simple": "almaari mein kitaben aur kagaz rakhe hain.",
+            "english": "Books and papers are kept in the cabinet."
+          },
+          "usage_note": "Standard everyday Hindi word for storage furniture with shelves or drawers."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the group of senior ministers who advise a head of government",
+          "formal_hindi": {
+            "devanagari": "मंत्रिमंडल",
+            "transliteration_simple": "mantrimandal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मंत्रिपरिषद",
+              "transliteration_simple": "mantriparishad",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कैबिनेट",
+              "roman": "kabinet",
+              "kind": "english_loan",
+              "note": "Common in political and news contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रधानमंत्री ने मंत्रिमंडल की बैठक बुलाई।",
+            "hindi_transliteration_simple": "pradhanmantri ne mantrimandal ki baithak bulai.",
+            "english": "The prime minister called a meeting of the cabinet."
+          },
+          "usage_note": "Standard formal term for the council of senior ministers."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "79DFA895B22F8D65A3501A32B3",
+  "headword": "apply",
+  "headword_norm": "apply",
+  "tier": 2,
+  "freq_rank": 1578,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "15975C1587B8D59D2C056D97EF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "71c15713afd6a4974c1f01362e6389003ddb8ebc755c24d345550d91f9e6515e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:33:36.856Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:apply#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/apply",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "apply",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to put something to use for a particular purpose",
+          "formal_hindi": {
+            "devanagari": "प्रयोग करना",
+            "transliteration_simple": "prayog karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपयोग करना",
+              "transliteration_simple": "upyog karna",
+              "gender": null
+            },
+            {
+              "devanagari": "लगाना",
+              "transliteration_simple": "lagana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इस्तेमाल करना",
+              "roman": "istemal karna",
+              "kind": "everyday",
+              "note": "Very common in everyday speech."
+            },
+            {
+              "devanagari": "काम में लाना",
+              "roman": "kaam mein laana",
+              "kind": "everyday",
+              "note": "Common colloquial phrasing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस नियम को हर जगह प्रयोग करना चाहिए।",
+            "hindi_transliteration_simple": "is niyam ko har jagah prayog karna chahiye.",
+            "english": "This rule should be applied everywhere."
+          },
+          "usage_note": "Standard formal verb for putting something to use; common in rules, methods, and practical contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to make a formal request, as for a job or admission",
+          "formal_hindi": {
+            "devanagari": "आवेदन करना",
+            "transliteration_simple": "aavedan karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रार्थना करना",
+              "transliteration_simple": "prarthana karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अप्लाई करना",
+              "roman": "apply karna",
+              "kind": "english_loan",
+              "note": "Common in urban and informal contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने नौकरी के लिए आवेदन करना तय किया।",
+            "hindi_transliteration_simple": "usne naukri ke liye aavedan karna tay kiya.",
+            "english": "He decided to apply for the job."
+          },
+          "usage_note": "Standard formal term for submitting an application; widely used in official and educational contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

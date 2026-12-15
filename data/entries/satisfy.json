@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "9828BAA4D38528F329653F707B",
+  "headword": "satisfy",
+  "headword_norm": "satisfy",
+  "tier": 2,
+  "freq_rank": 4403,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8603BB32EF4EA95097BD6CF0E1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ea125401c8a760ae3c701963951807a78cf1fd9bcf19e2dc2ed14f5311106e85",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:29:12.689Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:satisfy#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/satisfy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "satisfy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make someone pleased or content by meeting their wishes or needs",
+          "formal_hindi": {
+            "devanagari": "संतुष्ट करना",
+            "transliteration_simple": "santusht karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तृप्त करना",
+              "transliteration_simple": "tript karna",
+              "gender": null
+            },
+            {
+              "devanagari": "तुष्ट करना",
+              "transliteration_simple": "tusht karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जी भरना",
+              "roman": "ji bharna",
+              "kind": "everyday",
+              "note": "Spoken idiom used when something fully pleases a person."
+            },
+            {
+              "devanagari": "मन भरना",
+              "roman": "man bharna",
+              "kind": "everyday",
+              "note": "Colloquial variant of the same idea, common in conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका उत्तर सुनकर शिक्षक संतुष्ट हो गए।",
+            "hindi_transliteration_simple": "uska uttar sunkar shikshak santusht ho gaye.",
+            "english": "The teacher was satisfied after hearing his answer."
+          },
+          "usage_note": "Most common everyday sense; used for people being pleased or content."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to fulfill a requirement, condition, or demand",
+          "formal_hindi": {
+            "devanagari": "पूरा करना",
+            "transliteration_simple": "pura karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संतुष्ट करना",
+              "transliteration_simple": "santusht karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पूरा उतरना",
+              "roman": "pura utarna",
+              "kind": "everyday",
+              "note": "Common spoken phrase for meeting a standard or expectation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस काम के लिए सभी शर्तें पूरी करनी होंगी।",
+            "hindi_transliteration_simple": "is kaam ke liye sabhi sharten puri karni hongi.",
+            "english": "All the conditions for this work will have to be satisfied."
+          },
+          "usage_note": "Used with requirements, conditions, criteria, and demands."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to pay what is owed or claimed",
+          "formal_hindi": {
+            "devanagari": "चुकाना",
+            "transliteration_simple": "chukana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अदा करना",
+              "transliteration_simple": "ada karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "भरना",
+              "roman": "bharna",
+              "kind": "everyday",
+              "note": "Everyday verb for paying a debt or amount due."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बैंक का सारा कर्ज चुका दिया।",
+            "hindi_transliteration_simple": "usne bank ka sara karj chuka diya.",
+            "english": "He paid off the entire bank loan."
+          },
+          "usage_note": "Formal and everyday use for settling debts, dues, or claims."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

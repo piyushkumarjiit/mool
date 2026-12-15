@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "B1C74393DE3D53E2E10DE7B3BA",
+  "headword": "mail",
+  "headword_norm": "mail",
+  "tier": 2,
+  "freq_rank": 1904,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "216E2DBCA3F1C0AC65C07B12D1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "aed158157d5edc652e840d2965af7732d5f71ae5a8bc00a947cebefafae7a463",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:45:17.896Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mail#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mail",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mail",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "letters and parcels sent through the postal service",
+          "formal_hindi": {
+            "devanagari": "डाक",
+            "transliteration_simple": "daak",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "डाक सेवा",
+              "transliteration_simple": "daak seva",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पोस्ट",
+              "roman": "post",
+              "kind": "english_loan",
+              "note": "Common in urban speech for the postal system or its items."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आज की डाक में दो पत्र और एक पार्सल आया है।",
+            "hindi_transliteration_simple": "aaj ki daak mein do patra aur ek paarsal aaya hai.",
+            "english": "Today's mail brought two letters and one parcel."
+          },
+          "usage_note": "Standard everyday term for postal mail; 'डाक सेवा' emphasizes the service itself."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the letters and packages delivered to a particular person or address",
+          "formal_hindi": {
+            "devanagari": "डाक",
+            "transliteration_simple": "daak",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पोस्ट",
+              "roman": "post",
+              "kind": "english_loan",
+              "note": "Frequently used for one's incoming letters or packages."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका नया पता देने के बाद डाक सही जगह पहुँचने लगी।",
+            "hindi_transliteration_simple": "uska naya pata dene ke baad daak sahi jagah pahunchne lagi.",
+            "english": "After giving the new address, the mail began arriving at the right place."
+          },
+          "usage_note": "Same core term as sense 1, used for the mail received by a person or address."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "E16DFD5C1E62C005C91DE227A5",
+  "headword": "shore",
+  "headword_norm": "shore",
+  "tier": 2,
+  "freq_rank": 4043,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E5E2820681879CB30E929C6C77",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8d995af48c241de3db2bfb1396f0eb2745560f3e75c07857868f5791b2f6dba1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:22:00.893Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:shore#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/shore",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "shore",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the land along the edge of a sea, lake, or other large body of water",
+          "formal_hindi": {
+            "devanagari": "तट",
+            "transliteration_simple": "tat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "किनारा",
+              "transliteration_simple": "kinara",
+              "gender": "m"
+            },
+            {
+              "devanagari": "कूल",
+              "transliteration_simple": "kool",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कगार",
+              "roman": "kagaar",
+              "kind": "everyday",
+              "note": "Common in spoken descriptions of a riverbank or raised bank."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नाव धीरे-धीरे तट की ओर बढ़ रही थी।",
+            "hindi_transliteration_simple": "naav dheere-dheere tat ki or badh rahi thi.",
+            "english": "The boat was slowly moving toward the shore."
+          },
+          "usage_note": "तट is the standard formal term for a shoreline; किनारा is equally common in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "land beside a port or harbor",
+          "formal_hindi": {
+            "devanagari": "किनारा",
+            "transliteration_simple": "kinara",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तट",
+              "transliteration_simple": "tat",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बंदरगाह किनारा",
+              "roman": "bandargah kinara",
+              "kind": "everyday",
+              "note": "Used when the shore is specifically beside a port."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "जहाज बंदरगाह के किनारे पर रुका हुआ था।",
+            "hindi_transliteration_simple": "jahaj bandargah ke kinare par ruka hua tha.",
+            "english": "The ship was stopped at the shore of the port."
+          },
+          "usage_note": "किनारा is the natural choice when referring to land near a harbor or port."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to arrive at the shore",
+          "formal_hindi": {
+            "devanagari": "तट पर पहुँचना",
+            "transliteration_simple": "tat par pahunchana",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "किनारे लगना",
+              "roman": "kinare lagna",
+              "kind": "everyday",
+              "note": "Common spoken phrase for a boat reaching the bank."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नाविक ने नाव को तट पर पहुँचाया।",
+            "hindi_transliteration_simple": "naavik ne naav ko tat par pahunchaya.",
+            "english": "The boatman brought the boat to the shore."
+          },
+          "usage_note": "The verb sense is usually expressed with a phrase such as तट पर पहुँचना rather than a single verb."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

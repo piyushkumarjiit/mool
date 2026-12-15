@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "14E7EAECBE46C822AAEE14BAD9",
+  "headword": "republic",
+  "headword_norm": "republic",
+  "tier": 2,
+  "freq_rank": 2439,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A0B00E5E682F7A7A4AFBE677C7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "bfe62d64854f990759927ba956c925380dea1d156ff9cd97cab5a240fa12d4d3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:54:03.333Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:republic#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/republic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "republic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a country whose head of state is elected and where supreme power rests with the people and their representatives, not a monarch",
+          "formal_hindi": {
+            "devanagari": "गणतंत्र",
+            "transliteration_simple": "ganatantra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गणराज्य",
+              "transliteration_simple": "ganarajya",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रजातंत्र",
+              "transliteration_simple": "prajaatantra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जम्हूरियत",
+              "roman": "jamhooriyat",
+              "kind": "everyday",
+              "note": "Common in speech and popular media, often with a broad sense of popular rule."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भारत एक लोकतांत्रिक गणतंत्र है।",
+            "hindi_transliteration_simple": "bhaarat ek loktaantrik ganatantra hai.",
+            "english": "India is a democratic republic."
+          },
+          "usage_note": "The standard formal term for a republic as a form of state; गणराज्य is an equally attested variant."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

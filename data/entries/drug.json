@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "6D0A60C1319F3C36B75B581A64",
+  "headword": "drug",
+  "headword_norm": "drug",
+  "tier": 2,
+  "freq_rank": 1380,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B4A3EA345D2BDDAD8A9A321202",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d3a9d5cc40b2f9635cfd9343a08fcc9684a530b63edca59aad0347f7353c09b5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:30:23.005Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/drug",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "drug",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a substance used to treat an illness or relieve a symptom",
+          "formal_hindi": {
+            "devanagari": "औषधि",
+            "transliteration_simple": "aushadhi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दवा",
+              "transliteration_simple": "dava",
+              "gender": "f"
+            },
+            {
+              "devanagari": "भेषज",
+              "transliteration_simple": "bheshaj",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मेडिसिन",
+              "roman": "medicine",
+              "kind": "english_loan",
+              "note": "Common in urban speech for medicine."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चिकित्सक ने उसे बुखार की औषधि दी।",
+            "hindi_transliteration_simple": "chikitsak ne use bukhar ki aushadhi di.",
+            "english": "The doctor gave him medicine for fever."
+          },
+          "usage_note": "Standard formal term for a medicinal substance; दवा is the everyday spoken word."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an illegal psychoactive substance taken for pleasure and often addictive",
+          "formal_hindi": {
+            "devanagari": "मादक द्रव्य",
+            "transliteration_simple": "maadak dravya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नशीला पदार्थ",
+              "transliteration_simple": "nasheela padarth",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ड्रग्स",
+              "roman": "drugs",
+              "kind": "english_loan",
+              "note": "Widely used in news and everyday speech for illegal drugs."
+            },
+            {
+              "devanagari": "नशा",
+              "roman": "nasha",
+              "kind": "everyday",
+              "note": "Everyday word for intoxication or a narcotic substance."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने मादक द्रव्य की तस्करी रोकी।",
+            "hindi_transliteration_simple": "pulis ne maadak dravya ki taskari roki.",
+            "english": "The police stopped the smuggling of illegal drugs."
+          },
+          "usage_note": "Used in formal and legal contexts for narcotic or illegal drugs."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+  },
+  "revision_history": []
+}

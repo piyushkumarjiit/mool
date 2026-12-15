@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "AC6815DBD8D8AB869F1224979D",
+  "headword": "loop",
+  "headword_norm": "loop",
+  "tier": 2,
+  "freq_rank": 4311,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "220E279CB817A3F7C5AB4D251E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9e8bb7dbc873d1abe77a25cc0846eef13704ca5ce175c07985964efa820d1a1f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:27:42.029Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:loop#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/loop",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "loop",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a length of rope, thread, or wire doubled over to form an opening",
+          "formal_hindi": {
+            "devanagari": "पाश",
+            "transliteration_simple": "paash",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फंदा",
+              "transliteration_simple": "phanda",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लूप",
+              "roman": "loop",
+              "kind": "english_loan",
+              "note": "Common in technical and urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रस्सी में एक पाश बनाकर उसे खूँटे पर डाल दिया।",
+            "hindi_transliteration_simple": "rassi mein ek paash banakar use khoonte par daal diya.",
+            "english": "He made a loop in the rope and put it over the peg."
+          },
+          "usage_note": "Standard formal term for a loop formed in rope or thread; फंदा is also common but can suggest a noose."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a curved shape that bends back and crosses itself",
+          "formal_hindi": {
+            "devanagari": "पाश",
+            "transliteration_simple": "paash",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "लूप",
+              "roman": "loop",
+              "kind": "english_loan",
+              "note": "Frequent in design, graphics, and everyday urban usage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चित्र में एक सुंदर पाश बनाया गया है।",
+            "hindi_transliteration_simple": "chitra mein ek sundar paash banaya gaya hai.",
+            "english": "A neat loop has been drawn in the picture."
+          },
+          "usage_note": "Used for geometric or drawn loops; the loanword लूप is very common in modern contexts."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a process or sequence that returns to its starting point and repeats",
+          "formal_hindi": {
+            "devanagari": "चक्र",
+            "transliteration_simple": "chakra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पाश",
+              "transliteration_simple": "paash",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लूप",
+              "roman": "loop",
+              "kind": "english_loan",
+              "note": "Standard in programming and technical speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह प्रक्रिया एक चक्र में चलती रहती है।",
+            "hindi_transliteration_simple": "yah prakriya ek chakra mein chalti rehti hai.",
+            "english": "This process keeps running in a loop."
+          },
+          "usage_note": "चक्र is the natural formal word for a repeating cycle; पाश is used in technical contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

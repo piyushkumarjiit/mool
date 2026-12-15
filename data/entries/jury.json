@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "D7DA406D7CE13ED4E1B16A978F",
+  "headword": "jury",
+  "headword_norm": "jury",
+  "tier": 2,
+  "freq_rank": 3007,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1865A03888699946DE4991DFE3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1547342d5ac8642de86b6f0671a99fe9de4b56a23d153a8f08a5cbb053b68360",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:04:02.847Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:jury#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/jury",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "jury",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a group of ordinary citizens sworn to hear evidence and deliver a verdict in a court case",
+          "formal_hindi": {
+            "devanagari": "जूरी",
+            "transliteration_simple": "jury",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभिनिर्णायक",
+              "transliteration_simple": "abhinirnayak",
+              "gender": "m"
+            },
+            {
+              "devanagari": "न्याय समिति",
+              "transliteration_simple": "nyay samiti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पंच",
+              "roman": "panch",
+              "kind": "everyday",
+              "note": "Traditional village-council sense; occasionally used loosely for a deciding panel."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "न्यायालय ने मुकदमे की सुनवाई के लिए जूरी नियुक्त की।",
+            "hindi_transliteration_simple": "nyayalay ne mukadme ki sunvai ke liye jury niyukt ki.",
+            "english": "The court appointed a jury to hear the case."
+          },
+          "usage_note": "The naturalized loanword जूरी is the standard courtroom term; अभिनिर्णायक and न्याय समिति appear in formal legal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a panel of judges who score competitors in a contest or competition",
+          "formal_hindi": {
+            "devanagari": "निर्णायक मंडल",
+            "transliteration_simple": "nirnayak mandal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जूरी",
+              "transliteration_simple": "jury",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पैनल",
+              "roman": "panel",
+              "kind": "english_loan",
+              "note": "Common in event announcements and media coverage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रतियोगिता के विजेताओं का चयन निर्णायक मंडल ने किया।",
+            "hindi_transliteration_simple": "pratiyogita ke vijetaon ka chayan nirnayak mandal ne kiya.",
+            "english": "The panel of judges selected the winners of the competition."
+          },
+          "usage_note": "निर्णायक मंडल is the usual formal term for contest judging; जूरी is also understood in this sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

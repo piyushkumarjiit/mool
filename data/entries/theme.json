@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "C5CC2CDE68A629781BAC435041",
+  "headword": "theme",
+  "headword_norm": "theme",
+  "tier": 2,
+  "freq_rank": 2356,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7F97D2CC1574DFC98C5B6FC3ED",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9ad49ade114ef34a401360110cd53e565e47549dc467da72364917ef5422e5a7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:52:39.560Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:theme#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/theme",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "theme",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the main subject or topic of a talk, book, or artistic work",
+          "formal_hindi": {
+            "devanagari": "प्रसंग",
+            "transliteration_simple": "prasang",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विषय",
+              "transliteration_simple": "vishay",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रकरण",
+              "transliteration_simple": "prakaran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "थीम",
+              "roman": "theme",
+              "kind": "english_loan",
+              "note": "Common in discussions of films, events, and design."
+            },
+            {
+              "devanagari": "मज़मून",
+              "roman": "mazmoon",
+              "kind": "everyday",
+              "note": "Older everyday word for the subject of a piece of writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सम्मेलन का मुख्य प्रसंग पर्यावरण संरक्षण था।",
+            "hindi_transliteration_simple": "sammelan ka mukhya prasang paryavaran sanrakshan tha.",
+            "english": "The main theme of the conference was environmental protection."
+          },
+          "usage_note": "प्रसंग is the usual formal word for the subject of a talk or work; विषय is a broader everyday alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a recurring idea or motif running through a work",
+          "formal_hindi": {
+            "devanagari": "प्रकीर्णक",
+            "transliteration_simple": "prakirnak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "थीम",
+              "roman": "theme",
+              "kind": "english_loan",
+              "note": "Frequently used for recurring motifs in music and film."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस उपन्यास में अकेलेपन का प्रकीर्णक बार-बार लौटता है।",
+            "hindi_transliteration_simple": "is upanyas mein akelepan ka prakirnak baar-baar lautata hai.",
+            "english": "The motif of loneliness recurs again and again in this novel."
+          },
+          "usage_note": "A less common but attested formal term; many speakers simply use थीम for this sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

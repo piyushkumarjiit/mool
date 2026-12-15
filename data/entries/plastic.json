@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "entry_id": "EDDAE4510B7424DA7191CBB6C7",
+  "headword": "plastic",
+  "headword_norm": "plastic",
+  "tier": 2,
+  "freq_rank": 2897,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3F10E02CB13EBA4318A6BF7D96",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "45b8ee41d7485aa7cd51eb5ca2933df0f6e8923cb434bb4a260753dccef92d22",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:02:12.828Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:plastic#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/plastic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "plastic",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a synthetic material made from polymers, used to make bottles, bags, and many everyday objects",
+          "formal_hindi": {
+            "devanagari": "प्लास्टिक",
+            "transliteration_simple": "plastic",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह बोतल प्लास्टिक की बनी है।",
+            "hindi_transliteration_simple": "yah botal plastic ki bani hai.",
+            "english": "This bottle is made of plastic."
+          },
+          "usage_note": "Established naturalized loanword and the standard Hindi term for the material."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "credit or debit cards used instead of cash",
+          "formal_hindi": {
+            "devanagari": "प्लास्टिक मनी",
+            "transliteration_simple": "plastic mani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "प्लास्टिक",
+              "roman": "plastic",
+              "kind": "everyday",
+              "note": "Often used alone in speech for card payments."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अब दुकानों में प्लास्टिक मनी से भुगतान आम हो गया है।",
+            "hindi_transliteration_simple": "ab dukano mein plastic mani se bhugtan aam ho gaya hai.",
+            "english": "Paying with plastic money has now become common in shops."
+          },
+          "usage_note": "Used for card-based payment; the shorter form 'प्लास्टिक' is common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

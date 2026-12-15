@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "5DDDE19FE1A72C92489DA55BB6",
+  "headword": "score",
+  "headword_norm": "score",
+  "tier": 2,
+  "freq_rank": 1532,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5064577A331FFBEC997A923150",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0346756da30e2e0fee354f0a2b60c1cf4136de41063d315f5d5570925ca56ab2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:32:41.005Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:score#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/score",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "score",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the total number of points or goals earned by a player or team in a game",
+          "formal_hindi": {
+            "devanagari": "अंक",
+            "transliteration_simple": "ank",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्राप्तांक",
+              "transliteration_simple": "praptank",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्कोर",
+              "roman": "score",
+              "kind": "english_loan",
+              "note": "Very common in sports commentary and casual speech."
+            },
+            {
+              "devanagari": "नंबर",
+              "roman": "number",
+              "kind": "english_loan",
+              "note": "Often used informally for points or marks."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भारतीय टीम ने मैच में अच्छा अंक बनाया।",
+            "hindi_transliteration_simple": "bharatiya team ne match mein achha ank banaya.",
+            "english": "The Indian team made a good score in the match."
+          },
+          "usage_note": "Standard formal term for points or marks earned in a game or contest."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the result or grade obtained in an examination or test",
+          "formal_hindi": {
+            "devanagari": "प्राप्तांक",
+            "transliteration_simple": "praptank",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंक",
+              "transliteration_simple": "ank",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्कोर",
+              "roman": "score",
+              "kind": "english_loan",
+              "note": "Common in informal talk about exam results."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "परीक्षा में उसका प्राप्तांक बहुत अच्छा रहा।",
+            "hindi_transliteration_simple": "pariksha mein uska praptank bahut achha raha.",
+            "english": "His score in the examination was very good."
+          },
+          "usage_note": "Used for marks or grades obtained in an exam or test."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

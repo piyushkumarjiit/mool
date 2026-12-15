@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "E66CE308DC0226A796379CA302",
+  "headword": "reject",
+  "headword_norm": "reject",
+  "tier": 2,
+  "freq_rank": 3764,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "01888198076B89A553F23F5161",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f93afcdfed9306185b081d1159646e89c2536dcf7b9442a92ce6a9de1a1f6933",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:16:33.238Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:reject#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/reject",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "reject",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to refuse to accept or approve something",
+          "formal_hindi": {
+            "devanagari": "अस्वीकार करना",
+            "transliteration_simple": "asvikar karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इनकार करना",
+              "transliteration_simple": "inkar karna",
+              "gender": null
+            },
+            {
+              "devanagari": "ख़ारिज करना",
+              "transliteration_simple": "khaarij karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिजेक्ट करना",
+              "roman": "reject karna",
+              "kind": "english_loan",
+              "note": "Common in informal urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समिति ने उसका प्रस्ताव अस्वीकार कर दिया।",
+            "hindi_transliteration_simple": "samiti ne uska prastav asvikar kar diya.",
+            "english": "The committee rejected his proposal."
+          },
+          "usage_note": "Standard formal verb for refusing or turning down a proposal, request, or application."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to refuse a romantic advance or proposal",
+          "formal_hindi": {
+            "devanagari": "अस्वीकार करना",
+            "transliteration_simple": "asvikar karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इनकार करना",
+              "transliteration_simple": "inkar karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मना करना",
+              "roman": "mana karna",
+              "kind": "everyday",
+              "note": "Everyday spoken way to say no to a request or offer."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने उसके प्रस्ताव को विनम्रता से अस्वीकार कर दिया।",
+            "hindi_transliteration_simple": "usne uske prastav ko vinamrata se asvikar kar diya.",
+            "english": "She politely rejected his proposal."
+          },
+          "usage_note": "Used for declining a personal or romantic offer; context makes the meaning clear."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a person or thing that is rejected or not accepted",
+          "formal_hindi": {
+            "devanagari": "अस्वीकृत वस्तु",
+            "transliteration_simple": "asvikrit vastu",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अस्वीकृत व्यक्ति",
+              "transliteration_simple": "asvikrit vyakti",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिजेक्ट",
+              "roman": "reject",
+              "kind": "english_loan",
+              "note": "Used informally for a rejected item or person."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह उत्पाद गुणवत्ता जाँच में अस्वीकृत वस्तु साबित हुआ।",
+            "hindi_transliteration_simple": "yah utpad gunvatta jaanch mein asvikrit vastu sabit hua.",
+            "english": "This product turned out to be a rejected item in the quality check."
+          },
+          "usage_note": "Noun use is less common than the verb; the formal phrase specifies whether a thing or a person is meant."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

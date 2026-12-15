@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "C0CA6682221AE3AAFF4E58C85C",
+  "headword": "television",
+  "headword_norm": "television",
+  "tier": 2,
+  "freq_rank": 1659,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "15A6674824788C3827E2BB4ACF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ba0061c862b2d4ddcdee11c5d95a5f45fbff97fc9898ab909d9dd12ee013430c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:41:21.536Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:television#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/television",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "television",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an electronic device with a screen for watching broadcast programmes",
+          "formal_hindi": {
+            "devanagari": "दूरदर्शन",
+            "transliteration_simple": "doordarshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टेलीविज़न",
+              "transliteration_simple": "televizan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टीवी",
+              "roman": "teevee",
+              "kind": "everyday",
+              "note": "The usual short spoken form in daily conversation."
+            },
+            {
+              "devanagari": "टेलीविजन",
+              "roman": "television",
+              "kind": "english_loan",
+              "note": "Common loanword, especially in cities."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शाम को हम सब मिलकर दूरदर्शन पर समाचार देखते हैं।",
+            "hindi_transliteration_simple": "shaam ko hum sab milkar doordarshan par samaachar dekhte hain.",
+            "english": "In the evening we all watch the news together on television."
+          },
+          "usage_note": "Standard formal term for the device; the short spoken form टीवी is far more common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the medium or industry of broadcasting programmes with pictures and sound",
+          "formal_hindi": {
+            "devanagari": "दूरदर्शन",
+            "transliteration_simple": "doordarshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "टीवी",
+              "roman": "teevee",
+              "kind": "everyday",
+              "note": "Used for the medium too, as in 'what is on TV'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दूरदर्शन ने ग्रामीण क्षेत्रों में शिक्षा का विस्तार किया है।",
+            "hindi_transliteration_simple": "doordarshan ne graameen kshetron mein shiksha ka vistaar kiya hai.",
+            "english": "Television has spread education in rural areas."
+          },
+          "usage_note": "Same formal word covers both the device and the broadcasting medium."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the programmes that are broadcast",
+          "formal_hindi": {
+            "devanagari": "दूरदर्शन कार्यक्रम",
+            "transliteration_simple": "doordarshan kaaryakram",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "टीवी",
+              "roman": "teevee",
+              "kind": "everyday",
+              "note": "Everyday shorthand, as in 'nothing good on TV tonight'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आज रात का दूरदर्शन कार्यक्रम बच्चों के लिए है।",
+            "hindi_transliteration_simple": "aaj raat ka doordarshan kaaryakram bachchon ke liye hai.",
+            "english": "Tonight's television programme is meant for children."
+          },
+          "usage_note": "Used when referring to the content rather than the set."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

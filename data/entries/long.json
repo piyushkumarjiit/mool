@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "entry_id": "FAC2D3C5E757DC7CF17915E0DD",
+  "headword": "long",
+  "headword_norm": "long",
+  "tier": 2,
+  "freq_rank": 142,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B1DDDC9F290C30774F48B3664B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "24d9bbbb2c80d0c6a135f8e36c39bcb25787db55ba77916afde57c6353be5aef",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:27:40.202Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:long#s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/long",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "long",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "measuring a great distance from one end to the other",
+          "formal_hindi": {
+            "devanagari": "लंबा",
+            "transliteration_simple": "lamba",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दीर्घ",
+              "transliteration_simple": "dirgh",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लम्बा",
+              "roman": "lamba",
+              "kind": "everyday",
+              "note": "Common spelling variant with a full consonant cluster; identical in meaning."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह रास्ता बहुत लंबा है।",
+            "hindi_transliteration_simple": "yah raasta bahut lamba hai.",
+            "english": "This road is very long."
+          },
+          "usage_note": "The everyday adjective for physical length; दीर्घ is the formal and literary equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "lasting a great amount of time",
+          "formal_hindi": {
+            "devanagari": "दीर्घ",
+            "transliteration_simple": "dirgh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लंबा",
+              "transliteration_simple": "lamba",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसकी दीर्घ यात्रा के बाद भी वह प्रसन्न था।",
+            "hindi_transliteration_simple": "uski dirgh yatra ke baad bhi vah prasann tha.",
+            "english": "He was happy even after his long journey."
+          },
+          "usage_note": "For duration, दीर्घ is preferred in formal writing, while लंबा dominates in speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "having foresight; seeing far ahead",
+          "formal_hindi": {
+            "devanagari": "दूरदर्शी",
+            "transliteration_simple": "duradarshi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दीर्घदर्शी",
+              "transliteration_simple": "dirghadarshi",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "एक दूरदर्शी नेता देश के भविष्य की सोचता है।",
+            "hindi_transliteration_simple": "ek duradarshi neta desh ke bhavishya ki sochta hai.",
+            "english": "A far-sighted leader thinks about the country's future."
+          },
+          "usage_note": "Figurative sense meaning far-sighted or visionary, common in formal prose."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

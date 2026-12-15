@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "2EAF4F98A0582DB2D7105F9B3A",
+  "headword": "angry",
+  "headword_norm": "angry",
+  "tier": 2,
+  "freq_rank": 2137,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F379740E9E8A13C797B77D4688",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e81678a00cdcc519f7f2aadba567b582362fb897879f9d9aa2b4f48f3746ebe0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:14.983Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:angry#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/angry",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "angry",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "feeling or showing anger",
+          "formal_hindi": {
+            "devanagari": "क्रोधित",
+            "transliteration_simple": "krodhit",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कुपित",
+              "transliteration_simple": "kupit",
+              "gender": null
+            },
+            {
+              "devanagari": "क्रुद्ध",
+              "transliteration_simple": "kruddh",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गुस्सा",
+              "roman": "gussa",
+              "kind": "everyday",
+              "note": "The most common spoken word for being angry."
+            },
+            {
+              "devanagari": "नाराज़",
+              "roman": "naraz",
+              "kind": "everyday",
+              "note": "Common in everyday speech for displeased or angry."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पिता अपने बेटे के व्यवहार से क्रोधित हुए।",
+            "hindi_transliteration_simple": "pita apne bete ke vyavhar se krodhit hue.",
+            "english": "The father was angry at his son's behavior."
+          },
+          "usage_note": "Standard formal adjective for feeling or showing anger; क्रोधित is the most neutral formal choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "inflamed and painful, as a wound or skin",
+          "formal_hindi": {
+            "devanagari": "प्रदाहित",
+            "transliteration_simple": "pradahit",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सूजा हुआ",
+              "transliteration_simple": "sooja hua",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लाल",
+              "roman": "laal",
+              "kind": "everyday",
+              "note": "Used for red, irritated skin in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चोट के कारण उसकी त्वचा प्रदाहित हो गई।",
+            "hindi_transliteration_simple": "chot ke karan uski tvacha pradahit ho gayi.",
+            "english": "His skin became inflamed because of the injury."
+          },
+          "usage_note": "Used for an inflamed, irritated, or painful body part; प्रदाहित is the formal medical-style term."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

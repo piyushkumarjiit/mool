@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "8C233ABF48904C4E1E0A838C88",
+  "headword": "lip",
+  "headword_norm": "lip",
+  "tier": 2,
+  "freq_rank": 3881,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1E30AABCA254307B6B16547A27",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6abdfa13d4d50aa93e90d369967abf3679992a6043e0f09143dd930028b64c8b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:18:47.017Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:lip#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/lip",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "lip",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "either of the two soft edges around the opening of the mouth",
+          "formal_hindi": {
+            "devanagari": "होंठ",
+            "transliteration_simple": "honth",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ओष्ठ",
+              "transliteration_simple": "oshth",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अधर",
+              "transliteration_simple": "adhar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ओठ",
+              "roman": "oth",
+              "kind": "everyday",
+              "note": "Common in regional speech and folk songs."
+            },
+            {
+              "devanagari": "लब",
+              "roman": "lab",
+              "kind": "everyday",
+              "note": "Frequent in poetry and literary phrasing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "ठंड के कारण उसके होंठ फट गए।",
+            "hindi_transliteration_simple": "thand ke karan uske honth phat gaye.",
+            "english": "His lips cracked because of the cold."
+          },
+          "usage_note": "The everyday standard word for the body part; ओष्ठ is the more formal or literary variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the projecting edge or rim of a container or opening",
+          "formal_hindi": {
+            "devanagari": "किनारा",
+            "transliteration_simple": "kinara",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घेरा",
+              "transliteration_simple": "ghera",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "होंठ",
+              "roman": "honth",
+              "kind": "everyday",
+              "note": "Used figuratively for the rim of a vessel, as in the lip of a cup."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बर्तन का किनारा टूटा हुआ है।",
+            "hindi_transliteration_simple": "bartan ka kinara toota hua hai.",
+            "english": "The rim of the vessel is broken."
+          },
+          "usage_note": "In everyday Hindi the body-part word होंठ is often extended figuratively to a rim; किनारा is the neutral formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

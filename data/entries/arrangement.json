@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "3BEA7B925185762E46A22E1A7F",
+  "headword": "arrangement",
+  "headword_norm": "arrangement",
+  "tier": 2,
+  "freq_rank": 4568,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "21DEA35AB61DAB3EBE3D0069CF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a5d211283ad1d336baa9c770f01c240652962811e53372d922646e2b1a21999b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:31:49.141Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:arrangement#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/arrangement",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "arrangement",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of putting things in order or the way things are organized",
+          "formal_hindi": {
+            "devanagari": "व्यवस्था",
+            "transliteration_simple": "vyavastha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रबंध",
+              "transliteration_simple": "prabandh",
+              "gender": "m"
+            },
+            {
+              "devanagari": "बंदोबस्त",
+              "transliteration_simple": "bandobast",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंतज़ाम",
+              "roman": "intzaam",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for making arrangements."
+            },
+            {
+              "devanagari": "जुगाड़",
+              "roman": "jugaad",
+              "kind": "everyday",
+              "note": "Informal, often for a makeshift or clever arrangement."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने समारोह की सारी व्यवस्था समय पर कर दी।",
+            "hindi_transliteration_simple": "usne samaroh ki saari vyavastha samay par kar di.",
+            "english": "She completed all the arrangements for the ceremony on time."
+          },
+          "usage_note": "Standard formal term for organizing or arranging something; also used for a system or setup."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a collection of items placed together in a particular way",
+          "formal_hindi": {
+            "devanagari": "विन्यास",
+            "transliteration_simple": "vinyas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "व्यवस्था",
+              "transliteration_simple": "vyavastha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सजावट",
+              "roman": "sajavat",
+              "kind": "everyday",
+              "note": "Common when referring to a decorative arrangement."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ पर फूलों का सुंदर विन्यास रखा गया है।",
+            "hindi_transliteration_simple": "mez par phoolon ka sundar vinyas rakha gaya hai.",
+            "english": "A beautiful arrangement of flowers has been placed on the table."
+          },
+          "usage_note": "Used for the layout or placement of objects, especially decorative or structured displays."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

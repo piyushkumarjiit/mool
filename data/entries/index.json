@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "6B2A1FDA866575F48A1AF415BF",
+  "headword": "index",
+  "headword_norm": "index",
+  "tier": 2,
+  "freq_rank": 2570,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E59DBD3B868276F4637976444A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dadbd66ea00db523841c2aa3954da7af80b257ec10b78b2a441c3e97f02d2255",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:09.398Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:index#s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/index",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "index",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an alphabetical list at the end of a book showing where topics appear",
+          "formal_hindi": {
+            "devanagari": "अनुक्रमणिका",
+            "transliteration_simple": "anukramanika",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सूची",
+              "transliteration_simple": "soochi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंडेक्स",
+              "roman": "index",
+              "kind": "english_loan",
+              "note": "Common in academic and publishing contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पुस्तक की अनुक्रमणिका अंत में दी गई है।",
+            "hindi_transliteration_simple": "is pustak ki anukramanika ant mein di gayi hai.",
+            "english": "The index of this book is given at the end."
+          },
+          "usage_note": "Standard formal term for a book index; सूची is a broader word for list."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a number showing the level or value of something, such as prices or performance",
+          "formal_hindi": {
+            "devanagari": "सूचकांक",
+            "transliteration_simple": "soochkank",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "इंडेक्स",
+              "roman": "index",
+              "kind": "english_loan",
+              "note": "Frequently used in finance and statistics."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "महंगाई सूचकांक इस महीने बढ़ा है।",
+            "hindi_transliteration_simple": "mehngai soochkank is maheeney badha hai.",
+            "english": "The inflation index rose this month."
+          },
+          "usage_note": "Standard term for statistical and economic indices."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the finger next to the thumb, used for pointing",
+          "formal_hindi": {
+            "devanagari": "तर्जनी",
+            "transliteration_simple": "tarjani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रादेशिनी",
+              "transliteration_simple": "pradeshini",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंडेक्स फिंगर",
+              "roman": "index finger",
+              "kind": "english_loan",
+              "note": "Common in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने तर्जनी से दिशा दिखाई।",
+            "hindi_transliteration_simple": "usne tarjani se disha dikhai.",
+            "english": "He pointed the direction with his index finger."
+          },
+          "usage_note": "तर्जनी is the standard formal term; प्रादेशिनी is a rarer synonym."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

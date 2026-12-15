@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "63E469492A9BDCB962E5F9BA4E",
+  "headword": "produce",
+  "headword_norm": "produce",
+  "tier": 2,
+  "freq_rank": 1394,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FB44466935FF9E8D96081ECEB8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d0c503ab23b9e79987c2359ed1c4ab961fe40eb67598b79fc8ad7173feb5b81d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:30:44.321Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:produce#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/produce",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "produce",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make, grow, or yield something such as crops or goods",
+          "formal_hindi": {
+            "devanagari": "उत्पादन करना",
+            "transliteration_simple": "utpadan karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उगाना",
+              "transliteration_simple": "ugana",
+              "gender": null
+            },
+            {
+              "devanagari": "उपजाना",
+              "transliteration_simple": "upjana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पैदा करना",
+              "roman": "paida karna",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for growing or making something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह क्षेत्र प्रतिवर्ष बहुत अनाज उत्पादन करता है।",
+            "hindi_transliteration_simple": "yah kshetra prativarsh bahut anaj utpadan karta hai.",
+            "english": "This region produces a lot of grain every year."
+          },
+          "usage_note": "Used for crops, goods, and general output; उगाना is more specific to growing plants."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "fresh farm products such as fruits and vegetables",
+          "formal_hindi": {
+            "devanagari": "उपज",
+            "transliteration_simple": "upaj",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फल-सब्जी",
+              "transliteration_simple": "phal-sabji",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ताज़ी सब्ज़ियाँ",
+              "roman": "taazi sabziyan",
+              "kind": "everyday",
+              "note": "Common in shops and markets for fresh vegetables."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाज़ार में ताज़ी उपज सस्ती मिल रही है।",
+            "hindi_transliteration_simple": "bazar mein taazi upaj sasti mil rahi hai.",
+            "english": "Fresh produce is selling cheaply in the market."
+          },
+          "usage_note": "As a noun, उपज is the standard formal term for farm yield or fresh produce."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

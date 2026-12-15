@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "entry_id": "A6870EBE705B2A9CE86B64C018",
+  "headword": "discover",
+  "headword_norm": "discover",
+  "tier": 2,
+  "freq_rank": 1807,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EE410050178DCC8325D08A114F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b8a6348a9fd60cbe4cccdd8c5b1c28d24276782e3be5712b495caff32f4b482e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:43:54.388Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:discover#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/discover",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "discover",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to find or learn something for the first time",
+          "formal_hindi": {
+            "devanagari": "खोज निकालना",
+            "transliteration_simple": "khoj nikalna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आविष्कार करना",
+              "transliteration_simple": "aavishkar karna",
+              "gender": null
+            },
+            {
+              "devanagari": "पता लगाना",
+              "transliteration_simple": "pata lagana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डिस्कवर करना",
+              "roman": "discover karna",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for discoveries in science or media."
+            },
+            {
+              "devanagari": "ढूँढ निकालना",
+              "roman": "dhoondh nikalna",
+              "kind": "everyday",
+              "note": "Everyday spoken form for finding something after searching."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वैज्ञानिकों ने एक नई औषधि खोज निकाली।",
+            "hindi_transliteration_simple": "vaigyanikon ne ek nayi aushadhi khoj nikali.",
+            "english": "Scientists discovered a new medicine."
+          },
+          "usage_note": "Used for finding or learning something previously unknown, especially through search or investigation."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to uncover or reveal something that was hidden",
+          "formal_hindi": {
+            "devanagari": "उजागर करना",
+            "transliteration_simple": "ujagar karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खुलासा करना",
+              "transliteration_simple": "khulasa karna",
+              "gender": null
+            },
+            {
+              "devanagari": "प्रकट करना",
+              "transliteration_simple": "prakat karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "भंडाफोड़ करना",
+              "roman": "bhandafod karna",
+              "kind": "everyday",
+              "note": "Common in news and conversation for exposing a secret or scandal."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "जाँच ने बड़े घोटाले को उजागर कर दिया।",
+            "hindi_transliteration_simple": "jaanch ne bade ghotale ko ujagar kar diya.",
+            "english": "The investigation uncovered a major scandal."
+          },
+          "usage_note": "Used when something concealed is brought to light, often in news or formal reporting."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

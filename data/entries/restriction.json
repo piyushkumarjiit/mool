@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "entry_id": "F41DB111F2D0AD27411E6A0926",
+  "headword": "restriction",
+  "headword_norm": "restriction",
+  "tier": 2,
+  "freq_rank": 4182,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "057C402DDD8CB87EB37E0E915A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "723040071421f9dc527804f2f2857af391b6c81a9dd1321440c4923b39ca6a13",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:24:55.084Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:restriction#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/restriction",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "restriction",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a rule or limit that controls what someone is allowed to do",
+          "formal_hindi": {
+            "devanagari": "पाबंदी",
+            "transliteration_simple": "paabandi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रतिबंध",
+              "transliteration_simple": "pratibandh",
+              "gender": "m"
+            },
+            {
+              "devanagari": "नियंत्रण",
+              "transliteration_simple": "niyantran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रोक",
+              "roman": "rok",
+              "kind": "everyday",
+              "note": "Common in speech for a ban or stoppage."
+            },
+            {
+              "devanagari": "अवरोध",
+              "roman": "avarodh",
+              "kind": "everyday",
+              "note": "Used for an obstacle or check."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने इस पर पाबंदी लगा दी है।",
+            "hindi_transliteration_simple": "sarkar ne is par paabandi laga di hai.",
+            "english": "The government has imposed a restriction on this."
+          },
+          "usage_note": "Standard formal term for an official or general limitation."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the act of keeping something within limits",
+          "formal_hindi": {
+            "devanagari": "नियंत्रण",
+            "transliteration_simple": "niyantran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंकुश",
+              "transliteration_simple": "ankush",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कंट्रोल",
+              "roman": "kontrol",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech."
+            },
+            {
+              "devanagari": "दबाव",
+              "roman": "dabaav",
+              "kind": "everyday",
+              "note": "Used for pressure or restraint in context."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "व्यय पर नियंत्रण रखना आवश्यक है।",
+            "hindi_transliteration_simple": "vyay par niyantran rakhna aavashyak hai.",
+            "english": "It is necessary to keep expenditure under restriction."
+          },
+          "usage_note": "Used for control or restraint over an activity."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

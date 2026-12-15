@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "D195FCBF4E7FA734E1600B3A0B",
+  "headword": "agency",
+  "headword_norm": "agency",
+  "tier": 2,
+  "freq_rank": 1373,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AC5AC56FD9F9A8A1727C51E293",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0d940247f0b5a826ed8c0e62f80bcbce9beb3d3c0ac7375ed5682f8ea32e817a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:47:55.089Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:agency#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/agency",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "agency",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an organization or business that provides a particular service",
+          "formal_hindi": {
+            "devanagari": "एजेंसी",
+            "transliteration_simple": "ejensi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभिकरण",
+              "transliteration_simple": "abhikaran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एजेन्सी",
+              "roman": "ejensi",
+              "kind": "everyday",
+              "note": "Common spelling variant in informal writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने यात्रा की बुकिंग के लिए एक एजेंसी चुनी।",
+            "hindi_transliteration_simple": "usne yatra ki booking ke liye ek ejensi chuni.",
+            "english": "She chose an agency for booking the trip."
+          },
+          "usage_note": "The naturalized loanword is the usual everyday term for a service agency; अभिकरण is a formal alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the ability of a person to act independently and make free choices",
+          "formal_hindi": {
+            "devanagari": "अभिकर्तृत्व",
+            "transliteration_simple": "abhikartritva",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कर्तृत्व",
+              "transliteration_simple": "kartritva",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्वायत्तता",
+              "roman": "svayattata",
+              "kind": "everyday",
+              "note": "Used in discussions of personal freedom and choice."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षा बच्चों में अभिकर्तृत्व की भावना विकसित करती है।",
+            "hindi_transliteration_simple": "shiksha bachchon mein abhikartritva ki bhavna vikasit karti hai.",
+            "english": "Education develops a sense of agency in children."
+          },
+          "usage_note": "Formal term for the capacity to act independently; स्वायत्तता is closer to autonomy."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

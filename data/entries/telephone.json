@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "9530BF36EFC91D116DA436AD54",
+  "headword": "telephone",
+  "headword_norm": "telephone",
+  "tier": 2,
+  "freq_rank": 3518,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D66C3F8A5AAD2E89E65640D746",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e1bfabdca43257910c69948254776b3602d8eaeac122e262f18e38a51177d691",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:12:19.302Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:telephone#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/telephone",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "telephone",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a device used to speak with someone at a distance",
+          "formal_hindi": {
+            "devanagari": "दूरभाष",
+            "transliteration_simple": "doorbhaash",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दूरध्वनि",
+              "transliteration_simple": "doordhvani",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़ोन",
+              "roman": "phone",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech."
+            },
+            {
+              "devanagari": "टेलीफ़ोन",
+              "roman": "telephone",
+              "kind": "english_loan",
+              "note": "Widely used in formal and everyday contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने दूरभाष से अपने पिता को सूचना दी।",
+            "hindi_transliteration_simple": "usne doorbhaash se apne pita ko soochna di.",
+            "english": "He informed his father by telephone."
+          },
+          "usage_note": "Standard formal term; the loanword फ़ोन is the usual spoken choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to call someone using a telephone",
+          "formal_hindi": {
+            "devanagari": "दूरभाष करना",
+            "transliteration_simple": "doorbhaash karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फ़ोन करना",
+              "roman": "phone karna",
+              "kind": "english_loan",
+              "note": "The everyday spoken expression for making a call."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया मुझे दूरभाष करें।",
+            "hindi_transliteration_simple": "kripya mujhe doorbhaash karen.",
+            "english": "Please telephone me."
+          },
+          "usage_note": "Formal verb phrase; फ़ोन करना is far more common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

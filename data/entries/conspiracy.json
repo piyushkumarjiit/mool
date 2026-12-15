@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "E54C31018071CF4E60CDF7893E",
+  "headword": "conspiracy",
+  "headword_norm": "conspiracy",
+  "tier": 2,
+  "freq_rank": 4505,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0C4D66DA76A20EC463B226D946",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fb7eeb0097a58bd61f361da4651347526e6b837a6f2ad2180e9eabafce72e88d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:30:44.250Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:conspiracy#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/conspiracy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "conspiracy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a secret plan by several people to do something harmful or unlawful",
+          "formal_hindi": {
+            "devanagari": "षड्यंत्र",
+            "transliteration_simple": "shadyantra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साज़िश",
+              "transliteration_simple": "saazish",
+              "gender": "f"
+            },
+            {
+              "devanagari": "दुरभिसंधि",
+              "transliteration_simple": "durabhisandhi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "साजिश",
+              "roman": "saajish",
+              "kind": "everyday",
+              "note": "Common spelling without the dot; widely used in speech and news."
+            },
+            {
+              "devanagari": "भीतरी चाल",
+              "roman": "bhitari chaal",
+              "kind": "everyday",
+              "note": "Colloquial phrase for a secret plot."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने बड़े षड्यंत्र का पर्दाफाश किया।",
+            "hindi_transliteration_simple": "pulis ne bade shadyantra ka pardafash kiya.",
+            "english": "The police uncovered a major conspiracy."
+          },
+          "usage_note": "Standard formal term for a secret harmful plot; साज़िश is equally common in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an agreement between two or more people to commit an illegal act in the future",
+          "formal_hindi": {
+            "devanagari": "षड्यंत्र",
+            "transliteration_simple": "shadyantra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साज़िश",
+              "transliteration_simple": "saazish",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "साजिश",
+              "roman": "saajish",
+              "kind": "everyday",
+              "note": "Everyday spelling variant used in conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों ने मिलकर चोरी की साज़िश रची।",
+            "hindi_transliteration_simple": "dono ne milkar chori ki saazish rachi.",
+            "english": "The two of them hatched a conspiracy to commit theft."
+          },
+          "usage_note": "Used for a planned illegal act; the same formal terms cover both senses."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

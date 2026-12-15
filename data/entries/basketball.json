@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "EABDB1A7FDAED4B225AA2F1CC8",
+  "headword": "basketball",
+  "headword_norm": "basketball",
+  "tier": 2,
+  "freq_rank": 2599,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7B19C471AD285314E8D03FD31F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "42cef696296a72b5fcaa823249b4a73b5f9dea249712a55bc3e12de572fe1585",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:47.409Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:basketball#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/basketball",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "basketball",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a team sport in which two opposing teams of five players try to score by putting a ball through a raised hoop",
+          "formal_hindi": {
+            "devanagari": "बास्केटबॉल",
+            "transliteration_simple": "basketbol",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बास्केट बॉल",
+              "transliteration_simple": "basket bol",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बास्केटबाल",
+              "roman": "basketbaal",
+              "kind": "everyday",
+              "note": "Common spelling variant heard in speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बास्केटबॉल में दोनों टीमों के पाँच-पाँच खिलाड़ी होते हैं।",
+            "hindi_transliteration_simple": "basketbol mein dono teamon ke paanch-paanch khiladi hote hain.",
+            "english": "In basketball, each of the two teams has five players."
+          },
+          "usage_note": "Standard naturalized loanword for the sport; the spaced spelling is also seen in formal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the ball used in this sport",
+          "formal_hindi": {
+            "devanagari": "बास्केटबॉल",
+            "transliteration_simple": "basketbol",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "बास्केटबाल",
+              "roman": "basketbaal",
+              "kind": "everyday",
+              "note": "Common spelling variant heard in speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने नया बास्केटबॉल खरीदा।",
+            "hindi_transliteration_simple": "usne naya basketbol kharida.",
+            "english": "He bought a new basketball."
+          },
+          "usage_note": "Same term as the sport; context usually makes clear whether the game or the ball is meant."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

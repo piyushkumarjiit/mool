@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "entry_id": "81F33B303F8FF91827114BDB79",
+  "headword": "chamber",
+  "headword_norm": "chamber",
+  "tier": 2,
+  "freq_rank": 3088,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DE08B122F331FFE42B915A6DEC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e68d453faa1538dcfe34c7ca7d065402e31f6133892cb781cc42c9b06062e1a1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:20.591Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:chamber#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/chamber",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "chamber",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a private room, especially a bedroom",
+          "formal_hindi": {
+            "devanagari": "शयनकक्ष",
+            "transliteration_simple": "shayankaksh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शयन-कक्ष",
+              "transliteration_simple": "shayan-kaksh",
+              "gender": "m"
+            },
+            {
+              "devanagari": "निद्रागार",
+              "transliteration_simple": "nidraagar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कमरा",
+              "roman": "kamra",
+              "kind": "everyday",
+              "note": "The ordinary spoken word for any room, including a bedroom."
+            },
+            {
+              "devanagari": "बेडरूम",
+              "roman": "bedroom",
+              "kind": "english_loan",
+              "note": "Common urban loanword for a bedroom."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने शयनकक्ष में एक नया दीपक लगाया।",
+            "hindi_transliteration_simple": "usne apne shayankaksh mein ek naya deepak lagaya.",
+            "english": "He put a new lamp in his bedroom."
+          },
+          "usage_note": "Standard formal term for a bedroom; in ordinary speech people usually say कमरा or बेडरूम."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a room or hall used for a special purpose, such as a council or assembly",
+          "formal_hindi": {
+            "devanagari": "कक्ष",
+            "transliteration_simple": "kaksh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सदन",
+              "transliteration_simple": "sadan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "मंडल",
+              "transliteration_simple": "mandal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चैंबर",
+              "roman": "chamber",
+              "kind": "english_loan",
+              "note": "Used in names of commercial or official bodies, such as a chamber of commerce."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "व्यापारियों ने नगर के कक्ष में बैठक की।",
+            "hindi_transliteration_simple": "vyapariyon ne nagar ke kaksh mein baithak ki.",
+            "english": "The traders held a meeting in the city chamber."
+          },
+          "usage_note": "कक्ष is the general formal word for a room or chamber; सदन is common for legislative houses."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

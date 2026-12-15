@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "E2B34618AA3E04A3BEB31E0067",
+  "headword": "neck",
+  "headword_norm": "neck",
+  "tier": 2,
+  "freq_rank": 2303,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "31BA1ECC7026D3A6E46C40AFC8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "87cd557d9ad8dee3022dfee6c42c73480811d48ad468482912b50e404ef47ff9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:51:35.296Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:neck#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/neck",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "neck",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the part of the body connecting the head to the trunk",
+          "formal_hindi": {
+            "devanagari": "गर्दन",
+            "transliteration_simple": "gardan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ग्रीवा",
+              "transliteration_simple": "griva",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गला",
+              "roman": "gala",
+              "kind": "everyday",
+              "note": "Common in everyday speech for the throat area."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी गर्दन में दर्द है।",
+            "hindi_transliteration_simple": "uski gardan mein dard hai.",
+            "english": "He has pain in his neck."
+          },
+          "usage_note": "Standard everyday term for the body part."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the part of a garment that fits around the neck",
+          "formal_hindi": {
+            "devanagari": "गला",
+            "transliteration_simple": "gala",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गरेबान",
+              "transliteration_simple": "garebaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कॉलर",
+              "roman": "collar",
+              "kind": "english_loan",
+              "note": "Common in urban clothing contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कमीज़ का गला मैला हो गया है।",
+            "hindi_transliteration_simple": "kameez ka gala maila ho gaya hai.",
+            "english": "The collar of the shirt has become dirty."
+          },
+          "usage_note": "Refers to the neckline or collar of a garment."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "A849ED17CD5C41F09D86BD686F",
+  "headword": "singer",
+  "headword_norm": "singer",
+  "tier": 2,
+  "freq_rank": 2853,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "05E1F17790EADA02771F153CC5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ff3d58d29505ac037e7ed145f1e8cb6f396f28519a41e4893f3ce0e67e1f1f24",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:01:18.247Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:singer#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/singer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "singer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who sings, especially as a profession",
+          "formal_hindi": {
+            "devanagari": "गायक",
+            "transliteration_simple": "gaayak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गायिका",
+              "transliteration_simple": "gaayika",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गवैया",
+              "roman": "gavaiya",
+              "kind": "everyday",
+              "note": "Common colloquial word for a singer, often in folk or informal contexts."
+            },
+            {
+              "devanagari": "सिंगर",
+              "roman": "singer",
+              "kind": "english_loan",
+              "note": "Widely used in urban and film-music contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह एक प्रसिद्ध गायक है।",
+            "hindi_transliteration_simple": "vah ek prasiddh gaayak hai.",
+            "english": "He is a famous singer."
+          },
+          "usage_note": "Use गायक for a male singer and गायिका for a female singer; गायक is the standard formal term."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

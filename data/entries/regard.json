@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "940863AA8D4D0C0FE4160D2351",
+  "headword": "regard",
+  "headword_norm": "regard",
+  "tier": 2,
+  "freq_rank": 2119,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7E007E5022539C0E01102B4197",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9058ca1c5e13aeba35939b1ad9a3b73bae2d4b82f9d720ffaee38d649362b567",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:49:05.400Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:regard#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/regard",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "regard",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "respect or esteem for someone",
+          "formal_hindi": {
+            "devanagari": "आदर",
+            "transliteration_simple": "aadar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सम्मान",
+              "transliteration_simple": "samman",
+              "gender": "m"
+            },
+            {
+              "devanagari": "इज़्ज़त",
+              "transliteration_simple": "izzat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क़दर",
+              "roman": "qadar",
+              "kind": "everyday",
+              "note": "Very common in speech for valuing someone."
+            },
+            {
+              "devanagari": "रिस्पेक्ट",
+              "roman": "respect",
+              "kind": "english_loan",
+              "note": "Casual urban borrowing from English."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हम अपने शिक्षकों का बहुत आदर करते हैं।",
+            "hindi_transliteration_simple": "ham apne shikshakon ka bahut aadar karte hain.",
+            "english": "We hold our teachers in great regard."
+          },
+          "usage_note": "The everyday sense of esteem; आदर is the standard formal choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular point or detail of something",
+          "formal_hindi": {
+            "devanagari": "पहलू",
+            "transliteration_simple": "pahlu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पक्ष",
+              "transliteration_simple": "paksh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाबत",
+              "roman": "baabat",
+              "kind": "everyday",
+              "note": "Common in phrases like 'is baabat' meaning in this regard."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पहलू पर हमें और विचार करना चाहिए।",
+            "hindi_transliteration_simple": "is pahlu par hamein aur vichar karna chahiye.",
+            "english": "We should think more on this regard."
+          },
+          "usage_note": "Used in phrases like 'in this regard' for an aspect or point."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

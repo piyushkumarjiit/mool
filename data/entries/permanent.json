@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "1393757C82972FD9D0FDA08ECA",
+  "headword": "permanent",
+  "headword_norm": "permanent",
+  "tier": 2,
+  "freq_rank": 2579,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "57AD7D1AC8DCBDDC7A82F94B36",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4377f58f6006c571ec797194dbad680cd990a01f5172d38f6a824ee1896a24a0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:56:17.912Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:permanent#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/permanent",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "permanent",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "lasting for an indefinitely long time; not temporary",
+          "formal_hindi": {
+            "devanagari": "स्थायी",
+            "transliteration_simple": "sthayi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्थाई",
+              "transliteration_simple": "sthai",
+              "gender": null
+            },
+            {
+              "devanagari": "अमिट",
+              "transliteration_simple": "amit",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "परमानेंट",
+              "roman": "parmanent",
+              "kind": "english_loan",
+              "note": "Common in everyday speech, especially for jobs and addresses."
+            },
+            {
+              "devanagari": "इस्तमरारी",
+              "roman": "istamrari",
+              "kind": "everyday",
+              "note": "Older formal register, still heard in administrative contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे कंपनी में स्थायी नौकरी मिल गई है।",
+            "hindi_transliteration_simple": "use kampani mein sthayi naukri mil gayi hai.",
+            "english": "He has got a permanent job at the company."
+          },
+          "usage_note": "The standard formal adjective for lasting or non-temporary status; स्थाई is a common variant spelling."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a chemical hair treatment that curls or straightens hair for several weeks",
+          "formal_hindi": {
+            "devanagari": "परमानेंट",
+            "transliteration_simple": "parmanent",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने सैलून में बालों का परमानेंट करवाया।",
+            "hindi_transliteration_simple": "usne sailoon mein baalon ka parmanent karwaya.",
+            "english": "She got a hair perm done at the salon."
+          },
+          "usage_note": "Naturalized loanword used for the hair treatment; no attested non-loan Hindi term is in common use."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

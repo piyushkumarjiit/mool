@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "5B143E27C7CE5B9F3F7E0FAF73",
+  "headword": "educational",
+  "headword_norm": "educational",
+  "tier": 2,
+  "freq_rank": 2425,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DE92CA6C24045A23A2614BB71F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0cce8ec9c56c628d125b68220729d73e848c150c47b49d1d4a29f655e320aee9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:53:20.510Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:educational#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/educational",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "educational",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to education or the process of teaching and learning",
+          "formal_hindi": {
+            "devanagari": "शैक्षिक",
+            "transliteration_simple": "shaikshik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शिक्षात्मक",
+              "transliteration_simple": "shikshaatmak",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एजुकेशनल",
+              "roman": "educational",
+              "kind": "english_loan",
+              "note": "Common in informal speech, especially for media or events."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह पुस्तक बच्चों के लिए बहुत शैक्षिक है।",
+            "hindi_transliteration_simple": "yah pustak bachchon ke liye bahut shaikshik hai.",
+            "english": "This book is very educational for children."
+          },
+          "usage_note": "Standard adjective for anything related to education."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "instructive or informative, helping to teach something",
+          "formal_hindi": {
+            "devanagari": "ज्ञानात्मक",
+            "transliteration_simple": "gyaanaatmak",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसका भाषण ज्ञानात्मक था और सभी ने ध्यान से सुना।",
+            "hindi_transliteration_simple": "uska bhaashan gyaanaatmak tha aur sabhi ne dhyaan se suna.",
+            "english": "His speech was educational and everyone listened attentively."
+          },
+          "usage_note": "Used for experiences or content that impart knowledge."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

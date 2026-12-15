@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "entry_id": "8801B70CF99869445896D00161",
+  "headword": "investigation",
+  "headword_norm": "investigation",
+  "tier": 2,
+  "freq_rank": 1784,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1BB326A65385F4F7123747E7DC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8bb2049ce8b4178d2ef34bf47d177eeb3740935582882f21f8a58df9a66a5433",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T01:43:12.051Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:investigation#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/investigation",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "investigation",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a careful inquiry or examination to find out the facts about something",
+          "formal_hindi": {
+            "devanagari": "जाँच",
+            "transliteration_simple": "jaanch",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अन्वेषण",
+              "transliteration_simple": "anveshan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अनुसंधान",
+              "transliteration_simple": "anusandhan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "छानबीन",
+              "roman": "chhaanbeen",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a thorough check."
+            },
+            {
+              "devanagari": "जाँच-पड़ताल",
+              "roman": "jaanch-padtal",
+              "kind": "everyday",
+              "note": "Frequently used in news and conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने इस मामले की गहन जाँच शुरू की।",
+            "hindi_transliteration_simple": "pulis ne is maamle ki gahan jaanch shuru ki.",
+            "english": "The police began a thorough investigation of this case."
+          },
+          "usage_note": "The most general everyday term for an official or informal inquiry; अन्वेषण and अनुसंधान are more formal and often suggest research."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

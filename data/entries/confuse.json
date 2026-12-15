@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "75131608CCC5EFD3F9A773E5D4",
+  "headword": "confuse",
+  "headword_norm": "confuse",
+  "tier": 2,
+  "freq_rank": 3093,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FE006AC1D332F6D9885EF9DC1B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d129b44b240b7e52b74659c2ca63a73a48ab3e6b90664a576ae3317b17d9668b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T02:05:21.526Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:confuse#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/confuse",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "confuse",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make someone unable to think clearly or understand something",
+          "formal_hindi": {
+            "devanagari": "भ्रमित करना",
+            "transliteration_simple": "bhramit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चकराना",
+              "transliteration_simple": "chakrana",
+              "gender": null
+            },
+            {
+              "devanagari": "उलझन में डालना",
+              "transliteration_simple": "ulajhan mein dalna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कन्फ्यूज़ करना",
+              "roman": "confuse karna",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially among younger speakers."
+            },
+            {
+              "devanagari": "घबराना",
+              "roman": "ghabrana",
+              "kind": "everyday",
+              "note": "Used when someone is made anxious or flustered."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस प्रश्न ने विद्यार्थी को भ्रमित कर दिया।",
+            "hindi_transliteration_simple": "is prashn ne vidyarthi ko bhramit kar diya.",
+            "english": "This question confused the student."
+          },
+          "usage_note": "Standard formal verb for causing mental bewilderment; 'चकराना' is a more colloquial alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to mistake one thing for another or mix two things up",
+          "formal_hindi": {
+            "devanagari": "भ्रम होना",
+            "transliteration_simple": "bhram hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंतर न कर पाना",
+              "transliteration_simple": "antar na kar pana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मिला देना",
+              "roman": "mila dena",
+              "kind": "everyday",
+              "note": "Everyday phrasing for mixing up two things."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने दोनों नामों में भ्रम हो गया।",
+            "hindi_transliteration_simple": "usne donon namon mein bhram ho gaya.",
+            "english": "He confused the two names."
+          },
+          "usage_note": "Used when someone fails to distinguish between two similar things."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}
