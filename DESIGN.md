@@ -23,7 +23,7 @@ Theme mode defaults to `"system"` and resolves via `resolveThemeMode(themePrefer
 
 ## Colors
 
-All color tokens are defined in `app/src/theme/tokens.ts` (`LIGHT_COLORS` and `DARK_COLORS`) and consumed via `usePreferences().theme.colors`.
+All color tokens are defined in `app/src/theme/tokens.ts` (`LIGHT_COLORS` and `DARK_COLORS`) and consumed via `usePreferences().theme.colors`. The app-icon and overlay values below are the only exceptions: they are not theme tokens and are not available on `theme.colors`.
 
 - **Primary (`#0b6b4f` light / `#5ee0a8` dark):** Primary buttons, active tab tint, active segment/chip text, and primary links. Paired with `onPrimary` (`#ffffff` light / `#052e1d` dark) and `primarySoft` (`#dff1e8` light / `#163b2e` dark).
 - **Hindi (`#9f1239` light / `#fda4af` dark):** Devanagari dictionary answers and Hindi reverse-search results. Paired with `hindiSoft` (`#fbe4e9` light / `#3b1a22` dark).
@@ -31,14 +31,16 @@ All color tokens are defined in `app/src/theme/tokens.ts` (`LIGHT_COLORS` and `D
 - **Text hierarchy:** `text` (`#1c1917` / `#f5efe8`) for primary copy, `text2` (`#57534e` / `#b8aea5`) for subtitles, eyebrows, and metadata, `text3` (`#78716c` / `#8f857c`) for placeholders, inactive tab icons, and chevrons.
 - **Borders & Inputs:** `border` and `hairline` (`#e5dfd6` / `#3a332d`) for card strokes and row dividers; `fieldBorder` (`#8a8178` / `#7d736a`) for text-input outlines.
 - **Status:** `warn` (`#9a3412` / `#fdba74`) with `warnSoft` (`#ffedd5` / `#3b1f0f`), `ok` (`#166534` / `#86efac`) with `okSoft` (`#dcfce7` / `#14331f`), and `danger` (`#b42318` / `#ff8a80`) for destructive actions and validation errors.
-- **App Icon & Overlay:** `marigold` (`#f59e0b`) and `espresso` (`#1c1917`) for the launcher icon across both light and dark OS drawers; `scrim` (`rgba(0,0,0,0.45)`) for modal backdrops.
+- **App Icon & Overlay (not theme tokens):** marigold (`#f59e0b`) and espresso (`#1c1917`) are icon asset constants for the launcher icon across both light and dark OS drawers (marigold is `android.adaptiveIcon.backgroundColor` in `app/app.json`; both are baked into `app/assets/icon.png`). The scrim (`rgba(0,0,0,0.45)`) is a component-local backdrop value set inline in `ReviewerSignInModal` and `ManageReviewersScreen` for modal backdrops.
 
 ```yaml
-colors:
-  primary: "#0b6b4f"
+iconAssets:
   marigold: "#f59e0b"
   espresso: "#1c1917"
+componentLocal:
   scrim: "rgba(0,0,0,0.45)"
+colors:
+  primary: "#0b6b4f"
   light:
     bg: "#fbf8f3"
     surface: "#ffffff"
@@ -193,7 +195,7 @@ spacing:
 
 ## Elevation & Depth
 
-Mool is flat and surface-driven: hierarchy comes from `bg` → `surface` / `surface2` contrast and `1px` `hairline` / `border` strokes (`StyleSheet.hairlineWidth` in dense diff tables), not drop shadows. Modal bottom sheets (`ReviewerSignInModal`, `ManageReviewersScreen`) separate from the underlying screen with a `scrim` (`rgba(0,0,0,0.45)`) backdrop and a `1px` top border.
+Mool is flat and surface-driven: hierarchy comes from `bg` → `surface` / `surface2` contrast and `1px` `hairline` / `border` strokes (`StyleSheet.hairlineWidth` in dense diff tables), not drop shadows. Modal bottom sheets (`ReviewerSignInModal`, `ManageReviewersScreen`) separate from the underlying screen with a component-local scrim (`rgba(0,0,0,0.45)`) backdrop and a `1px` top border.
 
 ## Shapes
 
@@ -242,7 +244,7 @@ Component patterns are implemented in `app/src/app/` and `app/src/components/`:
   - Plain-text eyebrows (`11px`, `600`, `letterSpacing: 0.8`, `text2`): `FORMAL HINDI` or `FORMAL HINDI · CSTT STANDARD` (no icons).
 - **Empty States, Sheets & Toasts:**
   - Empty states: centered (`padding: 20–24px`, `gap: 10–12px`), bold heading (`18–20px`), `text2` body (`14px`, `lineHeight: 20`), and primary CTA (`Browse all words`) when actionable.
-  - Bottom sheets (`ReviewerSignInModal`, `ManageReviewersScreen`): `scrim` backdrop, `surface` sheet with `RADII.lg` (`16px`) top corners, `36×4px` grab handle, `16px` padding (`24px` bottom).
+  - Bottom sheets (`ReviewerSignInModal`, `ManageReviewersScreen`): component-local scrim (`rgba(0,0,0,0.45)`) backdrop, `surface` sheet with `RADII.lg` (`16px`) top corners, `36×4px` grab handle, `16px` padding (`24px` bottom).
   - Floating toast / Undo bar: `text` background, `bg` text (`13px`), `accessibilityLiveRegion="polite"`.
 
 ```yaml
@@ -289,7 +291,7 @@ components:
 
 ## Do's and Don'ts
 
-- Do pull all colors, fonts, spacing, and radii from `app/src/theme/tokens.ts` via `usePreferences().theme`; never hardcode hex values in screen components.
+- Do pull all colors, fonts, spacing, and radii from `app/src/theme/tokens.ts` via `usePreferences().theme`; never hardcode hex values in screen components. The only approved literal color is the modal scrim (`rgba(0,0,0,0.45)`).
 - Do use `devanagariLineHeight(fontSize)` (`1.55` ratio) and `NotoSansDevanagari` for every Hindi string, and keep Devanagari at `>= 15px` (`>= 17px` in lists).
 - Do keep reader-facing Settings and Word screens calm and uncluttered (no promotional badges, no webviews, no unrequested icons on eyebrows).
 - Don't add a new theme, change palette hex values, or mix sharp and rounded corners in the same card group.
