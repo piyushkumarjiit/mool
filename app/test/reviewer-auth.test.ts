@@ -384,7 +384,7 @@ describe("PR 20a UI screens", () => {
     const html = renderSettings(fetchFn);
     expect(html).toContain("Signed in as Sunita K.");
     expect(html).toContain("@sunita · Reviewer");
-    expect(html).not.toContain("Review feedback");
+    expect(html).toContain("Review feedback");
     expect(html).toContain("Sign out of reviewing");
     expect(html).not.toContain("Manage reviewers");
     expect(html).not.toContain("Reviewer sign-in");
