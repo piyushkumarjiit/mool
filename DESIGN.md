@@ -85,7 +85,7 @@ colors:
 
 ## Typography
 
-Mool pairs the OS system sans-serif for Latin UI copy with bundled **Noto Sans Devanagari** (`app/assets/fonts/NotoSansDevanagari-{Regular,SemiBold,Bold}.ttf`, SIL OFL 1.1) for all Hindi script, plus `monospace` for one-time invite codes. Two shipped surfaces render Devanagari in the system font instead (see the exceptions below).
+Mool pairs the OS system sans-serif for Latin UI copy with bundled **Noto Sans Devanagari** (`app/assets/fonts/NotoSansDevanagari-{Regular,SemiBold,Bold}.ttf`, SIL OFL 1.1) for all Hindi script, plus `monospace` for one-time invite codes. Three shipped surfaces depart from the Devanagari rules below (see the approved exceptions).
 
 ### Devanagari Typography Rules
 
@@ -100,9 +100,10 @@ Mool pairs the OS system sans-serif for Latin UI copy with bundled **Noto Sans D
   - `17px` (`lineHeight: 26.35px`, SemiBold): List row Hindi previews (`SearchScreen` results, `SavedRecentScreen`, `all-words`). Minimum size for general reading/list Devanagari.
   - `15px` (`lineHeight: 23.25px`, system font, weight `400` before / `600` after): Compact reviewer diff cells (`ReviewScreen`). Smallest standalone Devanagari text element in the app.
 - **Approved exceptions (shipped as-is):**
-  - Reviewer diff cells (`ReviewScreen` `diffBefore` / `diffAfter`) show mixed-script field values at `15px` with `devanagariLineHeight(15)` but no `fontFamily` (system font) and no `accessibilityLanguage`.
-  - The Word of the Day card (`SearchScreen`) renders the inline also-heard word inside a `13px` `text2` system-font sentence ("The formal word for everyday …") with no Noto family and no Devanagari line height; the inline span sets `accessibilityLanguage="hi-IN"`.
-- **Screen reader language:** Set `accessibilityLanguage="hi-IN"` on dedicated Devanagari `<Text>` elements and inline Devanagari spans.
+  - The in-app header mark `मू` (`app/src/components/SearchScreen.tsx:41-43`) is a `16px` `NotoSansDevanagari-Bold` `<Text>` in `onPrimary` on a `primary` tile, with no `lineHeight` (no `devanagariLineHeight`) and no `accessibilityLanguage`.
+  - Reviewer diff cells (`ReviewScreen` `diffBefore` / `diffAfter`, `app/src/components/ReviewScreen.tsx:509-524`, styles at `:827-828`) show mixed-script field values at `15px` with `devanagariLineHeight(15)` but no `fontFamily` (system font) and no `accessibilityLanguage`.
+  - The Word of the Day card (`SearchScreen`, `app/src/components/SearchScreen.tsx:98-104`) renders the inline also-heard word inside a `13px` `text2` system-font sentence ("The formal word for everyday …") with no Noto family and no Devanagari line height; the inline span sets `accessibilityLanguage="hi-IN"`.
+- **Screen reader language:** Set `accessibilityLanguage="hi-IN"` on dedicated Devanagari `<Text>` elements and inline Devanagari spans (header mark and reviewer diff cells excepted).
 
 ```yaml
 typography:
@@ -302,12 +303,12 @@ components:
   - Set `accessibilityRole` (`button`, `header`, `tab`) and `accessibilityState` (`disabled`, `selected`) on interactive elements.
   - Provide `accessibilityLabel` on all icon-only buttons (`Back`, `Close`, `Clear search`, `Dismiss`).
   - Use `accessibilityLiveRegion="polite"` on dynamic errors, notices, toasts, and undo bars.
-  - Set `accessibilityViewIsModal` on modal bottom sheets and `accessibilityLanguage="hi-IN"` on dedicated Devanagari text (reviewer diff cells excepted).
+  - Set `accessibilityViewIsModal` on modal bottom sheets and `accessibilityLanguage="hi-IN"` on dedicated Devanagari text (header mark and reviewer diff cells excepted).
 
 ## Do's and Don'ts
 
 - Do pull all colors, fonts, spacing, and radii from `app/src/theme/tokens.ts` via `usePreferences().theme`; never hardcode hex values in screen components. The only approved literal color is the modal scrim (`rgba(0,0,0,0.45)`).
-- Do use `devanagariLineHeight(fontSize)` (`1.55` ratio) and `NotoSansDevanagari` for dedicated Hindi text, and keep it at `>= 15px` (`>= 17px` in lists); the reviewer diff cells and the inline Word of the Day sentence are the approved exceptions listed under Typography.
+- Do use `devanagariLineHeight(fontSize)` (`1.55` ratio) and `NotoSansDevanagari` for dedicated Hindi text, and keep it at `>= 15px` (`>= 17px` in lists); the header mark, the reviewer diff cells, and the inline Word of the Day sentence are the approved exceptions listed under Typography.
 - Do keep reader-facing Settings and Word screens calm and uncluttered (no promotional badges, no webviews, no unrequested icons on eyebrows).
 - Don't add a new theme, change palette hex values, or mix sharp and rounded corners in the same card group.
 - Don't distinguish expired vs. already-used vs. unknown invite codes in UI error copy.
