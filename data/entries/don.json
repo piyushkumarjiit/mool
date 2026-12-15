@@ -10,7 +10,7 @@
     "revision_id": "3BC2D3CDDF46C095C3E7329D9F",
     "revision_number": 1,
     "parent_revision_id": null,
-    "content_sha256": "140f75b0fc43001242ace7744d9c3b606d99c25215727118a2e9fa98c39c5149",
+    "content_sha256": "c541da31c3e5027d9b9cb69822776d3b6ea750c8413afbd6cdf5dc06ec0d3aab",
     "licence_spdx": "CC-BY-SA-4.0",
     "author_type": "ai_seed",
     "author_handle": null,
@@ -28,7 +28,7 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:don#s1",
+        "source_ref": "iitb-hwn:don#s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
@@ -44,6 +44,31 @@
         {
           "sense_id": "s1",
           "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to put on (clothing or equipment)",
+          "formal_hindi": {
+            "devanagari": "पहनना",
+            "transliteration_simple": "pahanna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "धारण करना",
+              "transliteration_simple": "dhaaran karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "सर्दी में वह भारी कोट पहनना नहीं भूलता।",
+            "hindi_transliteration_simple": "sardi mein vah bhaari coat pahanna nahin bhoolta.",
+            "english": "In winter he never forgets to don a heavy coat."
+          },
+          "usage_note": "Formal or literary English verb; everyday Hindi simply uses the ordinary verb for wearing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
           "pos": "noun",
           "english_gloss": "a powerful mafia boss or crime leader",
           "formal_hindi": {
@@ -68,8 +93,8 @@
           "usage_note": "Established naturalized loanword used for crime bosses in news and films."
         },
         {
-          "sense_id": "s2",
-          "sense_order": 2,
+          "sense_id": "s3",
+          "sense_order": 3,
           "pos": "noun",
           "english_gloss": "a senior university teacher, especially at Oxford or Cambridge",
           "formal_hindi": {
@@ -103,7 +128,7 @@
       "usage_note": "In Hindi, the crime-boss sense is the dominant everyday use; the academic sense appears mainly in English-medium contexts."
     },
     "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
   },
   "revision_history": []
 }

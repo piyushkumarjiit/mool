@@ -10,7 +10,7 @@
     "revision_id": "9A5AB0E0B0816D98BC703F4C7F",
     "revision_number": 1,
     "parent_revision_id": null,
-    "content_sha256": "b9e565a516c0ebc0194336c9e91a39da3993907ba59cc785b0776c27cd736e3f",
+    "content_sha256": "eec19b3ba38225eb5c5fbe9aeba5baae22957c55efe4d14fc7308d38021b05f8",
     "licence_spdx": "CC-BY-SA-4.0",
     "author_type": "ai_seed",
     "author_handle": null,
@@ -28,7 +28,7 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:cabinet#s1,s2",
+        "source_ref": "iitb-hwn:cabinet#s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
@@ -47,18 +47,25 @@
           "pos": "noun",
           "english_gloss": "a piece of furniture with shelves or drawers for storing things",
           "formal_hindi": {
-            "devanagari": "कैबिनेट",
-            "transliteration_simple": "kabinet",
-            "gender": "m"
+            "devanagari": "अलमारी",
+            "transliteration_simple": "almaari",
+            "gender": "f"
           },
           "alt_formal_hindi": [],
-          "also_heard": [],
+          "also_heard": [
+            {
+              "devanagari": "कैबिनेट",
+              "roman": "cabinet",
+              "kind": "english_loan",
+              "note": "Used for kitchen and office storage units in urban speech."
+            }
+          ],
           "example": {
-            "hindi_devanagari": "कैबिनेट में किताबें और कागज़ रखे हैं।",
-            "hindi_transliteration_simple": "kabinet mein kitaben aur kagaz rakhe hain.",
+            "hindi_devanagari": "अलमारी में किताबें और कागज़ रखे हैं।",
+            "hindi_transliteration_simple": "almaari mein kitaben aur kagaz rakhe hain.",
             "english": "Books and papers are kept in the cabinet."
           },
-          "usage_note": "Naturalized loanword commonly used for storage furniture."
+          "usage_note": "Standard everyday Hindi word for storage furniture with shelves or drawers."
         },
         {
           "sense_id": "s2",
@@ -95,7 +102,7 @@
       ]
     },
     "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
   },
   "revision_history": []
 }

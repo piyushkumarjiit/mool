@@ -10,7 +10,7 @@
     "revision_id": "5312D9160AB7B6D1646147D021",
     "revision_number": 1,
     "parent_revision_id": null,
-    "content_sha256": "1c5eea3c7817aee9840d5624a61491a9a7d4843cfa86db9e4639104ccb34e4bd",
+    "content_sha256": "8a1ddcc45237255c8de1660c5e567f8791d1601ebcd4176d37764f932c2809ff",
     "licence_spdx": "CC-BY-SA-4.0",
     "author_type": "ai_seed",
     "author_handle": null,
@@ -28,7 +28,7 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:dumb#s1,s2,s3",
+        "source_ref": "iitb-hwn:dumb#s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
@@ -44,6 +44,38 @@
         {
           "sense_id": "s1",
           "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "stupid; lacking intelligence or good sense",
+          "formal_hindi": {
+            "devanagari": "मूर्ख",
+            "transliteration_simple": "moorkh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नासमझ",
+              "transliteration_simple": "naasamajh",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बेवकूफ़",
+              "roman": "bevakoof",
+              "kind": "everyday",
+              "note": "Very common spoken word for a foolish person or act."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "ऐसा मूर्ख सवाल मत पूछो।",
+            "hindi_transliteration_simple": "aisa moorkh savaal mat poochho.",
+            "english": "Don't ask such a dumb question."
+          },
+          "usage_note": "Informal and can sound rude when said directly to someone."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
           "pos": "adjective",
           "english_gloss": "unable to speak; lacking the power of speech",
           "formal_hindi": {
@@ -76,70 +108,12 @@
             "hindi_transliteration_simple": "vah janm se goonga hai, par sanketon se sab samajh leta hai.",
             "english": "He has been unable to speak since birth, but he understands everything through signs."
           },
-          "usage_note": "Standard adjective for a person who cannot speak; use with care as it can sound blunt in direct address."
-        },
-        {
-          "sense_id": "s2",
-          "sense_order": 2,
-          "pos": "adjective",
-          "english_gloss": "not talkative; taciturn or unwilling to speak",
-          "formal_hindi": {
-            "devanagari": "अबोल",
-            "transliteration_simple": "abol",
-            "gender": null
-          },
-          "alt_formal_hindi": [
-            {
-              "devanagari": "अनबोला",
-              "transliteration_simple": "anbola",
-              "gender": null
-            }
-          ],
-          "also_heard": [
-            {
-              "devanagari": "चुपचाप",
-              "roman": "chupchaap",
-              "kind": "everyday",
-              "note": "Everyday word for staying quiet rather than speaking."
-            }
-          ],
-          "example": {
-            "hindi_devanagari": "आजकल वह बहुत अबोल रहता है और किसी से बात नहीं करता।",
-            "hindi_transliteration_simple": "aajkal vah bahut abol rahta hai aur kisi se baat nahin karta.",
-            "english": "These days he stays very taciturn and does not talk to anyone."
-          },
-          "usage_note": "Used for a quiet, reserved person; softer than the literal sense of s1."
-        },
-        {
-          "sense_id": "s3",
-          "sense_order": 3,
-          "pos": "adjective",
-          "english_gloss": "having no voice or say in how things are run",
-          "formal_hindi": {
-            "devanagari": "निर्वाक्य",
-            "transliteration_simple": "nirvaaky",
-            "gender": null
-          },
-          "alt_formal_hindi": [],
-          "also_heard": [
-            {
-              "devanagari": "बेज़ुबान",
-              "roman": "bezubaan",
-              "kind": "everyday",
-              "note": "Spoken form meaning voiceless or powerless to speak up."
-            }
-          ],
-          "example": {
-            "hindi_devanagari": "इस समिति में आम सदस्य निर्वाक्य हैं और उनकी राय सुनी नहीं जाती।",
-            "hindi_transliteration_simple": "is samiti mein aam sadasy nirvaaky hain aur unki raay suni nahin jaati.",
-            "english": "In this committee ordinary members have no voice and their opinion is not heard."
-          },
-          "usage_note": "Figurative use for someone without influence or a say; common in discussion of rights and representation."
+          "usage_note": "Dated and often offensive in English for a person who cannot speak; prefer 'mute' or 'speech-impaired'."
         }
       ]
     },
     "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
   },
   "revision_history": []
 }
