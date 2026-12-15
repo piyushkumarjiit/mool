@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "C67BCF946E5962CD5755165B85",
+  "headword": "stay",
+  "headword_norm": "stay",
+  "tier": 1,
+  "freq_rank": 447,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F3151129CCE37EE356FC65A1A4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fd37404fe0cfbd87db325316bf5b566e6c2fd081de5853e0b4462e4ccedb860d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:03.105Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:stay#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/stay",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "stay",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to remain in a place for a period of time",
+          "formal_hindi": {
+            "devanagari": "ठहरना",
+            "transliteration_simple": "thaharna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टिकना",
+              "transliteration_simple": "tikna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रुकना",
+              "roman": "rukna",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for staying or stopping somewhere."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हम दो दिन के लिए होटल में ठहरेंगे।",
+            "hindi_transliteration_simple": "ham do din ke liye hotel mein thahrenge.",
+            "english": "We will stay at the hotel for two days."
+          },
+          "usage_note": "Standard verb for lodging or remaining somewhere for a limited time."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to continue to be in a particular state or condition",
+          "formal_hindi": {
+            "devanagari": "बना रहना",
+            "transliteration_simple": "bana rahna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रहना",
+              "transliteration_simple": "rahna",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "मौसम अभी भी ठंडा बना हुआ है।",
+            "hindi_transliteration_simple": "mausam abhi bhi thanda bana hua hai.",
+            "english": "The weather is still staying cold."
+          },
+          "usage_note": "Used for continuing in a state, often with 'bana rahna' or 'rahna'."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

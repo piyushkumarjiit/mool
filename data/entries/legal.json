@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "BB9FED44BCEB08CAD5DF0A7BD2",
+  "headword": "legal",
+  "headword_norm": "legal",
+  "tier": 1,
+  "freq_rank": 841,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BB8427A3E5847B31556EEF9F56",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8b62f7adecd4b78071b9d46c5231a027f52f7d5b428fdbf6d203eca68a0b6788",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:03:02.033Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:legal#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/legal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "legal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the law or to lawyers",
+          "formal_hindi": {
+            "devanagari": "क़ानूनी",
+            "transliteration_simple": "qanooni",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विधिक",
+              "transliteration_simple": "vidhik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लीगल",
+              "roman": "legal",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially in legal and business contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने क़ानूनी सलाह के लिए वकील से बात की।",
+            "hindi_transliteration_simple": "usne qanooni salah ke liye vakeel se baat ki.",
+            "english": "He spoke to a lawyer for legal advice."
+          },
+          "usage_note": "Standard adjective for matters concerning law or lawyers."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "permitted or required by law; lawful",
+          "formal_hindi": {
+            "devanagari": "वैध",
+            "transliteration_simple": "vaidh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विधिमान्य",
+              "transliteration_simple": "vidhimany",
+              "gender": null
+            },
+            {
+              "devanagari": "जायज़",
+              "transliteration_simple": "jaayaz",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लीगल",
+              "roman": "legal",
+              "kind": "english_loan",
+              "note": "Often used informally to mean officially allowed."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह सौदा क़ानून के अनुसार वैध है।",
+            "hindi_transliteration_simple": "yah sauda qanoon ke anusaar vaidh hai.",
+            "english": "This deal is legal under the law."
+          },
+          "usage_note": "Use for something allowed or valid under the law."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

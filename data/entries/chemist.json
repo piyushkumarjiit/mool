@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "entry_id": "6844834A2C98CAEFEEFD3144FE",
+  "headword": "chemist",
+  "headword_norm": "chemist",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B16A7A57D3394D50E000EB74FE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "39fb6ccae864b7a95ac8ea6617e14b8fe2ab2c586cdb7c9089362e9fe9192cfe",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:43:47.789Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:chemist#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/chemist",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "chemist",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who prepares and sells medicines; a pharmacist",
+          "formal_hindi": {
+            "devanagari": "औषध-विक्रेता",
+            "transliteration_simple": "aushadh-vikreta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दवा विक्रेता",
+              "transliteration_simple": "dava vikreta",
+              "gender": "m"
+            },
+            {
+              "devanagari": "फार्मसिस्ट",
+              "transliteration_simple": "pharmacist",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "केमिस्ट",
+              "roman": "chemist",
+              "kind": "english_loan",
+              "note": "Common in urban speech for a medicine shop or its owner."
+            },
+            {
+              "devanagari": "ड्रगिस्ट",
+              "roman": "drugist",
+              "kind": "english_loan",
+              "note": "Older loanword, now less common."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "औषध-विक्रेता ने मुझे सही दवा दी।",
+            "hindi_transliteration_simple": "aushadh-vikreta ne mujhe sahi dava di.",
+            "english": "The chemist gave me the right medicine."
+          },
+          "usage_note": "In British English, 'chemist' commonly means a pharmacist or medicine shop; in Indian English it is widely used for a pharmacy."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who specializes in the science of chemistry",
+          "formal_hindi": {
+            "devanagari": "रसायनज्ञ",
+            "transliteration_simple": "rasayanagya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रसायन शास्त्री",
+              "transliteration_simple": "rasayan shastri",
+              "gender": "m"
+            },
+            {
+              "devanagari": "रसायनविद्",
+              "transliteration_simple": "rasayanavid",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "केमिस्ट",
+              "roman": "chemist",
+              "kind": "english_loan",
+              "note": "Used in academic and lab contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रसायनज्ञ ने प्रयोगशाला में नया प्रयोग किया।",
+            "hindi_transliteration_simple": "rasayanagya ne prayogshala mein naya prayog kiya.",
+            "english": "The chemist performed a new experiment in the laboratory."
+          },
+          "usage_note": "This sense is standard in scientific contexts; the everyday shop sense is more common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

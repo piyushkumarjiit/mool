@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "1F6DA8B246757FE4B433132076",
+  "headword": "nature",
+  "headword_norm": "nature",
+  "tier": 1,
+  "freq_rank": 1086,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D5B18093BD8A11D99623AC3A31",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4357a0b33f3b432d364d03104e86e5ead5c62fecb09cc86553defbd90cf6e4b9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:10:34.515Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:nature#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/nature",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "nature",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the physical world and living things, as distinct from human-made things",
+          "formal_hindi": {
+            "devanagari": "प्रकृति",
+            "transliteration_simple": "prakriti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क़ुदरत",
+              "transliteration_simple": "qudrat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "निसर्ग",
+              "roman": "nisarg",
+              "kind": "everyday",
+              "note": "Common in literary and regional speech for the natural world."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमें प्रकृति की रक्षा करनी चाहिए।",
+            "hindi_transliteration_simple": "hamein prakriti ki raksha karni chahiye.",
+            "english": "We should protect nature."
+          },
+          "usage_note": "The standard everyday term for the natural world; क़ुदरत is common in speech and poetry."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person's or thing's basic character or temperament",
+          "formal_hindi": {
+            "devanagari": "स्वभाव",
+            "transliteration_simple": "svabhav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रकृति",
+              "transliteration_simple": "prakriti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तबीयत",
+              "roman": "tabiyat",
+              "kind": "everyday",
+              "note": "Used in speech for a person's disposition or mood."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका स्वभाव बहुत शांत है।",
+            "hindi_transliteration_simple": "uska svabhav bahut shant hai.",
+            "english": "His nature is very calm."
+          },
+          "usage_note": "स्वभाव is the usual word for innate temperament; प्रकृति also works in formal writing."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "kind, sort, or type",
+          "formal_hindi": {
+            "devanagari": "प्रकार",
+            "transliteration_simple": "prakar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तरह",
+              "transliteration_simple": "tarah",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ढब",
+              "roman": "dhab",
+              "kind": "everyday",
+              "note": "Spoken in some regions for manner or kind."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस प्रकार के प्रश्न कठिन होते हैं।",
+            "hindi_transliteration_simple": "is prakar ke prashn kathin hote hain.",
+            "english": "Questions of this nature are difficult."
+          },
+          "usage_note": "Used in the phrase 'of this nature'; प्रकार and तरह are the everyday choices."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

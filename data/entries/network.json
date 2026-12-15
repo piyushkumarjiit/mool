@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "17C167F9EA4997FB7E642A7A45",
+  "headword": "network",
+  "headword_norm": "network",
+  "tier": 1,
+  "freq_rank": 984,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4B9485924C30FB6A9A49E11454",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5ed105e9bc1261f8ef343a33ae427cb6a8d239b086d13aa8665c6ef3b172ac89",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:56.675Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:network#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/network",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "network",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a group of interconnected people, organizations, or things that share information or resources",
+          "formal_hindi": {
+            "devanagari": "संजाल",
+            "transliteration_simple": "sanjala",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जाल",
+              "transliteration_simple": "jaal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नेटवर्क",
+              "roman": "network",
+              "kind": "english_loan",
+              "note": "Widely used in urban and professional speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने व्यापारियों का एक नया संजाल बनाया।",
+            "hindi_transliteration_simple": "usne vyapariyon ka ek naya sanjala banaya.",
+            "english": "He built a new network of traders."
+          },
+          "usage_note": "Standard formal term for a connected group or system; common in business and social contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a system of computers and devices connected together to share data",
+          "formal_hindi": {
+            "devanagari": "नेटवर्क",
+            "transliteration_simple": "network",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संजाल",
+              "transliteration_simple": "sanjala",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "कार्यालय के सभी संगणक एक ही नेटवर्क से जुड़े हैं।",
+            "hindi_transliteration_simple": "karyalay ke sabhi sanganyak ek hi network se jude hain.",
+            "english": "All the office computers are connected to the same network."
+          },
+          "usage_note": "Naturalized loanword is the usual formal term in computing; संजाल is also used in technical writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "D8BC5EFA2AA5D46E4F91E69408",
+  "headword": "bulb",
+  "headword_norm": "bulb",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E9BF80B80350521B53B67CC24A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cbe5c3cf409b618a206c697692f0b65ad8525d921201e7db84e6a6ee524bfefe",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:43:23.848Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bulb#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bulb",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bulb",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a rounded glass device that produces light when electricity passes through it",
+          "formal_hindi": {
+            "devanagari": "बल्ब",
+            "transliteration_simple": "bulb",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विद्युत बल्ब",
+              "transliteration_simple": "vidyut bulb",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बिजली का लट्टू",
+              "roman": "bijli ka lattuu",
+              "kind": "everyday",
+              "note": "Older colloquial expression still heard in some regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कमरे का बल्ब अचानक बुझ गया।",
+            "hindi_transliteration_simple": "kamre ka bulb achaanak bujh gaya.",
+            "english": "The room's bulb suddenly went out."
+          },
+          "usage_note": "The naturalized loanword बल्ब is the standard everyday term for an electric light bulb."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the rounded underground storage part of a plant such as an onion or tulip",
+          "formal_hindi": {
+            "devanagari": "कंद",
+            "transliteration_simple": "kand",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ग्रंथि",
+              "transliteration_simple": "granthi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बल्ब",
+              "roman": "bulb",
+              "kind": "everyday",
+              "note": "Common in gardening and school contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "ट्यूलिप का कंद मिट्टी में गहराई से लगाया जाता है।",
+            "hindi_transliteration_simple": "tyulip ka kand mitti mein gahraai se lagaya jaata hai.",
+            "english": "A tulip bulb is planted deep in the soil."
+          },
+          "usage_note": "कंद is the standard botanical term for a plant bulb; बल्ब is also widely understood in everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

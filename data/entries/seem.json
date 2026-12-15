@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "5402B3A75413B55C2B22579481",
+  "headword": "seem",
+  "headword_norm": "seem",
+  "tier": 1,
+  "freq_rank": 549,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A33C571932514208ACE5E0B867",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5a5db08c577931eec0836a8837ef13668444fda9dcf7199d67df403e206e1654",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:57:50.748Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:seem#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/seem",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "seem",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to appear or give the impression of being something",
+          "formal_hindi": {
+            "devanagari": "प्रतीत होना",
+            "transliteration_simple": "pratit hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मालूम होना",
+              "transliteration_simple": "malum hona",
+              "gender": null
+            },
+            {
+              "devanagari": "झलकना",
+              "transliteration_simple": "jhalakna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लगना",
+              "roman": "lagna",
+              "kind": "everyday",
+              "note": "The most common spoken way to say something seems so."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह काम कठिन प्रतीत होता है।",
+            "hindi_transliteration_simple": "yah kaam kathin pratit hota hai.",
+            "english": "This task seems difficult."
+          },
+          "usage_note": "Used with an adjective or clause to describe how something appears; प्रतीत होना is the more formal written choice, while लगना dominates everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

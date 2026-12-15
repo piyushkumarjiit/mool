@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "9C7C002498F2245E3B6385CD50",
+  "headword": "floor",
+  "headword_norm": "floor",
+  "tier": 1,
+  "freq_rank": 1182,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C819455DB1523594D091EF681C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "68081b843f384264682a57fd9e14bcc3b863672e2fb90412228cb7c70d9995d7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:55.891Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:floor#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/floor",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "floor",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the lower surface of a room on which one walks",
+          "formal_hindi": {
+            "devanagari": "फ़र्श",
+            "transliteration_simple": "farsh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फरश",
+              "transliteration_simple": "farash",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ्लोर",
+              "roman": "floor",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for upper-storey floors."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कमरे का फ़र्श साफ़ कर दो।",
+            "hindi_transliteration_simple": "kamre ka farsh saaf kar do.",
+            "english": "Clean the floor of the room."
+          },
+          "usage_note": "The standard everyday noun for the walking surface of a room; फ़र्श and फरश are spelling variants of the same word."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a level or storey of a building",
+          "formal_hindi": {
+            "devanagari": "तल्ला",
+            "transliteration_simple": "talla",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तल",
+              "transliteration_simple": "tal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मंज़िल",
+              "roman": "manzil",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for a storey of a building."
+            },
+            {
+              "devanagari": "फ्लोर",
+              "roman": "floor",
+              "kind": "english_loan",
+              "note": "Frequent in urban usage, as in first floor."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उनका दफ़्तर तीसरे तल्ले पर है।",
+            "hindi_transliteration_simple": "unka daftar teesre talle par hai.",
+            "english": "Their office is on the third floor."
+          },
+          "usage_note": "Used for counting storeys of a building; मंज़िल is the more colloquial everyday choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

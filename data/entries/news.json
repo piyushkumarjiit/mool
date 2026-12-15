@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "entry_id": "E6A1AAC3FE34A7C5FD392142C7",
+  "headword": "news",
+  "headword_norm": "news",
+  "tier": 1,
+  "freq_rank": 330,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EC8E7FA2B18EFA0DC69B6B9DF2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c3e27f329532a6a2f581e00896ff545923556a83189785ffc6081f5c39b701da",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:13.800Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/news",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "news",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "information about recent events, especially as reported by the media",
+          "formal_hindi": {
+            "devanagari": "समाचार",
+            "transliteration_simple": "samachar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संवाद",
+              "transliteration_simple": "samvad",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़बर",
+              "roman": "khabar",
+              "kind": "everyday",
+              "note": "Extremely common in everyday speech for any piece of news."
+            },
+            {
+              "devanagari": "न्यूज़",
+              "roman": "news",
+              "kind": "english_loan",
+              "note": "Common in urban speech and media branding."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आज सुबह के समाचार में बारिश की सूचना दी गई।",
+            "hindi_transliteration_simple": "aaj subah ke samachar mein baarish ki suchna di gayi.",
+            "english": "The morning news reported rain."
+          },
+          "usage_note": "Standard formal term for news reports; ख़बर is the usual spoken equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a piece of new information that someone learns",
+          "formal_hindi": {
+            "devanagari": "सूचना",
+            "transliteration_simple": "suchna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जानकारी",
+              "transliteration_simple": "jaankari",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़बर",
+              "roman": "khabar",
+              "kind": "everyday",
+              "note": "Used for any item of information one hears."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे यह सूचना सुनकर बहुत खुशी हुई।",
+            "hindi_transliteration_simple": "use yah suchna sunkar bahut khushi hui.",
+            "english": "He was very happy to hear this news."
+          },
+          "usage_note": "Used when news means a piece of information rather than a media report."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+  },
+  "revision_history": []
+}

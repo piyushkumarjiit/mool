@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "C1FD1F7AA4ACB0EE4B6853B641",
+  "headword": "third",
+  "headword_norm": "third",
+  "tier": 1,
+  "freq_rank": 457,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A4A43DCAA782696302094F28E5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "86489b10bf3ebfb6adb213bebd33ff893d0b216208c680504a2e9a583519a893",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:11.953Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:third#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/third",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "third",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "coming after the second in order or position",
+          "formal_hindi": {
+            "devanagari": "तीसरा",
+            "transliteration_simple": "tisra",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तृतीय",
+              "transliteration_simple": "tritiya",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "थर्ड",
+              "roman": "third",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for ranks and positions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह मेरी तीसरी किताब है।",
+            "hindi_transliteration_simple": "yah meri tisri kitab hai.",
+            "english": "This is my third book."
+          },
+          "usage_note": "The everyday ordinal adjective; तृतीय is more formal or literary."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "one of three equal parts of a whole",
+          "formal_hindi": {
+            "devanagari": "तिहाई",
+            "transliteration_simple": "tihai",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "एक तिहाई",
+              "transliteration_simple": "ek tihai",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "थर्ड",
+              "roman": "third",
+              "kind": "english_loan",
+              "note": "Used in informal speech for a one-third share."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी आय का एक तिहाई बचाया।",
+            "hindi_transliteration_simple": "usne apni aay ka ek tihai bachaya.",
+            "english": "He saved one third of his income."
+          },
+          "usage_note": "Standard Hindi uses तिहाई for a one-third fraction."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the third gear of a vehicle",
+          "formal_hindi": {
+            "devanagari": "तीसरा गियर",
+            "transliteration_simple": "tisra giyar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तृतीय गियर",
+              "transliteration_simple": "tritiya giyar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "थर्ड गियर",
+              "roman": "third giyar",
+              "kind": "english_loan",
+              "note": "Very common in everyday driving talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने तीसरे गियर में गाड़ी चलाई।",
+            "hindi_transliteration_simple": "usne tisre giyar mein gaadi chalai.",
+            "english": "He drove the car in third gear."
+          },
+          "usage_note": "गियर is a naturalized loanword; the ordinal modifier is standard Hindi."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

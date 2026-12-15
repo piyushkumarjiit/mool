@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "F5DAAAB29E8E0C404AB75E654F",
+  "headword": "oven",
+  "headword_norm": "oven",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E1A5DC41D0AFF2CABC315D1C21",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d966d17f941a7d971c1b873432fbebeb9714f93cac5292523cafc06e57f99985",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:14.583Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:oven#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/oven",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "oven",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an enclosed chamber used for baking or heating food",
+          "formal_hindi": {
+            "devanagari": "भट्टी",
+            "transliteration_simple": "bhatti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भट्ठी",
+              "transliteration_simple": "bhatthi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ओवन",
+              "roman": "oven",
+              "kind": "english_loan",
+              "note": "Very common in urban kitchens for a modern baking oven."
+            },
+            {
+              "devanagari": "तंदूर",
+              "roman": "tandoor",
+              "kind": "everyday",
+              "note": "Common for a traditional clay oven used for baking bread."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माँ ने भट्टी में रोटी सेंकी।",
+            "hindi_transliteration_simple": "maa ne bhatti mein roti senki.",
+            "english": "Mother baked bread in the oven."
+          },
+          "usage_note": "Standard formal term for a baking or heating chamber; the loanword ओवन is usual for modern kitchen appliances."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a very hot place",
+          "formal_hindi": {
+            "devanagari": "भट्टी",
+            "transliteration_simple": "bhatti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भाड़",
+              "transliteration_simple": "bhaad",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ओवन",
+              "roman": "oven",
+              "kind": "english_loan",
+              "note": "Used figuratively in informal speech for an extremely hot place."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोपहर में यह कमरा भट्टी जैसा गरम है।",
+            "hindi_transliteration_simple": "dopahar mein yah kamra bhatti jaisa garam hai.",
+            "english": "At noon this room is as hot as an oven."
+          },
+          "usage_note": "Figurative use for an intensely hot place; भट्टी is the natural formal choice."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to cook food in an oven",
+          "formal_hindi": {
+            "devanagari": "भट्टी में पकाना",
+            "transliteration_simple": "bhatti mein pakana",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "ओवन करना",
+              "roman": "oven karna",
+              "kind": "english_loan",
+              "note": "Informal urban usage for baking or roasting in an oven."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने केक को भट्टी में पकाया।",
+            "hindi_transliteration_simple": "usne kek ko bhatti mein pakaya.",
+            "english": "She baked the cake in the oven."
+          },
+          "usage_note": "Verb use is expressed with the noun भट्टी plus पकाना; the English loan verb form is informal."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "6B92C71D96A4B4AC6ACA5EAD96",
+  "headword": "ask",
+  "headword_norm": "ask",
+  "tier": 1,
+  "freq_rank": 428,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5A0C845CDB0A5EAF4A7497291B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "53a863d04db8e4ce574e840569a79d7a84d137388e9e2e4c1b75f63a60bf9b8a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:44.536Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ask#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ask",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ask",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to put a question to someone in order to get information or an answer",
+          "formal_hindi": {
+            "devanagari": "पूछना",
+            "transliteration_simple": "puchhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पूँछना",
+              "transliteration_simple": "poonchhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पूछ लेना",
+              "roman": "puchh lena",
+              "kind": "everyday",
+              "note": "Common spoken compound form meaning to go ahead and ask."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैंने शिक्षक से प्रश्न पूछा।",
+            "hindi_transliteration_simple": "maine shikshak se prashn puchha.",
+            "english": "I asked the teacher a question."
+          },
+          "usage_note": "The standard verb for asking a question; takes the person asked with से and the question with a direct object."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to request something from someone, such as a favour, help, or an item",
+          "formal_hindi": {
+            "devanagari": "माँगना",
+            "transliteration_simple": "maangna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "याचना करना",
+              "transliteration_simple": "yachna karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "माँग करना",
+              "roman": "maang karna",
+              "kind": "everyday",
+              "note": "Spoken variant used when requesting something directly."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मुझसे सहायता माँगी।",
+            "hindi_transliteration_simple": "usne mujhse sahayata maangi.",
+            "english": "He asked me for help."
+          },
+          "usage_note": "Used for requesting goods, help, or favours; the thing requested is the direct object and the person is marked with से."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

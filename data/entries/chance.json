@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "FD8136457624FCE7AEE17F0115",
+  "headword": "chance",
+  "headword_norm": "chance",
+  "tier": 1,
+  "freq_rank": 520,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4820073DF729722BF250B1DFC1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3e473e4e994cacf7fb758d537a853e4205938c980ead1c82afd81b002fbdc8d1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:57:22.372Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:chance#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/chance",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "chance",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an opportunity or possibility of doing something",
+          "formal_hindi": {
+            "devanagari": "अवसर",
+            "transliteration_simple": "avsar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मौका",
+              "transliteration_simple": "mauka",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चांस",
+              "roman": "chance",
+              "kind": "english_loan",
+              "note": "Common in informal urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मुझे यह काम करने का अवसर मिला।",
+            "hindi_transliteration_simple": "mujhe yah kaam karne ka avsar mila.",
+            "english": "I got the opportunity to do this work."
+          },
+          "usage_note": "Used for a favorable opening or possibility; अवसर is the standard formal choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "luck or fortune, especially as something that happens by accident",
+          "formal_hindi": {
+            "devanagari": "भाग्य",
+            "transliteration_simple": "bhagya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "किस्मत",
+              "transliteration_simple": "kismat",
+              "gender": "f"
+            },
+            {
+              "devanagari": "नसीब",
+              "transliteration_simple": "nasib",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तक़दीर",
+              "roman": "taqdeer",
+              "kind": "everyday",
+              "note": "Common in speech for fate or destiny."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी भाग्य से नौकरी मिल गई।",
+            "hindi_transliteration_simple": "uski bhagya se naukri mil gayi.",
+            "english": "He got the job by luck."
+          },
+          "usage_note": "Covers luck or fortune as an accidental outcome; भाग्य is the neutral formal term."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the likelihood that something will happen",
+          "formal_hindi": {
+            "devanagari": "संभावना",
+            "transliteration_simple": "sambhavna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रायिकता",
+              "transliteration_simple": "prayikta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चांस",
+              "roman": "chance",
+              "kind": "english_loan",
+              "note": "Often used in casual talk about likelihood."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बारिश होने की संभावना कम है।",
+            "hindi_transliteration_simple": "barish hone ki sambhavna kam hai.",
+            "english": "The chance of rain is low."
+          },
+          "usage_note": "Everyday sense of probability; संभावना is the usual formal word, while प्रायिकता is more technical."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

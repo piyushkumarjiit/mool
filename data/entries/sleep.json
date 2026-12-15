@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "0E7C3C92D673C849A856FAFD4F",
+  "headword": "sleep",
+  "headword_norm": "sleep",
+  "tier": 1,
+  "freq_rank": 919,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3C25FD92981674943084D602D7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b468e52316a3415e9e6eda7f3c02ea0fe2e95fd652dd80b7404df84b408069c1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:07:55.561Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sleep#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sleep",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sleep",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the natural state of rest in which the body and mind are unconscious",
+          "formal_hindi": {
+            "devanagari": "नींद",
+            "transliteration_simple": "neend",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निद्रा",
+              "transliteration_simple": "nidra",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "निंदिया",
+              "roman": "nindiya",
+              "kind": "everyday",
+              "note": "Folk or affectionate everyday form, common in songs and speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अच्छी नींद से शरीर स्वस्थ रहता है।",
+            "hindi_transliteration_simple": "achchhi neend se shareer swasth rehta hai.",
+            "english": "Good sleep keeps the body healthy."
+          },
+          "usage_note": "The standard everyday noun for the state of sleeping; निद्रा is a more formal synonym."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to rest in a state of reduced consciousness",
+          "formal_hindi": {
+            "devanagari": "सोना",
+            "transliteration_simple": "sona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शयन करना",
+              "transliteration_simple": "shayan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नींद लगना",
+              "roman": "neend lagna",
+              "kind": "everyday",
+              "note": "Common everyday expression for feeling sleepy or falling asleep."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चा रात में जल्दी सोता है।",
+            "hindi_transliteration_simple": "bachcha raat mein jaldi sota hai.",
+            "english": "The child sleeps early at night."
+          },
+          "usage_note": "The ordinary verb for sleeping; शयन करना is formal and mostly used in written or ceremonial contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "B743F46E0BAD4E008B388A88F5",
+  "headword": "pension",
+  "headword_norm": "pension",
+  "tier": 1,
+  "freq_rank": 4880,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E0534BF3C79ADC70EA7E25BF95",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9f688f54980644052e0b9ce8e97ca30355039f21b356a48966445998880023ab",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:22.731Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:pension#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/pension",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "pension",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a regular payment made to a retired employee in recognition of past service",
+          "formal_hindi": {
+            "devanagari": "पेंशन",
+            "transliteration_simple": "penshan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निवृत्त वेतन",
+              "transliteration_simple": "nivritt vetan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पेन्शन",
+              "roman": "penshan",
+              "kind": "everyday",
+              "note": "Common spelling variant in informal writing and speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सेवानिवृत्ति के बाद उसे हर महीने पेंशन मिलती है।",
+            "hindi_transliteration_simple": "sevanivritti ke baad use har mahine penshan milti hai.",
+            "english": "After retirement, he receives a pension every month."
+          },
+          "usage_note": "The naturalized loanword is the everyday and official term; the Sanskritized alternative is used in formal documents."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

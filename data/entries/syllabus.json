@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "E0CDA17B5E9169FF41D7293926",
+  "headword": "syllabus",
+  "headword_norm": "syllabus",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "229CD12B2531D43605A35FEABD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "87d16cff85854361afae512667b49378427611e8276bf6d1716a70c46e5a528d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:48:41.364Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:syllabus#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/syllabus",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "syllabus",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an outline of the topics to be covered in an academic course",
+          "formal_hindi": {
+            "devanagari": "पाठ्यक्रम",
+            "transliteration_simple": "paathyakram",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पाठ्यचर्या",
+              "transliteration_simple": "paathyacharya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सिलेबस",
+              "roman": "silebas",
+              "kind": "english_loan",
+              "note": "Widely used in schools and colleges, especially in speech."
+            },
+            {
+              "devanagari": "कोर्स",
+              "roman": "kors",
+              "kind": "english_loan",
+              "note": "Common in informal talk about course content."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षक ने परीक्षा से पहले पूरा पाठ्यक्रम समझाया।",
+            "hindi_transliteration_simple": "shikshak ne pareeksha se pahle poora paathyakram samjhaya.",
+            "english": "The teacher explained the full syllabus before the exam."
+          },
+          "usage_note": "Standard formal term for the prescribed course outline; the loanword सिलेबस is very common in everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "B293F65E6C147C8A08C8A841D4",
+  "headword": "decide",
+  "headword_norm": "decide",
+  "tier": 1,
+  "freq_rank": 809,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "735DA415A0E46810A9F0402082",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "bd25b735046f68b16f6b14dc5f83e061305a2a8596d5101166327169131d993f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:02:25.513Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:decide#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/decide",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "decide",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make a choice or reach a conclusion after thinking",
+          "formal_hindi": {
+            "devanagari": "निर्णय करना",
+            "transliteration_simple": "nirnay karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निश्चय करना",
+              "transliteration_simple": "nishchay karna",
+              "gender": null
+            },
+            {
+              "devanagari": "तय करना",
+              "transliteration_simple": "tay karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़ैसला करना",
+              "roman": "faisla karna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for making a firm decision."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने आगे की पढ़ाई के बारे में निर्णय कर लिया।",
+            "hindi_transliteration_simple": "usne aage ki padhai ke baare mein nirnay kar liya.",
+            "english": "He decided about his further studies."
+          },
+          "usage_note": "Standard formal verb for making a considered choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to settle a dispute or contest",
+          "formal_hindi": {
+            "devanagari": "निपटाना",
+            "transliteration_simple": "nipatana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निपटारा करना",
+              "transliteration_simple": "nipatara karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़ैसला करना",
+              "roman": "faisla karna",
+              "kind": "everyday",
+              "note": "Often used for settling a quarrel or case."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पंचायत ने विवाद निपटाने का निर्णय लिया।",
+            "hindi_transliteration_simple": "panchayat ne vivaad nipatane ka nirnay liya.",
+            "english": "The council decided to settle the dispute."
+          },
+          "usage_note": "Used when resolving a conflict or contest."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

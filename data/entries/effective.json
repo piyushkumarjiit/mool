@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "4F66DEB2C1BC7DB762C7FB18A3",
+  "headword": "effective",
+  "headword_norm": "effective",
+  "tier": 1,
+  "freq_rank": 1323,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "95E1A1EB325A2E2D730AAC70AE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "11bb6a51446870ee1102bff2bd4fd9aebc6e7cc958594ecead10f529654d69ee",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:14:36.257Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:effective#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/effective",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "effective",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "producing the intended or desired result",
+          "formal_hindi": {
+            "devanagari": "प्रभावी",
+            "transliteration_simple": "prabhavi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कारगर",
+              "transliteration_simple": "kargar",
+              "gender": null
+            },
+            {
+              "devanagari": "असरदार",
+              "transliteration_simple": "asardaar",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "असरकारक",
+              "roman": "asarkarak",
+              "kind": "everyday",
+              "note": "Common in spoken and semi-formal Hindi for something that works."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह दवा बुखार के लिए बहुत प्रभावी है।",
+            "hindi_transliteration_simple": "yah dava bukhar ke liye bahut prabhavi hai.",
+            "english": "This medicine is very effective for fever."
+          },
+          "usage_note": "The most general and widely used formal adjective for something that achieves the desired result."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "in force or in operation, as a rule or law",
+          "formal_hindi": {
+            "devanagari": "प्रभावी",
+            "transliteration_simple": "prabhavi",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लागू",
+              "transliteration_simple": "laagu",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "नया नियम अगले महीने से प्रभावी होगा।",
+            "hindi_transliteration_simple": "naya niyam agle mahine se prabhavi hoga.",
+            "english": "The new rule will be effective from next month."
+          },
+          "usage_note": "Used for laws, rules, or dates when something comes into force; लागू is the common alternative in official contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

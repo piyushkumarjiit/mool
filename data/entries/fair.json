@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "507CA3262F459C570818CF3DB7",
+  "headword": "fair",
+  "headword_norm": "fair",
+  "tier": 1,
+  "freq_rank": 1065,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C88D7BAC8AAF32D30BC21A499B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "968821cfd3833847803f99fc29f8456d5169da23544f364885be94d17929e95c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:10:18.404Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fair#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fair",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fair",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "just and reasonable; treating everyone equally",
+          "formal_hindi": {
+            "devanagari": "न्यायपूर्ण",
+            "transliteration_simple": "nyayapurn",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "न्यायसंगत",
+              "transliteration_simple": "nyayasangat",
+              "gender": null
+            },
+            {
+              "devanagari": "न्यायोचित",
+              "transliteration_simple": "nyayochit",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फेयर",
+              "roman": "fair",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for fair play or a fair deal."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "निर्णय न्यायपूर्ण होना चाहिए।",
+            "hindi_transliteration_simple": "nirnay nyayapurn hona chahiye.",
+            "english": "The decision should be fair."
+          },
+          "usage_note": "Standard formal adjective for fairness in decisions, treatment, or rules."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "light in color, especially of skin or hair",
+          "formal_hindi": {
+            "devanagari": "गोरा",
+            "transliteration_simple": "gora",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "श्वेत",
+              "transliteration_simple": "shvet",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गोरा-चिट्टा",
+              "roman": "gora-chitta",
+              "kind": "everyday",
+              "note": "Colloquial phrase for a light-complexioned person."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी त्वचा गोरी है।",
+            "hindi_transliteration_simple": "uski tvacha gori hai.",
+            "english": "Her skin is fair."
+          },
+          "usage_note": "Used for light complexion; श्वेत is more literal and formal for the color white."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a public event with stalls, rides, and entertainment",
+          "formal_hindi": {
+            "devanagari": "मेला",
+            "transliteration_simple": "mela",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फेयर",
+              "roman": "fair",
+              "kind": "english_loan",
+              "note": "Used for trade fairs and exhibitions in urban contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव में हर साल मेला लगता है।",
+            "hindi_transliteration_simple": "gaanv mein har saal mela lagta hai.",
+            "english": "A fair is held in the village every year."
+          },
+          "usage_note": "मेला is the standard Hindi noun for a fair or festival gathering."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "F5F0EC6DC27B61D2F90983F898",
+  "headword": "spring",
+  "headword_norm": "spring",
+  "tier": 1,
+  "freq_rank": 1247,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5635091542C16A7B1CD167D73C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "82ea37cb2fb6a9d55690c316e0631d8f6b042b50a890f3177348157e48365a08",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:13:10.537Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:spring#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/spring",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "spring",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the season between winter and summer when plants begin to grow",
+          "formal_hindi": {
+            "devanagari": "वसंत",
+            "transliteration_simple": "vasant",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बसंत",
+              "transliteration_simple": "basant",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बहार",
+              "roman": "bahaar",
+              "kind": "everyday",
+              "note": "Common in everyday speech and poetry for the spring season."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वसंत में बगीचे में फूल खिलते हैं।",
+            "hindi_transliteration_simple": "vasant mein bageeche mein phool khilte hain.",
+            "english": "Flowers bloom in the garden in spring."
+          },
+          "usage_note": "Standard formal term for the spring season; बहार is common in everyday and poetic usage."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a coiled metal device that stores and releases energy, as in a clock or toy",
+          "formal_hindi": {
+            "devanagari": "कमानी",
+            "transliteration_simple": "kamaani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "स्प्रिंग",
+              "roman": "spring",
+              "kind": "english_loan",
+              "note": "Common in urban speech for mechanical springs."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "घड़ी की कमानी ढीली हो गई है।",
+            "hindi_transliteration_simple": "ghadi ki kamaani dheeli ho gayi hai.",
+            "english": "The spring of the clock has become loose."
+          },
+          "usage_note": "कमानी is the standard Hindi term for a coiled spring in clocks, toys, and similar devices."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a natural flow of water rising from the ground",
+          "formal_hindi": {
+            "devanagari": "जलस्रोत",
+            "transliteration_simple": "jalasrot",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्रोत",
+              "transliteration_simple": "srot",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चश्मा",
+              "roman": "chashma",
+              "kind": "everyday",
+              "note": "Everyday word for a natural water spring, especially in northern India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पहाड़ी के पास एक प्राकृतिक जलस्रोत है।",
+            "hindi_transliteration_simple": "pahadi ke paas ek prakritik jalasrot hai.",
+            "english": "There is a natural spring near the hill."
+          },
+          "usage_note": "जलस्रोत is a formal term for a natural water source; चश्मा is the common everyday word for a spring."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

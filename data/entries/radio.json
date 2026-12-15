@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "26B4C284CF74B2A89155005F45",
+  "headword": "radio",
+  "headword_norm": "radio",
+  "tier": 1,
+  "freq_rank": 1020,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C744349691757F32DB4527E382",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3fa1f0a00b919ba3b34bd2757c8113b6a0f720aba6dd094b5323c2beeb98aafb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:09:33.671Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:radio#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/radio",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "radio",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the technology of sending sound or signals through electromagnetic waves",
+          "formal_hindi": {
+            "devanagari": "रेडियो",
+            "transliteration_simple": "radio",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "रेडियो तरंगों से दूर तक संदेश भेजे जाते हैं।",
+            "hindi_transliteration_simple": "radio tarangon se door tak sandesh bheje jaate hain.",
+            "english": "Messages are sent far away using radio waves."
+          },
+          "usage_note": "Established naturalized loanword used for the technology itself."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a device that receives broadcast sound signals and plays them aloud",
+          "formal_hindi": {
+            "devanagari": "रेडियो",
+            "transliteration_simple": "radio",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "सुबह समाचार सुनने के लिए वह रेडियो चालू करता है।",
+            "hindi_transliteration_simple": "subah samachar sunne ke liye vah radio chaalu karta hai.",
+            "english": "He turns on the radio in the morning to listen to the news."
+          },
+          "usage_note": "Same naturalized term covers the receiver set in everyday and formal Hindi."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

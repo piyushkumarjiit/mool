@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "660772D8235A680FBC07B32430",
+  "headword": "natural",
+  "headword_norm": "natural",
+  "tier": 1,
+  "freq_rank": 777,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1039F25392DCC9E66BE50DD9D9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "49b4eafeea0d908ce7fb5f1fda9bf4fece070477322bde9a926a3ba505d86033",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:01:51.582Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:natural#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/natural",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "natural",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "existing in nature, not made or caused by people",
+          "formal_hindi": {
+            "devanagari": "प्राकृतिक",
+            "transliteration_simple": "prakritik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नैसर्गिक",
+              "transliteration_simple": "naisargik",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क़ुदरती",
+              "roman": "qudrati",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, especially in northern India."
+            },
+            {
+              "devanagari": "नेचुरल",
+              "roman": "natural",
+              "kind": "english_loan",
+              "note": "Frequent in urban speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस क्षेत्र में प्राकृतिक सुंदरता बहुत है।",
+            "hindi_transliteration_simple": "is kshetra mein prakritik sundarta bahut hai.",
+            "english": "This area has a lot of natural beauty."
+          },
+          "usage_note": "The standard formal adjective for things found in nature."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "innate or inborn, not learned or acquired",
+          "formal_hindi": {
+            "devanagari": "जन्मजात",
+            "transliteration_simple": "janmjaat",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सहज",
+              "transliteration_simple": "sahaj",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नेचुरल",
+              "roman": "natural",
+              "kind": "english_loan",
+              "note": "Used in urban speech for innate qualities."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसमें संगीत की जन्मजात प्रतिभा है।",
+            "hindi_transliteration_simple": "usmein sangeet ki janmjaat pratibha hai.",
+            "english": "She has an innate talent for music."
+          },
+          "usage_note": "Used for qualities present from birth rather than learned."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "normal, expected, or reasonable in the circumstances",
+          "formal_hindi": {
+            "devanagari": "स्वाभाविक",
+            "transliteration_simple": "swabhavik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सामान्य",
+              "transliteration_simple": "samanya",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नेचुरल",
+              "roman": "natural",
+              "kind": "english_loan",
+              "note": "Common in casual urban conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "देर होना स्वाभाविक था क्योंकि बारिश हो रही थी।",
+            "hindi_transliteration_simple": "der hona swabhavik tha kyonki baarish ho rahi thi.",
+            "english": "Being late was natural because it was raining."
+          },
+          "usage_note": "Used when something follows normally from the situation."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

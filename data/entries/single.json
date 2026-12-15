@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "AE4E19932AEC9433F8B9829E13",
+  "headword": "single",
+  "headword_norm": "single",
+  "tier": 1,
+  "freq_rank": 357,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C09C3BA8BEEACB4443F73F20BA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ec0d102209ca29d0d49365fc0b221af1d2f933fefde6c9e7e1d9de17ef5e8f6d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:36.100Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:single#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/single",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "single",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "not married or not in a romantic relationship",
+          "formal_hindi": {
+            "devanagari": "अविवाहित",
+            "transliteration_simple": "avivahit",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अपरिणीत",
+              "transliteration_simple": "aparineet",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अनब्याहा",
+              "roman": "anbyaha",
+              "kind": "everyday",
+              "note": "Common in everyday speech, especially for men."
+            },
+            {
+              "devanagari": "सिंगल",
+              "roman": "single",
+              "kind": "english_loan",
+              "note": "Widely used in urban conversation for relationship status."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह अभी अविवाहित है और अपने परिवार के साथ रहता है।",
+            "hindi_transliteration_simple": "vah abhi avivahit hai aur apne parivar ke saath rahta hai.",
+            "english": "He is still single and lives with his family."
+          },
+          "usage_note": "Standard formal term for marital status; the loanword is common in casual urban speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "consisting of only one item or unit",
+          "formal_hindi": {
+            "devanagari": "एक",
+            "transliteration_simple": "ek",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "एकल",
+              "transliteration_simple": "ekal",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सिंगल",
+              "roman": "single",
+              "kind": "english_loan",
+              "note": "Common in phrases like a single ticket or single room."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मेज पर एक ही कागज़ छोड़ा।",
+            "hindi_transliteration_simple": "usne mez par ek hi kagaz chhoda.",
+            "english": "He left only a single sheet of paper on the table."
+          },
+          "usage_note": "Used when emphasizing exactly one item; 'एकल' is common in formal and technical contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

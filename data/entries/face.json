@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "242CCE0371BF2977A4BF9573BF",
+  "headword": "face",
+  "headword_norm": "face",
+  "tier": 1,
+  "freq_rank": 315,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "074881FB7B12353009374DA829",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8337dedaf7ba78bcc72828b969c6e8d8c5b211e3099097df5e8e30a4e5cc70ae",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:01.563Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:face#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/face",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "face",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the front part of the head, with the eyes, nose, and mouth",
+          "formal_hindi": {
+            "devanagari": "चेहरा",
+            "transliteration_simple": "chehra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आनन",
+              "transliteration_simple": "aanan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुख",
+              "roman": "mukh",
+              "kind": "everyday",
+              "note": "Common in formal and literary speech."
+            },
+            {
+              "devanagari": "फेस",
+              "roman": "face",
+              "kind": "english_loan",
+              "note": "Frequent in urban and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका चेहरा धूप में लाल हो गया।",
+            "hindi_transliteration_simple": "uska chehra dhoop mein laal ho gaya.",
+            "english": "His face turned red in the sun."
+          },
+          "usage_note": "The most common everyday Hindi word for the front of the head."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a facial expression or look",
+          "formal_hindi": {
+            "devanagari": "चेहरे का हाव-भाव",
+            "transliteration_simple": "chehre ka haav-bhaav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भाव",
+              "transliteration_simple": "bhaav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हाव-भाव",
+              "roman": "haav-bhaav",
+              "kind": "everyday",
+              "note": "Common in everyday speech for expressions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके चेहरे का हाव-भाव बता रहा था कि वह खुश है।",
+            "hindi_transliteration_simple": "uske chehre ka haav-bhaav bata raha tha ki vah khush hai.",
+            "english": "The expression on his face showed that he was happy."
+          },
+          "usage_note": "Used for the look or expression shown on someone's face."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the front or visible surface of an object",
+          "formal_hindi": {
+            "devanagari": "सतह",
+            "transliteration_simple": "satah",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तल",
+              "transliteration_simple": "tal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फेस",
+              "roman": "face",
+              "kind": "english_loan",
+              "note": "Common for the front side of a device or object."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "घड़ी की सतह पर धूल जमी थी।",
+            "hindi_transliteration_simple": "ghadi ki satah par dhool jami thi.",
+            "english": "Dust had settled on the face of the watch."
+          },
+          "usage_note": "Used for the front surface of objects such as clocks, cards, or buildings."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

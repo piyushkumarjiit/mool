@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "95359174C620DDF331626DDF2C",
+  "headword": "whole",
+  "headword_norm": "whole",
+  "tier": 1,
+  "freq_rank": 313,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4C6CDF51989427B7D36B058834",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "14f499a40ea060d5e20b0bd08c6c9a39046904270f543d0be70746a2da7470c3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:53:56.251Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:whole#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/whole",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "whole",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "complete, with nothing missing or divided",
+          "formal_hindi": {
+            "devanagari": "पूरा",
+            "transliteration_simple": "pura",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सम्पूर्ण",
+              "transliteration_simple": "sampurn",
+              "gender": null
+            },
+            {
+              "devanagari": "पूर्ण",
+              "transliteration_simple": "purn",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सारा",
+              "roman": "saara",
+              "kind": "everyday",
+              "note": "Very common in speech, especially with mass nouns."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने पूरा केक अकेले खा लिया।",
+            "hindi_transliteration_simple": "usne pura kek akele kha liya.",
+            "english": "He ate the whole cake by himself."
+          },
+          "usage_note": "The default everyday adjective for 'whole' or 'entire'; 'सम्पूर्ण' is slightly more formal."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "in good health, not injured or ill",
+          "formal_hindi": {
+            "devanagari": "स्वस्थ",
+            "transliteration_simple": "svasth",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चंगा",
+              "transliteration_simple": "changa",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ठीक",
+              "roman": "theek",
+              "kind": "everyday",
+              "note": "Everyday spoken word for being fine or well."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चोट के बाद वह फिर से स्वस्थ हो गया।",
+            "hindi_transliteration_simple": "chot ke baad vah phir se svasth ho gaya.",
+            "english": "After the injury he became healthy again."
+          },
+          "usage_note": "Used for a person who is sound and uninjured; 'चंगा' is more colloquial."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

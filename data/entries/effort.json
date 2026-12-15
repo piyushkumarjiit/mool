@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "1E43155981D5B43845E97C93D4",
+  "headword": "effort",
+  "headword_norm": "effort",
+  "tier": 1,
+  "freq_rank": 1229,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DF6FC513F4C8CCDEB5C3F1AC92",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4e87b1e2139ff9477df255c2a93d603547b24279091204ff5d748433389a3710",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:12:52.669Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:effort#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/effort",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "effort",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the physical or mental energy used to do something",
+          "formal_hindi": {
+            "devanagari": "प्रयास",
+            "transliteration_simple": "prayaas",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कोशिश",
+              "transliteration_simple": "koshish",
+              "gender": "f"
+            },
+            {
+              "devanagari": "चेष्टा",
+              "transliteration_simple": "cheshta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मेहनत",
+              "roman": "mehnat",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for hard work or effort."
+            },
+            {
+              "devanagari": "जतन",
+              "roman": "jatan",
+              "kind": "everyday",
+              "note": "Common in colloquial speech, often for careful effort."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने परीक्षा में सफल होने के लिए बहुत प्रयास किया।",
+            "hindi_transliteration_simple": "usne pariksha mein safal hone ke liye bahut prayaas kiya.",
+            "english": "He made a great effort to succeed in the exam."
+          },
+          "usage_note": "Standard formal noun for effort or attempt; widely used in both speech and writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an organized attempt or undertaking to achieve a goal",
+          "formal_hindi": {
+            "devanagari": "उद्यम",
+            "transliteration_simple": "udyam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभियान",
+              "transliteration_simple": "abhiyaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुहिम",
+              "roman": "muhim",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a campaign or drive."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "स्वच्छता के लिए यह एक सामूहिक उद्यम है।",
+            "hindi_transliteration_simple": "svachchhata ke liye yah ek samuhik udyam hai.",
+            "english": "This is a collective effort for cleanliness."
+          },
+          "usage_note": "Used for a purposeful undertaking or campaign; more formal than everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

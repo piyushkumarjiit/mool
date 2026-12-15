@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "AAAEF3289134118BB6E6CB347D",
+  "headword": "interview",
+  "headword_norm": "interview",
+  "tier": 1,
+  "freq_rank": 1416,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "509EC138C237B39120403C5022",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2c767cbdca8c23d1ed361e1a7f3cb633a138e7ab599e1ea28431b279a6f99073",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:57.111Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:interview#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/interview",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "interview",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a formal face-to-face meeting to assess a candidate for a job or admission",
+          "formal_hindi": {
+            "devanagari": "साक्षात्कार",
+            "transliteration_simple": "sakshaatkar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "इंटरव्यू",
+              "roman": "interview",
+              "kind": "english_loan",
+              "note": "Very common in spoken and informal contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कल उसका नौकरी के लिए साक्षात्कार है।",
+            "hindi_transliteration_simple": "kal uska naukri ke liye sakshaatkar hai.",
+            "english": "He has a job interview tomorrow."
+          },
+          "usage_note": "Standard formal term for job and admission interviews."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a conversation in which a journalist questions someone for publication or broadcast",
+          "formal_hindi": {
+            "devanagari": "साक्षात्कार",
+            "transliteration_simple": "sakshaatkar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भेंटवार्ता",
+              "transliteration_simple": "bhentvaarta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंटरव्यू",
+              "roman": "interview",
+              "kind": "english_loan",
+              "note": "Common in media and everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पत्रकार ने लेखक का साक्षात्कार लिया।",
+            "hindi_transliteration_simple": "patrakar ne lekhak ka sakshaatkar liya.",
+            "english": "The journalist interviewed the author."
+          },
+          "usage_note": "Used for media interviews; भेंटवार्ता is a formal alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "139B1FEFEC58B55D30895DF8F7",
+  "headword": "album",
+  "headword_norm": "album",
+  "tier": 1,
+  "freq_rank": 971,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D9811FDF21E62BDA10075FD652",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "16450b39652a96bdd4e95e8f4afc96f581a50ea5e78f2d27286268e00d760551",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:44.391Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:album#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/album",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "album",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a book or binder for keeping photographs, stamps, or autographs",
+          "formal_hindi": {
+            "devanagari": "अलबम",
+            "transliteration_simple": "album",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "एलबम",
+              "transliteration_simple": "elbam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फोटो एलबम",
+              "roman": "photo elbam",
+              "kind": "everyday",
+              "note": "Common spoken phrase for a photo album."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने पुरानी तस्वीरें अलबम में सहेजी हैं।",
+            "hindi_transliteration_simple": "usne purani tasveerein album mein saheji hain.",
+            "english": "She has preserved the old photographs in an album."
+          },
+          "usage_note": "Standard term for a photo or stamp album; the spelling एलबम is also seen."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a collection of recorded music released as a set of tracks",
+          "formal_hindi": {
+            "devanagari": "अलबम",
+            "transliteration_simple": "album",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "एलबम",
+              "transliteration_simple": "elbam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "म्यूजिक एलबम",
+              "roman": "music elbam",
+              "kind": "everyday",
+              "note": "Common spoken phrase for a music album."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस गायक का नया अलबम बहुत लोकप्रिय हुआ।",
+            "hindi_transliteration_simple": "is gayak ka naya album bahut lokpriya hua.",
+            "english": "This singer's new album became very popular."
+          },
+          "usage_note": "Used for a music release; the same naturalized loanword covers both photo and music albums."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

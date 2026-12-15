@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "222463E4DB52D86A345AC6E8D0",
+  "headword": "series",
+  "headword_norm": "series",
+  "tier": 1,
+  "freq_rank": 425,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F670A0DFCC5ED92C41AE225B59",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a867868173b9edb1aea4ea277d86601203a396124a4d484c1042ec54a7de6bf7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:39.044Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:series#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/series",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "series",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a number of related things or events that come one after another",
+          "formal_hindi": {
+            "devanagari": "श्रृंखला",
+            "transliteration_simple": "shrinkhala",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शृंखला",
+              "transliteration_simple": "shrinkhala",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सिलसिला",
+              "roman": "silsila",
+              "kind": "everyday",
+              "note": "Common in speech for a continuous sequence of events."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुस्तक में घटनाओं की एक लंबी श्रृंखला दी गई है।",
+            "hindi_transliteration_simple": "pustak mein ghatnaon ki ek lambi shrinkhala di gayi hai.",
+            "english": "The book presents a long series of events."
+          },
+          "usage_note": "Standard formal term for a sequence or chain of related items or events."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a television or radio program broadcast in regular episodes",
+          "formal_hindi": {
+            "devanagari": "धारावाहिक",
+            "transliteration_simple": "dharavahik",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सीरियल",
+              "roman": "serial",
+              "kind": "english_loan",
+              "note": "Widely used in everyday speech for a TV serial."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह धारावाहिक हर सप्ताह प्रसारित होता है।",
+            "hindi_transliteration_simple": "yah dharavahik har saptah prasarit hota hai.",
+            "english": "This series is broadcast every week."
+          },
+          "usage_note": "The standard Hindi term for a serialized broadcast program."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

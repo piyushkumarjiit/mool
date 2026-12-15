@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "B0C480A1961DA8D91C75A43CAF",
+  "headword": "opinion",
+  "headword_norm": "opinion",
+  "tier": 1,
+  "freq_rank": 1191,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1890C348CCC2986EE02BB540D6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "966f6488055210f8b78eb47e8933cabe27d6d1b11681666d1af9912280a5c3f4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:12:04.097Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:opinion#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/opinion",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "opinion",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a personal view, judgment, or belief about a topic, person, or thing",
+          "formal_hindi": {
+            "devanagari": "राय",
+            "transliteration_simple": "raay",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मत",
+              "transliteration_simple": "mat",
+              "gender": "m"
+            },
+            {
+              "devanagari": "विचार",
+              "transliteration_simple": "vichaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़याल",
+              "roman": "khayaal",
+              "kind": "everyday",
+              "note": "Common in casual conversation for a personal view."
+            },
+            {
+              "devanagari": "ओपिनियन",
+              "roman": "opinion",
+              "kind": "english_loan",
+              "note": "Heard in urban and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेरी राय में यह प्रस्ताव उचित है।",
+            "hindi_transliteration_simple": "meri raay mein yah prastav uchit hai.",
+            "english": "In my opinion, this proposal is appropriate."
+          },
+          "usage_note": "राय is the most neutral formal term for a personal view; मत is common in voting and public-opinion contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the general view or sentiment held by a group or the public",
+          "formal_hindi": {
+            "devanagari": "जनमत",
+            "transliteration_simple": "janmat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लोकमत",
+              "transliteration_simple": "lokmat",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जनता की राय",
+              "roman": "janta ki raay",
+              "kind": "everyday",
+              "note": "Descriptive everyday phrasing for public sentiment."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस मुद्दे पर जनमत बँटा हुआ है।",
+            "hindi_transliteration_simple": "is mudde par janmat banta hua hai.",
+            "english": "Public opinion is divided on this issue."
+          },
+          "usage_note": "Use जनमत or लोकमत when referring to collective or public sentiment rather than one person's view."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

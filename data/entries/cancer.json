@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "6E63B0B8EDA497908D9A34AFDD",
+  "headword": "cancer",
+  "headword_norm": "cancer",
+  "tier": 1,
+  "freq_rank": 1205,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2C9E3CC46227CFD5A22D32EFEF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7627f3a2416bb2a4d9b9c42babb9e70b780380aea432cb29d081be29655b819f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:12:21.631Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:cancer#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/cancer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "cancer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a serious disease in which abnormal cells grow uncontrollably in the body",
+          "formal_hindi": {
+            "devanagari": "कैंसर",
+            "transliteration_simple": "cancer",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कर्क रोग",
+              "transliteration_simple": "kark rog",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कर्कट रोग",
+              "roman": "karkat rog",
+              "kind": "everyday",
+              "note": "Traditional Hindi term still used in formal writing and health awareness material."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "डॉक्टर ने कहा कि कैंसर का समय पर इलाज संभव है।",
+            "hindi_transliteration_simple": "doktar ne kaha ki cancer ka samay par ilaj sambhav hai.",
+            "english": "The doctor said that cancer can be treated if caught in time."
+          },
+          "usage_note": "The naturalized loanword कैंसर is the most common everyday and formal term; कर्क रोग is the attested formal alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a harmful condition or influence that spreads and damages something over time",
+          "formal_hindi": {
+            "devanagari": "कर्कट",
+            "transliteration_simple": "karkat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कैंसर",
+              "roman": "cancer",
+              "kind": "english_loan",
+              "note": "Used figuratively in speech for a spreading harmful influence."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भ्रष्टाचार समाज के लिए एक कर्कट है।",
+            "hindi_transliteration_simple": "bhrashtachar samaj ke liye ek karkat hai.",
+            "english": "Corruption is a cancer for society."
+          },
+          "usage_note": "Figurative use is less common than the medical sense; कर्कट is the attested formal term for a spreading evil or harmful growth."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "42880BF3D31C12A3604802DAC6",
+  "headword": "research",
+  "headword_norm": "research",
+  "tier": 1,
+  "freq_rank": 378,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "84E1C03327FBA51287E4409FDD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "230d8e923ba97ae3df3c9b43f9beb401f71cd2994200c04ea3330458ecee21ef",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:01.743Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:research#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/research",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "research",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "systematic study or investigation to discover facts or establish new knowledge",
+          "formal_hindi": {
+            "devanagari": "शोध",
+            "transliteration_simple": "shodh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुसंधान",
+              "transliteration_simple": "anusandhan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अन्वेषण",
+              "transliteration_simple": "anveshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिसर्च",
+              "roman": "risarch",
+              "kind": "english_loan",
+              "note": "Very common in informal speech and media."
+            },
+            {
+              "devanagari": "खोज",
+              "roman": "khoj",
+              "kind": "everyday",
+              "note": "Everyday word for a search or investigation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वैज्ञानिक ने नई औषधि पर वर्षों तक शोध किया।",
+            "hindi_transliteration_simple": "vaigyanik ne nayi aushadhi par varshon tak shodh kiya.",
+            "english": "The scientist conducted research on a new medicine for years."
+          },
+          "usage_note": "शोध and अनुसंधान are the standard formal terms; रिसर्च is widely used in casual speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular piece of investigation or study",
+          "formal_hindi": {
+            "devanagari": "शोधकार्य",
+            "transliteration_simple": "shodhkarya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुसंधान कार्य",
+              "transliteration_simple": "anusandhan karya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिसर्च",
+              "roman": "risarch",
+              "kind": "english_loan",
+              "note": "Common in academic and informal contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका शोधकार्य पर्यावरण संरक्षण पर केंद्रित है।",
+            "hindi_transliteration_simple": "uska shodhkarya paryavaran sanrakshan par kendrit hai.",
+            "english": "Her research work focuses on environmental protection."
+          },
+          "usage_note": "Used when referring to a specific study or project rather than the general activity."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to investigate or study something thoroughly",
+          "formal_hindi": {
+            "devanagari": "अनुसंधान करना",
+            "transliteration_simple": "anusandhan karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शोध करना",
+              "transliteration_simple": "shodh karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिसर्च करना",
+              "roman": "risarch karna",
+              "kind": "english_loan",
+              "note": "Frequent in spoken Hindi."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह इस विषय पर अनुसंधान कर रहा है।",
+            "hindi_transliteration_simple": "vah is vishay par anusandhan kar raha hai.",
+            "english": "He is researching this topic."
+          },
+          "usage_note": "Verb use is expressed with करना; the noun forms are more common in formal writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

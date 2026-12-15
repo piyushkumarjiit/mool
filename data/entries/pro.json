@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "90A36CE3F8C63DF3918E85A519",
+  "headword": "pro",
+  "headword_norm": "pro",
+  "tier": 1,
+  "freq_rank": 1193,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "87A8B377FB531EF8AEEB040C6E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fcd64d08a58889aec793723d55e66ca3493bba7fba1056789b32e8cba0c200b2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:12:10.115Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:pro#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/pro",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "pro",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an advantage or positive point of something, especially when weighed against its drawbacks",
+          "formal_hindi": {
+            "devanagari": "लाभ",
+            "transliteration_simple": "laabh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फायदा",
+              "transliteration_simple": "phaayda",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रो",
+              "roman": "pro",
+              "kind": "english_loan",
+              "note": "Common in informal discussion of pros and cons."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस योजना का एक बड़ा लाभ कम खर्च है।",
+            "hindi_transliteration_simple": "is yojana ka ek bada laabh kam kharch hai.",
+            "english": "A major advantage of this plan is its low cost."
+          },
+          "usage_note": "Used for the favorable side in a comparison of pros and cons."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a professional sportsperson",
+          "formal_hindi": {
+            "devanagari": "पेशेवर खिलाड़ी",
+            "transliteration_simple": "peshevar khiladi",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "प्रो",
+              "roman": "pro",
+              "kind": "english_loan",
+              "note": "Informal shorthand for a professional player."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह क्रिकेट का पेशेवर खिलाड़ी है।",
+            "hindi_transliteration_simple": "vah cricket ka peshevar khiladi hai.",
+            "english": "He is a professional cricket player."
+          },
+          "usage_note": "Attested formal term for a paid or professional athlete."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "70296843C2772188BFED35A191",
+  "headword": "crime",
+  "headword_norm": "crime",
+  "tier": 1,
+  "freq_rank": 1322,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "610152A364B00898EE4ED8C73C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b8cdb0c01b1159ae3fe25555ecf99f14b7d19d175b93202c60b553806b664072",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:14:33.262Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:crime#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/crime",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "crime",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an act that breaks the law and is punishable by the state",
+          "formal_hindi": {
+            "devanagari": "अपराध",
+            "transliteration_simple": "apradh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जुर्म",
+              "transliteration_simple": "jurm",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्राइम",
+              "roman": "crime",
+              "kind": "english_loan",
+              "note": "Common in news headlines and urban speech."
+            },
+            {
+              "devanagari": "गुनाह",
+              "roman": "gunah",
+              "kind": "everyday",
+              "note": "Everyday word, often with a moral tone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस ने उस अपराध की जाँच शुरू कर दी।",
+            "hindi_transliteration_simple": "pulis ne us apradh ki jaanch shuru kar di.",
+            "english": "The police began investigating that crime."
+          },
+          "usage_note": "The standard formal term for a legal offence; 'जुर्म' is a common formal alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "criminal acts considered collectively",
+          "formal_hindi": {
+            "devanagari": "अपराध",
+            "transliteration_simple": "apradh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "क्राइम",
+              "roman": "crime",
+              "kind": "english_loan",
+              "note": "Frequent in phrases about rising crime rates."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शहर में अपराध बढ़ रहा है।",
+            "hindi_transliteration_simple": "shahar mein apradh badh raha hai.",
+            "english": "Crime is rising in the city."
+          },
+          "usage_note": "Used as a mass noun for crime in general, especially in news and official reports."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

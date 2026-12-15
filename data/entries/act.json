@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "FB101139E70D2CB3ECE1955B31",
+  "headword": "act",
+  "headword_norm": "act",
+  "tier": 1,
+  "freq_rank": 470,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A87D4185312A18D065005B3DD2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "eb0405c2cc6944e4cbe91702033842b2592e2e9002b7d3984e40ca115bc4caf7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:22.353Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:act#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/act",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "act",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a thing that someone does; a deed or action",
+          "formal_hindi": {
+            "devanagari": "कर्म",
+            "transliteration_simple": "karm",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कार्य",
+              "transliteration_simple": "kary",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "काम",
+              "roman": "kaam",
+              "kind": "everyday",
+              "note": "The most common everyday word for a thing done."
+            },
+            {
+              "devanagari": "व्यवहार",
+              "roman": "vyavhaar",
+              "kind": "everyday",
+              "note": "Used for conduct or behavior rather than a single deed."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका यह कर्म सबको प्रेरित करता है।",
+            "hindi_transliteration_simple": "uska yah karm sabko prerit karta hai.",
+            "english": "This act of his inspires everyone."
+          },
+          "usage_note": "Use कर्म or कार्य for a deed; काम is the everyday spoken choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a law passed by a legislature or parliament",
+          "formal_hindi": {
+            "devanagari": "अधिनियम",
+            "transliteration_simple": "adhiniyam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कानून",
+              "roman": "kanoon",
+              "kind": "everyday",
+              "note": "Common general word for law, not specifically a statute."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संसद ने यह नया अधिनियम पारित किया।",
+            "hindi_transliteration_simple": "sansad ne yah naya adhiniyam parit kiya.",
+            "english": "Parliament passed this new act."
+          },
+          "usage_note": "Standard formal term for a legislative statute."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

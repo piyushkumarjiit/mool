@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "5A5E7EFB6CC143A122EDD769A1",
+  "headword": "ration",
+  "headword_norm": "ration",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AFEC0032121614C03D50BCD06C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1a07b5bdda6a7228aac33d3637dc4ebe0e3c0a590c8ec2e2f115027a76ff1a24",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:45.839Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ration#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ration",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ration",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a fixed share of food or supplies given to a person, especially during a shortage",
+          "formal_hindi": {
+            "devanagari": "राशन",
+            "transliteration_simple": "raashan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "सरकार ने हर परिवार को महीने का राशन दिया।",
+            "hindi_transliteration_simple": "sarkar ne har parivar ko mahine ka raashan diya.",
+            "english": "The government gave every family a monthly ration."
+          },
+          "usage_note": "The standard everyday Hindi term for a fixed food allowance or rationed supplies."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to limit someone's share of food or supplies",
+          "formal_hindi": {
+            "devanagari": "राशन करना",
+            "transliteration_simple": "raashan karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "अधिकारियों ने गाँव में अनाज राशन कर दिया।",
+            "hindi_transliteration_simple": "adhikariyon ne gaanv mein anaj raashan kar diya.",
+            "english": "The officials rationed the grain in the village."
+          },
+          "usage_note": "Used as a verb phrase with करना for limiting supplies; less common than the noun but natural in formal writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

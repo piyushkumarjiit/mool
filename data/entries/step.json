@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "F08EA5C2EA25416A2E37F06293",
+  "headword": "step",
+  "headword_norm": "step",
+  "tier": 1,
+  "freq_rank": 745,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6037DD1B58ADA102DDEBE022CB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "799554c45b75d8b646d64dd9dcbdb789f6db921b0a00592840caa7f888ce2689",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:01:21.605Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:step#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/step",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "step",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a single movement of the foot in walking or running; a pace",
+          "formal_hindi": {
+            "devanagari": "क़दम",
+            "transliteration_simple": "qadam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पग",
+              "transliteration_simple": "pag",
+              "gender": "m"
+            },
+            {
+              "devanagari": "डग",
+              "transliteration_simple": "dag",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टेप",
+              "roman": "step",
+              "kind": "english_loan",
+              "note": "Common in fitness and dance contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने धीरे-धीरे एक क़दम आगे बढ़ाया।",
+            "hindi_transliteration_simple": "usne dheere-dheere ek qadam aage badhaya.",
+            "english": "He slowly took one step forward."
+          },
+          "usage_note": "Standard term for a foot movement; also used figuratively for progress."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a flat surface or rest for the foot in a staircase or ladder",
+          "formal_hindi": {
+            "devanagari": "सीढ़ी",
+            "transliteration_simple": "seedhi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पायदान",
+              "transliteration_simple": "paydaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टेप",
+              "roman": "step",
+              "kind": "english_loan",
+              "note": "Often used for a single stair in modern buildings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सीढ़ी का हर पायदान मज़बूत है।",
+            "hindi_transliteration_simple": "seedhi ka har paydaan mazboot hai.",
+            "english": "Every step of the staircase is sturdy."
+          },
+          "usage_note": "Refers to one stair or rung; पायदान is common for a ladder rung."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "42A1E9F1096CB43F7FC7D4681E",
+  "headword": "zoo",
+  "headword_norm": "zoo",
+  "tier": 1,
+  "freq_rank": 5653,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5A3B14B960F31717B71CCD66BC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9f8b01e0a58f267dfb494edb14dbe60e9dd971385bd2516703a72385faf642e0",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:50:17.828Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:zoo#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/zoo",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "zoo",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a park or facility where live animals are kept and shown to the public",
+          "formal_hindi": {
+            "devanagari": "चिड़ियाघर",
+            "transliteration_simple": "chidiyaghar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्राणी उद्यान",
+              "transliteration_simple": "prani udyan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "जंतुशाला",
+              "transliteration_simple": "jantushala",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ज़ू",
+              "roman": "zoo",
+              "kind": "english_loan",
+              "note": "Common in urban speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चों ने चिड़ियाघर में शेर और हाथी देखे।",
+            "hindi_transliteration_simple": "bachchon ne chidiyaghar mein sher aur hathi dekhe.",
+            "english": "The children saw a lion and an elephant at the zoo."
+          },
+          "usage_note": "The everyday standard term; प्राणी उद्यान is a more formal alternative often seen in official writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

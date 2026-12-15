@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "0767AE8E84E8173AB67EA574F8",
+  "headword": "damage",
+  "headword_norm": "damage",
+  "tier": 1,
+  "freq_rank": 1289,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A18927B2C9D4E14C0886572AA6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cc4978d8e5921ecb489391d348af28cd35d65ece4f6fff1234e42762e00c6e41",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:13:57.354Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:damage#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/damage",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "damage",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "physical harm or injury that makes something less sound or valuable",
+          "formal_hindi": {
+            "devanagari": "क्षति",
+            "transliteration_simple": "kshati",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हानि",
+              "transliteration_simple": "haani",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नुकसान",
+              "roman": "nuksaan",
+              "kind": "everyday",
+              "note": "The most common spoken word for loss or harm in daily conversation."
+            },
+            {
+              "devanagari": "डैमेज",
+              "roman": "damage",
+              "kind": "english_loan",
+              "note": "Frequently used in urban speech, especially for damaged goods or vehicles."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाढ़ से फसलों को भारी क्षति हुई।",
+            "hindi_transliteration_simple": "baadh se fasalon ko bhaari kshati hui.",
+            "english": "The crops suffered heavy damage from the flood."
+          },
+          "usage_note": "Standard formal noun for physical harm or loss; क्षति is preferred in news and official writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to harm or spoil the condition or value of something",
+          "formal_hindi": {
+            "devanagari": "क्षति पहुँचाना",
+            "transliteration_simple": "kshati pahunchana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हानि पहुँचाना",
+              "transliteration_simple": "haani pahunchana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नुकसान पहुँचाना",
+              "roman": "nuksaan pahunchana",
+              "kind": "everyday",
+              "note": "Common spoken phrasing for causing damage."
+            },
+            {
+              "devanagari": "बिगाड़ना",
+              "roman": "bigaadna",
+              "kind": "everyday",
+              "note": "Everyday verb meaning to spoil or ruin something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "तेज़ हवा ने छत को क्षति पहुँचाई।",
+            "hindi_transliteration_simple": "tez hawa ne chhat ko kshati pahunchai.",
+            "english": "The strong wind damaged the roof."
+          },
+          "usage_note": "Hindi expresses the verb sense with a compound verb like क्षति पहुँचाना rather than a single word."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

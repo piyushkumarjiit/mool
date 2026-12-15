@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "052988CEEB7A9D22EE15E1B510",
+  "headword": "queue",
+  "headword_norm": "queue",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "11DAFCBE2DFBD0D1580090293E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "64ba4b8ffe01a8b3f2af4f68983006fa00ad6857368602e60efc4eb55667c879",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:42.428Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:queue#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/queue",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "queue",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a line of people or vehicles waiting for their turn",
+          "formal_hindi": {
+            "devanagari": "क़तार",
+            "transliteration_simple": "qataar",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पंक्ति",
+              "transliteration_simple": "pankti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लाइन",
+              "roman": "line",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech for any waiting line."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "टिकट घर के बाहर लोगों की लंबी क़तार लगी थी।",
+            "hindi_transliteration_simple": "tikat ghar ke bahar logon ki lambi qataar lagi thi.",
+            "english": "A long queue of people had formed outside the ticket office."
+          },
+          "usage_note": "Standard formal term for a physical waiting line; पंक्ति is a slightly more general alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a waiting list or ordered sequence of people or tasks to be handled in turn",
+          "formal_hindi": {
+            "devanagari": "प्रतीक्षा सूची",
+            "transliteration_simple": "pratiksha soochi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क़तार",
+              "transliteration_simple": "qataar",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वेटिंग लिस्ट",
+              "roman": "waiting list",
+              "kind": "english_loan",
+              "note": "Common in offices and service contexts for a waiting list."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आवास के लिए उसका नाम प्रतीक्षा सूची में है।",
+            "hindi_transliteration_simple": "aavas ke liye uska naam pratiksha soochi mein hai.",
+            "english": "His name is on the waiting list for housing."
+          },
+          "usage_note": "Used for an abstract waiting list or ordered sequence rather than a physical line."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

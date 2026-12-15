@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "DABD3B27F42AC85CB79AAC54E6",
+  "headword": "kitchen",
+  "headword_norm": "kitchen",
+  "tier": 1,
+  "freq_rank": 2202,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FBDC13423B090598169B01E123",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "16844bec572779a85b488fc7d7e1da14f03422e8a7b5d48b2254d868f8c91285",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:11.223Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:kitchen#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/kitchen",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "kitchen",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a room or area where food is prepared and cooked",
+          "formal_hindi": {
+            "devanagari": "रसोई",
+            "transliteration_simple": "rasoi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रसोईघर",
+              "transliteration_simple": "rasoighar",
+              "gender": "m"
+            },
+            {
+              "devanagari": "पाकशाला",
+              "transliteration_simple": "pakshala",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "किचन",
+              "roman": "kitchen",
+              "kind": "english_loan",
+              "note": "Widely used in urban speech and home design contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माँ रसोई में खाना बना रही है।",
+            "hindi_transliteration_simple": "maa rasoi mein khana bana rahi hai.",
+            "english": "Mother is cooking food in the kitchen."
+          },
+          "usage_note": "रसोई is the most common everyday and formal term; रसोईघर is a slightly more explicit room-focused variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a style or tradition of cooking, as in a regional cuisine",
+          "formal_hindi": {
+            "devanagari": "पाकशैली",
+            "transliteration_simple": "pakshaili",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पाककला",
+              "transliteration_simple": "pakkal",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खानपान",
+              "roman": "khanpan",
+              "kind": "everyday",
+              "note": "Common in everyday talk about food habits and regional styles."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दक्षिण भारतीय पाकशैली अपने मसालों के लिए प्रसिद्ध है।",
+            "hindi_transliteration_simple": "dakshin bharatiya pakshaili apne masalon ke liye prasiddh hai.",
+            "english": "South Indian cuisine is famous for its spices."
+          },
+          "usage_note": "Used for the culinary style sense; पाकशैली is formal, while खानपान is the everyday spoken equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

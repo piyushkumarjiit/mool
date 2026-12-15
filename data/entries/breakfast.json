@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "2712F33FC5CD2E62E16A7E2294",
+  "headword": "breakfast",
+  "headword_norm": "breakfast",
+  "tier": 1,
+  "freq_rank": 2371,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E1DC901767DFEA9D1EB1B49C85",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "95e49a65f3c4541a23cb79ebec493a926541cdfe02b7b6ff8d801fca8137cb3d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:43:17.553Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:breakfast#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/breakfast",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "breakfast",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the first meal of the day, usually eaten in the morning",
+          "formal_hindi": {
+            "devanagari": "कलेवा",
+            "transliteration_simple": "kaleva",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कलेऊ",
+              "transliteration_simple": "kaleu",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नाश्ता",
+              "roman": "nashta",
+              "kind": "everyday",
+              "note": "The most common spoken word for the morning meal."
+            },
+            {
+              "devanagari": "ब्रेकफास्ट",
+              "roman": "breakfast",
+              "kind": "english_loan",
+              "note": "Frequent in urban and restaurant contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सुबह का कलेवा हमने घर पर ही किया।",
+            "hindi_transliteration_simple": "subah ka kaleva hamne ghar par hi kiya.",
+            "english": "We had our morning breakfast at home."
+          },
+          "usage_note": "कलेवा and कलेऊ are attested formal terms; नाश्ता is the everyday spoken equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

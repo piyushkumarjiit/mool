@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "D9541328ED91A3B31C427E5CD7",
+  "headword": "library",
+  "headword_norm": "library",
+  "tier": 1,
+  "freq_rank": 1417,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AD95AFAEBDF508346B2BF32E5C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "41aa1ae974d9ddbb1fbb6b7e14ff90cc7762c8bbbe9898e9b7aea396faf06b9e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:18.993Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:library#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/library",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "library",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a place where books and other materials are kept for reading or borrowing",
+          "formal_hindi": {
+            "devanagari": "पुस्तकालय",
+            "transliteration_simple": "pustakalay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ग्रंथालय",
+              "transliteration_simple": "granthalay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लाइब्रेरी",
+              "roman": "library",
+              "kind": "english_loan",
+              "note": "Widely used in everyday speech, especially in cities."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यार्थी पुस्तकालय में पढ़ाई करते हैं।",
+            "hindi_transliteration_simple": "vidyarthi pustakalay mein padhai karte hain.",
+            "english": "Students study in the library."
+          },
+          "usage_note": "The standard formal term for a library as a place or institution."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a collection of books or other stored information",
+          "formal_hindi": {
+            "devanagari": "पुस्तक संग्रह",
+            "transliteration_simple": "pustak sangrah",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ग्रंथागार",
+              "transliteration_simple": "granthagar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसके घर में पुस्तक संग्रह बहुत बड़ा है।",
+            "hindi_transliteration_simple": "uske ghar mein pustak sangrah bahut bada hai.",
+            "english": "His book collection at home is very large."
+          },
+          "usage_note": "Used for a personal or institutional collection of books rather than a building."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

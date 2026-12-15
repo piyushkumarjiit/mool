@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "entry_id": "05918F0C107C7DAA2D03A66C25",
+  "headword": "age",
+  "headword_norm": "age",
+  "tier": 1,
+  "freq_rank": 449,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "29B06704DE1BE9AC35B7C2257B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dd695b0fef17f5cecb3523d5ab16c4372daa71b692ef53fe95ad98c9aa9cffe6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:05.296Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:age#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/age",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "age",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the number of years a person or thing has lived or existed",
+          "formal_hindi": {
+            "devanagari": "आयु",
+            "transliteration_simple": "aayu",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उम्र",
+              "transliteration_simple": "umr",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उमर",
+              "roman": "umar",
+              "kind": "everyday",
+              "note": "Common colloquial pronunciation of उम्र."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी आयु अभी बीस वर्ष है।",
+            "hindi_transliteration_simple": "uski aayu abhi bees varsh hai.",
+            "english": "His age is only twenty years."
+          },
+          "usage_note": "Standard formal term for age in years; उम्र is equally common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the state of being old; old age",
+          "formal_hindi": {
+            "devanagari": "वृद्धावस्था",
+            "transliteration_simple": "vriddhavastha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बुढ़ापा",
+              "transliteration_simple": "budhapa",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वृद्धावस्था में उन्हें सहायता की आवश्यकता है।",
+            "hindi_transliteration_simple": "vriddhavastha mein unhein sahayata ki aavashyakta hai.",
+            "english": "In old age they need assistance."
+          },
+          "usage_note": "वृद्धावस्था is the formal term; बुढ़ापा is the everyday spoken word."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a particular period of history or a long span of time",
+          "formal_hindi": {
+            "devanagari": "युग",
+            "transliteration_simple": "yug",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "काल",
+              "transliteration_simple": "kaal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ज़माना",
+              "roman": "zamana",
+              "kind": "everyday",
+              "note": "Common spoken word for an era or period."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह युग तकनीक का युग है।",
+            "hindi_transliteration_simple": "yah yug takneek ka yug hai.",
+            "english": "This is the age of technology."
+          },
+          "usage_note": "Used for historical or cultural eras; युग is the standard formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

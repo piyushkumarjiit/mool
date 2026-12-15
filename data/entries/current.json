@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "DE7F138A31B84EEF2F69D00A6C",
+  "headword": "current",
+  "headword_norm": "current",
+  "tier": 1,
+  "freq_rank": 511,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "54B277AAB5F5F4386CB687C906",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b5f2628c6c9d25c76bcf90e57b5619df08c73d4988b28aac5220e868e19a5fb2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:57:06.567Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:current#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/current",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "current",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a continuous flow of water, air, or another fluid in a particular direction",
+          "formal_hindi": {
+            "devanagari": "धारा",
+            "transliteration_simple": "dhara",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रवाह",
+              "transliteration_simple": "pravah",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बहाव",
+              "roman": "bahav",
+              "kind": "everyday",
+              "note": "Common spoken word for the flow of water or air."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नदी की धारा बहुत तेज़ थी।",
+            "hindi_transliteration_simple": "nadi ki dhara bahut tez thi.",
+            "english": "The river's current was very fast."
+          },
+          "usage_note": "Standard term for the flow of water, air, or other fluids."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the flow of electric charge through a conductor; electric current",
+          "formal_hindi": {
+            "devanagari": "विद्युत धारा",
+            "transliteration_simple": "vidyut dhara",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "धारा",
+              "transliteration_simple": "dhara",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "करंट",
+              "roman": "karant",
+              "kind": "english_loan",
+              "note": "Widely used in everyday speech for electric current."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "तार में विद्युत धारा प्रवाहित हो रही है।",
+            "hindi_transliteration_simple": "tar mein vidyut dhara pravahit ho rahi hai.",
+            "english": "Electric current is flowing through the wire."
+          },
+          "usage_note": "Standard formal term for electric current; धारा alone is also common in context."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "5720DE89343CA1C592D54C1D7A",
+  "headword": "award",
+  "headword_norm": "award",
+  "tier": 1,
+  "freq_rank": 1343,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "78EA51C1DA21DC626A582CF5C2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3889ba11cf160ee2d43074d112ef3fe668fb505b17fda840c333b8f7950c996e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:42:49.312Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:award#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/award",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "award",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a prize, trophy, or honor given for merit or achievement",
+          "formal_hindi": {
+            "devanagari": "पुरस्कार",
+            "transliteration_simple": "puraskar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इनाम",
+              "transliteration_simple": "inaam",
+              "gender": "m"
+            },
+            {
+              "devanagari": "सम्मान",
+              "transliteration_simple": "samman",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अवार्ड",
+              "roman": "award",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for film and sports awards."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे उसकी कड़ी मेहनत के लिए पुरस्कार मिला।",
+            "hindi_transliteration_simple": "use uski kadi mehnat ke liye puraskar mila.",
+            "english": "He received an award for his hard work."
+          },
+          "usage_note": "Standard formal term for a prize or honor; इनाम is common for smaller or everyday rewards."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to give a prize or honor to someone",
+          "formal_hindi": {
+            "devanagari": "सम्मानित करना",
+            "transliteration_simple": "sammanit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पुरस्कृत करना",
+              "transliteration_simple": "puraskrit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अवार्ड देना",
+              "roman": "award dena",
+              "kind": "english_loan",
+              "note": "Common in informal and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संस्था ने उन्हें उनके योगदान के लिए सम्मानित किया।",
+            "hindi_transliteration_simple": "sanstha ne unhein unke yogdan ke liye sammanit kiya.",
+            "english": "The organization awarded him for his contribution."
+          },
+          "usage_note": "Used for conferring honors or prizes; पुरस्कृत करना is slightly more formal."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

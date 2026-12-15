@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "entry_id": "6DD1BD3FA38437CBC843C9D704",
+  "headword": "happen",
+  "headword_norm": "happen",
+  "tier": 1,
+  "freq_rank": 603,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F69C48D82EB3734D38AFA28B93",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "298591f58a7720c7d26ae4dc2f70451098d1df43463278e232918e1b3ba09ab6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:58:53.289Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:happen#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/happen",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "happen",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to occur or take place",
+          "formal_hindi": {
+            "devanagari": "घटित होना",
+            "transliteration_simple": "ghatit hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घटना",
+              "transliteration_simple": "ghatna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "होना",
+              "roman": "hona",
+              "kind": "everyday",
+              "note": "The most common everyday verb for something happening."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह घटना कल शाम को घटित हुई।",
+            "hindi_transliteration_simple": "yah ghatna kal shaam ko ghatit hui.",
+            "english": "This event took place yesterday evening."
+          },
+          "usage_note": "Standard formal verb for an event occurring; the everyday spoken choice is usually होना."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to befall someone; to come about for a person",
+          "formal_hindi": {
+            "devanagari": "होना",
+            "transliteration_simple": "hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पड़ना",
+              "roman": "padna",
+              "kind": "everyday",
+              "note": "Used in phrases like what happened to him."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके साथ जो हुआ, वह दुर्भाग्यपूर्ण था।",
+            "hindi_transliteration_simple": "uske saath jo hua, vah durbhagyapurn tha.",
+            "english": "What happened to him was unfortunate."
+          },
+          "usage_note": "Used when something befalls a person; often appears in the construction के साथ होना."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to occur by chance or unexpectedly",
+          "formal_hindi": {
+            "devanagari": "संयोगवश होना",
+            "transliteration_simple": "sanyogvash hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "अचानक होना",
+              "roman": "achanak hona",
+              "kind": "everyday",
+              "note": "Common spoken way to say something happened suddenly."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह मुलाकात संयोगवश हुई।",
+            "hindi_transliteration_simple": "yah mulakat sanyogvash hui.",
+            "english": "This meeting happened by chance."
+          },
+          "usage_note": "Formal phrasing for accidental or chance occurrence; everyday speech often uses अचानक होना."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

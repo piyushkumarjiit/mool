@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "80058F92B54577EB8354F2563E",
+  "headword": "life",
+  "headword_norm": "life",
+  "tier": 1,
+  "freq_rank": 128,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4495B2B9C04711FC0E5721E177",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0c2bd07b459302c63b51d47ae3b6d6761be7f25e24b2a51b86cb949c554c7ae1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:50:58.105Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:life#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/life",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "life",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the state of being alive; the condition that distinguishes living organisms from non-living things",
+          "formal_hindi": {
+            "devanagari": "जीवन",
+            "transliteration_simple": "jeevan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्राण",
+              "transliteration_simple": "praan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ज़िंदगी",
+              "roman": "zindagi",
+              "kind": "everyday",
+              "note": "Very common in everyday speech and film lyrics."
+            },
+            {
+              "devanagari": "हयात",
+              "roman": "hayaat",
+              "kind": "everyday",
+              "note": "Common in Urdu-influenced Hindi, especially in poetry."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "जीवन में संघर्ष और सुख दोनों आते हैं।",
+            "hindi_transliteration_simple": "jeevan mein sangharsh aur sukh dono aate hain.",
+            "english": "Life brings both struggle and joy."
+          },
+          "usage_note": "The standard formal term for life in the broad biological and philosophical sense."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the period between birth and death; a person's lifespan",
+          "formal_hindi": {
+            "devanagari": "आयु",
+            "transliteration_simple": "aayu",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उम्र",
+              "transliteration_simple": "umr",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उमर",
+              "roman": "umar",
+              "kind": "everyday",
+              "note": "Colloquial spelling and pronunciation of उम्र."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी आयु अभी तीस वर्ष है।",
+            "hindi_transliteration_simple": "uski aayu abhi tees varsh hai.",
+            "english": "His age is only thirty years right now."
+          },
+          "usage_note": "Used for age or lifespan; आयु is more formal, उम्र more conversational."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the quality of energy, vitality, or liveliness in something",
+          "formal_hindi": {
+            "devanagari": "जीवंतता",
+            "transliteration_simple": "jeevantata",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सजीवता",
+              "transliteration_simple": "sajeevta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जान",
+              "roman": "jaan",
+              "kind": "everyday",
+              "note": "Used figuratively for vitality, as in 'इसमें जान है'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस चित्र में जीवंतता साफ दिखाई देती है।",
+            "hindi_transliteration_simple": "is chitra mein jeevantata saaf dikhai deti hai.",
+            "english": "The vitality in this painting is clearly visible."
+          },
+          "usage_note": "Figurative sense describing liveliness or animating energy."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

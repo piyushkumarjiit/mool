@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "796E642D6C7E12D22B570548C7",
+  "headword": "highway",
+  "headword_norm": "highway",
+  "tier": 1,
+  "freq_rank": 3000,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EE02CEDF77BD9954D6680A721E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d26d9d76e79c2bb075ccfe13bff7a17cdd404abce77d3f1f81a4814fffe66dbf",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:37.941Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:highway#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/highway",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "highway",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a major public road connecting cities or towns, usually wide and built for fast traffic",
+          "formal_hindi": {
+            "devanagari": "राजमार्ग",
+            "transliteration_simple": "rajmarg",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "महामार्ग",
+              "transliteration_simple": "mahamarg",
+              "gender": "m"
+            },
+            {
+              "devanagari": "महापथ",
+              "transliteration_simple": "mahapath",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हाइवे",
+              "roman": "highway",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech and signage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह राजमार्ग दो बड़े शहरों को जोड़ता है।",
+            "hindi_transliteration_simple": "yah rajmarg do bade shahron ko jodta hai.",
+            "english": "This highway connects two large cities."
+          },
+          "usage_note": "Standard formal term for a major intercity road; राजपथ is now mainly associated with a ceremonial avenue and is not the general word for highway."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

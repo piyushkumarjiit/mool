@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "94EAF23940D938E37A99D0EFA2",
+  "headword": "mortgage",
+  "headword_norm": "mortgage",
+  "tier": 1,
+  "freq_rank": 3635,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "20BBBD67E14297E375BDF8A824",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b645becae15e3570f64a932a977deee78bd67e04748790535158d3f1664e296b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:51.797Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mortgage#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/mortgage",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "mortgage",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a loan secured by pledging property, or the legal arrangement by which property is pledged as security for a loan",
+          "formal_hindi": {
+            "devanagari": "बंधक",
+            "transliteration_simple": "bandhak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गिरवी",
+              "transliteration_simple": "girvi",
+              "gender": "f"
+            },
+            {
+              "devanagari": "रहन",
+              "transliteration_simple": "rahan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मॉर्गेज",
+              "roman": "mortgage",
+              "kind": "english_loan",
+              "note": "Common in urban banking and real-estate talk."
+            },
+            {
+              "devanagari": "रेहन",
+              "roman": "rehan",
+              "kind": "everyday",
+              "note": "Spoken variant of the formal term, common in northern India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मकान खरीदने के लिए अधिकोष से बंधक लिया।",
+            "hindi_transliteration_simple": "usne makaan khareedne ke liye adhikosh se bandhak liya.",
+            "english": "He took a mortgage from the bank to buy a house."
+          },
+          "usage_note": "बंधक is the standard formal term for a property-backed loan; गिरवी and रहन are also widely understood."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to pledge property as security in order to obtain a loan",
+          "formal_hindi": {
+            "devanagari": "बंधक रखना",
+            "transliteration_simple": "bandhak rakhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गिरवी रखना",
+              "transliteration_simple": "girvi rakhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेहन रखना",
+              "roman": "rehan rakhna",
+              "kind": "everyday",
+              "note": "Spoken variant used in everyday conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने जमीन बंधक रखकर व्यापार के लिए ऋण लिया।",
+            "hindi_transliteration_simple": "usne zameen bandhak rakhkar vyapaar ke liye rin liya.",
+            "english": "He mortgaged his land to take a loan for his business."
+          },
+          "usage_note": "As a verb, Hindi normally uses the compound बंधक रखना or गिरवी रखना rather than a single verb."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

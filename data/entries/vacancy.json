@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "57EEEA4AFB84188670BE8D0B5C",
+  "headword": "vacancy",
+  "headword_norm": "vacancy",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "83BEA5BE96906DF2585CA24AB3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c3652bc6b9db6648bb4b630a354fc61bd109577d9d7fc68a42aa83d21bfb34e7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:49:49.625Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:vacancy#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/vacancy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "vacancy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an unoccupied job position that is available to be filled",
+          "formal_hindi": {
+            "devanagari": "रिक्त पद",
+            "transliteration_simple": "rikt pad",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रिक्त-पद",
+              "transliteration_simple": "rikt-pad",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वैकेंसी",
+              "roman": "vaikensi",
+              "kind": "english_loan",
+              "note": "Widely used in job advertisements and office talk."
+            },
+            {
+              "devanagari": "खाली पद",
+              "roman": "khaali pad",
+              "kind": "everyday",
+              "note": "Common spoken way to refer to an unfilled post."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने लेखा विभाग में एक रिक्त पद की घोषणा की।",
+            "hindi_transliteration_simple": "kampani ne lekha vibhag mein ek rikt pad ki ghoshna ki.",
+            "english": "The company announced a vacancy in the accounts department."
+          },
+          "usage_note": "Standard formal term for an unfilled post; the loanword is common in informal and recruitment contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an available room or accommodation, as in a hotel or guest house",
+          "formal_hindi": {
+            "devanagari": "रिक्त कक्ष",
+            "transliteration_simple": "rikt kaksh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खाली कमरा",
+              "transliteration_simple": "khaali kamra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वैकेंसी",
+              "roman": "vaikensi",
+              "kind": "english_loan",
+              "note": "Used at hotel desks and in booking conversations."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "होटल में इस समय कोई रिक्त कक्ष उपलब्ध नहीं है।",
+            "hindi_transliteration_simple": "hotel mein is samay koi rikt kaksh uplabdh nahin hai.",
+            "english": "There is no vacant room available at the hotel at this time."
+          },
+          "usage_note": "Used for hotel or guest-house rooms; the everyday alternative is common in speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "an empty or unoccupied space",
+          "formal_hindi": {
+            "devanagari": "रिक्त स्थान",
+            "transliteration_simple": "rikt sthan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खाली जगह",
+              "transliteration_simple": "khaali jagah",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खाली स्थान",
+              "roman": "khaali sthan",
+              "kind": "everyday",
+              "note": "Common spoken variant for an empty spot."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पार्किंग में एक रिक्त स्थान दिखाई दे रहा है।",
+            "hindi_transliteration_simple": "parking mein ek rikt sthan dikhai de raha hai.",
+            "english": "An empty space is visible in the parking area."
+          },
+          "usage_note": "General term for an empty spot or gap; also used on forms for blank spaces."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

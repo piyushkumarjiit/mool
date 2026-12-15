@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "929054FC1A9B2070553C7D9DA5",
+  "headword": "production",
+  "headword_norm": "production",
+  "tier": 1,
+  "freq_rank": 717,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D90F5344399875602612531399",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b679cfe7e78f2284e843fefa77ff735c44f7c724533600ec694c9f66b97c9335",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:00:42.708Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:production#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/production",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "production",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act or process of making or manufacturing something",
+          "formal_hindi": {
+            "devanagari": "उत्पादन",
+            "transliteration_simple": "utpadan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निर्माण",
+              "transliteration_simple": "nirman",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रोडक्शन",
+              "roman": "production",
+              "kind": "english_loan",
+              "note": "Common in business and factory talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस कारखाने में कपड़े का उत्पादन बढ़ गया है।",
+            "hindi_transliteration_simple": "is karkhane mein kapde ka utpadan badh gaya hai.",
+            "english": "Cloth production has increased in this factory."
+          },
+          "usage_note": "Standard formal term for industrial or agricultural production."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the total amount of something that is produced",
+          "formal_hindi": {
+            "devanagari": "उत्पाद",
+            "transliteration_simple": "utpad",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपज",
+              "transliteration_simple": "upaj",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रोडक्ट",
+              "roman": "product",
+              "kind": "english_loan",
+              "note": "Often used for a manufactured item or output."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस वर्ष गेहूँ का उत्पाद पिछले वर्ष से अधिक है।",
+            "hindi_transliteration_simple": "is varsh gehun ka utpad pichhle varsh se adhik hai.",
+            "english": "This year's wheat output is higher than last year's."
+          },
+          "usage_note": "Used for the quantity or yield produced, especially in agriculture and industry."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

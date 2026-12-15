@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "B39D9EAAB7EF52927522CC2D9C",
+  "headword": "forget",
+  "headword_norm": "forget",
+  "tier": 1,
+  "freq_rank": 887,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8EB16301B57F3E0FFF0A902170",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "42b69e65e25458560db3b83d5a896399653d243085c1925c1b01c3df150c6ed9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:03:53.862Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:forget#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/forget",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "forget",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to fail to remember something or someone",
+          "formal_hindi": {
+            "devanagari": "भूलना",
+            "transliteration_simple": "bhoolna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विस्मरण होना",
+              "transliteration_simple": "vismaran hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बिसरना",
+              "roman": "bisarna",
+              "kind": "everyday",
+              "note": "Common in rural and poetic speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैं अपनी चाबी कहाँ रखी, यह भूल गया।",
+            "hindi_transliteration_simple": "main apni chaabi kahan rakhi, yah bhool gaya.",
+            "english": "I forgot where I kept my key."
+          },
+          "usage_note": "The everyday verb for losing a memory; भूलना is the standard form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to unintentionally fail to do something",
+          "formal_hindi": {
+            "devanagari": "भूलना",
+            "transliteration_simple": "bhoolna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "चूकना",
+              "roman": "chookna",
+              "kind": "everyday",
+              "note": "Used when a task is missed by oversight."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह दवा लेना भूल गया।",
+            "hindi_transliteration_simple": "vah dava lena bhool gaya.",
+            "english": "He forgot to take his medicine."
+          },
+          "usage_note": "Used with an infinitive or noun for an omitted action."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to leave something behind by mistake",
+          "formal_hindi": {
+            "devanagari": "छोड़ आना",
+            "transliteration_simple": "chhod aana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भूल जाना",
+              "transliteration_simple": "bhool jaana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रह जाना",
+              "roman": "rah jaana",
+              "kind": "everyday",
+              "note": "Colloquial for something left behind unintentionally."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैं अपना छाता गाड़ी में छोड़ आया।",
+            "hindi_transliteration_simple": "main apna chhata gaadi mein chhod aaya.",
+            "english": "I left my umbrella behind in the car."
+          },
+          "usage_note": "छोड़ आना is the natural formal phrasing for leaving an item behind."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

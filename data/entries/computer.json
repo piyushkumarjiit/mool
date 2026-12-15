@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "0750B8B15432C74BA9990EC7FC",
+  "headword": "computer",
+  "headword_norm": "computer",
+  "tier": 1,
+  "freq_rank": 1097,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B03D54EF44F912D135FD636026",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f026712345bb118e91ae352567711bd7b648dd88519b7e7357dd9edd93165dd3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:43:57.115Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:computer#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/computer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "computer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a programmable electronic device that stores and processes data and runs software",
+          "formal_hindi": {
+            "devanagari": "संगणक",
+            "transliteration_simple": "sanganak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभिकलित्र",
+              "transliteration_simple": "abhikalitra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कंप्यूटर",
+              "roman": "computer",
+              "kind": "english_loan",
+              "note": "The dominant everyday spoken form across India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने संगणक पर एक नया दस्तावेज़ बनाया।",
+            "hindi_transliteration_simple": "usne apne sanganak par ek naya dastavez banaya.",
+            "english": "He created a new document on his computer."
+          },
+          "usage_note": "संगणक is the standard formal term used in official and academic Hindi; कंप्यूटर is the usual spoken form."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

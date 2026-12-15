@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "F8016A38696B10DE26046B3E65",
+  "headword": "respect",
+  "headword_norm": "respect",
+  "tier": 1,
+  "freq_rank": 960,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "89DF50CB1265BC245D95D5C570",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4ee201420d2c2806cdf54dc4941cf661a18c8a193a73abe437a051d5daf5bc37",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:35.681Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:respect#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/respect",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "respect",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a feeling of admiration or high regard for someone or something",
+          "formal_hindi": {
+            "devanagari": "आदर",
+            "transliteration_simple": "aadar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सम्मान",
+              "transliteration_simple": "samman",
+              "gender": "m"
+            },
+            {
+              "devanagari": "इज़्ज़त",
+              "transliteration_simple": "izzat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिस्पेक्ट",
+              "roman": "rispekt",
+              "kind": "english_loan",
+              "note": "Common in informal urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमें अपने बड़ों का आदर करना चाहिए।",
+            "hindi_transliteration_simple": "hamein apne badon ka aadar karna chahiye.",
+            "english": "We should respect our elders."
+          },
+          "usage_note": "Standard formal noun for esteem or regard; also used as a verb phrase with करना."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "polite greetings or expressions of regard",
+          "formal_hindi": {
+            "devanagari": "अभिवादन",
+            "transliteration_simple": "abhivadan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नमस्कार",
+              "transliteration_simple": "namaskar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रणाम",
+              "roman": "pranam",
+              "kind": "everyday",
+              "note": "Common respectful greeting, especially to elders."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बड़ों को अभिवादन किया।",
+            "hindi_transliteration_simple": "usne badon ko abhivadan kiya.",
+            "english": "He offered respectful greetings to the elders."
+          },
+          "usage_note": "Used for formal or respectful greetings; not for condolences specifically."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

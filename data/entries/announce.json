@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "7BBDF55E14BC7179F92EF639CF",
+  "headword": "announce",
+  "headword_norm": "announce",
+  "tier": 1,
+  "freq_rank": 1118,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7F73174C2D305FFAA664B33D63",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "027911df69f1bfd515afdaeb21832cd1cc2d0c1164ce39828ac0565cf49ac7e6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:10:58.096Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:announce#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/announce",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "announce",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make something known publicly or officially",
+          "formal_hindi": {
+            "devanagari": "घोषणा करना",
+            "transliteration_simple": "ghoshna karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्घोषणा करना",
+              "transliteration_simple": "udghoshna karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एलान करना",
+              "roman": "elan karna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for making a public declaration."
+            },
+            {
+              "devanagari": "ऐलान करना",
+              "roman": "ailan karna",
+              "kind": "everyday",
+              "note": "Spelling variant widely heard in speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने नई योजना की घोषणा की।",
+            "hindi_transliteration_simple": "sarkar ne nayi yojana ki ghoshna ki.",
+            "english": "The government announced a new scheme."
+          },
+          "usage_note": "The standard formal verb for public or official announcements; often used with a noun object such as a plan, result, or decision."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to declare or state something formally",
+          "formal_hindi": {
+            "devanagari": "घोषित करना",
+            "transliteration_simple": "ghoshit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "बता देना",
+              "roman": "bata dena",
+              "kind": "everyday",
+              "note": "Casual spoken equivalent when the declaration is informal."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "न्यायालय ने अपना निर्णय घोषित किया।",
+            "hindi_transliteration_simple": "nyayalay ne apna nirnay ghoshit kiya.",
+            "english": "The court announced its decision."
+          },
+          "usage_note": "Used for formal declarations, verdicts, and official statements; more formal than casual spoken alternatives."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

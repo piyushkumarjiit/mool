@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "entry_id": "85D9C5FA1AE4C1825470D6A30E",
+  "headword": "lock",
+  "headword_norm": "lock",
+  "tier": 1,
+  "freq_rank": 2891,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "93FC6BA3B18AA23BB1A57A47AD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1e6c7e937aec6b769eea2948a938c8ecfd7da12cc0019a69db576264e458961f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:26.370Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:lock#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/lock",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "lock",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a device fastened to a door, box, or gate that can only be opened with a key or combination",
+          "formal_hindi": {
+            "devanagari": "ताला",
+            "transliteration_simple": "tala",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "लॉक",
+              "roman": "lock",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for digital or combination locks."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने दरवाज़े पर मज़बूत ताला लगाया।",
+            "hindi_transliteration_simple": "usne darvaze par mazboot tala lagaya.",
+            "english": "He put a strong lock on the door."
+          },
+          "usage_note": "Standard everyday term for a physical lock; the loanword is common in modern contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a mechanism or token that restricts access to a shared resource in computing",
+          "formal_hindi": {
+            "devanagari": "ताला",
+            "transliteration_simple": "tala",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "लॉक",
+              "roman": "lock",
+              "kind": "english_loan",
+              "note": "The usual term in software and technical speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "साझा संचिका पर ताला लगाकर उसे सुरक्षित रखा गया।",
+            "hindi_transliteration_simple": "sajha sanchika par tala lagakar use surakshit rakha gaya.",
+            "english": "The shared file was kept safe by applying a lock."
+          },
+          "usage_note": "In computing, the native term is understood but the English loanword is more frequent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

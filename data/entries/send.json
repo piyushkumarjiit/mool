@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "4DDE5FD36C6D2556BE8A679E01",
+  "headword": "send",
+  "headword_norm": "send",
+  "tier": 1,
+  "freq_rank": 688,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C9AFD7215CC99A5B3B1AFFF30F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ee953b3089490d1611ba13f6d870496648aab59eb028bf474e014eb666a1fa52",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:00:19.185Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:send#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/send",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "send",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to cause something such as an object or message to go from one place or person to another",
+          "formal_hindi": {
+            "devanagari": "भेजना",
+            "transliteration_simple": "bhejna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पठाना",
+              "transliteration_simple": "pathana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रवाना करना",
+              "roman": "ravana karna",
+              "kind": "everyday",
+              "note": "Common when referring to dispatching a person or item."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैंने अपने मित्र को एक पत्र भेजा।",
+            "hindi_transliteration_simple": "maine apne mitra ko ek patra bheja.",
+            "english": "I sent a letter to my friend."
+          },
+          "usage_note": "The standard everyday verb for sending objects, messages, or people."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

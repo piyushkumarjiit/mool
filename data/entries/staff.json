@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "entry_id": "3C51DE22EF684FD77F0D467F9A",
+  "headword": "staff",
+  "headword_norm": "staff",
+  "tier": 1,
+  "freq_rank": 851,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "66A5C1595D292BBB57AF9C163D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3af6fb3930708aa1a7997b293a2dfdc80272fe24a0a89d2feb2e301061a29bc9",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:03:17.682Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:staff#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/staff",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "staff",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the group of people employed by an organization",
+          "formal_hindi": {
+            "devanagari": "कर्मचारी वर्ग",
+            "transliteration_simple": "karmachari varg",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधिकारी वर्ग",
+              "transliteration_simple": "adhikari varg",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अमला",
+              "transliteration_simple": "amla",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टाफ़",
+              "roman": "staff",
+              "kind": "english_loan",
+              "note": "Very common in offices and schools."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यालय के कर्मचारी वर्ग ने बैठक में भाग लिया।",
+            "hindi_transliteration_simple": "vidyalay ke karmachari varg ne baithak mein bhag liya.",
+            "english": "The school staff attended the meeting."
+          },
+          "usage_note": "Standard formal term for employees of an organization."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a long wooden stick used for walking or support",
+          "formal_hindi": {
+            "devanagari": "लाठी",
+            "transliteration_simple": "lathi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लठ",
+              "transliteration_simple": "lath",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डंडा",
+              "roman": "danda",
+              "kind": "everyday",
+              "note": "Common everyday word for a stick."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बूढ़े व्यक्ति ने चलने के लिए लाठी का सहारा लिया।",
+            "hindi_transliteration_simple": "budhe vyakti ne chalne ke liye lathi ka sahara liya.",
+            "english": "The old man used a staff for support while walking."
+          },
+          "usage_note": "Everyday term for a walking stick; लाठी is more common than लठ."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a set of five horizontal lines on which musical notes are written",
+          "formal_hindi": {
+            "devanagari": "स्वरपंक्ति",
+            "transliteration_simple": "svarapankti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "स्टाफ़",
+              "roman": "staff",
+              "kind": "english_loan",
+              "note": "Used in music teaching contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संगीत शिक्षक ने स्वरपंक्ति पर सुर लिखे।",
+            "hindi_transliteration_simple": "sangeet shikshak ne svarapankti par sur likhe.",
+            "english": "The music teacher wrote the notes on the staff."
+          },
+          "usage_note": "Standard formal term in music notation."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

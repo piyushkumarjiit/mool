@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "3BF8C879F9D87BCC36FF70E6BF",
+  "headword": "sort",
+  "headword_norm": "sort",
+  "tier": 1,
+  "freq_rank": 1059,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "208C326284D45E13DCAEC8ED1E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f4ea4381fc44f81f746c8059aeae8c16810a89f193a0bc7f8be19e2a48197506",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:10:09.097Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sort#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sort",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sort",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a kind or type of thing or person",
+          "formal_hindi": {
+            "devanagari": "प्रकार",
+            "transliteration_simple": "prakaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क़िस्म",
+              "transliteration_simple": "qism",
+              "gender": "f"
+            },
+            {
+              "devanagari": "भेद",
+              "transliteration_simple": "bhed",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तरह",
+              "roman": "tarah",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for 'kind'."
+            },
+            {
+              "devanagari": "सॉर्ट",
+              "roman": "sort",
+              "kind": "english_loan",
+              "note": "Used in urban speech, especially for product varieties."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस प्रकार का फल यहाँ आसानी से मिल जाता है।",
+            "hindi_transliteration_simple": "is prakaar ka phal yahaan aasaani se mil jaata hai.",
+            "english": "This kind of fruit is easily available here."
+          },
+          "usage_note": "Standard formal term for a category or kind; 'तरह' is the usual spoken alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a manner or way of doing something",
+          "formal_hindi": {
+            "devanagari": "ढब",
+            "transliteration_simple": "dhab",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तर्ज",
+              "transliteration_simple": "tarz",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तरीका",
+              "roman": "tareeka",
+              "kind": "everyday",
+              "note": "Common everyday word for 'way' or 'method'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने काम करने का नया ढब अपनाया।",
+            "hindi_transliteration_simple": "usne kaam karne ka naya dhab apnaya.",
+            "english": "He adopted a new way of working."
+          },
+          "usage_note": "Used for a manner or style of acting; 'तरीका' is more common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

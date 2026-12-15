@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "45BEBACA0E3A42A42230F8EEE5",
+  "headword": "schedule",
+  "headword_norm": "schedule",
+  "tier": 1,
+  "freq_rank": 2124,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "364BA499ED0221F0CD81D2CE3F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4082dad9e639296d6f70233e4590b40c532d7c4dd6c1ae01c34f257e57e8ea35",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:48:14.511Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:schedule#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/schedule",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "schedule",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a plan listing tasks or events with the times they are to happen",
+          "formal_hindi": {
+            "devanagari": "कार्यक्रम",
+            "transliteration_simple": "karyakram",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "योजना",
+              "transliteration_simple": "yojana",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शेड्यूल",
+              "roman": "shedyool",
+              "kind": "english_loan",
+              "note": "Very common in offices, schools, and travel talk."
+            },
+            {
+              "devanagari": "टाइमटेबल",
+              "roman": "taimtebal",
+              "kind": "english_loan",
+              "note": "Often used for a fixed daily or class timetable."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आज का कार्यक्रम बहुत व्यस्त है।",
+            "hindi_transliteration_simple": "aaj ka karyakram bahut vyast hai.",
+            "english": "Today's schedule is very busy."
+          },
+          "usage_note": "कार्यक्रम is the standard formal word for a planned sequence of events; शेड्यूल is the usual spoken loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a written or printed list of items, times, or details arranged in order",
+          "formal_hindi": {
+            "devanagari": "सूची",
+            "transliteration_simple": "soochi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तालिका",
+              "transliteration_simple": "talika",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लिस्ट",
+              "roman": "list",
+              "kind": "english_loan",
+              "note": "Common in everyday speech for any ordered list."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया सूची में सभी नाम जाँच लें।",
+            "hindi_transliteration_simple": "kripya soochi mein sabhi naam jaanch len.",
+            "english": "Please check all the names in the schedule."
+          },
+          "usage_note": "Use सूची or तालिका when the schedule is a tabular or itemized list rather than a time plan."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

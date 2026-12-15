@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "entry_id": "FC176F43872282A85AE8836EE6",
+  "headword": "weather",
+  "headword_norm": "weather",
+  "tier": 1,
+  "freq_rank": 1401,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3DC98258C64EB7C807EB566F9F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7cf760be6ce471a261c6a18c9d515d18bcf81b9dc786e18d4a92318bcfad5960",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:50:04.162Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:weather#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/weather",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "weather",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the short-term state of the atmosphere at a particular time and place, such as temperature, rain, wind, and cloud cover",
+          "formal_hindi": {
+            "devanagari": "मौसम",
+            "transliteration_simple": "mausam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मौसिम",
+              "transliteration_simple": "mausim",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "आज का मौसम बहुत सुहावना है।",
+            "hindi_transliteration_simple": "aaj ka mausam bahut suhavna hai.",
+            "english": "Today's weather is very pleasant."
+          },
+          "usage_note": "The standard everyday noun for atmospheric conditions; मौसिम is a less common variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "unpleasant or destructive atmospheric conditions and their effects, such as a storm",
+          "formal_hindi": {
+            "devanagari": "मौसम",
+            "transliteration_simple": "mausam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "खराब मौसम के कारण उड़ान रद्द कर दी गई।",
+            "hindi_transliteration_simple": "kharab mausam ke karan udaan radd kar di gayi.",
+            "english": "The flight was cancelled because of bad weather."
+          },
+          "usage_note": "Used in phrases such as खराब मौसम for stormy or disruptive conditions."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

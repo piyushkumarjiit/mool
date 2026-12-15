@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "001430FC94D8F437934EC465F2",
+  "headword": "care",
+  "headword_norm": "care",
+  "tier": 1,
+  "freq_rank": 232,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "59460018BF762E4417378DE898",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0327cd5f734a16d6984631b976a2f55aa1df59760ca9efd48c2519cb975526d8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:52:37.577Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:care#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/care",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "care",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "close attention or concern for someone or something",
+          "formal_hindi": {
+            "devanagari": "अवधान",
+            "transliteration_simple": "avdhaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ध्यान",
+              "transliteration_simple": "dhyaan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "चिंता",
+              "transliteration_simple": "chinta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "केयर",
+              "roman": "care",
+              "kind": "english_loan",
+              "note": "Common in health and service contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बीमार माता की देखभाल में उसने पूरा अवधान दिया।",
+            "hindi_transliteration_simple": "bimaar maata ki dekhbhaal mein usne poora avdhaan diya.",
+            "english": "He gave full attention to the care of his sick mother."
+          },
+          "usage_note": "Used for attentive concern; देखभाल is the everyday word for hands-on care."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the work of looking after someone who is ill or in need",
+          "formal_hindi": {
+            "devanagari": "देखभाल",
+            "transliteration_simple": "dekhbhaal",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिचर्या",
+              "transliteration_simple": "paricharya",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "देखरेख",
+              "roman": "dekhrekh",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for looking after someone."
+            },
+            {
+              "devanagari": "केयर",
+              "roman": "care",
+              "kind": "english_loan",
+              "note": "Frequent in hospital and clinic settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अस्पताल में रोगियों की देखभाल के लिए प्रशिक्षित कर्मचारी हैं।",
+            "hindi_transliteration_simple": "aspataal mein rogiyon ki dekhbhaal ke liye prashikshit karmchaari hain.",
+            "english": "The hospital has trained staff for the care of patients."
+          },
+          "usage_note": "Standard term for nursing and personal care; परिचर्या is more formal."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the keeping of something in good condition",
+          "formal_hindi": {
+            "devanagari": "अनुरक्षण",
+            "transliteration_simple": "anurakshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रखरखाव",
+              "transliteration_simple": "rakhrakhaav",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "देखभाल",
+              "roman": "dekhbhaal",
+              "kind": "everyday",
+              "note": "Used loosely for upkeep in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुरानी इमारत का अनुरक्षण नियमित रूप से किया जाना चाहिए।",
+            "hindi_transliteration_simple": "puraani imaarat ka anurakshan niyamit roop se kiya jaana chahiye.",
+            "english": "The old building should be maintained regularly."
+          },
+          "usage_note": "Formal term for upkeep or maintenance; रखरखाव is the common everyday equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

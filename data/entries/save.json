@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "6C34330BE34A41627BB460D28B",
+  "headword": "save",
+  "headword_norm": "save",
+  "tier": 1,
+  "freq_rank": 721,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "DA8B3DA18A7B14F5CA07B8E522",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "979b448eeadc9e601f2459cd4a713c6df7106cfaaf538ff048c26e14a39ea2f4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:00:49.450Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:save#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/save",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "save",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to rescue someone or something from harm or danger",
+          "formal_hindi": {
+            "devanagari": "बचाना",
+            "transliteration_simple": "bachana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्धार करना",
+              "transliteration_simple": "uddhar karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बचा लेना",
+              "roman": "bacha lena",
+              "kind": "everyday",
+              "note": "Common spoken form emphasizing successful rescue."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अग्निशामक ने जलते घर से बच्चे को बचाया।",
+            "hindi_transliteration_simple": "agnishamak ne jalte ghar se bachche ko bachaya.",
+            "english": "The firefighter saved the child from the burning house."
+          },
+          "usage_note": "The most general everyday verb for rescuing a person or thing from danger."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to keep money or resources for future use",
+          "formal_hindi": {
+            "devanagari": "बचत करना",
+            "transliteration_simple": "bachat karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संचय करना",
+              "transliteration_simple": "sanchay karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बचाना",
+              "roman": "bachana",
+              "kind": "everyday",
+              "note": "Everyday spoken verb for setting money aside."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह हर महीने वेतन का कुछ भाग बचत करता है।",
+            "hindi_transliteration_simple": "vah har mahine vetan ka kuchh bhag bachat karta hai.",
+            "english": "He saves a portion of his salary every month."
+          },
+          "usage_note": "Standard formal expression for saving money; बचाना is the common spoken alternative."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to store a computer file so it can be used later",
+          "formal_hindi": {
+            "devanagari": "सहेजना",
+            "transliteration_simple": "sahejna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सेव करना",
+              "roman": "save karna",
+              "kind": "english_loan",
+              "note": "Very common in everyday computer and phone usage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया दस्तावेज़ को सहेजना न भूलें।",
+            "hindi_transliteration_simple": "kripya dastavez ko sahejna na bhulen.",
+            "english": "Please do not forget to save the document."
+          },
+          "usage_note": "सहेजना is the established Hindi verb for storing a file; the English loan phrase is widespread in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

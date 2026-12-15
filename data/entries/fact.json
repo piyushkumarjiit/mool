@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "BC4732A299DDD0541B0D60CBB4",
+  "headword": "fact",
+  "headword_norm": "fact",
+  "tier": 1,
+  "freq_rank": 349,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A15BFBA68734C7D43D2FA9B242",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5e5999f569aa45b34222c678b2f9e64ecb844d8b7261da9d9d81631f42b7879c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:30.664Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fact#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fact",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fact",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a piece of information that is true and can be verified",
+          "formal_hindi": {
+            "devanagari": "तथ्य",
+            "transliteration_simple": "tathya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "असलियत",
+              "transliteration_simple": "asliyat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फैक्ट",
+              "roman": "fact",
+              "kind": "english_loan",
+              "note": "Common in informal speech and media headlines."
+            },
+            {
+              "devanagari": "सच्चाई",
+              "roman": "sachchai",
+              "kind": "everyday",
+              "note": "Everyday word for the truth of a matter."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह तथ्य सभी के सामने स्पष्ट हो गया।",
+            "hindi_transliteration_simple": "yah tathya sabhi ke saamne spasht ho gaya.",
+            "english": "This fact became clear to everyone."
+          },
+          "usage_note": "Standard formal term for a verified piece of information; common in news, education, and official writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "reality as it actually is, as opposed to what is imagined or claimed",
+          "formal_hindi": {
+            "devanagari": "वास्तविकता",
+            "transliteration_simple": "vastavikta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "यथार्थ",
+              "transliteration_simple": "yatharth",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हकीकत",
+              "roman": "hakeekat",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi and film lyrics."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कल्पना और वास्तविकता में अंतर होता है।",
+            "hindi_transliteration_simple": "kalpana aur vastavikta mein antar hota hai.",
+            "english": "There is a difference between imagination and reality."
+          },
+          "usage_note": "Used when 'fact' means the real state of things rather than a specific piece of information."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "7A7F38B6C9344F8AEF1BA2FB8F",
+  "headword": "machine",
+  "headword_norm": "machine",
+  "tier": 1,
+  "freq_rank": 1306,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "18D130E2D17D0D81175A46855A",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "98cd5c7e5885c162bc30c89e4f20f34235ec867cb19dfd1b0631c707d32c90f5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:14:17.421Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:machine#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/machine",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "machine",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a device that uses energy to perform a particular task",
+          "formal_hindi": {
+            "devanagari": "यंत्र",
+            "transliteration_simple": "yantra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मशीन",
+              "transliteration_simple": "mashin",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कल",
+              "roman": "kal",
+              "kind": "everyday",
+              "note": "Older everyday word for a mechanical device, still used in some regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह यंत्र अनाज को बहुत जल्दी पीस देता है।",
+            "hindi_transliteration_simple": "yah yantra anaj ko bahut jaldi pees deta hai.",
+            "english": "This machine grinds grain very quickly."
+          },
+          "usage_note": "यंत्र is the standard formal term for a mechanical device; मशीन is the common naturalized loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a motor vehicle such as a car",
+          "formal_hindi": {
+            "devanagari": "मोटर कार",
+            "transliteration_simple": "motor kar",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कार",
+              "transliteration_simple": "kar",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गाड़ी",
+              "roman": "gaadi",
+              "kind": "everyday",
+              "note": "Very common everyday word for a car or vehicle."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने नई मोटर कार खरीदी।",
+            "hindi_transliteration_simple": "usne nayi motor kar kharidi.",
+            "english": "He bought a new car."
+          },
+          "usage_note": "In everyday English, 'machine' can informally mean a car; in Hindi, मोटर कार or कार is the natural equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

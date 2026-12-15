@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "1A404096FD2B751EC7A8B993BE",
+  "headword": "study",
+  "headword_norm": "study",
+  "tier": 1,
+  "freq_rank": 525,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9F863CC71D620F632DA33483A6",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "21dbf0b77eb5c486bba6fe874b2ba7f145591b9243a2c40aa3f496e6080d03b5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:57:31.783Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:study#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/study",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "study",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to review material already learned, especially before an exam",
+          "formal_hindi": {
+            "devanagari": "अध्ययन करना",
+            "transliteration_simple": "adhyayan karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पढ़ना",
+              "transliteration_simple": "padhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टडी करना",
+              "roman": "study karna",
+              "kind": "english_loan",
+              "note": "Common among students in informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "परीक्षा से पहले उसने पूरी रात अध्ययन किया।",
+            "hindi_transliteration_simple": "pariksha se pehle usne poori raat adhyayan kiya.",
+            "english": "He studied all night before the exam."
+          },
+          "usage_note": "Used for focused academic preparation or revision."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to take a course or pursue a subject formally",
+          "formal_hindi": {
+            "devanagari": "अध्ययन करना",
+            "transliteration_simple": "adhyayan karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पढ़ाई करना",
+              "roman": "padhai karna",
+              "kind": "everyday",
+              "note": "Everyday spoken phrase for studying a subject."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह विश्वविद्यालय में इतिहास का अध्ययन कर रही है।",
+            "hindi_transliteration_simple": "vah vishvavidyalay mein itihas ka adhyayan kar rahi hai.",
+            "english": "She is studying history at the university."
+          },
+          "usage_note": "Standard for formal education or academic subjects."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a careful examination or investigation of something",
+          "formal_hindi": {
+            "devanagari": "अध्ययन",
+            "transliteration_simple": "adhyayan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवलोकन",
+              "transliteration_simple": "avalokan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जांच",
+              "roman": "jaanch",
+              "kind": "everyday",
+              "note": "Common everyday word for an examination or check."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस समस्या का गहन अध्ययन आवश्यक है।",
+            "hindi_transliteration_simple": "is samasya ka gahan adhyayan avashyak hai.",
+            "english": "A thorough study of this problem is necessary."
+          },
+          "usage_note": "Used for research, analysis, or close observation."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

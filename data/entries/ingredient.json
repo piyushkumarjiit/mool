@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "D324843CF75B04A6ED6F928D0A",
+  "headword": "ingredient",
+  "headword_norm": "ingredient",
+  "tier": 1,
+  "freq_rank": 5596,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BD5EA5E04627ADE1FDDEB28520",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "23a3da637cadb68e15c05c1580cca1e4c3a3d9fb4359b56ac32ee3a63d097faf",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:46.619Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ingredient#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ingredient",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ingredient",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "one of the substances that make up a mixture, especially in cooking",
+          "formal_hindi": {
+            "devanagari": "घटक",
+            "transliteration_simple": "ghatak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संघटक",
+              "transliteration_simple": "sanghatak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सामग्री",
+              "roman": "saamagri",
+              "kind": "everyday",
+              "note": "Commonly used for the items or materials needed for a dish."
+            },
+            {
+              "devanagari": "इंग्रीडिएंट",
+              "roman": "ingredient",
+              "kind": "english_loan",
+              "note": "Frequent in urban speech, especially for packaged food labels."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस व्यंजन का मुख्य घटक ताज़ी सब्ज़ियाँ हैं।",
+            "hindi_transliteration_simple": "is vyanjan ka mukhya ghatak taazi sabziyaan hain.",
+            "english": "Fresh vegetables are the main ingredient of this dish."
+          },
+          "usage_note": "Standard formal term for a component substance in a mixture or recipe."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an essential element needed to achieve a particular result",
+          "formal_hindi": {
+            "devanagari": "घटक",
+            "transliteration_simple": "ghatak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संघटक",
+              "transliteration_simple": "sanghatak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तत्व",
+              "roman": "tatva",
+              "kind": "everyday",
+              "note": "Often used for a key element or principle in a plan."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सफलता का एक प्रमुख घटक कड़ी मेहनत है।",
+            "hindi_transliteration_simple": "safalta ka ek pramukh ghatak kadi mehnat hai.",
+            "english": "Hard work is a key ingredient of success."
+          },
+          "usage_note": "Used figuratively for an essential factor or component."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

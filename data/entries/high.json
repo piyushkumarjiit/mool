@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "A57A0FBBDE9F2BF454CB784109",
+  "headword": "high",
+  "headword_norm": "high",
+  "tier": 1,
+  "freq_rank": 161,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0E2976501B1204F14E05F67E74",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "fdb107ef928f36d93126c0faa2372031e3b27716bd0434803347080483ea1c00",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:51:20.877Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:high#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/high",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "high",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "extending far upward from a base; tall or elevated",
+          "formal_hindi": {
+            "devanagari": "ऊँचा",
+            "transliteration_simple": "ooncha",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उन्नत",
+              "transliteration_simple": "unnat",
+              "gender": null
+            },
+            {
+              "devanagari": "उत्तुंग",
+              "transliteration_simple": "uttung",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऊंचा",
+              "roman": "ooncha",
+              "kind": "everyday",
+              "note": "Common spelling variant with anusvara instead of chandrabindu."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह पहाड़ बहुत ऊँचा है।",
+            "hindi_transliteration_simple": "yah pahad bahut ooncha hai.",
+            "english": "This mountain is very high."
+          },
+          "usage_note": "The everyday adjective for physical height; उन्नत and उत्तुंग are more literary or formal."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "above the usual or average level in amount, degree, or price",
+          "formal_hindi": {
+            "devanagari": "उच्च",
+            "transliteration_simple": "uchch",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ऊँचा",
+              "transliteration_simple": "ooncha",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ज़्यादा",
+              "roman": "zyada",
+              "kind": "everyday",
+              "note": "Used in speech for a higher amount or price."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस वस्तु की कीमत बहुत उच्च है।",
+            "hindi_transliteration_simple": "is vastu ki keemat bahut uchch hai.",
+            "english": "The price of this item is very high."
+          },
+          "usage_note": "उच्च is the standard formal choice for high levels, prices, and degrees."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

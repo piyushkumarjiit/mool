@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "DC7D7D6D83D988F53488957FD3",
+  "headword": "describe",
+  "headword_norm": "describe",
+  "tier": 1,
+  "freq_rank": 1035,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9B0125265DC6C72699349A65CA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3de57302a700cce85e07fb74043d92cee78b5390508e6568f766c398675f43cb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:09:46.456Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:describe#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/describe",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "describe",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to say or write what someone or something is like",
+          "formal_hindi": {
+            "devanagari": "वर्णन करना",
+            "transliteration_simple": "varnan karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बयान करना",
+              "transliteration_simple": "bayan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बताना",
+              "roman": "batana",
+              "kind": "everyday",
+              "note": "Very common in speech for simply telling or explaining."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया अपनी समस्या का वर्णन कीजिए।",
+            "hindi_transliteration_simple": "kripya apni samasya ka varnan kijiye.",
+            "english": "Please describe your problem."
+          },
+          "usage_note": "The standard formal verb for giving an account of something in words."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to draw or mark out the outline or plan of something",
+          "formal_hindi": {
+            "devanagari": "खींचना",
+            "transliteration_simple": "khinchana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रेखांकन करना",
+              "transliteration_simple": "rekhaankan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बनाना",
+              "roman": "banana",
+              "kind": "everyday",
+              "note": "Used loosely in speech for drawing or making a figure."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने कागज पर एक वृत्त खींचा।",
+            "hindi_transliteration_simple": "usne kagaz par ek vritt khincha.",
+            "english": "He drew a circle on the paper."
+          },
+          "usage_note": "Used for drawing a line, figure, or outline; रेखांकन करना is more formal and technical."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

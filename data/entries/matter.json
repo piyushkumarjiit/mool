@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "3FB9E1FCF34C2A4CF4C6EDA07E",
+  "headword": "matter",
+  "headword_norm": "matter",
+  "tier": 1,
+  "freq_rank": 391,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "99A837451E11A3FAE343AFD019",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b767fb13f42cf5d61320efbfe27a9470f57ebc594f0085a11b30a6542f77b71a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:07.919Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:matter#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/matter",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "matter",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an affair, issue, or subject under discussion",
+          "formal_hindi": {
+            "devanagari": "मामला",
+            "transliteration_simple": "mamla",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मुआमला",
+              "transliteration_simple": "muamla",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बात",
+              "roman": "baat",
+              "kind": "everyday",
+              "note": "Very common in casual speech for 'a matter' or 'a point'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह मामला सबके सामने उठाना जरूरी है।",
+            "hindi_transliteration_simple": "yah mamla sabke samne uthana jaruri hai.",
+            "english": "It is necessary to raise this matter before everyone."
+          },
+          "usage_note": "The default formal word for an issue, case, or affair; मुआमला is a close variant often used for disputes."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "physical substance that has mass and occupies space",
+          "formal_hindi": {
+            "devanagari": "पदार्थ",
+            "transliteration_simple": "padarth",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "द्रव्य",
+              "transliteration_simple": "dravya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "माद्दा",
+              "roman": "madda",
+              "kind": "everyday",
+              "note": "Common in speech and school usage for physical matter."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विज्ञान में पदार्थ के तीन मुख्य रूप बताए जाते हैं।",
+            "hindi_transliteration_simple": "vigyan mein padarth ke teen mukhya roop bataye jate hain.",
+            "english": "In science, three main states of matter are described."
+          },
+          "usage_note": "Standard formal term in science and general writing for physical substance."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

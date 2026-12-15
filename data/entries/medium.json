@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "19A5D17DF391C958F625BBD0D4",
+  "headword": "medium",
+  "headword_norm": "medium",
+  "tier": 1,
+  "freq_rank": 478,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A2C96DB8FD60B4C58D5789BA23",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a0c149d7a05cab273260018fbf0a0c4227389f59d991ec4fe611d825019bce4f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:30.656Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:medium#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/medium",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "medium",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a substance or material through which something is carried or transmitted, such as air, water, or glass",
+          "formal_hindi": {
+            "devanagari": "माध्यम",
+            "transliteration_simple": "madhyam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मध्यवर्ती पदार्थ",
+              "transliteration_simple": "madhyavarti padarth",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मीडियम",
+              "roman": "medium",
+              "kind": "english_loan",
+              "note": "Common in school science and everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "ध्वनि को एक माध्यम से दूसरे स्थान तक पहुँचने में समय लगता है।",
+            "hindi_transliteration_simple": "dhvani ko ek madhyam se doosre sthan tak pahunchne mein samay lagta hai.",
+            "english": "Sound takes time to travel through a medium from one place to another."
+          },
+          "usage_note": "Standard term for a physical medium such as air, water, or glass."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a means or channel of communication, such as television, radio, or newspapers",
+          "formal_hindi": {
+            "devanagari": "संचार माध्यम",
+            "transliteration_simple": "sanchar madhyam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "माध्यम",
+              "transliteration_simple": "madhyam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मीडिया",
+              "roman": "media",
+              "kind": "english_loan",
+              "note": "Very common in news and everyday discussion."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समाचार पत्र और दूरदर्शन दोनों संचार माध्यम हैं।",
+            "hindi_transliteration_simple": "samachar patra aur doordarshan dono sanchar madhyam hain.",
+            "english": "Newspapers and television are both means of communication."
+          },
+          "usage_note": "Used for channels of mass communication; मीडिया is the common spoken loanword."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a particular form or format used to present information or artistic work",
+          "formal_hindi": {
+            "devanagari": "माध्यम",
+            "transliteration_simple": "madhyam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रस्तुति माध्यम",
+              "transliteration_simple": "prastuti madhyam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मीडियम",
+              "roman": "medium",
+              "kind": "english_loan",
+              "note": "Common in art and school contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चित्रकला उसकी अभिव्यक्ति का प्रिय माध्यम है।",
+            "hindi_transliteration_simple": "chitrakala uski abhivyakti ka priya madhyam hai.",
+            "english": "Painting is her favorite medium of expression."
+          },
+          "usage_note": "Used for a format or mode of expression, such as painting or writing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

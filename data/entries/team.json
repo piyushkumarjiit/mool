@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "FBEBF7EF9F9360DE6541B1C544",
+  "headword": "team",
+  "headword_norm": "team",
+  "tier": 1,
+  "freq_rank": 190,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "967D82AA199C8A09F1744237C7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8e08b8767345f07d80d21519aa93272581c9bde814176062f7ea4f8613ab6c6e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:51:47.809Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:team#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/team",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "team",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a group of people working together or playing a sport together",
+          "formal_hindi": {
+            "devanagari": "दल",
+            "transliteration_simple": "dal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टोली",
+              "transliteration_simple": "toli",
+              "gender": "f"
+            },
+            {
+              "devanagari": "जत्था",
+              "transliteration_simple": "jattha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टीम",
+              "roman": "team",
+              "kind": "english_loan",
+              "note": "Extremely common in sports and workplace contexts."
+            },
+            {
+              "devanagari": "गुट",
+              "roman": "gut",
+              "kind": "everyday",
+              "note": "Often used for a small informal group, sometimes with a negative tone."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमारा दल इस मैच में जीत गया।",
+            "hindi_transliteration_simple": "hamara dal is match mein jeet gaya.",
+            "english": "Our team won this match."
+          },
+          "usage_note": "दल is the standard formal term for a sports or work team; टीम is the everyday loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a pair or set of animals harnessed together to pull a vehicle or plough",
+          "formal_hindi": {
+            "devanagari": "जोड़ी",
+            "transliteration_simple": "jodi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "युग्म",
+              "transliteration_simple": "yugm",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जोड़ा",
+              "roman": "joda",
+              "kind": "everyday",
+              "note": "Common spoken word for a pair of animals."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "किसान ने बैलों की जोड़ी हल में जोड़ी।",
+            "hindi_transliteration_simple": "kisan ne bailon ki jodi hal mein jodi.",
+            "english": "The farmer harnessed the pair of oxen to the plough."
+          },
+          "usage_note": "In this sense Hindi usually uses जोड़ी or युग्म rather than दल."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

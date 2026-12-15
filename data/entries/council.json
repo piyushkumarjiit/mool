@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "2DF2F349EDF3E8F70F45D133CE",
+  "headword": "council",
+  "headword_norm": "council",
+  "tier": 1,
+  "freq_rank": 829,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AD1F636ACFA97B92895BA94CB3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7adf3ad00dc9984eec370fcccf84cef4050057682a5674307d30d2f9e1a21174",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:02:50.311Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:council#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/council",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "council",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a committee or body that leads or governs an organization or local area",
+          "formal_hindi": {
+            "devanagari": "परिषद",
+            "transliteration_simple": "parishad",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिषद्",
+              "transliteration_simple": "parishad",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "काउंसिल",
+              "roman": "kaunsil",
+              "kind": "english_loan",
+              "note": "Common in urban and official contexts."
+            },
+            {
+              "devanagari": "मजलिस",
+              "roman": "majlis",
+              "kind": "everyday",
+              "note": "Used in Urdu-influenced speech for an assembly or gathering."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नगर परिषद ने नए पार्क को मंजूरी दी।",
+            "hindi_transliteration_simple": "nagar parishad ne naye park ko manjoori di.",
+            "english": "The city council approved the new park."
+          },
+          "usage_note": "Standard formal term for a governing or advisory body; the spelling परिषद् is also seen."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "entry_id": "5187409E29E05D77133AA8B5EE",
+  "headword": "death",
+  "headword_norm": "death",
+  "tier": 1,
+  "freq_rank": 362,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D9D0B620907E6112AE0F364870",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ec4388635ad62ab12a6e68b64fe59f3bb7dc033df28051c2e2457f87f3a0071e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:42.859Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:death#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/death",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "death",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the end of life; the permanent cessation of all vital functions",
+          "formal_hindi": {
+            "devanagari": "मृत्यु",
+            "transliteration_simple": "mrityu",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मरण",
+              "transliteration_simple": "maran",
+              "gender": "m"
+            },
+            {
+              "devanagari": "निधन",
+              "transliteration_simple": "nidhan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "देहांत",
+              "transliteration_simple": "dehaant",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मौत",
+              "roman": "maut",
+              "kind": "everyday",
+              "note": "The most common everyday spoken word for death."
+            },
+            {
+              "devanagari": "अंत",
+              "roman": "ant",
+              "kind": "everyday",
+              "note": "Often used in formal or literary contexts for the end of life."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी मृत्यु के बाद परिवार में गहरा शोक छा गया।",
+            "hindi_transliteration_simple": "uski mrityu ke baad parivaar mein gehra shok chha gaya.",
+            "english": "After his death, deep mourning fell over the family."
+          },
+          "usage_note": "मृत्यु is the standard formal term; निधन and देहांत are respectful alternatives often used in news and obituaries."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the end or collapse of something, such as an institution or idea",
+          "formal_hindi": {
+            "devanagari": "अवसान",
+            "transliteration_simple": "avasaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंत",
+              "transliteration_simple": "ant",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पतन",
+              "roman": "patan",
+              "kind": "everyday",
+              "note": "Common for the decline or fall of an organization or system."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उस संस्था का अवसान धीरे-धीरे हुआ।",
+            "hindi_transliteration_simple": "us sanstha ka avasaan dheere-dheere hua.",
+            "english": "The decline of that institution happened gradually."
+          },
+          "usage_note": "Used figuratively for the end of an era, institution, or movement; not for the death of a person."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "3B0CF15EBE52B5F242DDC60FC2",
+  "headword": "education",
+  "headword_norm": "education",
+  "tier": 1,
+  "freq_rank": 499,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6CE4584C50465561672DCE56D3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "28a30878587aadcf2468d79f2c99235fe2bf2118e71ca890a80293346eb5af60",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:50.590Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:education#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/education",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "education",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the process of teaching and learning, especially in schools or colleges",
+          "formal_hindi": {
+            "devanagari": "शिक्षा",
+            "transliteration_simple": "shiksha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शिक्षण",
+              "transliteration_simple": "shikshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पढ़ाई",
+              "roman": "padhai",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for studying or schooling."
+            },
+            {
+              "devanagari": "तालीम",
+              "roman": "taaleem",
+              "kind": "everyday",
+              "note": "Common in Urdu-influenced speech and older usage."
+            },
+            {
+              "devanagari": "एजुकेशन",
+              "roman": "education",
+              "kind": "english_loan",
+              "note": "Frequent in urban and informal conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हर बच्चे को अच्छी शिक्षा मिलनी चाहिए।",
+            "hindi_transliteration_simple": "har bachche ko achchhi shiksha milni chahiye.",
+            "english": "Every child should receive a good education."
+          },
+          "usage_note": "The standard and most widely used formal term for education in general."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the knowledge, skills, and understanding gained through learning",
+          "formal_hindi": {
+            "devanagari": "विद्या",
+            "transliteration_simple": "vidya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ज्ञान",
+              "transliteration_simple": "gyaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पढ़ाई-लिखाई",
+              "roman": "padhai-likhai",
+              "kind": "everyday",
+              "note": "Colloquial phrase for learning and study."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी विद्या और अनुभव ने उसे सफल बनाया।",
+            "hindi_transliteration_simple": "uski vidya aur anubhav ne use safal banaya.",
+            "english": "His learning and experience made him successful."
+          },
+          "usage_note": "Used when education means acquired knowledge or learning rather than the school system."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "72C84B7C5FA6BFCC8F20F58297",
+  "headword": "room",
+  "headword_norm": "room",
+  "tier": 1,
+  "freq_rank": 379,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4B16BF4CD870D70F383C2AB550",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "01a9b7209df94744e9f733ecfac43906896603c7ebc59a22238a73d48ab894a8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:01.254Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:room#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/room",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "room",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a separate space inside a building enclosed by walls, used for living or working",
+          "formal_hindi": {
+            "devanagari": "कमरा",
+            "transliteration_simple": "kamra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कक्ष",
+              "transliteration_simple": "kaksh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रूम",
+              "roman": "room",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for rented or hotel rooms."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका कमरा दूसरी मंजिल पर है।",
+            "hindi_transliteration_simple": "uska kamra dusri manzil par hai.",
+            "english": "His room is on the second floor."
+          },
+          "usage_note": "कमरा is the everyday spoken and written word; कक्ष is the more formal equivalent used in official and institutional contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "available space or capacity for something",
+          "formal_hindi": {
+            "devanagari": "गुंजाइश",
+            "transliteration_simple": "gunjaish",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवकाश",
+              "transliteration_simple": "avkash",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जगह",
+              "roman": "jagah",
+              "kind": "everyday",
+              "note": "Very common in speech for physical space or scope."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस बक्से में और सामान रखने की गुंजाइश नहीं है।",
+            "hindi_transliteration_simple": "is bakse mein aur saamaan rakhne ki gunjaish nahin hai.",
+            "english": "There is no room in this box for more things."
+          },
+          "usage_note": "Used for abstract or physical capacity; जगह is the everyday spoken alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

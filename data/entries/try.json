@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "D533B5128D3327F0C514BDC9A2",
+  "headword": "try",
+  "headword_norm": "try",
+  "tier": 1,
+  "freq_rank": 281,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8F43DE6E8FEDFECDA287AB5B7C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5a057253563817599b96c95beda22f45af549d5e66323ee05ca2af7c48de8eca",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:53:22.463Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:try#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/try",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "try",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to make an effort to do something; to attempt",
+          "formal_hindi": {
+            "devanagari": "कोशिश करना",
+            "transliteration_simple": "koshish karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रयास करना",
+              "transliteration_simple": "prayas karna",
+              "gender": null
+            },
+            {
+              "devanagari": "चेष्टा करना",
+              "transliteration_simple": "cheshta karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्राई करना",
+              "roman": "try karna",
+              "kind": "english_loan",
+              "note": "Very common in casual urban speech, especially for trying something new."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैंने नया रास्ता आज़माने की कोशिश की।",
+            "hindi_transliteration_simple": "maine naya raasta aazmane ki koshish ki.",
+            "english": "I tried to take a new route."
+          },
+          "usage_note": "The most common everyday verb for making an attempt; often followed by an infinitive or by 'करना'."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to test or sample something to see whether it works or suits",
+          "formal_hindi": {
+            "devanagari": "जाँचना",
+            "transliteration_simple": "jaanchana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परखना",
+              "transliteration_simple": "parakhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आज़माना",
+              "roman": "aazmana",
+              "kind": "everyday",
+              "note": "Common spoken verb for trying out or testing something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुकानदार ने मुझे नया कपड़ा जाँचने दिया।",
+            "hindi_transliteration_simple": "dukandar ne mujhe naya kapda jaanchane diya.",
+            "english": "The shopkeeper let me test the new cloth."
+          },
+          "usage_note": "Used when the emphasis is on testing, checking, or sampling rather than merely attempting."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

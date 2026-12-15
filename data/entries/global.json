@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "16D14CAE298B728CEE52B61B07",
+  "headword": "global",
+  "headword_norm": "global",
+  "tier": 1,
+  "freq_rank": 1149,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "148AF7D76E213CC4BC403298FE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9d2aadffc0a870415597da6aa22cde2481ca157209b5ba8b1f40364bc4499ec7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:24.856Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:global#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/global",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "global",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to the whole world; worldwide",
+          "formal_hindi": {
+            "devanagari": "वैश्विक",
+            "transliteration_simple": "vaishvik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विश्वव्यापी",
+              "transliteration_simple": "vishvavyapi",
+              "gender": null
+            },
+            {
+              "devanagari": "भूमंडलीय",
+              "transliteration_simple": "bhumandaliy",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ग्लोबल",
+              "roman": "global",
+              "kind": "english_loan",
+              "note": "Widely used in business and media contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह समस्या वैश्विक स्तर पर चर्चा का विषय बन गई है।",
+            "hindi_transliteration_simple": "yah samasya vaishvik star par charcha ka vishay ban gayi hai.",
+            "english": "This issue has become a topic of discussion at the global level."
+          },
+          "usage_note": "The standard formal adjective for worldwide matters; common in news, policy, and academic writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "covering or affecting the whole of something; overall and total",
+          "formal_hindi": {
+            "devanagari": "सार्वभौमिक",
+            "transliteration_simple": "sarvabhaumik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समग्र",
+              "transliteration_simple": "samagr",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कुल",
+              "roman": "kul",
+              "kind": "everyday",
+              "note": "Used for a total or overall figure in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस निर्णय का सार्वभौमिक प्रभाव पूरे संगठन पर पड़ेगा।",
+            "hindi_transliteration_simple": "is nirnay ka sarvabhaumik prabhav poore sangathan par padega.",
+            "english": "This decision will have an overall effect on the entire organization."
+          },
+          "usage_note": "Used when something applies to the whole rather than a part; समग्र is common for overall totals."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

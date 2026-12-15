@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "214704CDDBA7172D961C0C04B3",
+  "headword": "carry",
+  "headword_norm": "carry",
+  "tier": 1,
+  "freq_rank": 1320,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "22332388455E84792031BCE7A9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "008051ab6eefdc4a0740d929b92dd438ffb5cb0bb29582bb8faa3ca84343a4ff",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:14:31.325Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:carry#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/carry",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "carry",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to lift something and take it to another place; to transport by holding or supporting",
+          "formal_hindi": {
+            "devanagari": "ढोना",
+            "transliteration_simple": "dhona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वहन करना",
+              "transliteration_simple": "vahan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उठाना",
+              "roman": "uthana",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for lifting and moving something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मज़दूर भारी बोरी को ढोकर गोदाम तक ले गया।",
+            "hindi_transliteration_simple": "mazdoor bhari bori ko dhokar godam tak le gaya.",
+            "english": "The laborer carried the heavy sack to the warehouse."
+          },
+          "usage_note": "Standard verb for physically transporting something by lifting or supporting it."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to transfer a number or amount from one column or place to another",
+          "formal_hindi": {
+            "devanagari": "हस्तांतरित करना",
+            "transliteration_simple": "hastantarit karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्थानांतरित करना",
+              "transliteration_simple": "sthanantarit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "आगे बढ़ाना",
+              "roman": "aage badhana",
+              "kind": "everyday",
+              "note": "Used in everyday speech for moving an amount forward."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "लेखाकार ने राशि को अगले स्तंभ में हस्तांतरित किया।",
+            "hindi_transliteration_simple": "lekhakar ne rashi ko agle stambh mein hastantarit kiya.",
+            "english": "The accountant carried the amount over to the next column."
+          },
+          "usage_note": "Used for transferring figures or items between columns, pages, or places."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

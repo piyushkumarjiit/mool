@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "6FCAFA2D5EB2756C49ABE6407B",
+  "headword": "sir",
+  "headword_norm": "sir",
+  "tier": 1,
+  "freq_rank": 897,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3417B5822CB30E47D1F22273F3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7864c2194a93e8852b2f48ae4b8ba40801ece5744d5bbe02e14754247e126c86",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:07:34.807Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sir#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sir",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sir",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a respectful form of address for a man, especially one in authority or of higher rank",
+          "formal_hindi": {
+            "devanagari": "महोदय",
+            "transliteration_simple": "mahoday",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "महाशय",
+              "transliteration_simple": "mahashay",
+              "gender": "m"
+            },
+            {
+              "devanagari": "जनाब",
+              "transliteration_simple": "janab",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सर",
+              "roman": "sar",
+              "kind": "english_loan",
+              "note": "Widely used in schools, offices, and service settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "महोदय, कृपया मेरा प्रश्न सुनें।",
+            "hindi_transliteration_simple": "mahoday, kripya mera prashn sunen.",
+            "english": "Sir, please listen to my question."
+          },
+          "usage_note": "Used as a polite address to a man; महोदय is the most neutral formal choice, while जनाब is common in Urdu-influenced speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

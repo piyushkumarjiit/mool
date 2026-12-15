@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "76CC04AA49ECEEABF51E50ADC0",
+  "headword": "version",
+  "headword_norm": "version",
+  "tier": 1,
+  "freq_rank": 880,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F76998E09C3532194F68006F56",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "452583828193d005198c1694dd69866d58b8e12a25f6260de89485c62e6af594",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:03:46.465Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:version#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/version",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "version",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a particular form or variation of something, such as a model or edition",
+          "formal_hindi": {
+            "devanagari": "प्रतिरूप",
+            "transliteration_simple": "pratiroop",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रतिकृति",
+              "transliteration_simple": "pratikriti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वर्ज़न",
+              "roman": "varzan",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech, especially for software and products."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पुस्तक का नया प्रतिरूप बाजार में आ गया है।",
+            "hindi_transliteration_simple": "is pustak ka naya pratiroop bazaar mein aa gaya hai.",
+            "english": "A new version of this book has arrived in the market."
+          },
+          "usage_note": "Used for a distinct form or edition of a product, text, or model."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a translation of a text from one language into another",
+          "formal_hindi": {
+            "devanagari": "अनुवाद",
+            "transliteration_simple": "anuvad",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भाषांतर",
+              "transliteration_simple": "bhashantar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तरज़ुमा",
+              "roman": "tarzuma",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, especially in literary contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कविता का हिंदी अनुवाद बहुत सुंदर है।",
+            "hindi_transliteration_simple": "kavita ka hindi anuvad bahut sundar hai.",
+            "english": "The Hindi translation of the poem is very beautiful."
+          },
+          "usage_note": "Standard formal term for a translated text or the act of translating."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

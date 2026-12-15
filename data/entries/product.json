@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "entry_id": "69B4A5A6698A03A4137B45017A",
+  "headword": "product",
+  "headword_norm": "product",
+  "tier": 1,
+  "freq_rank": 938,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "23EC1E84886A91CD7F8129D5BA",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ade822114779bdf044f67535726f994279696dccaad36f335c007c0b5c5f6785",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:13.732Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:product#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/product",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "product",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "something made or grown to be sold, especially a manufactured item",
+          "formal_hindi": {
+            "devanagari": "उत्पाद",
+            "transliteration_simple": "utpaad",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपज",
+              "transliteration_simple": "upaj",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रोडक्ट",
+              "roman": "product",
+              "kind": "english_loan",
+              "note": "Common in shops, advertising, and business talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने बाजार में नया उत्पाद उतारा है।",
+            "hindi_transliteration_simple": "kampani ne bazaar mein naya utpaad utaara hai.",
+            "english": "The company has launched a new product in the market."
+          },
+          "usage_note": "The standard word for a commercial or manufactured product; उपज is more common for farm produce."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the result or outcome of an action, effort, or situation",
+          "formal_hindi": {
+            "devanagari": "परिणाम",
+            "transliteration_simple": "parinaam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फल",
+              "transliteration_simple": "phal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नतीजा",
+              "roman": "nateeja",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for a result."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह सफलता हमारी मेहनत का परिणाम है।",
+            "hindi_transliteration_simple": "yah safalta hamaari mehnat ka parinaam hai.",
+            "english": "This success is the product of our hard work."
+          },
+          "usage_note": "Used in the abstract sense of 'product of' something; परिणाम is the neutral formal choice."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the number obtained by multiplying two or more numbers",
+          "formal_hindi": {
+            "devanagari": "गुणनफल",
+            "transliteration_simple": "gunanphal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "चार और पाँच का गुणनफल बीस होता है।",
+            "hindi_transliteration_simple": "chaar aur paanch ka gunanphal bees hota hai.",
+            "english": "The product of four and five is twenty."
+          },
+          "usage_note": "Standard school-mathematics term; no common everyday alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

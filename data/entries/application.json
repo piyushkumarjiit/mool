@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "771F5252139849D5836E66F11B",
+  "headword": "application",
+  "headword_norm": "application",
+  "tier": 1,
+  "freq_rank": 1404,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A199FB09D26D497E168D7A7129",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f39805e1994e8376aa6b9b3f01bd918145b012240a03da1567bf796431d28a3f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:42:47.077Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:application#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/application",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "application",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a formal written request, as for a job, admission, or a service",
+          "formal_hindi": {
+            "devanagari": "आवेदन",
+            "transliteration_simple": "aavedan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आवेदन-पत्र",
+              "transliteration_simple": "aavedan-patra",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रार्थना-पत्र",
+              "transliteration_simple": "prarthana-patra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अरज़ी",
+              "roman": "arzi",
+              "kind": "everyday",
+              "note": "Common in spoken Urdu-influenced Hindi for a written request."
+            },
+            {
+              "devanagari": "एप्लीकेशन",
+              "roman": "application",
+              "kind": "english_loan",
+              "note": "Widely used in urban speech, especially for job applications."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने नौकरी के लिए आवेदन भेजा।",
+            "hindi_transliteration_simple": "usne naukri ke liye aavedan bheja.",
+            "english": "He sent an application for the job."
+          },
+          "usage_note": "The standard formal term for a written request; आवेदन-पत्र is common for the printed form itself."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a computer program designed for a particular task or use",
+          "formal_hindi": {
+            "devanagari": "अनुप्रयोग",
+            "transliteration_simple": "anuprayog",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एप्लीकेशन",
+              "roman": "application",
+              "kind": "english_loan",
+              "note": "Everyday spoken term for a software app."
+            },
+            {
+              "devanagari": "ऐप",
+              "roman": "app",
+              "kind": "english_loan",
+              "note": "Short informal form very common in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह अनुप्रयोग चित्र संपादित करने के लिए है।",
+            "hindi_transliteration_simple": "yah anuprayog chitra sampaadit karne ke liye hai.",
+            "english": "This application is for editing pictures."
+          },
+          "usage_note": "अनुप्रयोग is the attested formal term for a software application; ऐप and एप्लीकेशन dominate casual speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the act of putting or spreading something onto a surface",
+          "formal_hindi": {
+            "devanagari": "लेपन",
+            "transliteration_simple": "lepan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आलेपन",
+              "transliteration_simple": "aalepan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लगाना",
+              "roman": "lagana",
+              "kind": "everyday",
+              "note": "Everyday verb used where English would say 'apply'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दवा का लेपन घाव पर धीरे से करें।",
+            "hindi_transliteration_simple": "dava ka lepan ghaav par dheere se karen.",
+            "english": "Apply the medicine gently to the wound."
+          },
+          "usage_note": "लेपन is the standard formal noun for spreading or applying a substance; in speech people usually use the verb लगाना."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

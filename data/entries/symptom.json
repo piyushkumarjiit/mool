@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "D9DC8E50CEB337F61E515A51DD",
+  "headword": "symptom",
+  "headword_norm": "symptom",
+  "tier": 1,
+  "freq_rank": 3079,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "248E291125545960306FA7AC88",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9ece88550ef555115aaaa73f437e0b20aeeb6eeed0748e0b0a38cb141f4af36b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:48:44.796Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:symptom#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/symptom",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "symptom",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a change in the body or its functions that a patient feels and that points to an illness",
+          "formal_hindi": {
+            "devanagari": "लक्षण",
+            "transliteration_simple": "lakshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रोग लक्षण",
+              "transliteration_simple": "rog lakshan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सिंप्टम",
+              "roman": "symptom",
+              "kind": "english_loan",
+              "note": "Heard in urban clinical talk, especially among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बुखार और खाँसी इस रोग के सामान्य लक्षण हैं।",
+            "hindi_transliteration_simple": "bukhar aur khaansi is rog ke samanya lakshan hain.",
+            "english": "Fever and cough are common symptoms of this illness."
+          },
+          "usage_note": "The standard medical term; 'रोग लक्षण' is a fuller but less frequent variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a sign or indication that something, often something bad, is present",
+          "formal_hindi": {
+            "devanagari": "लक्षण",
+            "transliteration_simple": "lakshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संकेत",
+              "transliteration_simple": "sanket",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "निशान",
+              "roman": "nishaan",
+              "kind": "everyday",
+              "note": "Common in speech for a visible sign of trouble."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बढ़ती महँगाई आर्थिक संकट का लक्षण है।",
+            "hindi_transliteration_simple": "badhti mahngai aarthik sankat ka lakshan hai.",
+            "english": "Rising prices are a symptom of an economic crisis."
+          },
+          "usage_note": "Used figuratively for warning signs in society, economy, or behaviour."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

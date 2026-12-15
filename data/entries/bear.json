@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "2C5EFCAB2463926DA09B004BFD",
+  "headword": "bear",
+  "headword_norm": "bear",
+  "tier": 1,
+  "freq_rank": 807,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9254C6D2C92381D0615FA3DBA5",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c368bfce4cfe88af503243cd860c352a005d4c5ed1bec37522125121e6f93546",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:02:25.987Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bear#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bear",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bear",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large, heavy mammal with shaggy fur and flat feet",
+          "formal_hindi": {
+            "devanagari": "भालू",
+            "transliteration_simple": "bhaalu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रीछ",
+              "transliteration_simple": "reechh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "भालो",
+              "roman": "bhaalo",
+              "kind": "everyday",
+              "note": "Common in rural and folk speech, especially in northern regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "जंगल में एक बड़ा भालू दिखाई दिया।",
+            "hindi_transliteration_simple": "jangal mein ek bada bhaalu dikhai diya.",
+            "english": "A large bear appeared in the forest."
+          },
+          "usage_note": "The standard everyday Hindi word for the animal; रीछ is a formal literary alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to carry or support a weight or burden",
+          "formal_hindi": {
+            "devanagari": "उठाना",
+            "transliteration_simple": "uthaana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "झेलना",
+              "transliteration_simple": "jhelna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सहना",
+              "roman": "sahna",
+              "kind": "everyday",
+              "note": "Common in everyday speech for enduring or bearing something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस भारी बोझ को उठाना कठिन है।",
+            "hindi_transliteration_simple": "is bhaari bojh ko uthaana kathin hai.",
+            "english": "It is difficult to bear this heavy burden."
+          },
+          "usage_note": "Used for carrying physical weight or enduring hardship; उठाना is the most natural formal choice."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to tolerate or endure something unpleasant",
+          "formal_hindi": {
+            "devanagari": "सहना",
+            "transliteration_simple": "sahna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "झेलना",
+              "transliteration_simple": "jhelna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बरदाश्त करना",
+              "roman": "bardasht karna",
+              "kind": "everyday",
+              "note": "Very common spoken phrase for tolerating something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे यह अपमान सहना पड़ा।",
+            "hindi_transliteration_simple": "use yah apmaan sahna pada.",
+            "english": "He had to bear this insult."
+          },
+          "usage_note": "Standard for enduring pain, insult, or hardship; सहना is the core formal verb."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

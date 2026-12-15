@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "1124CD683D1572944478171A95",
+  "headword": "sign",
+  "headword_norm": "sign",
+  "tier": 1,
+  "freq_rank": 848,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B85C51E810182BB087E68B3F78",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9ade991e5566cc7d078e2a499c75ccac0054d4a77f3e5da9c43264c38876093f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:03:11.146Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:sign#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/sign",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "sign",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a visible mark or symbol that represents or indicates something",
+          "formal_hindi": {
+            "devanagari": "चिह्न",
+            "transliteration_simple": "chihn",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संकेत",
+              "transliteration_simple": "sanket",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "निशान",
+              "roman": "nishan",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for a mark or trace."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सड़क पर लगा चिह्न गाँव की दिशा बताता है।",
+            "hindi_transliteration_simple": "sadak par laga chihn gaanv ki disha batata hai.",
+            "english": "The sign on the road shows the direction to the village."
+          },
+          "usage_note": "Standard formal term for a mark, symbol, or indicator; 'संकेत' is also widely used for a signal or indication."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an indication or omen that something exists or may happen",
+          "formal_hindi": {
+            "devanagari": "आसार",
+            "transliteration_simple": "aasaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संकेत",
+              "transliteration_simple": "sanket",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "निशान",
+              "roman": "nishan",
+              "kind": "everyday",
+              "note": "Used informally for a hint or trace of something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बादलों में वर्षा के आसार दिखाई दे रहे हैं।",
+            "hindi_transliteration_simple": "baadalon mein varsha ke aasaar dikhai de rahe hain.",
+            "english": "There are signs of rain in the clouds."
+          },
+          "usage_note": "Used for a sign or indication of a future event or condition; often plural in form."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to write one's name on a document to authorize or confirm it",
+          "formal_hindi": {
+            "devanagari": "हस्ताक्षर करना",
+            "transliteration_simple": "hastakshar karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "दस्तख़त करना",
+              "roman": "dastakhat karna",
+              "kind": "everyday",
+              "note": "Common spoken form for signing a document."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया इस पत्र पर हस्ताक्षर करें।",
+            "hindi_transliteration_simple": "kripya is patra par hastakshar karen.",
+            "english": "Please sign this letter."
+          },
+          "usage_note": "Formal verb phrase for signing a document; 'दस्तख़त करना' is the everyday spoken equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

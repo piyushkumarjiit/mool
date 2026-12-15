@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "9A552E32BB8645BF419CDC6F61",
+  "headword": "signal",
+  "headword_norm": "signal",
+  "tier": 1,
+  "freq_rank": 2351,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6A6C1DFB0F1AAC49788B0C65EE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "34e0f4fae9862013f79feb9232dc9da4332c46003657437f898f000753fa8c36",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:48:33.411Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:signal#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/signal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "signal",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a gesture, sound, or action that conveys a message or instruction",
+          "formal_hindi": {
+            "devanagari": "संकेत",
+            "transliteration_simple": "sanket",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इशारा",
+              "transliteration_simple": "ishara",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सिग्नल",
+              "roman": "signal",
+              "kind": "english_loan",
+              "note": "Common in traffic and technical contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने हाथ उठाकर रुकने का संकेत दिया।",
+            "hindi_transliteration_simple": "usne haath uthakar rukne ka sanket diya.",
+            "english": "He raised his hand to give a signal to stop."
+          },
+          "usage_note": "Standard formal term for a gesture or indication; also used for traffic signals."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an electrical or electronic transmission that carries information",
+          "formal_hindi": {
+            "devanagari": "संकेत",
+            "transliteration_simple": "sanket",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सिग्नल",
+              "transliteration_simple": "signal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "दूरभाष संकेत कमजोर होने से बातचीत टूट गई।",
+            "hindi_transliteration_simple": "durabhash sanket kamzor hone se baatcheet toot gayi.",
+            "english": "The conversation broke off because the telephone signal was weak."
+          },
+          "usage_note": "Used for radio, telephone, and electronic signals; the loanword is also standard in technical usage."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

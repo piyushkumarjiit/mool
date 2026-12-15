@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "72519F8AE18C6CD82EEB9C40C2",
+  "headword": "plumber",
+  "headword_norm": "plumber",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7C0F8DC6A8CA12EF1C36FD52BE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "36b5d00f14ea5d7173330744f6e64a2333b35c05354c7a6e281a7f6d332f1616",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:32.574Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:plumber#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/plumber",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "plumber",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who installs and repairs water pipes and drainage fittings",
+          "formal_hindi": {
+            "devanagari": "नलसाज़",
+            "transliteration_simple": "nalsaaz",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नलकार",
+              "transliteration_simple": "nalkaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्लंबर",
+              "roman": "plumber",
+              "kind": "english_loan",
+              "note": "Widely used in cities and in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नलसाज़ ने रसोई की टूटी नल को ठीक किया।",
+            "hindi_transliteration_simple": "nalsaaz ne rasoi ki tooti nal ko theek kiya.",
+            "english": "The plumber fixed the broken kitchen tap."
+          },
+          "usage_note": "Standard formal term for a tradesperson who fits and repairs water pipes; the loanword is common in casual speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

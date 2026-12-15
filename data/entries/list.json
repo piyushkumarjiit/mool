@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "E2AC6ECAE4BF698FD49CDA279A",
+  "headword": "list",
+  "headword_norm": "list",
+  "tier": 1,
+  "freq_rank": 504,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "65143ACAD90DB5E2C6703E5ED1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "32ec49ca7981648fd812640c8997fdf0ef9ec33698e53f0951656a986f5d3f9d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:57.378Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:list#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/list",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "list",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a series of names, items, or facts written or printed one after another",
+          "formal_hindi": {
+            "devanagari": "सूची",
+            "transliteration_simple": "soochi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तालिका",
+              "transliteration_simple": "talika",
+              "gender": "f"
+            },
+            {
+              "devanagari": "अनुक्रमणिका",
+              "transliteration_simple": "anukramanika",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लिस्ट",
+              "roman": "list",
+              "kind": "english_loan",
+              "note": "Widely used in everyday speech, especially in urban settings."
+            },
+            {
+              "devanagari": "फेहरिस्त",
+              "roman": "fehrist",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, often for a long enumeration."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बाजार जाने से पहले सामान की सूची बनाई।",
+            "hindi_transliteration_simple": "usne bazaar jaane se pehle saamaan ki soochi banai.",
+            "english": "She made a list of things before going to the market."
+          },
+          "usage_note": "सूची is the standard formal term for an enumeration of items; तालिका is common for tabular lists."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to write down or mention items one by one",
+          "formal_hindi": {
+            "devanagari": "सूचीबद्ध करना",
+            "transliteration_simple": "soochibaddh karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सूची बनाना",
+              "transliteration_simple": "soochi banana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लिस्ट करना",
+              "roman": "list karna",
+              "kind": "english_loan",
+              "note": "Common colloquial verb phrase in modern speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया सभी नामों को सूचीबद्ध करें।",
+            "hindi_transliteration_simple": "kripya sabhi naamon ko soochibaddh karen.",
+            "english": "Please list all the names."
+          },
+          "usage_note": "सूचीबद्ध करना is the formal verb; सूची बनाना is a simpler everyday alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

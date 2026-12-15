@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "entry_id": "1CFD137E81573D86AEED64BECB",
+  "headword": "unite",
+  "headword_norm": "unite",
+  "tier": 1,
+  "freq_rank": 303,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "30DB0CA6E461E3922CFE2BCD79",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0db99c418d7a665e35b43bcfd5ba2816222ea0e8d238bb39ba094e0348a3dc9b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:53:41.798Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:unite#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/unite",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "unite",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to bring separate people or things together into one group or whole",
+          "formal_hindi": {
+            "devanagari": "संयुक्त करना",
+            "transliteration_simple": "sanyukt karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "एकजुट करना",
+              "transliteration_simple": "ekajut karna",
+              "gender": null
+            },
+            {
+              "devanagari": "जोड़ना",
+              "transliteration_simple": "jodna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जुटाना",
+              "roman": "jutana",
+              "kind": "everyday",
+              "note": "Common in speech for gathering people or resources together."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नेता ने सभी दलों को एक मंच पर संयुक्त करने का प्रयास किया।",
+            "hindi_transliteration_simple": "neta ne sabhi dalon ko ek manch par sanyukt karne ka prayas kiya.",
+            "english": "The leader tried to unite all the parties on one platform."
+          },
+          "usage_note": "Transitive sense; used when someone or something causes others to join into one."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to come together and become one group or whole",
+          "formal_hindi": {
+            "devanagari": "संयुक्त होना",
+            "transliteration_simple": "sanyukt hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "एकजुट होना",
+              "transliteration_simple": "ekajut hona",
+              "gender": null
+            },
+            {
+              "devanagari": "जुड़ना",
+              "transliteration_simple": "judna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जुटना",
+              "roman": "jutna",
+              "kind": "everyday",
+              "note": "Frequently used in speech for people coming together."
+            },
+            {
+              "devanagari": "मिलना",
+              "roman": "milna",
+              "kind": "everyday",
+              "note": "Broad everyday verb for joining or meeting."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कठिन समय में गाँव के लोग संयुक्त होकर खड़े हुए।",
+            "hindi_transliteration_simple": "kathin samay mein gaon ke log sanyukt hokar khade hue.",
+            "english": "In difficult times, the villagers stood united."
+          },
+          "usage_note": "Intransitive sense; describes the act of joining together without an external agent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

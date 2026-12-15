@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "6D8B1D4C79A119F29AE7F942A8",
+  "headword": "hour",
+  "headword_norm": "hour",
+  "tier": 1,
+  "freq_rank": 365,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "51A4CABA9CD2B975DA41213282",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f15e0018d17abd4e14357d7e771f4a9cfc93ab4a855b34e8c0561e44e1ac22f4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:46.684Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hour#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/hour",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "hour",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a unit of time equal to sixty minutes, one twenty-fourth of a day",
+          "formal_hindi": {
+            "devanagari": "घंटा",
+            "transliteration_simple": "ghanta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घण्टा",
+              "transliteration_simple": "ghanta",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "घंटे",
+              "roman": "ghante",
+              "kind": "everyday",
+              "note": "Oblique and plural spoken form, very common in daily speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मीटिंग एक घंटे तक चली।",
+            "hindi_transliteration_simple": "meeting ek ghante tak chali.",
+            "english": "The meeting lasted for one hour."
+          },
+          "usage_note": "The standard everyday word for a sixty-minute unit; the spelling घण्टा is a traditional variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular point or period of time, as in a late hour or the hour of need",
+          "formal_hindi": {
+            "devanagari": "समय",
+            "transliteration_simple": "samay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वक्त",
+              "transliteration_simple": "vakt",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पहर",
+              "roman": "pahar",
+              "kind": "everyday",
+              "note": "Traditional spoken word for a stretch or point of time, still heard in rural and literary speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संकट के समय में सबने मिलकर मदद की।",
+            "hindi_transliteration_simple": "sankat ke samay mein sabne milkar madad ki.",
+            "english": "Everyone helped together in the hour of crisis."
+          },
+          "usage_note": "Used figuratively for a moment or period of time; समय is the natural formal choice in this sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

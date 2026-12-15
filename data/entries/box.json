@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "37FE2013DFADB95AB387183339",
+  "headword": "box",
+  "headword_norm": "box",
+  "tier": 1,
+  "freq_rank": 924,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B9F56B24B349D5B361AC4A0EB9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3e7a83988319ba7dbc828e86d1f0a769ffe534c7e539a3889203275e13f35e4c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:03.100Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:box#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/box",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "box",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a container with flat sides, often with a lid, used for storing or carrying things",
+          "formal_hindi": {
+            "devanagari": "डिब्बा",
+            "transliteration_simple": "dibba",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बक्सा",
+              "transliteration_simple": "baksa",
+              "gender": "m"
+            },
+            {
+              "devanagari": "संपुट",
+              "transliteration_simple": "samput",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बॉक्स",
+              "roman": "box",
+              "kind": "english_loan",
+              "note": "Very common in urban speech for any box-shaped container."
+            },
+            {
+              "devanagari": "डब्बा",
+              "roman": "dabba",
+              "kind": "everyday",
+              "note": "Common everyday variant, especially for small tins or lunch boxes."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मिठाई का डिब्बा मेज़ पर रख दिया।",
+            "hindi_transliteration_simple": "usne mithai ka dibba mez par rakh diya.",
+            "english": "She put the box of sweets on the table."
+          },
+          "usage_note": "डिब्बा is the standard everyday word for a small box or tin; बक्सा is used for larger wooden or storage boxes."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a compartment or drawer in a piece of furniture used for storage",
+          "formal_hindi": {
+            "devanagari": "ख़ाना",
+            "transliteration_simple": "khana",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कोठा",
+              "transliteration_simple": "kotha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खाना",
+              "roman": "khana",
+              "kind": "everyday",
+              "note": "Common spelling without the nuqta in everyday writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मेज़ के ख़ाने में कागज़ रखे हैं।",
+            "hindi_transliteration_simple": "mez ke khane mein kagaz rakhe hain.",
+            "english": "Papers are kept in the drawer of the table."
+          },
+          "usage_note": "ख़ाना refers to a compartment or drawer within furniture; कोठा is a more formal alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

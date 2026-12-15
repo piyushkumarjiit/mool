@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "entry_id": "9BCDCFF8A6D7C2FC4452480279",
+  "headword": "parking",
+  "headword_norm": "parking",
+  "tier": 1,
+  "freq_rank": 3124,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "11B204112B2C9257C060CE9286",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b8fd39ff4bcd7f7b80c6495f47eb41392face204a20dfab7d643e5c32e768da3",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:19.411Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:parking#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/parking",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "parking",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a place or space where vehicles are left temporarily",
+          "formal_hindi": {
+            "devanagari": "पार्किंग",
+            "transliteration_simple": "parking",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वाहन स्थल",
+              "transliteration_simple": "vahan sthal",
+              "gender": "m"
+            },
+            {
+              "devanagari": "गाड़ी स्थान",
+              "transliteration_simple": "gaadi sthan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पार्क",
+              "roman": "park",
+              "kind": "everyday",
+              "note": "Short spoken form often used for a parking area."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बाज़ार के पास नई पार्किंग बनाई गई है।",
+            "hindi_transliteration_simple": "bazaar ke paas nayi parking banayi gayi hai.",
+            "english": "A new parking area has been built near the market."
+          },
+          "usage_note": "The naturalized loanword is the most common everyday term; the alternatives are more formal or descriptive."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the act of leaving a vehicle in a place temporarily",
+          "formal_hindi": {
+            "devanagari": "पार्किंग",
+            "transliteration_simple": "parking",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यहाँ पार्किंग की सुविधा नहीं है।",
+            "hindi_transliteration_simple": "yahaan parking ki suvidha nahin hai.",
+            "english": "There is no facility for parking here."
+          },
+          "usage_note": "Used for the action or facility of parking a vehicle; the same term covers both the place and the activity in everyday Hindi."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

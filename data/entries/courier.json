@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "entry_id": "2A825C9A99E8364787B4C24534",
+  "headword": "courier",
+  "headword_norm": "courier",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "71470599E645E3345136B1D6EC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1bfd69a3e0ef32fc2463e15f72337fca87df2bddab382f0a031763e4426dd0f6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:02.649Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:courier#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/courier",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "courier",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who delivers messages, letters, or parcels",
+          "formal_hindi": {
+            "devanagari": "संदेशवाहक",
+            "transliteration_simple": "sandeshvahak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दूत",
+              "transliteration_simple": "doot",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कुरियर",
+              "roman": "courier",
+              "kind": "english_loan",
+              "note": "Very common in urban speech for a delivery person or service."
+            },
+            {
+              "devanagari": "ख़बरी",
+              "roman": "khabri",
+              "kind": "everyday",
+              "note": "Older everyday word for a messenger, now less common."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संदेशवाहक ने पत्र समय पर पहुँचा दिया।",
+            "hindi_transliteration_simple": "sandeshvahak ne patra samay par pahuncha diya.",
+            "english": "The courier delivered the letter on time."
+          },
+          "usage_note": "Standard formal term for a person who carries messages or parcels; the loanword कुरियर is the usual spoken choice today."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a company or service that transports parcels and documents",
+          "formal_hindi": {
+            "devanagari": "कुरियर",
+            "transliteration_simple": "courier",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने पुस्तकें कुरियर से भेजीं।",
+            "hindi_transliteration_simple": "usne pustaken courier se bhejin.",
+            "english": "He sent the books by courier."
+          },
+          "usage_note": "Naturalized loanword used for the delivery company or service itself; no attested non-loan Hindi term fits this commercial sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

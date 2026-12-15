@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "729A88E846A9190BEF5F96791B",
+  "headword": "win",
+  "headword_norm": "win",
+  "tier": 1,
+  "freq_rank": 384,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "2D2011294693A1D61AFE6469FB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e9da85224a183acf3ec2e02ad279202a47a4f52331f281576b5c45a6303373a5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:05.415Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:win#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/win",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "win",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to achieve victory in a game, contest, or competition",
+          "formal_hindi": {
+            "devanagari": "जीतना",
+            "transliteration_simple": "jitna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विजय पाना",
+              "transliteration_simple": "vijay pana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जीत दर्ज करना",
+              "roman": "jeet darj karna",
+              "kind": "everyday",
+              "note": "Common in sports commentary and news reports."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमारी टीम ने मैच जीत लिया।",
+            "hindi_transliteration_simple": "hamari team ne match jeet liya.",
+            "english": "Our team won the match."
+          },
+          "usage_note": "The standard everyday verb for winning a match or contest."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to gain a prize or reward by succeeding in a competition",
+          "formal_hindi": {
+            "devanagari": "जीतना",
+            "transliteration_simple": "jitna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्राप्त करना",
+              "transliteration_simple": "prapt karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बाज़ी मारना",
+              "roman": "baazi maarna",
+              "kind": "everyday",
+              "note": "Informal idiom for winning a bet or contest."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने प्रतियोगिता में पहला पुरस्कार जीता।",
+            "hindi_transliteration_simple": "usne pratiyogita mein pehla puraskar jeeta.",
+            "english": "He won the first prize in the competition."
+          },
+          "usage_note": "Used when the object is a prize, medal, or reward."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

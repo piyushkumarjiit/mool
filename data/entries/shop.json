@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "6BCF50D39DBAAB4A14C0F49A85",
+  "headword": "shop",
+  "headword_norm": "shop",
+  "tier": 1,
+  "freq_rank": 1366,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4935C0ECE2BD201B123F8E5668",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "37edd9c6dde918bff2d3bde104327a4bc0feaba291adb296c3609372f0bd8d15",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:48:29.338Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:shop#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/shop",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "shop",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a place where goods or services are sold to the public",
+          "formal_hindi": {
+            "devanagari": "दुकान",
+            "transliteration_simple": "dukaan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आपण",
+              "transliteration_simple": "aapan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दूकान",
+              "roman": "dukaan",
+              "kind": "everyday",
+              "note": "Common spelling variant heard in speech and informal writing."
+            },
+            {
+              "devanagari": "स्टोर",
+              "roman": "store",
+              "kind": "english_loan",
+              "note": "Widely used for modern retail outlets."
+            },
+            {
+              "devanagari": "हाट",
+              "roman": "haat",
+              "kind": "everyday",
+              "note": "Used for a market or weekly bazaar."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बाजार में एक नई दुकान खोली।",
+            "hindi_transliteration_simple": "usne bazaar mein ek nayi dukaan kholi.",
+            "english": "He opened a new shop in the market."
+          },
+          "usage_note": "The standard everyday word for a retail shop; आपण is a formal synonym."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a place where things are made or repaired, such as a workshop",
+          "formal_hindi": {
+            "devanagari": "कार्यशाला",
+            "transliteration_simple": "karyashala",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "वर्कशॉप",
+              "roman": "workshop",
+              "kind": "english_loan",
+              "note": "Common in urban and technical contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बढ़ई की कार्यशाला में नए औजार रखे हैं।",
+            "hindi_transliteration_simple": "badhai ki karyashala mein naye aujar rakhe hain.",
+            "english": "New tools are kept in the carpenter's workshop."
+          },
+          "usage_note": "Used for a workshop or craft-making place; कार्यशाला is the standard formal term."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

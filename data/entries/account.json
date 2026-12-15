@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "0B9A9D40DD960B3A6719F4B038",
+  "headword": "account",
+  "headword_norm": "account",
+  "tier": 1,
+  "freq_rank": 585,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "272E873F0757C97EFD8F2E2756",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a5d6db6f6b157d8b3facab29471442feff9fb5ea4182c4fd3e013ff3daa4a2cc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:42:28.836Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:account#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/account",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "account",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a financial record or bank account",
+          "formal_hindi": {
+            "devanagari": "खाता",
+            "transliteration_simple": "khata",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लेखा",
+              "transliteration_simple": "lekha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अकाउंट",
+              "roman": "account",
+              "kind": "english_loan",
+              "note": "Very common in urban banking and everyday speech."
+            },
+            {
+              "devanagari": "हिसाब",
+              "roman": "hisaab",
+              "kind": "everyday",
+              "note": "Common for everyday expenses and reckoning."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अधिकोष में नया खाता खोला।",
+            "hindi_transliteration_simple": "usne adhikosh mein naya khata khola.",
+            "english": "He opened a new account at the bank."
+          },
+          "usage_note": "Standard term for a bank or ledger account."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a written or spoken report of an event or situation",
+          "formal_hindi": {
+            "devanagari": "विवरण",
+            "transliteration_simple": "vivaran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वृत्तान्त",
+              "transliteration_simple": "vrittant",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रिपोर्ट",
+              "roman": "report",
+              "kind": "english_loan",
+              "note": "Common in news and office contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने दुर्घटना का विस्तृत विवरण दिया।",
+            "hindi_transliteration_simple": "usne durghatna ka vistrit vivaran diya.",
+            "english": "He gave a detailed account of the accident."
+          },
+          "usage_note": "Used for a narrative or descriptive report of events."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a reason or explanation for something",
+          "formal_hindi": {
+            "devanagari": "कारण",
+            "transliteration_simple": "karan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हेतु",
+              "transliteration_simple": "hetu",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वजह",
+              "roman": "vajah",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for reason."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया इस विलंब का कारण बताइए।",
+            "hindi_transliteration_simple": "kripya is vilamb ka karan bataiye.",
+            "english": "Please explain the reason for this delay."
+          },
+          "usage_note": "Used when asking for or giving a reason or explanation."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

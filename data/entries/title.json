@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "3BFC2D7F43D88D483627C16763",
+  "headword": "title",
+  "headword_norm": "title",
+  "tier": 1,
+  "freq_rank": 803,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7DA2C5A8D0DE132C6F394A4457",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "56dd1cead3fbf0b7c7d5a820b83adc4dbd0e8e58b1c93c098e8bc7289b0ed8fd",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:02:18.267Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:title#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/title",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "title",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the name of a book, film, song, or other creative work",
+          "formal_hindi": {
+            "devanagari": "शीर्षक",
+            "transliteration_simple": "shirshak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उपाधि",
+              "transliteration_simple": "upadhi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टाइटल",
+              "roman": "title",
+              "kind": "english_loan",
+              "note": "Common in casual speech, especially for films and songs."
+            },
+            {
+              "devanagari": "नाम",
+              "roman": "naam",
+              "kind": "everyday",
+              "note": "General everyday word for a name."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पुस्तक का शीर्षक बहुत आकर्षक है।",
+            "hindi_transliteration_simple": "is pustak ka shirshak bahut aakarshak hai.",
+            "english": "The title of this book is very attractive."
+          },
+          "usage_note": "Standard formal term for the name of a book, film, or other work."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a word or phrase attached to a person's name showing rank, office, or honor",
+          "formal_hindi": {
+            "devanagari": "उपाधि",
+            "transliteration_simple": "upadhi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पदवी",
+              "transliteration_simple": "padvi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़िताब",
+              "roman": "khitaab",
+              "kind": "everyday",
+              "note": "Common in speech for an honorary title."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उन्हें सम्मान के रूप में यह उपाधि दी गई।",
+            "hindi_transliteration_simple": "unhein samman ke roop mein yah upadhi di gayi.",
+            "english": "He was given this title as a mark of respect."
+          },
+          "usage_note": "Used for honorary or official designations attached to a name."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

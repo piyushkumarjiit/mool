@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "F632C2FCCC5837260CE6FC4E9F",
+  "headword": "least",
+  "headword_norm": "least",
+  "tier": 1,
+  "freq_rank": 328,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "28F794A8539F3626626F38F502",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2eaf0548cb1751e6d4e09555b5ee8931b692c55666a9421f456cabf64816bf71",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:11.774Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:least#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/least",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "least",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "smallest in amount, extent, or degree",
+          "formal_hindi": {
+            "devanagari": "न्यूनतम",
+            "transliteration_simple": "nyuntam",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सबसे कम",
+              "transliteration_simple": "sabse kam",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लीस्ट",
+              "roman": "least",
+              "kind": "english_loan",
+              "note": "Occasional in urban speech, especially in set phrases."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस काम में न्यूनतम समय लगेगा।",
+            "hindi_transliteration_simple": "is kaam mein nyuntam samay lagega.",
+            "english": "This task will take the least time."
+          },
+          "usage_note": "Standard formal term for the smallest amount or degree; often used in comparisons."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "lowest in importance or status; most insignificant",
+          "formal_hindi": {
+            "devanagari": "तुच्छ",
+            "transliteration_simple": "tuchchh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नगण्य",
+              "transliteration_simple": "naganya",
+              "gender": null
+            },
+            {
+              "devanagari": "महत्वहीन",
+              "transliteration_simple": "mahatvahin",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हकीर",
+              "roman": "hakeer",
+              "kind": "everyday",
+              "note": "Common in colloquial speech for something petty or worthless."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बात को तुच्छ समझा गया।",
+            "hindi_transliteration_simple": "uski baat ko tuchchh samjha gaya.",
+            "english": "His remark was considered insignificant."
+          },
+          "usage_note": "Used for people or things of very low importance; तुच्छ is the most common formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

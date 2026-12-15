@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "025B6C66165682B14782386E32",
+  "headword": "worker",
+  "headword_norm": "worker",
+  "tier": 1,
+  "freq_rank": 1171,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0D039132F4AFAC2439F05C9836",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "beeff3d5eaa11495ef566cd68b47c9a59a2dc0e235bc77698fadb3bdae8f314a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:43.587Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:worker#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/worker",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "worker",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who performs labor for a living, especially manual or physical work",
+          "formal_hindi": {
+            "devanagari": "श्रमिक",
+            "transliteration_simple": "shramik",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कर्मचारी",
+              "transliteration_simple": "karmachari",
+              "gender": "m"
+            },
+            {
+              "devanagari": "कामगार",
+              "transliteration_simple": "kamgar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मज़दूर",
+              "roman": "mazdoor",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for a manual laborer."
+            },
+            {
+              "devanagari": "वर्कर",
+              "roman": "varkar",
+              "kind": "english_loan",
+              "note": "Common in urban and workplace contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कारखाने में नए श्रमिकों की भर्ती हो रही है।",
+            "hindi_transliteration_simple": "karkhane mein naye shramikon ki bharti ho rahi hai.",
+            "english": "New workers are being recruited at the factory."
+          },
+          "usage_note": "Standard formal term for a laborer or worker; कर्मचारी is broader and often means an employee."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who works in a particular organization, field, or cause",
+          "formal_hindi": {
+            "devanagari": "कार्यकर्ता",
+            "transliteration_simple": "karyakarta",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कर्ता",
+              "transliteration_simple": "karta",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वर्कर",
+              "roman": "varkar",
+              "kind": "english_loan",
+              "note": "Used in organizational and political contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह संस्था का एक सक्रिय कार्यकर्ता है।",
+            "hindi_transliteration_simple": "vah sanstha ka ek sakriya karyakarta hai.",
+            "english": "He is an active worker of the organization."
+          },
+          "usage_note": "Used for a person active in an organization, movement, or cause; कर्ता is more general and formal."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "09C8A7CF8520176C453868D0C2",
+  "headword": "create",
+  "headword_norm": "create",
+  "tier": 1,
+  "freq_rank": 906,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "110CF2E8E3643D39B9D90D8C45",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "73c4936d2fbdbc23812b7c8e68ea64db73a732611c4cbbf0c444fd89b437f224",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:07:43.240Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:create#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/create",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "create",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to bring something new into existence, especially something original",
+          "formal_hindi": {
+            "devanagari": "रचना",
+            "transliteration_simple": "rachna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सृजन करना",
+              "transliteration_simple": "srijan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बनाना",
+              "roman": "banana",
+              "kind": "everyday",
+              "note": "The most common spoken verb for making or creating something."
+            },
+            {
+              "devanagari": "क्रिएट करना",
+              "roman": "create karna",
+              "kind": "english_loan",
+              "note": "Frequent in urban and digital contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कवि ने एक नई कविता रची।",
+            "hindi_transliteration_simple": "kavi ne ek nayi kavita rachi.",
+            "english": "The poet created a new poem."
+          },
+          "usage_note": "रचना is the standard formal verb for creating something original, such as a poem, song, or work of art."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to make or produce something from materials or parts",
+          "formal_hindi": {
+            "devanagari": "बनाना",
+            "transliteration_simple": "banana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निर्माण करना",
+              "transliteration_simple": "nirman karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तैयार करना",
+              "roman": "taiyar karna",
+              "kind": "everyday",
+              "note": "Common when speaking of preparing or making something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कारीगर ने लकड़ी से एक सुंदर मेज बनाई।",
+            "hindi_transliteration_simple": "karigar ne lakdi se ek sundar mez banayi.",
+            "english": "The craftsman made a beautiful table from wood."
+          },
+          "usage_note": "बनाना is the everyday general verb; निर्माण करना is the more formal choice for building or manufacturing."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to cause a situation or problem to come about",
+          "formal_hindi": {
+            "devanagari": "उत्पन्न करना",
+            "transliteration_simple": "utpann karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कारण होना",
+              "transliteration_simple": "karan hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "खड़ा करना",
+              "roman": "khada karna",
+              "kind": "everyday",
+              "note": "Common in speech for causing trouble or a problem."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस निर्णय से अनेक कठिनाइयाँ उत्पन्न हुईं।",
+            "hindi_transliteration_simple": "is nirnay se anek kathinaiyan utpann huin.",
+            "english": "This decision created many difficulties."
+          },
+          "usage_note": "Used for abstract outcomes such as problems, difficulties, or opportunities."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

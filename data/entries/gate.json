@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "FE4800BBD147F9435820FFE6D0",
+  "headword": "gate",
+  "headword_norm": "gate",
+  "tier": 1,
+  "freq_rank": 3103,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "29E3E7B7705B32E12526ECAAA0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "78e419ddaf4cfdc702ff45875b1305aee9f286bbdef1d53fdd8775e69706305f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:24.370Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:gate#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/gate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "gate",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a movable barrier at the entrance to a compound, garden, or field",
+          "formal_hindi": {
+            "devanagari": "फ़ाटक",
+            "transliteration_simple": "faatak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "द्वार",
+              "transliteration_simple": "dvaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गेट",
+              "roman": "gate",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech, especially in cities."
+            },
+            {
+              "devanagari": "फाटक",
+              "roman": "phatak",
+              "kind": "everyday",
+              "note": "Spoken form without the nuqta, widely used in speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माली ने बगीचे का फ़ाटक बंद कर दिया।",
+            "hindi_transliteration_simple": "maali ne bageeche ka faatak band kar diya.",
+            "english": "The gardener closed the garden gate."
+          },
+          "usage_note": "Standard formal term for a gate at a compound or garden entrance; the loanword गेट dominates casual speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a numbered passageway in an airport or station where passengers board or exit",
+          "formal_hindi": {
+            "devanagari": "द्वार",
+            "transliteration_simple": "dvaar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फ़ाटक",
+              "transliteration_simple": "faatak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गेट",
+              "roman": "gate",
+              "kind": "english_loan",
+              "note": "The usual word for airport and station gates in announcements and speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यात्री संख्या दो द्वार से विमान में चढ़े।",
+            "hindi_transliteration_simple": "yaatri sankhya do dvaar se vimaan mein chadhe.",
+            "english": "Passengers boarded the aircraft through gate number two."
+          },
+          "usage_note": "In transport contexts the English loanword गेट is the norm; द्वार is the formal equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "entry_id": "2DC71A9E9C30B544ADDA7A7787",
+  "headword": "dream",
+  "headword_norm": "dream",
+  "tier": 1,
+  "freq_rank": 1264,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E193B3E7D5E504DA0EFB9CE8C9",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f74069d40acdef14da207c522c519aaf900974b7df3e8a954e02be6bec595686",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:13:27.603Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:dream#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/dream",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "dream",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "images and events experienced in the mind during sleep",
+          "formal_hindi": {
+            "devanagari": "स्वप्न",
+            "transliteration_simple": "svapna",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सपना",
+              "transliteration_simple": "sapna",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़्वाब",
+              "roman": "khwaab",
+              "kind": "everyday",
+              "note": "Common in Urdu-influenced speech and poetry."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कल रात मैंने एक अजीब स्वप्न देखा।",
+            "hindi_transliteration_simple": "kal raat maine ek ajeeb svapna dekha.",
+            "english": "Last night I had a strange dream."
+          },
+          "usage_note": "Standard formal term for a dream during sleep; सपना is the everyday spoken form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a strong hope or wish for the future",
+          "formal_hindi": {
+            "devanagari": "सपना",
+            "transliteration_simple": "sapna",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "स्वप्न",
+              "transliteration_simple": "svapna",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ख़्वाब",
+              "roman": "khwaab",
+              "kind": "everyday",
+              "note": "Often used for ambitions in conversational speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसका सपना गाँव में विद्यालय खोलना है।",
+            "hindi_transliteration_simple": "uska sapna gaanv mein vidyalaya kholna hai.",
+            "english": "His dream is to open a school in the village."
+          },
+          "usage_note": "Used for personal hopes and ambitions; both सपना and स्वप्न are natural here."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to see images in the mind while sleeping",
+          "formal_hindi": {
+            "devanagari": "स्वप्न देखना",
+            "transliteration_simple": "svapna dekhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सपना देखना",
+              "transliteration_simple": "sapna dekhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "बच्चे रात में स्वप्न देखते हैं।",
+            "hindi_transliteration_simple": "bachche raat mein svapna dekhte hain.",
+            "english": "Children dream at night."
+          },
+          "usage_note": "Hindi expresses this with the verb phrase देखना rather than a single verb."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "BABC820786CBB420B02B74DB8B",
+  "headword": "internet",
+  "headword_norm": "internet",
+  "tier": 1,
+  "freq_rank": 891,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BB2FA233FC4855A630E13DA678",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d924c98ac09f185ed6902c5c964f79ec551233b8e4397c4017dba3e3a058e3b4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:54.994Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:internet#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/internet",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "internet",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the global network of interconnected computers used for communication and information access",
+          "formal_hindi": {
+            "devanagari": "इंटरनेट",
+            "transliteration_simple": "internet",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंतरजाल",
+              "transliteration_simple": "antarjaal",
+              "gender": "m"
+            },
+            {
+              "devanagari": "महाजाल",
+              "transliteration_simple": "mahajaal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नेट",
+              "roman": "net",
+              "kind": "everyday",
+              "note": "Short informal form used in casual conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आजकल लोग इंटरनेट से हर जानकारी प्राप्त करते हैं।",
+            "hindi_transliteration_simple": "aajkal log internet se har jaankari prapt karte hain.",
+            "english": "Nowadays people obtain all kinds of information from the internet."
+          },
+          "usage_note": "The naturalized loanword इंटरनेट is the most common everyday term; अंतरजाल and महाजाल are formal alternatives."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "61D25F75B818C2E2D686FF1D21",
+  "headword": "bandage",
+  "headword_norm": "bandage",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3EADB226388B370094F062A189",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "138bf5b58b438a58ad0af21883a66f3e913b826385fa2718d419a23f36edba38",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:42:59.724Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bandage#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bandage",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bandage",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a strip of cloth or gauze used to cover and protect a wound",
+          "formal_hindi": {
+            "devanagari": "पट्टी",
+            "transliteration_simple": "patti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घाव पट्टी",
+              "transliteration_simple": "ghaav patti",
+              "gender": "f"
+            },
+            {
+              "devanagari": "व्रण पट्टी",
+              "transliteration_simple": "vran patti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बैंडेज",
+              "roman": "bandage",
+              "kind": "english_loan",
+              "note": "Common in urban speech and hospital settings."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चोट पर साफ पट्टी बाँधी गई।",
+            "hindi_transliteration_simple": "chot par saaf patti baandhi gayi.",
+            "english": "A clean bandage was tied over the injury."
+          },
+          "usage_note": "The everyday standard noun for a wound dressing; पट्टी is also used for other strips, so context clarifies the medical sense."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to wrap or cover a wound with a bandage",
+          "formal_hindi": {
+            "devanagari": "पट्टी बाँधना",
+            "transliteration_simple": "patti baandhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मढ़ना",
+              "roman": "madhna",
+              "kind": "everyday",
+              "note": "Older everyday verb for wrapping or covering; less common in modern speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नर्स ने घाव पर पट्टी बाँधी।",
+            "hindi_transliteration_simple": "nars ne ghaav par patti baandhi.",
+            "english": "The nurse bandaged the wound."
+          },
+          "usage_note": "Natural verb phrase in modern Hindi; the single-word verb मढ़ना is attested but sounds somewhat dated."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

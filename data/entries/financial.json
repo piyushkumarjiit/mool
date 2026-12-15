@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "C60EBA3DDC612A58B067DBE7FD",
+  "headword": "financial",
+  "headword_norm": "financial",
+  "tier": 1,
+  "freq_rank": 837,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "46BB1B1C7EC7DB9FD955F39B60",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "50700f60ceb9b7b6d20aeb9bdb81fb42e89847d4ec825f60bc29abafd80cfcd8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:02:56.829Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:financial#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/financial",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "financial",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "relating to money, banking, or the management of funds",
+          "formal_hindi": {
+            "devanagari": "आर्थिक",
+            "transliteration_simple": "aarthik",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वित्तीय",
+              "transliteration_simple": "vittiya",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फाइनैंशल",
+              "roman": "financial",
+              "kind": "english_loan",
+              "note": "Common in urban speech and business contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने अपनी आर्थिक स्थिति की रिपोर्ट जारी की।",
+            "hindi_transliteration_simple": "kampani ne apni aarthik sthiti ki report jaari ki.",
+            "english": "The company released a report on its financial position."
+          },
+          "usage_note": "आर्थिक is the standard formal adjective for financial matters; वित्तीय is equally common in official and business writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "having dues or fees paid up to date, as with a club membership",
+          "formal_hindi": {
+            "devanagari": "चुकता",
+            "transliteration_simple": "chukta",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भुगतान-पूर्ण",
+              "transliteration_simple": "bhugtan-purna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फाइनैंशल",
+              "roman": "financial",
+              "kind": "english_loan",
+              "note": "Used in the club sense mainly in English-influenced speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सदस्यता बनाए रखने के लिए सदस्य को चुकता होना आवश्यक है।",
+            "hindi_transliteration_simple": "sadasyata banaye rakhne ke liye sadasya ko chukta hona aavashyak hai.",
+            "english": "A member must be financial to keep the membership active."
+          },
+          "usage_note": "This club-membership sense is less common in Hindi; चुकता or भुगतान-पूर्ण conveys that dues are settled."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

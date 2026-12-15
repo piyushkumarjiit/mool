@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "F5B2E0C222E7D627356E2B588F",
+  "headword": "passbook",
+  "headword_norm": "passbook",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "AA9B32D227FA7DB2A249259701",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ede022d06e2fd669ae003760bc18a082f1d94a2a4575216a04fb37b39772bb05",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:19.314Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:passbook#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/passbook",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "passbook",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a small booklet issued by a bank in which deposits and withdrawals on a savings or current account are recorded",
+          "formal_hindi": {
+            "devanagari": "पासबुक",
+            "transliteration_simple": "pasbuk",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लेख पुस्तिका",
+              "transliteration_simple": "lekh pustika",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बैंक पुस्तिका",
+              "roman": "bank pustika",
+              "kind": "everyday",
+              "note": "Descriptive spoken variant used when the booklet is mentioned in conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी पासबुक में जमा राशि का विवरण देखा।",
+            "hindi_transliteration_simple": "usne apni pasbuk mein jama rashi ka vivaran dekha.",
+            "english": "She checked the details of the deposited amount in her passbook."
+          },
+          "usage_note": "The naturalized loanword पासबुक is the usual everyday term in banking; लेख पुस्तिका is the more formal written alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

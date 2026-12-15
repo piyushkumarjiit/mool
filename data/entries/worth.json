@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "entry_id": "453A121503419DAF17FCC5C6E7",
+  "headword": "worth",
+  "headword_norm": "worth",
+  "tier": 1,
+  "freq_rank": 692,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3A0BA313CEA4550CF1615467DF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "10f634e9f7743d633c8da7ee022c6a7b4a5606bbdf2221b971b480d830a96041",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:00:26.168Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:worth#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/worth",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "worth",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the monetary value of something; how much it is worth",
+          "formal_hindi": {
+            "devanagari": "मूल्य",
+            "transliteration_simple": "mulya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क़ीमत",
+              "transliteration_simple": "qimat",
+              "gender": "f"
+            },
+            {
+              "devanagari": "दाम",
+              "transliteration_simple": "daam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वैल्यू",
+              "roman": "value",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for market or resale value."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पुरानी घड़ी का मूल्य कितना है?",
+            "hindi_transliteration_simple": "is purani ghadi ka mulya kitna hai?",
+            "english": "What is the worth of this old watch?"
+          },
+          "usage_note": "मूल्य is the standard formal noun for value or worth; क़ीमत and दाम are common in everyday price talk."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "deserving of something; worthy of",
+          "formal_hindi": {
+            "devanagari": "योग्य",
+            "transliteration_simple": "yogya",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लायक",
+              "transliteration_simple": "laayak",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह पुस्तक पढ़ने योग्य है।",
+            "hindi_transliteration_simple": "yah pustak padhne yogya hai.",
+            "english": "This book is worth reading."
+          },
+          "usage_note": "In the pattern 'worth + -ing', Hindi commonly uses योग्य or लायक after the verb stem."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "having a specified value or price",
+          "formal_hindi": {
+            "devanagari": "मूल्य का",
+            "transliteration_simple": "mulya ka",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "की",
+              "roman": "ki",
+              "kind": "everyday",
+              "note": "In spoken Hindi, 'worth ten rupees' is often expressed with की, as in दस रुपये की."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह कलम सौ रुपये मूल्य की है।",
+            "hindi_transliteration_simple": "yah kalam sau rupaye mulya ki hai.",
+            "english": "This pen is worth one hundred rupees."
+          },
+          "usage_note": "For a stated price, Hindi often uses a possessive-style phrase such as सौ रुपये की rather than a direct adjective."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

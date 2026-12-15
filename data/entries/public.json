@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "5ECF4CA9EEF08BABFD89721D45",
+  "headword": "public",
+  "headword_norm": "public",
+  "tier": 1,
+  "freq_rank": 228,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A05ECA8F277320DF6AB3036229",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d40072b4d5090bb250bd955024ca454593a4851c49bca9a925d96ce514a41446",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:52:29.006Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:public#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/public",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "public",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "open to or shared by all people in a community; not private",
+          "formal_hindi": {
+            "devanagari": "सार्वजनिक",
+            "transliteration_simple": "sarvajanik",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पब्लिक",
+              "roman": "public",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially in phrases like 'public place'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह उद्यान सार्वजनिक है और सभी के लिए खुला रहता है।",
+            "hindi_transliteration_simple": "yah udyan sarvajanik hai aur sabhi ke liye khula rehta hai.",
+            "english": "This garden is public and remains open to everyone."
+          },
+          "usage_note": "Standard formal adjective for places, services, and information open to all."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the people of a community or country as a whole",
+          "formal_hindi": {
+            "devanagari": "जनता",
+            "transliteration_simple": "janta",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जनमानस",
+              "transliteration_simple": "janmanas",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पब्लिक",
+              "roman": "public",
+              "kind": "english_loan",
+              "note": "Frequently used in colloquial speech for 'the public'."
+            },
+            {
+              "devanagari": "लोग",
+              "roman": "log",
+              "kind": "everyday",
+              "note": "General everyday word for 'people'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नई नीति से जनता को बहुत लाभ होगा।",
+            "hindi_transliteration_simple": "nayi niti se janta ko bahut labh hoga.",
+            "english": "The new policy will greatly benefit the public."
+          },
+          "usage_note": "Common formal noun for the general population; 'जनमानस' is slightly more literary."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

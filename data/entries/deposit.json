@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "entry_id": "DF271294358D934B0FC3FCB442",
+  "headword": "deposit",
+  "headword_norm": "deposit",
+  "tier": 1,
+  "freq_rank": 4662,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0A7B61A0F324CC5EA4D32608D7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c013c521241708f2628a81b1d8f446ba2858a222ded65d6385e0e5238120fc48",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:24.349Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/deposit",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "deposit",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "money placed in a bank account for safekeeping or to earn interest",
+          "formal_hindi": {
+            "devanagari": "जमा",
+            "transliteration_simple": "jama",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अमानत",
+              "transliteration_simple": "amanat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "डिपॉज़िट",
+              "roman": "deposit",
+              "kind": "english_loan",
+              "note": "Common in urban banking conversations."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अधिकोष में पाँच हज़ार रुपये जमा किए।",
+            "hindi_transliteration_simple": "usne adhikosh mein paanch hazaar rupaye jama kiye.",
+            "english": "He deposited five thousand rupees in the bank."
+          },
+          "usage_note": "Standard term for money placed in a bank account."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a layer of material that has settled on a surface",
+          "formal_hindi": {
+            "devanagari": "निक्षेप",
+            "transliteration_simple": "nikshep",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "तलछट",
+              "roman": "talchhat",
+              "kind": "everyday",
+              "note": "Common for sediment settled at the bottom."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नदी के तल पर गाद का निक्षेप जमा हो गया है।",
+            "hindi_transliteration_simple": "nadi ke tal par gaad ka nikshep jama ho gaya hai.",
+            "english": "A deposit of silt has settled on the riverbed."
+          },
+          "usage_note": "Used for natural sediment or mineral layers; not for bank deposits."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "FBC0ACCCE2B95B19D7F23AF88B",
+  "headword": "fee",
+  "headword_norm": "fee",
+  "tier": 1,
+  "freq_rank": 2770,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7F906195578D3BBAB64C773218",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "68bcdc83d2dfd69638e106a127930ddd492317863dfd721d0198fbc28b2bb53a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:03.257Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fee#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fee",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fee",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an amount of money charged for a service, permission, or membership",
+          "formal_hindi": {
+            "devanagari": "शुल्क",
+            "transliteration_simple": "shulk",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "फ़ीस",
+              "transliteration_simple": "fees",
+              "gender": "f"
+            },
+            {
+              "devanagari": "महसूल",
+              "transliteration_simple": "mahsul",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फीस",
+              "roman": "fees",
+              "kind": "english_loan",
+              "note": "Widely used in schools, offices, and everyday speech."
+            },
+            {
+              "devanagari": "उजरत",
+              "roman": "ujrat",
+              "kind": "everyday",
+              "note": "Common in informal talk about charges or wages."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यालय ने प्रवेश शुल्क जमा करने को कहा।",
+            "hindi_transliteration_simple": "vidyalay ne pravesh shulk jama karne ko kaha.",
+            "english": "The school asked for the admission fee to be paid."
+          },
+          "usage_note": "शुल्क is the standard formal term for an official or service charge; फ़ीस is the common spoken loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an additional charge for a privilege, permission, or extra service",
+          "formal_hindi": {
+            "devanagari": "अतिरिक्त शुल्क",
+            "transliteration_simple": "atirikt shulk",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भाड़ा",
+              "transliteration_simple": "bhaada",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्स्ट्रा चार्ज",
+              "roman": "extra charge",
+              "kind": "english_loan",
+              "note": "Common in bills and service contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विलंब के लिए अतिरिक्त शुल्क लगेगा।",
+            "hindi_transliteration_simple": "vilamb ke liye atirikt shulk lagega.",
+            "english": "An additional fee will apply for the delay."
+          },
+          "usage_note": "Used when the charge is extra or ancillary rather than the main price."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

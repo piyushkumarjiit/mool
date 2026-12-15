@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "05DA7B8605165FDE2EFB69F90A",
+  "headword": "town",
+  "headword_norm": "town",
+  "tier": 1,
+  "freq_rank": 551,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CBC0F43B9ADEBE22A6EAA3C4B3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4a17f3bfa92662619b49352d5559d107335541a7288c4d862bd939ca3441bd41",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:57:54.327Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:town#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/town",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "town",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a settlement larger than a village but smaller than a city, with shops, services, and its own local administration",
+          "formal_hindi": {
+            "devanagari": "कस्बा",
+            "transliteration_simple": "kasba",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नगर",
+              "transliteration_simple": "nagar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टाउन",
+              "roman": "town",
+              "kind": "english_loan",
+              "note": "Common in urban speech and in place names."
+            },
+            {
+              "devanagari": "क़स्बा",
+              "roman": "qasba",
+              "kind": "everyday",
+              "note": "Spoken variant with a q sound, especially in northern India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह छोटा कस्बा बाज़ार और विद्यालय के लिए आसपास के गाँवों पर निर्भर है।",
+            "hindi_transliteration_simple": "yah chhota kasba bazaar aur vidyalay ke liye aaspaas ke gaonon par nirbhar hai.",
+            "english": "This small town depends on the surrounding villages for its market and school."
+          },
+          "usage_note": "The standard everyday term for a small urban settlement; नगर is a more formal or literary alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the built-up urban area of a place, as opposed to the surrounding countryside",
+          "formal_hindi": {
+            "devanagari": "नगर",
+            "transliteration_simple": "nagar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शहर",
+              "transliteration_simple": "shahar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टाउन",
+              "roman": "town",
+              "kind": "english_loan",
+              "note": "Frequently used when contrasting the town with the village."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह काम के लिए नगर में जाता है और शाम को गाँव लौट आता है।",
+            "hindi_transliteration_simple": "vah kaam ke liye nagar mein jaata hai aur shaam ko gaon laut aata hai.",
+            "english": "He goes to town for work and returns to the village in the evening."
+          },
+          "usage_note": "Used in the everyday contrast between town and countryside; शहर is the more colloquial equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

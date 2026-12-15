@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "entry_id": "469D8AF563CFFE357DC4FEF171",
+  "headword": "ticket",
+  "headword_norm": "ticket",
+  "tier": 1,
+  "freq_rank": 2413,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FA94CD159B6444EC726327303F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "0e1dd915b5fbc2b5cf33ca1aedebf0f52349b934a095e5d1acd1ae75f28997da",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:48:51.818Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ticket#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ticket",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ticket",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a printed slip or card that entitles the holder to travel on a train, bus, or plane",
+          "formal_hindi": {
+            "devanagari": "टिकट",
+            "transliteration_simple": "tikat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टिकिट",
+              "transliteration_simple": "tikit",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने रेल यात्रा के लिए टिकट खरीदा।",
+            "hindi_transliteration_simple": "usne rel yatra ke liye tikat kharida.",
+            "english": "He bought a ticket for the train journey."
+          },
+          "usage_note": "The standard everyday word for a travel ticket; both spellings are common in print."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a pass that allows entry to a show, concert, or sporting event",
+          "formal_hindi": {
+            "devanagari": "टिकट",
+            "transliteration_simple": "tikat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "टिकिट",
+              "transliteration_simple": "tikit",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने संगीत कार्यक्रम का टिकट दिखाकर प्रवेश पाया।",
+            "hindi_transliteration_simple": "usne sangeet karyakram ka tikat dikhakar pravesh paya.",
+            "english": "He gained entry by showing the ticket for the music programme."
+          },
+          "usage_note": "Same word as for travel; context makes the meaning clear."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

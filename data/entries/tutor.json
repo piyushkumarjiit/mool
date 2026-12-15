@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "D009139C55CB1B7962D733EB5D",
+  "headword": "tutor",
+  "headword_norm": "tutor",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0FB8A1A2B982EAB6BDDCBF247B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7936a123846dae97896d2f186f14ab2273b4b640359f26d9e710f9ec1d61cfae",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:49:29.838Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tutor#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tutor",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tutor",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who teaches a student or small group privately, often one-on-one",
+          "formal_hindi": {
+            "devanagari": "अनुशिक्षक",
+            "transliteration_simple": "anushikshak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ट्यूटर",
+              "transliteration_simple": "tyutar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टिउटर",
+              "roman": "tiutar",
+              "kind": "english_loan",
+              "note": "Spoken variant of the loanword, common in informal conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने परीक्षा से पहले गणित का अनुशिक्षक रखा।",
+            "hindi_transliteration_simple": "usne pariksha se pahle ganit ka anushikshak rakha.",
+            "english": "He hired a math tutor before the exam."
+          },
+          "usage_note": "Standard formal term for a private or small-group teacher; the loanword ट्यूटर is also widely used."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "09B540EB7BBB1EF4E9195A0603",
+  "headword": "exchange",
+  "headword_norm": "exchange",
+  "tier": 1,
+  "freq_rank": 1439,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F92035D85461FA08BED483642B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "952deaa2d9c3acc8882ac576dd72874c3ace11b5cacec7c099debdf7fcc8fed4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:04.087Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:exchange#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/exchange",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "exchange",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of giving one thing and receiving another in return",
+          "formal_hindi": {
+            "devanagari": "आदान-प्रदान",
+            "transliteration_simple": "aadaan-pradaan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अदल-बदल",
+              "transliteration_simple": "adal-badal",
+              "gender": "f"
+            },
+            {
+              "devanagari": "अदला-बदली",
+              "transliteration_simple": "adla-badli",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्सचेंज",
+              "roman": "exchange",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for currency or information exchange."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों देशों के बीच विचारों का आदान-प्रदान हुआ।",
+            "hindi_transliteration_simple": "dono deshon ke beech vicharon ka aadaan-pradaan hua.",
+            "english": "There was an exchange of ideas between the two countries."
+          },
+          "usage_note": "Standard formal term for mutual exchange of goods, ideas, or information."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a place where trading or business is conducted",
+          "formal_hindi": {
+            "devanagari": "विनिमय",
+            "transliteration_simple": "vinimay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बाजार",
+              "transliteration_simple": "bazaar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मंडी",
+              "roman": "mandi",
+              "kind": "everyday",
+              "note": "Common everyday word for a market or trading place."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विदेशी मुद्रा विनिमय का कार्य बाजार में होता है।",
+            "hindi_transliteration_simple": "videshi mudra vinimay ka kary bazaar mein hota hai.",
+            "english": "Foreign currency exchange takes place in the market."
+          },
+          "usage_note": "Used for a trading place or the process of trading, especially in financial contexts."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a central office where telephone calls are connected",
+          "formal_hindi": {
+            "devanagari": "टेलीफोन केंद्र",
+            "transliteration_simple": "telephone kendra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दूरभाष केंद्र",
+              "transliteration_simple": "doorbhash kendra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एक्सचेंज",
+              "roman": "exchange",
+              "kind": "english_loan",
+              "note": "Common in telecom contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नया टेलीफोन केंद्र शहर के मध्य में स्थित है।",
+            "hindi_transliteration_simple": "naya telephone kendra shahar ke madhya mein sthit hai.",
+            "english": "The new telephone exchange is located in the city center."
+          },
+          "usage_note": "Formal term for a telephone exchange office."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

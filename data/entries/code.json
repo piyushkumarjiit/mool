@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "A7B461CE121BAAC758033568FD",
+  "headword": "code",
+  "headword_norm": "code",
+  "tier": 1,
+  "freq_rank": 826,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "EB4969BFAF4DEA1EC69F5EE016",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e67204697034f87d960f5d38a08427e257503fec3f3da821511e9320d33c7aef",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:02:45.096Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:code#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/code",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "code",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a system of rules or principles governing a particular subject",
+          "formal_hindi": {
+            "devanagari": "संहिता",
+            "transliteration_simple": "sanhita",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नियमावली",
+              "transliteration_simple": "niyamavali",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कोड",
+              "roman": "code",
+              "kind": "english_loan",
+              "note": "Common in official and legal contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आचार संहिता का पालन सभी को करना चाहिए।",
+            "hindi_transliteration_simple": "aachar sanhita ka palan sabhi ko karna chahiye.",
+            "english": "Everyone should follow the code of conduct."
+          },
+          "usage_note": "Used for a formal set of rules, such as a code of conduct or a legal code."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a set of symbols or rules used to represent information",
+          "formal_hindi": {
+            "devanagari": "कूट",
+            "transliteration_simple": "koot",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कूट संकेत",
+              "transliteration_simple": "koot sanket",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कोड",
+              "roman": "code",
+              "kind": "english_loan",
+              "note": "Very common in computing and everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संदेश को कूट में बदलकर भेजा गया।",
+            "hindi_transliteration_simple": "sandesh ko koot mein badalkar bheja gaya.",
+            "english": "The message was sent after converting it into a code."
+          },
+          "usage_note": "Standard term for a cipher or encoding system; the loanword is more common in computing."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

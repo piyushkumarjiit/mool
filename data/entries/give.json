@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "entry_id": "C05E5BEC67F91D8B50AFD7A3F9",
+  "headword": "give",
+  "headword_norm": "give",
+  "tier": 1,
+  "freq_rank": 173,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "71A7BBE20180168E59AF21AA89",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "8fc41ae5af5905bfb958d4a78465a59f3c51353901f4f85816e88f283c291d34",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:51:25.634Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:give#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/give",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "give",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to hand over or transfer something to someone",
+          "formal_hindi": {
+            "devanagari": "देना",
+            "transliteration_simple": "dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "कृपया मुझे वह पुस्तक देना।",
+            "hindi_transliteration_simple": "kripya mujhe vah pustak dena.",
+            "english": "Please give me that book."
+          },
+          "usage_note": "The basic everyday verb for handing something to someone; used across all registers."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to offer or present something as a gift",
+          "formal_hindi": {
+            "devanagari": "उपहार देना",
+            "transliteration_simple": "upahaar dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भेंट करना",
+              "transliteration_simple": "bhent karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गिफ्ट देना",
+              "roman": "gift dena",
+              "kind": "english_loan",
+              "note": "Common in urban and informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी मित्र को जन्मदिन पर उपहार दिया।",
+            "hindi_transliteration_simple": "usne apni mitra ko janmadin par upahaar diya.",
+            "english": "She gave her friend a gift on her birthday."
+          },
+          "usage_note": "Used when the giving is specifically a present or offering."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

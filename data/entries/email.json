@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "3A4151B04D839D014DAEF4A733",
+  "headword": "email",
+  "headword_norm": "email",
+  "tier": 1,
+  "freq_rank": 2055,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3880DBDB9DDFDBBA09E6336CB7",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "07dd12aad5e467f1f9b2b5ef68f0df883160bdb06091b86c0b3cd029cbe43eb5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:41.717Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:email#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/email",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "email",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a message sent electronically over a computer network",
+          "formal_hindi": {
+            "devanagari": "ईमेल",
+            "transliteration_simple": "email",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ई-पत्र",
+              "transliteration_simple": "i-patra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ई-मेल",
+              "roman": "i-mail",
+              "kind": "english_loan",
+              "note": "Common hyphenated spelling in informal writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मैंने उसे कल एक ईमेल भेजा।",
+            "hindi_transliteration_simple": "maine use kal ek email bheja.",
+            "english": "I sent him an email yesterday."
+          },
+          "usage_note": "The naturalized loanword is the standard everyday term; the hyphenated spelling is also widely seen."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the system or service for sending electronic messages",
+          "formal_hindi": {
+            "devanagari": "ईमेल",
+            "transliteration_simple": "email",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ई-पत्र",
+              "transliteration_simple": "i-patra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ई-मेल",
+              "roman": "i-mail",
+              "kind": "english_loan",
+              "note": "Common hyphenated spelling in informal writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आजकल दफ्तर का अधिकतर काम ईमेल से होता है।",
+            "hindi_transliteration_simple": "aajkal daftar ka adhiktar kaam email se hota hai.",
+            "english": "Nowadays most office work is done by email."
+          },
+          "usage_note": "Used for the medium or service itself, as in 'by email'."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to send a message electronically to someone",
+          "formal_hindi": {
+            "devanagari": "ईमेल करना",
+            "transliteration_simple": "email karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ई-पत्र भेजना",
+              "transliteration_simple": "i-patra bhejna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ई-मेल करना",
+              "roman": "i-mail karna",
+              "kind": "english_loan",
+              "note": "Common hyphenated spelling in informal writing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया मुझे रिपोर्ट ईमेल कर दीजिए।",
+            "hindi_transliteration_simple": "kripya mujhe report email kar dijiye.",
+            "english": "Please email me the report."
+          },
+          "usage_note": "Formed with the light verb करना, the usual Hindi pattern for loanword verbs."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

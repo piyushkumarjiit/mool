@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "4889DCB6604AA39C26F84A307F",
+  "headword": "permit",
+  "headword_norm": "permit",
+  "tier": 1,
+  "freq_rank": 4881,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "1885EDBA4AB15D865A48E9A35C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c371ce7cac7872fbd4b0d833ee537aff9f63d050b0badee5703533f3dc91f1e8",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:28.413Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:permit#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/permit",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "permit",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to allow something to happen or to give someone permission to do something",
+          "formal_hindi": {
+            "devanagari": "अनुमति देना",
+            "transliteration_simple": "anumati dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इजाजत देना",
+              "transliteration_simple": "ijazat dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "परमिट करना",
+              "roman": "permit karna",
+              "kind": "english_loan",
+              "note": "Occasional in official or bureaucratic speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रशासन ने उसे भवन में प्रवेश की अनुमति दी।",
+            "hindi_transliteration_simple": "prashasan ne use bhavan mein pravesh ki anumati di.",
+            "english": "The administration permitted him to enter the building."
+          },
+          "usage_note": "The standard verbal expression is अनुमति देना; इजाजत देना is common in everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "an official document that gives someone the right to do something",
+          "formal_hindi": {
+            "devanagari": "अनुज्ञप्ति",
+            "transliteration_simple": "anugyapti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुमतिपत्र",
+              "transliteration_simple": "anumatipatra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "परमिट",
+              "roman": "permit",
+              "kind": "english_loan",
+              "note": "Widely used for official permits, especially in transport and construction."
+            },
+            {
+              "devanagari": "इजाजत",
+              "roman": "ijazat",
+              "kind": "everyday",
+              "note": "Everyday word for permission or a permit."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसे निर्माण के लिए अनुज्ञप्ति मिल गई है।",
+            "hindi_transliteration_simple": "use nirman ke liye anugyapti mil gayi hai.",
+            "english": "He has received a permit for the construction."
+          },
+          "usage_note": "अनुज्ञप्ति is the formal term for an official permit; परमिट is the common naturalized loanword."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "5CA2F7E965DD9C835A051D7544",
+  "headword": "science",
+  "headword_norm": "science",
+  "tier": 1,
+  "freq_rank": 760,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "65A20D12A591507ABF1E45A16D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7a9eb0bc00308073a90112bb9aa1514d94b307dc423ac080c3697f1ec282b14b",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:01:30.417Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:science#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/science",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "science",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the systematic study of the natural world through observation and experiment",
+          "formal_hindi": {
+            "devanagari": "विज्ञान",
+            "transliteration_simple": "vigyan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शास्त्र",
+              "transliteration_simple": "shastra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "साइंस",
+              "roman": "science",
+              "kind": "english_loan",
+              "note": "Common in informal speech and school contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विज्ञान ने हमारे जीवन को बहुत बदल दिया है।",
+            "hindi_transliteration_simple": "vigyan ne hamare jeevan ko bahut badal diya hai.",
+            "english": "Science has changed our lives greatly."
+          },
+          "usage_note": "The standard formal term for science as a field of study."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular branch of systematic knowledge, such as physics or biology",
+          "formal_hindi": {
+            "devanagari": "विज्ञान",
+            "transliteration_simple": "vigyan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शास्त्र",
+              "transliteration_simple": "shastra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "साइंस",
+              "roman": "science",
+              "kind": "english_loan",
+              "note": "Often used for school subjects."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भौतिकी विज्ञान की एक प्रमुख शाखा है।",
+            "hindi_transliteration_simple": "bhautiki vigyan ki ek pramukh shakha hai.",
+            "english": "Physics is a major branch of science."
+          },
+          "usage_note": "Used for a specific scientific discipline or school subject."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

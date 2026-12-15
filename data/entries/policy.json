@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "108E623EF07D0E5150018877C2",
+  "headword": "policy",
+  "headword_norm": "policy",
+  "tier": 1,
+  "freq_rank": 666,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5ACCBD6C4F88FE83EBCAEAE36D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "67a0e6825d355e6649e05a2424686e5324afdf4f2c9c01426ac1afcd790a9786",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:36.680Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:policy#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/policy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "policy",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a set of principles or rules that a government or organization follows",
+          "formal_hindi": {
+            "devanagari": "नीति",
+            "transliteration_simple": "niti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पॉलिसी",
+              "roman": "policy",
+              "kind": "english_loan",
+              "note": "Common in offices and media, especially for company or government policy."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने नई शिक्षा नीति की घोषणा की।",
+            "hindi_transliteration_simple": "sarkar ne nayi shiksha niti ki ghoshna ki.",
+            "english": "The government announced a new education policy."
+          },
+          "usage_note": "The standard formal term for official or organizational policy."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a written contract for insurance",
+          "formal_hindi": {
+            "devanagari": "बीमा नीति",
+            "transliteration_simple": "bima niti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बीमा पालिसी",
+              "transliteration_simple": "bima palisi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बीमा पॉलिसी",
+              "roman": "bima policy",
+              "kind": "english_loan",
+              "note": "Widely used in insurance offices and everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने परिवार के लिए बीमा नीति खरीदी।",
+            "hindi_transliteration_simple": "usne apne parivar ke liye bima niti kharidi.",
+            "english": "He bought an insurance policy for his family."
+          },
+          "usage_note": "Used specifically for an insurance contract; the loanword form is also very common."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

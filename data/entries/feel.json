@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "ACA2F92FA33D547682A7D2317A",
+  "headword": "feel",
+  "headword_norm": "feel",
+  "tier": 1,
+  "freq_rank": 188,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C573CDB8530875626A7E09C6BE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e378de92d97b8603be7f73cfef78341871433538707944d0f25fc85a1e648c20",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:51:47.922Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:feel#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/feel",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "feel",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to experience an emotion or physical sensation",
+          "formal_hindi": {
+            "devanagari": "महसूस करना",
+            "transliteration_simple": "mahsoos karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुभव करना",
+              "transliteration_simple": "anubhav karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लगना",
+              "roman": "lagna",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for 'to feel like' or 'to seem'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मुझे इस समय बहुत खुशी महसूस हो रही है।",
+            "hindi_transliteration_simple": "mujhe is samay bahut khushi mahsoos ho rahi hai.",
+            "english": "I am feeling very happy at this moment."
+          },
+          "usage_note": "Used for both emotional and physical sensations; 'महसूस करना' is the most common formal choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to perceive by touch; to touch something in order to examine it",
+          "formal_hindi": {
+            "devanagari": "स्पर्श करना",
+            "transliteration_simple": "sparsh karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "छूकर देखना",
+              "transliteration_simple": "chhookar dekhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टटोलना",
+              "roman": "tatolna",
+              "kind": "everyday",
+              "note": "Common for feeling around or groping to find something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया इस कपड़े को स्पर्श करके देखिए कि यह कैसा है।",
+            "hindi_transliteration_simple": "kripya is kapde ko sparsh karke dekhiye ki yah kaisa hai.",
+            "english": "Please feel this cloth to see how it is."
+          },
+          "usage_note": "Refers to the tactile sense; 'स्पर्श करना' is the standard formal expression."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to seem or give a particular impression",
+          "formal_hindi": {
+            "devanagari": "प्रतीत होना",
+            "transliteration_simple": "prateet hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जान पड़ना",
+              "transliteration_simple": "jaan padna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लगना",
+              "roman": "lagna",
+              "kind": "everyday",
+              "note": "Everyday spoken form for 'to seem'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह कमरा मुझे बहुत बड़ा प्रतीत होता है।",
+            "hindi_transliteration_simple": "yah kamra mujhe bahut bada prateet hota hai.",
+            "english": "This room seems very big to me."
+          },
+          "usage_note": "Used when expressing an impression or opinion about something."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

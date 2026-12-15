@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "entry_id": "E52A93C117FEA881B430F2BDEF",
+  "headword": "issue",
+  "headword_norm": "issue",
+  "tier": 1,
+  "freq_rank": 560,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8ED604ED25E635DBB5F3BD99F0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1676b73aedbb2ba2a16adaaaf16a134042b55f59444d5523569c9e913e258df6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:58:02.869Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:issue#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/issue",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "issue",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an important topic or problem that people discuss or worry about",
+          "formal_hindi": {
+            "devanagari": "मुद्दा",
+            "transliteration_simple": "mudda",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विषय",
+              "transliteration_simple": "vishay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इशू",
+              "roman": "ishu",
+              "kind": "english_loan",
+              "note": "Common in urban and media speech."
+            },
+            {
+              "devanagari": "मामला",
+              "roman": "mamla",
+              "kind": "everyday",
+              "note": "Everyday word for a matter or problem."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह मुद्दा सभी के लिए महत्वपूर्ण है।",
+            "hindi_transliteration_simple": "yah mudda sabhi ke liye mahatvapurn hai.",
+            "english": "This issue is important for everyone."
+          },
+          "usage_note": "Standard formal term for a topic or problem under discussion."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular edition or number of a magazine or newspaper",
+          "formal_hindi": {
+            "devanagari": "अंक",
+            "transliteration_simple": "ank",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "इशू",
+              "roman": "ishu",
+              "kind": "english_loan",
+              "note": "Common in urban speech for a magazine edition."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पत्रिका का नया अंक कल बाजार में आएगा।",
+            "hindi_transliteration_simple": "patrika ka naya ank kal bazar mein aayega.",
+            "english": "The new issue of the magazine will arrive in the market tomorrow."
+          },
+          "usage_note": "Standard term for a numbered edition of a publication."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to officially give or distribute something to someone",
+          "formal_hindi": {
+            "devanagari": "जारी करना",
+            "transliteration_simple": "jaari karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वितरित करना",
+              "transliteration_simple": "vitarit karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इशू करना",
+              "roman": "ishu karna",
+              "kind": "english_loan",
+              "note": "Common in urban and official speech."
+            },
+            {
+              "devanagari": "बाँटना",
+              "roman": "baantna",
+              "kind": "everyday",
+              "note": "Everyday word for distributing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने नए प्रमाणपत्र जारी किए।",
+            "hindi_transliteration_simple": "sarkar ne naye pramanpatra jaari kiye.",
+            "english": "The government issued new certificates."
+          },
+          "usage_note": "Standard formal verb for officially issuing documents or supplies."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

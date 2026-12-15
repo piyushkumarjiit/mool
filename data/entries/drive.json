@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "entry_id": "BA3DDDA3B751EA84FB36065A1A",
+  "headword": "drive",
+  "headword_norm": "drive",
+  "tier": 1,
+  "freq_rank": 730,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "70D74ECDF97EAD7ACDC047AA27",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "add0650deeab86d2d560b72b8b3bf1f62b6bb5dd33ecfd71c9bd57f21796513a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:00:58.623Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:drive#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/drive",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "drive",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to operate and control a motor vehicle",
+          "formal_hindi": {
+            "devanagari": "चलाना",
+            "transliteration_simple": "chalana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हाँकना",
+              "transliteration_simple": "haankna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ड्राइव करना",
+              "roman": "drive karna",
+              "kind": "english_loan",
+              "note": "Very common in urban speech for driving a car."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह रोज़ सुबह गाड़ी चलाता है।",
+            "hindi_transliteration_simple": "vah roz subah gaadi chalata hai.",
+            "english": "He drives the car every morning."
+          },
+          "usage_note": "Standard verb for operating a vehicle; the loan phrase is common in casual urban speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a journey by car or other vehicle",
+          "formal_hindi": {
+            "devanagari": "वाहनीय सैर",
+            "transliteration_simple": "vahaniy sair",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वाहनीय भ्रमण",
+              "transliteration_simple": "vahaniy bhraman",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ड्राइव",
+              "roman": "drive",
+              "kind": "english_loan",
+              "note": "Common in phrases like 'long drive' in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रविवार को हमने पहाड़ों में वाहनीय सैर का आनंद लिया।",
+            "hindi_transliteration_simple": "ravivar ko hamne pahadon mein vahaniy sair ka aanand liya.",
+            "english": "On Sunday we enjoyed a drive in the hills."
+          },
+          "usage_note": "Formal noun for a recreational or leisurely vehicle outing; the English loan is more common in casual speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "an organized campaign to achieve a goal",
+          "formal_hindi": {
+            "devanagari": "अभियान",
+            "transliteration_simple": "abhiyan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मुहिम",
+              "transliteration_simple": "muhim",
+              "gender": "f"
+            },
+            {
+              "devanagari": "आंदोलन",
+              "transliteration_simple": "aandolan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "गाँव में सफाई अभियान चलाया गया।",
+            "hindi_transliteration_simple": "gaanv mein safai abhiyan chalaya gaya.",
+            "english": "A cleanliness campaign was launched in the village."
+          },
+          "usage_note": "Standard formal noun for organized campaigns such as donation or cleanliness drives."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

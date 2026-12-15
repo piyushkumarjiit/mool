@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "entry_id": "7C19F4CC275EA40261C649AC98",
+  "headword": "question",
+  "headword_norm": "question",
+  "tier": 1,
+  "freq_rank": 423,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FA1008A848EE6C1F23FD533B2F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ef21a2d9d340e900353e18f94d481bb2fdd3511731afebde2fb52add1f53144c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:38.373Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:question#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/question",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "question",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a sentence or phrase that asks for information or an answer",
+          "formal_hindi": {
+            "devanagari": "प्रश्न",
+            "transliteration_simple": "prashn",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सवाल",
+              "transliteration_simple": "savaal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "शिक्षक ने परीक्षा में पाँच प्रश्न पूछे।",
+            "hindi_transliteration_simple": "shikshak ne pariksha mein paanch prashn poochhe.",
+            "english": "The teacher asked five questions in the exam."
+          },
+          "usage_note": "Both प्रश्न and सवाल are standard; प्रश्न is preferred in formal and written contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a matter or topic that needs to be considered or discussed",
+          "formal_hindi": {
+            "devanagari": "मुद्दा",
+            "transliteration_simple": "mudda",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विषय",
+              "transliteration_simple": "vishay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रश्न",
+              "roman": "prashn",
+              "kind": "everyday",
+              "note": "Commonly used for a topic under discussion, as in a question of policy."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बैठक में यह मुद्दा सबसे पहले उठाया गया।",
+            "hindi_transliteration_simple": "baithak mein yah mudda sabse pehle uthaya gaya.",
+            "english": "This matter was raised first in the meeting."
+          },
+          "usage_note": "Used for a subject or issue under consideration, not for an interrogative sentence."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a doubt about the truth or validity of something",
+          "formal_hindi": {
+            "devanagari": "संदेह",
+            "transliteration_simple": "sandesh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शंका",
+              "transliteration_simple": "shanka",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसकी ईमानदारी पर कोई संदेह नहीं है।",
+            "hindi_transliteration_simple": "uski imaandari par koi sandesh nahin hai.",
+            "english": "There is no doubt about his honesty."
+          },
+          "usage_note": "Covers the sense of calling something into doubt; संदेह is the more formal choice."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

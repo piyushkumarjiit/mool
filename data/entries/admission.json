@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "DC9682C4EBCE3C290538963DAD",
+  "headword": "admission",
+  "headword_norm": "admission",
+  "tier": 1,
+  "freq_rank": 5473,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E892ACDE3840D4A244FD7554B3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "688f2b2f01a4e7f6da13934f24e2b779e1e5f327994862f36672e13425df4d7a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:42:30.146Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:admission#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/admission",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "admission",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the act of allowing someone to enter a place or institution, or the permission to enter",
+          "formal_hindi": {
+            "devanagari": "प्रवेश",
+            "transliteration_simple": "pravesh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दाख़िला",
+              "transliteration_simple": "dakhila",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एडमिशन",
+              "roman": "admission",
+              "kind": "english_loan",
+              "note": "Very common in urban speech, especially for school or college entry."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यालय में प्रवेश के लिए प्रमाणपत्र आवश्यक है।",
+            "hindi_transliteration_simple": "vidyalay mein pravesh ke liye pramanpatra aavashyak hai.",
+            "english": "A certificate is required for admission to the school."
+          },
+          "usage_note": "Standard term for entry into an institution or event; also used for the fee charged for entry."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a statement in which someone accepts that something is true, especially something they did wrong",
+          "formal_hindi": {
+            "devanagari": "स्वीकृति",
+            "transliteration_simple": "sweekriti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंगीकरण",
+              "transliteration_simple": "angeekaran",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कबूलनामा",
+              "roman": "kaboolnama",
+              "kind": "everyday",
+              "note": "Common in legal and everyday contexts for a written or spoken admission."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपनी गलती की स्वीकृति दी।",
+            "hindi_transliteration_simple": "usne apni galti ki sweekriti di.",
+            "english": "He admitted his mistake."
+          },
+          "usage_note": "Used for acknowledging a fact or fault; distinct from a full confession."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the amount charged for entering a place such as a museum, cinema, or event",
+          "formal_hindi": {
+            "devanagari": "प्रवेश शुल्क",
+            "transliteration_simple": "pravesh shulk",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "टिकट",
+              "roman": "tikat",
+              "kind": "everyday",
+              "note": "Everyday word for the ticket or fee paid for entry."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "संग्रहालय का प्रवेश शुल्क पचास रुपये है।",
+            "hindi_transliteration_simple": "sangrahalay ka pravesh shulk pachas rupaye hai.",
+            "english": "The museum admission fee is fifty rupees."
+          },
+          "usage_note": "Formal term for an entry fee; often shortened to 'admission' in English-influenced speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

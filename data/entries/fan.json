@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "ED9789F13E3B104D4D766E0A3D",
+  "headword": "fan",
+  "headword_norm": "fan",
+  "tier": 1,
+  "freq_rank": 950,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3A505DA83315A30E02A6FA6477",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6c551ae7307fbac9b032f8a472a23caf918cedcd771b42f108941ba293e73f44",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:56.695Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fan#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fan",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fan",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an electrical or mechanical device with rotating blades that moves air to cool people or machinery",
+          "formal_hindi": {
+            "devanagari": "पंखा",
+            "transliteration_simple": "pankha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "गर्मी में छत का पंखा बहुत राहत देता है।",
+            "hindi_transliteration_simple": "garmi mein chhat ka pankha bahut raahat deta hai.",
+            "english": "In the heat, the ceiling fan gives a lot of relief."
+          },
+          "usage_note": "The standard everyday Hindi word for both ceiling and table fans; no separate loanword is needed."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who strongly admires and supports a celebrity, team, or activity",
+          "formal_hindi": {
+            "devanagari": "प्रशंसक",
+            "transliteration_simple": "prashansak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दीवाना",
+              "transliteration_simple": "diwana",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फैन",
+              "roman": "fan",
+              "kind": "english_loan",
+              "note": "Extremely common in spoken Hindi for a celebrity or sports admirer."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह इस गायक का बहुत बड़ा प्रशंसक है।",
+            "hindi_transliteration_simple": "vah is gayak ka bahut bada prashansak hai.",
+            "english": "He is a very big fan of this singer."
+          },
+          "usage_note": "Use प्रशंसक in formal writing; फैन dominates casual speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a hand-held folding object waved to move air and cool oneself",
+          "formal_hindi": {
+            "devanagari": "पंखा",
+            "transliteration_simple": "pankha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने हाथ का पंखा चेहरे के पास हिलाया।",
+            "hindi_transliteration_simple": "usne haath ka pankha chehre ke paas hilaya.",
+            "english": "She waved the hand fan near her face."
+          },
+          "usage_note": "The same word पंखा covers both hand-held and electric fans; context clarifies which is meant."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

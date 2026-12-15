@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "AA7785EB86E785DAE3C4356E1E",
+  "headword": "insurance",
+  "headword_norm": "insurance",
+  "tier": 1,
+  "freq_rank": 1187,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "577B61CFEB115564500C1CA3F3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "88d350470ffe677372673df23f4def19a3e7a689cee0f77b4b4dfed5d6c973df",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:51.760Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:insurance#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/insurance",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "insurance",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a financial arrangement that provides protection against loss or damage in exchange for regular payments",
+          "formal_hindi": {
+            "devanagari": "बीमा",
+            "transliteration_simple": "bima",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बीमा नीति",
+              "transliteration_simple": "bima niti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इंश्योरेंस",
+              "roman": "inshorensh",
+              "kind": "english_loan",
+              "note": "Common in urban and business speech."
+            },
+            {
+              "devanagari": "पॉलिसी",
+              "roman": "polisi",
+              "kind": "english_loan",
+              "note": "Often used for the insurance policy document itself."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने घर के लिए बीमा कराया।",
+            "hindi_transliteration_simple": "usne apne ghar ke liye bima karaya.",
+            "english": "He took out insurance for his house."
+          },
+          "usage_note": "The standard Hindi term for insurance coverage; 'बीमा नीति' refers more specifically to the policy document."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the business or industry of providing insurance coverage",
+          "formal_hindi": {
+            "devanagari": "बीमा",
+            "transliteration_simple": "bima",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "इंश्योरेंस",
+              "roman": "inshorensh",
+              "kind": "english_loan",
+              "note": "Frequently heard in commercial contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बीमा क्षेत्र में रोजगार के अवसर बढ़ रहे हैं।",
+            "hindi_transliteration_simple": "bima kshetra mein rojgar ke avsar badh rahe hain.",
+            "english": "Employment opportunities are growing in the insurance sector."
+          },
+          "usage_note": "Used for the insurance industry or business as a whole."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "DB242F3FFB7DA746062D19F7F3",
+  "headword": "school",
+  "headword_norm": "school",
+  "tier": 1,
+  "freq_rank": 176,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CDFBB44013D35E03A1EC948FBF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6941eb6b8ad968805cc476102602b3dda604689500381874e033ca91bddf48ec",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:51:32.461Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:school#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/school",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "school",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an institution where children are taught",
+          "formal_hindi": {
+            "devanagari": "विद्यालय",
+            "transliteration_simple": "vidyalay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पाठशाला",
+              "transliteration_simple": "paathshala",
+              "gender": "f"
+            },
+            {
+              "devanagari": "शाला",
+              "transliteration_simple": "shala",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्कूल",
+              "roman": "school",
+              "kind": "english_loan",
+              "note": "Extremely common in everyday speech across India."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे सुबह विद्यालय जाते हैं।",
+            "hindi_transliteration_simple": "bachche subah vidyalay jaate hain.",
+            "english": "The children go to school in the morning."
+          },
+          "usage_note": "Standard formal term for a school; स्कूल is the usual spoken form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a department or faculty within a university",
+          "formal_hindi": {
+            "devanagari": "संकाय",
+            "transliteration_simple": "sankay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विभाग",
+              "transliteration_simple": "vibhag",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्कूल",
+              "roman": "school",
+              "kind": "english_loan",
+              "note": "Used in university contexts, e.g. school of management."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विश्वविद्यालय का प्रबंधन संकाय बहुत प्रसिद्ध है।",
+            "hindi_transliteration_simple": "vishvavidyalay ka prabandhan sankay bahut prasiddh hai.",
+            "english": "The university's management school is very famous."
+          },
+          "usage_note": "In academic contexts, संकाय or विभाग is preferred over the loanword."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

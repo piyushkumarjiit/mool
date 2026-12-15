@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "C598979951851FEC8DB94E15E0",
+  "headword": "available",
+  "headword_norm": "available",
+  "tier": 1,
+  "freq_rank": 497,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A591B13333FA11D1B193203096",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "406c29b6805f74f5e74619d095821c7ae58006c0827cbd9004f3a5c830a07dfb",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:49.002Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:available#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/available",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "available",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "able to be obtained, used, or reached; readily obtainable",
+          "formal_hindi": {
+            "devanagari": "उपलब्ध",
+            "transliteration_simple": "upalabdh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्राप्त",
+              "transliteration_simple": "praapt",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुहैया",
+              "roman": "muhaiya",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, especially in phrases like 'muhaiya karna' (to make available)."
+            },
+            {
+              "devanagari": "अवेलेबल",
+              "roman": "available",
+              "kind": "english_loan",
+              "note": "Heard in urban and informal speech, often in service contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह पुस्तक पुस्तकालय में उपलब्ध है।",
+            "hindi_transliteration_simple": "yah pustak pustakalay mein upalabdh hai.",
+            "english": "This book is available in the library."
+          },
+          "usage_note": "The standard formal adjective for something that can be obtained or used; 'प्राप्त' is a close alternative but often leans toward 'obtained'."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "free or able to be seen or used, as of a person who is not busy",
+          "formal_hindi": {
+            "devanagari": "उपलब्ध",
+            "transliteration_simple": "upalabdh",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खाली",
+              "transliteration_simple": "khaali",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ्री",
+              "roman": "free",
+              "kind": "english_loan",
+              "note": "Very common in informal speech for a person who is not busy."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "क्या आप अभी उपलब्ध हैं?",
+            "hindi_transliteration_simple": "kya aap abhi upalabdh hain?",
+            "english": "Are you available right now?"
+          },
+          "usage_note": "Used for people who are free to talk or meet; 'खाली' is more colloquial and can sound blunt."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

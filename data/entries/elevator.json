@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "10606682AB35B4A4987D060C9C",
+  "headword": "elevator",
+  "headword_norm": "elevator",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "45841D95B26421EA91FFEF99ED",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dfa82f391aadba34b8286743aa16ed9f7d2614949a118fc18f11d81449ed6b8d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:36.485Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:elevator#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/elevator",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "elevator",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a built-in platform or cab that moves up and down to carry people or goods between floors of a building",
+          "formal_hindi": {
+            "devanagari": "लिफ्ट",
+            "transliteration_simple": "lift",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्वाहक",
+              "transliteration_simple": "udvahak",
+              "gender": "m"
+            },
+            {
+              "devanagari": "उद्वहन यंत्र",
+              "transliteration_simple": "udvahan yantra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एलिवेटर",
+              "roman": "elevator",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially in Indian English-influenced usage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हम तीसरी मंजिल पर जाने के लिए लिफ्ट से गए।",
+            "hindi_transliteration_simple": "ham teesri manzil par jaane ke liye lift se gaye.",
+            "english": "We took the elevator to go to the third floor."
+          },
+          "usage_note": "लिफ्ट is the most common everyday Hindi term; उद्वाहक and उद्वहन यंत्र are more formal alternatives."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

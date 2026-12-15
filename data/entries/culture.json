@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "7F7A424CF6B5091FAA10D80BA8",
+  "headword": "culture",
+  "headword_norm": "culture",
+  "tier": 1,
+  "freq_rank": 948,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5836643542996AF2D0812C6171",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "377458ffaf2d8a6c597f1fa89f8f17d2123fba91d7c9edcb5df75935c92a643a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:19.737Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:culture#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/culture",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "culture",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the arts, customs, beliefs, and way of life of a society or people",
+          "formal_hindi": {
+            "devanagari": "संस्कृति",
+            "transliteration_simple": "sanskriti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सभ्यता",
+              "transliteration_simple": "sabhyata",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कल्चर",
+              "roman": "culture",
+              "kind": "english_loan",
+              "note": "Widely used in casual urban speech."
+            },
+            {
+              "devanagari": "तहज़ीब",
+              "roman": "tahzeeb",
+              "kind": "everyday",
+              "note": "Common in Urdu-influenced speech, often for refined manners."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भारत की संस्कृति विविध और समृद्ध है।",
+            "hindi_transliteration_simple": "bharat ki sanskriti vividh aur samriddh hai.",
+            "english": "India's culture is diverse and rich."
+          },
+          "usage_note": "The standard formal term for culture in general; सभ्यता leans toward civilization."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the accepted norms, values, and habits of a particular group or workplace",
+          "formal_hindi": {
+            "devanagari": "संस्कृति",
+            "transliteration_simple": "sanskriti",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कल्चर",
+              "roman": "culture",
+              "kind": "english_loan",
+              "note": "Frequent in office and corporate contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस संस्था की कार्य संस्कृति सहयोग पर आधारित है।",
+            "hindi_transliteration_simple": "is sanstha ki kary sanskriti sahyog par aadharit hai.",
+            "english": "This organization's work culture is based on cooperation."
+          },
+          "usage_note": "Used for group or organizational culture; the loanword कल्चर is common in workplace talk."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

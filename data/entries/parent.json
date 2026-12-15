@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "4BF30F8E41F76A6B535A4FD913",
+  "headword": "parent",
+  "headword_norm": "parent",
+  "tier": 1,
+  "freq_rank": 591,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "8CBF9D5AC53957B1E8DB3E737B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "bb1f0ad245e68f11b2a68bc1ce30e994fbe976df960543f32aeac296a8918091",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:58:34.251Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:parent#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/parent",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "parent",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a mother or father of a child",
+          "formal_hindi": {
+            "devanagari": "माता-पिता",
+            "transliteration_simple": "mata-pita",
+            "gender": "mf"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभिभावक",
+              "transliteration_simple": "abhibhavak",
+              "gender": "mf"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "माँ-बाप",
+              "roman": "maa-baap",
+              "kind": "everyday",
+              "note": "Very common in everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे के माता-पिता अध्यापक से मिलने आए।",
+            "hindi_transliteration_simple": "bachche ke mata-pita adhyapak se milne aaye.",
+            "english": "The child's parents came to meet the teacher."
+          },
+          "usage_note": "Standard formal term for a child's mother and father; अभिभावक is common in school and official contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who raises and cares for a child",
+          "formal_hindi": {
+            "devanagari": "पालक",
+            "transliteration_simple": "palak",
+            "gender": "mf"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभिभावक",
+              "transliteration_simple": "abhibhavak",
+              "gender": "mf"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "परवरिश करने वाला",
+              "roman": "parvarish karne wala",
+              "kind": "everyday",
+              "note": "Descriptive everyday phrasing for a caregiver."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसके पालक उसकी शिक्षा का ध्यान रखते हैं।",
+            "hindi_transliteration_simple": "uske palak uski shiksha ka dhyan rakhte hain.",
+            "english": "Her guardians take care of her education."
+          },
+          "usage_note": "Used for a guardian or caregiver who raises a child, including adoptive or foster parents."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

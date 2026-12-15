@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "D61D33DEBE4054615B7F0F85C1",
+  "headword": "scene",
+  "headword_norm": "scene",
+  "tier": 1,
+  "freq_rank": 1110,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7DA03C978E57C0BC6B9EE4E54C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "ce83cd581eb6a61619f061575686be30191fb4fc39f08e0c043063c71b50662a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:10:55.541Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:scene#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/scene",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "scene",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a view or sight of a place, especially one that is striking or memorable",
+          "formal_hindi": {
+            "devanagari": "दृश्य",
+            "transliteration_simple": "drishya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नज़ारा",
+              "transliteration_simple": "nazara",
+              "gender": "m"
+            },
+            {
+              "devanagari": "मंज़र",
+              "transliteration_simple": "manzar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सीन",
+              "roman": "scene",
+              "kind": "english_loan",
+              "note": "Common in urban speech for a visual scene or situation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पहाड़ की चोटी से सूर्यास्त का दृश्य बहुत सुंदर लग रहा था।",
+            "hindi_transliteration_simple": "pahad ki choti se suryast ka drishya bahut sundar lag raha tha.",
+            "english": "The view of the sunset from the hilltop looked very beautiful."
+          },
+          "usage_note": "Standard formal term for a visual scene or view; नज़ारा and मंज़र are common alternatives."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a part of a play or film set in one place or time",
+          "formal_hindi": {
+            "devanagari": "दृश्य",
+            "transliteration_simple": "drishya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंतःपटी",
+              "transliteration_simple": "antahpati",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सीन",
+              "roman": "scene",
+              "kind": "english_loan",
+              "note": "Everyday spoken term in film and theatre contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नाटक के इस दृश्य में मुख्य पात्र अपने घर लौटता है।",
+            "hindi_transliteration_simple": "natak ke is drishya mein mukhya patra apne ghar lautata hai.",
+            "english": "In this scene of the play, the main character returns home."
+          },
+          "usage_note": "Used for a dramatic or cinematic scene; अंतःपटी is a formal theatrical term."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the place where an event happens",
+          "formal_hindi": {
+            "devanagari": "घटनास्थल",
+            "transliteration_simple": "ghatanasthal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घटना-स्थल",
+              "transliteration_simple": "ghatna-sthal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सीन",
+              "roman": "scene",
+              "kind": "english_loan",
+              "note": "Common in news and everyday speech for the location of an incident."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पुलिस घटनास्थल पर पहुँच गई है।",
+            "hindi_transliteration_simple": "pulis ghatanasthal par pahunch gayi hai.",
+            "english": "The police have reached the scene of the incident."
+          },
+          "usage_note": "Standard formal term for the location of an event or incident."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

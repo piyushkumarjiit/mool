@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "3FC091E2CE6BA387EC54240411",
+  "headword": "zone",
+  "headword_norm": "zone",
+  "tier": 1,
+  "freq_rank": 1930,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "43222DD8EE6F43E7C917933EF4",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d6c18cff41f87cf562b2c28bf607ddaf9582f789b5e7e9f76a34fb2b09f98b67",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:50:18.644Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:zone#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/zone",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "zone",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a broad area of the earth's surface defined by climate, such as the torrid or temperate zone",
+          "formal_hindi": {
+            "devanagari": "कटिबंध",
+            "transliteration_simple": "katibandh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंचल",
+              "transliteration_simple": "anchal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ज़ोन",
+              "roman": "zone",
+              "kind": "english_loan",
+              "note": "Common in urban speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भूमध्यरेखा के पास का कटिबंध सबसे गर्म होता है।",
+            "hindi_transliteration_simple": "bhumadhyarekha ke paas ka katibandh sabse garm hota hai.",
+            "english": "The zone near the equator is the hottest."
+          },
+          "usage_note": "Standard geographical term for a climatic belt."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a particular area or region set apart for a purpose or by a characteristic",
+          "formal_hindi": {
+            "devanagari": "क्षेत्र",
+            "transliteration_simple": "kshetra",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मंडल",
+              "transliteration_simple": "mandal",
+              "gender": "m"
+            },
+            {
+              "devanagari": "हलक़ा",
+              "transliteration_simple": "halka",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ज़ोन",
+              "roman": "zone",
+              "kind": "english_loan",
+              "note": "Frequent in administrative and urban contexts."
+            },
+            {
+              "devanagari": "इलाका",
+              "roman": "ilaaka",
+              "kind": "everyday",
+              "note": "Everyday word for a locality or area."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह क्षेत्र उद्योग के लिए अलग रखा गया है।",
+            "hindi_transliteration_simple": "yah kshetra udyog ke liye alag rakha gaya hai.",
+            "english": "This zone has been set aside for industry."
+          },
+          "usage_note": "Used for designated or characteristic areas in general contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

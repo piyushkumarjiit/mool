@@ -13,10 +13,14 @@ Hand-maintained companion to the generated `LICENCE-AUDIT.md` (which `runSeedCli
 
 `npx tsx tools/seed/src/cli.ts --wordfreq <wordfreq-lemmas.jsonl> --kaikki <kaikki.org-dictionary-English.jsonl>` regenerates `seed-words-v1.jsonl`, `kaikki-hints-v1.jsonl` and `LICENCE-AUDIT.md`. Passing `--kaikki` enables the headword filter by default (`--no-headword-filter` disables it). Kaikki is indexed case-sensitively: only entries whose `word` is already lowercase contribute senses and hint glosses to a seed headword, so capitalised name, place, brand, weekday, month and nationality entries (`George`, `London`, `Microsoft`, `Monday`, `April`, `Chinese`) never make the lowercase token eligible. Frequency candidates (not curated terms) are kept only when those lowercase entries have at least one English sense with a lexical part of speech (not `name`, `character` or `symbol`) that is not an abbreviation, initialism, acronym, form-of, alt-of (including letter-case and alternative spellings such as `india` for NATO `India`), letter, heraldic (`heraldry` topic) or `Synonym of …` sense. Single letters other than `a`/`i` and i/v/x roman numerals are dropped, and two-letter tokens need at least 12 such senses. Excluded tokens are backfilled from the next most frequent eligible lemmas, so the tiers stay at 1,000 + 2,000. A token that also has a capitalised Kaikki `name` entry is kept only when a lowercase sense is not tagged rare, obsolete, archaic or dated (so `june` the dated verb is dropped while `rose` and `may` stay). Tokens listed in the reviewed `tools/seed/data/proper-name-denylist.txt` (`--denylist`; names whose lowercase senses are fringe homographs or trademarks, for example `john`, `paul`, `india`, `washington`, `peter`, `google`) are dropped from every tier like stoplist entries. wordfreq case-folds its tokens, so the frequency source cannot tell lowercase use from name use; that is why name-driven tokens are handled by the Kaikki rules and the denylist.
 
-## Planned AI Drafting Route (Data PRs D2–D3)
+## AI Drafting Route (Data PR D2)
 
-- **Gateway:** LiteLLM OpenAI-compatible gateway (`$LITELLM_BASE_URL`, `MOOL_DRAFT_PROVIDER=http`)
-- **Model:** `gemini-4-hydrogen` (`@draft-v3` prompt; optional retry tail on `claude-sonnet-5-5`)
-- **Date:** `2026-12-13`
-- **Estimated token budget:** ~3.5–4.2M input tokens, ~1.7–2.3M output tokens (~$1.50–$8 est. on `gemini-4-hydrogen`)
-- **upstream terms: to be confirmed before D2** (verify that the underlying commercial API route backing `$LITELLM_BASE_URL` permits public `CC-BY-SA-4.0` redistribution before committing Data PRs D2–D3)
+- **API Route:** OpenCode Go paid API plan
+- **Model:** `deepseek-v4.1-flash` (`@draft-v3` prompt; 988 drafted entries kept after Neon review fixes)
+- **Replacement drafts:** `disease`, `middle`, `park`, `payment` and `skin` failed the DeepSeek draft and were re-drafted by `gemini-4-hydrogen` from reviewer-specified values in the Neon D2 review (s4); they remain `ai_draft` like the other D2 entries.
+- **Date:** `2026-12-14`
+- **Upstream terms:** Confirmed by the project owner on `2026-12-14` for `CC-BY-SA-4.0` publication.
+- **Excluded Tier-1 seeds:** per the Neon D2 review, these Tier-1 seed words intentionally have no D2 entry; the seed list is unchanged.
+  - `fuck`, `fucking`, `shit`: profanity, unsafe for a family app.
+  - `non`, `pre`: bound prefixes with no valid standalone part of speech.
+  - `lol`, `wanna`: informal slang, dropped by project-owner decision.

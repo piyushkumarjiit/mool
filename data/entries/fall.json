@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "D8BF71E663A9213F46A12EF4AC",
+  "headword": "fall",
+  "headword_norm": "fall",
+  "tier": 1,
+  "freq_rank": 732,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C0E0A5842A69D87978B3838304",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e3ad94a62a53e9db1368d2cb5cc745fa3915c25ff4c4490a1421acd5ff0e5d87",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:01:03.645Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fall#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/fall",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "fall",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to move downward under gravity, often suddenly or by accident",
+          "formal_hindi": {
+            "devanagari": "गिरना",
+            "transliteration_simple": "girna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अचानक गिरना",
+              "transliteration_simple": "achanak girna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पड़ना",
+              "roman": "padna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for falling or dropping, as in 'गिर पड़ना'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पेड़ से एक पका आम गिरा।",
+            "hindi_transliteration_simple": "ped se ek paka aam gira.",
+            "english": "A ripe mango fell from the tree."
+          },
+          "usage_note": "The standard everyday verb for falling; 'अचानक गिरना' emphasizes a sudden fall."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to decrease in amount, level, or value",
+          "formal_hindi": {
+            "devanagari": "कम होना",
+            "transliteration_simple": "kam hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घटना",
+              "transliteration_simple": "ghatna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गिरना",
+              "roman": "girna",
+              "kind": "everyday",
+              "note": "Widely used for prices, temperature, or levels going down."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सर्दियों में तापमान तेजी से कम होता है।",
+            "hindi_transliteration_simple": "sardiyon mein taapmaan teji se kam hota hai.",
+            "english": "In winter the temperature falls rapidly."
+          },
+          "usage_note": "Used for prices, temperature, numbers, and levels; 'गिरना' is common in speech."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "an act of falling or a downward drop",
+          "formal_hindi": {
+            "devanagari": "पतन",
+            "transliteration_simple": "patan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गिरावट",
+              "transliteration_simple": "giraavat",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गिरना",
+              "roman": "girna",
+              "kind": "everyday",
+              "note": "The verb form is often used informally where English uses the noun."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पत्तों का पतन शरद ऋतु में दिखाई देता है।",
+            "hindi_transliteration_simple": "patton ka patan sharad ritu mein dikhai deta hai.",
+            "english": "The fall of leaves is visible in autumn."
+          },
+          "usage_note": "As a noun, 'पतन' is formal and often used for decline or downfall; 'गिरावट' is common for a drop in prices or levels."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

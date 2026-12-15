@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "A0D2E9B61F893F56489EDBB8A9",
+  "headword": "baby",
+  "headword_norm": "baby",
+  "tier": 1,
+  "freq_rank": 519,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B4A9B6F3548F32CFBDF3C64A6C",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e0bf043a93a0778eb8e711f3b360ae16c18cfc1f2e9b4e3f809f5a264a002dd6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:57:20.269Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:baby#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/baby",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "baby",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a very young child, from birth until about two years old",
+          "formal_hindi": {
+            "devanagari": "शिशु",
+            "transliteration_simple": "shishu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बालक",
+              "transliteration_simple": "baalak",
+              "gender": "m"
+            },
+            {
+              "devanagari": "नवजात शिशु",
+              "transliteration_simple": "navjaat shishu",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बच्चा",
+              "roman": "bachcha",
+              "kind": "everyday",
+              "note": "The most common everyday word for a child or baby."
+            },
+            {
+              "devanagari": "बेबी",
+              "roman": "baby",
+              "kind": "english_loan",
+              "note": "Common in urban speech and media."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माँ ने शिशु को गोद में उठाया।",
+            "hindi_transliteration_simple": "maa ne shishu ko god mein uthaya.",
+            "english": "The mother picked up the baby in her arms."
+          },
+          "usage_note": "शिशु is the standard formal term; बच्चा is the natural everyday equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a very young animal",
+          "formal_hindi": {
+            "devanagari": "शिशु",
+            "transliteration_simple": "shishu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बच्चा",
+              "transliteration_simple": "bachcha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बेबी",
+              "roman": "baby",
+              "kind": "english_loan",
+              "note": "Used for young animals in informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बिल्ली का शिशु दूध पी रहा है।",
+            "hindi_transliteration_simple": "billi ka shishu doodh pee raha hai.",
+            "english": "The cat's baby is drinking milk."
+          },
+          "usage_note": "For animals, बच्चा is often more natural in everyday speech, while शिशु is formal."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

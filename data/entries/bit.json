@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "entry_id": "687CFA08BDCFF365AAC3A1CE44",
+  "headword": "bit",
+  "headword_norm": "bit",
+  "tier": 1,
+  "freq_rank": 395,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9993F025A935E3A78049BFD586",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "575352e9e2289f3b2994f25ddb53ce7e3cc8e9735972443a22ca303235cb5ecc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:15.068Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:bit#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/bit",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "bit",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a very short moment of time",
+          "formal_hindi": {
+            "devanagari": "क्षण",
+            "transliteration_simple": "kshan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निमेष",
+              "transliteration_simple": "nimesh",
+              "gender": "m"
+            },
+            {
+              "devanagari": "छन",
+              "transliteration_simple": "chhan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पल",
+              "roman": "pal",
+              "kind": "everyday",
+              "note": "The most common spoken word for a brief moment."
+            },
+            {
+              "devanagari": "बिट",
+              "roman": "bit",
+              "kind": "english_loan",
+              "note": "Used in phrases like 'wait a bit' in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "एक क्षण रुकिए, मैं अभी आता हूँ।",
+            "hindi_transliteration_simple": "ek kshan rukiye, main abhi aata hoon.",
+            "english": "Wait a moment, I am coming right now."
+          },
+          "usage_note": "In the sense of a short time, क्षण is the standard formal choice; पल is the everyday spoken equivalent."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a small piece or amount of something",
+          "formal_hindi": {
+            "devanagari": "टुकड़ा",
+            "transliteration_simple": "tukda",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कौर",
+              "transliteration_simple": "kaur",
+              "gender": "m"
+            },
+            {
+              "devanagari": "ग्रास",
+              "transliteration_simple": "graas",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बिट",
+              "roman": "bit",
+              "kind": "english_loan",
+              "note": "Common in informal speech for a small portion."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मुझे केक का एक छोटा टुकड़ा दिया।",
+            "hindi_transliteration_simple": "usne mujhe kek ka ek chhota tukda diya.",
+            "english": "He gave me a small piece of cake."
+          },
+          "usage_note": "टुकड़ा is the general formal term for a small piece; कौर and ग्रास are more specific to food."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a small unit of digital information",
+          "formal_hindi": {
+            "devanagari": "बिट",
+            "transliteration_simple": "bit",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "आठ बिट मिलकर एक बाइट बनाते हैं।",
+            "hindi_transliteration_simple": "aath bit milkar ek bait banate hain.",
+            "english": "Eight bits make one byte."
+          },
+          "usage_note": "Naturalized loanword used universally in computing contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

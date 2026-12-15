@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "7BE64C36DCA7E847FB77B0FAF0",
+  "headword": "weekend",
+  "headword_norm": "weekend",
+  "tier": 1,
+  "freq_rank": 1218,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "51E218429D0941829457EC0ADF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e9d30fdca600d9488dfa0aea10baca31ba554a2998728f5aa173fce1a0ab81fc",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:12:37.746Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:weekend#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/weekend",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "weekend",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the two-day break at the end of the working week, usually Saturday and Sunday",
+          "formal_hindi": {
+            "devanagari": "सप्ताहांत",
+            "transliteration_simple": "saptahant",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सप्ताह अंत",
+              "transliteration_simple": "saptah ant",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "वीकेंड",
+              "roman": "weekend",
+              "kind": "english_loan",
+              "note": "Very common in everyday urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हम इस सप्ताहांत परिवार के साथ घर जाएँगे।",
+            "hindi_transliteration_simple": "ham is saptahant parivar ke saath ghar jayenge.",
+            "english": "We will go home with the family this weekend."
+          },
+          "usage_note": "Standard formal term for the weekly break; the loanword is widely used in casual conversation."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

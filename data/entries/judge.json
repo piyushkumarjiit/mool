@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "9E6FFEEA497F0527A48F77DDB4",
+  "headword": "judge",
+  "headword_norm": "judge",
+  "tier": 1,
+  "freq_rank": 1154,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "02033A254C9F5399E03F2EE26B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5f6360434905e48f125b8ef448fef805f20b10313b310d11365a10554ebd8eab",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:05.133Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:judge#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/judge",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "judge",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a public official who presides over a court and decides cases",
+          "formal_hindi": {
+            "devanagari": "न्यायाधीश",
+            "transliteration_simple": "nyayadhish",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "न्यायमूर्ति",
+              "transliteration_simple": "nyayamurti",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जज",
+              "roman": "judge",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech and newspapers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "न्यायाधीश ने मामले की सुनवाई अगले सप्ताह तक के लिए स्थगित कर दी।",
+            "hindi_transliteration_simple": "nyayadhish ne maamle ki sunvai agle saptah tak ke liye sthagit kar di.",
+            "english": "The judge postponed the hearing of the case until next week."
+          },
+          "usage_note": "Standard formal term for a judicial officer presiding over a court."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a person who officiates at a sports event or contest",
+          "formal_hindi": {
+            "devanagari": "निर्णायक",
+            "transliteration_simple": "nirnayak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पंच",
+              "transliteration_simple": "panch",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जज",
+              "roman": "judge",
+              "kind": "english_loan",
+              "note": "Common in sports commentary and everyday speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "निर्णायक ने खेल के अंत में दोनों खिलाड़ियों को बुलाया।",
+            "hindi_transliteration_simple": "nirnayak ne khel ke ant mein dono khiladiyon ko bulaya.",
+            "english": "The referee called both players at the end of the match."
+          },
+          "usage_note": "Used for an official who decides disputes or scores in a contest; पंच is common in traditional sports contexts."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to form an opinion or estimate about something",
+          "formal_hindi": {
+            "devanagari": "अनुमान लगाना",
+            "transliteration_simple": "anumaan lagana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आंकना",
+              "transliteration_simple": "aankna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "अंदाज़ा लगाना",
+              "roman": "andaaza lagana",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for guessing or estimating."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हम उसकी आयु का अनुमान लगा सकते हैं।",
+            "hindi_transliteration_simple": "ham uski aayu ka anumaan laga sakte hain.",
+            "english": "We can estimate his age."
+          },
+          "usage_note": "Used for forming an opinion or estimate; the everyday spoken form अंदाज़ा लगाना is more colloquial."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+  },
+  "revision_history": []
+}

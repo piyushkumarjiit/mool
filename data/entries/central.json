@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "E4F24A1261CAC16910F9E2D9EC",
+  "headword": "central",
+  "headword_norm": "central",
+  "tier": 1,
+  "freq_rank": 747,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "41D1B0BB8D96FC564BFEAEA7F0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "c8d11dd1f95e325323cdb55a3fc239dba398b8a1324737f32d5fca912478a752",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:01:25.328Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:central#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/central",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "central",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "located at or near the middle of something",
+          "formal_hindi": {
+            "devanagari": "मध्यवर्ती",
+            "transliteration_simple": "madhyavarti",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "केंद्रीय",
+              "transliteration_simple": "kendriya",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बीच का",
+              "roman": "beech ka",
+              "kind": "everyday",
+              "note": "Common spoken phrase for the middle position."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह भवन नगर के मध्यवर्ती भाग में स्थित है।",
+            "hindi_transliteration_simple": "yah bhavan nagar ke madhyavarti bhaag mein sthit hai.",
+            "english": "This building is located in the central part of the city."
+          },
+          "usage_note": "Used for physical position in the middle; केंद्रीय is equally standard and often preferred for administrative or geographical contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "most important or essential to something",
+          "formal_hindi": {
+            "devanagari": "मुख्य",
+            "transliteration_simple": "mukhya",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रमुख",
+              "transliteration_simple": "pramukh",
+              "gender": null
+            },
+            {
+              "devanagari": "प्रधान",
+              "transliteration_simple": "pradhan",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सबसे ज़रूरी",
+              "roman": "sabse zaroori",
+              "kind": "everyday",
+              "note": "Spoken way to say the most essential thing."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षा इस योजना का मुख्य उद्देश्य है।",
+            "hindi_transliteration_simple": "shiksha is yojana ka mukhya uddeshya hai.",
+            "english": "Education is the central aim of this scheme."
+          },
+          "usage_note": "Standard for the key or principal element of a plan, idea, or argument."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

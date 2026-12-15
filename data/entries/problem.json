@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "entry_id": "CCFF41AAEA3BD15B0B40F5896B",
+  "headword": "problem",
+  "headword_norm": "problem",
+  "tier": 1,
+  "freq_rank": 368,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BC5E465203DC1EA7040600D1EB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b0161238c7a28319c34186d231bcb59c2105fbddf168f9fb20268b3101d924b1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:48.852Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:problem#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/problem",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "problem",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a difficulty or trouble that needs to be resolved",
+          "formal_hindi": {
+            "devanagari": "समस्या",
+            "transliteration_simple": "samasya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मसला",
+              "transliteration_simple": "masla",
+              "gender": "m"
+            },
+            {
+              "devanagari": "उलझन",
+              "transliteration_simple": "uljhan",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दिक्कत",
+              "roman": "dikkat",
+              "kind": "everyday",
+              "note": "Very common in spoken Hindi for a practical difficulty."
+            },
+            {
+              "devanagari": "मुश्किल",
+              "roman": "mushkil",
+              "kind": "everyday",
+              "note": "Everyday word for a hard or troublesome situation."
+            },
+            {
+              "devanagari": "प्रॉब्लम",
+              "roman": "problem",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially among younger speakers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमें इस समस्या का जल्दी हल निकालना होगा।",
+            "hindi_transliteration_simple": "hamein is samasya ka jaldi hal nikalna hoga.",
+            "english": "We need to find a quick solution to this problem."
+          },
+          "usage_note": "The standard formal word for a difficulty or issue; widely used in speech and writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a question or exercise to be answered, especially in schoolwork",
+          "formal_hindi": {
+            "devanagari": "प्रश्न",
+            "transliteration_simple": "prashn",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सवाल",
+              "transliteration_simple": "savaal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रॉब्लम",
+              "roman": "problem",
+              "kind": "english_loan",
+              "note": "Used for a maths or exam question in informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गणित की किताब में यह प्रश्न कठिन है।",
+            "hindi_transliteration_simple": "ganit ki kitab mein yah prashn kathin hai.",
+            "english": "This question in the maths book is difficult."
+          },
+          "usage_note": "Used for a question or exercise, especially in school or exam contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

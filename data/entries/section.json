@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "entry_id": "4EDBF5F0EF9780B21E72A8E317",
+  "headword": "section",
+  "headword_norm": "section",
+  "tier": 1,
+  "freq_rank": 1058,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "A0556E1F9C7691412C3D9AD13E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "47f6bae736475d0668a6686bfdcd141770f7bd68cd31657d5be72af442f20fe4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:10:06.850Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:section#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/section",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "section",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a distinct part or subdivision of a document, book, or law",
+          "formal_hindi": {
+            "devanagari": "अनुच्छेद",
+            "transliteration_simple": "anuchchhed",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अनुभाग",
+              "transliteration_simple": "anubhag",
+              "gender": "m"
+            },
+            {
+              "devanagari": "खंड",
+              "transliteration_simple": "khand",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सेक्शन",
+              "roman": "section",
+              "kind": "english_loan",
+              "note": "Common in offices, forms, and exams."
+            },
+            {
+              "devanagari": "भाग",
+              "roman": "bhaag",
+              "kind": "everyday",
+              "note": "General spoken word for a part of a text."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया इस अनुच्छेद को ध्यान से पढ़ें।",
+            "hindi_transliteration_simple": "kripya is anuchchhed ko dhyan se padhen.",
+            "english": "Please read this section carefully."
+          },
+          "usage_note": "अनुच्छेद is the standard formal term for a numbered section of a law, document, or book; अनुभाग is common for a section of a form or publication."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a part or area of a place, object, or group",
+          "formal_hindi": {
+            "devanagari": "भाग",
+            "transliteration_simple": "bhaag",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विभाग",
+              "transliteration_simple": "vibhag",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रभाग",
+              "transliteration_simple": "prabhag",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हिस्सा",
+              "roman": "hissa",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for a part or share."
+            },
+            {
+              "devanagari": "सेक्शन",
+              "roman": "section",
+              "kind": "english_loan",
+              "note": "Used for a marked area in shops, stations, or forms."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बगीचे का यह भाग सबसे सुंदर है।",
+            "hindi_transliteration_simple": "bageeche ka yah bhaag sabse sundar hai.",
+            "english": "This part of the garden is the most beautiful."
+          },
+          "usage_note": "भाग is the broad everyday formal word for a part or portion; विभाग and प्रभाग are more specific for an administrative or organizational division."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

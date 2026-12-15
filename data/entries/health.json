@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "entry_id": "203EB4E350E288EBBD438BF503",
+  "headword": "health",
+  "headword_norm": "health",
+  "tier": 1,
+  "freq_rank": 325,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D92CACD7D05D7741FA40F6C443",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e65cf093a50903dabd738e3e9a7bbd998d91584133f971cb53afab29c2a1533c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:08.081Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:health#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/health",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "health",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the state of being free from illness or injury; physical and mental well-being",
+          "formal_hindi": {
+            "devanagari": "स्वास्थ्य",
+            "transliteration_simple": "swasthya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आरोग्य",
+              "transliteration_simple": "aarogya",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सेहत",
+              "roman": "sehat",
+              "kind": "everyday",
+              "note": "Very common in everyday speech, especially in northern India."
+            },
+            {
+              "devanagari": "तबीयत",
+              "roman": "tabiyat",
+              "kind": "everyday",
+              "note": "Common colloquial word for one's physical condition or health."
+            },
+            {
+              "devanagari": "हेल्थ",
+              "roman": "health",
+              "kind": "english_loan",
+              "note": "Frequent in urban and media contexts, e.g. health insurance."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अच्छे स्वास्थ्य के लिए नियमित व्यायाम आवश्यक है।",
+            "hindi_transliteration_simple": "achchhe swasthya ke liye niyamit vyaayam aavashyak hai.",
+            "english": "Regular exercise is essential for good health."
+          },
+          "usage_note": "The standard formal term for health in general; widely used in official, medical, and educational contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the overall condition of a person's body or mind at a given time",
+          "formal_hindi": {
+            "devanagari": "स्वास्थ्य",
+            "transliteration_simple": "swasthya",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तंदरुस्ती",
+              "transliteration_simple": "tandurusti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तबीयत",
+              "roman": "tabiyat",
+              "kind": "everyday",
+              "note": "Used for one's current physical condition, e.g. asking about someone's health."
+            },
+            {
+              "devanagari": "सेहत",
+              "roman": "sehat",
+              "kind": "everyday",
+              "note": "Everyday word for general physical condition."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी तबीयत पिछले सप्ताह से ठीक नहीं है।",
+            "hindi_transliteration_simple": "uski tabiyat pichhle saptah se theek nahin hai.",
+            "english": "His health has not been good since last week."
+          },
+          "usage_note": "Refers to the current state of one's physical condition; colloquially तबीयत is often preferred in this sense."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

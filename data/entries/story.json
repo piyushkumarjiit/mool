@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "1BDC5C282BBD611779274827B1",
+  "headword": "story",
+  "headword_norm": "story",
+  "tier": 1,
+  "freq_rank": 321,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B70D637792E8723DDE95400E24",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "a26896fbbd6e5440f835a0c23a25eb5a490a642ef0689459f3b7b52e0d0b97aa",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:06.048Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:story#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/story",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "story",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an account of real or imagined events, told or written to entertain or inform",
+          "formal_hindi": {
+            "devanagari": "कहानी",
+            "transliteration_simple": "kahani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कथा",
+              "transliteration_simple": "katha",
+              "gender": "f"
+            },
+            {
+              "devanagari": "आख्यान",
+              "transliteration_simple": "aakhyan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "किस्सा",
+              "roman": "kissa",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a tale or anecdote."
+            },
+            {
+              "devanagari": "स्टोरी",
+              "roman": "story",
+              "kind": "english_loan",
+              "note": "Frequent in casual urban speech, especially for media content."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दादी ने बच्चों को एक मनोरंजक कहानी सुनाई।",
+            "hindi_transliteration_simple": "dadi ne bachchon ko ek manoranjak kahani sunai.",
+            "english": "Grandmother told the children an entertaining story."
+          },
+          "usage_note": "The most general everyday term for a narrative, whether fictional or real."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a false or invented account; a lie",
+          "formal_hindi": {
+            "devanagari": "कहानी",
+            "transliteration_simple": "kahani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "किस्सा",
+              "transliteration_simple": "kissa",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बहाना",
+              "roman": "bahana",
+              "kind": "everyday",
+              "note": "Used for an excuse or fabricated explanation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बात केवल एक बनी हुई कहानी थी।",
+            "hindi_transliteration_simple": "uski baat keval ek bani hui kahani thi.",
+            "english": "His statement was only a made-up story."
+          },
+          "usage_note": "Often used in the phrase 'बनी हुई कहानी' for a fabricated account."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a serialized drama broadcast on television or radio",
+          "formal_hindi": {
+            "devanagari": "धारावाहिक",
+            "transliteration_simple": "dharavahik",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कहानी",
+              "transliteration_simple": "kahani",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सीरियल",
+              "roman": "serial",
+              "kind": "english_loan",
+              "note": "Widely used in everyday speech for a TV serial."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यह धारावाहिक हर शाम प्रसारित होता है।",
+            "hindi_transliteration_simple": "yah dharavahik har sham prasarit hota hai.",
+            "english": "This serial is broadcast every evening."
+          },
+          "usage_note": "In media contexts, 'धारावाहिक' is the standard formal term; 'कहानी' is also used loosely."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

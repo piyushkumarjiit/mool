@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "entry_id": "C6E967D5ED909D476C2CA67869",
+  "headword": "menu",
+  "headword_norm": "menu",
+  "tier": 1,
+  "freq_rank": 4527,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BF98C16697A3E5CACAB21A9D12",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "64636afc0cd51841705d6c358239398c044155171e32f335f8c71bf1eb07ca18",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:40.109Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:menu#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/menu",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "menu",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a printed or displayed list of the food and drinks available at a restaurant or cafe",
+          "formal_hindi": {
+            "devanagari": "मेनू",
+            "transliteration_simple": "menu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भोज्य सूची",
+              "transliteration_simple": "bhojya soochi",
+              "gender": "f"
+            },
+            {
+              "devanagari": "व्यंजन सूची",
+              "transliteration_simple": "vyanjan soochi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मेन्यू",
+              "roman": "menyu",
+              "kind": "english_loan",
+              "note": "Common spelling variant in casual speech and signage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "होटल में हमने मेनू देखकर खाना मँगवाया।",
+            "hindi_transliteration_simple": "hotel mein humne menu dekhkar khana mangvaya.",
+            "english": "At the hotel we ordered food after looking at the menu."
+          },
+          "usage_note": "The naturalized loanword is the everyday standard; the descriptive alternatives are more formal and less common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a list of options shown on a screen from which a user selects an action",
+          "formal_hindi": {
+            "devanagari": "मेनू",
+            "transliteration_simple": "menu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "संगणक की स्क्रीन पर मेनू खुल गया।",
+            "hindi_transliteration_simple": "sanganak ki screen par menu khul gaya.",
+            "english": "The menu opened on the computer screen."
+          },
+          "usage_note": "Used for on-screen option lists in software and devices; the same loanword covers both the restaurant and computing senses."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

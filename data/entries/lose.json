@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "FD25E5D51685E9CCA376C1D9C2",
+  "headword": "lose",
+  "headword_norm": "lose",
+  "tier": 1,
+  "freq_rank": 376,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D01E970778C80312599054FADB",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "83a3d01e9e35c64855795e4d566d59ab3dffbbf0a37896acf55162ed54941fa7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:00.819Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:lose#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/lose",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "lose",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to no longer have something that one previously possessed",
+          "formal_hindi": {
+            "devanagari": "खोना",
+            "transliteration_simple": "khona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गँवाना",
+              "transliteration_simple": "ganvana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गुम करना",
+              "roman": "gum karna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for misplacing an item."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने बाजार में अपना बटुआ खो दिया।",
+            "hindi_transliteration_simple": "usne bazaar mein apna batua kho diya.",
+            "english": "He lost his wallet in the market."
+          },
+          "usage_note": "The most general verb for losing possession of something; often used with the compound form खो देना."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to fail to win a game, contest, or competition",
+          "formal_hindi": {
+            "devanagari": "हारना",
+            "transliteration_simple": "harna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पराजित होना",
+              "transliteration_simple": "parajit hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हार जाना",
+              "roman": "haar jaana",
+              "kind": "everyday",
+              "note": "Very common spoken form emphasizing the completed result."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमारी टीम ने फाइनल मैच हार दिया।",
+            "hindi_transliteration_simple": "hamari team ne final match haar diya.",
+            "english": "Our team lost the final match."
+          },
+          "usage_note": "Standard verb for losing a match or competition; distinct from खोना, which concerns possession."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to become unable to find one's way or to be misplaced",
+          "formal_hindi": {
+            "devanagari": "गुम होना",
+            "transliteration_simple": "gum hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खो जाना",
+              "transliteration_simple": "kho jaana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "भटक जाना",
+              "roman": "bhatak jaana",
+              "kind": "everyday",
+              "note": "Used when someone wanders off and cannot find the way."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चा भीड़ में गुम हो गया।",
+            "hindi_transliteration_simple": "bachcha bheed mein gum ho gaya.",
+            "english": "The child got lost in the crowd."
+          },
+          "usage_note": "Used for people or things that go missing or lose their way; गुम होना is the standard formal expression."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

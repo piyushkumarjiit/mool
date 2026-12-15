@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "72F53972D04C10359535499313",
+  "headword": "election",
+  "headword_norm": "election",
+  "tier": 1,
+  "freq_rank": 833,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C41C6B1A6BAB0330524C1B5850",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5825ba5038f5599c6f6080d13a54cc07306252d5753a0780ec453f0e7d82b2f7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:34.382Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:election#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/election",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "election",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the process of choosing a leader or representative by popular vote",
+          "formal_hindi": {
+            "devanagari": "चुनाव",
+            "transliteration_simple": "chunav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निर्वाचन",
+              "transliteration_simple": "nirvachan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इलेक्शन",
+              "roman": "election",
+              "kind": "english_loan",
+              "note": "Common in informal urban speech and media headlines."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस वर्ष गाँव में नए प्रधान का चुनाव होगा।",
+            "hindi_transliteration_simple": "is varsh gaanv mein naye pradhan ka chunav hoga.",
+            "english": "This year there will be an election for the new village head."
+          },
+          "usage_note": "चुनाव is the everyday standard term; निर्वाचन is the more formal or official register, often used in administrative and constitutional contexts."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

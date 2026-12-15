@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "9845DBCF75ED90CA99C84F5E98",
+  "headword": "author",
+  "headword_norm": "author",
+  "tier": 1,
+  "freq_rank": 1140,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "FA2A2C437318BD1C51BB457C1E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4f9f6bafc9801c8342f8ed20f6e027fa98582f68936725b90bcb3a4295c9cfab",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:11:10.165Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:author#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/author",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "author",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who writes a book, article, or other literary work",
+          "formal_hindi": {
+            "devanagari": "लेखक",
+            "transliteration_simple": "lekhak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ग्रंथकार",
+              "transliteration_simple": "granthkar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऑथर",
+              "roman": "author",
+              "kind": "english_loan",
+              "note": "Common in urban and academic speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पुस्तक के लेखक बहुत प्रसिद्ध हैं।",
+            "hindi_transliteration_simple": "is pustak ke lekhak bahut prasiddh hain.",
+            "english": "The author of this book is very famous."
+          },
+          "usage_note": "Standard everyday term for a writer of books or articles."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "8D2697E6338FF6A37B1DF32AFC",
+  "headword": "source",
+  "headword_norm": "source",
+  "tier": 1,
+  "freq_rank": 709,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E69AFF5198C4494C048E870F73",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "86bab842116d3448e8e1f475217e032d81833c82531ffbd4855b4d9699feeb28",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:00:41.356Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:source#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/source",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "source",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the person, place, or thing from which something comes or is obtained",
+          "formal_hindi": {
+            "devanagari": "स्रोत",
+            "transliteration_simple": "srot",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्गम",
+              "transliteration_simple": "udgam",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सोर्स",
+              "roman": "source",
+              "kind": "english_loan",
+              "note": "Common in informal speech, especially for information sources."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पत्रकार ने अपने स्रोत का नाम नहीं बताया।",
+            "hindi_transliteration_simple": "patrakar ne apne srot ka naam nahin bataya.",
+            "english": "The journalist did not reveal the name of their source."
+          },
+          "usage_note": "Standard formal term for origin or provider of information, goods, or material."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a place where a river or stream begins",
+          "formal_hindi": {
+            "devanagari": "उद्गम स्थल",
+            "transliteration_simple": "udgam sthal",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "उद्गम स्थान",
+              "transliteration_simple": "udgam sthan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्रोत",
+              "roman": "srot",
+              "kind": "everyday",
+              "note": "Often used loosely for the origin of a river."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गंगा का उद्गम स्थल हिमालय में है।",
+            "hindi_transliteration_simple": "ganga ka udgam sthal himalay mein hai.",
+            "english": "The source of the Ganga is in the Himalayas."
+          },
+          "usage_note": "Used for the geographical origin of a river or stream."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the written form of a computer program before it is compiled",
+          "formal_hindi": {
+            "devanagari": "स्रोत कूट",
+            "transliteration_simple": "srot koot",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सोर्स कोड",
+              "roman": "source code",
+              "kind": "english_loan",
+              "note": "The usual spoken term among programmers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने कार्यक्रम का स्रोत कूट साझा किया।",
+            "hindi_transliteration_simple": "usne karyakram ka srot koot sajha kiya.",
+            "english": "He shared the source code of the program."
+          },
+          "usage_note": "Technical computing sense; the English loan phrase is more common in speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

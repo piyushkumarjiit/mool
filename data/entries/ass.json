@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "5EBA912DBDB8A7924BA83E5B6E",
+  "headword": "ass",
+  "headword_norm": "ass",
+  "tier": 1,
+  "freq_rank": 1026,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "D06AE16929E695EB8707475411",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "9ce9205616bf0643573b474da2302fcecdaa13afa054bfefaa5986b95d7ea6f4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:09:46.187Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ass#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ass",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ass",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a domesticated donkey used as a beast of burden",
+          "formal_hindi": {
+            "devanagari": "गधा",
+            "transliteration_simple": "gadha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गदहा",
+              "transliteration_simple": "gadha",
+              "gender": "m"
+            },
+            {
+              "devanagari": "खर",
+              "transliteration_simple": "khar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गर्दभ",
+              "roman": "gardabh",
+              "kind": "everyday",
+              "note": "Literary or formal variant heard in stories and speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गधा भारी बोझ ढोता है।",
+            "hindi_transliteration_simple": "gadha bhari bojh dhota hai.",
+            "english": "The donkey carries a heavy load."
+          },
+          "usage_note": "Standard everyday noun for the animal; गधा is the most common form."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a stupid or foolish person",
+          "formal_hindi": {
+            "devanagari": "मूर्ख",
+            "transliteration_simple": "murakh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बेवकूफ",
+              "transliteration_simple": "bevakoof",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "गधा",
+              "roman": "gadha",
+              "kind": "everyday",
+              "note": "Common insult comparing someone to a donkey."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह मूर्ख की तरह व्यवहार कर रहा है।",
+            "hindi_transliteration_simple": "vah murakh ki tarah vyavahar kar raha hai.",
+            "english": "He is behaving like a fool."
+          },
+          "usage_note": "Used as an insult; गधा is the usual colloquial equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

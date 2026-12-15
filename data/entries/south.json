@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "ABD75276FF15644E9EEE36B3F7",
+  "headword": "south",
+  "headword_norm": "south",
+  "tier": 1,
+  "freq_rank": 369,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "3F831EA6ED5E954FB9B65911FC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "f53345cb4489f8f40568e194e3a5bd474232f52c6d855dc8e13da59554cc2945",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:54:50.590Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:south#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/south",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "south",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the cardinal direction opposite north, toward the right when facing east",
+          "formal_hindi": {
+            "devanagari": "दक्षिण",
+            "transliteration_simple": "dakshin",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दक्षिण दिशा",
+              "transliteration_simple": "dakshin disha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दक्खिन",
+              "roman": "dakkhin",
+              "kind": "everyday",
+              "note": "Common colloquial pronunciation in northern speech."
+            },
+            {
+              "devanagari": "जनूब",
+              "roman": "janub",
+              "kind": "everyday",
+              "note": "Borrowed from Persian-Arabic usage, heard in some regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सूर्य पूर्व से उठकर दक्षिण की ओर बढ़ता है।",
+            "hindi_transliteration_simple": "surya poorv se uthkar dakshin ki or badhta hai.",
+            "english": "The sun rises in the east and moves toward the south."
+          },
+          "usage_note": "The standard formal term for the direction; also used adjectivally before nouns such as region names."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the southern part of a country or region",
+          "formal_hindi": {
+            "devanagari": "दक्षिण",
+            "transliteration_simple": "dakshin",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दक्षिण भाग",
+              "transliteration_simple": "dakshin bhag",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "दक्खिन",
+              "roman": "dakkhin",
+              "kind": "everyday",
+              "note": "Everyday spoken form when referring to a region."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस देश के दक्षिण में घने वन हैं।",
+            "hindi_transliteration_simple": "is desh ke dakshin mein ghane van hain.",
+            "english": "The south of this country has dense forests."
+          },
+          "usage_note": "Used with a possessive or region name to mean the southern area."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "34B5F8F695D62633CFAB3C7B3C",
+  "headword": "contract",
+  "headword_norm": "contract",
+  "tier": 1,
+  "freq_rank": 1177,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "411E7A6A44E5C9EAC4C7675AC1",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dd98702a94f8a15452882791c3645532f63f74b7aef8475e7f2151446238c9d1",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:44:04.352Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:contract#s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/contract",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "contract",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a formal agreement between two or more parties, usually written and legally binding",
+          "formal_hindi": {
+            "devanagari": "अनुबंध",
+            "transliteration_simple": "anubandh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संविदा",
+              "transliteration_simple": "sanvida",
+              "gender": "f"
+            },
+            {
+              "devanagari": "इक़रारनामा",
+              "transliteration_simple": "iqrarnama",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कॉन्ट्रैक्ट",
+              "roman": "contract",
+              "kind": "english_loan",
+              "note": "Widely used in urban and business speech."
+            },
+            {
+              "devanagari": "ठेका",
+              "roman": "theka",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for a work contract."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों पक्षों ने अनुबंध पर हस्ताक्षर किए।",
+            "hindi_transliteration_simple": "dono pakshon ne anubandh par hastakshar kiye.",
+            "english": "Both parties signed the contract."
+          },
+          "usage_note": "Standard formal term for a legal or business agreement; संविदा is common in legal and official writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the written document recording such an agreement",
+          "formal_hindi": {
+            "devanagari": "अनुबंध-पत्र",
+            "transliteration_simple": "anubandh-patr",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "क़रारनामा",
+              "transliteration_simple": "qararnama",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कागज़ात",
+              "roman": "kagzat",
+              "kind": "everyday",
+              "note": "Used loosely in speech for contract papers."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अनुबंध-पत्र की एक प्रति अपने पास रखी।",
+            "hindi_transliteration_simple": "usne anubandh-patr ki ek prati apne paas rakhi.",
+            "english": "He kept a copy of the contract document with himself."
+          },
+          "usage_note": "Used when referring specifically to the paper document rather than the agreement itself."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a job or work order given for a fixed period, often on a temporary basis",
+          "formal_hindi": {
+            "devanagari": "ठेका",
+            "transliteration_simple": "theka",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "इजारा",
+              "transliteration_simple": "ijara",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कॉन्ट्रैक्ट",
+              "roman": "contract",
+              "kind": "english_loan",
+              "note": "Common in workplace and construction contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मज़दूरों को ठेके पर काम मिला।",
+            "hindi_transliteration_simple": "mazdooron ko theke par kaam mila.",
+            "english": "The workers got work on contract."
+          },
+          "usage_note": "Everyday sense for temporary or fixed-term work arrangements; ठेका is the natural spoken term."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}

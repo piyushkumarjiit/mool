@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "BAE9D66A988A8FD339C6DCA394",
+  "headword": "shipping",
+  "headword_norm": "shipping",
+  "tier": 1,
+  "freq_rank": 2852,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "80F2F863FAB119BB481EF6E8BD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "2aacf55b52ec75215dbf6edf4ef770b82dff9604c1cfa8ad730775de2b118ab6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:48:29.810Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:shipping#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/shipping",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "shipping",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the transport of goods by sea, air, or land carrier",
+          "formal_hindi": {
+            "devanagari": "जहाज़रानी",
+            "transliteration_simple": "jahazrani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिवहन",
+              "transliteration_simple": "parivahan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शिपिंग",
+              "roman": "shipping",
+              "kind": "english_loan",
+              "note": "Common in business and e-commerce contexts."
+            },
+            {
+              "devanagari": "ढुलाई",
+              "roman": "dhulai",
+              "kind": "everyday",
+              "note": "Everyday word for carrying goods from place to place."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बंदरगाह पर माल की जहाज़रानी तेज़ी से हो रही है।",
+            "hindi_transliteration_simple": "bandargah par maal ki jahazrani tezi se ho rahi hai.",
+            "english": "The shipping of goods at the port is proceeding quickly."
+          },
+          "usage_note": "Standard formal term for the transport of goods, especially by sea; परिवहन is a broader transport term."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the charge paid for sending a package or item",
+          "formal_hindi": {
+            "devanagari": "डाक व्यय",
+            "transliteration_simple": "daak vyay",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रेषण शुल्क",
+              "transliteration_simple": "preshan shulk",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शिपिंग चार्ज",
+              "roman": "shipping charge",
+              "kind": "english_loan",
+              "note": "Frequent in online shopping and courier billing."
+            },
+            {
+              "devanagari": "भेजने का खर्च",
+              "roman": "bhejne ka kharch",
+              "kind": "everyday",
+              "note": "Plain spoken phrase for the cost of sending something."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस पार्सल का डाक व्यय बहुत कम है।",
+            "hindi_transliteration_simple": "is parcel ka daak vyay bahut kam hai.",
+            "english": "The shipping cost for this parcel is very low."
+          },
+          "usage_note": "Used for the amount charged to send a parcel or package; प्रेषण शुल्क is a more general dispatch-fee term."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "2DD85B1AEFA28615C6C761DE58",
+  "headword": "kid",
+  "headword_norm": "kid",
+  "tier": 1,
+  "freq_rank": 503,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "6B5FE0FB870CAC3432C743FFFD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6037fb4ac51b9e7e7923e5a21526fcdf65335c3b5ad91995d4c82d8283dee9d5",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:56.693Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:kid#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/kid",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "kid",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a child or young person",
+          "formal_hindi": {
+            "devanagari": "बच्चा",
+            "transliteration_simple": "bachcha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अल्पवयस्क",
+              "transliteration_simple": "alpvayask",
+              "gender": "m"
+            },
+            {
+              "devanagari": "नन्हा-मुन्ना",
+              "transliteration_simple": "nanha-munna",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बच्ची",
+              "roman": "bachchi",
+              "kind": "everyday",
+              "note": "Used for a girl child."
+            },
+            {
+              "devanagari": "किड",
+              "roman": "kid",
+              "kind": "english_loan",
+              "note": "Occasional in urban informal speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह बच्चा बगीचे में खेल रहा है।",
+            "hindi_transliteration_simple": "vah bachcha bageeche mein khel raha hai.",
+            "english": "That child is playing in the garden."
+          },
+          "usage_note": "बच्चा is the neutral everyday word; अल्पवयस्क is more formal and often used in official contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "one's son or daughter, regardless of age",
+          "formal_hindi": {
+            "devanagari": "संतान",
+            "transliteration_simple": "santan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बालक",
+              "transliteration_simple": "balak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "औलाद",
+              "roman": "aulaad",
+              "kind": "everyday",
+              "note": "Common in colloquial speech for one's children."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माता-पिता अपनी संतान की भलाई चाहते हैं।",
+            "hindi_transliteration_simple": "mata-pita apni santan ki bhalai chahte hain.",
+            "english": "Parents wish for the well-being of their children."
+          },
+          "usage_note": "संतान is the standard formal term for offspring; बालक is more specific to a male child."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

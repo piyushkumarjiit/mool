@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "entry_id": "BB33326BDAA699DC88C2A505A5",
+  "headword": "track",
+  "headword_norm": "track",
+  "tier": 1,
+  "freq_rank": 994,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0455C7D0F98DDF57823DCA7338",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "cf3cb7932cece0275c6f939be7d95f6fab0f05a0b3dfcbab9caa936ec92fd7fa",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:09:06.886Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:track#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/track",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "track",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a pair of rails on which trains run",
+          "formal_hindi": {
+            "devanagari": "पटरी",
+            "transliteration_simple": "patri",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रेल पटरी",
+              "transliteration_simple": "rel patri",
+              "gender": "f"
+            },
+            {
+              "devanagari": "रेल पथ",
+              "transliteration_simple": "rel path",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्रैक",
+              "roman": "track",
+              "kind": "english_loan",
+              "note": "Common in railway announcements and urban speech."
+            },
+            {
+              "devanagari": "लाइन",
+              "roman": "line",
+              "kind": "english_loan",
+              "note": "Everyday spoken word for a railway line."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मालगाड़ी पटरी पर धीरे-धीरे चल रही थी।",
+            "hindi_transliteration_simple": "malgadi patri par dheere-dheere chal rahi thi.",
+            "english": "The goods train was moving slowly along the track."
+          },
+          "usage_note": "Standard everyday term for railway rails; 'पटरी' is the natural formal choice."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a rough path or trail made by people or animals walking",
+          "formal_hindi": {
+            "devanagari": "पगडंडी",
+            "transliteration_simple": "pagdandi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "रास्ता",
+              "roman": "raasta",
+              "kind": "everyday",
+              "note": "General spoken word for a path or way."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव तक जाने वाली पगडंडी बहुत संकरी है।",
+            "hindi_transliteration_simple": "gaanv tak jaane vaali pagdandi bahut sankari hai.",
+            "english": "The footpath leading to the village is very narrow."
+          },
+          "usage_note": "Used for a narrow beaten path; 'पगडंडी' is the standard formal term."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a mark or line left by something moving over a surface",
+          "formal_hindi": {
+            "devanagari": "निशान",
+            "transliteration_simple": "nishan",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चिह्न",
+              "transliteration_simple": "chihn",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ट्रैक",
+              "roman": "track",
+              "kind": "english_loan",
+              "note": "Used in phrases like 'ट्रैक पर रखना' for keeping a record."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बर्फ पर पैरों के निशान साफ दिख रहे थे।",
+            "hindi_transliteration_simple": "barf par pairon ke nishan saaf dikh rahe the.",
+            "english": "The footprints on the snow were clearly visible."
+          },
+          "usage_note": "General term for a visible mark or trace left behind."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

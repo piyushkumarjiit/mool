@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "BEE47013E57B30ACE419A316BA",
+  "headword": "associate",
+  "headword_norm": "associate",
+  "tier": 1,
+  "freq_rank": 1317,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "5DA103C5F79E2F321A7BE2023E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6c001e79752cdd0a33e7e5b546fa31225ee33fe0f785f9359b64705aaff202e7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:14:32.174Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:associate#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/associate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "associate",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a person who works with or is connected to another, often in a junior or supporting role",
+          "formal_hindi": {
+            "devanagari": "सहचर",
+            "transliteration_simple": "sahchar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "साथी",
+              "transliteration_simple": "saathi",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अनुचर",
+              "transliteration_simple": "anuchar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "असोसिएट",
+              "roman": "associate",
+              "kind": "english_loan",
+              "note": "Common in workplace and business contexts."
+            },
+            {
+              "devanagari": "हमजोली",
+              "roman": "hamjoli",
+              "kind": "everyday",
+              "note": "Familiar spoken term for a close companion or partner."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह कंपनी में वरिष्ठ अधिकारी का सहचर है।",
+            "hindi_transliteration_simple": "vah kampani mein varshishth adhikari ka sahchar hai.",
+            "english": "He is an associate of the senior officer in the company."
+          },
+          "usage_note": "Used for a colleague, partner, or junior collaborator; साथी is more general and everyday."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to connect or bring together in the mind or in a relationship",
+          "formal_hindi": {
+            "devanagari": "जोड़ना",
+            "transliteration_simple": "jodna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संबद्ध करना",
+              "transliteration_simple": "sambaddh karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जोड़ियाँ बनाना",
+              "roman": "jodiyan banana",
+              "kind": "everyday",
+              "note": "Spoken phrasing for linking things or people together."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हम अक्सर नई जानकारी को पुराने अनुभव से जोड़ते हैं।",
+            "hindi_transliteration_simple": "ham aksar nayi jankari ko purane anubhav se jodte hain.",
+            "english": "We often associate new information with past experience."
+          },
+          "usage_note": "In the mental-connection sense, जोड़ना is the natural formal verb; संबद्ध करना is more formal."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

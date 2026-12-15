@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "74D66AAC5F0956FD0D92ABA671",
+  "headword": "point",
+  "headword_norm": "point",
+  "tier": 1,
+  "freq_rank": 249,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "84EF171089A6B1A437004720EF",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "5a02a681d56e46987840d06dff031f6e38f9d55be22bf70c85a1cb5d9c32046e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:52:51.500Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:point#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/point",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "point",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a small dot or mark",
+          "formal_hindi": {
+            "devanagari": "बिंदु",
+            "transliteration_simple": "bindu",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नुक़्ता",
+              "transliteration_simple": "nuqta",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पॉइंट",
+              "roman": "point",
+              "kind": "english_loan",
+              "note": "Common in speech, especially for scores and decimal points."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कागज़ पर एक छोटा बिंदु बनाओ।",
+            "hindi_transliteration_simple": "kaagaz par ek chhota bindu banao.",
+            "english": "Make a small dot on the paper."
+          },
+          "usage_note": "Standard term for a dot or point in geometry and general writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a full stop or terminal punctuation mark",
+          "formal_hindi": {
+            "devanagari": "पूर्ण विराम",
+            "transliteration_simple": "purna viram",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पूर्णविराम",
+              "transliteration_simple": "purnaviram",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फुल स्टॉप",
+              "roman": "full stop",
+              "kind": "english_loan",
+              "note": "Common in spoken and informal writing contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वाक्य के अंत में पूर्ण विराम लगाओ।",
+            "hindi_transliteration_simple": "vaakya ke ant mein purna viram lagao.",
+            "english": "Put a full stop at the end of the sentence."
+          },
+          "usage_note": "Standard punctuation term; पूर्ण विराम is the usual formal form."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a decimal point, especially when reading numbers aloud",
+          "formal_hindi": {
+            "devanagari": "दशमलव",
+            "transliteration_simple": "dashamlav",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पॉइंट",
+              "roman": "point",
+              "kind": "english_loan",
+              "note": "Very common when reading decimal numbers aloud."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "तीन दशमलव पाँच लिखो।",
+            "hindi_transliteration_simple": "teen dashamlav paanch likho.",
+            "english": "Write three point five."
+          },
+          "usage_note": "दशमलव is the standard formal term for the decimal point in numbers."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "54732D0F88A9A0A33AE041A9CB",
+  "headword": "ship",
+  "headword_norm": "ship",
+  "tier": 1,
+  "freq_rank": 1215,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "0B3CE8D61DD0834144B70457F0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d3f96992ed6b35734359d9a640ebcf6d59db97f94b3a0270bbcd21d4e406b11a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:12:33.985Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:ship#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/ship",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "ship",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large vessel that carries people or goods across water",
+          "formal_hindi": {
+            "devanagari": "जहाज़",
+            "transliteration_simple": "jahaz",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जलपोत",
+              "transliteration_simple": "jalpot",
+              "gender": "m"
+            },
+            {
+              "devanagari": "समुद्री पोत",
+              "transliteration_simple": "samudri pot",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "शिप",
+              "roman": "ship",
+              "kind": "english_loan",
+              "note": "Common in shipping and logistics contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बंदरगाह पर एक बड़ा जहाज़ खड़ा था।",
+            "hindi_transliteration_simple": "bandargah par ek bada jahaz khada tha.",
+            "english": "A large ship was anchored at the port."
+          },
+          "usage_note": "The everyday standard noun for a sea-going vessel; जलपोत and समुद्री पोत are more formal or official."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to send goods or an item to a destination",
+          "formal_hindi": {
+            "devanagari": "भेजना",
+            "transliteration_simple": "bhejna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रवाना करना",
+              "transliteration_simple": "ravana karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पठाना",
+              "roman": "pathana",
+              "kind": "everyday",
+              "note": "Formal or literary in tone, used for sending items."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी ने सामान ग्राहक को भेज दिया।",
+            "hindi_transliteration_simple": "company ne saman grahak ko bhej diya.",
+            "english": "The company shipped the goods to the customer."
+          },
+          "usage_note": "In everyday Hindi, भेजना is the natural verb for sending goods; the English verb 'ship' is often rendered this way rather than with a loanword."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

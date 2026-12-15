@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "9781BE990D5D71A40DC528F923",
+  "headword": "continue",
+  "headword_norm": "continue",
+  "tier": 1,
+  "freq_rank": 828,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "393BBDF9AB41B12325F3987DA2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "65ef316fcaa5f00332b503980e905aca1be7888ab3d002e8e688fd6e420326ce",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:02:50.425Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:continue#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/continue",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "continue",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to keep doing an activity without stopping",
+          "formal_hindi": {
+            "devanagari": "जारी रखना",
+            "transliteration_simple": "jaari rakhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आगे बढ़ना",
+              "transliteration_simple": "aage badhna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चालू रखना",
+              "roman": "chaalu rakhna",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi for keeping something going."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपना काम जारी रखा।",
+            "hindi_transliteration_simple": "usne apna kaam jaari rakha.",
+            "english": "He continued his work."
+          },
+          "usage_note": "Standard formal term for carrying on an activity."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to stay in a particular state or condition",
+          "formal_hindi": {
+            "devanagari": "बने रहना",
+            "transliteration_simple": "bane rahna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कायम रहना",
+              "transliteration_simple": "kaayam rahna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चलना",
+              "roman": "chalna",
+              "kind": "everyday",
+              "note": "Used in everyday speech for things carrying on."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "मौसम ठंडा बना रहा।",
+            "hindi_transliteration_simple": "mausam thanda bana raha.",
+            "english": "The weather continued to be cold."
+          },
+          "usage_note": "Used for remaining in a state or condition."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

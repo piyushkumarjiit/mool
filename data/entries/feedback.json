@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "5EAF3F4463400E59C664B1A856",
+  "headword": "feedback",
+  "headword_norm": "feedback",
+  "tier": 1,
+  "freq_rank": 4078,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CF0E91BE9A24B25EB7055AD3AE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d9f364b3c3e0bd545c750cebc7cd4cf405b387da574dc15635e0390d62bfe831",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:02.856Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:feedback#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/feedback",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "feedback",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "comments or criticism about how well something has been done, used to improve it",
+          "formal_hindi": {
+            "devanagari": "प्रतिक्रिया",
+            "transliteration_simple": "pratikriya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रति-उत्तर",
+              "transliteration_simple": "prati-uttar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फीडबैक",
+              "roman": "feedback",
+              "kind": "english_loan",
+              "note": "Extremely common in offices, schools, and online forms."
+            },
+            {
+              "devanagari": "राय",
+              "roman": "raay",
+              "kind": "everyday",
+              "note": "General everyday word for an opinion or response."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "शिक्षक ने विद्यार्थियों से पाठ पर प्रतिक्रिया माँगी।",
+            "hindi_transliteration_simple": "shikshak ne vidyarthiyon se paath par pratikriya maangi.",
+            "english": "The teacher asked the students for feedback on the lesson."
+          },
+          "usage_note": "Standard formal term for evaluative comments; the loanword फीडबैक is equally common in speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a return of part of a system's output to its input to control or adjust it",
+          "formal_hindi": {
+            "devanagari": "प्रतिक्रिया",
+            "transliteration_simple": "pratikriya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "फीडबैक",
+              "roman": "feedback",
+              "kind": "english_loan",
+              "note": "Common in technical and engineering contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यंत्र में प्रतिक्रिया के कारण ध्वनि नियंत्रित रहती है।",
+            "hindi_transliteration_simple": "yantr mein pratikriya ke karan dhvani niyantrit rahti hai.",
+            "english": "In the device, the sound stays controlled because of feedback."
+          },
+          "usage_note": "Used for control-loop feedback in electronics and engineering; the same formal term as sense 1."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "entry_id": "F78636F352202CF18E0816BC34",
+  "headword": "century",
+  "headword_norm": "century",
+  "tier": 1,
+  "freq_rank": 972,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F90B9FC50E04527CA120C32C8E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "32c453af83152dbca802effd0249e6183bdc35d6450a4d637ec42b23cf94afd6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:45.005Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:century#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/century",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "century",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a period of one hundred consecutive years",
+          "formal_hindi": {
+            "devanagari": "शताब्दी",
+            "transliteration_simple": "shatabdi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सदी",
+              "transliteration_simple": "sadi",
+              "gender": "f"
+            },
+            {
+              "devanagari": "शतक",
+              "transliteration_simple": "shatak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सेंचुरी",
+              "roman": "century",
+              "kind": "english_loan",
+              "note": "Common in cricket scores and casual speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बीसवीं शताब्दी में विज्ञान ने बहुत प्रगति की।",
+            "hindi_transliteration_simple": "beesvin shatabdi mein vigyan ne bahut pragati ki.",
+            "english": "Science made great progress in the twentieth century."
+          },
+          "usage_note": "शताब्दी is the standard formal term for a hundred-year period; सदी is equally common in speech and writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a score of one hundred runs in cricket",
+          "formal_hindi": {
+            "devanagari": "शतक",
+            "transliteration_simple": "shatak",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सेंचुरी",
+              "roman": "century",
+              "kind": "english_loan",
+              "note": "Widely used in cricket commentary and conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उस बल्लेबाज ने मैच में अपना पहला शतक बनाया।",
+            "hindi_transliteration_simple": "us ballebaz ne match mein apna pehla shatak banaya.",
+            "english": "That batsman scored his first century in the match."
+          },
+          "usage_note": "In cricket, शतक is the standard Hindi term for a hundred runs; सेंचुरी is the common spoken loanword."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

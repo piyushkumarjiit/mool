@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "entry_id": "25D9E98BBD5181F38890C2C1B8",
+  "headword": "voicemail",
+  "headword_norm": "voicemail",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "008B277F8C91EB74CD725DBDFD",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "099a28ff5dc5d2206fc43159b3eb8826389f505c72102fd21740c5c984c5d95a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:49:56.159Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:voicemail#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/voicemail",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "voicemail",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a telephone system that records and stores spoken messages for later listening",
+          "formal_hindi": {
+            "devanagari": "वाइसमेल",
+            "transliteration_simple": "vaismel",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वाइस मेल",
+              "transliteration_simple": "vais mel",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसने फोन पर वाइसमेल की सुविधा चालू कर दी।",
+            "hindi_transliteration_simple": "usne fon par vaismel ki suvidha chaalu kar di.",
+            "english": "He turned on the voicemail facility on his phone."
+          },
+          "usage_note": "Established naturalized loanword used for the phone messaging service; the spaced spelling is also common."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a single recorded spoken message left on such a system",
+          "formal_hindi": {
+            "devanagari": "वाइसमेल",
+            "transliteration_simple": "vaismel",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वाइस मेल",
+              "transliteration_simple": "vais mel",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "मैंने उसके लिए एक वाइसमेल छोड़ा।",
+            "hindi_transliteration_simple": "maine uske liye ek vaismel chhoda.",
+            "english": "I left a voicemail for him."
+          },
+          "usage_note": "Same term covers both the service and an individual recorded message."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

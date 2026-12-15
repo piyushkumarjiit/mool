@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "F46E8F132CA2BF976C76C22C0B",
+  "headword": "safe",
+  "headword_norm": "safe",
+  "tier": 1,
+  "freq_rank": 877,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "B02FBF76ECF8416EDB829817BE",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "10a89e7b4b37f7d34a7925a95b425a940c9bef590e730735dd6a7330dd78c431",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:03:42.715Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:safe#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/safe",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "safe",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adjective",
+          "english_gloss": "not in danger; free from harm or risk",
+          "formal_hindi": {
+            "devanagari": "सुरक्षित",
+            "transliteration_simple": "surakshit",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निरापद",
+              "transliteration_simple": "nirapad",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "सेफ",
+              "roman": "safe",
+              "kind": "english_loan",
+              "note": "Common in casual urban speech, especially in phrases like 'safe hai'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे अब घर पर सुरक्षित हैं।",
+            "hindi_transliteration_simple": "bachche ab ghar par surakshit hain.",
+            "english": "The children are now safe at home."
+          },
+          "usage_note": "Standard everyday adjective for being out of danger; 'निरापद' is a more formal literary alternative."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a strong metal box or cupboard for keeping valuables locked",
+          "formal_hindi": {
+            "devanagari": "तिजोरी",
+            "transliteration_simple": "tijori",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "सेफ",
+              "roman": "safe",
+              "kind": "english_loan",
+              "note": "Used in banks and offices for the locked metal strongbox."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने गहने तिजोरी में रख दिए।",
+            "hindi_transliteration_simple": "usne gehne tijori mein rakh diye.",
+            "english": "She put the jewelry in the safe."
+          },
+          "usage_note": "The everyday Hindi noun for a strongbox or safe; 'तिजौरी' is a rare spelling variant."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

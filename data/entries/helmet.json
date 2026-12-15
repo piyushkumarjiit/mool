@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "entry_id": "4712A9E6A64BD7FC5C827DF1E1",
+  "headword": "helmet",
+  "headword_norm": "helmet",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4C47566817CA0A21FA56A6DF4F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "905976d9c7646d6504024b4d45cbd77ec85ecef4ecc1139319bd475e1e9c869e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:36.955Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:helmet#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/helmet",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "helmet",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a hard protective covering worn on the head, especially by riders or workers",
+          "formal_hindi": {
+            "devanagari": "शिरस्त्राण",
+            "transliteration_simple": "shirastran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शिरस्त्र",
+              "transliteration_simple": "shirastra",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हेलमेट",
+              "roman": "helmet",
+              "kind": "english_loan",
+              "note": "The everyday spoken word across most of India."
+            },
+            {
+              "devanagari": "झिलम",
+              "roman": "jhilam",
+              "kind": "everyday",
+              "note": "Older colloquial term, still heard in some regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुपहिया वाहन चलाते समय शिरस्त्राण पहनना अनिवार्य है।",
+            "hindi_transliteration_simple": "duphahiya vahan chalate samay shirastran pahanna anivarya hai.",
+            "english": "Wearing a helmet while riding a two-wheeler is mandatory."
+          },
+          "usage_note": "शिरस्त्राण is the standard formal term; हेलमेट dominates everyday speech."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

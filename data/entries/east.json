@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "DFD49B12C1518B4179462ECF5C",
+  "headword": "east",
+  "headword_norm": "east",
+  "tier": 1,
+  "freq_rank": 676,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "23DF94D9A7D3D118EEBE3B02B0",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "74287def939fb0b8b718675a610ddb3ec8ce9d85da204535d901f861e208fc58",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:00:04.151Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:east#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/east",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "east",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the direction toward the point where the sun rises",
+          "formal_hindi": {
+            "devanagari": "पूर्व",
+            "transliteration_simple": "poorv",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पूर्व दिशा",
+              "transliteration_simple": "poorv disha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पूरब",
+              "roman": "poorab",
+              "kind": "everyday",
+              "note": "Very common in everyday speech."
+            },
+            {
+              "devanagari": "ईस्ट",
+              "roman": "east",
+              "kind": "english_loan",
+              "note": "Common in urban and informal contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सूरज पूर्व दिशा से निकलता है।",
+            "hindi_transliteration_simple": "sooraj poorv disha se nikalta hai.",
+            "english": "The sun rises from the east."
+          },
+          "usage_note": "Standard term for the cardinal direction; पूरब is the common spoken variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the eastern part of a country or region",
+          "formal_hindi": {
+            "devanagari": "पूर्व",
+            "transliteration_simple": "poorv",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पूर्वी भाग",
+              "transliteration_simple": "poorvee bhaag",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पूरब",
+              "roman": "poorab",
+              "kind": "everyday",
+              "note": "Common in everyday speech for the eastern side."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "देश के पूर्व में बहुत वर्षा होती है।",
+            "hindi_transliteration_simple": "desh ke poorv mein bahut varsha hotee hai.",
+            "english": "There is heavy rainfall in the east of the country."
+          },
+          "usage_note": "Used with a possessive or region name to mean the eastern part."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adjective",
+          "english_gloss": "situated in or facing the east",
+          "formal_hindi": {
+            "devanagari": "पूर्वी",
+            "transliteration_simple": "poorvee",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "पूरबी",
+              "roman": "poorabee",
+              "kind": "everyday",
+              "note": "Common spoken adjective form."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "पूर्वी द्वार पर सुबह धूप आती है।",
+            "hindi_transliteration_simple": "poorvee dvaar par subah dhoop aatee hai.",
+            "english": "Morning sunlight comes through the east door."
+          },
+          "usage_note": "Attributive adjective used before nouns such as door, side, or coast."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

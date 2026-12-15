@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "entry_id": "AFE6E68FA3EF6D418DE5521764",
+  "headword": "understand",
+  "headword_norm": "understand",
+  "tier": 1,
+  "freq_rank": 403,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BA6F3D1A750CB14EBBADDFFAA3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3348fac7372953a9f1149f336531d0be13570e625a0d9140e2d5b2f3c33dfbfe",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:20.438Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:understand#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/understand",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "understand",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to grasp the meaning of something said, written, or shown",
+          "formal_hindi": {
+            "devanagari": "समझना",
+            "transliteration_simple": "samajhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "कृपया धीरे बोलिए, मैं आपकी बात समझना चाहता हूँ।",
+            "hindi_transliteration_simple": "kripya dheere boliye, main aapki baat samajhna chahta hoon.",
+            "english": "Please speak slowly; I want to understand what you are saying."
+          },
+          "usage_note": "The standard verb for comprehending speech, text, or a situation; it takes the object directly without a postposition."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to be thoroughly familiar with something and able to handle it properly",
+          "formal_hindi": {
+            "devanagari": "समझना",
+            "transliteration_simple": "samajhna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "जानना",
+              "roman": "jaanna",
+              "kind": "everyday",
+              "note": "Common spoken alternative when familiarity or knowledge of a subject is meant."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "वह अपने काम को अच्छी तरह समझता है।",
+            "hindi_transliteration_simple": "vah apne kaam ko achhi tarah samajhta hai.",
+            "english": "He understands his work well."
+          },
+          "usage_note": "Used for practical familiarity with a job, subject, or person's nature rather than simple comprehension of words."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

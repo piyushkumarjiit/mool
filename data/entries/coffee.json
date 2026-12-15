@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "3B4D12BAD93EA94B677F9A45A2",
+  "headword": "coffee",
+  "headword_norm": "coffee",
+  "tier": 1,
+  "freq_rank": 1406,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9C74E4AD55F7A6A7383A80C86B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "53e33b5e133d170476e7d4082774410efaae383dcc51340fbfe7d67299f6d406",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:43:53.606Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:coffee#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/coffee",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "coffee",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a hot drink made from roasted and ground coffee beans",
+          "formal_hindi": {
+            "devanagari": "कॉफ़ी",
+            "transliteration_simple": "kofi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "काफ़ी",
+              "transliteration_simple": "kafi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कहवा",
+              "roman": "kahva",
+              "kind": "everyday",
+              "note": "Older everyday word, still common in some regions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सुबह की गर्म कॉफ़ी मुझे ताज़गी देती है।",
+            "hindi_transliteration_simple": "subah ki garm kofi mujhe taazgi deti hai.",
+            "english": "Hot coffee in the morning refreshes me."
+          },
+          "usage_note": "The standard everyday term for the drink; the spelling with nuqta is common in formal writing."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the roasted seeds of the coffee plant, used to make the drink",
+          "formal_hindi": {
+            "devanagari": "कॉफ़ी बीज",
+            "transliteration_simple": "kofi beej",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "कॉफ़ी दाना",
+              "roman": "kofi daana",
+              "kind": "everyday",
+              "note": "Common spoken phrase for coffee beans."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुकानदार ने ताज़े कॉफ़ी बीज तौले।",
+            "hindi_transliteration_simple": "dukandaar ne taaze kofi beej taule.",
+            "english": "The shopkeeper weighed fresh coffee beans."
+          },
+          "usage_note": "Used when referring to the beans themselves rather than the prepared drink."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

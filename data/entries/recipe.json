@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "entry_id": "4DA09E95CC55D8607B7222DC29",
+  "headword": "recipe",
+  "headword_norm": "recipe",
+  "tier": 1,
+  "freq_rank": 4797,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "F54AE574987AAD13470B5332B8",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "45ce811b91289dfb869f450ce15db13cf3f026e58e13cfb565ed904747f8108f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:47:51.544Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:recipe#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/recipe",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "recipe",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a set of instructions for preparing a particular dish",
+          "formal_hindi": {
+            "devanagari": "व्यंजन-विधि",
+            "transliteration_simple": "vyanjan-vidhi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पाक-विधि",
+              "transliteration_simple": "paak-vidhi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रेसिपी",
+              "roman": "recipe",
+              "kind": "english_loan",
+              "note": "Common in urban speech and on cooking websites."
+            },
+            {
+              "devanagari": "विधि",
+              "roman": "vidhi",
+              "kind": "everyday",
+              "note": "Used loosely for a cooking method or procedure."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "माँ ने मिठाई की व्यंजन-विधि कॉपी में लिखी।",
+            "hindi_transliteration_simple": "maa ne mithai ki vyanjan-vidhi copy mein likhi.",
+            "english": "Mother wrote the recipe for the sweet in a notebook."
+          },
+          "usage_note": "Standard formal term for a cooking recipe; पाक-विधि is a close formal variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a written instruction from a doctor for a medicine",
+          "formal_hindi": {
+            "devanagari": "नुस्ख़ा",
+            "transliteration_simple": "nuskha",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नुसख़ा",
+              "transliteration_simple": "nuskha",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "पर्ची",
+              "roman": "parchi",
+              "kind": "everyday",
+              "note": "Everyday word for a doctor's slip or prescription."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चिकित्सक ने बुखार का नुस्ख़ा लिखा।",
+            "hindi_transliteration_simple": "chikitsak ne bukhar ka nuskha likha.",
+            "english": "The doctor wrote a prescription for the fever."
+          },
+          "usage_note": "Common formal word for a medical prescription; पर्ची is the everyday spoken equivalent."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

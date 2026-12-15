@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "entry_id": "C8805121F0BFECD67E324AFFEA",
+  "headword": "response",
+  "headword_norm": "response",
+  "tier": 1,
+  "freq_rank": 961,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "010A28DCD8E04843EC8051534B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "b8309261a550088bbc63843f6d93c6770a73e6a3fed7c0a379c83d1b50f7236f",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:08:32.352Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:response#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/response",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "response",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "an answer or reply given to a question, request, or statement",
+          "formal_hindi": {
+            "devanagari": "उत्तर",
+            "transliteration_simple": "uttar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "जवाब",
+              "transliteration_simple": "javab",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रतिक्रिया",
+              "roman": "pratikriya",
+              "kind": "everyday",
+              "note": "Common in spoken and written Hindi, especially for a reaction or reply."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने मेरे प्रश्न का उत्तर तुरंत दिया।",
+            "hindi_transliteration_simple": "usne mere prashn ka uttar turant diya.",
+            "english": "He gave an answer to my question immediately."
+          },
+          "usage_note": "Standard formal term for an answer or reply in general contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a reaction or reply to an event, action, or stimulus",
+          "formal_hindi": {
+            "devanagari": "प्रतिक्रिया",
+            "transliteration_simple": "pratikriya",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "उत्तर",
+              "roman": "uttar",
+              "kind": "everyday",
+              "note": "Often used for a direct reply rather than a general reaction."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "नई नीति पर लोगों की प्रतिक्रिया सकारात्मक रही।",
+            "hindi_transliteration_simple": "nai niti par logon ki pratikriya sakaratmak rahi.",
+            "english": "People's response to the new policy was positive."
+          },
+          "usage_note": "Used for reactions to events, policies, or stimuli; distinct from a simple verbal answer."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

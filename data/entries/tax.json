@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "B575D41171EA8B2779C59FC170",
+  "headword": "tax",
+  "headword_norm": "tax",
+  "tier": 1,
+  "freq_rank": 724,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E35275C182538DFFCEB87A0D86",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dd1e60246c99de5ec718586f7f9a7a219b86ef4d8b2aa78544733b13ea63af1d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:48:46.651Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tax#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tax",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tax",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a compulsory payment levied by a government on income, goods, or property to fund public services",
+          "formal_hindi": {
+            "devanagari": "कर",
+            "transliteration_simple": "kar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "ख़िराज़",
+              "transliteration_simple": "khiraaz",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टैक्स",
+              "roman": "tax",
+              "kind": "english_loan",
+              "note": "Very common in urban and informal speech."
+            },
+            {
+              "devanagari": "उगाही",
+              "roman": "ugahi",
+              "kind": "everyday",
+              "note": "Commonly used for the collection of dues or levies."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने आय पर नया कर लगाया।",
+            "hindi_transliteration_simple": "sarkar ne aay par naya kar lagaya.",
+            "english": "The government imposed a new tax on income."
+          },
+          "usage_note": "Standard formal term for a government levy; 'टैक्स' is the everyday spoken loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to impose and collect a tax from a person or company",
+          "formal_hindi": {
+            "devanagari": "कर लगाना",
+            "transliteration_simple": "kar lagana",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "टैक्स लगाना",
+              "roman": "tax lagana",
+              "kind": "english_loan",
+              "note": "Common in informal and business speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने व्यापारियों पर कर लगाया।",
+            "hindi_transliteration_simple": "sarkar ne vyapariyon par kar lagaya.",
+            "english": "The government taxed the traders."
+          },
+          "usage_note": "Expressed as a verb phrase with 'लगाना' rather than a single verb."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "33066491F210731ED2A9594722",
+  "headword": "store",
+  "headword_norm": "store",
+  "tier": 1,
+  "freq_rank": 991,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "CA7C9ACF1DA4E40C130ED07586",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "52534adc51713499ee90a86d5505e67506d2c02139d40beba12ad67c681710b4",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:09:01.853Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:store#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/store",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "store",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a shop or retail outlet where goods are sold to customers",
+          "formal_hindi": {
+            "devanagari": "दुकान",
+            "transliteration_simple": "dukaan",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भंडार",
+              "transliteration_simple": "bhandar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टोर",
+              "roman": "store",
+              "kind": "english_loan",
+              "note": "Common in urban speech, especially for branded shops."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "हमने बाजार में एक नई दुकान देखी।",
+            "hindi_transliteration_simple": "hamne bazaar mein ek nayi dukaan dekhi.",
+            "english": "We saw a new shop in the market."
+          },
+          "usage_note": "The everyday Hindi word for a retail shop; 'स्टोर' is a common urban loanword."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a place or building where goods are kept in bulk, such as a warehouse",
+          "formal_hindi": {
+            "devanagari": "गोदाम",
+            "transliteration_simple": "godaam",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भंडारण स्थान",
+              "transliteration_simple": "bhandaran sthaan",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "भंडार",
+              "roman": "bhandar",
+              "kind": "everyday",
+              "note": "Common for a stockroom or grain store."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अनाज को सुरक्षित रखने के लिए गोदाम बनाया गया।",
+            "hindi_transliteration_simple": "anaaj ko surakshit rakhne ke liye godaam banaya gaya.",
+            "english": "A warehouse was built to keep the grain safe."
+          },
+          "usage_note": "Standard term for a bulk storage building; 'भंडार' is also widely used."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a quantity of something kept in reserve for future use",
+          "formal_hindi": {
+            "devanagari": "भंडार",
+            "transliteration_simple": "bhandar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संचय",
+              "transliteration_simple": "sanchay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टॉक",
+              "roman": "stock",
+              "kind": "english_loan",
+              "note": "Common in business and shop talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सर्दियों के लिए उसने अनाज का भंडार जमा किया।",
+            "hindi_transliteration_simple": "sardiyon ke liye usne anaaj ka bhandar jama kiya.",
+            "english": "He gathered a store of grain for the winter."
+          },
+          "usage_note": "Used for a reserve or stock of goods kept for later use."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

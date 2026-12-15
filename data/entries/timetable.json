@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "entry_id": "6F9C9134B5B8BFDC8D80FDE3A5",
+  "headword": "timetable",
+  "headword_norm": "timetable",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "4E764CC5296E4BFE2BF8F854CC",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d63946fe804a6ae15206dd21abe3cf4527c471e08a20578edb7982874c4cfde2",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:48:54.074Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:timetable#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/timetable",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "timetable",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a chart or list showing the times at which classes, trains, or other events take place",
+          "formal_hindi": {
+            "devanagari": "समय-सारणी",
+            "transliteration_simple": "samay-saarani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समय-तालिका",
+              "transliteration_simple": "samay-taalika",
+              "gender": "f"
+            },
+            {
+              "devanagari": "कार्यक्रम सूची",
+              "transliteration_simple": "kaaryakram soochi",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टाइमटेबल",
+              "roman": "timetable",
+              "kind": "english_loan",
+              "note": "Very common in schools and offices."
+            },
+            {
+              "devanagari": "शेड्यूल",
+              "roman": "schedule",
+              "kind": "english_loan",
+              "note": "Common in urban and workplace speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "विद्यालय की समय-सारणी दीवार पर टँगी है।",
+            "hindi_transliteration_simple": "vidyalay ki samay-saarani deewar par tangi hai.",
+            "english": "The school timetable is hanging on the wall."
+          },
+          "usage_note": "Standard formal term for a schedule of classes, trains, or events."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a printed list of train or bus arrival and departure times",
+          "formal_hindi": {
+            "devanagari": "समय-सारणी",
+            "transliteration_simple": "samay-saarani",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "समय-तालिका",
+              "transliteration_simple": "samay-taalika",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टाइमटेबल",
+              "roman": "timetable",
+              "kind": "english_loan",
+              "note": "Common at railway stations and bus stands."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रेलवे की समय-सारणी देखकर उसने गाड़ी का समय पता किया।",
+            "hindi_transliteration_simple": "railway ki samay-saarani dekhkar usne gaadi ka samay pata kiya.",
+            "english": "He checked the railway timetable to find the train time."
+          },
+          "usage_note": "Used for transport schedules; the same formal term covers both senses."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

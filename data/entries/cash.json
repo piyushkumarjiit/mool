@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "entry_id": "66532AB05151B5FC12B3DD4282",
+  "headword": "cash",
+  "headword_norm": "cash",
+  "tier": 1,
+  "freq_rank": 1225,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "281610D0A519F6A08584E17705",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "dad924e94a75d7bae30c58cff52e92b711cbb04e83f4445b516c7d7ab45d962e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:43:37.728Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:cash#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/cash",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "cash",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "money in the form of notes and coins, as opposed to cheques or electronic payments",
+          "formal_hindi": {
+            "devanagari": "नकद",
+            "transliteration_simple": "nakad",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "नकदी",
+              "transliteration_simple": "nakadi",
+              "gender": "f"
+            },
+            {
+              "devanagari": "रोकड़",
+              "transliteration_simple": "rokad",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कैश",
+              "roman": "cash",
+              "kind": "english_loan",
+              "note": "Widely used in shops, banking and business talk."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दुकानदार ने कहा कि वह केवल नकद लेता है।",
+            "hindi_transliteration_simple": "dukandar ne kaha ki vah keval nakad leta hai.",
+            "english": "The shopkeeper said that he accepts only cash."
+          },
+          "usage_note": "The standard formal term for physical money; 'नकदी' and 'रोकड़' are common alternatives in business and accounting contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "money that is immediately available, as distinct from invested or tied-up assets",
+          "formal_hindi": {
+            "devanagari": "नकदी",
+            "transliteration_simple": "nakadi",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रोकड़",
+              "transliteration_simple": "rokad",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कैश",
+              "roman": "cash",
+              "kind": "english_loan",
+              "note": "Common in finance and business discussions."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कंपनी के पास पर्याप्त नकदी नहीं है।",
+            "hindi_transliteration_simple": "kampani ke paas paryapt nakadi nahin hai.",
+            "english": "The company does not have enough cash on hand."
+          },
+          "usage_note": "Used for liquid funds available at once, especially in accounting and finance."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

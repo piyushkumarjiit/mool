@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "entry_id": "D1E1CCC9BC05F8729DCA52CF28",
+  "headword": "lawyer",
+  "headword_norm": "lawyer",
+  "tier": 1,
+  "freq_rank": 2108,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "48C2BA57FFA2C4DF9C2C01187E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3db5f611b954857261ba4dd656c4266c354f0162010d58ae0835a60c023cb403",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:46:15.786Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:lawyer#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/lawyer",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "lawyer",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a professional qualified to give legal advice and represent clients in legal matters",
+          "formal_hindi": {
+            "devanagari": "वकील",
+            "transliteration_simple": "vakil",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधिवक्ता",
+              "transliteration_simple": "adhivakta",
+              "gender": "m"
+            },
+            {
+              "devanagari": "कानूनविद",
+              "transliteration_simple": "kanunvid",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "एडवोकेट",
+              "roman": "advocate",
+              "kind": "english_loan",
+              "note": "Common in urban and court contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने मामले के लिए एक अनुभवी वकील नियुक्त किया।",
+            "hindi_transliteration_simple": "usne apne maamle ke liye ek anubhavi vakil niyukt kiya.",
+            "english": "He appointed an experienced lawyer for his case."
+          },
+          "usage_note": "The most common everyday Hindi term for a legal professional; अधिवक्ता is the more formal register."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

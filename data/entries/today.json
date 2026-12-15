@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "ACFC24B8A8ADA9BD51B7F60D2C",
+  "headword": "today",
+  "headword_norm": "today",
+  "tier": 1,
+  "freq_rank": 242,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BFF8E8B5BC8C27CBD93485ED01",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "1005019cdd752555be8c2b351431622b0fe262fd33e1554789b5e3de5a193b12",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:52:45.138Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:today#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/today",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "today",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "adverb",
+          "english_gloss": "on the present day or date",
+          "formal_hindi": {
+            "devanagari": "आज",
+            "transliteration_simple": "aaj",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अद्य",
+              "transliteration_simple": "adya",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "आज मौसम बहुत सुहावना है।",
+            "hindi_transliteration_simple": "aaj mausam bahut suhavana hai.",
+            "english": "The weather is very pleasant today."
+          },
+          "usage_note": "The everyday and standard word for the present day; 'अद्य' is a formal literary variant."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the present day or date",
+          "formal_hindi": {
+            "devanagari": "आज",
+            "transliteration_simple": "aaj",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "आज का दिन हमारे लिए विशेष है।",
+            "hindi_transliteration_simple": "aaj ka din hamare liye vishesh hai.",
+            "english": "Today is a special day for us."
+          },
+          "usage_note": "Used as a noun in phrases like 'आज का दिन' (today's day)."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "adverb",
+          "english_gloss": "in the present era; nowadays",
+          "formal_hindi": {
+            "devanagari": "आजकल",
+            "transliteration_simple": "aajkal",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आज-कल",
+              "transliteration_simple": "aaj-kal",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "इन दिनों",
+              "roman": "in dinon",
+              "kind": "everyday",
+              "note": "Common spoken phrase for 'these days'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "आजकल लोग अधिक समय भ्रमण पर बिताते हैं।",
+            "hindi_transliteration_simple": "aajkal log adhik samay bhraman par bitate hain.",
+            "english": "Nowadays people spend more time traveling."
+          },
+          "usage_note": "Standard term for the current period; 'इन दिनों' is a common everyday alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

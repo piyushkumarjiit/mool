@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "1E16E23A3C261F1BBC2002466A",
+  "headword": "hair",
+  "headword_norm": "hair",
+  "tier": 1,
+  "freq_rank": 839,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "C059DE081239AD451D039EF42B",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "d9f5fbf0d8fd987dc1eb1d35d1ad845a4629d83c4f7b0c56dfbe4a5f996ef67a",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:03:09.573Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hair#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/hair",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "hair",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a single fine strand growing from the skin of a person or animal",
+          "formal_hindi": {
+            "devanagari": "रोम",
+            "transliteration_simple": "rom",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बाल",
+              "transliteration_simple": "baal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रोंआँ",
+              "roman": "ronaan",
+              "kind": "everyday",
+              "note": "Common in everyday speech for a single body hair."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसकी बाँह पर एक लंबा रोम दिखाई दिया।",
+            "hindi_transliteration_simple": "uski baanh par ek lamba rom dikhai diya.",
+            "english": "A long hair was visible on his arm."
+          },
+          "usage_note": "रोम is the standard formal term for an individual hair strand on the body; बाल is also standard and more common for head hair."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the mass of hair growing on a person's head",
+          "formal_hindi": {
+            "devanagari": "केश",
+            "transliteration_simple": "kesh",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बाल",
+              "transliteration_simple": "baal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "चूल",
+              "roman": "chool",
+              "kind": "everyday",
+              "note": "Everyday word for the hair on the head, especially in northern usage."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उसने अपने केशों को ध्यान से कंघी किया।",
+            "hindi_transliteration_simple": "usne apne keshon ko dhyan se kanghi kiya.",
+            "english": "She carefully combed her hair."
+          },
+          "usage_note": "केश is a formal literary term for head hair; बाल is the neutral everyday standard."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "the natural covering of hair on an animal's body",
+          "formal_hindi": {
+            "devanagari": "रोम",
+            "transliteration_simple": "rom",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बाल",
+              "transliteration_simple": "baal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "रोंआँ",
+              "roman": "ronaan",
+              "kind": "everyday",
+              "note": "Common spoken term for animal hair or fur."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "भेड़ के शरीर पर घना रोम होता है।",
+            "hindi_transliteration_simple": "bhed ke sharir par ghana rom hota hai.",
+            "english": "A sheep has thick hair on its body."
+          },
+          "usage_note": "रोम is the standard formal term for animal hair or fur; बाल is also acceptable in general use."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

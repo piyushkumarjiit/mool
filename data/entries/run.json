@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "entry_id": "7D3D6477D18513761BEB7DD2F7",
+  "headword": "run",
+  "headword_norm": "run",
+  "tier": 1,
+  "freq_rank": 291,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "33266357EF351AAA43E043D752",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "6424da49af8a3eb34feca5b503dad152b000d811db1e2ea1158afaef59f9d234",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:53:28.854Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:run#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/run",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "run",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to move quickly on foot, faster than walking",
+          "formal_hindi": {
+            "devanagari": "दौड़ना",
+            "transliteration_simple": "daudna",
+            "gender": null
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "भागना",
+              "roman": "bhagna",
+              "kind": "everyday",
+              "note": "Common in speech, often implying fleeing or hurrying."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चे मैदान में तेज़ी से दौड़ रहे हैं।",
+            "hindi_transliteration_simple": "bachche maidan mein tezi se daud rahe hain.",
+            "english": "The children are running fast in the field."
+          },
+          "usage_note": "Standard verb for running as physical movement; भागना is the everyday alternative with a stronger sense of haste or escape."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to operate or function, as a machine or system",
+          "formal_hindi": {
+            "devanagari": "चलना",
+            "transliteration_simple": "chalna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "काम करना",
+              "transliteration_simple": "kaam karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "यह पंखा बिजली से चलता है।",
+            "hindi_transliteration_simple": "yah pankha bijli se chalta hai.",
+            "english": "This fan runs on electricity."
+          },
+          "usage_note": "Used for machines, vehicles, and systems functioning; चलना is the most natural formal choice."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to manage or be in charge of a business or organization",
+          "formal_hindi": {
+            "devanagari": "चलाना",
+            "transliteration_simple": "chalana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "संचालन करना",
+              "transliteration_simple": "sanchaalan karna",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "वह अपना छोटा व्यवसाय चलाता है।",
+            "hindi_transliteration_simple": "vah apna chhota vyavsay chalata hai.",
+            "english": "He runs his own small business."
+          },
+          "usage_note": "Transitive use for managing a shop, business, or institution; संचालन करना is more formal and administrative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+  },
+  "revision_history": []
+}

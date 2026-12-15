@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "entry_id": "C5E5D13E2D386B70381C6889B4",
+  "headword": "gas",
+  "headword_norm": "gas",
+  "tier": 1,
+  "freq_rank": 1012,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "041B31991F2F39AE3739C49503",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "116c79b441f78c843400c7402596949c49fb471daa04bd01f57de8a013d3ed5d",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:45:22.630Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:gas#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/gas",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "gas",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a substance in a state between liquid and solid that spreads to fill any container",
+          "formal_hindi": {
+            "devanagari": "गैस",
+            "transliteration_simple": "gais",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "हवा में कई गैसें मिली हुई हैं।",
+            "hindi_transliteration_simple": "hava mein kai gaisein mili hui hain.",
+            "english": "Several gases are mixed in the air."
+          },
+          "usage_note": "Naturalized loanword used for the physical state of matter; standard in science and everyday speech."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a flammable gas used as fuel for cooking or heating",
+          "formal_hindi": {
+            "devanagari": "गैस",
+            "transliteration_simple": "gais",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "एलपीजी",
+              "roman": "elpeeji",
+              "kind": "english_loan",
+              "note": "Commonly used for cooking gas cylinders."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "रसोई में खाना बनाने के लिए गैस का प्रयोग होता है।",
+            "hindi_transliteration_simple": "rasoi mein khana banane ke liye gais ka prayog hota hai.",
+            "english": "Gas is used for cooking in the kitchen."
+          },
+          "usage_note": "Refers to cooking or heating fuel; the abbreviation एलपीजी is widely heard for cylinder gas."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "entry_id": "30D30E51E9F8E69C936ABF01DE",
+  "headword": "suitcase",
+  "headword_norm": "suitcase",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "81BF96CA10247359B03A8DFB4F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "22523fbcc7d22d31518a67851adc5bf1e0f9c3e705334a47acfdce26b01fbe7c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:48:39.667Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:suitcase#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/suitcase",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "suitcase",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a large rectangular bag used for carrying clothes and other belongings while travelling",
+          "formal_hindi": {
+            "devanagari": "सूटकेस",
+            "transliteration_simple": "suitkes",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "अटैची",
+              "roman": "attachii",
+              "kind": "everyday",
+              "note": "Common everyday word for a hard-sided travelling case."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "यात्रा से पहले उसने सूटकेस में कपड़े रखे।",
+            "hindi_transliteration_simple": "yatra se pahle usne suitkes mein kapde rakhe.",
+            "english": "Before the journey, he put his clothes in the suitcase."
+          },
+          "usage_note": "Standard naturalized loanword for a travelling suitcase; अटैची is a common everyday alternative."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

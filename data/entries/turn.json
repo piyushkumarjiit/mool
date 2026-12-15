@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "B6DB8B0549255A81761F45D940",
+  "headword": "turn",
+  "headword_norm": "turn",
+  "tier": 1,
+  "freq_rank": 458,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "7BE7BA3A022875630DF9D0961F",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "7ca285f5ad4978cace07fd151874cc678c2d07feaff29037372102f5a15f5a3c",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:56:17.189Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:turn#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/turn",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "turn",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to rotate something or change its direction or orientation",
+          "formal_hindi": {
+            "devanagari": "घुमाना",
+            "transliteration_simple": "ghumaana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मोड़ना",
+              "transliteration_simple": "modna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "उलटना",
+              "roman": "ulatna",
+              "kind": "everyday",
+              "note": "Common in speech for turning something over or reversing it."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया पहिए को धीरे से घुमाइए।",
+            "hindi_transliteration_simple": "kripya pahiye ko dheere se ghumaaiye.",
+            "english": "Please turn the wheel slowly."
+          },
+          "usage_note": "Used for rotating an object or changing its orientation; 'मोड़ना' is common when bending or redirecting something."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to change one's direction of travel or movement",
+          "formal_hindi": {
+            "devanagari": "मुड़ना",
+            "transliteration_simple": "mudna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "दिशा बदलना",
+              "transliteration_simple": "disha badalna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मुड़ जाना",
+              "roman": "mud jaana",
+              "kind": "everyday",
+              "note": "Very common spoken form for taking a turn while walking or driving."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सड़क के अंत में बाईं ओर मुड़िए।",
+            "hindi_transliteration_simple": "sadak ke ant mein baayin or mudiye.",
+            "english": "Turn left at the end of the road."
+          },
+          "usage_note": "Standard for changing direction on foot, by vehicle, or in a route."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "an opportunity or allotted time to do something in sequence",
+          "formal_hindi": {
+            "devanagari": "बारी",
+            "transliteration_simple": "baari",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवसर",
+              "transliteration_simple": "avsar",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टर्न",
+              "roman": "turn",
+              "kind": "english_loan",
+              "note": "Common in games and queue contexts in urban speech."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अब खेल में मेरी बारी है।",
+            "hindi_transliteration_simple": "ab khel mein meri baari hai.",
+            "english": "Now it is my turn in the game."
+          },
+          "usage_note": "Everyday noun for one's turn in a game, queue, or sequence; 'अवसर' is broader and more formal."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "entry_id": "F2D4C793F5AC3FF381BDDABF5D",
+  "headword": "vaccine",
+  "headword_norm": "vaccine",
+  "tier": 1,
+  "freq_rank": null,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "9C23C2E2151C1C808058DB9F65",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "3fd10bd1963a619440ffe4d8dc142285969758b237bd2c7de7f0c3d23b7489c7",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:49:48.427Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:vaccine#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/vaccine",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "vaccine",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a substance given to stimulate the body's immune system to protect against a specific disease",
+          "formal_hindi": {
+            "devanagari": "टीका",
+            "transliteration_simple": "tika",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वैक्सीन",
+              "transliteration_simple": "vaksin",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "टीकाकरण",
+              "roman": "tikakaran",
+              "kind": "everyday",
+              "note": "Commonly used for the act of vaccination rather than the substance itself."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "बच्चों को खसरे से बचाने के लिए टीका लगाया जाता है।",
+            "hindi_transliteration_simple": "bachchon ko khasre se bachane ke liye tika lagaya jata hai.",
+            "english": "Children are given a vaccine to protect them from measles."
+          },
+          "usage_note": "टीका is the standard formal Hindi term; वैक्सीन is also widely accepted as a naturalized loanword."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

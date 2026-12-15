@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "entry_id": "6B18FBCF09DF27A39348EEACF8",
+  "headword": "difference",
+  "headword_norm": "difference",
+  "tier": 1,
+  "freq_rank": 1009,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "BDEA9D94723F45A8A8FB92681D",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "e8a6283b7d81c289b81ef8a319c432a9d602102bbebf060b2443586ed0b0ed2e",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:09:23.915Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:difference#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/difference",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "difference",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "the quality or state of being unlike something else",
+          "formal_hindi": {
+            "devanagari": "अंतर",
+            "transliteration_simple": "antar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "भिन्नता",
+              "transliteration_simple": "bhinnata",
+              "gender": "f"
+            },
+            {
+              "devanagari": "असमानता",
+              "transliteration_simple": "asamanta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़र्क़",
+              "roman": "fark",
+              "kind": "everyday",
+              "note": "Very common in everyday speech for a noticeable difference."
+            },
+            {
+              "devanagari": "डिफरेंस",
+              "roman": "difference",
+              "kind": "english_loan",
+              "note": "Common in urban and informal conversation."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दोनों योजनाओं में बहुत अंतर है।",
+            "hindi_transliteration_simple": "dono yojanaon mein bahut antar hai.",
+            "english": "There is a big difference between the two plans."
+          },
+          "usage_note": "The most standard and widely used formal term for difference in general contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the amount by which one number or quantity is greater than another",
+          "formal_hindi": {
+            "devanagari": "अंतर",
+            "transliteration_simple": "antar",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "घटान फल",
+              "transliteration_simple": "ghatan phal",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़र्क़",
+              "roman": "fark",
+              "kind": "everyday",
+              "note": "Used in everyday speech for the gap between two amounts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "दस और छह का अंतर चार है।",
+            "hindi_transliteration_simple": "das aur chhah ka antar char hai.",
+            "english": "The difference between ten and six is four."
+          },
+          "usage_note": "In arithmetic, अंतर is the natural formal term; घटान फल is a more technical alternative."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a disagreement or argument between people",
+          "formal_hindi": {
+            "devanagari": "मतभेद",
+            "transliteration_simple": "matbhed",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "असहमति",
+              "transliteration_simple": "asahmati",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़र्क़",
+              "roman": "fark",
+              "kind": "everyday",
+              "note": "Often used in speech for a dispute or falling-out."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "उन दोनों भाइयों में मतभेद हो गया है।",
+            "hindi_transliteration_simple": "un dono bhaiyon mein matbhed ho gaya hai.",
+            "english": "A disagreement has arisen between those two brothers."
+          },
+          "usage_note": "For personal or group disagreements, मतभेद is more precise than अंतर."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+  },
+  "revision_history": []
+}

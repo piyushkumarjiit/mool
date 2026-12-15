@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "entry_id": "94C114D97E81F4E9AAE8781570",
+  "headword": "class",
+  "headword_norm": "class",
+  "tier": 1,
+  "freq_rank": 406,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "758C153233937BC7629AFCD8D3",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "99eb874b7c01d286a75eecde4e28dab83c29eeb17b0ed0535b63cbec17fd5322",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:55:21.828Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:class#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/class",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "class",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a group of students taught together, or a period of teaching",
+          "formal_hindi": {
+            "devanagari": "कक्षा",
+            "transliteration_simple": "kaksha",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "क्लास",
+              "roman": "class",
+              "kind": "english_loan",
+              "note": "Very common in everyday speech for a school class or period."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कक्षा में तीस विद्यार्थी हैं।",
+            "hindi_transliteration_simple": "kaksha mein tees vidyarthi hain.",
+            "english": "There are thirty students in the class."
+          },
+          "usage_note": "Standard term for a school class or classroom group."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a category or division based on shared qualities",
+          "formal_hindi": {
+            "devanagari": "श्रेणी",
+            "transliteration_simple": "shreni",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वर्ग",
+              "transliteration_simple": "varg",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "कैटिगरी",
+              "roman": "category",
+              "kind": "english_loan",
+              "note": "Common in informal modern usage for a category."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस श्रेणी में केवल तीन वस्तुएँ हैं।",
+            "hindi_transliteration_simple": "is shreni mein keval teen vastuen hain.",
+            "english": "There are only three items in this category."
+          },
+          "usage_note": "Used for a general category or classification."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a social group ranked by wealth, occupation, or status",
+          "formal_hindi": {
+            "devanagari": "वर्ग",
+            "transliteration_simple": "varg",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "तबका",
+              "transliteration_simple": "tabka",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्लास",
+              "roman": "class",
+              "kind": "english_loan",
+              "note": "Common in urban speech for social class."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "समाज में विभिन्न वर्गों के लोग रहते हैं।",
+            "hindi_transliteration_simple": "samaj mein vibhinn vargon ke log rahte hain.",
+            "english": "People of different social classes live in society."
+          },
+          "usage_note": "Standard term for a social or economic class."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+  },
+  "revision_history": []
+}

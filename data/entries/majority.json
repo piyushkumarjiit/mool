@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "entry_id": "201B27F9147DBCF1F590101F93",
+  "headword": "majority",
+  "headword_norm": "majority",
+  "tier": 1,
+  "freq_rank": 1188,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "E344054133AD680FAE6ED1BA9E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "629d34b572246aea6c6d94385437565382edbb50f986feb6b5c4856be81378b6",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:12:02.651Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:majority#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/majority",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "majority",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "more than half of a group or total",
+          "formal_hindi": {
+            "devanagari": "बहुमत",
+            "transliteration_simple": "bahumat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अधिकांश",
+              "transliteration_simple": "adhikansh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "मैजोरिटी",
+              "roman": "majority",
+              "kind": "english_loan",
+              "note": "Common in informal speech and media."
+            },
+            {
+              "devanagari": "ज्यादा हिस्सा",
+              "roman": "jyada hissa",
+              "kind": "everyday",
+              "note": "Spoken phrasing for a larger share."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सभा में उपस्थित लोगों का बहुमत इस प्रस्ताव के पक्ष में था।",
+            "hindi_transliteration_simple": "sabha mein upasthit logon ka bahumat is prastav ke paksh mein tha.",
+            "english": "The majority of those present at the meeting was in favour of this proposal."
+          },
+          "usage_note": "Standard formal term for a majority share or greater part; also used in voting contexts."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "the winning margin in votes or seats over opponents",
+          "formal_hindi": {
+            "devanagari": "बहुमत",
+            "transliteration_simple": "bahumat",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [],
+          "also_heard": [
+            {
+              "devanagari": "मैजोरिटी",
+              "roman": "majority",
+              "kind": "english_loan",
+              "note": "Frequently used in election commentary."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "चुनाव में उस प्रत्याशी ने बड़े बहुमत से जीत हासिल की।",
+            "hindi_transliteration_simple": "chunav mein us pratyashi ne bade bahumat se jeet hasil ki.",
+            "english": "In the election, that candidate won by a large majority."
+          },
+          "usage_note": "Used for the margin by which a candidate or party defeats rivals."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+  },
+  "revision_history": []
+}

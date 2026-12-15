@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "entry_id": "3667898E103B93A52E3C30C2A1",
+  "headword": "lack",
+  "headword_norm": "lack",
+  "tier": 1,
+  "freq_rank": 1235,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "75544E4B36E3A4325F3840E4F2",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "28bc02625acc4322f66cb5f71cbef255545664f4f48dc2e2996b7665cc2aab89",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-15T00:12:56.496Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:lack#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/lack",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "lack",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "noun",
+          "english_gloss": "a shortage or absence of something needed or wanted",
+          "formal_hindi": {
+            "devanagari": "कमी",
+            "transliteration_simple": "kami",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अभाव",
+              "transliteration_simple": "abhav",
+              "gender": "m"
+            },
+            {
+              "devanagari": "दुर्लभता",
+              "transliteration_simple": "durlabhta",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "तंगी",
+              "roman": "tangi",
+              "kind": "everyday",
+              "note": "Common in spoken Hindi, especially for shortage of money or resources."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "गाँव में पानी की कमी बहुत बढ़ गई है।",
+            "hindi_transliteration_simple": "gaanv mein paani ki kami bahut badh gayi hai.",
+            "english": "The shortage of water in the village has increased a lot."
+          },
+          "usage_note": "The most common and neutral formal noun for a shortage or absence of something."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to be without or not have something",
+          "formal_hindi": {
+            "devanagari": "अभाव होना",
+            "transliteration_simple": "abhav hona",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कमी होना",
+              "transliteration_simple": "kami hona",
+              "gender": null
+            }
+          ],
+          "also_heard": [],
+          "example": {
+            "hindi_devanagari": "उसके पास धैर्य का अभाव है।",
+            "hindi_transliteration_simple": "uske paas dhairya ka abhav hai.",
+            "english": "He lacks patience."
+          },
+          "usage_note": "Hindi expresses this sense with a noun-plus-verb construction rather than a single verb."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+  },
+  "revision_history": []
+}

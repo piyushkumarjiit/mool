@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "entry_id": "69DB5E498A5DC1DFCA3159B472",
+  "headword": "tell",
+  "headword_norm": "tell",
+  "tier": 1,
+  "freq_rank": 251,
+  "is_archived": false,
+  "published_revision": {
+    "revision_id": "760DF02A7C4F7ECD0AD74BFF2E",
+    "revision_number": 1,
+    "parent_revision_id": null,
+    "content_sha256": "4a00b25b00a8ac2b853b69c3646da17ed2f3c8d8eccf9046065907ebffe82ccf",
+    "licence_spdx": "CC-BY-SA-4.0",
+    "author_type": "ai_seed",
+    "author_handle": null,
+    "author_model": "deepseek-v4.1-flash@draft-v3",
+    "reviewer_handle": null,
+    "self_approval_basis": null,
+    "review_notes": null,
+    "created_at": "2026-12-14T23:52:53.885Z",
+    "reviewed_at": null,
+    "provenance": [
+      {
+        "source_type": "ai_seed",
+        "source_ref": "deepseek-v4.1-flash@draft-v3",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:tell#s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "wiktionary_kaikki",
+        "source_ref": "https://en.wiktionary.org/wiki/tell",
+        "licence_spdx": "CC-BY-SA-4.0"
+      }
+    ],
+    "payload": {
+      "schema_version": 1,
+      "headword": "tell",
+      "senses": [
+        {
+          "sense_id": "s1",
+          "sense_order": 1,
+          "pos": "verb",
+          "english_gloss": "to give information or relate something to someone in speech or writing",
+          "formal_hindi": {
+            "devanagari": "बताना",
+            "transliteration_simple": "batana",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कहना",
+              "transliteration_simple": "kahna",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बोलना",
+              "roman": "bolna",
+              "kind": "everyday",
+              "note": "Common in casual speech for 'to say' or 'to tell'."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "कृपया मुझे सच बताइए।",
+            "hindi_transliteration_simple": "kripya mujhe sach bataiye.",
+            "english": "Please tell me the truth."
+          },
+          "usage_note": "The most general and neutral verb for conveying information."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "verb",
+          "english_gloss": "to distinguish or identify a difference between things",
+          "formal_hindi": {
+            "devanagari": "अंतर करना",
+            "transliteration_simple": "antar karna",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंतर बताना",
+              "transliteration_simple": "antar batana",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "फ़र्क़ करना",
+              "roman": "farq karna",
+              "kind": "everyday",
+              "note": "Common spoken phrase for making a distinction."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "क्या आप इन दोनों रंगों में अंतर कर सकते हैं?",
+            "hindi_transliteration_simple": "kya aap in donon rangon mein antar kar sakte hain?",
+            "english": "Can you tell the difference between these two colors?"
+          },
+          "usage_note": "Used for perceiving or pointing out a distinction, often with 'between'."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "verb",
+          "english_gloss": "to order or command someone to do something",
+          "formal_hindi": {
+            "devanagari": "आदेश देना",
+            "transliteration_simple": "aadesh dena",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "आज्ञा देना",
+              "transliteration_simple": "aagya dena",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "हुक्म देना",
+              "roman": "hukm dena",
+              "kind": "everyday",
+              "note": "Common in colloquial speech for giving an order."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "अधिकारी ने सैनिकों को आदेश दिया।",
+            "hindi_transliteration_simple": "adhikari ne sainikon ko aadesh diya.",
+            "english": "The officer told the soldiers to proceed."
+          },
+          "usage_note": "Formal and authoritative; in everyday speech 'tell' in this sense is often expressed with 'कहना'."
+        }
+      ]
+    },
+    "review_status": "ai_draft",
+    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+  },
+  "revision_history": []
+}
