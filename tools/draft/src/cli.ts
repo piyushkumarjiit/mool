@@ -127,11 +127,15 @@ export async function runCli(argv: string[]): Promise<DraftRunSummary> {
   if (allSeeds.length === 0) throw new Error("Provide --input <path> or --words <w1,w2,...>");
 
   const stoplist = loadStoplist(resolve(opts.stoplist));
-  const seeds = (
+  const sliced =
     opts.limit !== undefined
       ? allSeeds.slice(opts.offset, opts.offset + opts.limit)
-      : allSeeds.slice(opts.offset)
-  ).filter((s) => !stoplist.has(stopKey(s.headword)));
+      : allSeeds.slice(opts.offset);
+  const seeds = sliced.filter((s) => !stoplist.has(stopKey(s.headword)));
+  const stopped = sliced.filter((s) => stoplist.has(stopKey(s.headword)));
+  if (stopped.length) {
+    console.error(`skipped (editorial stoplist): ${stopped.map((s) => s.headword).join(", ")}`);
+  }
 
   const hints = opts.hints ? loadKaikkiHints(resolve(opts.hints)) : undefined;
   const officialHints = opts.officialHints

@@ -597,6 +597,10 @@ describe("@mool/draft", () => {
         '{"headword":"house","tier":2,"freq_rank":4383}',
       ].join("\n"),
     );
+    const errLines: string[] = [];
+    const errSpy = vi
+      .spyOn(console, "error")
+      .mockImplementation((line: string) => errLines.push(line));
     const s = await runCli([
       "--input",
       seedPath,
@@ -607,7 +611,9 @@ describe("@mool/draft", () => {
       "--out-dir",
       join(dir, "out"),
     ]);
+    errSpy.mockRestore();
     expect(s).toMatchObject({ total: 2, created: 2, failed: 0 });
+    expect(errLines).toEqual(["skipped (editorial stoplist): Bitch, lmao"]);
     expect(readdirSync(join(dir, "out")).sort()).toEqual(["book.json", "house.json"]);
 
     const customStop = join(dir, "stop.txt");
