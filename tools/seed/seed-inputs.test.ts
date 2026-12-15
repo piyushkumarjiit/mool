@@ -145,4 +145,34 @@ describe("seed inputs (PR 5a)", () => {
       ]),
     );
   });
+
+  it("validates stoplist-editorial.txt", () => {
+    const curated = new Set(loadWordList("curated-everyday-terms.txt"));
+    const fnStop = new Set(loadWordList("stoplist-function-words.txt"));
+    const editorial = loadWordList("stoplist-editorial.txt");
+
+    expect(editorial.length).toBeGreaterThanOrEqual(20);
+    expect(editorial.filter((w) => curated.has(w))).toEqual([]);
+    expect(editorial.filter((w) => fnStop.has(w))).toEqual([]);
+
+    expect(editorial).toEqual(
+      expect.arrayContaining([
+        "fuck",
+        "fucking",
+        "shit",
+        "non",
+        "pre",
+        "anti",
+        "sub",
+        "un",
+        "re",
+        "mis",
+        "lol",
+        "wanna",
+        "gonna",
+        "gotta",
+      ]),
+    );
+    expect(editorial).not.toContain("sex");
+  });
 });

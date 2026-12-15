@@ -494,6 +494,54 @@ describe("tools/seed", () => {
       expect(parseCliArgs([]).denylistPath).toBe(
         resolve("tools/seed/data/proper-name-denylist.txt"),
       );
+      expect(parseCliArgs([]).editorialStoplistPath).toBe(
+        resolve("tools/seed/stoplist-editorial.txt"),
+      );
+    } finally {
+      rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
+  it("drops editorial stoplist words (profanity, bound prefixes, informal slang) from Tier 1 and Tier 2 while keeping sex", () => {
+    const tmp = mkdtempSync(join(tmpdir(), "mool-seed-editorial-"));
+    try {
+      const editorial = parseWordList(
+        readFileSync(resolve(seedDir, "stoplist-editorial.txt"), "utf8"),
+      );
+      const kept = ["water", "sex", "post", "self", "table", "chair"];
+      const freq = [...editorial, ...kept];
+      const [wf, cur, stop] = ["wf.txt", "cur.txt", "stop.txt"].map((f) => join(tmp, f));
+      writeFileSync(wf!, freq.join("\n") + "\n");
+      writeFileSync(cur!, "");
+      writeFileSync(stop!, "the\n");
+
+      const outDir = join(tmp, "out");
+      runSeedCli({
+        ...parseCliArgs(["--wordfreq", wf!, "--curated", cur!, "--stoplist", stop!]),
+        outDir,
+        totalCount: 10,
+        tier1Count: 3,
+        writeAudit: false,
+      });
+
+      const entries = readFileSync(join(outDir, "seed-words-v1.jsonl"), "utf8")
+        .trim()
+        .split("\n")
+        .map((l) => JSON.parse(l) as { headword: string; tier: 1 | 2 });
+      const headwords = entries.map((e) => e.headword);
+      const editorialSet = new Set(editorial);
+      expect(headwords.filter((w) => editorialSet.has(w))).toEqual([]);
+      expect(headwords).toEqual(kept);
+      expect(entries.filter((e) => e.tier === 1).map((e) => e.headword)).toEqual([
+        "water",
+        "sex",
+        "post",
+      ]);
+      expect(entries.filter((e) => e.tier === 2).map((e) => e.headword)).toEqual([
+        "self",
+        "table",
+        "chair",
+      ]);
     } finally {
       rmSync(tmp, { recursive: true, force: true });
     }
