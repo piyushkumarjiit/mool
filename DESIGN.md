@@ -85,19 +85,22 @@ colors:
 
 ## Typography
 
-Mool pairs the OS system sans-serif for Latin UI copy with bundled **Noto Sans Devanagari** (`app/assets/fonts/NotoSansDevanagari-{Regular,SemiBold,Bold}.ttf`, SIL OFL 1.1) for all Hindi script, plus `monospace` for one-time invite codes.
+Mool pairs the OS system sans-serif for Latin UI copy with bundled **Noto Sans Devanagari** (`app/assets/fonts/NotoSansDevanagari-{Regular,SemiBold,Bold}.ttf`, SIL OFL 1.1) for all Hindi script, plus `monospace` for one-time invite codes. Two shipped surfaces render Devanagari in the system font instead (see the exceptions below).
 
 ### Devanagari Typography Rules
 
-- **Font family:** Always use `FONT_FAMILIES.regular` (`NotoSansDevanagari-Regular`), `FONT_FAMILIES.semiBold` (`NotoSansDevanagari-SemiBold`), or `FONT_FAMILIES.bold` (`NotoSansDevanagari-Bold`) from `app/src/theme/tokens.ts`.
-- **Line height for conjuncts & matras:** Always compute line height with `devanagariLineHeight(fontSize)` (`DEVANAGARI_LINE_HEIGHT_RATIO = 1.55`, rounded to 2 decimal places). The `1.55` ratio prevents clipping of upper matras (`ि`, `ी`, `ै`, `ो`), shirorekha, nukta, and vertically stacked conjuncts (e.g., `क्ष`, `त्र`, `ज्ञ`, `द्व`, `श्र`).
+- **Font family:** Dedicated Hindi `<Text>` elements use `FONT_FAMILIES.regular` (`NotoSansDevanagari-Regular`), `FONT_FAMILIES.semiBold` (`NotoSansDevanagari-SemiBold`), or `FONT_FAMILIES.bold` (`NotoSansDevanagari-Bold`) from `app/src/theme/tokens.ts`.
+- **Line height for conjuncts & matras:** Dedicated Hindi `<Text>` elements compute line height with `devanagariLineHeight(fontSize)` (`DEVANAGARI_LINE_HEIGHT_RATIO = 1.55`, rounded to 2 decimal places). The `1.55` ratio prevents clipping of upper matras (`ि`, `ी`, `ै`, `ो`), shirorekha, nukta, and vertically stacked conjuncts (e.g., `क्ष`, `त्र`, `ज्ञ`, `द्व`, `श्र`).
 - **Android font padding:** Set `includeFontPadding: true` on compact Devanagari list rows (`SavedRecentScreen`, `all-words`) so tall glyphs are never clipped by row bounds.
 - **Minimum Devanagari sizes:**
   - `28px` (`lineHeight: 43.4px`, SemiBold): Primary word answer (`WordScreen` formal Hindi) and Word of the Day (`SearchScreen`).
   - `20px` (`lineHeight: 31px`, SemiBold): Secondary translations (`WordScreen` "Also formal" and "Also heard").
   - `17px` (`lineHeight: 26.35px`, SemiBold): List row Hindi previews (`SearchScreen` results, `SavedRecentScreen`, `all-words`). Minimum size for general reading/list Devanagari.
-  - `15px` (`lineHeight: 23.25px`, Regular/SemiBold): Compact reviewer diff cells (`ReviewScreen`). **Absolute floor** for Devanagari in the app; never render Devanagari smaller than `15px`.
-- **Screen reader language:** Set `accessibilityLanguage="hi-IN"` on Devanagari `<Text>` elements.
+  - `15px` (`lineHeight: 23.25px`, system font, weight `400` before / `600` after): Compact reviewer diff cells (`ReviewScreen`). Smallest standalone Devanagari text element in the app.
+- **Approved exceptions (shipped as-is):**
+  - Reviewer diff cells (`ReviewScreen` `diffBefore` / `diffAfter`) show mixed-script field values at `15px` with `devanagariLineHeight(15)` but no `fontFamily` (system font) and no `accessibilityLanguage`.
+  - The Word of the Day card (`SearchScreen`) renders the inline also-heard word inside a `13px` `text2` system-font sentence ("The formal word for everyday …") with no Noto family and no Devanagari line height; the inline span sets `accessibilityLanguage="hi-IN"`.
+- **Screen reader language:** Set `accessibilityLanguage="hi-IN"` on dedicated Devanagari `<Text>` elements and inline Devanagari spans.
 
 ```yaml
 typography:
@@ -133,9 +136,9 @@ typography:
     fontWeight: 600
     lineHeight: 1.55
   hindi-diff:
-    fontFamily: NotoSansDevanagari-Regular
+    fontFamily: System
     fontSize: 15px
-    fontWeight: 400
+    fontWeight: 400 (before) / 600 (after)
     lineHeight: 1.55
   body-lg:
     fontFamily: System
@@ -287,12 +290,12 @@ components:
   - Set `accessibilityRole` (`button`, `header`, `tab`) and `accessibilityState` (`disabled`, `selected`) on interactive elements.
   - Provide `accessibilityLabel` on all icon-only buttons (`Back`, `Close`, `Clear search`, `Dismiss`).
   - Use `accessibilityLiveRegion="polite"` on dynamic errors, notices, toasts, and undo bars.
-  - Set `accessibilityViewIsModal` on modal bottom sheets and `accessibilityLanguage="hi-IN"` on Devanagari text.
+  - Set `accessibilityViewIsModal` on modal bottom sheets and `accessibilityLanguage="hi-IN"` on dedicated Devanagari text (reviewer diff cells excepted).
 
 ## Do's and Don'ts
 
 - Do pull all colors, fonts, spacing, and radii from `app/src/theme/tokens.ts` via `usePreferences().theme`; never hardcode hex values in screen components. The only approved literal color is the modal scrim (`rgba(0,0,0,0.45)`).
-- Do use `devanagariLineHeight(fontSize)` (`1.55` ratio) and `NotoSansDevanagari` for every Hindi string, and keep Devanagari at `>= 15px` (`>= 17px` in lists).
+- Do use `devanagariLineHeight(fontSize)` (`1.55` ratio) and `NotoSansDevanagari` for dedicated Hindi text, and keep it at `>= 15px` (`>= 17px` in lists); the reviewer diff cells and the inline Word of the Day sentence are the approved exceptions listed under Typography.
 - Do keep reader-facing Settings and Word screens calm and uncluttered (no promotional badges, no webviews, no unrequested icons on eyebrows).
 - Don't add a new theme, change palette hex values, or mix sharp and rounded corners in the same card group.
 - Don't distinguish expired vs. already-used vs. unknown invite codes in UI error copy.
