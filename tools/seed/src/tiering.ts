@@ -63,6 +63,8 @@ const NON_HEADWORD_TAGS = new Set([
   "acronym",
   "form-of",
   "letter",
+  "misspelling",
+  "pronunciation-spelling",
 ]);
 const NON_HEADWORD_TOPICS = new Set(["heraldry"]);
 const SYNONYM_OF_RE = /^Synonym of /;
@@ -176,6 +178,7 @@ interface RawKaikkiSense {
   tags?: string[];
   topics?: string[];
   form_of?: unknown[];
+  alt_of?: Array<{ word?: string }>;
 }
 
 interface RawKaikkiLine {
@@ -184,6 +187,21 @@ interface RawKaikkiLine {
   pos?: string;
   senses?: RawKaikkiSense[];
   translations?: Array<{ code?: string; lang_code?: string; word?: string }>;
+}
+
+function isExcludedAltOf(sense: RawKaikkiSense, norm: string): boolean {
+  const targets = sense.alt_of ?? [];
+  const isAltOf = targets.length > 0 || (sense.tags ?? []).includes("alt-of");
+  if (!isAltOf) return false;
+  if (targets.length === 0) return true;
+  return targets.every((alt) => {
+    const target = alt.word?.normalize("NFC").trim() ?? "";
+    if (!target || target.endsWith(".")) return true;
+    const firstToken = target.split(/\s+/)[0] ?? "";
+    const stripped = firstToken.replace(/\.+$/g, "");
+    if (stripped.toLowerCase() === norm) return true;
+    return target !== target.toLowerCase() && target !== "OK";
+  });
 }
 
 export function indexKaikki(
@@ -223,6 +241,7 @@ export function indexKaikki(
       const core =
         lexical &&
         !(sense.form_of?.length ?? 0) &&
+        !isExcludedAltOf(sense, norm) &&
         !tags.some((t) => NON_HEADWORD_TAGS.has(t)) &&
         !topics.some((t) => NON_HEADWORD_TOPICS.has(t)) &&
         !SYNONYM_OF_RE.test(first);

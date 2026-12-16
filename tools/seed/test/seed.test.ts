@@ -572,7 +572,7 @@ describe("tools/seed", () => {
     }
   });
 
-  it("admits common alt-of words while keeping proper-name denylist and non-core tags excluded", () => {
+  it("admits common alt-of spelling variants while excluding case-only, dotted, capitalised, and pronunciation-spelling alt-of forms", () => {
     const tmp = mkdtempSync(join(tmpdir(), "mool-seed-altof-"));
     try {
       const freq = [
@@ -583,10 +583,27 @@ describe("tools/seed", () => {
         "healthcare",
         "neighbor",
         "humor",
+        "november",
+        "indian",
+        "christian",
+        "christ",
+        "santa",
+        "charlie",
+        "liverpool",
+        "oxford",
+        "hamilton",
+        "philippine",
+        "nazi",
+        "albert",
+        "http",
+        "inc",
+        "dna",
+        "ceo",
+        "corp",
+        "fuckin",
         "washington",
         "india",
         "japan",
-        "dna",
         "water",
       ];
       const [wf, cur, stop, k] = ["wf.txt", "cur.txt", "stop.txt", "k.jsonl"].map((f) =>
@@ -681,10 +698,222 @@ describe("tools/seed", () => {
           ],
         },
         {
+          word: "november",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: [
+                "Alternative letter-case form of November from the NATO/ICAO Phonetic Alphabet.",
+              ],
+              tags: ["alt-of"],
+              alt_of: [{ word: "November from the NATO/ICAO Phonetic Alphabet" }],
+            },
+          ],
+        },
+        {
+          word: "indian",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Alternative letter-case form of Indian."],
+              tags: ["alt-of"],
+              alt_of: [{ word: "Indian" }],
+            },
+          ],
+        },
+        {
+          word: "christian",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Uncommon spelling of Christian."],
+              tags: ["alt-of", "uncommon"],
+              alt_of: [{ word: "Christian" }],
+            },
+          ],
+        },
+        {
+          word: "christ",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Alternative form of Christ."],
+              tags: ["alt-of", "alternative"],
+              alt_of: [{ word: "Christ" }],
+            },
+          ],
+        },
+        {
+          word: "santa",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Alternative letter-case form of Santa."],
+              tags: ["alt-of", "informal"],
+              alt_of: [{ word: "Santa" }],
+            },
+          ],
+        },
+        {
+          word: "charlie",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Alternative letter-case form of Charlie."],
+              tags: ["alt-of"],
+              alt_of: [{ word: "Charlie" }],
+            },
+          ],
+        },
+        {
+          word: "liverpool",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Alternative form of Liverpool."],
+              tags: ["alt-of", "alternative"],
+              alt_of: [{ word: "Liverpool" }],
+            },
+          ],
+        },
+        {
+          word: "oxford",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Alternative letter-case form of Oxford."],
+              tags: ["alt-of"],
+              alt_of: [{ word: "Oxford" }],
+            },
+          ],
+        },
+        {
+          word: "hamilton",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Alternative letter-case form of Hamilton."],
+              tags: ["alt-of"],
+              alt_of: [{ word: "Hamilton" }],
+            },
+          ],
+        },
+        {
+          word: "philippine",
+          lang_code: "en",
+          pos: "adj",
+          senses: [
+            {
+              glosses: ["Alternative spelling of Philippine."],
+              tags: ["alt-of", "alternative"],
+              alt_of: [{ word: "Philippine" }],
+            },
+          ],
+        },
+        {
+          word: "nazi",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Alternative form of Nazi."],
+              tags: ["alt-of", "alternative"],
+              alt_of: [{ word: "Nazi" }],
+            },
+          ],
+        },
+        {
+          word: "albert",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Alternative form of Albert."],
+              tags: ["alt-of", "alternative"],
+              alt_of: [{ word: "Albert" }],
+            },
+          ],
+        },
+        {
+          word: "http",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Alternative spelling of HTTP."],
+              tags: ["alt-of", "alternative"],
+              alt_of: [{ word: "HTTP" }],
+            },
+          ],
+        },
+        {
+          word: "inc",
+          lang_code: "en",
+          pos: "adj",
+          senses: [
+            {
+              glosses: ["Alternative spelling of Inc."],
+              tags: ["alt-of", "alternative"],
+              alt_of: [{ word: "Inc" }],
+            },
+          ],
+        },
+        {
           word: "dna",
           lang_code: "en",
           pos: "noun",
-          senses: [{ glosses: ["Initialism of deoxyribonucleic acid."], tags: ["initialism"] }],
+          senses: [
+            {
+              glosses: ["Alternative form of DNA."],
+              tags: ["alt-of", "alternative", "countable", "uncountable"],
+              alt_of: [{ word: "DNA" }],
+            },
+          ],
+        },
+        {
+          word: "ceo",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Alternative letter-case form of CEO."],
+              tags: ["alt-of"],
+              alt_of: [{ word: "CEO" }],
+            },
+          ],
+        },
+        {
+          word: "corp",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Alternative form of corp.."],
+              tags: ["alt-of", "alternative"],
+              alt_of: [{ word: "corp." }],
+            },
+          ],
+        },
+        {
+          word: "fuckin",
+          lang_code: "en",
+          pos: "adj",
+          senses: [
+            {
+              glosses: ["Pronunciation spelling of fucking."],
+              tags: ["alt-of", "colloquial", "pronunciation-spelling", "slang", "vulgar"],
+              alt_of: [{ word: "fucking" }],
+            },
+          ],
         },
         {
           word: "washington",
@@ -729,7 +958,7 @@ describe("tools/seed", () => {
         wordfreqPath: wf!,
         kaikkiPath: k!,
         outDir,
-        totalCount: 12,
+        totalCount: 30,
         tier1Count: 5,
         writeAudit: false,
         headwordFilter: true,
