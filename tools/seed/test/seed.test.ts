@@ -25,6 +25,16 @@ const manifest = JSON.parse(
 ) as SourcesManifest;
 const allowed = manifest.allowed_data_licences;
 
+function writeFixtureSources(dir: string): string {
+  const copy = JSON.parse(
+    readFileSync(resolve(seedDir, "sources.json"), "utf8"),
+  ) as SourcesManifest;
+  copy.sources.kaikki_en_wiktionary!.sha256 = null;
+  const path = join(dir, "sources.json");
+  writeFileSync(path, JSON.stringify(copy, null, 2));
+  return path;
+}
+
 describe("tools/seed", () => {
   it("accepts NGSL CC BY / CC BY-SA <= 4.0 and falls back to wordfreq otherwise", () => {
     const ccBy4 = "Creative Commons Attribution 4.0 International (CC BY 4.0)";
@@ -143,7 +153,7 @@ describe("tools/seed", () => {
         '{"word":"receipt","lang_code":"en","senses":[{"glosses":["Ack"]}],"translations":[{"lang_code":"hi","word":"रसीद"}]}\n',
       );
       const base = {
-        sourcesPath: resolve(seedDir, "sources.json"),
+        sourcesPath: writeFixtureSources(tmp),
         curatedPath: resolve(seedDir, "curated-everyday-terms.txt"),
         stoplistPath: resolve(seedDir, "stoplist-function-words.txt"),
         ngslPath: ngsl!,
@@ -371,7 +381,7 @@ describe("tools/seed", () => {
       writeFileSync(k!, kaikki.map((e) => JSON.stringify(e)).join("\n") + "\n");
       const outDir = join(tmp, "out");
       const res = runSeedCli({
-        sourcesPath: resolve(seedDir, "sources.json"),
+        sourcesPath: writeFixtureSources(tmp),
         curatedPath: cur!,
         stoplistPath: stop!,
         wordfreqPath: wf!,
@@ -402,7 +412,7 @@ describe("tools/seed", () => {
       expect(hints[2]?.glosses).toEqual(["A shrub of the genus Rosa, or its flower."]);
 
       const unfiltered = runSeedCli({
-        sourcesPath: resolve(seedDir, "sources.json"),
+        sourcesPath: writeFixtureSources(tmp),
         curatedPath: cur!,
         stoplistPath: stop!,
         wordfreqPath: wf!,
@@ -450,6 +460,20 @@ describe("tools/seed", () => {
         "jim",
         "victoria",
         "lee",
+        "japan",
+        "warren",
+        "english",
+        "carl",
+        "laura",
+        "nelson",
+        "steven",
+        "terry",
+        "anna",
+        "san",
+        "jean",
+        "dutch",
+        "greek",
+        "spanish",
       ];
       const freq = [...names, "rose", "may", "bill", "water"];
       const [wf, cur, stop, k] = ["wf.txt", "cur.txt", "stop.txt", "k.jsonl"].map((f) =>
@@ -472,7 +496,7 @@ describe("tools/seed", () => {
           .join("\n") + "\n",
       );
       const base = {
-        sourcesPath: resolve(seedDir, "sources.json"),
+        sourcesPath: writeFixtureSources(tmp),
         curatedPath: cur!,
         stoplistPath: stop!,
         denylistPath: resolve(seedDir, "data/proper-name-denylist.txt"),
@@ -542,6 +566,243 @@ describe("tools/seed", () => {
         "table",
         "chair",
       ]);
+    } finally {
+      rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
+  it("requires lowercase frequency use for tokens shadowed by a capitalised name entry", () => {
+    const tmp = mkdtempSync(join(tmpdir(), "mool-seed-lowercase-"));
+    try {
+      const lines = [
+        '{"headword":"Japan","rank":1,"pos":"noun"}',
+        '{"headword":"may","rank":2,"pos":"verb"}',
+        '{"headword":"rose","rank":3,"pos":"noun"}',
+        '{"headword":"bill","rank":4,"pos":"noun"}',
+      ];
+      const [wf, cur, stop, k] = ["wf.txt", "cur.txt", "stop.txt", "k.jsonl"].map((f) =>
+        join(tmp, f),
+      );
+      writeFileSync(wf!, lines.join("\n") + "\n");
+      writeFileSync(cur!, "");
+      writeFileSync(stop!, "the\n");
+      const kaikki = [
+        {
+          word: "Japan",
+          lang_code: "en",
+          pos: "name",
+          senses: [{ glosses: ["A country in East Asia."] }],
+        },
+        {
+          word: "japan",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["A hard black enamel varnish containing asphalt."] }],
+        },
+        {
+          word: "May",
+          lang_code: "en",
+          pos: "name",
+          senses: [{ glosses: ["The fifth month."] }],
+        },
+        {
+          word: "may",
+          lang_code: "en",
+          pos: "verb",
+          senses: [{ glosses: ["To have permission to."] }],
+        },
+        {
+          word: "Rose",
+          lang_code: "en",
+          pos: "name",
+          senses: [{ glosses: ["A female given name."] }],
+        },
+        {
+          word: "rose",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["A shrub of the genus Rosa, or its flower."] }],
+        },
+        {
+          word: "bill",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["A written list or inventory."] }],
+        },
+      ];
+      writeFileSync(k!, kaikki.map((e) => JSON.stringify(e)).join("\n") + "\n");
+      const sourcesPath = writeFixtureSources(tmp);
+      const base = {
+        sourcesPath,
+        curatedPath: cur!,
+        stoplistPath: stop!,
+        kaikkiPath: k!,
+        totalCount: 10,
+        tier1Count: 5,
+        writeAudit: false,
+        headwordFilter: true,
+      };
+      const outDir = join(tmp, "out");
+      runSeedCli({ ...base, wordfreqPath: wf!, outDir });
+      const seed = readFileSync(join(outDir, "seed-words-v1.jsonl"), "utf8")
+        .trim()
+        .split("\n")
+        .map((l) => (JSON.parse(l) as { headword: string }).headword);
+      expect(seed).toEqual(["may", "rose", "bill"]);
+      expect(parseFrequencyList(lines.join("\n") + "\n").map((i) => i.lowercase)).toEqual([
+        false,
+        true,
+        true,
+        true,
+      ]);
+
+      const wfLower = join(tmp, "wf-lower.txt");
+      writeFileSync(wfLower, ["japan", "may", "rose", "bill"].join("\n") + "\n");
+      const outLower = join(tmp, "out-lower");
+      runSeedCli({ ...base, wordfreqPath: wfLower, outDir: outLower });
+      const lowerSeed = readFileSync(join(outLower, "seed-words-v1.jsonl"), "utf8")
+        .trim()
+        .split("\n")
+        .map((l) => (JSON.parse(l) as { headword: string }).headword);
+      expect(lowerSeed).toEqual(["japan", "may", "rose", "bill"]);
+    } finally {
+      rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
+  it("treats alt-of, synonym-of, letter-case, NATO and abbreviation senses as non-core", () => {
+    const tmp = mkdtempSync(join(tmpdir(), "mool-seed-redirects-"));
+    try {
+      const freq = [
+        "favorite",
+        "elsewhere",
+        "okay",
+        "ok",
+        "november",
+        "washington",
+        "india",
+        "dna",
+        "water",
+      ];
+      const [wf, cur, stop, k] = ["wf.txt", "cur.txt", "stop.txt", "k.jsonl"].map((f) =>
+        join(tmp, f),
+      );
+      writeFileSync(wf!, freq.join("\n") + "\n");
+      writeFileSync(cur!, "");
+      writeFileSync(stop!, "the\n");
+      const kaikki = [
+        {
+          word: "favorite",
+          lang_code: "en",
+          pos: "adj",
+          senses: [
+            {
+              glosses: ["US standard spelling of favourite."],
+              tags: ["US", "alt-of", "standard"],
+              alt_of: [{ word: "favourite" }],
+            },
+          ],
+        },
+        {
+          word: "elsewhere",
+          lang_code: "en",
+          pos: "adv",
+          senses: [
+            {
+              glosses: ["Synonym of somewhere else: in, at, or to some other place."],
+              tags: ["not-comparable"],
+            },
+          ],
+        },
+        {
+          word: "okay",
+          lang_code: "en",
+          pos: "intj",
+          senses: [
+            {
+              glosses: ["Alternative spelling of OK."],
+              tags: ["alt-of", "alternative"],
+              alt_of: [{ word: "OK" }],
+            },
+          ],
+        },
+        {
+          word: "ok",
+          lang_code: "en",
+          pos: "adj",
+          senses: [
+            {
+              glosses: ["Alternative letter-case form of OK."],
+              tags: ["informal"],
+            },
+          ],
+        },
+        {
+          word: "november",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: [
+                "Alternative letter-case form of November from the NATO/ICAO Phonetic Alphabet.",
+              ],
+              tags: [],
+            },
+          ],
+        },
+        {
+          word: "dna",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Initialism of deoxyribonucleic acid."] }],
+        },
+        {
+          word: "washington",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Synonym of agawan base (a team game)"], tags: ["uncountable"] }],
+        },
+        {
+          word: "india",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: [
+                "Alternative letter-case form of India from the NATO/ICAO Phonetic Alphabet.",
+              ],
+              tags: ["alt-of"],
+              alt_of: [{ word: "India from the NATO/ICAO Phonetic Alphabet" }],
+            },
+          ],
+        },
+        {
+          word: "water",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["Clear liquid"] }],
+        },
+      ];
+      writeFileSync(k!, kaikki.map((e) => JSON.stringify(e)).join("\n") + "\n");
+      const outDir = join(tmp, "out");
+      const res = runSeedCli({
+        sourcesPath: writeFixtureSources(tmp),
+        curatedPath: cur!,
+        stoplistPath: stop!,
+        wordfreqPath: wf!,
+        kaikkiPath: k!,
+        outDir,
+        totalCount: 10,
+        tier1Count: 5,
+        writeAudit: false,
+        headwordFilter: true,
+      });
+      const seed = readFileSync(join(outDir, "seed-words-v1.jsonl"), "utf8")
+        .trim()
+        .split("\n")
+        .map((l) => (JSON.parse(l) as { headword: string }).headword);
+      expect(seed).toEqual(["water"]);
+      expect(res).toMatchObject({ totalWords: 1, kaikkiHints: 1 });
     } finally {
       rmSync(tmp, { recursive: true, force: true });
     }

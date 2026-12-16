@@ -4,6 +4,7 @@ export interface FrequencyItem {
   headword: string;
   rank: number;
   pos?: string | undefined;
+  lowercase?: boolean | undefined;
 }
 export interface SeedWordEntry {
   headword: string;
@@ -28,7 +29,7 @@ export interface BuildSeedOptions {
   branch: FrequencyBranch;
   totalCount?: number;
   tier1Count?: number;
-  isEligible?: (headword: string) => boolean;
+  isEligible?: (headword: string, item: FrequencyItem) => boolean;
 }
 export interface KaikkiWordData {
   glosses: Set<string>;
@@ -62,11 +63,16 @@ const NON_HEADWORD_TAGS = new Set([
   "initialism",
   "acronym",
   "form-of",
-  "alt-of",
   "letter",
+  "misspelling",
+  "pronunciation-spelling",
 ]);
 const NON_HEADWORD_TOPICS = new Set(["heraldry"]);
 const SYNONYM_OF_RE = /^Synonym of /;
+const LETTER_CASE_FORM_RE = /^Alternative letter-case form of /;
+const RADIOTELEPHONY_RE = /\b(?:NATO|ICAO|phonetic alphabet|spelling alphabet|radiotelephony)\b/i;
+const ABBREVIATION_GLOSS_RE =
+  /^(?:Abbreviation|Initialism|Acronym|Clipping|Contraction|Ellipsis|Short for)\b/i;
 const MINOR_SENSE_TAGS = new Set(["rare", "obsolete", "archaic", "dated"]);
 const ROMAN_NUMERAL_RE = /^[ivx]{2,}$/;
 const SHORT_WORD_MIN_CORE_SENSES = 12;
@@ -98,12 +104,13 @@ export function parseFrequencyList(raw: string): FrequencyItem[] {
   const items: FrequencyItem[] = [];
   for (let i = 0; i < entries.length; i++) {
     const e = entries[i];
-    const hw = normalizeHeadword(typeof e === "string" ? e : (e?.headword ?? e?.word ?? ""));
+    const rawHw = typeof e === "string" ? e : (e?.headword ?? e?.word ?? "");
+    const hw = normalizeHeadword(rawHw);
     if (!HEADWORD_RE.test(hw)) continue;
     const rank = typeof e === "object" && typeof e.rank === "number" ? e.rank : i + 1;
     const pos =
       typeof e === "object" && typeof e.pos === "string" ? e.pos.toLowerCase() : undefined;
-    items.push({ headword: hw, rank, pos });
+    items.push({ headword: hw, rank, pos, lowercase: rawHw.trim() === rawHw.trim().toLowerCase() });
   }
   return items.sort(
     (a, b) => a.rank - b.rank || (a.headword < b.headword ? -1 : a.headword > b.headword ? 1 : 0),
@@ -151,7 +158,7 @@ export function buildSeedList(options: BuildSeedOptions): SeedWordEntry[] {
     (i) =>
       !seen.has(i.headword) &&
       !stopSet.has(i.headword) &&
-      (options.isEligible?.(i.headword) ?? true),
+      (options.isEligible?.(i.headword, i) ?? true),
   );
   const deferred: FrequencyItem[] = [];
   for (const item of candidates) {
@@ -172,18 +179,28 @@ export function buildSeedList(options: BuildSeedOptions): SeedWordEntry[] {
   return [...tier1, ...tier2];
 }
 
+interface RawKaikkiSense {
+  glosses?: string[];
+  tags?: string[];
+  topics?: string[];
+  form_of?: unknown[];
+  alt_of?: Array<{ word?: string }>;
+}
+
 interface RawKaikkiLine {
   word?: string;
   lang_code?: string;
   pos?: string;
-  senses?: Array<{
-    glosses?: string[];
-    tags?: string[];
-    topics?: string[];
-    form_of?: unknown[];
-    alt_of?: unknown[];
-  }>;
+  senses?: RawKaikkiSense[];
   translations?: Array<{ code?: string; lang_code?: string; word?: string }>;
+}
+
+function normalizedWord(entry: RawKaikkiLine): string {
+  return entry.word?.normalize("NFC").trim() ?? "";
+}
+
+function firstSenseGloss(sense: RawKaikkiSense): string {
+  return (sense.glosses?.[0] ?? "").normalize("NFC").trim();
 }
 
 export function indexKaikki(
@@ -191,16 +208,23 @@ export function indexKaikki(
   kaikkiJsonl: string | Iterable<string>,
 ): Map<string, KaikkiWordData> {
   const wanted = new Set([...headwords].map(normalizeHeadword));
-  const byWord = new Map<string, KaikkiWordData>();
+  const entriesByNorm = new Map<string, RawKaikkiLine[]>();
   const lines = typeof kaikkiJsonl === "string" ? kaikkiJsonl.split(/\r?\n/) : kaikkiJsonl;
   for (const line of lines) {
     if (!line.trim()) continue;
     const entry = JSON.parse(line) as RawKaikkiLine;
     if (entry.lang_code && entry.lang_code !== "en") continue;
-    const word = entry.word?.normalize("NFC").trim() ?? "";
+    const word = normalizedWord(entry);
     const norm = word.toLowerCase();
     if (!word || !wanted.has(norm)) continue;
-    const b = byWord.get(norm) ?? {
+    const entries = entriesByNorm.get(norm) ?? [];
+    entries.push(entry);
+    entriesByNorm.set(norm, entries);
+  }
+
+  const byWord = new Map<string, KaikkiWordData>();
+  for (const [norm, entries] of entriesByNorm) {
+    const b: KaikkiWordData = {
       glosses: new Set<string>(),
       hindi: new Set<string>(),
       coreSenses: new Set<string>(),
@@ -208,40 +232,53 @@ export function indexKaikki(
       properName: false,
     };
     byWord.set(norm, b);
-    if (word !== norm) {
-      if (entry.pos === "name") b.properName = true;
-      continue;
-    }
-    const lexical = LEXICAL_POS.has(entry.pos ?? "");
-    for (const s of entry.senses ?? []) {
-      const core =
-        lexical &&
-        !(s.form_of?.length ?? 0) &&
-        !(s.alt_of?.length ?? 0) &&
-        !(s.tags ?? []).some((t) => NON_HEADWORD_TAGS.has(t)) &&
-        !(s.topics ?? []).some((t) => NON_HEADWORD_TOPICS.has(t)) &&
-        !SYNONYM_OF_RE.test(s.glosses?.[0] ?? "");
-      const common = core && !(s.tags ?? []).some((t) => MINOR_SENSE_TAGS.has(t));
-      for (const g of s.glosses ?? []) {
-        if (!g.trim()) continue;
-        const gloss = g.normalize("NFC").trim();
-        b.glosses.add(gloss);
-        if (core) b.coreSenses.add(gloss);
-        if (common) b.commonSenses.add(gloss);
+    for (const entry of entries) {
+      if (normalizedWord(entry) !== norm) {
+        if (entry.pos === "name") b.properName = true;
+        continue;
       }
-    }
-    for (const tr of entry.translations ?? []) {
-      if ((tr.lang_code ?? tr.code) === "hi" && tr.word && DEVANAGARI_RE.test(tr.word))
-        b.hindi.add(tr.word.normalize("NFC").trim());
+      const lexical = LEXICAL_POS.has(entry.pos ?? "");
+      for (const sense of entry.senses ?? []) {
+        const tags = sense.tags ?? [];
+        const topics = sense.topics ?? [];
+        const glosses = (sense.glosses ?? [])
+          .map((g) => g.normalize("NFC").trim())
+          .filter((g) => g.length > 0);
+        const first = firstSenseGloss(sense);
+        const hasFormOf = (sense.form_of?.length ?? 0) > 0;
+        const hasAltOf =
+          (sense.alt_of?.length ?? 0) > 0 || tags.includes("alt-of") || tags.includes("alt_of");
+        const letterCase = LETTER_CASE_FORM_RE.test(first) || RADIOTELEPHONY_RE.test(first);
+        const abbreviation = ABBREVIATION_GLOSS_RE.test(first);
+        const synonym = SYNONYM_OF_RE.test(first);
+        const nonHeadwordTag = tags.some((t) => NON_HEADWORD_TAGS.has(t));
+        const heraldic = topics.some((t) => NON_HEADWORD_TOPICS.has(t));
+        const redirect = letterCase || abbreviation || synonym || hasAltOf;
+        const core = lexical && !hasFormOf && !nonHeadwordTag && !heraldic && !redirect;
+        const common = core && !tags.some((t) => MINOR_SENSE_TAGS.has(t));
+        for (const gloss of glosses) {
+          b.glosses.add(gloss);
+          if (core) b.coreSenses.add(gloss);
+          if (common) b.commonSenses.add(gloss);
+        }
+      }
+      for (const tr of entry.translations ?? []) {
+        if ((tr.lang_code ?? tr.code) === "hi" && tr.word && DEVANAGARI_RE.test(tr.word))
+          b.hindi.add(tr.word.normalize("NFC").trim());
+      }
     }
   }
   return byWord;
 }
 
-export function isSeedHeadword(headword: string, kaikki: KaikkiWordData | undefined): boolean {
+export function isSeedHeadword(
+  headword: string,
+  kaikki: KaikkiWordData | undefined,
+  lowercaseFrequency = true,
+): boolean {
   if (headword.length === 1 && headword !== "a" && headword !== "i") return false;
   if (ROMAN_NUMERAL_RE.test(headword)) return false;
-  if (kaikki?.properName && kaikki.commonSenses.size === 0) return false;
+  if (kaikki?.properName && !(lowercaseFrequency && kaikki.commonSenses.size > 0)) return false;
   const core = kaikki?.coreSenses.size ?? 0;
   return headword.length <= 2 ? core >= SHORT_WORD_MIN_CORE_SENSES : core > 0;
 }
