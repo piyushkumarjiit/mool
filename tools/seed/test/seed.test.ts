@@ -401,13 +401,14 @@ describe("tools/seed", () => {
         "1:go",
         "1:water",
         "2:rose",
+        "2:favorite",
       ]);
-      expect(res).toMatchObject({ totalWords: 4, tier1Words: 3, kaikkiHints: 3 });
+      expect(res).toMatchObject({ totalWords: 5, tier1Words: 3, kaikkiHints: 4 });
       const hints = readFileSync(join(outDir, "kaikki-hints-v1.jsonl"), "utf8")
         .trim()
         .split("\n")
         .map((l) => JSON.parse(l) as { headword: string; glosses: string[] });
-      expect(hints.map((h) => h.headword)).toEqual(["go", "water", "rose"]);
+      expect(hints.map((h) => h.headword)).toEqual(["go", "water", "rose", "favorite"]);
       expect(hints[1]?.glosses).toEqual(["Clear liquid"]);
       expect(hints[2]?.glosses).toEqual(["A shrub of the genus Rosa, or its flower."]);
 
@@ -571,116 +572,20 @@ describe("tools/seed", () => {
     }
   });
 
-  it("requires lowercase frequency use for tokens shadowed by a capitalised name entry", () => {
-    const tmp = mkdtempSync(join(tmpdir(), "mool-seed-lowercase-"));
-    try {
-      const lines = [
-        '{"headword":"Japan","rank":1,"pos":"noun"}',
-        '{"headword":"may","rank":2,"pos":"verb"}',
-        '{"headword":"rose","rank":3,"pos":"noun"}',
-        '{"headword":"bill","rank":4,"pos":"noun"}',
-      ];
-      const [wf, cur, stop, k] = ["wf.txt", "cur.txt", "stop.txt", "k.jsonl"].map((f) =>
-        join(tmp, f),
-      );
-      writeFileSync(wf!, lines.join("\n") + "\n");
-      writeFileSync(cur!, "");
-      writeFileSync(stop!, "the\n");
-      const kaikki = [
-        {
-          word: "Japan",
-          lang_code: "en",
-          pos: "name",
-          senses: [{ glosses: ["A country in East Asia."] }],
-        },
-        {
-          word: "japan",
-          lang_code: "en",
-          pos: "noun",
-          senses: [{ glosses: ["A hard black enamel varnish containing asphalt."] }],
-        },
-        {
-          word: "May",
-          lang_code: "en",
-          pos: "name",
-          senses: [{ glosses: ["The fifth month."] }],
-        },
-        {
-          word: "may",
-          lang_code: "en",
-          pos: "verb",
-          senses: [{ glosses: ["To have permission to."] }],
-        },
-        {
-          word: "Rose",
-          lang_code: "en",
-          pos: "name",
-          senses: [{ glosses: ["A female given name."] }],
-        },
-        {
-          word: "rose",
-          lang_code: "en",
-          pos: "noun",
-          senses: [{ glosses: ["A shrub of the genus Rosa, or its flower."] }],
-        },
-        {
-          word: "bill",
-          lang_code: "en",
-          pos: "noun",
-          senses: [{ glosses: ["A written list or inventory."] }],
-        },
-      ];
-      writeFileSync(k!, kaikki.map((e) => JSON.stringify(e)).join("\n") + "\n");
-      const sourcesPath = writeFixtureSources(tmp);
-      const base = {
-        sourcesPath,
-        curatedPath: cur!,
-        stoplistPath: stop!,
-        kaikkiPath: k!,
-        totalCount: 10,
-        tier1Count: 5,
-        writeAudit: false,
-        headwordFilter: true,
-      };
-      const outDir = join(tmp, "out");
-      runSeedCli({ ...base, wordfreqPath: wf!, outDir });
-      const seed = readFileSync(join(outDir, "seed-words-v1.jsonl"), "utf8")
-        .trim()
-        .split("\n")
-        .map((l) => (JSON.parse(l) as { headword: string }).headword);
-      expect(seed).toEqual(["may", "rose", "bill"]);
-      expect(parseFrequencyList(lines.join("\n") + "\n").map((i) => i.lowercase)).toEqual([
-        false,
-        true,
-        true,
-        true,
-      ]);
-
-      const wfLower = join(tmp, "wf-lower.txt");
-      writeFileSync(wfLower, ["japan", "may", "rose", "bill"].join("\n") + "\n");
-      const outLower = join(tmp, "out-lower");
-      runSeedCli({ ...base, wordfreqPath: wfLower, outDir: outLower });
-      const lowerSeed = readFileSync(join(outLower, "seed-words-v1.jsonl"), "utf8")
-        .trim()
-        .split("\n")
-        .map((l) => (JSON.parse(l) as { headword: string }).headword);
-      expect(lowerSeed).toEqual(["japan", "may", "rose", "bill"]);
-    } finally {
-      rmSync(tmp, { recursive: true, force: true });
-    }
-  });
-
-  it("treats alt-of, synonym-of, letter-case, NATO and abbreviation senses as non-core", () => {
-    const tmp = mkdtempSync(join(tmpdir(), "mool-seed-redirects-"));
+  it("admits common alt-of words while keeping proper-name denylist and non-core tags excluded", () => {
+    const tmp = mkdtempSync(join(tmpdir(), "mool-seed-altof-"));
     try {
       const freq = [
         "favorite",
-        "elsewhere",
         "okay",
-        "ok",
-        "november",
+        "labor",
+        "anymore",
+        "healthcare",
+        "neighbor",
+        "humor",
         "washington",
         "india",
+        "japan",
         "dna",
         "water",
       ];
@@ -704,17 +609,6 @@ describe("tools/seed", () => {
           ],
         },
         {
-          word: "elsewhere",
-          lang_code: "en",
-          pos: "adv",
-          senses: [
-            {
-              glosses: ["Synonym of somewhere else: in, at, or to some other place."],
-              tags: ["not-comparable"],
-            },
-          ],
-        },
-        {
           word: "okay",
           lang_code: "en",
           pos: "intj",
@@ -727,26 +621,62 @@ describe("tools/seed", () => {
           ],
         },
         {
-          word: "ok",
-          lang_code: "en",
-          pos: "adj",
-          senses: [
-            {
-              glosses: ["Alternative letter-case form of OK."],
-              tags: ["informal"],
-            },
-          ],
-        },
-        {
-          word: "november",
+          word: "labor",
           lang_code: "en",
           pos: "noun",
           senses: [
             {
-              glosses: [
-                "Alternative letter-case form of November from the NATO/ICAO Phonetic Alphabet.",
-              ],
-              tags: [],
+              glosses: ["US standard spelling of labour."],
+              tags: ["US", "alt-of", "standard"],
+              alt_of: [{ word: "labour" }],
+            },
+          ],
+        },
+        {
+          word: "anymore",
+          lang_code: "en",
+          pos: "adv",
+          senses: [
+            {
+              glosses: ["Alternative form of any more."],
+              tags: ["alt-of", "alternative"],
+              alt_of: [{ word: "any more" }],
+            },
+          ],
+        },
+        {
+          word: "healthcare",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["Alternative form of health care."],
+              tags: ["alt-of", "alternative"],
+              alt_of: [{ word: "health care" }],
+            },
+          ],
+        },
+        {
+          word: "neighbor",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["US standard spelling of neighbour."],
+              tags: ["US", "alt-of", "standard"],
+              alt_of: [{ word: "neighbour" }],
+            },
+          ],
+        },
+        {
+          word: "humor",
+          lang_code: "en",
+          pos: "noun",
+          senses: [
+            {
+              glosses: ["US standard spelling of humour."],
+              tags: ["US", "alt-of", "standard"],
+              alt_of: [{ word: "humour" }],
             },
           ],
         },
@@ -754,7 +684,7 @@ describe("tools/seed", () => {
           word: "dna",
           lang_code: "en",
           pos: "noun",
-          senses: [{ glosses: ["Initialism of deoxyribonucleic acid."] }],
+          senses: [{ glosses: ["Initialism of deoxyribonucleic acid."], tags: ["initialism"] }],
         },
         {
           word: "washington",
@@ -777,6 +707,12 @@ describe("tools/seed", () => {
           ],
         },
         {
+          word: "japan",
+          lang_code: "en",
+          pos: "noun",
+          senses: [{ glosses: ["A hard black enamel varnish containing asphalt."] }],
+        },
+        {
           word: "water",
           lang_code: "en",
           pos: "noun",
@@ -789,10 +725,11 @@ describe("tools/seed", () => {
         sourcesPath: writeFixtureSources(tmp),
         curatedPath: cur!,
         stoplistPath: stop!,
+        denylistPath: resolve(seedDir, "data/proper-name-denylist.txt"),
         wordfreqPath: wf!,
         kaikkiPath: k!,
         outDir,
-        totalCount: 10,
+        totalCount: 12,
         tier1Count: 5,
         writeAudit: false,
         headwordFilter: true,
@@ -801,8 +738,17 @@ describe("tools/seed", () => {
         .trim()
         .split("\n")
         .map((l) => (JSON.parse(l) as { headword: string }).headword);
-      expect(seed).toEqual(["water"]);
-      expect(res).toMatchObject({ totalWords: 1, kaikkiHints: 1 });
+      expect(seed).toEqual([
+        "favorite",
+        "okay",
+        "labor",
+        "anymore",
+        "healthcare",
+        "neighbor",
+        "humor",
+        "water",
+      ]);
+      expect(res).toMatchObject({ totalWords: 8, kaikkiHints: 8 });
     } finally {
       rmSync(tmp, { recursive: true, force: true });
     }

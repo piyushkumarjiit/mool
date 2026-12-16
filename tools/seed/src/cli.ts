@@ -110,7 +110,7 @@ export function runSeedCli(opts: SeedCliOptions) {
     totalCount: opts.totalCount,
     tier1Count: opts.tier1Count,
     ...(opts.headwordFilter && index
-      ? { isEligible: (w, item) => isSeedHeadword(w, index.get(w), item.lowercase ?? true) }
+      ? { isEligible: (w: string) => isSeedHeadword(w, index.get(w)) }
       : {}),
   });
 

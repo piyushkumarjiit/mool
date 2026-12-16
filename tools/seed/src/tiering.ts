@@ -4,7 +4,6 @@ export interface FrequencyItem {
   headword: string;
   rank: number;
   pos?: string | undefined;
-  lowercase?: boolean | undefined;
 }
 export interface SeedWordEntry {
   headword: string;
@@ -29,7 +28,7 @@ export interface BuildSeedOptions {
   branch: FrequencyBranch;
   totalCount?: number;
   tier1Count?: number;
-  isEligible?: (headword: string, item: FrequencyItem) => boolean;
+  isEligible?: (headword: string) => boolean;
 }
 export interface KaikkiWordData {
   glosses: Set<string>;
@@ -64,15 +63,9 @@ const NON_HEADWORD_TAGS = new Set([
   "acronym",
   "form-of",
   "letter",
-  "misspelling",
-  "pronunciation-spelling",
 ]);
 const NON_HEADWORD_TOPICS = new Set(["heraldry"]);
 const SYNONYM_OF_RE = /^Synonym of /;
-const LETTER_CASE_FORM_RE = /^Alternative letter-case form of /;
-const RADIOTELEPHONY_RE = /\b(?:NATO|ICAO|phonetic alphabet|spelling alphabet|radiotelephony)\b/i;
-const ABBREVIATION_GLOSS_RE =
-  /^(?:Abbreviation|Initialism|Acronym|Clipping|Contraction|Ellipsis|Short for)\b/i;
 const MINOR_SENSE_TAGS = new Set(["rare", "obsolete", "archaic", "dated"]);
 const ROMAN_NUMERAL_RE = /^[ivx]{2,}$/;
 const SHORT_WORD_MIN_CORE_SENSES = 12;
@@ -104,13 +97,12 @@ export function parseFrequencyList(raw: string): FrequencyItem[] {
   const items: FrequencyItem[] = [];
   for (let i = 0; i < entries.length; i++) {
     const e = entries[i];
-    const rawHw = typeof e === "string" ? e : (e?.headword ?? e?.word ?? "");
-    const hw = normalizeHeadword(rawHw);
+    const hw = normalizeHeadword(typeof e === "string" ? e : (e?.headword ?? e?.word ?? ""));
     if (!HEADWORD_RE.test(hw)) continue;
     const rank = typeof e === "object" && typeof e.rank === "number" ? e.rank : i + 1;
     const pos =
       typeof e === "object" && typeof e.pos === "string" ? e.pos.toLowerCase() : undefined;
-    items.push({ headword: hw, rank, pos, lowercase: rawHw.trim() === rawHw.trim().toLowerCase() });
+    items.push({ headword: hw, rank, pos });
   }
   return items.sort(
     (a, b) => a.rank - b.rank || (a.headword < b.headword ? -1 : a.headword > b.headword ? 1 : 0),
@@ -158,7 +150,7 @@ export function buildSeedList(options: BuildSeedOptions): SeedWordEntry[] {
     (i) =>
       !seen.has(i.headword) &&
       !stopSet.has(i.headword) &&
-      (options.isEligible?.(i.headword, i) ?? true),
+      (options.isEligible?.(i.headword) ?? true),
   );
   const deferred: FrequencyItem[] = [];
   for (const item of candidates) {
@@ -184,7 +176,6 @@ interface RawKaikkiSense {
   tags?: string[];
   topics?: string[];
   form_of?: unknown[];
-  alt_of?: Array<{ word?: string }>;
 }
 
 interface RawKaikkiLine {
@@ -193,14 +184,6 @@ interface RawKaikkiLine {
   pos?: string;
   senses?: RawKaikkiSense[];
   translations?: Array<{ code?: string; lang_code?: string; word?: string }>;
-}
-
-function normalizedWord(entry: RawKaikkiLine): string {
-  return entry.word?.normalize("NFC").trim() ?? "";
-}
-
-function firstSenseGloss(sense: RawKaikkiSense): string {
-  return (sense.glosses?.[0] ?? "").normalize("NFC").trim();
 }
 
 export function indexKaikki(
@@ -214,7 +197,7 @@ export function indexKaikki(
     if (!line.trim()) continue;
     const entry = JSON.parse(line) as RawKaikkiLine;
     if (entry.lang_code && entry.lang_code !== "en") continue;
-    const word = normalizedWord(entry);
+    const word = entry.word?.normalize("NFC").trim() ?? "";
     const norm = word.toLowerCase();
     if (!word || !wanted.has(norm)) continue;
     let b = byWord.get(norm);
@@ -236,22 +219,17 @@ export function indexKaikki(
     for (const sense of entry.senses ?? []) {
       const tags = sense.tags ?? [];
       const topics = sense.topics ?? [];
-      const glosses = (sense.glosses ?? [])
-        .map((g) => g.normalize("NFC").trim())
-        .filter((g) => g.length > 0);
-      const first = firstSenseGloss(sense);
-      const hasFormOf = (sense.form_of?.length ?? 0) > 0;
-      const hasAltOf =
-        (sense.alt_of?.length ?? 0) > 0 || tags.includes("alt-of") || tags.includes("alt_of");
-      const letterCase = LETTER_CASE_FORM_RE.test(first) || RADIOTELEPHONY_RE.test(first);
-      const abbreviation = ABBREVIATION_GLOSS_RE.test(first);
-      const synonym = SYNONYM_OF_RE.test(first);
-      const nonHeadwordTag = tags.some((t) => NON_HEADWORD_TAGS.has(t));
-      const heraldic = topics.some((t) => NON_HEADWORD_TOPICS.has(t));
-      const redirect = letterCase || abbreviation || synonym || hasAltOf;
-      const core = lexical && !hasFormOf && !nonHeadwordTag && !heraldic && !redirect;
+      const first = (sense.glosses?.[0] ?? "").normalize("NFC").trim();
+      const core =
+        lexical &&
+        !(sense.form_of?.length ?? 0) &&
+        !tags.some((t) => NON_HEADWORD_TAGS.has(t)) &&
+        !topics.some((t) => NON_HEADWORD_TOPICS.has(t)) &&
+        !SYNONYM_OF_RE.test(first);
       const common = core && !tags.some((t) => MINOR_SENSE_TAGS.has(t));
-      for (const gloss of glosses) {
+      for (const g of sense.glosses ?? []) {
+        const gloss = g.normalize("NFC").trim();
+        if (!gloss) continue;
         b.glosses.add(gloss);
         if (core) b.coreSenses.add(gloss);
         if (common) b.commonSenses.add(gloss);
@@ -265,14 +243,10 @@ export function indexKaikki(
   return byWord;
 }
 
-export function isSeedHeadword(
-  headword: string,
-  kaikki: KaikkiWordData | undefined,
-  lowercaseFrequency = true,
-): boolean {
+export function isSeedHeadword(headword: string, kaikki: KaikkiWordData | undefined): boolean {
   if (headword.length === 1 && headword !== "a" && headword !== "i") return false;
   if (ROMAN_NUMERAL_RE.test(headword)) return false;
-  if (kaikki?.properName && !(lowercaseFrequency && kaikki.commonSenses.size > 0)) return false;
+  if (kaikki?.properName && kaikki.commonSenses.size === 0) return false;
   const core = kaikki?.coreSenses.size ?? 0;
   return headword.length <= 2 ? core >= SHORT_WORD_MIN_CORE_SENSES : core > 0;
 }
