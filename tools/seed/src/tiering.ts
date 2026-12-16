@@ -208,7 +208,7 @@ export function indexKaikki(
   kaikkiJsonl: string | Iterable<string>,
 ): Map<string, KaikkiWordData> {
   const wanted = new Set([...headwords].map(normalizeHeadword));
-  const entriesByNorm = new Map<string, RawKaikkiLine[]>();
+  const byWord = new Map<string, KaikkiWordData>();
   const lines = typeof kaikkiJsonl === "string" ? kaikkiJsonl.split(/\r?\n/) : kaikkiJsonl;
   for (const line of lines) {
     if (!line.trim()) continue;
@@ -217,55 +217,49 @@ export function indexKaikki(
     const word = normalizedWord(entry);
     const norm = word.toLowerCase();
     if (!word || !wanted.has(norm)) continue;
-    const entries = entriesByNorm.get(norm) ?? [];
-    entries.push(entry);
-    entriesByNorm.set(norm, entries);
-  }
-
-  const byWord = new Map<string, KaikkiWordData>();
-  for (const [norm, entries] of entriesByNorm) {
-    const b: KaikkiWordData = {
-      glosses: new Set<string>(),
-      hindi: new Set<string>(),
-      coreSenses: new Set<string>(),
-      commonSenses: new Set<string>(),
-      properName: false,
-    };
-    byWord.set(norm, b);
-    for (const entry of entries) {
-      if (normalizedWord(entry) !== norm) {
-        if (entry.pos === "name") b.properName = true;
-        continue;
+    let b = byWord.get(norm);
+    if (!b) {
+      b = {
+        glosses: new Set<string>(),
+        hindi: new Set<string>(),
+        coreSenses: new Set<string>(),
+        commonSenses: new Set<string>(),
+        properName: false,
+      };
+      byWord.set(norm, b);
+    }
+    if (word !== norm) {
+      if (entry.pos === "name") b.properName = true;
+      continue;
+    }
+    const lexical = LEXICAL_POS.has(entry.pos ?? "");
+    for (const sense of entry.senses ?? []) {
+      const tags = sense.tags ?? [];
+      const topics = sense.topics ?? [];
+      const glosses = (sense.glosses ?? [])
+        .map((g) => g.normalize("NFC").trim())
+        .filter((g) => g.length > 0);
+      const first = firstSenseGloss(sense);
+      const hasFormOf = (sense.form_of?.length ?? 0) > 0;
+      const hasAltOf =
+        (sense.alt_of?.length ?? 0) > 0 || tags.includes("alt-of") || tags.includes("alt_of");
+      const letterCase = LETTER_CASE_FORM_RE.test(first) || RADIOTELEPHONY_RE.test(first);
+      const abbreviation = ABBREVIATION_GLOSS_RE.test(first);
+      const synonym = SYNONYM_OF_RE.test(first);
+      const nonHeadwordTag = tags.some((t) => NON_HEADWORD_TAGS.has(t));
+      const heraldic = topics.some((t) => NON_HEADWORD_TOPICS.has(t));
+      const redirect = letterCase || abbreviation || synonym || hasAltOf;
+      const core = lexical && !hasFormOf && !nonHeadwordTag && !heraldic && !redirect;
+      const common = core && !tags.some((t) => MINOR_SENSE_TAGS.has(t));
+      for (const gloss of glosses) {
+        b.glosses.add(gloss);
+        if (core) b.coreSenses.add(gloss);
+        if (common) b.commonSenses.add(gloss);
       }
-      const lexical = LEXICAL_POS.has(entry.pos ?? "");
-      for (const sense of entry.senses ?? []) {
-        const tags = sense.tags ?? [];
-        const topics = sense.topics ?? [];
-        const glosses = (sense.glosses ?? [])
-          .map((g) => g.normalize("NFC").trim())
-          .filter((g) => g.length > 0);
-        const first = firstSenseGloss(sense);
-        const hasFormOf = (sense.form_of?.length ?? 0) > 0;
-        const hasAltOf =
-          (sense.alt_of?.length ?? 0) > 0 || tags.includes("alt-of") || tags.includes("alt_of");
-        const letterCase = LETTER_CASE_FORM_RE.test(first) || RADIOTELEPHONY_RE.test(first);
-        const abbreviation = ABBREVIATION_GLOSS_RE.test(first);
-        const synonym = SYNONYM_OF_RE.test(first);
-        const nonHeadwordTag = tags.some((t) => NON_HEADWORD_TAGS.has(t));
-        const heraldic = topics.some((t) => NON_HEADWORD_TOPICS.has(t));
-        const redirect = letterCase || abbreviation || synonym || hasAltOf;
-        const core = lexical && !hasFormOf && !nonHeadwordTag && !heraldic && !redirect;
-        const common = core && !tags.some((t) => MINOR_SENSE_TAGS.has(t));
-        for (const gloss of glosses) {
-          b.glosses.add(gloss);
-          if (core) b.coreSenses.add(gloss);
-          if (common) b.commonSenses.add(gloss);
-        }
-      }
-      for (const tr of entry.translations ?? []) {
-        if ((tr.lang_code ?? tr.code) === "hi" && tr.word && DEVANAGARI_RE.test(tr.word))
-          b.hindi.add(tr.word.normalize("NFC").trim());
-      }
+    }
+    for (const tr of entry.translations ?? []) {
+      if ((tr.lang_code ?? tr.code) === "hi" && tr.word && DEVANAGARI_RE.test(tr.word))
+        b.hindi.add(tr.word.normalize("NFC").trim());
     }
   }
   return byWord;
