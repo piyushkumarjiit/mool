@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSyn
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { lintDraft, lintEntry } from "@mool/lint";
-import { validateDraft, validateEntry } from "@mool/schema";
+import { POS_VALUES, validateDraft, validateEntry } from "@mool/schema";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { runCli } from "../src/cli.js";
 import {
@@ -1045,5 +1045,46 @@ describe("@mool/draft", () => {
       [1, { total_tokens: 7 }],
       [2, { total_tokens: 9 }],
     ]);
+  });
+
+  it("includes all POS_VALUES and numeral/determiner/modal guidance in the system prompt", async () => {
+    let systemPrompt = "";
+    const http = new HttpChatDraftProvider({
+      apiUrl: "http://127.0.0.1:9/v1/chat/completions",
+      model: "m",
+      fetchFn: async (_url, init) => {
+        const body = JSON.parse(String(init?.body)) as {
+          messages: Array<{ role: string; content: string }>;
+        };
+        systemPrompt = body.messages.find((m) => m.role === "system")?.content ?? "";
+        const sample = await new FakeDraftProvider().generate({
+          headword: "water",
+          attempt: 1,
+          lintErrors: [],
+        });
+        return new Response(
+          JSON.stringify({
+            choices: [
+              {
+                message: {
+                  content: JSON.stringify({
+                    payload: sample.payload,
+                    draftConfidence: "high",
+                    reviewerFlag: null,
+                  }),
+                },
+              },
+            ],
+          }),
+        );
+      },
+    });
+    await http.generate({ headword: "water", attempt: 1, lintErrors: [] });
+    for (const pos of POS_VALUES) {
+      expect(systemPrompt).toContain(pos);
+    }
+    expect(systemPrompt.toLowerCase()).toContain("numeral");
+    expect(systemPrompt.toLowerCase()).toContain("determiner");
+    expect(systemPrompt.toLowerCase()).toContain("modal");
   });
 });
