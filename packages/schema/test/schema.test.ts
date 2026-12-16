@@ -520,11 +520,24 @@ describe("canonical hashing, payload, provenance, registry, and mool-accept-v1 c
     );
   });
 
-  it("rejects unknown keys on payload, sense, and example", () => {
+  it("rejects unknown keys on payload, sense, formal_hindi, alt_formal_hindi, also_heard, and example", () => {
     const payload = makePayload() as unknown as Record<string, unknown>;
     payload["extra_payload"] = 1;
     const sense = (payload["senses"] as Array<Record<string, unknown>>)[0]!;
     sense["extra_sense"] = "x";
+    (sense["formal_hindi"] as Record<string, unknown>)["note"] = "extra";
+    sense["alt_formal_hindi"] = [
+      { devanagari: "पानी", transliteration_simple: "pani", gender: "m", extra_alt: 1 },
+    ];
+    sense["also_heard"] = [
+      {
+        devanagari: "वाटर",
+        roman: "water",
+        kind: "english_loan",
+        note: "",
+        transliteration_simple: "extra",
+      },
+    ];
     (sense["example"] as Record<string, unknown>)["extra_example"] = true;
 
     const res = validateEntryPayload(payload);
@@ -534,6 +547,9 @@ describe("canonical hashing, payload, provenance, registry, and mool-accept-v1 c
         expect.arrayContaining([
           "payload.extra_payload: unknown key",
           "payload.senses[0].extra_sense: unknown key",
+          "payload.senses[0].formal_hindi.note: unknown key",
+          "payload.senses[0].alt_formal_hindi[0].extra_alt: unknown key",
+          "payload.senses[0].also_heard[0].transliteration_simple: unknown key",
           "payload.senses[0].example.extra_example: unknown key",
         ]),
       );

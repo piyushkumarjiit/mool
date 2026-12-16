@@ -84,8 +84,12 @@ function arr(
   else v.forEach((item, i) => fn(item, `${p}[${i}]`));
 }
 
+const FORMAL_HINDI_KEYS = ["devanagari", "transliteration_simple", "gender"] as const;
+const ALSO_HEARD_KEYS = ["devanagari", "roman", "kind", "note"] as const;
+
 function checkFormalHindi(e: string[], p: string, v: unknown, reqGender: boolean): void {
   if (!isObj(v)) return void e.push(`${p}: expected object`);
+  noExtraKeys(e, p, v, FORMAL_HINDI_KEYS);
   strs(e, p, v, ["devanagari", "transliteration_simple"]);
   if (v["gender"] === null) {
     if (reqGender) e.push(`${p}.gender: required for noun`);
@@ -134,6 +138,7 @@ function checkPayload(e: string[], p: string, v: unknown): void {
       );
       arr(e, `${sp}.also_heard`, s["also_heard"], (h, hp) => {
         if (!isObj(h)) return void e.push(`${hp}: expected object`);
+        noExtraKeys(e, hp, h, ALSO_HEARD_KEYS);
         strs(e, hp, h, ["devanagari", "roman"]);
         if (!isEnum(h["kind"], ALSO_HEARD_KINDS)) e.push(`${hp}.kind: invalid`);
         str(e, `${hp}.note`, h["note"], false, 500);
