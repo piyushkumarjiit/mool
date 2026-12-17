@@ -7,19 +7,21 @@
   "freq_rank": 2472,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "ADE8A5A77C7153CD9651D1F0F2",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "644210f52f1b4c58f784936126e58e8923346a198a4ba17224a043bb8275a26b",
+    "revision_id": "6700ECF2B40C74C8DDA53622FD",
+    "revision_number": 2,
+    "parent_revision_id": "ADE8A5A77C7153CD9651D1F0F2",
+    "content_sha256": "a70a9de106079bfcfdb227c5c933d75b581b294cd925e0de6e4a1de04623a0ee",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D3 quality pass: promote attested standard Hindi term and move loanword to also_heard.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:44:23.652Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T18:12:00.000Z",
+    "reviewed_at": "2026-12-17T18:12:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/delivery",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,12 +54,24 @@
           "pos": "noun",
           "english_gloss": "the act of bringing goods or a parcel to a person or place",
           "formal_hindi": {
-            "devanagari": "डिलीवरी",
-            "transliteration_simple": "dilivari",
-            "gender": "f"
+            "devanagari": "वितरण",
+            "transliteration_simple": "vitaran",
+            "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सुपुर्दगी",
+              "transliteration_simple": "supurdagi",
+              "gender": "f"
+            }
+          ],
           "also_heard": [
+            {
+              "devanagari": "डिलीवरी",
+              "roman": "delivery",
+              "kind": "english_loan",
+              "note": "Commonly used English loanword in everyday speech."
+            },
             {
               "devanagari": "पहुँचाना",
               "roman": "pahunchana",
@@ -61,8 +80,8 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "पार्सल की डिलीवरी कल सुबह होगी।",
-            "hindi_transliteration_simple": "parsal ki dilivari kal subah hogi.",
+            "hindi_devanagari": "पार्सल का वितरण कल सुबह होगा।",
+            "hindi_transliteration_simple": "parsal ka vitaran kal subah hoga.",
             "english": "The parcel delivery will happen tomorrow morning."
           },
           "usage_note": "Naturalized loanword widely used for goods and parcel delivery; the everyday verb पहुँचाना is often used in speech."
@@ -100,9 +119,106 @@
           "usage_note": "प्रसव is the standard formal term for childbirth; डिलीवरी is common in spoken and hospital usage."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "ADE8A5A77C7153CD9651D1F0F2",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "644210f52f1b4c58f784936126e58e8923346a198a4ba17224a043bb8275a26b",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:44:23.652Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:delivery#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/delivery",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "delivery",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the act of bringing goods or a parcel to a person or place",
+            "formal_hindi": {
+              "devanagari": "डिलीवरी",
+              "transliteration_simple": "dilivari",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "पहुँचाना",
+                "roman": "pahunchana",
+                "kind": "everyday",
+                "note": "Common spoken verb used for getting something to its destination."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पार्सल की डिलीवरी कल सुबह होगी।",
+              "hindi_transliteration_simple": "parsal ki dilivari kal subah hogi.",
+              "english": "The parcel delivery will happen tomorrow morning."
+            },
+            "usage_note": "Naturalized loanword widely used for goods and parcel delivery; the everyday verb पहुँचाना is often used in speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the act or process of a mother giving birth",
+            "formal_hindi": {
+              "devanagari": "प्रसव",
+              "transliteration_simple": "prasav",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "जनन",
+                "transliteration_simple": "janan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "डिलीवरी",
+                "roman": "dilivari",
+                "kind": "english_loan",
+                "note": "Common in hospitals and everyday speech for childbirth."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "अस्पताल में सुरक्षित प्रसव हुआ।",
+              "hindi_transliteration_simple": "aspatal mein surakshit prasav hua.",
+              "english": "A safe childbirth took place at the hospital."
+            },
+            "usage_note": "प्रसव is the standard formal term for childbirth; डिलीवरी is common in spoken and hospital usage."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

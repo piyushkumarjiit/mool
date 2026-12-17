@@ -7,19 +7,21 @@
   "freq_rank": 1403,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "35F11908E848635E65B4C412BF",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "2b95421621348df3f5b451b75de4a03cf85bdbd77592e8a5949f26b496501c7f",
+    "revision_id": "5E3DD3466A2544D6CCDA5D5C70",
+    "revision_number": 2,
+    "parent_revision_id": "35F11908E848635E65B4C412BF",
+    "content_sha256": "6a8aeea9d9e93b69de980a1fe729650cbea8de8d81d1494ac5847de4dd9df3ec",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D3 quality pass: promote attested standard Hindi term and move loanword to also_heard.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:42:41.450Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T18:12:00.000Z",
+    "reviewed_at": "2026-12-17T18:12:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/app",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,18 +49,18 @@
           "pos": "noun",
           "english_gloss": "a small software program, especially one designed for a mobile device",
           "formal_hindi": {
-            "devanagari": "ऐप",
-            "transliteration_simple": "aip",
+            "devanagari": "अनुप्रयोग",
+            "transliteration_simple": "anuprayog",
             "gender": "m"
           },
-          "alt_formal_hindi": [
-            {
-              "devanagari": "अनुप्रयोग",
-              "transliteration_simple": "anuprayog",
-              "gender": "m"
-            }
-          ],
+          "alt_formal_hindi": [],
           "also_heard": [
+            {
+              "devanagari": "ऐप",
+              "roman": "app",
+              "kind": "english_loan",
+              "note": "Commonly used English loanword in everyday speech."
+            },
             {
               "devanagari": "एप्लिकेशन",
               "roman": "application",
@@ -62,16 +69,82 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "मैंने अपने फोन में एक नया ऐप डाला।",
-            "hindi_transliteration_simple": "maine apne phone mein ek naya aip daala.",
+            "hindi_devanagari": "मैंने अपने फोन में एक नया अनुप्रयोग डाला।",
+            "hindi_transliteration_simple": "maine apne phone mein ek naya anuprayog daala.",
             "english": "I installed a new app on my phone."
           },
           "usage_note": "Naturalized loanword; the standard everyday term for a mobile application."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "35F11908E848635E65B4C412BF",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "2b95421621348df3f5b451b75de4a03cf85bdbd77592e8a5949f26b496501c7f",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:42:41.450Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/app",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "app",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a small software program, especially one designed for a mobile device",
+            "formal_hindi": {
+              "devanagari": "ऐप",
+              "transliteration_simple": "aip",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अनुप्रयोग",
+                "transliteration_simple": "anuprayog",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एप्लिकेशन",
+                "roman": "application",
+                "kind": "english_loan",
+                "note": "Common in formal or technical speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मैंने अपने फोन में एक नया ऐप डाला।",
+              "hindi_transliteration_simple": "maine apne phone mein ek naya aip daala.",
+              "english": "I installed a new app on my phone."
+            },
+            "usage_note": "Naturalized loanword; the standard everyday term for a mobile application."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

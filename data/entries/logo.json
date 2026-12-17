@@ -7,19 +7,21 @@
   "freq_rank": 4383,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "A009F73D07A632976C646074A1",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "547c4b4440ad1f1b88296b2e14167c308f0168a573c81a253eb9e61835cc1565",
+    "revision_id": "C072C0B08C60157E09C54A75B1",
+    "revision_number": 2,
+    "parent_revision_id": "A009F73D07A632976C646074A1",
+    "content_sha256": "04583346a711fd492f390fdeec41d019c96e99daef192103958fddfd2a117e6a",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D3 quality pass: promote attested standard Hindi term and move loanword to also_heard.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:28:49.639Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T18:12:00.000Z",
+    "reviewed_at": "2026-12-17T18:12:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/logo",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,30 +49,90 @@
           "pos": "noun",
           "english_gloss": "a visual symbol or emblem used to identify a company, brand, or organization",
           "formal_hindi": {
-            "devanagari": "लोगो",
-            "transliteration_simple": "logo",
+            "devanagari": "प्रतीक चिह्न",
+            "transliteration_simple": "pratik chihn",
             "gender": "m"
           },
           "alt_formal_hindi": [],
           "also_heard": [
             {
-              "devanagari": "प्रतीक चिह्न",
-              "roman": "prateek chihn",
-              "kind": "everyday",
-              "note": "Descriptive phrase sometimes used in formal writing."
+              "devanagari": "लोगो",
+              "roman": "logo",
+              "kind": "english_loan",
+              "note": "Commonly used English loanword in everyday speech."
             }
           ],
           "example": {
-            "hindi_devanagari": "कंपनी ने अपने उत्पाद पर नया लोगो छापा।",
-            "hindi_transliteration_simple": "kampani ne apne utpad par naya logo chhapa.",
+            "hindi_devanagari": "कंपनी ने अपने उत्पाद पर नया प्रतीक चिह्न छापा।",
+            "hindi_transliteration_simple": "kampani ne apne utpad par naya pratik chihn chhapa.",
             "english": "The company printed the new logo on its product."
           },
           "usage_note": "Naturalized loanword widely used in Hindi for brand marks and emblems."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "A009F73D07A632976C646074A1",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "547c4b4440ad1f1b88296b2e14167c308f0168a573c81a253eb9e61835cc1565",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:28:49.639Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/logo",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "logo",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a visual symbol or emblem used to identify a company, brand, or organization",
+            "formal_hindi": {
+              "devanagari": "लोगो",
+              "transliteration_simple": "logo",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "प्रतीक चिह्न",
+                "roman": "prateek chihn",
+                "kind": "everyday",
+                "note": "Descriptive phrase sometimes used in formal writing."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कंपनी ने अपने उत्पाद पर नया लोगो छापा।",
+              "hindi_transliteration_simple": "kampani ne apne utpad par naya logo chhapa.",
+              "english": "The company printed the new logo on its product."
+            },
+            "usage_note": "Naturalized loanword widely used in Hindi for brand marks and emblems."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

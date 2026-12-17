@@ -7,19 +7,21 @@
   "freq_rank": 4206,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "B78CD4B7D0A5C00F7EBDEC5D9F",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "90467e94475bfa8f85ea08103dcc7ba229de3650fa75fa107f9790d3650cc803",
+    "revision_id": "703F0D545662383423BC08D250",
+    "revision_number": 2,
+    "parent_revision_id": "B78CD4B7D0A5C00F7EBDEC5D9F",
+    "content_sha256": "7429c02a646d8415d25fd5e287867706c7972580d024f920f76f5a5cc08f0ae6",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D3 quality pass: promote attested standard Hindi term and move loanword to also_heard.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:43:31.678Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T18:12:00.000Z",
+    "reviewed_at": "2026-12-17T18:12:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/calendar",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,28 +86,28 @@
           "pos": "noun",
           "english_gloss": "a printed chart or document showing the days and months of a year",
           "formal_hindi": {
-            "devanagari": "कैलेंडर",
-            "transliteration_simple": "calendar",
-            "gender": "m"
+            "devanagari": "दिनदर्शिका",
+            "transliteration_simple": "dindarshika",
+            "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "दिनदर्शिका",
-              "transliteration_simple": "dindarshika",
-              "gender": "f"
+              "devanagari": "पंचांग",
+              "transliteration_simple": "panchang",
+              "gender": "m"
             }
           ],
           "also_heard": [
             {
-              "devanagari": "कलंडर",
-              "roman": "kalandar",
-              "kind": "everyday",
-              "note": "Everyday spoken form for a wall or desk calendar."
+              "devanagari": "कैलेंडर",
+              "roman": "calendar",
+              "kind": "english_loan",
+              "note": "Commonly used English loanword in everyday speech."
             }
           ],
           "example": {
-            "hindi_devanagari": "दीवार पर लटका कैलेंडर इस वर्ष का पहला महीना दिखा रहा है।",
-            "hindi_transliteration_simple": "deewar par latka calendar is varsh ka pehla mahina dikha raha hai.",
+            "hindi_devanagari": "दीवार पर लटकी दिनदर्शिका इस वर्ष का पहला महीना दिखा रही है।",
+            "hindi_transliteration_simple": "deewar par latki dindarshika is varsh ka pehla mahina dikha rahi hai.",
             "english": "The calendar hanging on the wall shows the first month of this year."
           },
           "usage_note": "कैलेंडर is the standard naturalized loanword for a physical calendar; दिनदर्शिका is a formal alternative."
@@ -138,9 +145,144 @@
           "usage_note": "कार्यसूची is the formal term for a schedule or list of planned events; कैलेंडर is common in office English-loan usage."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "B78CD4B7D0A5C00F7EBDEC5D9F",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "90467e94475bfa8f85ea08103dcc7ba229de3650fa75fa107f9790d3650cc803",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:43:31.678Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:calendar#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/calendar",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "calendar",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a system for dividing time into days, weeks, months, and years",
+            "formal_hindi": {
+              "devanagari": "पंचांग",
+              "transliteration_simple": "panchang",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "कैलेंडर",
+                "transliteration_simple": "calendar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कलंडर",
+                "roman": "kalandar",
+                "kind": "everyday",
+                "note": "Common spoken variant in northern India."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "हमारा पंचांग सूर्य और चंद्रमा की गति पर आधारित है।",
+              "hindi_transliteration_simple": "hamara panchang surya aur chandrama ki gati par aadharit hai.",
+              "english": "Our calendar is based on the movement of the sun and moon."
+            },
+            "usage_note": "पंचांग is the traditional formal term for the Hindu calendar system; कैलेंडर is the modern loanword used for the Gregorian system."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a printed chart or document showing the days and months of a year",
+            "formal_hindi": {
+              "devanagari": "कैलेंडर",
+              "transliteration_simple": "calendar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दिनदर्शिका",
+                "transliteration_simple": "dindarshika",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कलंडर",
+                "roman": "kalandar",
+                "kind": "everyday",
+                "note": "Everyday spoken form for a wall or desk calendar."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दीवार पर लटका कैलेंडर इस वर्ष का पहला महीना दिखा रहा है।",
+              "hindi_transliteration_simple": "deewar par latka calendar is varsh ka pehla mahina dikha raha hai.",
+              "english": "The calendar hanging on the wall shows the first month of this year."
+            },
+            "usage_note": "कैलेंडर is the standard naturalized loanword for a physical calendar; दिनदर्शिका is a formal alternative."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a list of planned events or appointments",
+            "formal_hindi": {
+              "devanagari": "कार्यसूची",
+              "transliteration_simple": "karyasuchi",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "समय-सारणी",
+                "transliteration_simple": "samay-saarani",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कैलेंडर",
+                "roman": "calendar",
+                "kind": "english_loan",
+                "note": "Used for a schedule or event list in office contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मेरी कार्यसूची में इस सप्ताह तीन बैठकें हैं।",
+              "hindi_transliteration_simple": "meri karyasuchi mein is saptah teen baithken hain.",
+              "english": "My calendar has three meetings this week."
+            },
+            "usage_note": "कार्यसूची is the formal term for a schedule or list of planned events; कैलेंडर is common in office English-loan usage."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
+  ]
 }

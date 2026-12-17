@@ -7,19 +7,21 @@
   "freq_rank": 2314,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "EDAD5E02FA8AD8EA42144E442C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "5a84c21bc99a481531bfa6c2b524c2ff9539d25ead3a5b110cbc1eda2f903d17",
+    "revision_id": "C2CDDCE36E4CCFE74EFE7A320C",
+    "revision_number": 2,
+    "parent_revision_id": "EDAD5E02FA8AD8EA42144E442C",
+    "content_sha256": "942a9631048dca061397986fd612b31c3e31b7b4888ec073f2c0565162139eb9",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D3 quality pass: promote attested standard Hindi term and move loanword to also_heard.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:51:50.295Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T18:12:00.000Z",
+    "reviewed_at": "2026-12-17T18:12:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/stadium",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,30 +54,95 @@
           "pos": "noun",
           "english_gloss": "a large venue with seating where sports events and concerts are held",
           "formal_hindi": {
-            "devanagari": "स्टेडियम",
-            "transliteration_simple": "stadium",
+            "devanagari": "खेल मैदान",
+            "transliteration_simple": "khel maidan",
             "gender": "m"
           },
           "alt_formal_hindi": [],
           "also_heard": [
             {
-              "devanagari": "खेल मैदान",
-              "roman": "khel maidan",
-              "kind": "everyday",
-              "note": "Everyday phrase for a sports ground, though it can mean any playing field rather than a seated venue."
+              "devanagari": "स्टेडियम",
+              "roman": "stadium",
+              "kind": "english_loan",
+              "note": "Commonly used English loanword in everyday speech."
             }
           ],
           "example": {
-            "hindi_devanagari": "कल स्टेडियम में क्रिकेट का बड़ा मुकाबला होगा।",
-            "hindi_transliteration_simple": "kal stadium mein cricket ka bada muqabla hoga.",
+            "hindi_devanagari": "कल खेल मैदान में क्रिकेट का बड़ा मुकाबला होगा।",
+            "hindi_transliteration_simple": "kal khel maidan mein cricket ka bada muqabla hoga.",
             "english": "There will be a big cricket match at the stadium tomorrow."
           },
           "usage_note": "Naturalized loanword; it is the standard everyday Hindi term for a sports stadium."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "EDAD5E02FA8AD8EA42144E442C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "5a84c21bc99a481531bfa6c2b524c2ff9539d25ead3a5b110cbc1eda2f903d17",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:51:50.295Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:stadium#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/stadium",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "stadium",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a large venue with seating where sports events and concerts are held",
+            "formal_hindi": {
+              "devanagari": "स्टेडियम",
+              "transliteration_simple": "stadium",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "खेल मैदान",
+                "roman": "khel maidan",
+                "kind": "everyday",
+                "note": "Everyday phrase for a sports ground, though it can mean any playing field rather than a seated venue."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कल स्टेडियम में क्रिकेट का बड़ा मुकाबला होगा।",
+              "hindi_transliteration_simple": "kal stadium mein cricket ka bada muqabla hoga.",
+              "english": "There will be a big cricket match at the stadium tomorrow."
+            },
+            "usage_note": "Naturalized loanword; it is the standard everyday Hindi term for a sports stadium."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+    }
+  ]
 }

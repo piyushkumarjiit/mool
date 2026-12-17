@@ -7,19 +7,21 @@
   "freq_rank": 5306,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "6D97A2A14DF7F1AFDF42F3BE68",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "f98c733777d46612885229ff89f6a6b1da50ef6adb0b96b985924d16aab43165",
+    "revision_id": "7ABFBA0C018B0CBCABADC7ACB9",
+    "revision_number": 2,
+    "parent_revision_id": "6D97A2A14DF7F1AFDF42F3BE68",
+    "content_sha256": "3ca3d586d0e2fa4fac3bf8b8d2f943dc9446b46042777c454130a3e44fa7816a",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D3 quality pass: promote attested standard Hindi term and move loanword to also_heard.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:43:50.188Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T18:12:00.000Z",
+    "reviewed_at": "2026-12-17T18:12:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/cinema",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,18 +54,18 @@
           "pos": "noun",
           "english_gloss": "a building where films are shown to the public",
           "formal_hindi": {
-            "devanagari": "सिनेमाघर",
-            "transliteration_simple": "sinemaghar",
+            "devanagari": "चलचित्रगृह",
+            "transliteration_simple": "chalchitragrih",
             "gender": "m"
           },
-          "alt_formal_hindi": [
-            {
-              "devanagari": "चलचित्रगृह",
-              "transliteration_simple": "chalchitragrih",
-              "gender": "m"
-            }
-          ],
+          "alt_formal_hindi": [],
           "also_heard": [
+            {
+              "devanagari": "सिनेमाघर",
+              "roman": "sinemaghar",
+              "kind": "everyday",
+              "note": "Commonly used in everyday speech."
+            },
             {
               "devanagari": "सिनेमा हॉल",
               "roman": "sinema hall",
@@ -85,18 +92,18 @@
           "pos": "noun",
           "english_gloss": "films considered collectively as an art form or industry",
           "formal_hindi": {
-            "devanagari": "सिनेमा",
-            "transliteration_simple": "sinema",
+            "devanagari": "चलचित्र",
+            "transliteration_simple": "chalchitra",
             "gender": "m"
           },
-          "alt_formal_hindi": [
-            {
-              "devanagari": "चलचित्र",
-              "transliteration_simple": "chalchitra",
-              "gender": "m"
-            }
-          ],
+          "alt_formal_hindi": [],
           "also_heard": [
+            {
+              "devanagari": "सिनेमा",
+              "roman": "cinema",
+              "kind": "english_loan",
+              "note": "Commonly used English loanword in everyday speech."
+            },
             {
               "devanagari": "फिल्म",
               "roman": "film",
@@ -105,16 +112,125 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "वह सिनेमा के इतिहास पर शोध कर रही है।",
-            "hindi_transliteration_simple": "vah sinema ke itihaas par shodh kar rahi hai.",
+            "hindi_devanagari": "वह चलचित्र के इतिहास पर शोध कर रही है।",
+            "hindi_transliteration_simple": "vah chalchitra ke itihaas par shodh kar rahi hai.",
             "english": "She is researching the history of cinema."
           },
           "usage_note": "Used for cinema as an art form or collective medium, not for a single theatre building."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "6D97A2A14DF7F1AFDF42F3BE68",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "f98c733777d46612885229ff89f6a6b1da50ef6adb0b96b985924d16aab43165",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:43:50.188Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:cinema#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/cinema",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "cinema",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a building where films are shown to the public",
+            "formal_hindi": {
+              "devanagari": "सिनेमाघर",
+              "transliteration_simple": "sinemaghar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "चलचित्रगृह",
+                "transliteration_simple": "chalchitragrih",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सिनेमा हॉल",
+                "roman": "sinema hall",
+                "kind": "english_loan",
+                "note": "Common in everyday urban speech."
+              },
+              {
+                "devanagari": "टॉकीज़",
+                "roman": "talkies",
+                "kind": "everyday",
+                "note": "Older colloquial term still heard in some regions."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "हम शाम को सिनेमाघर में नई फिल्म देखने गए।",
+              "hindi_transliteration_simple": "ham shaam ko sinemaghar mein nayi film dekhne gaye.",
+              "english": "We went to the cinema in the evening to watch a new film."
+            },
+            "usage_note": "Standard formal term for a movie theatre; the loanword form is also widely used in speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "films considered collectively as an art form or industry",
+            "formal_hindi": {
+              "devanagari": "सिनेमा",
+              "transliteration_simple": "sinema",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "चलचित्र",
+                "transliteration_simple": "chalchitra",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फिल्म",
+                "roman": "film",
+                "kind": "english_loan",
+                "note": "Everyday word for an individual movie or the medium."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह सिनेमा के इतिहास पर शोध कर रही है।",
+              "hindi_transliteration_simple": "vah sinema ke itihaas par shodh kar rahi hai.",
+              "english": "She is researching the history of cinema."
+            },
+            "usage_note": "Used for cinema as an art form or collective medium, not for a single theatre building."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }
