@@ -28,6 +28,7 @@ make format
 make check
 node tools/verify-review-gate/bin/verify-review-gate.mjs
 npm run review
+npm run experts -- list   # add / set-status / list reviewers in data/experts.json
 npm run bench   # search-core p95 latency on 3k/30k entries; fails if >= 50 ms
 ```
 
