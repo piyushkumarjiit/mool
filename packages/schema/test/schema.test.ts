@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
@@ -518,5 +518,67 @@ describe("canonical hashing, payload, provenance, registry, and mool-accept-v1 c
         "revision_history: must be empty for ai_draft",
       ]),
     );
+  });
+
+  it("rejects unknown keys on payload, sense, formal_hindi, alt_formal_hindi, also_heard, and example", () => {
+    const payload = makePayload() as unknown as Record<string, unknown>;
+    payload["extra_payload"] = 1;
+    const sense = (payload["senses"] as Array<Record<string, unknown>>)[0]!;
+    sense["extra_sense"] = "x";
+    (sense["formal_hindi"] as Record<string, unknown>)["note"] = "extra";
+    sense["alt_formal_hindi"] = [
+      { devanagari: "पानी", transliteration_simple: "pani", gender: "m", extra_alt: 1 },
+    ];
+    sense["also_heard"] = [
+      {
+        devanagari: "वाटर",
+        roman: "water",
+        kind: "english_loan",
+        note: "",
+        transliteration_simple: "extra",
+      },
+    ];
+    (sense["example"] as Record<string, unknown>)["extra_example"] = true;
+
+    const res = validateEntryPayload(payload);
+    expect(res.ok).toBe(false);
+    if (!res.ok) {
+      expect(res.errors).toEqual(
+        expect.arrayContaining([
+          "payload.extra_payload: unknown key",
+          "payload.senses[0].extra_sense: unknown key",
+          "payload.senses[0].formal_hindi.note: unknown key",
+          "payload.senses[0].alt_formal_hindi[0].extra_alt: unknown key",
+          "payload.senses[0].also_heard[0].transliteration_simple: unknown key",
+          "payload.senses[0].example.extra_example: unknown key",
+        ]),
+      );
+    }
+  });
+
+  it("validates real entries in data/entries and rejects unknown keys on real entries", () => {
+    const entriesDir = resolve(repoRoot, "data/entries");
+    const files = readdirSync(entriesDir)
+      .filter((f) => f.endsWith(".json"))
+      .sort()
+      .slice(0, 50);
+    expect(files.length).toBe(50);
+    for (const file of files) {
+      const raw = JSON.parse(readFileSync(resolve(entriesDir, file), "utf8")) as Entry;
+      expect(validateEntry(raw).ok, file).toBe(true);
+    }
+
+    const sample = JSON.parse(readFileSync(resolve(entriesDir, files[0]!), "utf8")) as Record<
+      string,
+      unknown
+    >;
+    const pub = sample["published_revision"] as Record<string, unknown>;
+    const payload = pub["payload"] as Record<string, unknown>;
+    payload["unexpected_field"] = "bad";
+    const badRes = validateEntry(sample);
+    expect(badRes.ok).toBe(false);
+    if (!badRes.ok) {
+      expect(badRes.errors).toContain("published_revision.payload.unexpected_field: unknown key");
+    }
   });
 });

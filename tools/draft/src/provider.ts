@@ -1,4 +1,4 @@
-import type { EntryPayload } from "@mool/schema";
+import { POS_VALUES, type EntryPayload } from "@mool/schema";
 import type {
   DraftProvider,
   DraftProviderRequest,
@@ -23,6 +23,7 @@ const SYSTEM_PROMPT = [
   "You are a bilingual English-to-Hindi lexicographer building Mool, an open CC BY-SA 4.0 everyday dictionary.",
   'Return strictly a JSON object with keys "payload", "draftConfidence" ("high" | "medium" | "low"), and "reviewerFlag" (string or null).',
   "Schema rules for payload: schema_version: 1, headword, senses (1-3 genuinely everyday senses only, sense_id s1..s3, sense_order 1..3, pos, english_gloss, formal_hindi {devanagari, transliteration_simple, gender: 'm'|'f'|'mf' for nouns else null}, alt_formal_hindi, also_heard [{devanagari, roman, kind: 'everyday'|'english_loan', note}], example {hindi_devanagari, hindi_transliteration_simple, english}, usage_note).",
+  `Allowed pos values (strictly one of): ${POS_VALUES.join(", ")}. Map numerals and determiners (articles, demonstratives, quantifiers) to 'adjective' (or 'pronoun' when standalone) and modal/auxiliary verbs to 'verb'; never emit 'numeral', 'determiner', or 'modal'.`,
   "alt_formal_hindi shape: Array of {devanagari, transliteration_simple, gender} (same gender rule as formal_hindi: 'm'|'f'|'mf' for nouns, null for non-nouns) or [] — never null, never strings.",
   "also_heard uniqueness: also_heard[].devanagari must differ from formal_hindi.devanagari AND from every alt_formal_hindi[].devanagari; if the formal term is already the sole everyday word, return also_heard: [].",
   "English-only prose: Write english_gloss, usage_note, also_heard[].note, example.english, and reviewerFlag strictly in English (you may quote a Hindi word in Devanagari inside English prose, but never write full sentences or notes in Hindi).",

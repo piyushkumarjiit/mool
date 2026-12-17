@@ -84,17 +84,42 @@ function arr(
   else v.forEach((item, i) => fn(item, `${p}[${i}]`));
 }
 
+const FORMAL_HINDI_KEYS = ["devanagari", "transliteration_simple", "gender"] as const;
+const ALSO_HEARD_KEYS = ["devanagari", "roman", "kind", "note"] as const;
+
 function checkFormalHindi(e: string[], p: string, v: unknown, reqGender: boolean): void {
   if (!isObj(v)) return void e.push(`${p}: expected object`);
+  noExtraKeys(e, p, v, FORMAL_HINDI_KEYS);
   strs(e, p, v, ["devanagari", "transliteration_simple"]);
   if (v["gender"] === null) {
     if (reqGender) e.push(`${p}.gender: required for noun`);
   } else if (!isEnum(v["gender"], GENDER_VALUES)) e.push(`${p}.gender: invalid`);
 }
 
+const PAYLOAD_KEYS = ["schema_version", "headword", "senses"] as const;
+const SENSE_KEYS = [
+  "sense_id",
+  "sense_order",
+  "pos",
+  "english_gloss",
+  "formal_hindi",
+  "alt_formal_hindi",
+  "also_heard",
+  "example",
+  "usage_note",
+] as const;
+const EXAMPLE_KEYS = ["hindi_devanagari", "hindi_transliteration_simple", "english"] as const;
+
+function noExtraKeys(e: string[], p: string, o: Obj, allowed: readonly string[]): void {
+  for (const k of Object.keys(o)) {
+    if (!allowed.includes(k)) e.push(`${p}.${k}: unknown key`);
+  }
+}
+
 function checkPayload(e: string[], p: string, v: unknown): void {
   if (!isObj(v)) return void e.push(`${p}: expected object`);
   const startErrors = e.length;
+  noExtraKeys(e, p, v, PAYLOAD_KEYS);
   if (v["schema_version"] !== 1) e.push(`${p}.schema_version: expected 1`);
   str(e, `${p}.headword`, v["headword"]);
   arr(
@@ -103,6 +128,7 @@ function checkPayload(e: string[], p: string, v: unknown): void {
     v["senses"],
     (s, sp) => {
       if (!isObj(s)) return void e.push(`${sp}: expected object`);
+      noExtraKeys(e, sp, s, SENSE_KEYS);
       strs(e, sp, s, ["sense_id", "english_gloss"]);
       if (!isPosInt(s["sense_order"])) e.push(`${sp}.sense_order: expected positive int`);
       if (!isEnum(s["pos"], POS_VALUES)) e.push(`${sp}.pos: invalid`);
@@ -112,12 +138,14 @@ function checkPayload(e: string[], p: string, v: unknown): void {
       );
       arr(e, `${sp}.also_heard`, s["also_heard"], (h, hp) => {
         if (!isObj(h)) return void e.push(`${hp}: expected object`);
+        noExtraKeys(e, hp, h, ALSO_HEARD_KEYS);
         strs(e, hp, h, ["devanagari", "roman"]);
         if (!isEnum(h["kind"], ALSO_HEARD_KINDS)) e.push(`${hp}.kind: invalid`);
         str(e, `${hp}.note`, h["note"], false, 500);
       });
       if (!isObj(s["example"])) e.push(`${sp}.example: expected object`);
-      else
+      else {
+        noExtraKeys(e, `${sp}.example`, s["example"], EXAMPLE_KEYS);
         strs(
           e,
           `${sp}.example`,
@@ -125,6 +153,7 @@ function checkPayload(e: string[], p: string, v: unknown): void {
           ["hindi_devanagari", "hindi_transliteration_simple", "english"],
           500,
         );
+      }
       str(e, `${sp}.usage_note`, s["usage_note"], false, 500);
     },
     true,
