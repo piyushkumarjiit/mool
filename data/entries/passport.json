@@ -7,19 +7,21 @@
   "freq_rank": null,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "ADD01A93346B9A9E22AC590DAD",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "668624e3b4a885757037c79de4df7e04e3040da23020ed7341ca681543b5296b",
+    "revision_id": "02EDAD6246183CB8F03E1E21DB",
+    "revision_number": 2,
+    "parent_revision_id": "ADD01A93346B9A9E22AC590DAD",
+    "content_sha256": "31b08fb1ff891181f14597b65a027085fca7922a98e6781df90c78c0df291e79",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D3 quality pass: promote attested standard Hindi term and move loanword to also_heard.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:47:21.953Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T18:12:00.000Z",
+    "reviewed_at": "2026-12-17T18:12:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/passport",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,36 +54,101 @@
           "pos": "noun",
           "english_gloss": "an official document issued by a government that certifies a person's identity and nationality for international travel",
           "formal_hindi": {
-            "devanagari": "पासपोर्ट",
-            "transliteration_simple": "passport",
+            "devanagari": "पारपत्र",
+            "transliteration_simple": "parpatra",
             "gender": "m"
           },
-          "alt_formal_hindi": [
-            {
-              "devanagari": "पारपत्र",
-              "transliteration_simple": "parpatra",
-              "gender": "m"
-            }
-          ],
+          "alt_formal_hindi": [],
           "also_heard": [
             {
-              "devanagari": "पार-पत्र",
-              "roman": "par-patra",
-              "kind": "everyday",
-              "note": "Common in formal writing and official Hindi."
+              "devanagari": "पासपोर्ट",
+              "roman": "passport",
+              "kind": "english_loan",
+              "note": "Commonly used English loanword in everyday speech."
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने यात्रा से पहले अपना पासपोर्ट नवीनीकृत कराया।",
-            "hindi_transliteration_simple": "usne yatra se pehle apna passport navinikrit karaya.",
+            "hindi_devanagari": "उसने यात्रा से पहले अपना पारपत्र नवीनीकृत कराया।",
+            "hindi_transliteration_simple": "usne yatra se pehle apna parpatra navinikrit karaya.",
             "english": "He got his passport renewed before the trip."
           },
           "usage_note": "The naturalized loanword पासपोर्ट is the most common everyday term; पारपत्र is the standard formal equivalent."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "ADD01A93346B9A9E22AC590DAD",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "668624e3b4a885757037c79de4df7e04e3040da23020ed7341ca681543b5296b",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:47:21.953Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:passport#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/passport",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "passport",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "an official document issued by a government that certifies a person's identity and nationality for international travel",
+            "formal_hindi": {
+              "devanagari": "पासपोर्ट",
+              "transliteration_simple": "passport",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पारपत्र",
+                "transliteration_simple": "parpatra",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पार-पत्र",
+                "roman": "par-patra",
+                "kind": "everyday",
+                "note": "Common in formal writing and official Hindi."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने यात्रा से पहले अपना पासपोर्ट नवीनीकृत कराया।",
+              "hindi_transliteration_simple": "usne yatra se pehle apna passport navinikrit karaya.",
+              "english": "He got his passport renewed before the trip."
+            },
+            "usage_note": "The naturalized loanword पासपोर्ट is the most common everyday term; पारपत्र is the standard formal equivalent."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+    }
+  ]
 }

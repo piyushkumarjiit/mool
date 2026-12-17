@@ -7,19 +7,21 @@
   "freq_rank": 3215,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "25D2D19FAF19C2FD0B2DAD2C2D",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "296b3cb69e2077069fe23b83e26380f47d2a07fb3253e1be7582cadaa8ce1abf",
+    "revision_id": "776AA5A7D2D60B717E90ACDD5D",
+    "revision_number": 2,
+    "parent_revision_id": "25D2D19FAF19C2FD0B2DAD2C2D",
+    "content_sha256": "22e031528cf07c2671015f1381dead977a59d0aed2b3407c1b97c54bd185875e",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D3 quality pass: promote attested standard Hindi term and move loanword to also_heard.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:43:14.048Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T18:12:00.000Z",
+    "reviewed_at": "2026-12-17T18:12:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/bonus",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,18 +54,18 @@
           "pos": "noun",
           "english_gloss": "an extra amount of money given in addition to regular pay or as a reward",
           "formal_hindi": {
-            "devanagari": "बोनस",
-            "transliteration_simple": "bonas",
+            "devanagari": "अधिलाभ",
+            "transliteration_simple": "adhilaabh",
             "gender": "m"
           },
-          "alt_formal_hindi": [
-            {
-              "devanagari": "अधिलाभ",
-              "transliteration_simple": "adhilaabh",
-              "gender": "m"
-            }
-          ],
+          "alt_formal_hindi": [],
           "also_heard": [
+            {
+              "devanagari": "बोनस",
+              "roman": "bonus",
+              "kind": "english_loan",
+              "note": "Commonly used English loanword in everyday speech."
+            },
             {
               "devanagari": "इनाम",
               "roman": "inaam",
@@ -67,8 +74,8 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "कंपनी ने कर्मचारियों को वार्षिक बोनस दिया।",
-            "hindi_transliteration_simple": "kampani ne karmachariyon ko varshik bonas diya.",
+            "hindi_devanagari": "कंपनी ने कर्मचारियों को वार्षिक अधिलाभ दिया।",
+            "hindi_transliteration_simple": "kampani ne karmachariyon ko varshik adhilaabh diya.",
             "english": "The company gave the employees an annual bonus."
           },
           "usage_note": "The naturalized loanword बोनस is the usual term in modern Hindi for an extra payment or reward."
@@ -106,9 +113,112 @@
           "usage_note": "Used for an added advantage or perk; अतिरिक्त लाभ is the clear formal phrasing."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "25D2D19FAF19C2FD0B2DAD2C2D",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "296b3cb69e2077069fe23b83e26380f47d2a07fb3253e1be7582cadaa8ce1abf",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:43:14.048Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:bonus#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/bonus",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "bonus",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "an extra amount of money given in addition to regular pay or as a reward",
+            "formal_hindi": {
+              "devanagari": "बोनस",
+              "transliteration_simple": "bonas",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अधिलाभ",
+                "transliteration_simple": "adhilaabh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "इनाम",
+                "roman": "inaam",
+                "kind": "everyday",
+                "note": "Common in everyday speech for a reward or extra payment."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कंपनी ने कर्मचारियों को वार्षिक बोनस दिया।",
+              "hindi_transliteration_simple": "kampani ne karmachariyon ko varshik bonas diya.",
+              "english": "The company gave the employees an annual bonus."
+            },
+            "usage_note": "The naturalized loanword बोनस is the usual term in modern Hindi for an extra payment or reward."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "an extra benefit or advantage included with something",
+            "formal_hindi": {
+              "devanagari": "अतिरिक्त लाभ",
+              "transliteration_simple": "atirikt laabh",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अधिलाभ",
+                "transliteration_simple": "adhilaabh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फायदा",
+                "roman": "phaayda",
+                "kind": "everyday",
+                "note": "Everyday word for an advantage or benefit."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस योजना का अतिरिक्त लाभ यह है कि इसमें निःशुल्क सेवा मिलती है।",
+              "hindi_transliteration_simple": "is yojana ka atirikt laabh yah hai ki ismein nihshulk seva milti hai.",
+              "english": "The extra benefit of this scheme is that it includes free service."
+            },
+            "usage_note": "Used for an added advantage or perk; अतिरिक्त लाभ is the clear formal phrasing."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

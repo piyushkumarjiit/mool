@@ -7,19 +7,21 @@
   "freq_rank": 2058,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "26C86F6999F724E9661D9ED34D",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "d64f78ffd504b140ea5a59a9ab2a027a5e5faf383be372f3c6c674412d17d6d2",
+    "revision_id": "09B7A42BDADB0C027246A60DA8",
+    "revision_number": 2,
+    "parent_revision_id": "26C86F6999F724E9661D9ED34D",
+    "content_sha256": "dbbc04dcb1a7ac6f9e79daf6485ba942a8c8ddd3e9b5386a7743255d17cc0d85",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D3 quality pass: promote attested standard Hindi term and move loanword to also_heard.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:47:50.674Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T18:12:00.000Z",
+    "reviewed_at": "2026-12-17T18:12:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/express",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -116,18 +123,18 @@
           "pos": "noun",
           "english_gloss": "a fast train that stops at only a few stations",
           "formal_hindi": {
-            "devanagari": "एक्सप्रेस",
-            "transliteration_simple": "express",
+            "devanagari": "द्रुतगामी रेल",
+            "transliteration_simple": "drutgami rail",
             "gender": "f"
           },
-          "alt_formal_hindi": [
-            {
-              "devanagari": "द्रुतगामी रेल",
-              "transliteration_simple": "drutgami rel",
-              "gender": "f"
-            }
-          ],
+          "alt_formal_hindi": [],
           "also_heard": [
+            {
+              "devanagari": "एक्सप्रेस",
+              "roman": "express",
+              "kind": "english_loan",
+              "note": "Commonly used English loanword in everyday speech."
+            },
             {
               "devanagari": "फास्ट ट्रेन",
               "roman": "fast train",
@@ -136,16 +143,156 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "एक्सप्रेस रेल कुछ ही स्टेशनों पर रुकती है।",
-            "hindi_transliteration_simple": "express rel kuchh hi steshano par rukti hai.",
+            "hindi_devanagari": "द्रुतगामी रेल कुछ ही स्टेशनों पर रुकती है।",
+            "hindi_transliteration_simple": "drutgami rail kuchh hi steshano par rukti hai.",
             "english": "The express train stops at only a few stations."
           },
           "usage_note": "Naturalized loanword widely used for fast long-distance trains."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "26C86F6999F724E9661D9ED34D",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "d64f78ffd504b140ea5a59a9ab2a027a5e5faf383be372f3c6c674412d17d6d2",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:47:50.674Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:express#s1,s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/express",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "express",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to put a thought or feeling into words or show it clearly",
+            "formal_hindi": {
+              "devanagari": "अभिव्यक्त करना",
+              "transliteration_simple": "abhivyakt karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रकट करना",
+                "transliteration_simple": "prakat karna",
+                "gender": null
+              },
+              {
+                "devanagari": "जताना",
+                "transliteration_simple": "jatana",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एक्सप्रेस करना",
+                "roman": "express karna",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for feelings and opinions."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपनी खुशी साफ शब्दों में अभिव्यक्त की।",
+              "hindi_transliteration_simple": "usne apni khushi saaf shabdon mein abhivyakt ki.",
+              "english": "She expressed her happiness in clear words."
+            },
+            "usage_note": "Standard formal verb for expressing thoughts, feelings, or opinions."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "stated clearly and directly, not implied",
+            "formal_hindi": {
+              "devanagari": "स्पष्ट",
+              "transliteration_simple": "spasht",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सुस्पष्ट",
+                "transliteration_simple": "suspasht",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एक्सप्रेस",
+                "roman": "express",
+                "kind": "english_loan",
+                "note": "Used in phrases like express permission or express instruction."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने स्पष्ट अनुमति दी कि वह कल जा सकता है।",
+              "hindi_transliteration_simple": "usne spasht anumati di ki vah kal ja sakta hai.",
+              "english": "He gave express permission that she may go tomorrow."
+            },
+            "usage_note": "Used for clearly stated instructions, permission, or wishes."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a fast train that stops at only a few stations",
+            "formal_hindi": {
+              "devanagari": "एक्सप्रेस",
+              "transliteration_simple": "express",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "द्रुतगामी रेल",
+                "transliteration_simple": "drutgami rel",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फास्ट ट्रेन",
+                "roman": "fast train",
+                "kind": "english_loan",
+                "note": "Everyday spoken term for a fast train."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "एक्सप्रेस रेल कुछ ही स्टेशनों पर रुकती है।",
+              "hindi_transliteration_simple": "express rel kuchh hi steshano par rukti hai.",
+              "english": "The express train stops at only a few stations."
+            },
+            "usage_note": "Naturalized loanword widely used for fast long-distance trains."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

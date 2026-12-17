@@ -7,19 +7,21 @@
   "freq_rank": 3298,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "A0DB7A9243F2A069DF09CCDB2B",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "3518093a31bdb189a09c5ce591b2edd10986191dfa440ed0dc3c33a44ef79900",
+    "revision_id": "DABCF7F06A40F40FCE9E85D6C5",
+    "revision_number": 2,
+    "parent_revision_id": "A0DB7A9243F2A069DF09CCDB2B",
+    "content_sha256": "653f354bf6b822beb3452b07f3fe27ce3d308c6f48435a8996e7ce0ea06ea55f",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D3 quality pass: promote attested standard Hindi term and move loanword to also_heard.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:45:32.614Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T18:12:00.000Z",
+    "reviewed_at": "2026-12-17T18:12:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/guarantee",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,18 +54,18 @@
           "pos": "noun",
           "english_gloss": "a promise or assurance that something will be done or will happen",
           "formal_hindi": {
-            "devanagari": "गारंटी",
-            "transliteration_simple": "garanti",
-            "gender": "f"
+            "devanagari": "आश्वासन",
+            "transliteration_simple": "aashvaasan",
+            "gender": "m"
           },
-          "alt_formal_hindi": [
-            {
-              "devanagari": "आश्वासन",
-              "transliteration_simple": "aashvaasan",
-              "gender": "m"
-            }
-          ],
+          "alt_formal_hindi": [],
           "also_heard": [
+            {
+              "devanagari": "गारंटी",
+              "roman": "guarantee",
+              "kind": "english_loan",
+              "note": "Commonly used English loanword in everyday speech."
+            },
             {
               "devanagari": "भरोसा",
               "roman": "bharosa",
@@ -67,8 +74,8 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "दुकानदार ने सामान की गुणवत्ता की गारंटी दी।",
-            "hindi_transliteration_simple": "dukandaar ne saamaan ki gunvatta ki garanti di.",
+            "hindi_devanagari": "दुकानदार ने सामान की गुणवत्ता का आश्वासन दिया।",
+            "hindi_transliteration_simple": "dukandaar ne saamaan ki gunvatta ka aashvaasan diya.",
             "english": "The shopkeeper gave a guarantee of the goods' quality."
           },
           "usage_note": "Naturalized loanword widely used for commercial and general assurances."
@@ -138,9 +145,144 @@
           "usage_note": "Standard term for a pledge or security, especially in financial and legal contexts."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "A0DB7A9243F2A069DF09CCDB2B",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "3518093a31bdb189a09c5ce591b2edd10986191dfa440ed0dc3c33a44ef79900",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:45:32.614Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:guarantee#s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/guarantee",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "guarantee",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a promise or assurance that something will be done or will happen",
+            "formal_hindi": {
+              "devanagari": "गारंटी",
+              "transliteration_simple": "garanti",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आश्वासन",
+                "transliteration_simple": "aashvaasan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "भरोसा",
+                "roman": "bharosa",
+                "kind": "everyday",
+                "note": "Common in everyday speech for trust or assurance."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दुकानदार ने सामान की गुणवत्ता की गारंटी दी।",
+              "hindi_transliteration_simple": "dukandaar ne saamaan ki gunvatta ki garanti di.",
+              "english": "The shopkeeper gave a guarantee of the goods' quality."
+            },
+            "usage_note": "Naturalized loanword widely used for commercial and general assurances."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a formal assurance, often in writing, that a product will work correctly or be repaired if it fails",
+            "formal_hindi": {
+              "devanagari": "वारंटी",
+              "transliteration_simple": "varanti",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "गारंटी",
+                "transliteration_simple": "garanti",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "वारंटी कार्ड",
+                "roman": "varanti card",
+                "kind": "english_loan",
+                "note": "Commonly used for the written warranty document."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस घड़ी पर एक वर्ष की वारंटी है।",
+              "hindi_transliteration_simple": "is ghadi par ek varsh ki varanti hai.",
+              "english": "This watch has a one-year warranty."
+            },
+            "usage_note": "Standard term for a product warranty or written assurance."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a security or pledge given to ensure that an obligation will be fulfilled",
+            "formal_hindi": {
+              "devanagari": "ज़मानत",
+              "transliteration_simple": "zamaanat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रतिभूति",
+                "transliteration_simple": "pratibhooti",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "जमानत",
+                "roman": "jamaanat",
+                "kind": "everyday",
+                "note": "Common spelling without the nuqta in everyday writing."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने ऋण के लिए अपनी भूमि की ज़मानत दी।",
+              "hindi_transliteration_simple": "usne rin ke liye apni bhoomi ki zamaanat di.",
+              "english": "He gave his land as security for the loan."
+            },
+            "usage_note": "Standard term for a pledge or security, especially in financial and legal contexts."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
+  ]
 }

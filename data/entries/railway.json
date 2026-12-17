@@ -7,19 +7,21 @@
   "freq_rank": 3189,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "C02E35B546B90FFE88A01EB646",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "604f1269b0bd989581184f6b68644ad76ad0b8c086f544e8c62ade3a918bd89e",
+    "revision_id": "45DF6BAC2E9EFF276251189DDA",
+    "revision_number": 2,
+    "parent_revision_id": "C02E35B546B90FFE88A01EB646",
+    "content_sha256": "380e7061712349f712e399178c1ccb25ddc5472f8b3de3086c3ef694817c1f99",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D3 quality pass: promote attested standard Hindi term and move loanword to also_heard.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:47:45.612Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T18:12:00.000Z",
+    "reviewed_at": "2026-12-17T18:12:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/railway",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,8 +54,8 @@
           "pos": "noun",
           "english_gloss": "a transport system of trains running on rails for passengers or goods",
           "formal_hindi": {
-            "devanagari": "रेलवे",
-            "transliteration_simple": "railway",
+            "devanagari": "रेल विभाग",
+            "transliteration_simple": "rail vibhag",
             "gender": "m"
           },
           "alt_formal_hindi": [
@@ -56,17 +63,19 @@
               "devanagari": "रेल मार्ग",
               "transliteration_simple": "rail marg",
               "gender": "m"
-            },
-            {
-              "devanagari": "रेल विभाग",
-              "transliteration_simple": "rail vibhag",
-              "gender": "m"
             }
           ],
-          "also_heard": [],
+          "also_heard": [
+            {
+              "devanagari": "रेलवे",
+              "roman": "railway",
+              "kind": "english_loan",
+              "note": "Commonly used English loanword in everyday speech."
+            }
+          ],
           "example": {
-            "hindi_devanagari": "रेलवे ने इस मार्ग पर नई गाड़ियाँ चलाईं।",
-            "hindi_transliteration_simple": "railway ne is marg par nayi gaadiyan chalayin.",
+            "hindi_devanagari": "रेल विभाग ने इस मार्ग पर नई गाड़ियाँ चलाईं।",
+            "hindi_transliteration_simple": "rail vibhag ne is marg par nayi gaadiyan chalayin.",
             "english": "The railway ran new trains on this route."
           },
           "usage_note": "The standard everyday term for the rail transport system and the organization that runs it."
@@ -104,9 +113,110 @@
           "usage_note": "Used when referring to the physical track rather than the whole transport system."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "C02E35B546B90FFE88A01EB646",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "604f1269b0bd989581184f6b68644ad76ad0b8c086f544e8c62ade3a918bd89e",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:47:45.612Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:railway#s1,s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/railway",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "railway",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a transport system of trains running on rails for passengers or goods",
+            "formal_hindi": {
+              "devanagari": "रेलवे",
+              "transliteration_simple": "railway",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "रेल मार्ग",
+                "transliteration_simple": "rail marg",
+                "gender": "m"
+              },
+              {
+                "devanagari": "रेल विभाग",
+                "transliteration_simple": "rail vibhag",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "रेलवे ने इस मार्ग पर नई गाड़ियाँ चलाईं।",
+              "hindi_transliteration_simple": "railway ne is marg par nayi gaadiyan chalayin.",
+              "english": "The railway ran new trains on this route."
+            },
+            "usage_note": "The standard everyday term for the rail transport system and the organization that runs it."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the track of parallel rails on which trains travel",
+            "formal_hindi": {
+              "devanagari": "रेलमार्ग",
+              "transliteration_simple": "railmarg",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "रेल पटरी",
+                "transliteration_simple": "rail patri",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पटरी",
+                "roman": "patri",
+                "kind": "everyday",
+                "note": "Common spoken word for the rail track itself."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मज़दूरों ने रेलमार्ग की मरम्मत की।",
+              "hindi_transliteration_simple": "mazdooron ne railmarg ki marmmat ki.",
+              "english": "The workers repaired the railway track."
+            },
+            "usage_note": "Used when referring to the physical track rather than the whole transport system."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; attested via IIT Bombay Hindi WordNet)."
+    }
+  ]
 }

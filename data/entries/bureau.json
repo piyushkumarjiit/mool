@@ -7,19 +7,21 @@
   "freq_rank": 3477,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "E3356B259A613B4E72BD7EB4D6",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "757c1829a56db020995bc9bda818c60aff5b2a252413319bfcb4b61cf44ec800",
+    "revision_id": "69A7CC66F9537B175A1E449BDF",
+    "revision_number": 2,
+    "parent_revision_id": "E3356B259A613B4E72BD7EB4D6",
+    "content_sha256": "3fe94f0817e68101d46dd0971745c778f7490ccec025431c9a9d86e7b8c12a79",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D3 quality pass: promote attested standard Hindi term and move loanword to also_heard.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:11:28.460Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T18:12:00.000Z",
+    "reviewed_at": "2026-12-17T18:12:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/bureau",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,8 +54,8 @@
           "pos": "noun",
           "english_gloss": "a government department or administrative office",
           "formal_hindi": {
-            "devanagari": "ब्यूरो",
-            "transliteration_simple": "byuro",
+            "devanagari": "कार्यालय",
+            "transliteration_simple": "karyalay",
             "gender": "m"
           },
           "alt_formal_hindi": [
@@ -56,14 +63,15 @@
               "devanagari": "विभाग",
               "transliteration_simple": "vibhag",
               "gender": "m"
-            },
-            {
-              "devanagari": "कार्यालय",
-              "transliteration_simple": "karyalay",
-              "gender": "m"
             }
           ],
           "also_heard": [
+            {
+              "devanagari": "ब्यूरो",
+              "roman": "bureau",
+              "kind": "english_loan",
+              "note": "Commonly used English loanword in everyday speech."
+            },
             {
               "devanagari": "एजेंसी",
               "roman": "agency",
@@ -72,8 +80,8 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "सरकार ने नया ब्यूरो स्थापित किया।",
-            "hindi_transliteration_simple": "sarkar ne naya byuro sthapit kiya.",
+            "hindi_devanagari": "सरकार ने नया कार्यालय स्थापित किया।",
+            "hindi_transliteration_simple": "sarkar ne naya karyalay sthapit kiya.",
             "english": "The government established a new bureau."
           },
           "usage_note": "Naturalized loanword widely used for government departments and administrative offices."
@@ -111,9 +119,117 @@
           "usage_note": "Used for information or news-gathering offices; ब्यूरो is common in compound phrases."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "E3356B259A613B4E72BD7EB4D6",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "757c1829a56db020995bc9bda818c60aff5b2a252413319bfcb4b61cf44ec800",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:11:28.460Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:bureau#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/bureau",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "bureau",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a government department or administrative office",
+            "formal_hindi": {
+              "devanagari": "ब्यूरो",
+              "transliteration_simple": "byuro",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विभाग",
+                "transliteration_simple": "vibhag",
+                "gender": "m"
+              },
+              {
+                "devanagari": "कार्यालय",
+                "transliteration_simple": "karyalay",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एजेंसी",
+                "roman": "agency",
+                "kind": "english_loan",
+                "note": "Common in news and official contexts for a government agency."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "सरकार ने नया ब्यूरो स्थापित किया।",
+              "hindi_transliteration_simple": "sarkar ne naya byuro sthapit kiya.",
+              "english": "The government established a new bureau."
+            },
+            "usage_note": "Naturalized loanword widely used for government departments and administrative offices."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "an office or organization that collects and provides information or news",
+            "formal_hindi": {
+              "devanagari": "समाचार कार्यालय",
+              "transliteration_simple": "samachar karyalay",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सूचना कार्यालय",
+                "transliteration_simple": "suchna karyalay",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ब्यूरो",
+                "roman": "byuro",
+                "kind": "everyday",
+                "note": "Common in phrases like news bureau."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "समाचार कार्यालय ने नई सूचना जारी की।",
+              "hindi_transliteration_simple": "samachar karyalay ne nayi suchna jaari ki.",
+              "english": "The news bureau released new information."
+            },
+            "usage_note": "Used for information or news-gathering offices; ब्यूरो is common in compound phrases."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

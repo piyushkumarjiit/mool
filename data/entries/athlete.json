@@ -7,19 +7,21 @@
   "freq_rank": 3923,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "8B97644962512C99A5DCDE39AF",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "a503ff678f9023282fa8841c203e4bd16d876c0fcbc263146da3ca05dacf8fd8",
+    "revision_id": "ADE727E85D1BACCAC857C26805",
+    "revision_number": 2,
+    "parent_revision_id": "8B97644962512C99A5DCDE39AF",
+    "content_sha256": "d2e0afb9d88bbcab7d1db2017c340a41c410375ff44236a851e9aedad273c1d9",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D3 quality pass: promote attested standard Hindi term and move loanword to also_heard.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:19:49.572Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T18:12:00.000Z",
+    "reviewed_at": "2026-12-17T18:12:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/athlete",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,28 +54,22 @@
           "pos": "noun",
           "english_gloss": "a person who takes part in competitive sports, especially track and field events",
           "formal_hindi": {
-            "devanagari": "एथलीट",
-            "transliteration_simple": "ethleet",
+            "devanagari": "खिलाड़ी",
+            "transliteration_simple": "khiladi",
             "gender": "m"
           },
-          "alt_formal_hindi": [
-            {
-              "devanagari": "ऐथलीट",
-              "transliteration_simple": "aithleet",
-              "gender": "m"
-            }
-          ],
+          "alt_formal_hindi": [],
           "also_heard": [
             {
-              "devanagari": "खिलाड़ी",
-              "roman": "khiladi",
-              "kind": "everyday",
-              "note": "General everyday word for a player or sportsperson, used far more often in speech."
+              "devanagari": "एथलीट",
+              "roman": "athlete",
+              "kind": "english_loan",
+              "note": "Commonly used English loanword in everyday speech."
             }
           ],
           "example": {
-            "hindi_devanagari": "वह एक प्रसिद्ध एथलीट है और दौड़ में भाग लेता है।",
-            "hindi_transliteration_simple": "vah ek prasiddh ethleet hai aur daud mein bhaag leta hai.",
+            "hindi_devanagari": "वह एक प्रसिद्ध खिलाड़ी है और दौड़ में भाग लेता है।",
+            "hindi_transliteration_simple": "vah ek prasiddh khiladi hai aur daud mein bhaag leta hai.",
             "english": "He is a famous athlete and takes part in races."
           },
           "usage_note": "Naturalized loanword used for competitive sportspersons, especially in athletics and track events; the everyday word खिलाड़ी is broader and more colloquial."
@@ -106,9 +107,112 @@
           "usage_note": "Used when the emphasis is on physical strength and fitness rather than on competing in a sport."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "8B97644962512C99A5DCDE39AF",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "a503ff678f9023282fa8841c203e4bd16d876c0fcbc263146da3ca05dacf8fd8",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:19:49.572Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:athlete#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/athlete",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "athlete",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person who takes part in competitive sports, especially track and field events",
+            "formal_hindi": {
+              "devanagari": "एथलीट",
+              "transliteration_simple": "ethleet",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "ऐथलीट",
+                "transliteration_simple": "aithleet",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "खिलाड़ी",
+                "roman": "khiladi",
+                "kind": "everyday",
+                "note": "General everyday word for a player or sportsperson, used far more often in speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह एक प्रसिद्ध एथलीट है और दौड़ में भाग लेता है।",
+              "hindi_transliteration_simple": "vah ek prasiddh ethleet hai aur daud mein bhaag leta hai.",
+              "english": "He is a famous athlete and takes part in races."
+            },
+            "usage_note": "Naturalized loanword used for competitive sportspersons, especially in athletics and track events; the everyday word खिलाड़ी is broader and more colloquial."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a person who is exceptionally physically fit and strong",
+            "formal_hindi": {
+              "devanagari": "बलिष्ठ व्यक्ति",
+              "transliteration_simple": "balishth vyakti",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सबल व्यक्ति",
+                "transliteration_simple": "sabal vyakti",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "तगड़ा",
+                "roman": "tagda",
+                "kind": "everyday",
+                "note": "Colloquial adjective used for a strong, sturdy person."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह बलिष्ठ व्यक्ति है और भारी बोझ आसानी से उठा लेता है।",
+              "hindi_transliteration_simple": "vah balishth vyakti hai aur bhaari bojh aasani se utha leta hai.",
+              "english": "He is a strong, fit person and lifts heavy loads easily."
+            },
+            "usage_note": "Used when the emphasis is on physical strength and fitness rather than on competing in a sport."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }
