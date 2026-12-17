@@ -3,7 +3,12 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
 import { LIGHT_COLORS } from "../src/theme/tokens.js";
-import { getFakeSecureStoreSnapshot, resetFakeSecureStore } from "./fakeSecureStore.js";
+import {
+  AFTER_FIRST_UNLOCK_THIS_DEVICE_ONLY,
+  getFakeSecureStoreSnapshot,
+  getLastFakeSecureStoreOptions,
+  resetFakeSecureStore,
+} from "./fakeSecureStore.js";
 
 const slots: unknown[] = [];
 const cleanups: Array<() => void> = [];
@@ -35,21 +40,30 @@ vi.mock("react", async (importOriginal) => {
   };
 });
 
-const { asyncSetMock, pushMock, backMock, shareMock, clipboardMock, alertMock, pressables } =
-  vi.hoisted(() => ({
-    asyncSetMock: vi.fn(async () => {}),
-    pushMock: vi.fn(),
-    backMock: vi.fn(),
-    shareMock: vi.fn(async () => ({ action: "sharedAction" })),
-    clipboardMock: vi.fn(async () => true),
-    alertMock: vi.fn(),
-    pressables: [] as Array<{
-      label: string;
-      text: string;
-      disabled?: boolean | undefined;
-      onPress?: (() => void) | undefined;
-    }>,
-  }));
+const {
+  asyncSetMock,
+  pushMock,
+  backMock,
+  shareMock,
+  clipboardMock,
+  alertMock,
+  openUrlMock,
+  pressables,
+} = vi.hoisted(() => ({
+  asyncSetMock: vi.fn(async () => {}),
+  pushMock: vi.fn(),
+  backMock: vi.fn(),
+  shareMock: vi.fn(async () => ({ action: "sharedAction" })),
+  clipboardMock: vi.fn(async () => true),
+  alertMock: vi.fn(),
+  openUrlMock: vi.fn(async () => {}),
+  pressables: [] as Array<{
+    label: string;
+    text: string;
+    disabled?: boolean | undefined;
+    onPress?: (() => void) | undefined;
+  }>,
+}));
 
 vi.mock("@react-native-async-storage/async-storage", () => ({
   default: {
@@ -79,7 +93,11 @@ vi.mock("react-native", () => {
   };
   return {
     Alert: { alert: alertMock },
-    Linking: { openSettings: vi.fn(async () => {}), sendIntent: vi.fn(async () => {}) },
+    Linking: {
+      openSettings: vi.fn(async () => {}),
+      sendIntent: vi.fn(async () => {}),
+      openURL: openUrlMock,
+    },
     Modal: (p: { visible?: boolean; children?: ReactNode }) =>
       p.visible ? createElement("div", { "data-modal": "true" }, p.children) : null,
     Platform: { OS: "ios" },
@@ -145,7 +163,10 @@ vi.mock("../src/theme/PreferencesContext.js", () => ({
   }),
 }));
 
-import { ManageReviewersScreen } from "../src/components/ManageReviewersScreen.js";
+import {
+  ADD_REVIEWER_WORKFLOW_URL,
+  ManageReviewersScreen,
+} from "../src/components/ManageReviewersScreen.js";
 import { ReviewerSignInModal } from "../src/components/ReviewerSignInModal.js";
 import { SettingsScreen } from "../src/components/SettingsScreen.js";
 import {
@@ -153,6 +174,7 @@ import {
   countActiveAdminDevices,
   createAdminInvite,
   fetchAdminReviewers,
+  formatInviteShareMessage,
   loadReviewerSession,
   normalizeInviteCode,
   redeemInviteCode,
@@ -200,6 +222,7 @@ describe("reviewerAuth (PR 20a)", () => {
     shareMock.mockClear();
     clipboardMock.mockClear();
     alertMock.mockClear();
+    openUrlMock.mockClear();
     resetHooks();
   });
 
@@ -221,6 +244,19 @@ describe("reviewerAuth (PR 20a)", () => {
     const snap = getFakeSecureStoreSnapshot();
     expect(Object.keys(snap)).toEqual([REVIEWER_SESSION_KEY]);
     expect(JSON.parse(snap[REVIEWER_SESSION_KEY]!)).toEqual(REVIEWER_SESSION);
+    expect(getLastFakeSecureStoreOptions()).toEqual({
+      keychainAccessible: AFTER_FIRST_UNLOCK_THIS_DEVICE_ONLY,
+    });
+  });
+
+  it("saveReviewerSession sets AFTER_FIRST_UNLOCK_THIS_DEVICE_ONLY and formatInviteShareMessage uses Settings → About", async () => {
+    await saveReviewerSession(REVIEWER_SESSION);
+    expect(getLastFakeSecureStoreOptions()).toEqual({
+      keychainAccessible: AFTER_FIRST_UNLOCK_THIS_DEVICE_ONLY,
+    });
+    expect(formatInviteShareMessage("Sunita K.", "MOOL-7K9P-2X4M-Q8RT")).toContain(
+      "Settings → About → Reviewer sign-in",
+    );
   });
 
   it("discards bootstrap_secret immediately after adminBootstrap", async () => {
@@ -350,6 +386,7 @@ describe("PR 20a UI screens", () => {
     shareMock.mockClear();
     clipboardMock.mockClear();
     alertMock.mockClear();
+    openUrlMock.mockClear();
     resetHooks();
   });
 
@@ -602,5 +639,9 @@ describe("PR 20a UI screens", () => {
 
     pressables.find((p) => p.label === "Copy")?.onPress?.();
     expect(clipboardMock).toHaveBeenCalledWith("MOOL-7K9P-2X4M-Q8RT");
+
+    expect(html).toContain("Add reviewer on GitHub");
+    pressables.find((p) => p.label === "Add reviewer on GitHub")?.onPress?.();
+    expect(openUrlMock).toHaveBeenCalledWith(ADD_REVIEWER_WORKFLOW_URL);
   });
 });

@@ -163,7 +163,9 @@ export async function loadReviewerSession(): Promise<ReviewerSession | null> {
 
 /** Persist the reviewer session in OS secure storage (never AsyncStorage). */
 export async function saveReviewerSession(session: ReviewerSession): Promise<void> {
-  await SecureStore.setItemAsync(REVIEWER_SESSION_KEY, JSON.stringify(session));
+  await SecureStore.setItemAsync(REVIEWER_SESSION_KEY, JSON.stringify(session), {
+    keychainAccessible: SecureStore.AFTER_FIRST_UNLOCK_THIS_DEVICE_ONLY,
+  });
 }
 
 /** Remove the reviewer session from OS secure storage. */
@@ -555,7 +557,7 @@ export function formatInviteShareMessage(displayName: string, code: string): str
     "",
     code,
     "",
-    "Open Mool → Settings → Reviewer sign-in and enter this code. It expires in 72 hours and works once.",
+    "Open Mool → Settings → About → Reviewer sign-in and enter this code. It expires in 72 hours and works once.",
   ].join("\n");
 }
 

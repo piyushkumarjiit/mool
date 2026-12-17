@@ -1,7 +1,17 @@
 import * as Clipboard from "expo-clipboard";
 import { useRouter } from "expo-router";
 import { useCallback, useEffect, useState } from "react";
-import { Alert, Modal, Pressable, ScrollView, Share, StyleSheet, Text, View } from "react-native";
+import {
+  Alert,
+  Linking,
+  Modal,
+  Pressable,
+  ScrollView,
+  Share,
+  StyleSheet,
+  Text,
+  View,
+} from "react-native";
 import {
   countActiveAdminDevices,
   createAdminInvite,
@@ -20,6 +30,9 @@ import {
   type ReviewerSession,
 } from "../review/reviewerAuth";
 import { usePreferences } from "../theme/PreferencesContext";
+
+export const ADD_REVIEWER_WORKFLOW_URL =
+  "https://github.com/piyushkumarjiit/mool/actions/workflows/add-reviewer.yml";
 
 export interface ManageReviewersScreenProps {
   initialSession?: ReviewerSession | null;
@@ -359,10 +372,24 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
             );
           })}
 
-          <Text style={[s.footnote, { color: c.text2 }]}>
-            Reviewers are loaded from data/experts.json (set github_username: null for family
-            reviewers). Tap Refresh after updating the file.
-          </Text>
+          <View style={s.footerBox}>
+            <Text style={[s.footnote, { color: c.text2 }]}>
+              Add reviewers to data/experts.json first. Newly merged reviewers may take a few
+              minutes to appear after tapping Refresh.
+            </Text>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel="Add reviewer on GitHub"
+              onPress={() => {
+                void Linking.openURL(ADD_REVIEWER_WORKFLOW_URL);
+              }}
+              style={[s.addReviewerBtn, { borderColor: c.border, backgroundColor: c.surface }]}
+            >
+              <Text style={[s.addReviewerText, { color: c.primary }]}>
+                Add reviewer on GitHub ↗
+              </Text>
+            </Pressable>
+          </View>
         </ScrollView>
       )}
 
@@ -398,7 +425,7 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
                 </Pressable>
               </View>
               <Text style={[s.sheetSub, { color: c.text2 }]}>
-                {`Share this code with @${createdInvite.invite.reviewer_handle} (e.g. on WhatsApp). They enter it in Settings → Reviewer sign-in.`}
+                {`Share this code with @${createdInvite.invite.reviewer_handle} (e.g. on WhatsApp). They enter it in Settings → About → Reviewer sign-in.`}
               </Text>
               <View style={[s.codeBox, { backgroundColor: c.surface2, borderColor: c.border }]}>
                 <Text selectable style={[s.codeText, { color: c.text }]}>
@@ -518,7 +545,18 @@ const s = StyleSheet.create({
   revokeText: { fontSize: 13, fontWeight: "600" },
   lockoutNote: { fontSize: 12, marginTop: 4, lineHeight: 17 },
   emptyRow: { fontSize: 13, paddingTop: 4 },
-  footnote: { fontSize: 12, lineHeight: 18, marginTop: 4 },
+  footerBox: { gap: 10, marginTop: 4 },
+  footnote: { fontSize: 12, lineHeight: 18 },
+  addReviewerBtn: {
+    alignSelf: "flex-start",
+    borderWidth: 1,
+    borderRadius: 10,
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    minHeight: 38,
+    justifyContent: "center",
+  },
+  addReviewerText: { fontSize: 13, fontWeight: "600" },
   overlay: { flex: 1, justifyContent: "flex-end" },
   scrim: {
     position: "absolute",
