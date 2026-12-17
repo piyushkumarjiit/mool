@@ -7,19 +7,21 @@
   "freq_rank": 246,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "DF0F36D356F84F6B820804E027",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "884323c313394b9d116d842d2aa22e88b0e9c00505b5785f8b8339cc4d6065d4",
+    "revision_id": "A8925120A5BF3259A39EA66951",
+    "revision_number": 2,
+    "parent_revision_id": "DF0F36D356F84F6B820804E027",
+    "content_sha256": "b47056c08646411d36ef5fbf3b0140a2cfbee1dc46a13d8dbce324d9c3d78eeb",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:52:47.030Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/full",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:full#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,19 @@
           "pos": "adjective",
           "english_gloss": "containing as much as possible; holding no more",
           "formal_hindi": {
-            "devanagari": "भरा हुआ",
-            "transliteration_simple": "bhara hua",
+            "devanagari": "भरा",
+            "transliteration_simple": "bhara",
             "gender": null
           },
           "alt_formal_hindi": [
             {
               "devanagari": "पूर्ण",
               "transliteration_simple": "purna",
+              "gender": null
+            },
+            {
+              "devanagari": "भरपूर",
+              "transliteration_simple": "bharpoor",
               "gender": null
             }
           ],
@@ -59,12 +76,18 @@
               "roman": "full",
               "kind": "english_loan",
               "note": "Common in spoken Hindi, especially for containers and seats."
+            },
+            {
+              "devanagari": "भरा हुआ",
+              "roman": "bhara hua",
+              "kind": "everyday",
+              "note": "common everyday phrase for 'filled'"
             }
           ],
           "example": {
-            "hindi_devanagari": "बर्तन पानी से भरा हुआ है।",
-            "hindi_transliteration_simple": "bartan paani se bhara hua hai.",
-            "english": "The vessel is full of water."
+            "hindi_devanagari": "घड़ा पानी से भरा है।",
+            "hindi_transliteration_simple": "ghada pani se bhara hai.",
+            "english": "The pitcher is full of water."
           },
           "usage_note": "Everyday adjective for a container, space, or seat that cannot hold more."
         },
@@ -101,9 +124,107 @@
           "usage_note": "Used for completeness of information, payment, or an amount."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "DF0F36D356F84F6B820804E027",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "884323c313394b9d116d842d2aa22e88b0e9c00505b5785f8b8339cc4d6065d4",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:52:47.030Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/full",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "full",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "containing as much as possible; holding no more",
+            "formal_hindi": {
+              "devanagari": "भरा हुआ",
+              "transliteration_simple": "bhara hua",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पूर्ण",
+                "transliteration_simple": "purna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फुल",
+                "roman": "full",
+                "kind": "english_loan",
+                "note": "Common in spoken Hindi, especially for containers and seats."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बर्तन पानी से भरा हुआ है।",
+              "hindi_transliteration_simple": "bartan paani se bhara hua hai.",
+              "english": "The vessel is full of water."
+            },
+            "usage_note": "Everyday adjective for a container, space, or seat that cannot hold more."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "complete; with nothing missing",
+            "formal_hindi": {
+              "devanagari": "पूरा",
+              "transliteration_simple": "pura",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "संपूर्ण",
+                "transliteration_simple": "sampurna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फुल",
+                "roman": "full",
+                "kind": "english_loan",
+                "note": "Used in phrases like full marks or full details."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कृपया पूरा विवरण भरें।",
+              "hindi_transliteration_simple": "kripya pura vivaran bharen.",
+              "english": "Please fill in the complete details."
+            },
+            "usage_note": "Used for completeness of information, payment, or an amount."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

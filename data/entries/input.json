@@ -7,19 +7,21 @@
   "freq_rank": 3876,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "5D48E33C8F6DA1C27BB79BCCE5",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "b0d5dcf09d91644dfddc678b41a5ce47cc0602832649a3549e3be2a66704d45d",
+    "revision_id": "F6261AC63812882E61D674F1C9",
+    "revision_number": 2,
+    "parent_revision_id": "5D48E33C8F6DA1C27BB79BCCE5",
+    "content_sha256": "066aa3818d5221bfe9d1e3d06ae655b9296588fa55265d71d5f92bda2c96406a",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:18:36.969Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/input",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,23 +49,23 @@
           "pos": "noun",
           "english_gloss": "data or information supplied to a computer or process",
           "formal_hindi": {
-            "devanagari": "इनपुट",
-            "transliteration_simple": "input",
+            "devanagari": "आदान",
+            "transliteration_simple": "aadaan",
             "gender": "m"
           },
           "alt_formal_hindi": [],
           "also_heard": [
             {
-              "devanagari": "आदान",
-              "roman": "aadaan",
-              "kind": "everyday",
-              "note": "Formal-sounding Hindi alternative used in technical writing."
+              "devanagari": "इनपुट",
+              "roman": "input",
+              "kind": "english_loan",
+              "note": "everyday English loan for computer input"
             }
           ],
           "example": {
-            "hindi_devanagari": "कृपया इस कार्यक्रम में सही इनपुट दें।",
-            "hindi_transliteration_simple": "kripya is karyakram mein sahi input den.",
-            "english": "Please give the correct input to this program."
+            "hindi_devanagari": "संगणक को दिया गया आदान ही उसके परिणाम का आधार होता है।",
+            "hindi_transliteration_simple": "sanganak ko diya gaya aadaan hi uske parinaam ka aadhaar hota hai.",
+            "english": "The input given to a computer is the very basis of its output."
           },
           "usage_note": "Established naturalized loanword for computer or process data; widely used in everyday and technical Hindi."
         },
@@ -95,9 +102,101 @@
           "usage_note": "Use योगदान for a general contribution; सुझाव fits when the input is advice or a suggestion."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "5D48E33C8F6DA1C27BB79BCCE5",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "b0d5dcf09d91644dfddc678b41a5ce47cc0602832649a3549e3be2a66704d45d",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:18:36.969Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/input",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "input",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "data or information supplied to a computer or process",
+            "formal_hindi": {
+              "devanagari": "इनपुट",
+              "transliteration_simple": "input",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "आदान",
+                "roman": "aadaan",
+                "kind": "everyday",
+                "note": "Formal-sounding Hindi alternative used in technical writing."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कृपया इस कार्यक्रम में सही इनपुट दें।",
+              "hindi_transliteration_simple": "kripya is karyakram mein sahi input den.",
+              "english": "Please give the correct input to this program."
+            },
+            "usage_note": "Established naturalized loanword for computer or process data; widely used in everyday and technical Hindi."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a contribution of work, opinion, or advice",
+            "formal_hindi": {
+              "devanagari": "योगदान",
+              "transliteration_simple": "yogdaan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सुझाव",
+                "transliteration_simple": "sujhaav",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "इनपुट",
+                "roman": "input",
+                "kind": "english_loan",
+                "note": "Common in meetings and workplace discussion."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस योजना में उसका योगदान बहुत उपयोगी रहा।",
+              "hindi_transliteration_simple": "is yojana mein uska yogdaan bahut upyogi raha.",
+              "english": "His contribution to this plan was very useful."
+            },
+            "usage_note": "Use योगदान for a general contribution; सुझाव fits when the input is advice or a suggestion."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

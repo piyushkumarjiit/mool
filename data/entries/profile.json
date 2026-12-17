@@ -7,19 +7,21 @@
   "freq_rank": 1565,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "BFAA3D08AD5BE23DF73087FF45",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "4e41dd1d5a537cd8b1f0845e89aa74b16f2f424b672cb170b64f3bba1570a362",
+    "revision_id": "C0E6DA8B2989668392D0CE2F6C",
+    "revision_number": 2,
+    "parent_revision_id": "BFAA3D08AD5BE23DF73087FF45",
+    "content_sha256": "d9482fe2fdaef696ff9d58725af3fea7f46d885ff9b81a4af886c6b39517daa3",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:33:16.755Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/profile",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -80,8 +87,40 @@
           "pos": "noun",
           "english_gloss": "a short summary of a person's background, interests, or qualities",
           "formal_hindi": {
-            "devanagari": "प्रोफ़ाइल",
-            "transliteration_simple": "profile",
+            "devanagari": "व्यक्तिगत विवरण",
+            "transliteration_simple": "vyaktigat vivaran",
+            "gender": "m"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "परिचय",
+              "transliteration_simple": "parichay",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "प्रोफ़ाइल",
+              "roman": "profile",
+              "kind": "english_loan",
+              "note": "English loanword used in everyday speech"
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "प्रतियोगिता के आवेदन पत्र में उसका संक्षिप्त व्यक्तिगत विवरण भी देना आवश्यक है।",
+            "hindi_transliteration_simple": "pratiyogita ke aavedan patra mein uska sankshipt vyaktigat vivaran bhi dena aavashyak hai.",
+            "english": "It is also necessary to give his brief personal profile in the application form for the competition."
+          },
+          "usage_note": "The naturalized loanword is standard for personal summaries; व्यक्तिगत विवरण is a formal descriptive alternative."
+        },
+        {
+          "sense_id": "s3",
+          "sense_order": 3,
+          "pos": "noun",
+          "english_gloss": "a page or section in a software or internet system where a user provides personal information",
+          "formal_hindi": {
+            "devanagari": "व्यक्तिगत विवरण पृष्ठ",
+            "transliteration_simple": "vyaktigat vivaran prishth",
             "gender": "m"
           },
           "alt_formal_hindi": [
@@ -93,42 +132,146 @@
           ],
           "also_heard": [
             {
-              "devanagari": "परिचय",
-              "roman": "parichay",
-              "kind": "everyday",
-              "note": "Common spoken word for a brief introduction or summary."
+              "devanagari": "प्रोफ़ाइल",
+              "roman": "profile",
+              "kind": "english_loan",
+              "note": "English loanword used for a user profile page"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने अपनी प्रोफ़ाइल में अपनी रुचियाँ लिखीं।",
-            "hindi_transliteration_simple": "usne apni profile mein apni ruchiyan likhin.",
-            "english": "She wrote her interests in her profile."
-          },
-          "usage_note": "The naturalized loanword is standard for personal summaries; व्यक्तिगत विवरण is a formal descriptive alternative."
-        },
-        {
-          "sense_id": "s3",
-          "sense_order": 3,
-          "pos": "noun",
-          "english_gloss": "a page or section in a software or internet system where a user provides personal information",
-          "formal_hindi": {
-            "devanagari": "प्रोफ़ाइल",
-            "transliteration_simple": "profile",
-            "gender": "m"
-          },
-          "alt_formal_hindi": [],
-          "also_heard": [],
-          "example": {
-            "hindi_devanagari": "कृपया अपनी प्रोफ़ाइल की जानकारी अद्यतन करें।",
-            "hindi_transliteration_simple": "kripya apni profile ki jankari adyatan karen.",
-            "english": "Please update your profile information."
+            "hindi_devanagari": "नए सदस्य को अपना व्यक्तिगत विवरण पृष्ठ भरने के बाद ही सेवा का उपयोग करने की अनुमति मिलती है।",
+            "hindi_transliteration_simple": "naye sadasya ko apna vyaktigat vivaran prishth bharne ke baad hi seva ka upyog karne ki anumati milti hai.",
+            "english": "A new member is allowed to use the service only after filling in his personal profile page."
           },
           "usage_note": "Established naturalized loanword for online user profiles; no non-loan Hindi term is in common use."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "BFAA3D08AD5BE23DF73087FF45",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "4e41dd1d5a537cd8b1f0845e89aa74b16f2f424b672cb170b64f3bba1570a362",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:33:16.755Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/profile",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "profile",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a side view or outline of a person's face or head",
+            "formal_hindi": {
+              "devanagari": "पार्श्वचित्र",
+              "transliteration_simple": "parshvachitra",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पार्श्वदृश्य",
+                "transliteration_simple": "parshvadrishya",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "प्रोफ़ाइल",
+                "roman": "profile",
+                "kind": "english_loan",
+                "note": "Common in everyday speech, especially for online profiles."
+              },
+              {
+                "devanagari": "बगल का चित्र",
+                "roman": "bagal ka chitra",
+                "kind": "everyday",
+                "note": "Descriptive spoken phrase for a side-view picture."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "चित्रकार ने राजा का पार्श्वचित्र बनाया।",
+              "hindi_transliteration_simple": "chitrakar ne raja ka parshvachitra banaya.",
+              "english": "The painter made a side-profile portrait of the king."
+            },
+            "usage_note": "Used for a side-view portrait or outline; the loanword is more common in modern contexts."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a short summary of a person's background, interests, or qualities",
+            "formal_hindi": {
+              "devanagari": "प्रोफ़ाइल",
+              "transliteration_simple": "profile",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "व्यक्तिगत विवरण",
+                "transliteration_simple": "vyaktigat vivaran",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "परिचय",
+                "roman": "parichay",
+                "kind": "everyday",
+                "note": "Common spoken word for a brief introduction or summary."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपनी प्रोफ़ाइल में अपनी रुचियाँ लिखीं।",
+              "hindi_transliteration_simple": "usne apni profile mein apni ruchiyan likhin.",
+              "english": "She wrote her interests in her profile."
+            },
+            "usage_note": "The naturalized loanword is standard for personal summaries; व्यक्तिगत विवरण is a formal descriptive alternative."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a page or section in a software or internet system where a user provides personal information",
+            "formal_hindi": {
+              "devanagari": "प्रोफ़ाइल",
+              "transliteration_simple": "profile",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "कृपया अपनी प्रोफ़ाइल की जानकारी अद्यतन करें।",
+              "hindi_transliteration_simple": "kripya apni profile ki jankari adyatan karen.",
+              "english": "Please update your profile information."
+            },
+            "usage_note": "Established naturalized loanword for online user profiles; no non-loan Hindi term is in common use."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

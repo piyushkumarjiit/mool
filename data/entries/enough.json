@@ -7,19 +7,21 @@
   "freq_rank": 244,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "8F89D17D9E03155833F320EC28",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "b9e3b3d7342e2ce598d5b44bf3fc1d6754a673624929c93f2ef34a38bc444acd",
+    "revision_id": "250BFEEBBB3F374D16458EE755",
+    "revision_number": 2,
+    "parent_revision_id": "8F89D17D9E03155833F320EC28",
+    "content_sha256": "76bb0f66892156c0487d057d566755e24f38c45c3b85f7e38a4922725d2b80a3",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:27:52.257Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:enough#s1,s3",
+        "source_ref": "iitb-hwn:enough#s1,s2,s3",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/enough",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +92,19 @@
           "pos": "adverb",
           "english_gloss": "to a sufficient degree; sufficiently",
           "formal_hindi": {
-            "devanagari": "पर्याप्त रूप से",
-            "transliteration_simple": "paryaapt roop se",
+            "devanagari": "पर्याप्त",
+            "transliteration_simple": "paryaapt",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "यथेष्ट रूप से",
-              "transliteration_simple": "yathesht roop se",
+              "devanagari": "यथेष्ट",
+              "transliteration_simple": "yathesht",
+              "gender": null
+            },
+            {
+              "devanagari": "अलम्",
+              "transliteration_simple": "alam",
               "gender": null
             }
           ],
@@ -101,13 +113,13 @@
               "devanagari": "काफ़ी",
               "roman": "kaafi",
               "kind": "everyday",
-              "note": "Often used adverbially, as in 'kaafi accha'."
+              "note": "Urdu/Persian loan used for 'enough'"
             }
           ],
           "example": {
-            "hindi_devanagari": "वह पर्याप्त रूप से तैयार नहीं था।",
-            "hindi_transliteration_simple": "vah paryaapt roop se taiyaar nahin tha.",
-            "english": "He was not sufficiently prepared."
+            "hindi_devanagari": "यह भोजन पर्याप्त पका है।",
+            "hindi_transliteration_simple": "yah bhojan paryapt paka hai.",
+            "english": "This food is cooked sufficiently."
           },
           "usage_note": "Adverbial use usually takes the form पर्याप्त रूप से in formal prose."
         },
@@ -144,9 +156,150 @@
           "usage_note": "The short interjection बस is the natural spoken equivalent; पर्याप्त है is the fuller formal phrasing."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "8F89D17D9E03155833F320EC28",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "b9e3b3d7342e2ce598d5b44bf3fc1d6754a673624929c93f2ef34a38bc444acd",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:27:52.257Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:enough#s1,s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/enough",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "enough",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "as much or as many as needed; sufficient",
+            "formal_hindi": {
+              "devanagari": "पर्याप्त",
+              "transliteration_simple": "paryaapt",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "यथेष्ट",
+                "transliteration_simple": "yathesht",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "काफ़ी",
+                "roman": "kaafi",
+                "kind": "everyday",
+                "note": "Extremely common in speech for 'quite enough'."
+              },
+              {
+                "devanagari": "बस",
+                "roman": "bas",
+                "kind": "everyday",
+                "note": "Casual way to say 'that's enough'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस काम के लिए पर्याप्त समय है।",
+              "hindi_transliteration_simple": "is kaam ke liye paryaapt samay hai.",
+              "english": "There is enough time for this work."
+            },
+            "usage_note": "Standard formal word for 'sufficient'; used before nouns and with abstract quantities."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "to a sufficient degree; sufficiently",
+            "formal_hindi": {
+              "devanagari": "पर्याप्त रूप से",
+              "transliteration_simple": "paryaapt roop se",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "यथेष्ट रूप से",
+                "transliteration_simple": "yathesht roop se",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "काफ़ी",
+                "roman": "kaafi",
+                "kind": "everyday",
+                "note": "Often used adverbially, as in 'kaafi accha'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह पर्याप्त रूप से तैयार नहीं था।",
+              "hindi_transliteration_simple": "vah paryaapt roop se taiyaar nahin tha.",
+              "english": "He was not sufficiently prepared."
+            },
+            "usage_note": "Adverbial use usually takes the form पर्याप्त रूप से in formal prose."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "interjection",
+            "english_gloss": "an exclamation meaning 'that is sufficient; stop'",
+            "formal_hindi": {
+              "devanagari": "बस",
+              "transliteration_simple": "bas",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पर्याप्त है",
+                "transliteration_simple": "paryaapt hai",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "हो गया",
+                "roman": "ho gaya",
+                "kind": "everyday",
+                "note": "Said when something is finished or sufficient."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बस, अब और मत कहो।",
+              "hindi_transliteration_simple": "bas, ab aur mat kaho.",
+              "english": "Enough, don't say any more now."
+            },
+            "usage_note": "The short interjection बस is the natural spoken equivalent; पर्याप्त है is the fuller formal phrasing."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

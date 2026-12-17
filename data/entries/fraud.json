@@ -7,19 +7,21 @@
   "freq_rank": 3736,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "CBC2AF916A8935A3E0B2F164C5",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "57e7ae8ddade8a9198dfab23bebaeee93ab8d211d28343afeded9c74d9cbf8db",
+    "revision_id": "C350E892041449A21606ADBC2E",
+    "revision_number": 2,
+    "parent_revision_id": "CBC2AF916A8935A3E0B2F164C5",
+    "content_sha256": "1fe5d56da3a9616ec87205af4bec792f93e2f6847daed1a295bcab3d5706a225",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet & CSTT): update s1, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:16:02.848Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,21 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/fraud",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:fraud#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:fraud#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +59,14 @@
           "pos": "noun",
           "english_gloss": "the crime of obtaining money or property by deceiving people",
           "formal_hindi": {
-            "devanagari": "धोखाधड़ी",
-            "transliteration_simple": "dhokhadhadi",
-            "gender": "f"
+            "devanagari": "कपट",
+            "transliteration_simple": "kapat",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "कपट",
-              "transliteration_simple": "kapat",
+              "devanagari": "छल",
+              "transliteration_simple": "chhal",
               "gender": "m"
             },
             {
@@ -64,12 +81,18 @@
               "roman": "fraud",
               "kind": "english_loan",
               "note": "Common in urban speech and media headlines."
+            },
+            {
+              "devanagari": "धोखाधड़ी",
+              "roman": "dhokhadhadi",
+              "kind": "everyday",
+              "note": "common everyday word for fraud, but a Hindi coinage rather than a classical tatsam term"
             }
           ],
           "example": {
-            "hindi_devanagari": "पुलिस ने बैंक धोखाधड़ी के मामले में दो लोगों को गिरफ्तार किया।",
-            "hindi_transliteration_simple": "pulis ne bank dhokhadhadi ke mamle mein do logon ko giraftar kiya.",
-            "english": "The police arrested two people in the bank fraud case."
+            "hindi_devanagari": "उसने कपट से धन प्राप्त करने का अपराध किया।",
+            "hindi_transliteration_simple": "usne kapat se dhan prapt karne ka apradh kiya.",
+            "english": "He committed the crime of obtaining money by fraud."
           },
           "usage_note": "The standard formal term for financial or legal fraud; कपट and ठगी are also widely used in formal writing."
         },
@@ -111,8 +134,8 @@
           "pos": "noun",
           "english_gloss": "a person who deceives others, especially by pretending to be something they are not",
           "formal_hindi": {
-            "devanagari": "धोखेबाज़",
-            "transliteration_simple": "dhokhebaz",
+            "devanagari": "पाखंडी",
+            "transliteration_simple": "pakhndi",
             "gender": "m"
           },
           "alt_formal_hindi": [
@@ -122,8 +145,8 @@
               "gender": "m"
             },
             {
-              "devanagari": "पाखंडी",
-              "transliteration_simple": "pakhndi",
+              "devanagari": "ढोंगी",
+              "transliteration_simple": "dhongi",
               "gender": "m"
             }
           ],
@@ -133,19 +156,165 @@
               "roman": "fraud",
               "kind": "english_loan",
               "note": "Used informally for a deceitful person, especially in urban slang."
+            },
+            {
+              "devanagari": "धोखेबाज़",
+              "roman": "dhokhebaz",
+              "kind": "everyday",
+              "note": "Perso-Arabic-rooted everyday word for a deceiver"
             }
           ],
           "example": {
-            "hindi_devanagari": "वह एक धोखेबाज़ निकला जिसने सबका भरोसा तोड़ा।",
-            "hindi_transliteration_simple": "vah ek dhokhebaz nikla jisne sabka bharosa toda.",
-            "english": "He turned out to be a fraud who broke everyone's trust."
+            "hindi_devanagari": "वह पाखंडी साधु के वेश में लोगों को ठगता रहा है।",
+            "hindi_transliteration_simple": "vah paakhandi saadhu ke vesh mein logon ko thagta raha hai.",
+            "english": "That fraud has been cheating people in the guise of a holy man."
           },
           "usage_note": "For a deceitful person; पाखंडी specifically implies religious or moral hypocrisy."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "CBC2AF916A8935A3E0B2F164C5",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "57e7ae8ddade8a9198dfab23bebaeee93ab8d211d28343afeded9c74d9cbf8db",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:16:02.848Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/fraud",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "fraud",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the crime of obtaining money or property by deceiving people",
+            "formal_hindi": {
+              "devanagari": "धोखाधड़ी",
+              "transliteration_simple": "dhokhadhadi",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "कपट",
+                "transliteration_simple": "kapat",
+                "gender": "m"
+              },
+              {
+                "devanagari": "ठगी",
+                "transliteration_simple": "thagi",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फ्रॉड",
+                "roman": "fraud",
+                "kind": "english_loan",
+                "note": "Common in urban speech and media headlines."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पुलिस ने बैंक धोखाधड़ी के मामले में दो लोगों को गिरफ्तार किया।",
+              "hindi_transliteration_simple": "pulis ne bank dhokhadhadi ke mamle mein do logon ko giraftar kiya.",
+              "english": "The police arrested two people in the bank fraud case."
+            },
+            "usage_note": "The standard formal term for financial or legal fraud; कपट and ठगी are also widely used in formal writing."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a dishonest trick or scheme meant to cheat someone",
+            "formal_hindi": {
+              "devanagari": "छल",
+              "transliteration_simple": "chhal",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रतारणा",
+                "transliteration_simple": "pratarana",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "धोखा",
+                "roman": "dhokha",
+                "kind": "everyday",
+                "note": "The most common everyday word for a cheat or deception."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह पूरा सौदा छल पर आधारित निकला।",
+              "hindi_transliteration_simple": "yah pura sauda chhal par aadharit nikla.",
+              "english": "The whole deal turned out to be based on fraud."
+            },
+            "usage_note": "Used for deceptive schemes in general, not only financial crimes."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a person who deceives others, especially by pretending to be something they are not",
+            "formal_hindi": {
+              "devanagari": "धोखेबाज़",
+              "transliteration_simple": "dhokhebaz",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "ठग",
+                "transliteration_simple": "thag",
+                "gender": "m"
+              },
+              {
+                "devanagari": "पाखंडी",
+                "transliteration_simple": "pakhndi",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फ्रॉड",
+                "roman": "fraud",
+                "kind": "english_loan",
+                "note": "Used informally for a deceitful person, especially in urban slang."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह एक धोखेबाज़ निकला जिसने सबका भरोसा तोड़ा।",
+              "hindi_transliteration_simple": "vah ek dhokhebaz nikla jisne sabka bharosa toda.",
+              "english": "He turned out to be a fraud who broke everyone's trust."
+            },
+            "usage_note": "For a deceitful person; पाखंडी specifically implies religious or moral hypocrisy."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

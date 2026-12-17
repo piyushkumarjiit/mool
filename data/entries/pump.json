@@ -7,19 +7,21 @@
   "freq_rank": 4398,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "9E883C49AF84A1D74E2DD10F32",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "68095a1f4ab4dbbf48686e58a56d7898fdf2c92bb4350ba095bce1fd86f3b842",
+    "revision_id": "7936B549F3C0741C48EB8600D9",
+    "revision_number": 2,
+    "parent_revision_id": "9E883C49AF84A1D74E2DD10F32",
+    "content_sha256": "38039963a5aaabad25550d0f3f29a1c0410ab49c5ec81ec827c408215fa0554b",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:29:04.571Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/pump",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:pump#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,22 +54,29 @@
           "pos": "noun",
           "english_gloss": "a device that moves liquid or gas by pressure",
           "formal_hindi": {
-            "devanagari": "पंप",
-            "transliteration_simple": "pamp",
+            "devanagari": "जलयंत्र",
+            "transliteration_simple": "jalayantra",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "जलयंत्र",
-              "transliteration_simple": "jalayantra",
+              "devanagari": "वारियंत्र",
+              "transliteration_simple": "vaariyantra",
               "gender": "m"
             }
           ],
-          "also_heard": [],
+          "also_heard": [
+            {
+              "devanagari": "पंप",
+              "roman": "pamp",
+              "kind": "english_loan",
+              "note": "English loan, everyday word for a pump"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "किसान ने खेत में पानी देने के लिए नया पंप लगाया।",
-            "hindi_transliteration_simple": "kisan ne khet mein pani dene ke liye naya pamp lagaya.",
-            "english": "The farmer installed a new pump to water the field."
+            "hindi_devanagari": "कुएँ से जल निकालने के लिए गाँव में एक जलयंत्र लगाया गया है।",
+            "hindi_transliteration_simple": "kuein se jal nikalne ke liye gaanv mein ek jalayantra lagaya gaya hai.",
+            "english": "A water pump has been installed in the village to draw water from the well."
           },
           "usage_note": "Naturalized loanword widely used for water, air, and industrial pumps; जलयंत्र is a formal alternative often used for water pumps."
         },
@@ -67,8 +86,8 @@
           "pos": "noun",
           "english_gloss": "a fuel dispenser at a petrol station",
           "formal_hindi": {
-            "devanagari": "पंप",
-            "transliteration_simple": "pamp",
+            "devanagari": "ईंधन वितरण यंत्र",
+            "transliteration_simple": "eendhan vitaran yantra",
             "gender": "m"
           },
           "alt_formal_hindi": [],
@@ -78,19 +97,110 @@
               "roman": "petrol pamp",
               "kind": "english_loan",
               "note": "Common everyday phrase for a fuel station pump."
+            },
+            {
+              "devanagari": "पंप",
+              "roman": "pamp",
+              "kind": "english_loan",
+              "note": "English loan used for a petrol pump"
             }
           ],
           "example": {
-            "hindi_devanagari": "गाड़ी का ईंधन भरने के लिए हम पंप पर रुके।",
-            "hindi_transliteration_simple": "gadi ka indhan bharne ke liye hum pamp par ruke.",
-            "english": "We stopped at the pump to fill the car with fuel."
+            "hindi_devanagari": "मार्ग के किनारे ईंधन वितरण यंत्र पर वाहन रोककर ईंधन भरवाया गया।",
+            "hindi_transliteration_simple": "maarg ke kinaare indhan vitaran yantra par vaahan rokkar indhan bharvaya gaya.",
+            "english": "The vehicle was stopped at the fuel dispenser by the roadside and refuelled."
           },
           "usage_note": "Used both for the dispenser itself and, in compound form, for the fuel station."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "9E883C49AF84A1D74E2DD10F32",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "68095a1f4ab4dbbf48686e58a56d7898fdf2c92bb4350ba095bce1fd86f3b842",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:29:04.571Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/pump",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "pump",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a device that moves liquid or gas by pressure",
+            "formal_hindi": {
+              "devanagari": "पंप",
+              "transliteration_simple": "pamp",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "जलयंत्र",
+                "transliteration_simple": "jalayantra",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "किसान ने खेत में पानी देने के लिए नया पंप लगाया।",
+              "hindi_transliteration_simple": "kisan ne khet mein pani dene ke liye naya pamp lagaya.",
+              "english": "The farmer installed a new pump to water the field."
+            },
+            "usage_note": "Naturalized loanword widely used for water, air, and industrial pumps; जलयंत्र is a formal alternative often used for water pumps."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a fuel dispenser at a petrol station",
+            "formal_hindi": {
+              "devanagari": "पंप",
+              "transliteration_simple": "pamp",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "पेट्रोल पंप",
+                "roman": "petrol pamp",
+                "kind": "english_loan",
+                "note": "Common everyday phrase for a fuel station pump."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "गाड़ी का ईंधन भरने के लिए हम पंप पर रुके।",
+              "hindi_transliteration_simple": "gadi ka indhan bharne ke liye hum pamp par ruke.",
+              "english": "We stopped at the pump to fill the car with fuel."
+            },
+            "usage_note": "Used both for the dispenser itself and, in compound form, for the fuel station."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

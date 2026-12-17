@@ -7,19 +7,21 @@
   "freq_rank": 2522,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "475891B1340B98950752B3373A",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "db2bdac053ecc460283659f7e0879831b5cdc1efca3b3c6f9be3765621d721e2",
+    "revision_id": "7DCF8DEFC4499520924BEAD60F",
+    "revision_number": 2,
+    "parent_revision_id": "475891B1340B98950752B3373A",
+    "content_sha256": "f79f4d2d4dfa388149bfd6c56745d0113356aba1c3e77fdf2b27dd90c93ce862",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:55:20.989Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/frame",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:frame#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,11 +86,17 @@
           "pos": "noun",
           "english_gloss": "a border or case that surrounds a picture, window, or door",
           "formal_hindi": {
-            "devanagari": "चौखट",
-            "transliteration_simple": "chaukhat",
-            "gender": "f"
+            "devanagari": "चौखटा",
+            "transliteration_simple": "chaukhata",
+            "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चौखट",
+              "transliteration_simple": "chaukhat",
+              "gender": "f"
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "फ्रेम",
@@ -88,9 +106,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने दीवार पर चित्र की सुंदर चौखट टाँग दी।",
-            "hindi_transliteration_simple": "usne deevar par chitra ki sundar chaukhat taang di.",
-            "english": "She hung a beautiful frame for the picture on the wall."
+            "hindi_devanagari": "चित्रकार ने चित्र के चारों ओर सुंदर चौखटा बनाया।",
+            "hindi_transliteration_simple": "chitrakar ne chitra ke charon or sundar chaukhata banaya.",
+            "english": "The painter made a beautiful frame around the picture."
           },
           "usage_note": "चौखट is the standard word for a surrounding border; the loanword फ्रेम is very common in speech."
         },
@@ -127,9 +145,133 @@
           "usage_note": "Used for composing or constructing sentences, plans, and arguments; बनाना is the neutral everyday alternative."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "475891B1340B98950752B3373A",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "db2bdac053ecc460283659f7e0879831b5cdc1efca3b3c6f9be3765621d721e2",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:55:20.989Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/frame",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "frame",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the rigid structure of bones in a human or animal body",
+            "formal_hindi": {
+              "devanagari": "कंकाल",
+              "transliteration_simple": "kankaal",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अस्थि-पंजर",
+                "transliteration_simple": "asthi-panjar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ढांचा",
+                "roman": "dhaancha",
+                "kind": "everyday",
+                "note": "Everyday word for a body's build or structure."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मानव कंकाल में दो सौ से अधिक हड्डियाँ होती हैं।",
+              "hindi_transliteration_simple": "maanav kankaal mein do sau se adhik haddiyaan hoti hain.",
+              "english": "The human frame has more than two hundred bones."
+            },
+            "usage_note": "Standard term for the skeletal frame; the everyday word ढांचा is used for build or structure in general."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a border or case that surrounds a picture, window, or door",
+            "formal_hindi": {
+              "devanagari": "चौखट",
+              "transliteration_simple": "chaukhat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "फ्रेम",
+                "roman": "frame",
+                "kind": "english_loan",
+                "note": "Common for picture frames and spectacles."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने दीवार पर चित्र की सुंदर चौखट टाँग दी।",
+              "hindi_transliteration_simple": "usne deevar par chitra ki sundar chaukhat taang di.",
+              "english": "She hung a beautiful frame for the picture on the wall."
+            },
+            "usage_note": "चौखट is the standard word for a surrounding border; the loanword फ्रेम is very common in speech."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to put together the parts of something, such as a sentence or a plan",
+            "formal_hindi": {
+              "devanagari": "रचना",
+              "transliteration_simple": "rachna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "गढ़ना",
+                "transliteration_simple": "gadhna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बनाना",
+                "roman": "banaana",
+                "kind": "everyday",
+                "note": "General everyday verb for making or forming."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "शिक्षक ने कठिन प्रश्न को सरल शब्दों में रचा।",
+              "hindi_transliteration_simple": "shikshak ne kathin prashn ko saral shabdon mein racha.",
+              "english": "The teacher framed the difficult question in simple words."
+            },
+            "usage_note": "Used for composing or constructing sentences, plans, and arguments; बनाना is the neutral everyday alternative."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

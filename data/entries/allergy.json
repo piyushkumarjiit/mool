@@ -7,19 +7,21 @@
   "freq_rank": null,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "6F1C0363A149791FBD8C49E2BF",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "072296fc94e242823e3c1a87e4aa36b16d6744a5e1a6977c23df0c372da43aed",
+    "revision_id": "A083ABD3D4390D46DDC8261A60",
+    "revision_number": 2,
+    "parent_revision_id": "6F1C0363A149791FBD8C49E2BF",
+    "content_sha256": "12b967b477f549e65845208aab578e5f7757715afc32e5f5ad86de21b6508c17",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:15:23.539Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/allergy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,22 +49,29 @@
           "pos": "noun",
           "english_gloss": "a harmful immune reaction of the body to a substance that is usually harmless",
           "formal_hindi": {
-            "devanagari": "एलर्जी",
-            "transliteration_simple": "elarji",
+            "devanagari": "प्रत्यूर्जता",
+            "transliteration_simple": "pratyurjata",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "प्रत्यूर्जता",
-              "transliteration_simple": "pratyurjata",
+              "devanagari": "प्रतिक्रियात्मक संवेदनशीलता",
+              "transliteration_simple": "pratikriyatmak sanvedansheelata",
               "gender": "f"
             }
           ],
-          "also_heard": [],
+          "also_heard": [
+            {
+              "devanagari": "एलर्जी",
+              "roman": "elarji",
+              "kind": "english_loan",
+              "note": "English loan used in everyday speech"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "उसे धूल से एलर्जी है।",
-            "hindi_transliteration_simple": "use dhool se elarji hai.",
-            "english": "He has an allergy to dust."
+            "hindi_devanagari": "परागकणों के संपर्क में आने पर उसे प्रत्यूर्जता हो गई और शरीर पर दाने निकल आए।",
+            "hindi_transliteration_simple": "paragkanon ke sampark mein aane par use pratyurjata ho gai aur sharir par dane nikal aaye.",
+            "english": "On coming into contact with pollen grains, he developed an allergy and rashes appeared on his body."
           },
           "usage_note": "The naturalized loanword एलर्जी is the everyday term; प्रत्यूर्जता is the formal medical equivalent."
         },
@@ -94,9 +108,100 @@
           "usage_note": "Used figuratively for strong dislike; अरुचि is the standard formal choice."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "6F1C0363A149791FBD8C49E2BF",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "072296fc94e242823e3c1a87e4aa36b16d6744a5e1a6977c23df0c372da43aed",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:15:23.539Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/allergy",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "allergy",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a harmful immune reaction of the body to a substance that is usually harmless",
+            "formal_hindi": {
+              "devanagari": "एलर्जी",
+              "transliteration_simple": "elarji",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रत्यूर्जता",
+                "transliteration_simple": "pratyurjata",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "उसे धूल से एलर्जी है।",
+              "hindi_transliteration_simple": "use dhool se elarji hai.",
+              "english": "He has an allergy to dust."
+            },
+            "usage_note": "The naturalized loanword एलर्जी is the everyday term; प्रत्यूर्जता is the formal medical equivalent."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a strong dislike or aversion toward someone or something",
+            "formal_hindi": {
+              "devanagari": "अरुचि",
+              "transliteration_simple": "aruchi",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वैराग्य",
+                "transliteration_simple": "vairagya",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "नापसंदगी",
+                "roman": "napasandagi",
+                "kind": "everyday",
+                "note": "Common spoken word for dislike."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसे कड़ी मेहनत से अरुचि है।",
+              "hindi_transliteration_simple": "use kadi mehnat se aruchi hai.",
+              "english": "He has an aversion to hard work."
+            },
+            "usage_note": "Used figuratively for strong dislike; अरुचि is the standard formal choice."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

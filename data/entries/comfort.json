@@ -7,19 +7,21 @@
   "freq_rank": 3479,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "DC6E0029D3558A79359CA423C3",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "8c08d18d336f9565302639883fa2e966db3b2af97f8d9286430c22cfb770037d",
+    "revision_id": "17BD86A2325A3AB3B278526018",
+    "revision_number": 2,
+    "parent_revision_id": "DC6E0029D3558A79359CA423C3",
+    "content_sha256": "e051868be8f65248a1af9476dec7285c1ff6c4720d84453a925f0eefeb47b625",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:11:34.306Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/comfort",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:comfort#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,14 @@
           "pos": "noun",
           "english_gloss": "a state of physical ease and freedom from pain or strain",
           "formal_hindi": {
-            "devanagari": "आराम",
-            "transliteration_simple": "aaram",
+            "devanagari": "सुख",
+            "transliteration_simple": "sukh",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "सुख",
-              "transliteration_simple": "sukh",
+              "devanagari": "आराम",
+              "transliteration_simple": "aaram",
               "gender": "m"
             }
           ],
@@ -62,9 +74,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "मुलायम गद्दे पर सोने से शरीर को भरपूर आराम मिलता है।",
-            "hindi_transliteration_simple": "mulayam gadde par sone se sharir ko bharpoor aaram milta hai.",
-            "english": "Sleeping on a soft mattress gives the body full comfort."
+            "hindi_devanagari": "श्रम के पश्चात् शय्या पर विश्राम करने से शरीर को सुख मिलता है।",
+            "hindi_transliteration_simple": "shram ke pashchat shayya par vishram karne se sharir ko sukh milta hai.",
+            "english": "After labor, resting on the bed gives the body comfort."
           },
           "usage_note": "The most common everyday Hindi word for physical ease and rest."
         },
@@ -133,9 +145,139 @@
           "usage_note": "Used for emotional comfort offered to someone in distress."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "DC6E0029D3558A79359CA423C3",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "8c08d18d336f9565302639883fa2e966db3b2af97f8d9286430c22cfb770037d",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:11:34.306Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/comfort",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "comfort",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a state of physical ease and freedom from pain or strain",
+            "formal_hindi": {
+              "devanagari": "आराम",
+              "transliteration_simple": "aaram",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सुख",
+                "transliteration_simple": "sukh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ऐशोआराम",
+                "roman": "aishoaaram",
+                "kind": "everyday",
+                "note": "Used for luxurious comfort and ease."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मुलायम गद्दे पर सोने से शरीर को भरपूर आराम मिलता है।",
+              "hindi_transliteration_simple": "mulayam gadde par sone se sharir ko bharpoor aaram milta hai.",
+              "english": "Sleeping on a soft mattress gives the body full comfort."
+            },
+            "usage_note": "The most common everyday Hindi word for physical ease and rest."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "something that makes life easier or more pleasant",
+            "formal_hindi": {
+              "devanagari": "सुविधा",
+              "transliteration_simple": "suvidha",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सुख-सुविधा",
+                "transliteration_simple": "sukh-suvidha",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ठाट-बाट",
+                "roman": "thaat-baat",
+                "kind": "everyday",
+                "note": "Refers to material comforts and showy living."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "नई गाड़ी ने परिवार के आने-जाने में बड़ी सुविधा दे दी।",
+              "hindi_transliteration_simple": "nayi gaadi ne parivar ke aane-jaane mein badi suvidha de di.",
+              "english": "The new car has made travel much more comfortable for the family."
+            },
+            "usage_note": "Used for conveniences and amenities that ease daily life."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "consolation or relief from worry or grief",
+            "formal_hindi": {
+              "devanagari": "सांत्वना",
+              "transliteration_simple": "saantvana",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आश्वासन",
+                "transliteration_simple": "aashvasan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ढाढ़स",
+                "roman": "dhaadhas",
+                "kind": "everyday",
+                "note": "Common in speech for emotional reassurance."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मित्र के सांत्वना भरे शब्दों से उसे मन का संतोष मिला।",
+              "hindi_transliteration_simple": "mitra ke saantvana bhare shabdon se use man ka santosh mila.",
+              "english": "The friend's words of comfort gave him peace of mind."
+            },
+            "usage_note": "Used for emotional comfort offered to someone in distress."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

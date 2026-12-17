@@ -7,19 +7,21 @@
   "freq_rank": 3315,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "8F5609DC9DECEB7679C0874335",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "27f5816602675d423054f9393b57346897db5df9ad6aa1c26b45826dc23f21d5",
+    "revision_id": "553B622FA78FCD1341217D5647",
+    "revision_number": 2,
+    "parent_revision_id": "8F5609DC9DECEB7679C0874335",
+    "content_sha256": "b7b2cea2f0c386f9944ab9f868e9d89673658eddacf3112b1855807b902f0d4c",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:08:55.216Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/passion",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:passion#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,8 +54,8 @@
           "pos": "noun",
           "english_gloss": "a very strong feeling of enthusiasm, devotion, or romantic love",
           "formal_hindi": {
-            "devanagari": "जुनून",
-            "transliteration_simple": "junoon",
+            "devanagari": "भावावेश",
+            "transliteration_simple": "bhaavaavesh",
             "gender": "m"
           },
           "alt_formal_hindi": [
@@ -70,12 +82,18 @@
               "roman": "lagan",
               "kind": "everyday",
               "note": "Everyday word for deep dedication or attachment."
+            },
+            {
+              "devanagari": "जुनून",
+              "roman": "junoon",
+              "kind": "everyday",
+              "note": "Urdu/Perso-Arabic loan for obsession or passion"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसे संगीत के प्रति गहरा जुनून है।",
-            "hindi_transliteration_simple": "use sangeet ke prati gehra junoon hai.",
-            "english": "He has a deep passion for music."
+            "hindi_devanagari": "उसकी आँखों में देशभक्ति का भावावेश स्पष्ट दिखाई दे रहा था।",
+            "hindi_transliteration_simple": "uski aankhon mein deshbhakti ka bhaavavesh spasht dikhai de raha tha.",
+            "english": "The passion of patriotism was clearly visible in his eyes."
           },
           "usage_note": "Used for intense enthusiasm, devotion, or romantic feeling; जुनून is common in both formal and everyday Hindi."
         },
@@ -112,9 +130,118 @@
           "usage_note": "Focuses on sustained dedication and effort rather than emotional intensity."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "8F5609DC9DECEB7679C0874335",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "27f5816602675d423054f9393b57346897db5df9ad6aa1c26b45826dc23f21d5",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:08:55.216Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/passion",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "passion",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a very strong feeling of enthusiasm, devotion, or romantic love",
+            "formal_hindi": {
+              "devanagari": "जुनून",
+              "transliteration_simple": "junoon",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "उत्साह",
+                "transliteration_simple": "utsah",
+                "gender": "m"
+              },
+              {
+                "devanagari": "प्रेम",
+                "transliteration_simple": "prem",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पैशन",
+                "roman": "paishan",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for romantic or hobby-related passion."
+              },
+              {
+                "devanagari": "लगन",
+                "roman": "lagan",
+                "kind": "everyday",
+                "note": "Everyday word for deep dedication or attachment."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसे संगीत के प्रति गहरा जुनून है।",
+              "hindi_transliteration_simple": "use sangeet ke prati gehra junoon hai.",
+              "english": "He has a deep passion for music."
+            },
+            "usage_note": "Used for intense enthusiasm, devotion, or romantic feeling; जुनून is common in both formal and everyday Hindi."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "strong determination or intense commitment to a goal",
+            "formal_hindi": {
+              "devanagari": "लगन",
+              "transliteration_simple": "lagan",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "निष्ठा",
+                "transliteration_simple": "nishtha",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "जोश",
+                "roman": "josh",
+                "kind": "everyday",
+                "note": "Common spoken word for energy and drive."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपने लक्ष्य को पाने के लिए पूरी लगन से काम किया।",
+              "hindi_transliteration_simple": "usne apne lakshya ko paane ke liye poori lagan se kaam kiya.",
+              "english": "She worked with full determination to achieve her goal."
+            },
+            "usage_note": "Focuses on sustained dedication and effort rather than emotional intensity."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

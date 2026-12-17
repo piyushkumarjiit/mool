@@ -7,19 +7,21 @@
   "freq_rank": 4467,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "8883F6B0012CE78164AEC5261B",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "52575dc5bd4438f4694728065c9e6e8a5c94e6c0b4ce41842652395071375830",
+    "revision_id": "1903E2474E5CE62108F83EE99F",
+    "revision_number": 2,
+    "parent_revision_id": "8883F6B0012CE78164AEC5261B",
+    "content_sha256": "50312b7c6750159a7467c27fcf922307e2234c8d2385bf80866e7361a5b0cba7",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:30:13.612Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/quest",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,15 +49,15 @@
           "pos": "noun",
           "english_gloss": "a long, determined search or effort to achieve a goal",
           "formal_hindi": {
-            "devanagari": "खोज",
-            "transliteration_simple": "khoj",
-            "gender": "f"
+            "devanagari": "अन्वेषण",
+            "transliteration_simple": "anveshan",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अन्वेषण",
-              "transliteration_simple": "anveshan",
-              "gender": "m"
+              "devanagari": "खोज",
+              "transliteration_simple": "khoj",
+              "gender": "f"
             }
           ],
           "also_heard": [
@@ -62,9 +69,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसकी सच की खोज कई वर्षों तक चली।",
-            "hindi_transliteration_simple": "uski sach ki khoj kai varshon tak chali.",
-            "english": "His quest for truth lasted for many years."
+            "hindi_devanagari": "उसने सत्य के अन्वेषण में अपना संपूर्ण जीवन समर्पित कर दिया।",
+            "hindi_transliteration_simple": "usne satya ke anveshan mein apna sampoorn jeevan samarpit kar diya.",
+            "english": "He dedicated his entire life to the quest for truth."
           },
           "usage_note": "Used for a sustained search or pursuit, often with a noble or ambitious aim."
         },
@@ -101,9 +108,107 @@
           "usage_note": "Common in games and stories for a mission or task with a reward."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "8883F6B0012CE78164AEC5261B",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "52575dc5bd4438f4694728065c9e6e8a5c94e6c0b4ce41842652395071375830",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:30:13.612Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/quest",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "quest",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a long, determined search or effort to achieve a goal",
+            "formal_hindi": {
+              "devanagari": "खोज",
+              "transliteration_simple": "khoj",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अन्वेषण",
+                "transliteration_simple": "anveshan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "तलाश",
+                "roman": "talash",
+                "kind": "everyday",
+                "note": "Common in everyday speech for a search or pursuit."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी सच की खोज कई वर्षों तक चली।",
+              "hindi_transliteration_simple": "uski sach ki khoj kai varshon tak chali.",
+              "english": "His quest for truth lasted for many years."
+            },
+            "usage_note": "Used for a sustained search or pursuit, often with a noble or ambitious aim."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a mission or task undertaken to achieve a particular aim",
+            "formal_hindi": {
+              "devanagari": "अभियान",
+              "transliteration_simple": "abhiyan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मिशन",
+                "transliteration_simple": "mishan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "काम",
+                "roman": "kaam",
+                "kind": "everyday",
+                "note": "Used loosely for a task or mission in casual speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "खिलाड़ी ने कठिन अभियान पूरा किया।",
+              "hindi_transliteration_simple": "khiladi ne kathin abhiyan pura kiya.",
+              "english": "The player completed a difficult quest."
+            },
+            "usage_note": "Common in games and stories for a mission or task with a reward."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": null,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "5D41CF717BD714FB4863A6BA0D",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "602fb5a2a4a39c79c1ea5c6db33a2628be2ff4154122a6c62062d54262b10f8b",
+    "revision_id": "CC8893CC4E5BD6012CBD3DAED6",
+    "revision_number": 2,
+    "parent_revision_id": "5D41CF717BD714FB4863A6BA0D",
+    "content_sha256": "53fd6664a946fe5466c8ef57e1758c5b661a7f565592a2edd49145d05fa2bfc3",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:50:13.742Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:x-ray#s1",
+        "source_ref": "iitb-hwn:x-ray#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/x-ray",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,36 +86,139 @@
           "pos": "noun",
           "english_gloss": "a type of radiation used to see inside the body or objects",
           "formal_hindi": {
-            "devanagari": "एक्स-किरण",
-            "transliteration_simple": "eks-kiran",
+            "devanagari": "क्ष किरण",
+            "transliteration_simple": "ksh kiran",
             "gender": "f"
           },
-          "alt_formal_hindi": [
-            {
-              "devanagari": "क्ष किरण",
-              "transliteration_simple": "ksh kiran",
-              "gender": "f"
-            }
-          ],
+          "alt_formal_hindi": [],
           "also_heard": [
             {
               "devanagari": "एक्स-रे",
               "roman": "eks-re",
               "kind": "everyday",
               "note": "Often used loosely for the radiation as well as the image."
+            },
+            {
+              "devanagari": "एक्स-किरण",
+              "roman": "eks-kiran",
+              "kind": "english_loan",
+              "note": "English 'X' prefixed to kiran; hybrid coinage"
             }
           ],
           "example": {
-            "hindi_devanagari": "एक्स-किरण से हड्डियों की जाँच की जाती है।",
-            "hindi_transliteration_simple": "eks-kiran se haddiyon ki janch ki jati hai.",
-            "english": "X-rays are used to examine bones."
+            "hindi_devanagari": "चिकित्सक ने हड्डी की जाँच के लिए क्ष किरण का प्रयोग किया।",
+            "hindi_transliteration_simple": "chikitsak ne haddi ki janch ke liye ksh kiran ka prayog kiya.",
+            "english": "The doctor used an x-ray to examine the bone."
           },
           "usage_note": "Formal term for the radiation itself; in everyday speech people often just say एक्स-रे."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "5D41CF717BD714FB4863A6BA0D",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "602fb5a2a4a39c79c1ea5c6db33a2628be2ff4154122a6c62062d54262b10f8b",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:50:13.742Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:x-ray#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/x-ray",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "x-ray",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a photograph of the inside of the body made with radiation, used by doctors",
+            "formal_hindi": {
+              "devanagari": "एक्स-रे",
+              "transliteration_simple": "eks-re",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "एक्स रे",
+                "transliteration_simple": "eks re",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एक्सरा",
+                "roman": "eksra",
+                "kind": "everyday",
+                "note": "Common spoken shortening heard in clinics and hospitals."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "चिकित्सक ने छाती का एक्स-रे देखकर रोग का पता लगाया।",
+              "hindi_transliteration_simple": "chikitsak ne chhati ka eks-re dekhkar rog ka pata lagaya.",
+              "english": "The doctor identified the illness by looking at the chest X-ray."
+            },
+            "usage_note": "Standard naturalized term for the medical image; the hyphenated spelling is the usual formal form."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a type of radiation used to see inside the body or objects",
+            "formal_hindi": {
+              "devanagari": "एक्स-किरण",
+              "transliteration_simple": "eks-kiran",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "क्ष किरण",
+                "transliteration_simple": "ksh kiran",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एक्स-रे",
+                "roman": "eks-re",
+                "kind": "everyday",
+                "note": "Often used loosely for the radiation as well as the image."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "एक्स-किरण से हड्डियों की जाँच की जाती है।",
+              "hindi_transliteration_simple": "eks-kiran se haddiyon ki janch ki jati hai.",
+              "english": "X-rays are used to examine bones."
+            },
+            "usage_note": "Formal term for the radiation itself; in everyday speech people often just say एक्स-रे."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

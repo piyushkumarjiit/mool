@@ -7,19 +7,21 @@
   "freq_rank": 474,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "C765A040BD4D52551E6C9DC269",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "8ca82d67eb0a7a81810a3631da7270a78a8c9f70469e251464350dc2b10df81a",
+    "revision_id": "DE3E5E1909073A61A84088F757",
+    "revision_number": 2,
+    "parent_revision_id": "C765A040BD4D52551E6C9DC269",
+    "content_sha256": "f943f7cc2eefbb103daf9df73c8e97f401c7e5d0b20548a541c82a936a2172d2",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:56:22.346Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/fire",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,36 +81,140 @@
           "pos": "noun",
           "english_gloss": "an uncontrolled burning that causes damage or danger",
           "formal_hindi": {
-            "devanagari": "आग",
-            "transliteration_simple": "aag",
-            "gender": "f"
+            "devanagari": "अग्निकांड",
+            "transliteration_simple": "agnikand",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अग्निकांड",
-              "transliteration_simple": "agnikand",
+              "devanagari": "दावानल",
+              "transliteration_simple": "davaanal",
               "gender": "m"
             }
           ],
           "also_heard": [
             {
+              "devanagari": "आग",
+              "roman": "aag",
+              "kind": "everyday",
+              "note": "plain everyday word for fire; too generic for a destructive blaze"
+            },
+            {
               "devanagari": "आगलगी",
               "roman": "aaglagi",
               "kind": "everyday",
-              "note": "Common in news and everyday reports of fires."
+              "note": "colloquial word for a fire outbreak"
             }
           ],
           "example": {
-            "hindi_devanagari": "बाजार में लगी आग से बहुत नुकसान हुआ।",
-            "hindi_transliteration_simple": "bazaar mein lagi aag se bahut nuksan hua.",
-            "english": "The fire in the market caused a lot of damage."
+            "hindi_devanagari": "उस भयानक अग्निकांड में अनेक घर जलकर नष्ट हो गए।",
+            "hindi_transliteration_simple": "us bhayanak agnikand mein anek ghar jalkar nasht ho gaye.",
+            "english": "In that terrible fire disaster, many houses were burnt and destroyed."
           },
           "usage_note": "Used for accidental or destructive fires; अग्निकांड is common in formal news reports."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "C765A040BD4D52551E6C9DC269",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "8ca82d67eb0a7a81810a3631da7270a78a8c9f70469e251464350dc2b10df81a",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:56:22.346Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/fire",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "fire",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the process of burning that produces heat and light",
+            "formal_hindi": {
+              "devanagari": "आग",
+              "transliteration_simple": "aag",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अग्नि",
+                "transliteration_simple": "agni",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अगन",
+                "roman": "agan",
+                "kind": "everyday",
+                "note": "Common in rural and poetic speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "रसोई में आग जल रही है।",
+              "hindi_transliteration_simple": "rasoi mein aag jal rahi hai.",
+              "english": "A fire is burning in the kitchen."
+            },
+            "usage_note": "The everyday word for fire; अग्नि is the more formal or literary equivalent."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "an uncontrolled burning that causes damage or danger",
+            "formal_hindi": {
+              "devanagari": "आग",
+              "transliteration_simple": "aag",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अग्निकांड",
+                "transliteration_simple": "agnikand",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "आगलगी",
+                "roman": "aaglagi",
+                "kind": "everyday",
+                "note": "Common in news and everyday reports of fires."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बाजार में लगी आग से बहुत नुकसान हुआ।",
+              "hindi_transliteration_simple": "bazaar mein lagi aag se bahut nuksan hua.",
+              "english": "The fire in the market caused a lot of damage."
+            },
+            "usage_note": "Used for accidental or destructive fires; अग्निकांड is common in formal news reports."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

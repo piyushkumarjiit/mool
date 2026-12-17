@@ -7,19 +7,21 @@
   "freq_rank": 1031,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "E7F69D93C1186BE1E0B5936361",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "988993cefb33e0c4496f08bc4cbb1c1969947641052164a7c23d665c6944736a",
+    "revision_id": "7B6DE6135F296A54C1635BF4A2",
+    "revision_number": 2,
+    "parent_revision_id": "E7F69D93C1186BE1E0B5936361",
+    "content_sha256": "5fb674a583d8cee926225f95fd1f3dacc904e50e454dd057e0112a7cb02880bc",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:29:13.534Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/completely",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,19 +49,19 @@
           "pos": "adverb",
           "english_gloss": "in every way; entirely and thoroughly",
           "formal_hindi": {
-            "devanagari": "पूरी तरह से",
-            "transliteration_simple": "poori tarah se",
+            "devanagari": "पूर्णतः",
+            "transliteration_simple": "poornatah",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "पूर्णतः",
-              "transliteration_simple": "poornatah",
+              "devanagari": "पूर्ण रूप से",
+              "transliteration_simple": "poorna roop se",
               "gender": null
             },
             {
-              "devanagari": "पूर्ण रूप से",
-              "transliteration_simple": "poorna roop se",
+              "devanagari": "पूरी तरह से",
+              "transliteration_simple": "poori tarah se",
               "gender": null
             }
           ],
@@ -63,19 +70,19 @@
               "devanagari": "बिल्कुल",
               "roman": "bilkul",
               "kind": "everyday",
-              "note": "Very common in everyday speech for 'totally' or 'entirely'."
+              "note": "Perso-Arabic everyday intensifier"
             },
             {
               "devanagari": "पूरा",
               "roman": "poora",
               "kind": "everyday",
-              "note": "Often used informally in phrases like 'poora khatam'."
+              "note": "informal adverbial use of 'whole'"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने काम पूरी तरह से समाप्त कर दिया।",
-            "hindi_transliteration_simple": "usne kaam poori tarah se samaapt kar diya.",
-            "english": "He finished the work completely."
+            "hindi_devanagari": "उसने अपना कार्य पूर्णतः निष्ठा से किया।",
+            "hindi_transliteration_simple": "usne apna kary purnatah nishtha se kiya.",
+            "english": "He did his work completely with devotion."
           },
           "usage_note": "Standard formal adverb for 'entirely'; 'पूर्णतः' is more literary and formal."
         },
@@ -112,9 +119,118 @@
           "usage_note": "Used for emphasis on full degree or truth; common in formal writing."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "E7F69D93C1186BE1E0B5936361",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "988993cefb33e0c4496f08bc4cbb1c1969947641052164a7c23d665c6944736a",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:29:13.534Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/completely",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "completely",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "in every way; entirely and thoroughly",
+            "formal_hindi": {
+              "devanagari": "पूरी तरह से",
+              "transliteration_simple": "poori tarah se",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पूर्णतः",
+                "transliteration_simple": "poornatah",
+                "gender": null
+              },
+              {
+                "devanagari": "पूर्ण रूप से",
+                "transliteration_simple": "poorna roop se",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बिल्कुल",
+                "roman": "bilkul",
+                "kind": "everyday",
+                "note": "Very common in everyday speech for 'totally' or 'entirely'."
+              },
+              {
+                "devanagari": "पूरा",
+                "roman": "poora",
+                "kind": "everyday",
+                "note": "Often used informally in phrases like 'poora khatam'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने काम पूरी तरह से समाप्त कर दिया।",
+              "hindi_transliteration_simple": "usne kaam poori tarah se samaapt kar diya.",
+              "english": "He finished the work completely."
+            },
+            "usage_note": "Standard formal adverb for 'entirely'; 'पूर्णतः' is more literary and formal."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "to the fullest extent or degree; totally",
+            "formal_hindi": {
+              "devanagari": "पूर्णतः",
+              "transliteration_simple": "poornatah",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पूरी तरह से",
+                "transliteration_simple": "poori tarah se",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बिल्कुल",
+                "roman": "bilkul",
+                "kind": "everyday",
+                "note": "Everyday spoken equivalent for 'totally'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह कथन पूर्णतः सत्य है।",
+              "hindi_transliteration_simple": "yah kathan poornatah satya hai.",
+              "english": "This statement is completely true."
+            },
+            "usage_note": "Used for emphasis on full degree or truth; common in formal writing."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

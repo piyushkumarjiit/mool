@@ -7,19 +7,21 @@
   "freq_rank": 1431,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "3183D1F361BB9A04FC6CBD61E9",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "b66364dd3ca3deb25a10e299828f8a7aac78aa7a0967c02262dc1814397f0edb",
+    "revision_id": "BC26422DA209C779E10B1CE7C1",
+    "revision_number": 2,
+    "parent_revision_id": "3183D1F361BB9A04FC6CBD61E9",
+    "content_sha256": "db26d6ec3f688bf37ada687e892194b30237b1fe17692f3772e14bb9906d4de2",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:31:07.093Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/accept",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:accept#s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +97,19 @@
           "pos": "verb",
           "english_gloss": "to admit someone into a group, institution, or place",
           "formal_hindi": {
-            "devanagari": "प्रवेश देना",
-            "transliteration_simple": "pravesh dena",
+            "devanagari": "अपनाना",
+            "transliteration_simple": "apnaana",
             "gender": null
           },
           "alt_formal_hindi": [
             {
               "devanagari": "स्वीकार करना",
               "transliteration_simple": "sweekar karna",
+              "gender": null
+            },
+            {
+              "devanagari": "अंगीकार करना",
+              "transliteration_simple": "angeekar karna",
               "gender": null
             }
           ],
@@ -102,12 +119,18 @@
               "roman": "lena",
               "kind": "everyday",
               "note": "Used in phrases like 'नौकरी पर लेना' for hiring or admitting."
+            },
+            {
+              "devanagari": "प्रवेश देना",
+              "roman": "pravesh dena",
+              "kind": "everyday",
+              "note": "admit into a place; a coinage for 'give entry', not the IITB word for this sense"
             }
           ],
           "example": {
-            "hindi_devanagari": "विद्यालय ने उसे नए सत्र में प्रवेश दे दिया।",
-            "hindi_transliteration_simple": "vidyalay ne use naye satra mein pravesh de diya.",
-            "english": "The school accepted him into the new session."
+            "hindi_devanagari": "विद्यालय ने उसे अपने छात्रों में अपनाया।",
+            "hindi_transliteration_simple": "vidyalay ne use apne chhatron mein apnaya.",
+            "english": "The school admitted him among its students."
           },
           "usage_note": "Used for admission to schools, organizations, or groups."
         },
@@ -117,14 +140,14 @@
           "pos": "verb",
           "english_gloss": "to believe or regard something as true or valid",
           "formal_hindi": {
-            "devanagari": "मानना",
-            "transliteration_simple": "maanna",
+            "devanagari": "स्वीकार करना",
+            "transliteration_simple": "sweekar karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "स्वीकार करना",
-              "transliteration_simple": "sweekar karna",
+              "devanagari": "मानना",
+              "transliteration_simple": "maanna",
               "gender": null
             }
           ],
@@ -137,16 +160,157 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "हमें उसकी बात सच माननी चाहिए।",
-            "hindi_transliteration_simple": "hamein uski baat sach maanni chahiye.",
-            "english": "We should accept his statement as true."
+            "hindi_devanagari": "न्यायालय ने उसका प्रमाण स्वीकार किया।",
+            "hindi_transliteration_simple": "nyayalay ne uska praman swikar kiya.",
+            "english": "The court accepted his evidence as valid."
           },
           "usage_note": "Common for accepting a statement, belief, or explanation."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "3183D1F361BB9A04FC6CBD61E9",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "b66364dd3ca3deb25a10e299828f8a7aac78aa7a0967c02262dc1814397f0edb",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:31:07.093Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/accept",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "accept",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to agree to receive or take something offered",
+            "formal_hindi": {
+              "devanagari": "स्वीकार करना",
+              "transliteration_simple": "sweekar karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "ग्रहण करना",
+                "transliteration_simple": "grahan karna",
+                "gender": null
+              },
+              {
+                "devanagari": "अंगीकार करना",
+                "transliteration_simple": "angeekar karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मान लेना",
+                "roman": "maan lena",
+                "kind": "everyday",
+                "note": "Common in casual speech for agreeing to take something."
+              },
+              {
+                "devanagari": "एक्सेप्ट करना",
+                "roman": "accept karna",
+                "kind": "english_loan",
+                "note": "Frequent in urban and office contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने मेरा उपहार स्वीकार कर लिया।",
+              "hindi_transliteration_simple": "usne mera upahar sweekar kar liya.",
+              "english": "He accepted my gift."
+            },
+            "usage_note": "Standard formal verb for receiving or agreeing to something offered."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to admit someone into a group, institution, or place",
+            "formal_hindi": {
+              "devanagari": "प्रवेश देना",
+              "transliteration_simple": "pravesh dena",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "स्वीकार करना",
+                "transliteration_simple": "sweekar karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "लेना",
+                "roman": "lena",
+                "kind": "everyday",
+                "note": "Used in phrases like 'नौकरी पर लेना' for hiring or admitting."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "विद्यालय ने उसे नए सत्र में प्रवेश दे दिया।",
+              "hindi_transliteration_simple": "vidyalay ne use naye satra mein pravesh de diya.",
+              "english": "The school accepted him into the new session."
+            },
+            "usage_note": "Used for admission to schools, organizations, or groups."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to believe or regard something as true or valid",
+            "formal_hindi": {
+              "devanagari": "मानना",
+              "transliteration_simple": "maanna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "स्वीकार करना",
+                "transliteration_simple": "sweekar karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मान लेना",
+                "roman": "maan lena",
+                "kind": "everyday",
+                "note": "Very common for accepting a claim or fact."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "हमें उसकी बात सच माननी चाहिए।",
+              "hindi_transliteration_simple": "hamein uski baat sach maanni chahiye.",
+              "english": "We should accept his statement as true."
+            },
+            "usage_note": "Common for accepting a statement, belief, or explanation."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

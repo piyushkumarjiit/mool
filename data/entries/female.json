@@ -7,19 +7,21 @@
   "freq_rank": 1037,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "9A0A0535AE100BA57C3AB26F31",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "db6dc65872f873418284796069725b384993d47e1d28c36a0a5540322d9a4b17",
+    "revision_id": "E0A749253E2EEDA0228BAC79F7",
+    "revision_number": 2,
+    "parent_revision_id": "9A0A0535AE100BA57C3AB26F31",
+    "content_sha256": "4bd96cfb98d3aeb9c764596dbf99555a6ec8e6e180a3ace6392424d90e71a82c",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:09:50.406Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/female",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:female#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -80,29 +92,126 @@
           "pos": "adjective",
           "english_gloss": "of or relating to the sex that produces eggs or ova",
           "formal_hindi": {
-            "devanagari": "स्त्री",
-            "transliteration_simple": "stri",
+            "devanagari": "मादा",
+            "transliteration_simple": "mada",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "मादा",
-              "transliteration_simple": "mada",
+              "devanagari": "स्त्री",
+              "transliteration_simple": "stri",
               "gender": null
             }
           ],
           "also_heard": [],
           "example": {
-            "hindi_devanagari": "स्त्री सदस्यों के लिए अलग व्यवस्था है।",
-            "hindi_transliteration_simple": "stri sadasyaon ke liye alag vyavastha hai.",
-            "english": "There is a separate arrangement for female members."
+            "hindi_devanagari": "इस वन में मादा मोर की संख्या अधिक है।",
+            "hindi_transliteration_simple": "is van mein maada mor ki sankhya adhik hai.",
+            "english": "In this forest, the number of female peacocks is greater."
           },
           "usage_note": "In attributive use, स्त्री and मादा function as modifiers; मादा is common in scientific and animal contexts."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "9A0A0535AE100BA57C3AB26F31",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "db6dc65872f873418284796069725b384993d47e1d28c36a0a5540322d9a4b17",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:09:50.406Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/female",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "female",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person or animal of the sex that produces eggs or ova",
+            "formal_hindi": {
+              "devanagari": "स्त्री",
+              "transliteration_simple": "stri",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मादा",
+                "transliteration_simple": "mada",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "औरत",
+                "roman": "aurat",
+                "kind": "everyday",
+                "note": "Common everyday word for an adult female person."
+              },
+              {
+                "devanagari": "अबला",
+                "roman": "abla",
+                "kind": "everyday",
+                "note": "Literary or rhetorical use, often in set phrases."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस कार्यक्रम में हर स्त्री को सम्मान मिला।",
+              "hindi_transliteration_simple": "is karyakram mein har stri ko samman mila.",
+              "english": "Every woman received respect at this event."
+            },
+            "usage_note": "Use स्त्री for a human female and मादा especially for animals or biological contexts."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "of or relating to the sex that produces eggs or ova",
+            "formal_hindi": {
+              "devanagari": "स्त्री",
+              "transliteration_simple": "stri",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मादा",
+                "transliteration_simple": "mada",
+                "gender": null
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "स्त्री सदस्यों के लिए अलग व्यवस्था है।",
+              "hindi_transliteration_simple": "stri sadasyaon ke liye alag vyavastha hai.",
+              "english": "There is a separate arrangement for female members."
+            },
+            "usage_note": "In attributive use, स्त्री and मादा function as modifiers; मादा is common in scientific and animal contexts."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 3664,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "7FBFF1743434696DD9C2F35B44",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "6c5eb63ea6ebc25241b89ea4db41deca2e1600c577d123eec83897f51523d34d",
+    "revision_id": "3B7CC78DA17DEB1A43A0E08967",
+    "revision_number": 2,
+    "parent_revision_id": "7FBFF1743434696DD9C2F35B44",
+    "content_sha256": "b57200c413ff1b53b0e407c536055c91a5baed218fdf8f3dbf30812d7478ae16",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:14:51.466Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:amendment#s1",
+        "source_ref": "iitb-hwn:amendment#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/amendment",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,14 +86,14 @@
           "pos": "noun",
           "english_gloss": "the act of improving or correcting something",
           "formal_hindi": {
-            "devanagari": "सुधार",
-            "transliteration_simple": "sudhaar",
+            "devanagari": "संशोधन",
+            "transliteration_simple": "sanshodhan",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "संशोधन",
-              "transliteration_simple": "sanshodhan",
+              "devanagari": "सुधार",
+              "transliteration_simple": "sudhaar",
               "gender": "m"
             }
           ],
@@ -99,16 +106,119 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "इस योजना में सुधार की आवश्यकता है।",
-            "hindi_transliteration_simple": "is yojana mein sudhaar ki aavashyakta hai.",
-            "english": "This plan needs improvement."
+            "hindi_devanagari": "समिति ने प्रस्ताव में आवश्यक संशोधन करके उसे अधिक उपयोगी बनाया।",
+            "hindi_transliteration_simple": "samiti ne prastav mein aavashyak sanshodhan karke use adhik upyogi banaya.",
+            "english": "The committee made the necessary amendment to the proposal and made it more useful."
           },
           "usage_note": "Used for general improvement or correction, not only legal texts."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "7FBFF1743434696DD9C2F35B44",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "6c5eb63ea6ebc25241b89ea4db41deca2e1600c577d123eec83897f51523d34d",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:14:51.466Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:amendment#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/amendment",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "amendment",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a formal change or correction made to a law, rule, or document",
+            "formal_hindi": {
+              "devanagari": "संशोधन",
+              "transliteration_simple": "sanshodhan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "तरमीम",
+                "transliteration_simple": "tarmeem",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अमेंडमेंट",
+                "roman": "amendment",
+                "kind": "english_loan",
+                "note": "Common in legal and political discussion."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "संसद ने विधेयक में महत्वपूर्ण संशोधन किया।",
+              "hindi_transliteration_simple": "sansad ne vidheyak mein mahatvapurn sanshodhan kiya.",
+              "english": "Parliament made an important amendment to the bill."
+            },
+            "usage_note": "Standard formal term for changes to laws, rules, or official documents."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the act of improving or correcting something",
+            "formal_hindi": {
+              "devanagari": "सुधार",
+              "transliteration_simple": "sudhaar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "संशोधन",
+                "transliteration_simple": "sanshodhan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "तरमीम",
+                "roman": "tarmeem",
+                "kind": "everyday",
+                "note": "Used in Urdu-influenced Hindi for correction or improvement."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस योजना में सुधार की आवश्यकता है।",
+              "hindi_transliteration_simple": "is yojana mein sudhaar ki aavashyakta hai.",
+              "english": "This plan needs improvement."
+            },
+            "usage_note": "Used for general improvement or correction, not only legal texts."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

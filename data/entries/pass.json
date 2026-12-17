@@ -7,19 +7,21 @@
   "freq_rank": 914,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "C80DF8991C27D21AA703647B2C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "03a8fdd1c6ba4878b3b3a371d36e0118b91c7b91385159ea1b26ec9a97ef0e52",
+    "revision_id": "F3DACB7C02A123FE97820E9AE1",
+    "revision_number": 2,
+    "parent_revision_id": "C80DF8991C27D21AA703647B2C",
+    "content_sha256": "f9a9e8546fbeb4ffd08ec5eec1092c5aa20fd212205f397e2fa343eb2bd2a9ab",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:07:50.329Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:pass#s1,s2",
+        "source_ref": "iitb-hwn:pass#s1,s2,s3",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/pass",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -111,14 +118,19 @@
           "pos": "verb",
           "english_gloss": "to hand something to another person",
           "formal_hindi": {
-            "devanagari": "देना",
-            "transliteration_simple": "dena",
+            "devanagari": "थमाना",
+            "transliteration_simple": "thamaana",
             "gender": null
           },
           "alt_formal_hindi": [
             {
               "devanagari": "सौंपना",
               "transliteration_simple": "saunpna",
+              "gender": null
+            },
+            {
+              "devanagari": "देना",
+              "transliteration_simple": "dena",
               "gender": null
             }
           ],
@@ -131,16 +143,151 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "कृपया मुझे नमक देना।",
-            "hindi_transliteration_simple": "kripya mujhe namak dena.",
-            "english": "Please pass me the salt."
+            "hindi_devanagari": "शिक्षक ने विद्यार्थी को पुस्तक थमाई।",
+            "hindi_transliteration_simple": "shikshak ne vidyarthi ko pustak thamai.",
+            "english": "The teacher handed the book to the student."
           },
           "usage_note": "Used when handing or transferring an object to someone; देना is the general formal verb."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "C80DF8991C27D21AA703647B2C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "03a8fdd1c6ba4878b3b3a371d36e0118b91c7b91385159ea1b26ec9a97ef0e52",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:07:50.329Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:pass#s1,s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/pass",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "pass",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to go past or move through a place",
+            "formal_hindi": {
+              "devanagari": "उत्तीर्ण होना",
+              "transliteration_simple": "uttirn hona",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पार करना",
+                "transliteration_simple": "paar karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पास होना",
+                "roman": "paas hona",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi for passing a place or an exam."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "गाड़ी पुल को उत्तीर्ण होकर नदी के उस पार पहुँच गई।",
+              "hindi_transliteration_simple": "gaadi pul ko uttirn hokar nadi ke us paar pahunch gayi.",
+              "english": "The vehicle passed the bridge and reached the other side of the river."
+            },
+            "usage_note": "Used for physically going past or through a place; also common for passing an examination."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to succeed in an examination or test",
+            "formal_hindi": {
+              "devanagari": "उत्तीर्ण होना",
+              "transliteration_simple": "uttirn hona",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "उत्तीर्ण करना",
+                "transliteration_simple": "uttirn karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पास होना",
+                "roman": "paas hona",
+                "kind": "everyday",
+                "note": "Everyday spoken form for passing an exam."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने कठिन परिश्रम से परीक्षा उत्तीर्ण की।",
+              "hindi_transliteration_simple": "usne kathin parishram se pariksha uttirn ki.",
+              "english": "He passed the examination through hard work."
+            },
+            "usage_note": "Standard formal expression for passing an exam; the everyday spoken form is पास होना."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to hand something to another person",
+            "formal_hindi": {
+              "devanagari": "देना",
+              "transliteration_simple": "dena",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सौंपना",
+                "transliteration_simple": "saunpna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पास करना",
+                "roman": "paas karna",
+                "kind": "everyday",
+                "note": "Common spoken phrase for handing something over."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कृपया मुझे नमक देना।",
+              "hindi_transliteration_simple": "kripya mujhe namak dena.",
+              "english": "Please pass me the salt."
+            },
+            "usage_note": "Used when handing or transferring an object to someone; देना is the general formal verb."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+    }
+  ]
 }

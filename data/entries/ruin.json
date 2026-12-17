@@ -7,19 +7,21 @@
   "freq_rank": 4184,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "23A9F6DB07713D0B9BA42745DF",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "b3faa45dc8024c706289871ca02473ed9647ea212db0816e1fa524dab1dae788",
+    "revision_id": "6DAD87C22323F4F0D7E67A46B0",
+    "revision_number": 2,
+    "parent_revision_id": "23A9F6DB07713D0B9BA42745DF",
+    "content_sha256": "fabbf173585e85bb37610ef9b9db714badf03d5fa5f68648579e73641a1d5322",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:24:58.602Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:ruin#s1",
+        "source_ref": "iitb-hwn:ruin#s1,s3",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/ruin",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -111,11 +118,16 @@
           "pos": "verb",
           "english_gloss": "to spoil or destroy something completely",
           "formal_hindi": {
-            "devanagari": "बिगाड़ना",
-            "transliteration_simple": "bigadna",
+            "devanagari": "नाश करना",
+            "transliteration_simple": "naash karna",
             "gender": null
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "बिगाड़ना",
+              "transliteration_simple": "bigadna",
+              "gender": null
+            },
             {
               "devanagari": "नष्ट करना",
               "transliteration_simple": "nasht karna",
@@ -131,16 +143,151 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने अपनी मेहनत को बिगाड़ दिया।",
-            "hindi_transliteration_simple": "usne apni mehnat ko bigad diya.",
-            "english": "He ruined his own hard work."
+            "hindi_devanagari": "अत्यधिक वर्षा ने किसानों की समस्त फसल का नाश कर दिया।",
+            "hindi_transliteration_simple": "atyadhik varsha ne kisanon ki samast fasal ka naash kar diya.",
+            "english": "Excessive rain completely ruined all the farmers' crops."
           },
           "usage_note": "Verb sense used for spoiling plans, health, or opportunities."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "23A9F6DB07713D0B9BA42745DF",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "b3faa45dc8024c706289871ca02473ed9647ea212db0816e1fa524dab1dae788",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:24:58.602Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:ruin#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/ruin",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "ruin",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the broken remains of a destroyed or decayed building",
+            "formal_hindi": {
+              "devanagari": "खंडहर",
+              "transliteration_simple": "khandahar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "खँडहर",
+                "transliteration_simple": "khandahar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "खंडर",
+                "roman": "khandar",
+                "kind": "everyday",
+                "note": "Common spoken shortening of the standard term."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पुराने महल का खंडहर आज भी पहाड़ी पर खड़ा है।",
+              "hindi_transliteration_simple": "purane mahal ka khandahar aaj bhi pahadi par khada hai.",
+              "english": "The ruin of the old palace still stands on the hill."
+            },
+            "usage_note": "Standard noun for a dilapidated structure or archaeological remains."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the state of being destroyed or decayed",
+            "formal_hindi": {
+              "devanagari": "विनाश",
+              "transliteration_simple": "vinash",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "क्षय",
+                "transliteration_simple": "kshay",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बर्बादी",
+                "roman": "barbaadi",
+                "kind": "everyday",
+                "note": "Everyday word for ruin or destruction."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "लापरवाही से पूरे परिवार का विनाश हो गया।",
+              "hindi_transliteration_simple": "laparvahi se pure parivar ka vinash ho gaya.",
+              "english": "Carelessness brought ruin to the whole family."
+            },
+            "usage_note": "Used for the abstract state of decay or destruction."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to spoil or destroy something completely",
+            "formal_hindi": {
+              "devanagari": "बिगाड़ना",
+              "transliteration_simple": "bigadna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "नष्ट करना",
+                "transliteration_simple": "nasht karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बर्बाद करना",
+                "roman": "barbaad karna",
+                "kind": "everyday",
+                "note": "Very common spoken phrase for ruining something."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपनी मेहनत को बिगाड़ दिया।",
+              "hindi_transliteration_simple": "usne apni mehnat ko bigad diya.",
+              "english": "He ruined his own hard work."
+            },
+            "usage_note": "Verb sense used for spoiling plans, health, or opportunities."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

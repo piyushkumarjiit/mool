@@ -7,19 +7,21 @@
   "freq_rank": 2234,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "FCF85FF3A1DAFF3B007FC9BEED",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "f51eade4f0f0dd181dac93480ec62f04993b5a8f212ffe15e5fd4d045351f558",
+    "revision_id": "E1C665A02FA9459D6D44C132F4",
+    "revision_number": 2,
+    "parent_revision_id": "FCF85FF3A1DAFF3B007FC9BEED",
+    "content_sha256": "4ab17aa2c844fa24cb32b60f7962feb93f49acaa9b2ff95967f99d11b99511d4",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:50:36.100Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/determine",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:determine#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,8 +97,8 @@
           "pos": "verb",
           "english_gloss": "to decide or settle something authoritatively",
           "formal_hindi": {
-            "devanagari": "निर्धारित करना",
-            "transliteration_simple": "nirdharit karna",
+            "devanagari": "निर्णय करना",
+            "transliteration_simple": "nirnay karna",
             "gender": null
           },
           "alt_formal_hindi": [
@@ -102,19 +114,134 @@
               "roman": "tay karna",
               "kind": "everyday",
               "note": "Very common in everyday decision-making."
+            },
+            {
+              "devanagari": "निर्धारित करना",
+              "roman": "nirdharit karna",
+              "kind": "everyday",
+              "note": "formal-sounding coinage better suited to 'establish'; less apt for 'decide'"
             }
           ],
           "example": {
-            "hindi_devanagari": "समिति ने परियोजना की तिथि निर्धारित की।",
-            "hindi_transliteration_simple": "samiti ne pariyojna ki tithi nirdharit ki.",
-            "english": "The committee determined the date of the project."
+            "hindi_devanagari": "न्यायालय ने इस विवाद का निर्णय कर दिया।",
+            "hindi_transliteration_simple": "nyayalay ne is vivad ka nirnay kar diya.",
+            "english": "The court has settled this dispute."
           },
           "usage_note": "Used when making an official or firm decision."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "FCF85FF3A1DAFF3B007FC9BEED",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "f51eade4f0f0dd181dac93480ec62f04993b5a8f212ffe15e5fd4d045351f558",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:50:36.100Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/determine",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "determine",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to find out or establish something definitively, often by analysis or calculation",
+            "formal_hindi": {
+              "devanagari": "निर्धारित करना",
+              "transliteration_simple": "nirdharit karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "निर्णय करना",
+                "transliteration_simple": "nirnay karna",
+                "gender": null
+              },
+              {
+                "devanagari": "तय करना",
+                "transliteration_simple": "tay karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पता लगाना",
+                "roman": "pata lagana",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi for finding out."
+              },
+              {
+                "devanagari": "फैसला करना",
+                "roman": "faisla karna",
+                "kind": "everyday",
+                "note": "Often used for deciding or concluding."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वैज्ञानिकों ने प्रयोग से कारण निर्धारित किया।",
+              "hindi_transliteration_simple": "vaigyanikon ne prayog se karan nirdharit kiya.",
+              "english": "The scientists determined the cause through experiment."
+            },
+            "usage_note": "Standard formal term for establishing or ascertaining something."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to decide or settle something authoritatively",
+            "formal_hindi": {
+              "devanagari": "निर्धारित करना",
+              "transliteration_simple": "nirdharit karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "निश्चय करना",
+                "transliteration_simple": "nishchay karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "तय करना",
+                "roman": "tay karna",
+                "kind": "everyday",
+                "note": "Very common in everyday decision-making."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "समिति ने परियोजना की तिथि निर्धारित की।",
+              "hindi_transliteration_simple": "samiti ne pariyojna ki tithi nirdharit ki.",
+              "english": "The committee determined the date of the project."
+            },
+            "usage_note": "Used when making an official or firm decision."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

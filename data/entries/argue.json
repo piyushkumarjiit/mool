@@ -7,19 +7,21 @@
   "freq_rank": 3141,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "1EA32BB54B9EE51E538AA60DCA",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "088bcfbfc880b23ef5e9246ed4364da7a89bae425810da3ae82ac0c08c71f9f3",
+    "revision_id": "1198A9903C2AB9F3499E2BC7AD",
+    "revision_number": 2,
+    "parent_revision_id": "1EA32BB54B9EE51E538AA60DCA",
+    "content_sha256": "a448399287fde70b8162301a09deabc961a3265e4e3f82943775d0b5a85fb99a",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:06:06.693Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/argue",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:argue#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,14 @@
           "pos": "verb",
           "english_gloss": "to present reasons or a viewpoint in support of something",
           "formal_hindi": {
-            "devanagari": "तर्क देना",
-            "transliteration_simple": "tark dena",
+            "devanagari": "तर्क करना",
+            "transliteration_simple": "tark karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "दलील देना",
-              "transliteration_simple": "daleel dena",
+              "devanagari": "तर्क देना",
+              "transliteration_simple": "tark dena",
               "gender": null
             }
           ],
@@ -59,12 +71,18 @@
               "roman": "bahas karna",
               "kind": "everyday",
               "note": "Common in everyday speech for arguing a point."
+            },
+            {
+              "devanagari": "दलील देना",
+              "roman": "daleel dena",
+              "kind": "everyday",
+              "note": "Urdu-origin 'daleel'; everyday for giving an argument"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने अपने पक्ष में ठोस तर्क दिया।",
-            "hindi_transliteration_simple": "usne apne paksh mein thos tark diya.",
-            "english": "He gave a solid argument in his favor."
+            "hindi_devanagari": "वह अपने मत के समर्थन में स्पष्ट तर्क करता है।",
+            "hindi_transliteration_simple": "vah apne mat ke samarthan mein spasht tark karta hai.",
+            "english": "He argues clearly in support of his view."
           },
           "usage_note": "Used when someone supports a claim with reasoning rather than quarreling."
         },
@@ -74,14 +92,14 @@
           "pos": "verb",
           "english_gloss": "to disagree or debate with someone in a heated way",
           "formal_hindi": {
-            "devanagari": "बहस करना",
-            "transliteration_simple": "bahas karna",
+            "devanagari": "वाद-विवाद करना",
+            "transliteration_simple": "vaad-vivaad karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "वाद-विवाद करना",
-              "transliteration_simple": "vaad-vivaad karna",
+              "devanagari": "वितंडा करना",
+              "transliteration_simple": "vitanda karna",
               "gender": null
             }
           ],
@@ -97,19 +115,129 @@
               "roman": "argue karna",
               "kind": "english_loan",
               "note": "Urban code-mixed usage, especially among younger speakers."
+            },
+            {
+              "devanagari": "बहस करना",
+              "roman": "bahas karna",
+              "kind": "everyday",
+              "note": "Perso-Arabic 'bahas'; everyday word for arguing"
             }
           ],
           "example": {
-            "hindi_devanagari": "दोनों भाई बात-बात पर बहस करने लगे।",
-            "hindi_transliteration_simple": "dono bhai baat-baat par bahas karne lage.",
-            "english": "The two brothers started arguing over every little thing."
+            "hindi_devanagari": "सभा में दोनों पक्षों ने इस विषय पर घंटों तक वाद-विवाद किया।",
+            "hindi_transliteration_simple": "sabha mein donon pakshon ne is vishay par ghanton tak vaad-vivaad kiya.",
+            "english": "In the assembly, both sides argued over this issue for hours."
           },
           "usage_note": "Neutral to mildly heated disagreement; stronger than a simple discussion."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "1EA32BB54B9EE51E538AA60DCA",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "088bcfbfc880b23ef5e9246ed4364da7a89bae425810da3ae82ac0c08c71f9f3",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:06:06.693Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/argue",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "argue",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to present reasons or a viewpoint in support of something",
+            "formal_hindi": {
+              "devanagari": "तर्क देना",
+              "transliteration_simple": "tark dena",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दलील देना",
+                "transliteration_simple": "daleel dena",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बहस करना",
+                "roman": "bahas karna",
+                "kind": "everyday",
+                "note": "Common in everyday speech for arguing a point."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपने पक्ष में ठोस तर्क दिया।",
+              "hindi_transliteration_simple": "usne apne paksh mein thos tark diya.",
+              "english": "He gave a solid argument in his favor."
+            },
+            "usage_note": "Used when someone supports a claim with reasoning rather than quarreling."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to disagree or debate with someone in a heated way",
+            "formal_hindi": {
+              "devanagari": "बहस करना",
+              "transliteration_simple": "bahas karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वाद-विवाद करना",
+                "transliteration_simple": "vaad-vivaad karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "झगड़ना",
+                "roman": "jhagadna",
+                "kind": "everyday",
+                "note": "Everyday word for quarreling or arguing noisily."
+              },
+              {
+                "devanagari": "अरग्यू करना",
+                "roman": "argue karna",
+                "kind": "english_loan",
+                "note": "Urban code-mixed usage, especially among younger speakers."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दोनों भाई बात-बात पर बहस करने लगे।",
+              "hindi_transliteration_simple": "dono bhai baat-baat par bahas karne lage.",
+              "english": "The two brothers started arguing over every little thing."
+            },
+            "usage_note": "Neutral to mildly heated disagreement; stronger than a simple discussion."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 2181,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "5E7471C5AAF26BC39387EA122E",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "0d22bbf1637d2a3ad07dc5572ed2cf08092c8cf6edcb385b0bd690b3703b382c",
+    "revision_id": "48DD87F27CBA724691279773A5",
+    "revision_number": 2,
+    "parent_revision_id": "5E7471C5AAF26BC39387EA122E",
+    "content_sha256": "5f7169de21d4aef9b88f5a423d8bb0f59d1c87f0d8f861d54dae47c6436861a7",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1, s2, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:49:46.108Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/studio",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,16 +49,29 @@
           "pos": "noun",
           "english_gloss": "a room or workshop where an artist or photographer works",
           "formal_hindi": {
-            "devanagari": "स्टूडियो",
-            "transliteration_simple": "studio",
-            "gender": "m"
+            "devanagari": "कार्यशाला",
+            "transliteration_simple": "kaaryashala",
+            "gender": "f"
           },
-          "alt_formal_hindi": [],
-          "also_heard": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कला-गृह",
+              "transliteration_simple": "kala-grih",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टूडियो",
+              "roman": "studio",
+              "kind": "english_loan",
+              "note": "English loan used for an artist's or photographer's workplace"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "चित्रकार अपने स्टूडियो में देर रात तक काम करता रहा।",
-            "hindi_transliteration_simple": "chitrakar apne studio mein der raat tak kaam karta raha.",
-            "english": "The painter kept working in his studio until late at night."
+            "hindi_devanagari": "चित्रकार अपनी कार्यशाला में प्रतिदिन चित्र बनाता है।",
+            "hindi_transliteration_simple": "chitrakar apni karyashala mein pratidin chitra banata hai.",
+            "english": "The painter makes paintings every day in his studio."
           },
           "usage_note": "Naturalized loanword; the standard everyday term for an artist's or photographer's workspace."
         },
@@ -61,16 +81,29 @@
           "pos": "noun",
           "english_gloss": "a place where films, television programs, or music recordings are made",
           "formal_hindi": {
-            "devanagari": "स्टूडियो",
-            "transliteration_simple": "studio",
+            "devanagari": "प्रसारण-गृह",
+            "transliteration_simple": "prasaaran-grih",
             "gender": "m"
           },
-          "alt_formal_hindi": [],
-          "also_heard": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चित्रगृह",
+              "transliteration_simple": "chitragrih",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टूडियो",
+              "roman": "studio",
+              "kind": "english_loan",
+              "note": "English loan for a film, TV or recording facility"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "फ़िल्म का अंतिम दृश्य स्टूडियो में फिल्माया गया।",
-            "hindi_transliteration_simple": "film ka antim drishya studio mein filmaya gaya.",
-            "english": "The film's final scene was shot in the studio."
+            "hindi_devanagari": "नई धारावाहिक का आलेखन प्रसारण-गृह में पूर्ण हुआ।",
+            "hindi_transliteration_simple": "nai dharavahik ka alekhan prasaran-grih mein purna hua.",
+            "english": "The recording of the new serial was completed at the studio."
           },
           "usage_note": "Same naturalized loanword is used for film, TV, and recording studios."
         },
@@ -80,23 +113,127 @@
           "pos": "noun",
           "english_gloss": "a company that produces films, music, or other artistic works",
           "formal_hindi": {
-            "devanagari": "स्टूडियो",
-            "transliteration_simple": "studio",
-            "gender": "m"
+            "devanagari": "चित्रनिर्माण-संस्था",
+            "transliteration_simple": "chitranirmaan-sanstha",
+            "gender": "f"
           },
-          "alt_formal_hindi": [],
-          "also_heard": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कला-संस्था",
+              "transliteration_simple": "kala-sanstha",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्टूडियो",
+              "roman": "studio",
+              "kind": "english_loan",
+              "note": "English loan for a film or music production company"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "इस गाने को एक प्रसिद्ध स्टूडियो ने जारी किया।",
-            "hindi_transliteration_simple": "is gaane ko ek prasiddh studio ne jaari kiya.",
-            "english": "This song was released by a famous studio."
+            "hindi_devanagari": "यह चित्रनिर्माण-संस्था इस वर्ष तीन नई फ़िल्में बनाएगी।",
+            "hindi_transliteration_simple": "yah chitranirman-sanstha is varsh teen nai filmein banayegi.",
+            "english": "This studio will produce three new films this year."
           },
           "usage_note": "Used for production companies in the film and music industries."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "5E7471C5AAF26BC39387EA122E",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "0d22bbf1637d2a3ad07dc5572ed2cf08092c8cf6edcb385b0bd690b3703b382c",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:49:46.108Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/studio",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "studio",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a room or workshop where an artist or photographer works",
+            "formal_hindi": {
+              "devanagari": "स्टूडियो",
+              "transliteration_simple": "studio",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "चित्रकार अपने स्टूडियो में देर रात तक काम करता रहा।",
+              "hindi_transliteration_simple": "chitrakar apne studio mein der raat tak kaam karta raha.",
+              "english": "The painter kept working in his studio until late at night."
+            },
+            "usage_note": "Naturalized loanword; the standard everyday term for an artist's or photographer's workspace."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a place where films, television programs, or music recordings are made",
+            "formal_hindi": {
+              "devanagari": "स्टूडियो",
+              "transliteration_simple": "studio",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "फ़िल्म का अंतिम दृश्य स्टूडियो में फिल्माया गया।",
+              "hindi_transliteration_simple": "film ka antim drishya studio mein filmaya gaya.",
+              "english": "The film's final scene was shot in the studio."
+            },
+            "usage_note": "Same naturalized loanword is used for film, TV, and recording studios."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a company that produces films, music, or other artistic works",
+            "formal_hindi": {
+              "devanagari": "स्टूडियो",
+              "transliteration_simple": "studio",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "इस गाने को एक प्रसिद्ध स्टूडियो ने जारी किया।",
+              "hindi_transliteration_simple": "is gaane ko ek prasiddh studio ne jaari kiya.",
+              "english": "This song was released by a famous studio."
+            },
+            "usage_note": "Used for production companies in the film and music industries."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

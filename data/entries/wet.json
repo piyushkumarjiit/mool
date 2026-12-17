@@ -7,19 +7,21 @@
   "freq_rank": 2753,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "4AFED5A87966F8C37A512B7B0F",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "35fdfefbe6fc81bda28817a88c9007dbdd6e089d4ebf8f1df12d662e9f83c950",
+    "revision_id": "4D58949CCDE3909E1DE06D01EC",
+    "revision_number": 2,
+    "parent_revision_id": "4AFED5A87966F8C37A512B7B0F",
+    "content_sha256": "4c30d3bf15cd504774a8232efa3c6ff501d0fd834572f7778c1c24ce21df7906",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:59:37.780Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/wet",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,14 +54,14 @@
           "pos": "adjective",
           "english_gloss": "covered or soaked with water or another liquid",
           "formal_hindi": {
-            "devanagari": "गीला",
-            "transliteration_simple": "geela",
+            "devanagari": "आर्द्र",
+            "transliteration_simple": "aardra",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "आर्द्र",
-              "transliteration_simple": "aardra",
+              "devanagari": "गीला",
+              "transliteration_simple": "geela",
               "gender": null
             },
             {
@@ -72,9 +79,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "बारिश के बाद उसके कपड़े गीले हो गए।",
-            "hindi_transliteration_simple": "baarish ke baad uske kapde geele ho gaye.",
-            "english": "After the rain, his clothes became wet."
+            "hindi_devanagari": "वर्षा के कारण भूमि पूर्णतः आर्द्र हो गई है।",
+            "hindi_transliteration_simple": "varsha ke karan bhumi purnatah aardra ho gai hai.",
+            "english": "Because of the rain, the ground has become completely wet."
           },
           "usage_note": "The everyday adjective for something covered in liquid; आर्द्र is more formal or literary."
         },
@@ -116,9 +123,122 @@
           "usage_note": "Used as a transitive verb phrase; भिगोना is common when something is soaked."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "4AFED5A87966F8C37A512B7B0F",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "35fdfefbe6fc81bda28817a88c9007dbdd6e089d4ebf8f1df12d662e9f83c950",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:59:37.780Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:wet#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/wet",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "wet",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "covered or soaked with water or another liquid",
+            "formal_hindi": {
+              "devanagari": "गीला",
+              "transliteration_simple": "geela",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आर्द्र",
+                "transliteration_simple": "aardra",
+                "gender": null
+              },
+              {
+                "devanagari": "नम",
+                "transliteration_simple": "nam",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "भीगा",
+                "roman": "bheega",
+                "kind": "everyday",
+                "note": "Very common in speech, especially for clothes or hair."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बारिश के बाद उसके कपड़े गीले हो गए।",
+              "hindi_transliteration_simple": "baarish ke baad uske kapde geele ho gaye.",
+              "english": "After the rain, his clothes became wet."
+            },
+            "usage_note": "The everyday adjective for something covered in liquid; आर्द्र is more formal or literary."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to make something wet or moist",
+            "formal_hindi": {
+              "devanagari": "गीला करना",
+              "transliteration_simple": "geela karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "भिगोना",
+                "transliteration_simple": "bhigona",
+                "gender": null
+              },
+              {
+                "devanagari": "आर्द्र करना",
+                "transliteration_simple": "aardra karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "भिगाना",
+                "roman": "bhigaana",
+                "kind": "everyday",
+                "note": "Common spoken variant for soaking or wetting something."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने कपड़े को पानी से गीला किया।",
+              "hindi_transliteration_simple": "usne kapde ko paani se geela kiya.",
+              "english": "He wet the cloth with water."
+            },
+            "usage_note": "Used as a transitive verb phrase; भिगोना is common when something is soaked."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
+  ]
 }

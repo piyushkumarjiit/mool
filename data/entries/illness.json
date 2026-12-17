@@ -7,23 +7,30 @@
   "freq_rank": 3494,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "05A169E2C8C53AFA972BD26328",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "e72f60f5ff7236c6085c8675e3565d974af0f67f3fc369b04f3f5a1641dc9bdd",
+    "revision_id": "7FF3E0D2FBFB0704585508B9BA",
+    "revision_number": 2,
+    "parent_revision_id": "05A169E2C8C53AFA972BD26328",
+    "content_sha256": "5c721acbbc80b5b87f697aa0129d887d7a4692a4b085d304c0c0523b076bdbeb",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "gemini-4-hydrogen",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T03:00:00.000Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
         "source_ref": "neon-d3-review#s4",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -37,19 +44,19 @@
           "pos": "noun",
           "english_gloss": "a disease or period of sickness affecting the body or mind",
           "formal_hindi": {
-            "devanagari": "बीमारी",
-            "transliteration_simple": "beemari",
-            "gender": "f"
+            "devanagari": "रोग",
+            "transliteration_simple": "rog",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "रोग",
-              "transliteration_simple": "rog",
-              "gender": "m"
-            },
-            {
               "devanagari": "व्याधि",
               "transliteration_simple": "vyadhi",
+              "gender": "f"
+            },
+            {
+              "devanagari": "बीमारी",
+              "transliteration_simple": "beemari",
               "gender": "f"
             }
           ],
@@ -62,16 +69,82 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "लंबे आराम के बाद वह बीमारी से ठीक हो गया।",
-            "hindi_transliteration_simple": "lambe aaram ke baad vah beemari se theek ho gaya.",
-            "english": "After a long rest, he recovered from the illness."
+            "hindi_devanagari": "उसके शरीर में एक गंभीर रोग पनप रहा था।",
+            "hindi_transliteration_simple": "uske sharir mein ek gambhir rog panap raha tha.",
+            "english": "A serious illness was developing in his body."
           },
           "usage_note": "बीमारी is the everyday word for sickness; रोग is common in medical writing and व्याधि is literary."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "AI-drafted from reviewer-specified values (Neon D3 review s4), replacing failed DeepSeek draft."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "05A169E2C8C53AFA972BD26328",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "e72f60f5ff7236c6085c8675e3565d974af0f67f3fc369b04f3f5a1641dc9bdd",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "gemini-4-hydrogen",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T03:00:00.000Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "neon-d3-review#s4",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "illness",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a disease or period of sickness affecting the body or mind",
+            "formal_hindi": {
+              "devanagari": "बीमारी",
+              "transliteration_simple": "beemari",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "रोग",
+                "transliteration_simple": "rog",
+                "gender": "m"
+              },
+              {
+                "devanagari": "व्याधि",
+                "transliteration_simple": "vyadhi",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अस्वस्थता",
+                "roman": "aswasthata",
+                "kind": "everyday",
+                "note": "Used in polite speech for being unwell."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "लंबे आराम के बाद वह बीमारी से ठीक हो गया।",
+              "hindi_transliteration_simple": "lambe aaram ke baad vah beemari se theek ho gaya.",
+              "english": "After a long rest, he recovered from the illness."
+            },
+            "usage_note": "बीमारी is the everyday word for sickness; रोग is common in medical writing and व्याधि is literary."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "AI-drafted from reviewer-specified values (Neon D3 review s4), replacing failed DeepSeek draft."
+    }
+  ]
 }

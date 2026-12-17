@@ -7,19 +7,21 @@
   "freq_rank": 2215,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "645C7595118C283E375EE391FB",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "4109ab52a5a61d8e697ce203cc87ca6af592c4cbfd0c08c697a94ed2ea155855",
+    "revision_id": "33979BD7C0E232BF9B21053874",
+    "revision_number": 2,
+    "parent_revision_id": "645C7595118C283E375EE391FB",
+    "content_sha256": "0dabf735dcc7b7458a50fd1bc966a73bbd9dd44fee546666903d207941c1c1ed",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:50:15.797Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/split",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -111,14 +118,14 @@
           "pos": "verb",
           "english_gloss": "to leave or depart, often suddenly",
           "formal_hindi": {
-            "devanagari": "चला जाना",
-            "transliteration_simple": "chala jaana",
+            "devanagari": "प्रस्थान करना",
+            "transliteration_simple": "prasthan karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "प्रस्थान करना",
-              "transliteration_simple": "prasthan karna",
+              "devanagari": "चला जाना",
+              "transliteration_simple": "chala jaana",
               "gender": null
             }
           ],
@@ -131,16 +138,151 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "वह पार्टी से जल्दी चला गया।",
-            "hindi_transliteration_simple": "vah party se jaldi chala gaya.",
-            "english": "He split from the party early."
+            "hindi_devanagari": "वह अचानक गाँव से प्रस्थान कर गया।",
+            "hindi_transliteration_simple": "vah achanak gaanv se prasthaan kar gaya.",
+            "english": "He suddenly departed from the village."
           },
           "usage_note": "Informal sense meaning to leave; often used with 'from'."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "645C7595118C283E375EE391FB",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "4109ab52a5a61d8e697ce203cc87ca6af592c4cbfd0c08c697a94ed2ea155855",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:50:15.797Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:split#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/split",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "split",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to divide or break something along a line, often into two parts",
+            "formal_hindi": {
+              "devanagari": "चीरना",
+              "transliteration_simple": "chirna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "फाड़ना",
+                "transliteration_simple": "phaadna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "स्प्लिट",
+                "roman": "split",
+                "kind": "english_loan",
+                "note": "Common in informal speech, especially for dividing costs or groups."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने लकड़ी को दो टुकड़ों में चीर दिया।",
+              "hindi_transliteration_simple": "usne lakdi ko do tukdon mein chir diya.",
+              "english": "He split the wood into two pieces."
+            },
+            "usage_note": "Used for physically cutting or dividing something along a line."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to share or divide something among people",
+            "formal_hindi": {
+              "devanagari": "बाँटना",
+              "transliteration_simple": "baantna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विभाजित करना",
+                "transliteration_simple": "vibhajit karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "तक़सीम करना",
+                "roman": "taqseem karna",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi, especially in the context of sharing money or property."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "हमने बिल को बराबर बाँट लिया।",
+              "hindi_transliteration_simple": "humne bill ko baraabar baant liya.",
+              "english": "We split the bill equally."
+            },
+            "usage_note": "Used when dividing something among two or more people."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to leave or depart, often suddenly",
+            "formal_hindi": {
+              "devanagari": "चला जाना",
+              "transliteration_simple": "chala jaana",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रस्थान करना",
+                "transliteration_simple": "prasthan karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "निकल जाना",
+                "roman": "nikal jaana",
+                "kind": "everyday",
+                "note": "Very common in everyday speech for leaving a place."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह पार्टी से जल्दी चला गया।",
+              "hindi_transliteration_simple": "vah party se jaldi chala gaya.",
+              "english": "He split from the party early."
+            },
+            "usage_note": "Informal sense meaning to leave; often used with 'from'."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
+  ]
 }

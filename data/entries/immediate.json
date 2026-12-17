@@ -7,19 +7,21 @@
   "freq_rank": 2836,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "751BB34641977B44B43A257453",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "941eaa0b9fbc10464ee1e3fb951acdfc9d2929be4e8207248f7811fd46efb8e9",
+    "revision_id": "5AF9148AB356B79520F09F1338",
+    "revision_number": 2,
+    "parent_revision_id": "751BB34641977B44B43A257453",
+    "content_sha256": "4ff913bd89ffcccc45af08b29384766036599a6a02606b0e6e0be4c45eaed116",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:01:05.963Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/immediate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:immediate#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +97,19 @@
           "pos": "adjective",
           "english_gloss": "very close in space or relation; directly next to",
           "formal_hindi": {
-            "devanagari": "निकटतम",
-            "transliteration_simple": "nikattam",
+            "devanagari": "आसन्न",
+            "transliteration_simple": "aasann",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "आसन्न",
-              "transliteration_simple": "aasann",
+              "devanagari": "निकटतम",
+              "transliteration_simple": "nikattam",
+              "gender": null
+            },
+            {
+              "devanagari": "सन्निहित",
+              "transliteration_simple": "sannihit",
               "gender": null
             }
           ],
@@ -105,16 +122,125 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसका घर बाजार के निकटतम गली में है।",
-            "hindi_transliteration_simple": "uska ghar bazaar ke nikattam gali mein hai.",
-            "english": "His house is in the lane immediately next to the market."
+            "hindi_devanagari": "उसका घर नदी के आसन्न है।",
+            "hindi_transliteration_simple": "uska ghar nadi ke aasann hai.",
+            "english": "His house is adjacent to the river."
           },
           "usage_note": "Used for physical or relational closeness, as in immediate family or the immediate neighbourhood."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "751BB34641977B44B43A257453",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "941eaa0b9fbc10464ee1e3fb951acdfc9d2929be4e8207248f7811fd46efb8e9",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:01:05.963Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/immediate",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "immediate",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "happening at once, without any delay",
+            "formal_hindi": {
+              "devanagari": "तत्काल",
+              "transliteration_simple": "tatkaal",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "त्वरित",
+                "transliteration_simple": "tvarit",
+                "gender": null
+              },
+              {
+                "devanagari": "अविलंब",
+                "transliteration_simple": "avilamb",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फौरन",
+                "roman": "fauran",
+                "kind": "everyday",
+                "note": "Very common in spoken Hindi for 'right away'."
+              },
+              {
+                "devanagari": "तुरंत",
+                "roman": "turant",
+                "kind": "everyday",
+                "note": "Everyday adverb-like use, often paired with a verb."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने तत्काल उत्तर देने का वचन दिया।",
+              "hindi_transliteration_simple": "usne tatkaal uttar dene ka vachan diya.",
+              "english": "He promised to give an immediate reply."
+            },
+            "usage_note": "Standard formal adjective for something that occurs at once; तत्काल is the most common formal choice."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "very close in space or relation; directly next to",
+            "formal_hindi": {
+              "devanagari": "निकटतम",
+              "transliteration_simple": "nikattam",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आसन्न",
+                "transliteration_simple": "aasann",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बिल्कुल पास",
+                "roman": "bilkul paas",
+                "kind": "everyday",
+                "note": "Spoken phrasing for 'right next to'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसका घर बाजार के निकटतम गली में है।",
+              "hindi_transliteration_simple": "uska ghar bazaar ke nikattam gali mein hai.",
+              "english": "His house is in the lane immediately next to the market."
+            },
+            "usage_note": "Used for physical or relational closeness, as in immediate family or the immediate neighbourhood."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

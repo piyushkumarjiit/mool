@@ -7,19 +7,21 @@
   "freq_rank": 2828,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "B03FF00369A5424F7C507637A1",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "784347cd4a547ee21ed2819b587161303b1cfbd6ddf023a40d81735ffe21717a",
+    "revision_id": "E8E7BACF3C73F248380D726CE3",
+    "revision_number": 2,
+    "parent_revision_id": "B03FF00369A5424F7C507637A1",
+    "content_sha256": "fc659ee34256754086b3dd0d947b51607c9a05b92363be2493acd67438b962c2",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:00:58.551Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/engage",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -111,14 +118,14 @@
           "pos": "verb",
           "english_gloss": "to start a conversation or interact socially with someone",
           "formal_hindi": {
-            "devanagari": "बातचीत करना",
-            "transliteration_simple": "baatcheet karna",
+            "devanagari": "संवाद करना",
+            "transliteration_simple": "samvad karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "संवाद करना",
-              "transliteration_simple": "samvad karna",
+              "devanagari": "बातचीत करना",
+              "transliteration_simple": "baatcheet karna",
               "gender": null
             }
           ],
@@ -131,16 +138,151 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "अध्यापक ने नए विद्यार्थी से बातचीत की।",
-            "hindi_transliteration_simple": "adhyapak ne naye vidyarthi se baatcheet ki.",
-            "english": "The teacher engaged the new student in conversation."
+            "hindi_devanagari": "अध्यापक ने नए विद्यार्थी से सौहार्दपूर्वक संवाद किया।",
+            "hindi_transliteration_simple": "adhyapak ne naye vidyarthi se sauhardapurvak sanvad kiya.",
+            "english": "The teacher engaged the new student in a cordial conversation."
           },
           "usage_note": "Used for social interaction or starting a conversation."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "B03FF00369A5424F7C507637A1",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "784347cd4a547ee21ed2819b587161303b1cfbd6ddf023a40d81735ffe21717a",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:00:58.551Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:engage#s1,s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/engage",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "engage",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to hold someone's attention or keep them busy",
+            "formal_hindi": {
+              "devanagari": "लगाना",
+              "transliteration_simple": "lagana",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रवृत्त करना",
+                "transliteration_simple": "pravritt karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "उलझाना",
+                "roman": "uljhana",
+                "kind": "everyday",
+                "note": "Common in speech for keeping someone occupied with a task."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने बच्चों को खेल में लगाया।",
+              "hindi_transliteration_simple": "usne bachchon ko khel mein lagaya.",
+              "english": "She engaged the children in a game."
+            },
+            "usage_note": "Used for occupying someone's attention or time with an activity."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to take part in or become involved in an activity",
+            "formal_hindi": {
+              "devanagari": "प्रवृत्त करना",
+              "transliteration_simple": "pravritt karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "लगाना",
+                "transliteration_simple": "lagana",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "शामिल होना",
+                "roman": "shamil hona",
+                "kind": "everyday",
+                "note": "Everyday way to say becoming involved in something."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह समाज सेवा में प्रवृत्त हुआ।",
+              "hindi_transliteration_simple": "vah samaj seva mein pravritt hua.",
+              "english": "He engaged in community service."
+            },
+            "usage_note": "Often used with a work or activity to mean becoming involved."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to start a conversation or interact socially with someone",
+            "formal_hindi": {
+              "devanagari": "बातचीत करना",
+              "transliteration_simple": "baatcheet karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "संवाद करना",
+                "transliteration_simple": "samvad karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बातें करना",
+                "roman": "baatein karna",
+                "kind": "everyday",
+                "note": "Very common spoken phrase for chatting or interacting."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "अध्यापक ने नए विद्यार्थी से बातचीत की।",
+              "hindi_transliteration_simple": "adhyapak ne naye vidyarthi se baatcheet ki.",
+              "english": "The teacher engaged the new student in conversation."
+            },
+            "usage_note": "Used for social interaction or starting a conversation."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+    }
+  ]
 }

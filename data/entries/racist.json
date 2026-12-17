@@ -7,19 +7,21 @@
   "freq_rank": 3453,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "F009B52DC9F35B014130665CC0",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "107ad50d518806a3ea51ea703d20867769d4d17414084348a6685306639ac63f",
+    "revision_id": "3B5A66ACF49645BB971B59834D",
+    "revision_number": 2,
+    "parent_revision_id": "F009B52DC9F35B014130665CC0",
+    "content_sha256": "d8143fdd21812eed4ef0012959cd09ee57eeae74776bada7cc5f45d3c8827b66",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:11:04.376Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/racist",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:racist#s1,s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,19 @@
           "pos": "noun",
           "english_gloss": "a person who believes one race is superior to others or discriminates against people of other races",
           "formal_hindi": {
-            "devanagari": "नस्लवादी",
-            "transliteration_simple": "naslvaadi",
+            "devanagari": "प्रजातिवादी",
+            "transliteration_simple": "prajaativaadi",
             "gender": "mf"
           },
           "alt_formal_hindi": [
             {
               "devanagari": "जातिवादी",
               "transliteration_simple": "jaativaadi",
+              "gender": "mf"
+            },
+            {
+              "devanagari": "वर्णवादी",
+              "transliteration_simple": "varnavaadi",
               "gender": "mf"
             }
           ],
@@ -59,12 +76,18 @@
               "roman": "resist",
               "kind": "english_loan",
               "note": "Common in urban English-mixed speech."
+            },
+            {
+              "devanagari": "नस्लवादी",
+              "roman": "naslvaadi",
+              "kind": "everyday",
+              "note": "common coinage built on Perso-Arabic nasl (race)"
             }
           ],
           "example": {
-            "hindi_devanagari": "वह व्यक्ति नस्लवादी है और दूसरी जातियों से घृणा करता है।",
-            "hindi_transliteration_simple": "vah vyakti naslvaadi hai aur doosri jaatiyon se ghrina karta hai.",
-            "english": "That person is a racist and hates people of other races."
+            "hindi_devanagari": "वह प्रजातिवादी किसी अन्य जाति के मनुष्यों को हीन समझता है।",
+            "hindi_transliteration_simple": "vah prajativadi kisi anya jati ke manushyon ko hin samajhta hai.",
+            "english": "That racist considers people of other races inferior."
           },
           "usage_note": "Standard formal term for a person holding racist beliefs; जातिवादी is also widely used but can refer more broadly to caste or ethnic prejudice."
         },
@@ -74,14 +97,19 @@
           "pos": "adjective",
           "english_gloss": "showing or based on racism; discriminatory toward other races",
           "formal_hindi": {
-            "devanagari": "नस्लवादी",
-            "transliteration_simple": "naslvaadi",
+            "devanagari": "प्रजातिवादी",
+            "transliteration_simple": "prajaativaadi",
             "gender": null
           },
           "alt_formal_hindi": [
             {
               "devanagari": "जातिवादी",
               "transliteration_simple": "jaativaadi",
+              "gender": null
+            },
+            {
+              "devanagari": "वर्णवादी",
+              "transliteration_simple": "varnavaadi",
               "gender": null
             }
           ],
@@ -91,19 +119,123 @@
               "roman": "resist",
               "kind": "english_loan",
               "note": "Used adjectivally in informal urban speech."
+            },
+            {
+              "devanagari": "नस्लवादी",
+              "roman": "naslvaadi",
+              "kind": "everyday",
+              "note": "common coinage built on Perso-Arabic nasl (race)"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसकी नस्लवादी टिप्पणी ने सभी को चौंका दिया।",
-            "hindi_transliteration_simple": "uski naslvaadi tippani ne sabhi ko chaunka diya.",
-            "english": "His racist remark shocked everyone."
+            "hindi_devanagari": "उसका प्रजातिवादी व्यवहार सभी के लिए असह्य है।",
+            "hindi_transliteration_simple": "uska prajativadi vyavhar sabhi ke liye asahya hai.",
+            "english": "His racist behaviour is unbearable for everyone."
           },
           "usage_note": "The same form serves as both noun and adjective in Hindi; context clarifies the part of speech."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "F009B52DC9F35B014130665CC0",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "107ad50d518806a3ea51ea703d20867769d4d17414084348a6685306639ac63f",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:11:04.376Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/racist",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "racist",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person who believes one race is superior to others or discriminates against people of other races",
+            "formal_hindi": {
+              "devanagari": "नस्लवादी",
+              "transliteration_simple": "naslvaadi",
+              "gender": "mf"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "जातिवादी",
+                "transliteration_simple": "jaativaadi",
+                "gender": "mf"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रेसिस्ट",
+                "roman": "resist",
+                "kind": "english_loan",
+                "note": "Common in urban English-mixed speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह व्यक्ति नस्लवादी है और दूसरी जातियों से घृणा करता है।",
+              "hindi_transliteration_simple": "vah vyakti naslvaadi hai aur doosri jaatiyon se ghrina karta hai.",
+              "english": "That person is a racist and hates people of other races."
+            },
+            "usage_note": "Standard formal term for a person holding racist beliefs; जातिवादी is also widely used but can refer more broadly to caste or ethnic prejudice."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "showing or based on racism; discriminatory toward other races",
+            "formal_hindi": {
+              "devanagari": "नस्लवादी",
+              "transliteration_simple": "naslvaadi",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "जातिवादी",
+                "transliteration_simple": "jaativaadi",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रेसिस्ट",
+                "roman": "resist",
+                "kind": "english_loan",
+                "note": "Used adjectivally in informal urban speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी नस्लवादी टिप्पणी ने सभी को चौंका दिया।",
+              "hindi_transliteration_simple": "uski naslvaadi tippani ne sabhi ko chaunka diya.",
+              "english": "His racist remark shocked everyone."
+            },
+            "usage_note": "The same form serves as both noun and adjective in Hindi; context clarifies the part of speech."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

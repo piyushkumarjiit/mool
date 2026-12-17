@@ -7,19 +7,21 @@
   "freq_rank": 3572,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "0E6D1F46173BF73ACA49ECFEFE",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "4ad8b2cd423973189ed98b0d776067b1c6d744cda28f1215f17cb0a61a9e146e",
+    "revision_id": "A57B63E8C87803418846E964BB",
+    "revision_number": 2,
+    "parent_revision_id": "0E6D1F46173BF73ACA49ECFEFE",
+    "content_sha256": "622574a9962bbabfc8d66c5db826907c7667d19435304b6c211a632e1374c943",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:13:12.313Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/organic",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -99,14 +106,14 @@
           "pos": "adjective",
           "english_gloss": "relating to carbon compounds or natural products in chemistry",
           "formal_hindi": {
-            "devanagari": "कार्बनिक",
-            "transliteration_simple": "karbanik",
+            "devanagari": "जैविक",
+            "transliteration_simple": "jaivik",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "जैविक",
-              "transliteration_simple": "jaivik",
+              "devanagari": "कार्बनिक",
+              "transliteration_simple": "karbanik",
               "gender": null
             }
           ],
@@ -119,16 +126,139 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "विद्यार्थी ने कार्बनिक रसायन का प्रयोग किया।",
-            "hindi_transliteration_simple": "vidyarthi ne karbanik rasayan ka prayog kiya.",
-            "english": "The student performed an organic chemistry experiment."
+            "hindi_devanagari": "रसायनशास्त्र में जैविक यौगिकों का अध्ययन अत्यंत महत्वपूर्ण है।",
+            "hindi_transliteration_simple": "rasayanashastra mein jaivik yaugikon ka adhyayan atyant mahatvapurn hai.",
+            "english": "In chemistry, the study of organic compounds is extremely important."
           },
           "usage_note": "कार्बनिक is the usual formal term in chemistry; जैविक also appears in general science writing."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "0E6D1F46173BF73ACA49ECFEFE",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "4ad8b2cd423973189ed98b0d776067b1c6d744cda28f1215f17cb0a61a9e146e",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:13:12.313Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/organic",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "organic",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "grown or produced without artificial chemicals, as of food or farming",
+            "formal_hindi": {
+              "devanagari": "जैविक",
+              "transliteration_simple": "jaivik",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्राकृतिक",
+                "transliteration_simple": "prakritik",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ऑर्गेनिक",
+                "roman": "organic",
+                "kind": "english_loan",
+                "note": "Widely used in urban speech and on product labels."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बाजार में जैविक सब्जियों की मांग बढ़ रही है।",
+              "hindi_transliteration_simple": "bazaar mein jaivik sabziyon ki maang badh rahi hai.",
+              "english": "Demand for organic vegetables is rising in the market."
+            },
+            "usage_note": "The standard formal term for chemical-free food and farming; the loanword is common in shops and advertising."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "relating to living organisms or to the organs of the body",
+            "formal_hindi": {
+              "devanagari": "जैविक",
+              "transliteration_simple": "jaivik",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "जांतव",
+                "transliteration_simple": "jaantav",
+                "gender": null
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "मिट्टी में जैविक पदार्थों की मात्रा फसल के लिए महत्वपूर्ण है।",
+              "hindi_transliteration_simple": "mitti mein jaivik padarthon ki matra fasal ke liye mahatvapurn hai.",
+              "english": "The amount of organic matter in the soil matters for the crop."
+            },
+            "usage_note": "Used in science and school contexts for living matter and bodily organs; जांतव is a rarer formal variant."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "relating to carbon compounds or natural products in chemistry",
+            "formal_hindi": {
+              "devanagari": "कार्बनिक",
+              "transliteration_simple": "karbanik",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "जैविक",
+                "transliteration_simple": "jaivik",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ऑर्गेनिक",
+                "roman": "organic",
+                "kind": "english_loan",
+                "note": "Heard among students and in lab talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "विद्यार्थी ने कार्बनिक रसायन का प्रयोग किया।",
+              "hindi_transliteration_simple": "vidyarthi ne karbanik rasayan ka prayog kiya.",
+              "english": "The student performed an organic chemistry experiment."
+            },
+            "usage_note": "कार्बनिक is the usual formal term in chemistry; जैविक also appears in general science writing."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

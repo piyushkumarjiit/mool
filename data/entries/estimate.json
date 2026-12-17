@@ -7,19 +7,21 @@
   "freq_rank": 2333,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "0EBA91EE9C92FF374FBF1ACC30",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "eab0eb40692719c9ffa94237abe98e934455a948a68f0451b76a1ac86cf6ff6a",
+    "revision_id": "62EE4C5BD45F1F8970EE9DE880",
+    "revision_number": 2,
+    "parent_revision_id": "0EBA91EE9C92FF374FBF1ACC30",
+    "content_sha256": "a1d5663f31e6116449b5e0834328dd48e2e7dfaf37d748fc200530020a17a5ad",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:52:16.741Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/estimate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:estimate#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +97,19 @@
           "pos": "noun",
           "english_gloss": "a written statement of the likely cost of a job or service",
           "formal_hindi": {
-            "devanagari": "मूल्यानुमान",
-            "transliteration_simple": "mulyaanumaan",
+            "devanagari": "प्राक्कलन",
+            "transliteration_simple": "praakkalan",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
               "devanagari": "लागत अनुमान",
               "transliteration_simple": "laagat anumaan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "मूल्यानुमान",
+              "transliteration_simple": "mulyaanumaan",
               "gender": "m"
             }
           ],
@@ -111,9 +128,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "दुकानदार ने मरम्मत का मूल्यानुमान लिखकर दिया।",
-            "hindi_transliteration_simple": "dukaandaar ne marammat ka mulyaanumaan likhkar diya.",
-            "english": "The shopkeeper gave a written estimate for the repair."
+            "hindi_devanagari": "ठेकेदार ने भवन-निर्माण का प्राक्कलन लिखित रूप में प्रस्तुत किया।",
+            "hindi_transliteration_simple": "thekedar ne bhavan-nirman ka praakkalan likhit roop mein prastut kiya.",
+            "english": "The contractor submitted the estimate for the building construction in writing."
           },
           "usage_note": "Used for a cost quotation; लागत अनुमान is the common formal phrase in project and repair contexts."
         },
@@ -156,9 +173,162 @@
           "usage_note": "Verb sense is normally expressed with अनुमान लगाना; आकलन करना is more formal and analytical."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "0EBA91EE9C92FF374FBF1ACC30",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "eab0eb40692719c9ffa94237abe98e934455a948a68f0451b76a1ac86cf6ff6a",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:52:16.741Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:estimate#s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/estimate",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "estimate",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a rough calculation or judgment of the value, size, or amount of something",
+            "formal_hindi": {
+              "devanagari": "अनुमान",
+              "transliteration_simple": "anumaan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आकलन",
+                "transliteration_simple": "aakalan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अंदाज़ा",
+                "roman": "andaaza",
+                "kind": "everyday",
+                "note": "Very common in everyday speech for a rough guess."
+              },
+              {
+                "devanagari": "अंदाज",
+                "roman": "andaaj",
+                "kind": "everyday",
+                "note": "Short spoken variant, common in casual conversation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मकान की लागत का अनुमान दस लाख रुपये है।",
+              "hindi_transliteration_simple": "makaan ki laagat ka anumaan das laakh rupaye hai.",
+              "english": "The estimate of the house's cost is ten lakh rupees."
+            },
+            "usage_note": "Standard formal noun for a rough calculation or assessment; आकलन is common in official and analytical contexts."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a written statement of the likely cost of a job or service",
+            "formal_hindi": {
+              "devanagari": "मूल्यानुमान",
+              "transliteration_simple": "mulyaanumaan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "लागत अनुमान",
+                "transliteration_simple": "laagat anumaan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एस्टीमेट",
+                "roman": "estimate",
+                "kind": "english_loan",
+                "note": "Common in trade and construction talk."
+              },
+              {
+                "devanagari": "अंदाज़ा",
+                "roman": "andaaza",
+                "kind": "everyday",
+                "note": "Used loosely for a quoted cost in speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दुकानदार ने मरम्मत का मूल्यानुमान लिखकर दिया।",
+              "hindi_transliteration_simple": "dukaandaar ne marammat ka mulyaanumaan likhkar diya.",
+              "english": "The shopkeeper gave a written estimate for the repair."
+            },
+            "usage_note": "Used for a cost quotation; लागत अनुमान is the common formal phrase in project and repair contexts."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to calculate or judge roughly, often from incomplete information",
+            "formal_hindi": {
+              "devanagari": "अनुमान लगाना",
+              "transliteration_simple": "anumaan lagaana",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आकलन करना",
+                "transliteration_simple": "aakalan karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अंदाज़ा लगाना",
+                "roman": "andaaza lagaana",
+                "kind": "everyday",
+                "note": "The most common spoken way to say this."
+              },
+              {
+                "devanagari": "अंदाज़ना",
+                "roman": "andaazna",
+                "kind": "everyday",
+                "note": "Colloquial verb form heard in informal speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "हमने भीड़ का अनुमान लगाया।",
+              "hindi_transliteration_simple": "hamne bheed ka anumaan lagaaya.",
+              "english": "We estimated the size of the crowd."
+            },
+            "usage_note": "Verb sense is normally expressed with अनुमान लगाना; आकलन करना is more formal and analytical."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
+  ]
 }

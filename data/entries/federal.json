@@ -7,19 +7,21 @@
   "freq_rank": 734,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "3EAE34386054DBC7132640937A",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "7fe0cd75ee48b260dc525e91c13c3c040dadb4486d057530d8446cb7949f4b9b",
+    "revision_id": "00092C8FFEB135D34A45F0A80C",
+    "revision_number": 2,
+    "parent_revision_id": "3EAE34386054DBC7132640937A",
+    "content_sha256": "58d9607a671d99db223fee54a5404a292f1cb7c5d84b7ba16be28720a9db0821",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:01:04.529Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/federal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -68,14 +75,14 @@
           "pos": "adjective",
           "english_gloss": "of or belonging to the central national government rather than a state or local government",
           "formal_hindi": {
-            "devanagari": "संघीय",
-            "transliteration_simple": "sanghiya",
+            "devanagari": "केंद्रीय",
+            "transliteration_simple": "kendriya",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "केंद्रीय",
-              "transliteration_simple": "kendriya",
+              "devanagari": "संघीय",
+              "transliteration_simple": "sanghiya",
               "gender": null
             }
           ],
@@ -88,16 +95,108 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "यह मामला संघीय सरकार के अधिकार क्षेत्र में आता है।",
-            "hindi_transliteration_simple": "yah mamla sanghiya sarkar ke adhikar kshetra mein aata hai.",
-            "english": "This matter falls within the jurisdiction of the federal government."
+            "hindi_devanagari": "केंद्रीय सरकार ने सभी राज्यों के लिए एक समान शिक्षा नीति की घोषणा की।",
+            "hindi_transliteration_simple": "kendriya sarkar ne sabhi rajyon ke liye ek saman shiksha niti ki ghoshna ki.",
+            "english": "The central government announced a uniform education policy for all the states."
           },
           "usage_note": "Used when distinguishing national-level authority from state or local authority; केंद्रीय is a common neutral alternative."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "3EAE34386054DBC7132640937A",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "7fe0cd75ee48b260dc525e91c13c3c040dadb4486d057530d8446cb7949f4b9b",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:01:04.529Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/federal",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "federal",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "relating to a system in which a central national government shares power with state or provincial governments",
+            "formal_hindi": {
+              "devanagari": "संघीय",
+              "transliteration_simple": "sanghiya",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "फेडरल",
+                "roman": "federal",
+                "kind": "english_loan",
+                "note": "Common in informal speech and media headlines."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "संघीय शासन व्यवस्था में केंद्र और राज्य दोनों के अधिकार स्पष्ट होते हैं।",
+              "hindi_transliteration_simple": "sanghiya shasan vyavastha mein kendra aur rajya dono ke adhikar spasht hote hain.",
+              "english": "In a federal system of governance, the powers of both the center and the states are clearly defined."
+            },
+            "usage_note": "Standard formal adjective for federal systems and structures; widely used in political and administrative writing."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "of or belonging to the central national government rather than a state or local government",
+            "formal_hindi": {
+              "devanagari": "संघीय",
+              "transliteration_simple": "sanghiya",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "केंद्रीय",
+                "transliteration_simple": "kendriya",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फेडरल",
+                "roman": "federal",
+                "kind": "english_loan",
+                "note": "Frequently used in news and everyday discussion of central government matters."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह मामला संघीय सरकार के अधिकार क्षेत्र में आता है।",
+              "hindi_transliteration_simple": "yah mamla sanghiya sarkar ke adhikar kshetra mein aata hai.",
+              "english": "This matter falls within the jurisdiction of the federal government."
+            },
+            "usage_note": "Used when distinguishing national-level authority from state or local authority; केंद्रीय is a common neutral alternative."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

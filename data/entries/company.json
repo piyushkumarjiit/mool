@@ -7,19 +7,21 @@
   "freq_rank": 211,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "97519C9BF922C12BACD53C105A",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "926f546ede65b2e47294095a1c37508be2f23a8ae4bdf8d4902368cf79d20b19",
+    "revision_id": "E9B0FA106277FFA604C00CBA58",
+    "revision_number": 2,
+    "parent_revision_id": "97519C9BF922C12BACD53C105A",
+    "content_sha256": "db2fea49e149ae7191dd6c39fdbd1487da972b0251bb54e5b6f6e2a7a7d8d2f0",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:43:57.716Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:company#s1",
+        "source_ref": "iitb-hwn:company#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/company",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,11 +86,21 @@
           "pos": "noun",
           "english_gloss": "the state of being with other people; companionship",
           "formal_hindi": {
-            "devanagari": "संगत",
-            "transliteration_simple": "sangat",
+            "devanagari": "संगति",
+            "transliteration_simple": "sangati",
             "gender": "f"
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "साहचर्य",
+              "transliteration_simple": "sahacharya",
+              "gender": "m"
+            },
+            {
+              "devanagari": "संग",
+              "transliteration_simple": "sang",
+              "gender": "m"
+            },
             {
               "devanagari": "सान्निध्य",
               "transliteration_simple": "sannidhya",
@@ -92,16 +109,22 @@
           ],
           "also_heard": [
             {
+              "devanagari": "साथ",
+              "roman": "saath",
+              "kind": "everyday",
+              "note": "everyday word for being together"
+            },
+            {
               "devanagari": "सोहबत",
               "roman": "sohbat",
               "kind": "everyday",
-              "note": "Common in spoken Hindi for friendly company."
+              "note": "Urdu-origin everyday word for companionship"
             }
           ],
           "example": {
-            "hindi_devanagari": "अच्छी संगत में रहना लाभदायक है।",
-            "hindi_transliteration_simple": "achchhi sangat mein rahna labhdayak hai.",
-            "english": "Staying in good company is beneficial."
+            "hindi_devanagari": "साधु की संगति से मन को शांति मिलती है।",
+            "hindi_transliteration_simple": "sadhu ki sangati se man ko shanti milti hai.",
+            "english": "The companionship of a sage brings peace to the mind."
           },
           "usage_note": "Used for the company of people; सान्निध्य is more formal and literary."
         },
@@ -138,9 +161,144 @@
           "usage_note": "Standard for a troupe or performing group; दल is a general group term."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "97519C9BF922C12BACD53C105A",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "926f546ede65b2e47294095a1c37508be2f23a8ae4bdf8d4902368cf79d20b19",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:43:57.716Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:company#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/company",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "company",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a business organization that sells goods or services",
+            "formal_hindi": {
+              "devanagari": "कंपनी",
+              "transliteration_simple": "kampani",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "फर्म",
+                "transliteration_simple": "farm",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कम्पनी",
+                "roman": "kampani",
+                "kind": "everyday",
+                "note": "Common spelling variant with a conjunct consonant."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने एक नई कंपनी शुरू की।",
+              "hindi_transliteration_simple": "usne ek nayi kampani shuru ki.",
+              "english": "He started a new company."
+            },
+            "usage_note": "The standard term for a commercial business; फर्म is also common for smaller firms."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the state of being with other people; companionship",
+            "formal_hindi": {
+              "devanagari": "संगत",
+              "transliteration_simple": "sangat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सान्निध्य",
+                "transliteration_simple": "sannidhya",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सोहबत",
+                "roman": "sohbat",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi for friendly company."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "अच्छी संगत में रहना लाभदायक है।",
+              "hindi_transliteration_simple": "achchhi sangat mein rahna labhdayak hai.",
+              "english": "Staying in good company is beneficial."
+            },
+            "usage_note": "Used for the company of people; सान्निध्य is more formal and literary."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a group of performing artists who work together",
+            "formal_hindi": {
+              "devanagari": "मंडली",
+              "transliteration_simple": "mandali",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दल",
+                "transliteration_simple": "dal",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "टोली",
+                "roman": "toli",
+                "kind": "everyday",
+                "note": "Common for a small group of performers."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "नाटक मंडली ने नया प्रदर्शन किया।",
+              "hindi_transliteration_simple": "natak mandali ne naya pradarshan kiya.",
+              "english": "The theatre company staged a new performance."
+            },
+            "usage_note": "Standard for a troupe or performing group; दल is a general group term."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

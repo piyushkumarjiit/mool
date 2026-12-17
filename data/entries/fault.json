@@ -7,19 +7,21 @@
   "freq_rank": 2241,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "73C7207146E8009E67810CD951",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "d737393bb3cbf51efeab6450e9ab97d691e86c30de4896fb0146c1a58792bc98",
+    "revision_id": "58D6FFF364DC0001699C3E702D",
+    "revision_number": 2,
+    "parent_revision_id": "73C7207146E8009E67810CD951",
+    "content_sha256": "04191ce3d35332357b33aafb0f79aeb49802d6c91c82a1a582537e5b5bb61a51",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:50:42.908Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:fault#s3",
+        "source_ref": "iitb-hwn:fault#s2,s3",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/fault",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +92,19 @@
           "pos": "noun",
           "english_gloss": "a defect or imperfection in something",
           "formal_hindi": {
-            "devanagari": "खोट",
-            "transliteration_simple": "khot",
+            "devanagari": "दोष",
+            "transliteration_simple": "dosh",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
               "devanagari": "अवगुण",
               "transliteration_simple": "avgun",
+              "gender": "m"
+            },
+            {
+              "devanagari": "विकार",
+              "transliteration_simple": "vikaar",
               "gender": "m"
             }
           ],
@@ -102,12 +114,18 @@
               "roman": "aib",
               "kind": "everyday",
               "note": "Common in speech for a flaw or defect."
+            },
+            {
+              "devanagari": "खोट",
+              "roman": "khot",
+              "kind": "everyday",
+              "note": "colloquial word for a flaw or defect"
             }
           ],
           "example": {
-            "hindi_devanagari": "इस मशीन में कोई खोट नहीं है।",
-            "hindi_transliteration_simple": "is machine mein koi khot nahin hai.",
-            "english": "There is no fault in this machine."
+            "hindi_devanagari": "इस यंत्र में कोई दोष नहीं पाया गया।",
+            "hindi_transliteration_simple": "is yantra mein koi dosh nahin paya gaya.",
+            "english": "No defect was found in this instrument."
           },
           "usage_note": "Used for a physical or technical defect."
         },
@@ -144,9 +162,150 @@
           "usage_note": "Formal term for a character flaw."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "73C7207146E8009E67810CD951",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "d737393bb3cbf51efeab6450e9ab97d691e86c30de4896fb0146c1a58792bc98",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:50:42.908Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:fault#s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/fault",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "fault",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "responsibility for a mistake or wrongdoing; blame",
+            "formal_hindi": {
+              "devanagari": "दोष",
+              "transliteration_simple": "dosh",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अपराध",
+                "transliteration_simple": "apraadh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ग़लती",
+                "roman": "galati",
+                "kind": "everyday",
+                "note": "Everyday word for a mistake; often used for fault in casual speech."
+              },
+              {
+                "devanagari": "क़सूर",
+                "roman": "qasoor",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi for blame or fault."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस गलती का दोष मेरा नहीं है।",
+              "hindi_transliteration_simple": "is galati ka dosh mera nahin hai.",
+              "english": "The fault for this mistake is not mine."
+            },
+            "usage_note": "Standard formal term for blame or responsibility in a wrongdoing."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a defect or imperfection in something",
+            "formal_hindi": {
+              "devanagari": "खोट",
+              "transliteration_simple": "khot",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अवगुण",
+                "transliteration_simple": "avgun",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ऐब",
+                "roman": "aib",
+                "kind": "everyday",
+                "note": "Common in speech for a flaw or defect."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस मशीन में कोई खोट नहीं है।",
+              "hindi_transliteration_simple": "is machine mein koi khot nahin hai.",
+              "english": "There is no fault in this machine."
+            },
+            "usage_note": "Used for a physical or technical defect."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a weakness or failing in a person's character",
+            "formal_hindi": {
+              "devanagari": "अवगुण",
+              "transliteration_simple": "avgun",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दोष",
+                "transliteration_simple": "dosh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कमज़ोरी",
+                "roman": "kamazori",
+                "kind": "everyday",
+                "note": "Everyday word for a weakness."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "क्रोध उसका सबसे बड़ा अवगुण है।",
+              "hindi_transliteration_simple": "krodh usaka sabse bada avgun hai.",
+              "english": "Anger is his biggest fault."
+            },
+            "usage_note": "Formal term for a character flaw."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
+  ]
 }

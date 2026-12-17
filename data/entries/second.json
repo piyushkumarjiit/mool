@@ -7,19 +7,21 @@
   "freq_rank": 199,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "B9FBB2A569952A564F28E98732",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "9a85914095314e99c613f7f611f1438872975b91967d4434cf3531fe1530aec7",
+    "revision_id": "2D92371F3BFD7E63A99BA54598",
+    "revision_number": 2,
+    "parent_revision_id": "B9FBB2A569952A564F28E98732",
+    "content_sha256": "55e59b03b2b164d3f3a436a86452a8a0b15c64ff1eb62ebf66a127feb76166d2",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:52:02.440Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:second#s1",
+        "source_ref": "iitb-hwn:second#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/second",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,29 +86,34 @@
           "pos": "noun",
           "english_gloss": "a very short unit of time",
           "formal_hindi": {
-            "devanagari": "सेकंड",
-            "transliteration_simple": "sekand",
+            "devanagari": "क्षण",
+            "transliteration_simple": "kshan",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "क्षण",
-              "transliteration_simple": "kshan",
+              "devanagari": "पल",
+              "transliteration_simple": "pal",
+              "gender": "m"
+            },
+            {
+              "devanagari": "निमेष",
+              "transliteration_simple": "nimesh",
               "gender": "m"
             }
           ],
           "also_heard": [
             {
-              "devanagari": "सेकेंड",
-              "roman": "sekend",
+              "devanagari": "सेकंड",
+              "roman": "sekand",
               "kind": "english_loan",
-              "note": "Common spelling variant in everyday speech."
+              "note": "English loan for the SI unit of time"
             }
           ],
           "example": {
-            "hindi_devanagari": "कृपया एक सेकंड प्रतीक्षा करें।",
-            "hindi_transliteration_simple": "kripya ek sekand prateeksha karen.",
-            "english": "Please wait for one second."
+            "hindi_devanagari": "उसने एक क्षण के लिए भी अपना धैर्य नहीं खोया।",
+            "hindi_transliteration_simple": "usne ek kshan ke liye bhi apna dhairya nahin khoya.",
+            "english": "He did not lose his patience even for a moment."
           },
           "usage_note": "सेकंड is the standard naturalized term for the time unit; क्षण means 'moment' and is used in formal or literary contexts."
         },
@@ -138,9 +150,144 @@
           "usage_note": "In formal meetings, समर्थन करना is the standard Hindi equivalent; the loan phrase सेकंड करना is also heard."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "B9FBB2A569952A564F28E98732",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "9a85914095314e99c613f7f611f1438872975b91967d4434cf3531fe1530aec7",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:52:02.440Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:second#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/second",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "second",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "coming immediately after the first in order or position",
+            "formal_hindi": {
+              "devanagari": "दूसरा",
+              "transliteration_simple": "doosra",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "द्वितीय",
+                "transliteration_simple": "dvitiya",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "दूजा",
+                "roman": "dooja",
+                "kind": "everyday",
+                "note": "Common in colloquial speech, especially in northern India."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह मेरा दूसरा प्रयास है।",
+              "hindi_transliteration_simple": "yah mera doosra prayaas hai.",
+              "english": "This is my second attempt."
+            },
+            "usage_note": "The most common everyday ordinal for 'second'; द्वितीय is more formal or literary."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a very short unit of time",
+            "formal_hindi": {
+              "devanagari": "सेकंड",
+              "transliteration_simple": "sekand",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "क्षण",
+                "transliteration_simple": "kshan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सेकेंड",
+                "roman": "sekend",
+                "kind": "english_loan",
+                "note": "Common spelling variant in everyday speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कृपया एक सेकंड प्रतीक्षा करें।",
+              "hindi_transliteration_simple": "kripya ek sekand prateeksha karen.",
+              "english": "Please wait for one second."
+            },
+            "usage_note": "सेकंड is the standard naturalized term for the time unit; क्षण means 'moment' and is used in formal or literary contexts."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to formally support or agree with a proposal",
+            "formal_hindi": {
+              "devanagari": "समर्थन करना",
+              "transliteration_simple": "samarthan karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अनुमोदन करना",
+                "transliteration_simple": "anumodan karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सेकंड करना",
+                "roman": "sekand karna",
+                "kind": "english_loan",
+                "note": "Used in formal meeting contexts as a loan translation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मैं इस प्रस्ताव का समर्थन करता हूँ।",
+              "hindi_transliteration_simple": "main is prastaav ka samarthan karta hoon.",
+              "english": "I second this proposal."
+            },
+            "usage_note": "In formal meetings, समर्थन करना is the standard Hindi equivalent; the loan phrase सेकंड करना is also heard."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

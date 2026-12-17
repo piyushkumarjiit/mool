@@ -7,19 +7,21 @@
   "freq_rank": 2214,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "A38516509D6CD75F544CE90885",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "c7fe59d8876370405ad8d42ea2abd719df11ad368e05b3aa2ca69d49a8f63668",
+    "revision_id": "74D11DC8C454E9A2983D4908D2",
+    "revision_number": 2,
+    "parent_revision_id": "A38516509D6CD75F544CE90885",
+    "content_sha256": "6e9b9c409a96d0155666d02bdfb6fd4c4729aaaebb802295d8726bc9e97303c4",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:50:11.464Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/specifically",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -80,14 +87,14 @@
           "pos": "adverb",
           "english_gloss": "for a specific purpose or reason",
           "formal_hindi": {
-            "devanagari": "विशेष रूप से",
-            "transliteration_simple": "vishesh roop se",
+            "devanagari": "विशेष प्रयोजन से",
+            "transliteration_simple": "vishesh prayojan se",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "विशेष प्रयोजन से",
-              "transliteration_simple": "vishesh prayojan se",
+              "devanagari": "विशेष रूप से",
+              "transliteration_simple": "vishesh roop se",
               "gender": null
             }
           ],
@@ -100,16 +107,120 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "यह बैठक विशेष रूप से परियोजना की समीक्षा के लिए बुलाई गई है।",
-            "hindi_transliteration_simple": "yah baithak vishesh roop se pariyojana ki sameeksha ke liye bulai gayi hai.",
-            "english": "This meeting has been called specifically to review the project."
+            "hindi_devanagari": "यह सभा विशेष प्रयोजन से बुलाई गई है।",
+            "hindi_transliteration_simple": "yah sabha vishesh prayojan se bulai gai hai.",
+            "english": "This assembly has been convened for a specific purpose."
           },
           "usage_note": "Used when indicating a particular purpose or reason."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "A38516509D6CD75F544CE90885",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "c7fe59d8876370405ad8d42ea2abd719df11ad368e05b3aa2ca69d49a8f63668",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:50:11.464Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/specifically",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "specifically",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "in a specific manner; expressly or explicitly",
+            "formal_hindi": {
+              "devanagari": "विशेष रूप से",
+              "transliteration_simple": "vishesh roop se",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विशेषतः",
+                "transliteration_simple": "visheshtah",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "खास तौर पर",
+                "roman": "khaas taur par",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi for emphasis."
+              },
+              {
+                "devanagari": "स्पेसिफिकली",
+                "roman": "specifically",
+                "kind": "english_loan",
+                "note": "Used in informal speech, especially by English-educated speakers."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने विशेष रूप से इस विषय पर जोर दिया।",
+              "hindi_transliteration_simple": "usne vishesh roop se is vishay par zor diya.",
+              "english": "He emphasized specifically on this topic."
+            },
+            "usage_note": "Standard formal adverb for 'specifically' in the sense of 'expressly'."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "for a specific purpose or reason",
+            "formal_hindi": {
+              "devanagari": "विशेष रूप से",
+              "transliteration_simple": "vishesh roop se",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विशेष प्रयोजन से",
+                "transliteration_simple": "vishesh prayojan se",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "खास मकसद से",
+                "roman": "khaas maksad se",
+                "kind": "everyday",
+                "note": "Colloquial phrase meaning 'with a special purpose'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह बैठक विशेष रूप से परियोजना की समीक्षा के लिए बुलाई गई है।",
+              "hindi_transliteration_simple": "yah baithak vishesh roop se pariyojana ki sameeksha ke liye bulai gayi hai.",
+              "english": "This meeting has been called specifically to review the project."
+            },
+            "usage_note": "Used when indicating a particular purpose or reason."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

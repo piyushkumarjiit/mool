@@ -7,19 +7,21 @@
   "freq_rank": 2622,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "2B197AEE84C15B04429EC4D6DB",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "2305c068182eafae1754511635ee56ebc01bdeac8bce92eeb8d26e11a2333c82",
+    "revision_id": "602C50D6D084FB9DC9EA7A636A",
+    "revision_number": 2,
+    "parent_revision_id": "2B197AEE84C15B04429EC4D6DB",
+    "content_sha256": "a331b1b4513cdcbb4fe161ea4e486d6fc1d0bcfe3addcf603d690487fa39616c",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:57:17.414Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/grace",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:grace#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,15 +54,25 @@
           "pos": "noun",
           "english_gloss": "elegance and smoothness of movement or manner",
           "formal_hindi": {
-            "devanagari": "शोभा",
-            "transliteration_simple": "shobha",
-            "gender": "f"
+            "devanagari": "लावण्य",
+            "transliteration_simple": "laavanya",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
+              "devanagari": "शोभा",
+              "transliteration_simple": "shobha",
+              "gender": "f"
+            },
+            {
               "devanagari": "लालित्य",
-              "transliteration_simple": "lalitya",
+              "transliteration_simple": "laalitya",
               "gender": "m"
+            },
+            {
+              "devanagari": "गरिमा",
+              "transliteration_simple": "garima",
+              "gender": "f"
             }
           ],
           "also_heard": [
@@ -62,9 +84,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसके नृत्य में स्वाभाविक शोभा है।",
-            "hindi_transliteration_simple": "uske nritya mein svabhavik shobha hai.",
-            "english": "There is a natural grace in her dance."
+            "hindi_devanagari": "उसकी चाल में स्वाभाविक लावण्य था।",
+            "hindi_transliteration_simple": "uski chaal mein swabhavik lavanya tha.",
+            "english": "There was a natural grace in her gait."
           },
           "usage_note": "Standard noun for elegance of form or movement."
         },
@@ -101,9 +123,107 @@
           "usage_note": "In meal contexts, the general word for prayer is used; the loanword is common in Christian usage."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "2B197AEE84C15B04429EC4D6DB",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "2305c068182eafae1754511635ee56ebc01bdeac8bce92eeb8d26e11a2333c82",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:57:17.414Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/grace",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "grace",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "elegance and smoothness of movement or manner",
+            "formal_hindi": {
+              "devanagari": "शोभा",
+              "transliteration_simple": "shobha",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "लालित्य",
+                "transliteration_simple": "lalitya",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ग्रेस",
+                "roman": "grace",
+                "kind": "english_loan",
+                "note": "Used in urban speech for poise or elegance."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसके नृत्य में स्वाभाविक शोभा है।",
+              "hindi_transliteration_simple": "uske nritya mein svabhavik shobha hai.",
+              "english": "There is a natural grace in her dance."
+            },
+            "usage_note": "Standard noun for elegance of form or movement."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a short prayer of thanks before or after a meal",
+            "formal_hindi": {
+              "devanagari": "प्रार्थना",
+              "transliteration_simple": "prarthana",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "धन्यवाद प्रार्थना",
+                "transliteration_simple": "dhanyavad prarthana",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ग्रेस",
+                "roman": "grace",
+                "kind": "english_loan",
+                "note": "Common in Christian meal-prayer contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "भोजन से पहले उन्होंने संक्षिप्त प्रार्थना की।",
+              "hindi_transliteration_simple": "bhojan se pahle unhonne sankshipt prarthana ki.",
+              "english": "They said a short prayer before the meal."
+            },
+            "usage_note": "In meal contexts, the general word for prayer is used; the loanword is common in Christian usage."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

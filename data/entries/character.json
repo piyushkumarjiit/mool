@@ -7,19 +7,21 @@
   "freq_rank": 768,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "FEB64BA55D4EBDE8F778D86619",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "2f53cf301b2875e62b4e4da66a33d6de3188101ee50cb6762fa8d79fb037d64c",
+    "revision_id": "27EDBAE6BAF048075777594ABA",
+    "revision_number": 2,
+    "parent_revision_id": "FEB64BA55D4EBDE8F778D86619",
+    "content_sha256": "01bc5b31d0f8e314e2331cae8bf2eb90ab4f1f6e8a7ddd0395d406e91e29a7ec",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:01:43.257Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:character#s2",
+        "source_ref": "iitb-hwn:character#s2,s3",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/character",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -117,11 +124,16 @@
           "pos": "noun",
           "english_gloss": "moral strength and firmness of mind",
           "formal_hindi": {
-            "devanagari": "चरित्रबल",
-            "transliteration_simple": "charitrabal",
+            "devanagari": "चरित्र",
+            "transliteration_simple": "charitra",
             "gender": "m"
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "चरित्रबल",
+              "transliteration_simple": "charitrabal",
+              "gender": "m"
+            },
             {
               "devanagari": "नैतिक बल",
               "transliteration_simple": "naitik bal",
@@ -130,16 +142,150 @@
           ],
           "also_heard": [],
           "example": {
-            "hindi_devanagari": "कठिन समय में उसने अपना चरित्रबल बनाए रखा।",
-            "hindi_transliteration_simple": "kathin samay mein usne apna charitrabal banaye rakha.",
-            "english": "He maintained his moral strength in difficult times."
+            "hindi_devanagari": "उसने कठिन परिस्थितियों में भी अपना चरित्र अटल रखा।",
+            "hindi_transliteration_simple": "usne kathin paristhitiyon mein bhi apna charitra atal rakha.",
+            "english": "He kept his moral character firm even in difficult circumstances."
           },
           "usage_note": "Used for inner moral firmness rather than story roles."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "FEB64BA55D4EBDE8F778D86619",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "2f53cf301b2875e62b4e4da66a33d6de3188101ee50cb6762fa8d79fb037d64c",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:01:43.257Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:character#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/character",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "character",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person or persona in a story, film, or play",
+            "formal_hindi": {
+              "devanagari": "पात्र",
+              "transliteration_simple": "patra",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "चरित्र",
+                "transliteration_simple": "charitra",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "किरदार",
+                "roman": "kiradar",
+                "kind": "everyday",
+                "note": "Very common in film and drama talk."
+              },
+              {
+                "devanagari": "रोल",
+                "roman": "rol",
+                "kind": "english_loan",
+                "note": "Common in casual speech about acting."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस कहानी का मुख्य पात्र बहुत साहसी है।",
+              "hindi_transliteration_simple": "is kahani ka mukhya patra bahut saahasi hai.",
+              "english": "The main character of this story is very brave."
+            },
+            "usage_note": "Standard term for a character in literature, film, or drama."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the qualities and nature that distinguish a person or group",
+            "formal_hindi": {
+              "devanagari": "चरित्र",
+              "transliteration_simple": "charitra",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "स्वभाव",
+                "transliteration_simple": "svabhaav",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "किरदार",
+                "roman": "kiradar",
+                "kind": "everyday",
+                "note": "Used informally for someone's nature or manner."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसका चरित्र ईमानदारी और सादगी से भरा है।",
+              "hindi_transliteration_simple": "uska charitra imaandari aur saadgi se bhara hai.",
+              "english": "His character is full of honesty and simplicity."
+            },
+            "usage_note": "Formal term for moral nature or distinguishing qualities."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "moral strength and firmness of mind",
+            "formal_hindi": {
+              "devanagari": "चरित्रबल",
+              "transliteration_simple": "charitrabal",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "नैतिक बल",
+                "transliteration_simple": "naitik bal",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "कठिन समय में उसने अपना चरित्रबल बनाए रखा।",
+              "hindi_transliteration_simple": "kathin samay mein usne apna charitrabal banaye rakha.",
+              "english": "He maintained his moral strength in difficult times."
+            },
+            "usage_note": "Used for inner moral firmness rather than story roles."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
+  ]
 }

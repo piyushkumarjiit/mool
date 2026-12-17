@@ -7,19 +7,21 @@
   "freq_rank": 1794,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "351C5010B79AE07A6C3C0584D8",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "656302c39c27c96f4689f9d09e0675a9b001a81e6cf98e0b80fea6ad615cf19c",
+    "revision_id": "87C0D8F8CE25FA04EE911379BA",
+    "revision_number": 2,
+    "parent_revision_id": "351C5010B79AE07A6C3C0584D8",
+    "content_sha256": "5a57e4538497ce6d05e79effa6606fa0ca5bf4f63eb51c77da5b9d60a035f583",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:43:36.782Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/surprise",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -122,8 +129,8 @@
           "pos": "verb",
           "english_gloss": "to cause someone to feel surprise",
           "formal_hindi": {
-            "devanagari": "आश्चर्यचकित करना",
-            "transliteration_simple": "aashcharyachakit karna",
+            "devanagari": "विस्मित करना",
+            "transliteration_simple": "vismit karna",
             "gender": null
           },
           "alt_formal_hindi": [
@@ -131,27 +138,184 @@
               "devanagari": "चकित करना",
               "transliteration_simple": "chakit karna",
               "gender": null
+            },
+            {
+              "devanagari": "आश्चर्यचकित करना",
+              "transliteration_simple": "aashcharyachakit karna",
+              "gender": null
             }
           ],
           "also_heard": [
             {
+              "devanagari": "हैरान करना",
+              "roman": "hairan karna",
+              "kind": "everyday",
+              "note": "Urdu-rooted everyday verb for 'to surprise'"
+            },
+            {
               "devanagari": "अचंभित करना",
               "roman": "achambhit karna",
               "kind": "everyday",
-              "note": "Common in spoken and written Hindi."
+              "note": "common everyday variant"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसके अचानक आने ने सबको आश्चर्यचकित कर दिया।",
-            "hindi_transliteration_simple": "uske achaanak aane ne sabko aashcharyachakit kar diya.",
-            "english": "His sudden arrival surprised everyone."
+            "hindi_devanagari": "उसकी अचानक उपस्थिति ने सभी को विस्मित कर दिया।",
+            "hindi_transliteration_simple": "uski achanak upasthiti ne sabhi ko vismit kar diya.",
+            "english": "His sudden presence surprised everyone."
           },
           "usage_note": "Expressed with a compound verb; the English verb is not used as a single Hindi verb."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "351C5010B79AE07A6C3C0584D8",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "656302c39c27c96f4689f9d09e0675a9b001a81e6cf98e0b80fea6ad615cf19c",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:43:36.782Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:surprise#s1,s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/surprise",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "surprise",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the feeling caused by something unexpected happening",
+            "formal_hindi": {
+              "devanagari": "आश्चर्य",
+              "transliteration_simple": "aashcharya",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विस्मय",
+                "transliteration_simple": "vismay",
+                "gender": "m"
+              },
+              {
+                "devanagari": "अचंभा",
+                "transliteration_simple": "achambha",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अचरज",
+                "roman": "acharaj",
+                "kind": "everyday",
+                "note": "Common in everyday speech for mild surprise."
+              },
+              {
+                "devanagari": "सरप्राइज़",
+                "roman": "surprise",
+                "kind": "english_loan",
+                "note": "Frequent in urban conversation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी बात सुनकर मुझे बहुत आश्चर्य हुआ।",
+              "hindi_transliteration_simple": "uski baat sunkar mujhe bahut aashcharya hua.",
+              "english": "I was very surprised to hear what he said."
+            },
+            "usage_note": "Standard formal noun for the emotion of surprise; often used with होना."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "an unexpected event or gift",
+            "formal_hindi": {
+              "devanagari": "आश्चर्य",
+              "transliteration_simple": "aashcharya",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अचंभा",
+                "transliteration_simple": "achambha",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सरप्राइज़",
+                "roman": "surprise",
+                "kind": "english_loan",
+                "note": "Common for a surprise gift or party."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "जन्मदिन पर उसने मुझे एक आश्चर्य भेंट किया।",
+              "hindi_transliteration_simple": "janmadin par usne mujhe ek aashcharya bhent kiya.",
+              "english": "On my birthday he gave me a surprise gift."
+            },
+            "usage_note": "Used for an unexpected occurrence or present; the loanword is especially common for gifts and parties."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to cause someone to feel surprise",
+            "formal_hindi": {
+              "devanagari": "आश्चर्यचकित करना",
+              "transliteration_simple": "aashcharyachakit karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "चकित करना",
+                "transliteration_simple": "chakit karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अचंभित करना",
+                "roman": "achambhit karna",
+                "kind": "everyday",
+                "note": "Common in spoken and written Hindi."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसके अचानक आने ने सबको आश्चर्यचकित कर दिया।",
+              "hindi_transliteration_simple": "uske achaanak aane ne sabko aashcharyachakit kar diya.",
+              "english": "His sudden arrival surprised everyone."
+            },
+            "usage_note": "Expressed with a compound verb; the English verb is not used as a single Hindi verb."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+    }
+  ]
 }

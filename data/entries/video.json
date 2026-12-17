@@ -7,19 +7,21 @@
   "freq_rank": 342,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "C47E1EB3436350B8C077A2D727",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "2a67af00e915da858ec9dcdfec944b046e43a71ab95c61bf778c87af1b7d8e5c",
+    "revision_id": "D1035C3F3235FED35CB85FA6B7",
+    "revision_number": 2,
+    "parent_revision_id": "C47E1EB3436350B8C077A2D727",
+    "content_sha256": "41eb8cbac9507f6d959d30bf273b0d95e9a86d0308f0b57d78402d945e7d790d",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:49:54.131Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/video",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,29 +49,35 @@
           "pos": "noun",
           "english_gloss": "a recording of moving images, usually with sound, that can be played back on a screen",
           "formal_hindi": {
-            "devanagari": "वीडियो",
-            "transliteration_simple": "video",
+            "devanagari": "चित्रफलक",
+            "transliteration_simple": "chitraphalak",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "विडियो",
-              "transliteration_simple": "vidiyo",
+              "devanagari": "चलचित्र",
+              "transliteration_simple": "chalachitra",
               "gender": "m"
             }
           ],
           "also_heard": [
             {
+              "devanagari": "वीडियो",
+              "roman": "video",
+              "kind": "english_loan",
+              "note": "everyday English loan for a video recording"
+            },
+            {
               "devanagari": "विडियो रिकॉर्डिंग",
               "roman": "vidiyo rikording",
               "kind": "everyday",
-              "note": "Common spoken phrase for a recorded clip."
+              "note": "IITB gloss phrase, not a single word"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने अपने मोबाइल से एक छोटा वीडियो बनाया।",
-            "hindi_transliteration_simple": "usne apne mobile se ek chhota video banaya.",
-            "english": "He made a short video with his mobile phone."
+            "hindi_devanagari": "उसने अपने चित्रफलक को पुनः देखने के लिए पटल पर चलाया।",
+            "hindi_transliteration_simple": "usne apne chitraphalak ko punah dekhne ke liye patal par chalaya.",
+            "english": "He played his video on the screen to watch it again."
           },
           "usage_note": "Naturalized loanword used across formal and everyday Hindi for recorded moving-image content."
         },
@@ -74,30 +87,134 @@
           "pos": "noun",
           "english_gloss": "a short film or clip shared or watched online",
           "formal_hindi": {
-            "devanagari": "वीडियो",
-            "transliteration_simple": "video",
+            "devanagari": "चलचित्र",
+            "transliteration_simple": "chalachitra",
             "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चित्रफलक",
+              "transliteration_simple": "chitraphalak",
+              "gender": "m"
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "क्लिप",
               "roman": "klip",
               "kind": "english_loan",
               "note": "Common in informal speech for a short video clip."
+            },
+            {
+              "devanagari": "वीडियो",
+              "roman": "video",
+              "kind": "english_loan",
+              "note": "everyday English loan for an online clip"
             }
           ],
           "example": {
-            "hindi_devanagari": "यह वीडियो सोशल मीडिया पर बहुत लोकप्रिय हुआ।",
-            "hindi_transliteration_simple": "yah video social media par bahut lokpriya hua.",
-            "english": "This video became very popular on social media."
+            "hindi_devanagari": "उसने मित्रों के साथ एक लघु चलचित्र साझा किया।",
+            "hindi_transliteration_simple": "usne mitron ke saath ek laghu chalachitra saajha kiya.",
+            "english": "He shared a short video clip with his friends."
           },
           "usage_note": "Same naturalized term covers online clips and shared video content."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "C47E1EB3436350B8C077A2D727",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "2a67af00e915da858ec9dcdfec944b046e43a71ab95c61bf778c87af1b7d8e5c",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:49:54.131Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/video",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "video",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a recording of moving images, usually with sound, that can be played back on a screen",
+            "formal_hindi": {
+              "devanagari": "वीडियो",
+              "transliteration_simple": "video",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विडियो",
+                "transliteration_simple": "vidiyo",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "विडियो रिकॉर्डिंग",
+                "roman": "vidiyo rikording",
+                "kind": "everyday",
+                "note": "Common spoken phrase for a recorded clip."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपने मोबाइल से एक छोटा वीडियो बनाया।",
+              "hindi_transliteration_simple": "usne apne mobile se ek chhota video banaya.",
+              "english": "He made a short video with his mobile phone."
+            },
+            "usage_note": "Naturalized loanword used across formal and everyday Hindi for recorded moving-image content."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a short film or clip shared or watched online",
+            "formal_hindi": {
+              "devanagari": "वीडियो",
+              "transliteration_simple": "video",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "क्लिप",
+                "roman": "klip",
+                "kind": "english_loan",
+                "note": "Common in informal speech for a short video clip."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह वीडियो सोशल मीडिया पर बहुत लोकप्रिय हुआ।",
+              "hindi_transliteration_simple": "yah video social media par bahut lokpriya hua.",
+              "english": "This video became very popular on social media."
+            },
+            "usage_note": "Same naturalized term covers online clips and shared video content."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

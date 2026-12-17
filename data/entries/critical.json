@@ -7,19 +7,21 @@
   "freq_rank": 1515,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "FDCF458A143B01F3B1AC006821",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "74a65c3cb0027b3b5142916a1f18f66161c3392e235f112ee06faf44037ebad2",
+    "revision_id": "5CA46DE932D5CD2B2FBF9AA159",
+    "revision_number": 2,
+    "parent_revision_id": "FDCF458A143B01F3B1AC006821",
+    "content_sha256": "936f24c0788d75b34f4f18ab6b489c19700738eb7eab93669df1bbda246952aa",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:32:25.111Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/critical",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,14 +54,19 @@
           "pos": "adjective",
           "english_gloss": "extremely important; decisive for an outcome",
           "formal_hindi": {
-            "devanagari": "अत्यंत महत्वपूर्ण",
-            "transliteration_simple": "atyant mahatvapurn",
+            "devanagari": "निर्णायक",
+            "transliteration_simple": "nirnayak",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "निर्णायक",
-              "transliteration_simple": "nirnayak",
+              "devanagari": "अत्यंत महत्वपूर्ण",
+              "transliteration_simple": "atyant mahatvapurn",
+              "gender": null
+            },
+            {
+              "devanagari": "निर्णयात्मक",
+              "transliteration_simple": "nirnayaatmak",
               "gender": null
             }
           ],
@@ -67,9 +79,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "यह समय देश के लिए अत्यंत महत्वपूर्ण है।",
-            "hindi_transliteration_simple": "yah samay desh ke liye atyant mahatvapurn hai.",
-            "english": "This time is extremely important for the country."
+            "hindi_devanagari": "इस परीक्षा में उसका प्रदर्शन निर्णायक सिद्ध हुआ।",
+            "hindi_transliteration_simple": "is pariksha mein uska pradarshan nirnayak siddh hua.",
+            "english": "His performance in this examination proved decisive."
           },
           "usage_note": "Used for a decisive or high-stakes moment; निर्णायक is a close alternative when the sense is 'decisive'."
         },
@@ -138,9 +150,144 @@
           "usage_note": "Standard for analytical or evaluative contexts such as literary criticism."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "FDCF458A143B01F3B1AC006821",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "74a65c3cb0027b3b5142916a1f18f66161c3392e235f112ee06faf44037ebad2",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:32:25.111Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:critical#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/critical",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "critical",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "extremely important; decisive for an outcome",
+            "formal_hindi": {
+              "devanagari": "अत्यंत महत्वपूर्ण",
+              "transliteration_simple": "atyant mahatvapurn",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "निर्णायक",
+                "transliteration_simple": "nirnayak",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "क्रिटिकल",
+                "roman": "critical",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for medical or technical situations."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह समय देश के लिए अत्यंत महत्वपूर्ण है।",
+              "hindi_transliteration_simple": "yah samay desh ke liye atyant mahatvapurn hai.",
+              "english": "This time is extremely important for the country."
+            },
+            "usage_note": "Used for a decisive or high-stakes moment; निर्णायक is a close alternative when the sense is 'decisive'."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "inclined to find faults or to judge harshly",
+            "formal_hindi": {
+              "devanagari": "छिद्रान्वेषी",
+              "transliteration_simple": "chhidranveshi",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दोषदर्शी",
+                "transliteration_simple": "doshdarshi",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "नुक्ताचीन",
+                "roman": "nuktachin",
+                "kind": "everyday",
+                "note": "Persian-derived word often used for a fault-finding person."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह हमेशा दूसरों की गलतियाँ निकालने वाला छिद्रान्वेषी व्यक्ति है।",
+              "hindi_transliteration_simple": "vah hamesha dusron ki galtiyan nikalne vala chhidranveshi vyakti hai.",
+              "english": "He is always a fault-finding person who points out others' mistakes."
+            },
+            "usage_note": "Formal term for a fault-finding attitude; नुक्ताचीन is a common spoken equivalent."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "relating to careful analysis or evaluation, as of a text or work",
+            "formal_hindi": {
+              "devanagari": "समीक्षात्मक",
+              "transliteration_simple": "samikshaatmak",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आलोचनात्मक",
+                "transliteration_simple": "aalochanaatmak",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "क्रिटिकल",
+                "roman": "critical",
+                "kind": "english_loan",
+                "note": "Used in academic and urban contexts for analytical reading."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "शिक्षक ने विद्यार्थियों से इस कविता का समीक्षात्मक अध्ययन करने को कहा।",
+              "hindi_transliteration_simple": "shikshak ne vidyarthiyon se is kavita ka samikshaatmak adhyayan karne ko kaha.",
+              "english": "The teacher asked the students to do a critical study of this poem."
+            },
+            "usage_note": "Standard for analytical or evaluative contexts such as literary criticism."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 2657,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "E14B3453BF0057D24A58A391C7",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "f51de9b0302f585e2f9fff570793dda8cf0434bcd1f41ed8866fb6eb4f131ffd",
+    "revision_id": "4A23C23230E6C66B795E632AE5",
+    "revision_number": 2,
+    "parent_revision_id": "E14B3453BF0057D24A58A391C7",
+    "content_sha256": "814306ab9ec94e45d74920696c6da99b95c221eaa0c48ec79d0cf5c5c1016293",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:57:53.748Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/brilliant",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +92,14 @@
           "pos": "adjective",
           "english_gloss": "of outstanding quality or excellence",
           "formal_hindi": {
-            "devanagari": "शानदार",
-            "transliteration_simple": "shandar",
+            "devanagari": "उत्कृष्ट",
+            "transliteration_simple": "utkrisht",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "उत्कृष्ट",
-              "transliteration_simple": "utkrisht",
+              "devanagari": "श्रेष्ठ",
+              "transliteration_simple": "shreshth",
               "gender": null
             }
           ],
@@ -101,19 +108,13 @@
               "devanagari": "बढ़िया",
               "roman": "badhiya",
               "kind": "everyday",
-              "note": "Common spoken word for something very good."
-            },
-            {
-              "devanagari": "लाजवाब",
-              "roman": "lajawab",
-              "kind": "everyday",
-              "note": "Everyday praise for something excellent."
+              "note": "colloquial 'great/fine'"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने एक शानदार प्रस्तुति दी।",
-            "hindi_transliteration_simple": "usne ek shandar prastuti di.",
-            "english": "She gave a brilliant presentation."
+            "hindi_devanagari": "इस विद्यालय के शिक्षकों का कार्य सदैव उत्कृष्ट रहा है।",
+            "hindi_transliteration_simple": "is vidyalay ke shikshakon ka kary sadaiv utkrisht raha hai.",
+            "english": "The work of the teachers of this school has always been of outstanding quality."
           },
           "usage_note": "Used for performances, ideas, or results that are exceptionally good."
         },
@@ -150,9 +151,156 @@
           "usage_note": "Used for strong light or vivid color; less common than the intelligence and excellence senses."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "E14B3453BF0057D24A58A391C7",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "f51de9b0302f585e2f9fff570793dda8cf0434bcd1f41ed8866fb6eb4f131ffd",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:57:53.748Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/brilliant",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "brilliant",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "extremely clever or talented",
+            "formal_hindi": {
+              "devanagari": "प्रतिभाशाली",
+              "transliteration_simple": "pratibhashali",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मेधावी",
+                "transliteration_simple": "medhavi",
+                "gender": null
+              },
+              {
+                "devanagari": "बुद्धिमान",
+                "transliteration_simple": "buddhiman",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "होशियार",
+                "roman": "hoshiyar",
+                "kind": "everyday",
+                "note": "Very common in everyday speech for a clever person."
+              },
+              {
+                "devanagari": "तेज़",
+                "roman": "tez",
+                "kind": "everyday",
+                "note": "Used informally for a sharp or quick mind."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह विद्यार्थी गणित में प्रतिभाशाली है।",
+              "hindi_transliteration_simple": "vah vidyarthi ganit mein pratibhashali hai.",
+              "english": "That student is brilliant at mathematics."
+            },
+            "usage_note": "Standard formal adjective for a person of exceptional ability or intelligence."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "of outstanding quality or excellence",
+            "formal_hindi": {
+              "devanagari": "शानदार",
+              "transliteration_simple": "shandar",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "उत्कृष्ट",
+                "transliteration_simple": "utkrisht",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बढ़िया",
+                "roman": "badhiya",
+                "kind": "everyday",
+                "note": "Common spoken word for something very good."
+              },
+              {
+                "devanagari": "लाजवाब",
+                "roman": "lajawab",
+                "kind": "everyday",
+                "note": "Everyday praise for something excellent."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने एक शानदार प्रस्तुति दी।",
+              "hindi_transliteration_simple": "usne ek shandar prastuti di.",
+              "english": "She gave a brilliant presentation."
+            },
+            "usage_note": "Used for performances, ideas, or results that are exceptionally good."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "very bright and vivid in color or light",
+            "formal_hindi": {
+              "devanagari": "चमकीला",
+              "transliteration_simple": "chamkila",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दीप्त",
+                "transliteration_simple": "dipt",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "भड़कीला",
+                "roman": "bhadkila",
+                "kind": "everyday",
+                "note": "Often used for colors that are very bright and showy."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "आकाश में चमकीला सूरज दिखाई दे रहा है।",
+              "hindi_transliteration_simple": "akash mein chamkila suraj dikhai de raha hai.",
+              "english": "A brilliant sun is visible in the sky."
+            },
+            "usage_note": "Used for strong light or vivid color; less common than the intelligence and excellence senses."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

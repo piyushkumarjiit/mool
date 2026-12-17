@@ -7,19 +7,21 @@
   "freq_rank": 2765,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "745FE82A535CC4F27E8DF99512",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "3251c896329458a81d9110f4b0c0611cad019c4d9f68d3bd5eb7d0f91d43034f",
+    "revision_id": "763DF10627C582D2586138E00E",
+    "revision_number": 2,
+    "parent_revision_id": "745FE82A535CC4F27E8DF99512",
+    "content_sha256": "043382b7a5e380c4be59ef3685771583ddc4ca9e475cd25c520b40b1095fe5da",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:59:52.778Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/constantly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,36 +81,127 @@
           "pos": "adverb",
           "english_gloss": "repeatedly and at regular intervals",
           "formal_hindi": {
-            "devanagari": "बार-बार",
-            "transliteration_simple": "baar-baar",
+            "devanagari": "बारंबार",
+            "transliteration_simple": "baranbaar",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "बारंबार",
-              "transliteration_simple": "baranbaar",
+              "devanagari": "बार-बार",
+              "transliteration_simple": "baar-baar",
               "gender": null
             }
           ],
-          "also_heard": [
-            {
-              "devanagari": "बार बार",
-              "roman": "baar baar",
-              "kind": "everyday",
-              "note": "Spoken variant without the hyphen."
-            }
-          ],
+          "also_heard": [],
           "example": {
-            "hindi_devanagari": "वह बार-बार फोन करता है।",
-            "hindi_transliteration_simple": "vah baar-baar phone karta hai.",
-            "english": "He calls repeatedly."
+            "hindi_devanagari": "वह बारंबार अपने गुरु के चरणों में प्रणाम करता है।",
+            "hindi_transliteration_simple": "vah barambar apne guru ke charnon mein pranam karta hai.",
+            "english": "He repeatedly bows at his guru's feet."
           },
           "usage_note": "Used when something recurs again and again; बार-बार is the everyday formal form."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "745FE82A535CC4F27E8DF99512",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "3251c896329458a81d9110f4b0c0611cad019c4d9f68d3bd5eb7d0f91d43034f",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:59:52.778Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/constantly",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "constantly",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "continuously and without stopping; all the time",
+            "formal_hindi": {
+              "devanagari": "निरंतर",
+              "transliteration_simple": "nirantar",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "लगातार",
+                "transliteration_simple": "lagatar",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "हमेशा",
+                "roman": "hamesha",
+                "kind": "everyday",
+                "note": "Very common in speech for 'always'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह निरंतर अपने काम में लगा रहता है।",
+              "hindi_transliteration_simple": "vah nirantar apne kaam mein laga rahta hai.",
+              "english": "He remains constantly engaged in his work."
+            },
+            "usage_note": "Used for ongoing, uninterrupted action; निरंतर is the standard formal choice."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "repeatedly and at regular intervals",
+            "formal_hindi": {
+              "devanagari": "बार-बार",
+              "transliteration_simple": "baar-baar",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बारंबार",
+                "transliteration_simple": "baranbaar",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बार बार",
+                "roman": "baar baar",
+                "kind": "everyday",
+                "note": "Spoken variant without the hyphen."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह बार-बार फोन करता है।",
+              "hindi_transliteration_simple": "vah baar-baar phone karta hai.",
+              "english": "He calls repeatedly."
+            },
+            "usage_note": "Used when something recurs again and again; बार-बार is the everyday formal form."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

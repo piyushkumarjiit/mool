@@ -7,19 +7,21 @@
   "freq_rank": 2319,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "8ABCF8388D84B70B14EDCA7D4B",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "5dfd1ff957fe226776b9282b56cf7b2e790e57a480e2338b9731d9c85482e8dc",
+    "revision_id": "73D936E880A078EF2CA78778B6",
+    "revision_number": 2,
+    "parent_revision_id": "8ABCF8388D84B70B14EDCA7D4B",
+    "content_sha256": "09ea7835195dab000b4819ca24647f30542dee67bfa20d3f7d2ce249fe704039",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:51:58.285Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/vision",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -84,29 +91,35 @@
           "pos": "noun",
           "english_gloss": "a vivid idea of what the future could be; a guiding plan or aim",
           "formal_hindi": {
-            "devanagari": "दृष्टिकोण",
-            "transliteration_simple": "drishtikon",
-            "gender": "m"
+            "devanagari": "परिकल्पना",
+            "transliteration_simple": "parikalpna",
+            "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "परिकल्पना",
-              "transliteration_simple": "parikalpna",
+              "devanagari": "कल्पना",
+              "transliteration_simple": "kalpana",
               "gender": "f"
             }
           ],
           "also_heard": [
             {
+              "devanagari": "दृष्टिकोण",
+              "roman": "drishtikon",
+              "kind": "everyday",
+              "note": "viewpoint/approach, not a future plan"
+            },
+            {
               "devanagari": "विज़न",
               "roman": "vision",
               "kind": "english_loan",
-              "note": "Frequent in business and leadership talk."
+              "note": "English loan used for corporate vision"
             }
           ],
           "example": {
-            "hindi_devanagari": "संस्थापक ने कंपनी के लिए एक स्पष्ट दृष्टिकोण रखा था।",
-            "hindi_transliteration_simple": "sansthapak ne kampani ke liye ek spasht drishtikon rakha tha.",
-            "english": "The founder had a clear vision for the company."
+            "hindi_devanagari": "उनकी परिकल्पना में एक स्वच्छ और समृद्ध भारत की झलक है।",
+            "hindi_transliteration_simple": "unki parikalpana mein ek swachh aur samriddh bharat ki jhalak hai.",
+            "english": "His vision holds a glimpse of a clean and prosperous India."
           },
           "usage_note": "Used for a forward-looking aim or outlook; the loanword विज़न is common in corporate contexts."
         },
@@ -143,9 +156,149 @@
           "usage_note": "Covers imagined or unreal sights; भ्रम is closer to a delusion or illusion."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "8ABCF8388D84B70B14EDCA7D4B",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "5dfd1ff957fe226776b9282b56cf7b2e790e57a480e2338b9731d9c85482e8dc",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:51:58.285Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:vision#s1,s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/vision",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "vision",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the ability to see; eyesight",
+            "formal_hindi": {
+              "devanagari": "दृष्टि",
+              "transliteration_simple": "drishti",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दृष्टि क्षमता",
+                "transliteration_simple": "drishti kshamta",
+                "gender": "f"
+              },
+              {
+                "devanagari": "नज़र",
+                "transliteration_simple": "nazar",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "निगाह",
+                "roman": "nigaah",
+                "kind": "everyday",
+                "note": "Common in speech for eyesight or a glance."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उम्र के साथ उसकी दृष्टि कमज़ोर होती गई।",
+              "hindi_transliteration_simple": "umr ke saath uski drishti kamzor hoti gai.",
+              "english": "His eyesight grew weaker with age."
+            },
+            "usage_note": "The standard formal word for the faculty of sight; नज़र is equally common in everyday speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a vivid idea of what the future could be; a guiding plan or aim",
+            "formal_hindi": {
+              "devanagari": "दृष्टिकोण",
+              "transliteration_simple": "drishtikon",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "परिकल्पना",
+                "transliteration_simple": "parikalpna",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "विज़न",
+                "roman": "vision",
+                "kind": "english_loan",
+                "note": "Frequent in business and leadership talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "संस्थापक ने कंपनी के लिए एक स्पष्ट दृष्टिकोण रखा था।",
+              "hindi_transliteration_simple": "sansthapak ne kampani ke liye ek spasht drishtikon rakha tha.",
+              "english": "The founder had a clear vision for the company."
+            },
+            "usage_note": "Used for a forward-looking aim or outlook; the loanword विज़न is common in corporate contexts."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "something imagined that is not really there",
+            "formal_hindi": {
+              "devanagari": "कल्पना",
+              "transliteration_simple": "kalpna",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "भ्रम",
+                "transliteration_simple": "bhram",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ख़याल",
+                "roman": "khayaal",
+                "kind": "everyday",
+                "note": "Everyday word for a notion or imagined thing."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बुखार में उसे कई कल्पनाएँ दिखाई देती थीं।",
+              "hindi_transliteration_simple": "bukhar mein use kai kalpnaen dikhai deti thin.",
+              "english": "During the fever he saw many imaginary visions."
+            },
+            "usage_note": "Covers imagined or unreal sights; भ्रम is closer to a delusion or illusion."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

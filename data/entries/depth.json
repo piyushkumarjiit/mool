@@ -7,19 +7,21 @@
   "freq_rank": 2666,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "F205768756AD9CE4D75801F59F",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "a8a0d6501ee3007d6c40921dc8665a0d1f0a5e086450aa224fc21136913c24da",
+    "revision_id": "C3430CA96455F3C420A4EF3568",
+    "revision_number": 2,
+    "parent_revision_id": "F205768756AD9CE4D75801F59F",
+    "content_sha256": "697a39b712871c62ecc8905d3ceb609c967e0b15f7faac3f6856692e3de5e2e6",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:58:04.219Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/depth",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:depth#s3",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -93,14 +105,14 @@
           "pos": "noun",
           "english_gloss": "the intensity or seriousness of a feeling, situation, or quality",
           "formal_hindi": {
-            "devanagari": "गहराई",
-            "transliteration_simple": "gahraai",
+            "devanagari": "गंभीरता",
+            "transliteration_simple": "gambhirta",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "गंभीरता",
-              "transliteration_simple": "gambhirta",
+              "devanagari": "गहराई",
+              "transliteration_simple": "gahraai",
               "gender": "f"
             }
           ],
@@ -113,16 +125,133 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसकी बातों में गहराई थी।",
-            "hindi_transliteration_simple": "uski baaton mein gahraai thi.",
-            "english": "There was depth in his words."
+            "hindi_devanagari": "उस दुर्घटना की गंभीरता को देखकर सभी मौन हो गए।",
+            "hindi_transliteration_simple": "us durghatna ki gambhirta ko dekhkar sabhi maun ho gaye.",
+            "english": "Seeing the seriousness of that accident, everyone fell silent."
           },
           "usage_note": "Used figuratively for emotional or intellectual intensity; गंभीरता emphasizes seriousness."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "F205768756AD9CE4D75801F59F",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "a8a0d6501ee3007d6c40921dc8665a0d1f0a5e086450aa224fc21136913c24da",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:58:04.219Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/depth",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "depth",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the vertical distance from the top or surface down to the bottom",
+            "formal_hindi": {
+              "devanagari": "गहराई",
+              "transliteration_simple": "gahraai",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "गहरापन",
+                "transliteration_simple": "gahrapan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "डेप्थ",
+                "roman": "depth",
+                "kind": "english_loan",
+                "note": "Used in technical and sports contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कुएँ की गहराई बहुत अधिक है।",
+              "hindi_transliteration_simple": "kuein ki gahraai bahut adhik hai.",
+              "english": "The depth of the well is very great."
+            },
+            "usage_note": "The standard everyday word for physical depth; the IITB candidates listed refer to cleverness and do not fit this sense."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the distance from the front to the back of something such as a drawer or shelf",
+            "formal_hindi": {
+              "devanagari": "गहराई",
+              "transliteration_simple": "gahraai",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "इस दराज़ की गहराई कम है।",
+              "hindi_transliteration_simple": "is daraz ki gahraai kam hai.",
+              "english": "The depth of this drawer is small."
+            },
+            "usage_note": "Same standard term as the physical sense; context makes the front-to-back meaning clear."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "the intensity or seriousness of a feeling, situation, or quality",
+            "formal_hindi": {
+              "devanagari": "गहराई",
+              "transliteration_simple": "gahraai",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "गंभीरता",
+                "transliteration_simple": "gambhirta",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गहरापन",
+                "roman": "gahrapan",
+                "kind": "everyday",
+                "note": "Common in speech for emotional intensity."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी बातों में गहराई थी।",
+              "hindi_transliteration_simple": "uski baaton mein gahraai thi.",
+              "english": "There was depth in his words."
+            },
+            "usage_note": "Used figuratively for emotional or intellectual intensity; गंभीरता emphasizes seriousness."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 3469,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "692F87429756229CFBB69BFF48",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "87d6235d004a844d7326aec0bd0d33e788fa42813b6f77bdecc7e7157cafaca0",
+    "revision_id": "F99DECC91D7F92F440A2A682A8",
+    "revision_number": 2,
+    "parent_revision_id": "692F87429756229CFBB69BFF48",
+    "content_sha256": "416b4ac045aa73564783ce9af10cf4ede22ab4972afc429ce707ba11ff939021",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:11:21.857Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:walker#s1",
+        "source_ref": "iitb-hwn:walker#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/walker",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,11 +86,17 @@
           "pos": "noun",
           "english_gloss": "a frame with wheels used to support a baby or a person learning to walk",
           "formal_hindi": {
-            "devanagari": "चलने का सहारा",
-            "transliteration_simple": "chalne ka sahara",
+            "devanagari": "गड़ोलना",
+            "transliteration_simple": "gadolna",
             "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "गडुलना",
+              "transliteration_simple": "gadulna",
+              "gender": "m"
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "वॉकर",
@@ -93,16 +106,113 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "बच्चा चलने के सहारे की मदद से कमरे में घूम रहा है।",
-            "hindi_transliteration_simple": "bachcha chalne ke sahare ki madad se kamre mein ghoom raha hai.",
-            "english": "The baby is moving around the room with the help of a walking frame."
+            "hindi_devanagari": "बच्चा गड़ोलने के सहारे धीरे-धीरे चलना सीख रहा है।",
+            "hindi_transliteration_simple": "baccha gadolne ke sahare dheere-dheere chalna seekh raha hai.",
+            "english": "The child is learning to walk slowly with the support of a walker."
           },
           "usage_note": "Descriptive formal phrase; the loanword is more common in everyday speech."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "692F87429756229CFBB69BFF48",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "87d6235d004a844d7326aec0bd0d33e788fa42813b6f77bdecc7e7157cafaca0",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:11:21.857Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:walker#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/walker",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "walker",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person who walks, especially on foot as a pedestrian",
+            "formal_hindi": {
+              "devanagari": "पदयात्री",
+              "transliteration_simple": "padayatri",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पैदल यात्री",
+                "transliteration_simple": "paidal yatri",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पैदल",
+                "roman": "paidal",
+                "kind": "everyday",
+                "note": "Common shorthand for someone travelling on foot."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पदयात्री सड़क के किनारे धीरे-धीरे चल रहा था।",
+              "hindi_transliteration_simple": "padayatri sadak ke kinare dheere-dheere chal raha tha.",
+              "english": "The walker was moving slowly along the side of the road."
+            },
+            "usage_note": "Standard formal term for a pedestrian or someone who walks on foot."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a frame with wheels used to support a baby or a person learning to walk",
+            "formal_hindi": {
+              "devanagari": "चलने का सहारा",
+              "transliteration_simple": "chalne ka sahara",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "वॉकर",
+                "roman": "walker",
+                "kind": "english_loan",
+                "note": "Commonly used for a baby walker or walking frame."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बच्चा चलने के सहारे की मदद से कमरे में घूम रहा है।",
+              "hindi_transliteration_simple": "bachcha chalne ke sahare ki madad se kamre mein ghoom raha hai.",
+              "english": "The baby is moving around the room with the help of a walking frame."
+            },
+            "usage_note": "Descriptive formal phrase; the loanword is more common in everyday speech."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

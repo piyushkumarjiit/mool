@@ -7,19 +7,21 @@
   "freq_rank": 2233,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "0C6B989E1C3C1AF86C979F6D24",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "d720584d495e32440517e49cb397d8f2dabe1de1596135e3c34986a7a4a12b7b",
+    "revision_id": "F7A7D2A9FDDF8DD75161D160D0",
+    "revision_number": 2,
+    "parent_revision_id": "0C6B989E1C3C1AF86C979F6D24",
+    "content_sha256": "3147aa5fc5cdd0394ef8a3a083cc79a904ecdd5e63180f9082dc7632e708c278",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:50:33.189Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/debate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -84,14 +91,14 @@
           "pos": "verb",
           "english_gloss": "to discuss or argue about something in a formal or serious way",
           "formal_hindi": {
-            "devanagari": "बहस करना",
-            "transliteration_simple": "bahas karna",
+            "devanagari": "वाद-विवाद करना",
+            "transliteration_simple": "vaad-vivaad karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "वाद-विवाद करना",
-              "transliteration_simple": "vaad-vivaad karna",
+              "devanagari": "वितंडा करना",
+              "transliteration_simple": "vitanda karna",
               "gender": null
             }
           ],
@@ -101,19 +108,139 @@
               "roman": "debate karna",
               "kind": "english_loan",
               "note": "Used informally, especially by students."
+            },
+            {
+              "devanagari": "बहस करना",
+              "roman": "bahas karna",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan; everyday word for arguing"
+            },
+            {
+              "devanagari": "दलीलबाज़ी करना",
+              "roman": "dalilbaazi karna",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan; argumentative wrangling"
             }
           ],
           "example": {
-            "hindi_devanagari": "छात्रों ने पर्यावरण पर बहस की।",
-            "hindi_transliteration_simple": "chhatron ne paryavaran par bahas ki.",
-            "english": "The students debated on the environment."
+            "hindi_devanagari": "विद्वानों ने सभा में इस विषय पर घंटों तक वाद-विवाद किया।",
+            "hindi_transliteration_simple": "vidvanon ne sabha mein is vishay par ghanton tak vaad-vivaad kiya.",
+            "english": "The scholars debated this topic in the assembly for hours."
           },
           "usage_note": "Formed with the verb 'karna'; standard in spoken and written Hindi."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "0C6B989E1C3C1AF86C979F6D24",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "d720584d495e32440517e49cb397d8f2dabe1de1596135e3c34986a7a4a12b7b",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:50:33.189Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:debate#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/debate",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "debate",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a formal discussion or argument on a topic, often in public or in a meeting",
+            "formal_hindi": {
+              "devanagari": "बहस",
+              "transliteration_simple": "bahas",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वाद-विवाद",
+                "transliteration_simple": "vaad-vivaad",
+                "gender": "m"
+              },
+              {
+                "devanagari": "तर्क-वितर्क",
+                "transliteration_simple": "tark-vitark",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "डिबेट",
+                "roman": "debate",
+                "kind": "english_loan",
+                "note": "Common in school and college competitions."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "संसद में इस विषय पर लंबी बहस हुई।",
+              "hindi_transliteration_simple": "sansad mein is vishay par lambi bahas hui.",
+              "english": "There was a long debate on this topic in parliament."
+            },
+            "usage_note": "The most common everyday word for a debate or argument."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to discuss or argue about something in a formal or serious way",
+            "formal_hindi": {
+              "devanagari": "बहस करना",
+              "transliteration_simple": "bahas karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वाद-विवाद करना",
+                "transliteration_simple": "vaad-vivaad karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "डिबेट करना",
+                "roman": "debate karna",
+                "kind": "english_loan",
+                "note": "Used informally, especially by students."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "छात्रों ने पर्यावरण पर बहस की।",
+              "hindi_transliteration_simple": "chhatron ne paryavaran par bahas ki.",
+              "english": "The students debated on the environment."
+            },
+            "usage_note": "Formed with the verb 'karna'; standard in spoken and written Hindi."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

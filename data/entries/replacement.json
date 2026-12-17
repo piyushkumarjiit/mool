@@ -7,19 +7,21 @@
   "freq_rank": 3322,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "AFE41C734543F8FF87B1D3F36A",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "03a2c4861ae391919d5ca5272cb300756b6c02281a535fa4ee00f53a93bde96d",
+    "revision_id": "43A737FC7655C9C1604AF320EA",
+    "revision_number": 2,
+    "parent_revision_id": "AFE41C734543F8FF87B1D3F36A",
+    "content_sha256": "14d8c1f2becee7a8441acce2c8c6c656b3b7bb4ee3c73dfb32b8d70deb130c96",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:09:01.932Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/replacement",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +49,19 @@
           "pos": "noun",
           "english_gloss": "a person or thing that takes the place of another; a substitute",
           "formal_hindi": {
-            "devanagari": "प्रतिस्थापन",
-            "transliteration_simple": "pratisthapan",
+            "devanagari": "स्थानापन्न",
+            "transliteration_simple": "sthanapann",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "स्थानापन्न",
-              "transliteration_simple": "sthanapann",
+              "devanagari": "प्रतिस्थापन",
+              "transliteration_simple": "pratisthapan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "प्रतिपुरुष",
+              "transliteration_simple": "pratipurush",
               "gender": "m"
             }
           ],
@@ -68,9 +80,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "पुराने पुर्जे के लिए प्रतिस्थापन मिल गया है।",
-            "hindi_transliteration_simple": "purane purje ke liye pratisthapan mil gaya hai.",
-            "english": "A replacement has been found for the old part."
+            "hindi_devanagari": "पुराने स्थानापन्न के स्थान पर नया स्थानापन्न नियुक्त किया गया।",
+            "hindi_transliteration_simple": "purane sthanapann ke sthan par naya sthanapann niyukt kiya gaya.",
+            "english": "A new substitute was appointed in place of the old substitute."
           },
           "usage_note": "Standard formal term for a substitute person or thing; also used for the act of substituting."
         },
@@ -107,9 +119,113 @@
           "usage_note": "Used for the process or act of putting one thing in place of another."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "AFE41C734543F8FF87B1D3F36A",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "03a2c4861ae391919d5ca5272cb300756b6c02281a535fa4ee00f53a93bde96d",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:09:01.932Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/replacement",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "replacement",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person or thing that takes the place of another; a substitute",
+            "formal_hindi": {
+              "devanagari": "प्रतिस्थापन",
+              "transliteration_simple": "pratisthapan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "स्थानापन्न",
+                "transliteration_simple": "sthanapann",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बदला",
+                "roman": "badla",
+                "kind": "everyday",
+                "note": "Common in everyday speech for a swapped item or person."
+              },
+              {
+                "devanagari": "रिप्लेसमेंट",
+                "roman": "replacement",
+                "kind": "english_loan",
+                "note": "Frequent in urban and commercial contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पुराने पुर्जे के लिए प्रतिस्थापन मिल गया है।",
+              "hindi_transliteration_simple": "purane purje ke liye pratisthapan mil gaya hai.",
+              "english": "A replacement has been found for the old part."
+            },
+            "usage_note": "Standard formal term for a substitute person or thing; also used for the act of substituting."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the act of replacing something with something else",
+            "formal_hindi": {
+              "devanagari": "प्रतिस्थापन",
+              "transliteration_simple": "pratisthapan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बदल",
+                "transliteration_simple": "badal",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बदलना",
+                "roman": "badalna",
+                "kind": "everyday",
+                "note": "Everyday verb form often used for the act of replacing."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पुरानी मशीन का प्रतिस्थापन आवश्यक है।",
+              "hindi_transliteration_simple": "purani mashin ka pratisthapan avashyak hai.",
+              "english": "The replacement of the old machine is necessary."
+            },
+            "usage_note": "Used for the process or act of putting one thing in place of another."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

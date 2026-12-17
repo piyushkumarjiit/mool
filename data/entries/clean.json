@@ -7,19 +7,21 @@
   "freq_rank": 1096,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "8D9DE3ABA1891F31FC9D5FE3D2",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "a21180e12b50a45d13fded2a5497074b5b8ba49fa5e0ae09c6189922a9f410e5",
+    "revision_id": "AD6C20DE5A56A1E5E589E64650",
+    "revision_number": 2,
+    "parent_revision_id": "8D9DE3ABA1891F31FC9D5FE3D2",
+    "content_sha256": "800f9368efcf990ee6db4b7b7888d783b973ca6ba7f2271779ee0c0f1f15d8e9",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:10:41.417Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/clean",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:clean#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,14 +86,19 @@
           "pos": "adjective",
           "english_gloss": "free from contamination, germs, or disease",
           "formal_hindi": {
-            "devanagari": "स्वच्छ",
-            "transliteration_simple": "svachchh",
+            "devanagari": "शुद्ध",
+            "transliteration_simple": "shuddh",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "शुद्ध",
-              "transliteration_simple": "shuddh",
+              "devanagari": "निर्मल",
+              "transliteration_simple": "nirmal",
+              "gender": null
+            },
+            {
+              "devanagari": "असंक्रमित",
+              "transliteration_simple": "asankramit",
               "gender": null
             }
           ],
@@ -91,19 +108,123 @@
               "roman": "saaf",
               "kind": "everyday",
               "note": "Used for water, food, and air in daily conversation."
+            },
+            {
+              "devanagari": "स्वच्छ",
+              "roman": "svachchh",
+              "kind": "everyday",
+              "note": "also used for hygienic/clean, kept as alternate"
             }
           ],
           "example": {
-            "hindi_devanagari": "स्वच्छ जल पीने से रोग नहीं फैलते।",
-            "hindi_transliteration_simple": "svachchh jal peene se rog nahin phailte.",
-            "english": "Drinking clean water prevents the spread of disease."
+            "hindi_devanagari": "रोगी को स्वस्थ करने के लिए शुद्ध जल और शुद्ध वायु आवश्यक है।",
+            "hindi_transliteration_simple": "rogi ko swasth karne ke liye shuddh jal aur shuddh vayu avashyak hai.",
+            "english": "To make the patient healthy, clean water and clean air are necessary."
           },
           "usage_note": "Used for water, air, food, and hygiene contexts; शुद्ध emphasizes purity rather than absence of dirt."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "8D9DE3ABA1891F31FC9D5FE3D2",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "a21180e12b50a45d13fded2a5497074b5b8ba49fa5e0ae09c6189922a9f410e5",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:10:41.417Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/clean",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "clean",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "free from dirt, stains, or unwanted matter",
+            "formal_hindi": {
+              "devanagari": "स्वच्छ",
+              "transliteration_simple": "svachchh",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "साफ़",
+                "transliteration_simple": "saaf",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "उजला",
+                "roman": "ujla",
+                "kind": "everyday",
+                "note": "Common in speech for something bright or clean-looking."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कृपया मेज़ को स्वच्छ कपड़े से पोंछ दीजिए।",
+              "hindi_transliteration_simple": "kripya mez ko svachchh kapde se ponchh dijiye.",
+              "english": "Please wipe the table with a clean cloth."
+            },
+            "usage_note": "The standard formal adjective for clean or hygienic; साफ़ is equally common in everyday speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "free from contamination, germs, or disease",
+            "formal_hindi": {
+              "devanagari": "स्वच्छ",
+              "transliteration_simple": "svachchh",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "शुद्ध",
+                "transliteration_simple": "shuddh",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "साफ़",
+                "roman": "saaf",
+                "kind": "everyday",
+                "note": "Used for water, food, and air in daily conversation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "स्वच्छ जल पीने से रोग नहीं फैलते।",
+              "hindi_transliteration_simple": "svachchh jal peene se rog nahin phailte.",
+              "english": "Drinking clean water prevents the spread of disease."
+            },
+            "usage_note": "Used for water, air, food, and hygiene contexts; शुद्ध emphasizes purity rather than absence of dirt."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

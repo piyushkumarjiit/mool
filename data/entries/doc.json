@@ -7,19 +7,21 @@
   "freq_rank": 3800,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "06798BB91A2C085A9E17D9DD1A",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "ffc78561a8b2105fd1d4b4c12b655388d3e38117579b5ec3fc8e2a153a2cc22d",
+    "revision_id": "D99E8687B6FD92C29E59A3B9E4",
+    "revision_number": 2,
+    "parent_revision_id": "06798BB91A2C085A9E17D9DD1A",
+    "content_sha256": "24074bc13990dc79ca4f68a97367fd5ea3f6e92689eb875dd185558abb7fc32c",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:17:25.014Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/doc",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,14 +86,14 @@
           "pos": "noun",
           "english_gloss": "a document, especially technical documentation or legal evidence",
           "formal_hindi": {
-            "devanagari": "दस्तावेज़",
-            "transliteration_simple": "dastavez",
+            "devanagari": "प्रलेख",
+            "transliteration_simple": "pralekh",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "प्रलेख",
-              "transliteration_simple": "pralekh",
+              "devanagari": "अभिलेख",
+              "transliteration_simple": "abhilekh",
               "gender": "m"
             }
           ],
@@ -96,19 +103,128 @@
               "roman": "document",
               "kind": "english_loan",
               "note": "Common in office and technical contexts."
+            },
+            {
+              "devanagari": "दस्तावेज़",
+              "roman": "dastavez",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan, everyday word for document"
             }
           ],
           "example": {
-            "hindi_devanagari": "कृपया यह दस्तावेज़ हस्ताक्षर के लिए भेजें।",
-            "hindi_transliteration_simple": "kripya yah dastavez hastakshar ke liye bhejen.",
-            "english": "Please send this document for signature."
+            "hindi_devanagari": "अभियंता ने निर्माण की सारी विशेषताएँ प्रलेख में विस्तार से लिखीं।",
+            "hindi_transliteration_simple": "abhiyanta ne nirman ki saari visheshtayen pralekh mein vistar se likhin.",
+            "english": "The engineer wrote all the features of the construction in detail in the document."
           },
           "usage_note": "Informal clipping of 'document'; दस्तावेज़ is the standard formal term."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "06798BB91A2C085A9E17D9DD1A",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "ffc78561a8b2105fd1d4b4c12b655388d3e38117579b5ec3fc8e2a153a2cc22d",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:17:25.014Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:doc#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/doc",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "doc",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a doctor, especially in informal speech",
+            "formal_hindi": {
+              "devanagari": "चिकित्सक",
+              "transliteration_simple": "chikitsak",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "डॉक्टर",
+                "transliteration_simple": "doctor",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "डॉ",
+                "roman": "do",
+                "kind": "everyday",
+                "note": "Short spoken form used before a doctor's name."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने चिकित्सक से दवा लेने की सलाह मांगी।",
+              "hindi_transliteration_simple": "usne chikitsak se dava lene ki salah maangi.",
+              "english": "He asked the doctor for advice on taking medicine."
+            },
+            "usage_note": "Informal clipping of 'doctor'; in formal Hindi use चिकित्सक or डॉक्टर."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a document, especially technical documentation or legal evidence",
+            "formal_hindi": {
+              "devanagari": "दस्तावेज़",
+              "transliteration_simple": "dastavez",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रलेख",
+                "transliteration_simple": "pralekh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "डॉक्यूमेंट",
+                "roman": "document",
+                "kind": "english_loan",
+                "note": "Common in office and technical contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कृपया यह दस्तावेज़ हस्ताक्षर के लिए भेजें।",
+              "hindi_transliteration_simple": "kripya yah dastavez hastakshar ke liye bhejen.",
+              "english": "Please send this document for signature."
+            },
+            "usage_note": "Informal clipping of 'document'; दस्तावेज़ is the standard formal term."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

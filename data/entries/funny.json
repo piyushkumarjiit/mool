@@ -7,19 +7,21 @@
   "freq_rank": 980,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "58AE2F4CF7E49FF7F793D8BEBF",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "718260f4be6ad6a6ccf0b0162b78a1dc2ab1b0133c94b7a202e4f4ab3e4efff9",
+    "revision_id": "F740423F84915202F7408BCF14",
+    "revision_number": 2,
+    "parent_revision_id": "58AE2F4CF7E49FF7F793D8BEBF",
+    "content_sha256": "e8d7ea788bceba6e692c72846591a90f1b4e28f57f0ecc0bdd6fe3ca3547abaf",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:08:51.135Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/funny",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -90,14 +97,14 @@
           "pos": "adjective",
           "english_gloss": "strange or odd, often in a suspicious or unpleasant way",
           "formal_hindi": {
-            "devanagari": "अजीब",
-            "transliteration_simple": "ajib",
+            "devanagari": "विचित्र",
+            "transliteration_simple": "vichitr",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "विचित्र",
-              "transliteration_simple": "vichitr",
+              "devanagari": "असामान्य",
+              "transliteration_simple": "asamaanya",
               "gender": null
             }
           ],
@@ -107,19 +114,139 @@
               "roman": "funny",
               "kind": "english_loan",
               "note": "Used in the same English sense in urban speech."
+            },
+            {
+              "devanagari": "अजीब",
+              "roman": "ajib",
+              "kind": "everyday",
+              "note": "Urdu/Perso-Arabic loan for 'strange'; not formal Hindi"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसके व्यवहार में कुछ अजीब बात है।",
-            "hindi_transliteration_simple": "uske vyavhar mein kuch ajib baat hai.",
-            "english": "There is something funny about his behaviour."
+            "hindi_devanagari": "उसके व्यवहार में कुछ विचित्र बात अवश्य थी।",
+            "hindi_transliteration_simple": "uske vyavahar mein kuchh vichitr baat avashya thi.",
+            "english": "There was certainly something strange in his behaviour."
           },
           "usage_note": "Used when 'funny' means odd or suspicious rather than amusing."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "58AE2F4CF7E49FF7F793D8BEBF",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "718260f4be6ad6a6ccf0b0162b78a1dc2ab1b0133c94b7a202e4f4ab3e4efff9",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:08:51.135Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:funny#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/funny",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "funny",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "amusing or causing laughter; humorous",
+            "formal_hindi": {
+              "devanagari": "विनोदी",
+              "transliteration_simple": "vinodi",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "हास्यजनक",
+                "transliteration_simple": "hasyajanak",
+                "gender": null
+              },
+              {
+                "devanagari": "हास्यपूर्ण",
+                "transliteration_simple": "hasyapurn",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मज़ाक़िया",
+                "roman": "mazaqiya",
+                "kind": "everyday",
+                "note": "Common in casual speech for something jokey or amusing."
+              },
+              {
+                "devanagari": "फ़नी",
+                "roman": "funny",
+                "kind": "english_loan",
+                "note": "The English word itself is widely used in urban conversation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी विनोदी बातों से सब हँस पड़े।",
+              "hindi_transliteration_simple": "uski vinodi baaton se sab hans pade.",
+              "english": "Everyone burst out laughing at his funny remarks."
+            },
+            "usage_note": "Standard adjective for something amusing; विनोदी is the most natural formal choice."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "strange or odd, often in a suspicious or unpleasant way",
+            "formal_hindi": {
+              "devanagari": "अजीब",
+              "transliteration_simple": "ajib",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विचित्र",
+                "transliteration_simple": "vichitr",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फ़नी",
+                "roman": "funny",
+                "kind": "english_loan",
+                "note": "Used in the same English sense in urban speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसके व्यवहार में कुछ अजीब बात है।",
+              "hindi_transliteration_simple": "uske vyavhar mein kuch ajib baat hai.",
+              "english": "There is something funny about his behaviour."
+            },
+            "usage_note": "Used when 'funny' means odd or suspicious rather than amusing."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

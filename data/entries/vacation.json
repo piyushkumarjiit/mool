@@ -7,19 +7,21 @@
   "freq_rank": 3594,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "A0C019BA40AD5DEAF6ACC466CF",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "f5d209999a084f48cda6fb4190bb90fa1ebd8dbdc2fceaf6515a714681fe9ea0",
+    "revision_id": "869B033277B3CCF8CB5E72344F",
+    "revision_number": 2,
+    "parent_revision_id": "A0C019BA40AD5DEAF6ACC466CF",
+    "content_sha256": "5a6d039bc235820ae756728ab86fc4ff4e1c6bea1e3b1ba13c934380f9be691b",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:49:47.244Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:vacation#s1",
+        "source_ref": "iitb-hwn:vacation#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/vacation",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,11 +86,17 @@
           "pos": "noun",
           "english_gloss": "an extended trip or journey away from home for rest or pleasure",
           "formal_hindi": {
-            "devanagari": "अवकाश यात्रा",
-            "transliteration_simple": "avkash yatra",
-            "gender": "f"
+            "devanagari": "अवकाश",
+            "transliteration_simple": "avkash",
+            "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अवकाश यात्रा",
+              "transliteration_simple": "avkash yatra",
+              "gender": "f"
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "छुट्टी",
@@ -93,16 +106,113 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उन्होंने पहाड़ों में अवकाश यात्रा का आनंद लिया।",
-            "hindi_transliteration_simple": "unhone pahadon mein avkash yatra ka anand liya.",
-            "english": "They enjoyed a vacation trip in the mountains."
+            "hindi_devanagari": "ग्रीष्म ऋतु में हमारा परिवार पर्वतों की शांत घाटियों में अवकाश बिताने गया।",
+            "hindi_transliteration_simple": "grishm ritu mein hamara parivar parvaton ki shant ghatiyon mein avkash bitane gaya.",
+            "english": "In the summer season our family went to spend a vacation in the quiet valleys of the mountains."
           },
           "usage_note": "Used when vacation refers specifically to a leisure journey rather than just time off."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "A0C019BA40AD5DEAF6ACC466CF",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "f5d209999a084f48cda6fb4190bb90fa1ebd8dbdc2fceaf6515a714681fe9ea0",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:49:47.244Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:vacation#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/vacation",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "vacation",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "an extended period of leisure time away from work or school",
+            "formal_hindi": {
+              "devanagari": "अवकाश",
+              "transliteration_simple": "avkash",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "छुट्टी",
+                "transliteration_simple": "chhutti",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "वेकेशन",
+                "roman": "vekeshan",
+                "kind": "english_loan",
+                "note": "Common in urban and informal speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "गर्मियों में हमें स्कूल से लंबा अवकाश मिलता है।",
+              "hindi_transliteration_simple": "garmiyon mein hamein school se lamba avkash milta hai.",
+              "english": "We get a long vacation from school in the summer."
+            },
+            "usage_note": "Standard formal term for a break from work or school; छुट्टी is the everyday spoken equivalent."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "an extended trip or journey away from home for rest or pleasure",
+            "formal_hindi": {
+              "devanagari": "अवकाश यात्रा",
+              "transliteration_simple": "avkash yatra",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "छुट्टी",
+                "roman": "chhutti",
+                "kind": "everyday",
+                "note": "Used for a holiday trip in everyday speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उन्होंने पहाड़ों में अवकाश यात्रा का आनंद लिया।",
+              "hindi_transliteration_simple": "unhone pahadon mein avkash yatra ka anand liya.",
+              "english": "They enjoyed a vacation trip in the mountains."
+            },
+            "usage_note": "Used when vacation refers specifically to a leisure journey rather than just time off."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

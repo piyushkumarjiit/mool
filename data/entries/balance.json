@@ -7,19 +7,21 @@
   "freq_rank": 1736,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "7A1C71BD0024FC9D0BA7C17146",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "837fa604b8b447b1e7b51e7d91693cdb7799d4f25590b3ea3cceb422ca09b739",
+    "revision_id": "884C76A95A6032A55B1C133D8A",
+    "revision_number": 2,
+    "parent_revision_id": "7A1C71BD0024FC9D0BA7C17146",
+    "content_sha256": "77c558776e4cda494c31898d7502d201a91b7367269a71966a7ea5b9a302dcfe",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:42:55.701Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:balance#s3",
+        "source_ref": "iitb-hwn:balance#s2,s3",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/balance",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,14 +86,19 @@
           "pos": "noun",
           "english_gloss": "the amount of money remaining in an account after credits and debits",
           "formal_hindi": {
-            "devanagari": "शेष राशि",
-            "transliteration_simple": "shesh raashi",
-            "gender": "f"
+            "devanagari": "शेष",
+            "transliteration_simple": "shesh",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "शेष",
-              "transliteration_simple": "shesh",
+              "devanagari": "शेष राशि",
+              "transliteration_simple": "shesh raashi",
+              "gender": "f"
+            },
+            {
+              "devanagari": "अवशेष",
+              "transliteration_simple": "avashesh",
               "gender": "m"
             }
           ],
@@ -99,9 +111,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसके खाते में शेष राशि बहुत कम है।",
-            "hindi_transliteration_simple": "uske khaate mein shesh raashi bahut kam hai.",
-            "english": "The balance in his account is very low."
+            "hindi_devanagari": "बैंक खाते में सभी जमा और निकासी के बाद शेष राशि दर्ज की गई।",
+            "hindi_transliteration_simple": "bank khaate mein sabhi jama aur nikaasi ke baad shesh raashi darj ki gayi.",
+            "english": "After all deposits and withdrawals, the remaining balance in the bank account was recorded."
           },
           "usage_note": "Used for bank accounts, bills, and amounts still owed or remaining."
         },
@@ -138,9 +150,144 @@
           "usage_note": "Refers to the traditional two-pan weighing scale; तराजू is the everyday standard term."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "7A1C71BD0024FC9D0BA7C17146",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "837fa604b8b447b1e7b51e7d91693cdb7799d4f25590b3ea3cceb422ca09b739",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:42:55.701Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:balance#s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/balance",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "balance",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a state in which opposing forces or influences are equal; equilibrium",
+            "formal_hindi": {
+              "devanagari": "संतुलन",
+              "transliteration_simple": "santulan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "संतुल",
+                "transliteration_simple": "santul",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बैलेंस",
+                "roman": "balance",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for physical or financial balance."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "जीवन में काम और आराम का संतुलन ज़रूरी है।",
+              "hindi_transliteration_simple": "jeevan mein kaam aur aaram ka santulan zaroori hai.",
+              "english": "A balance between work and rest is necessary in life."
+            },
+            "usage_note": "The standard everyday term for physical, emotional, or figurative equilibrium."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the amount of money remaining in an account after credits and debits",
+            "formal_hindi": {
+              "devanagari": "शेष राशि",
+              "transliteration_simple": "shesh raashi",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "शेष",
+                "transliteration_simple": "shesh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बैलेंस",
+                "roman": "balance",
+                "kind": "english_loan",
+                "note": "Very common in banking and shop talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसके खाते में शेष राशि बहुत कम है।",
+              "hindi_transliteration_simple": "uske khaate mein shesh raashi bahut kam hai.",
+              "english": "The balance in his account is very low."
+            },
+            "usage_note": "Used for bank accounts, bills, and amounts still owed or remaining."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a weighing device with two pans suspended from a beam",
+            "formal_hindi": {
+              "devanagari": "तराजू",
+              "transliteration_simple": "taraajoo",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "तुला",
+                "transliteration_simple": "tula",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "काँटा",
+                "roman": "kaanta",
+                "kind": "everyday",
+                "note": "Common spoken word for a traditional balance scale."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दुकानदार ने तराजू से चीनी तोली।",
+              "hindi_transliteration_simple": "dukaandaar ne taraajoo se cheeni toli.",
+              "english": "The shopkeeper weighed the sugar on the balance."
+            },
+            "usage_note": "Refers to the traditional two-pan weighing scale; तराजू is the everyday standard term."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
+  ]
 }

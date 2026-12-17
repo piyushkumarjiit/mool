@@ -7,19 +7,21 @@
   "freq_rank": 4282,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "3C4E4AC7245D15E2FAB6D287A1",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "216deab4efe0022255e904f80c6e68ee718c229ecd4c100eb06b4a6481e7af35",
+    "revision_id": "C0B5E5195A7D54E9AC0E6F2CC1",
+    "revision_number": 2,
+    "parent_revision_id": "3C4E4AC7245D15E2FAB6D287A1",
+    "content_sha256": "580051a1ffdd1bd2d7b1c99bb5096095f014ebc1611396bdd7b4920f221ef1e6",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:26:57.636Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/default",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:default#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,14 +86,19 @@
           "pos": "noun",
           "english_gloss": "the original factory settings of a device or software",
           "formal_hindi": {
-            "devanagari": "मूलभूत सेटिंग",
-            "transliteration_simple": "moolbhoot setting",
-            "gender": "f"
+            "devanagari": "पूर्वनिर्धारित",
+            "transliteration_simple": "poorvanirdharit",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
               "devanagari": "मूलभूत विन्यास",
               "transliteration_simple": "moolbhoot vinyas",
+              "gender": "m"
+            },
+            {
+              "devanagari": "स्वत निर्धारित",
+              "transliteration_simple": "swat nirdharit",
               "gender": "m"
             }
           ],
@@ -91,19 +108,123 @@
               "roman": "difolt",
               "kind": "english_loan",
               "note": "Very common in software and device settings."
+            },
+            {
+              "devanagari": "मूलभूत सेटिंग",
+              "roman": "moolbhoot setting",
+              "kind": "english_loan",
+              "note": "contains English loan 'setting'"
             }
           ],
           "example": {
-            "hindi_devanagari": "फ़ोन को मूलभूत सेटिंग पर लौटाने से सारा डेटा मिट सकता है।",
-            "hindi_transliteration_simple": "fon ko moolbhoot setting par lautane se saara deta mit sakta hai.",
-            "english": "Returning the phone to its default settings may erase all data."
+            "hindi_devanagari": "नए उपकरण में सभी विकल्प पूर्वनिर्धारित रूप से लागू रहते हैं।",
+            "hindi_transliteration_simple": "naye upakaran mein sabhi vikalp poorvanirdharit roop se laagu rahte hain.",
+            "english": "In a new device, all options remain applied by default."
           },
           "usage_note": "Used for factory or original settings in devices and software."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "3C4E4AC7245D15E2FAB6D287A1",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "216deab4efe0022255e904f80c6e68ee718c229ecd4c100eb06b4a6481e7af35",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:26:57.636Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/default",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "default",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "failure to meet an obligation, especially a financial one",
+            "formal_hindi": {
+              "devanagari": "चूक",
+              "transliteration_simple": "chuk",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अदायगी में विफलता",
+                "transliteration_simple": "adayaagi mein vifalta",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "डिफ़ॉल्ट",
+                "roman": "difolt",
+                "kind": "english_loan",
+                "note": "Common in banking and finance contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "ऋण की अदायगी में चूक होने पर ब्याज बढ़ जाता है।",
+              "hindi_transliteration_simple": "rin ki adayaagi mein chuk hone par byaaj badh jata hai.",
+              "english": "Interest increases when there is a default in loan repayment."
+            },
+            "usage_note": "Used for failure to pay a debt or meet a formal obligation."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the original factory settings of a device or software",
+            "formal_hindi": {
+              "devanagari": "मूलभूत सेटिंग",
+              "transliteration_simple": "moolbhoot setting",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मूलभूत विन्यास",
+                "transliteration_simple": "moolbhoot vinyas",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "डिफ़ॉल्ट",
+                "roman": "difolt",
+                "kind": "english_loan",
+                "note": "Very common in software and device settings."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "फ़ोन को मूलभूत सेटिंग पर लौटाने से सारा डेटा मिट सकता है।",
+              "hindi_transliteration_simple": "fon ko moolbhoot setting par lautane se saara deta mit sakta hai.",
+              "english": "Returning the phone to its default settings may erase all data."
+            },
+            "usage_note": "Used for factory or original settings in devices and software."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

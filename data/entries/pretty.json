@@ -7,19 +7,21 @@
   "freq_rank": 392,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "265B1818C5727B5914F0817BE4",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "e7b5734c4bde61452361ed8d8421094d07d319ffb42e6373d51b360038888e6f",
+    "revision_id": "4FE77CAE609EA123DA44C2EB77",
+    "revision_number": 2,
+    "parent_revision_id": "265B1818C5727B5914F0817BE4",
+    "content_sha256": "f36818532f0515a04ce5a0fc2301286e239412a218ecf49decc75e0364074eaa",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:28:10.196Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/pretty",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,36 +92,138 @@
           "pos": "adverb",
           "english_gloss": "to a moderately high degree; fairly",
           "formal_hindi": {
-            "devanagari": "काफ़ी",
-            "transliteration_simple": "kaafi",
+            "devanagari": "अत्यधिक",
+            "transliteration_simple": "atyadhik",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अत्यधिक",
-              "transliteration_simple": "atyadhik",
+              "devanagari": "पर्याप्त",
+              "transliteration_simple": "paryaapt",
               "gender": null
             }
           ],
-          "also_heard": [
-            {
-              "devanagari": "काफी",
-              "roman": "kaafi",
-              "kind": "everyday",
-              "note": "Same word without the nuqta spelling, very common in speech."
-            }
-          ],
+          "also_heard": [],
           "example": {
-            "hindi_devanagari": "आज मौसम काफ़ी ठंडा है।",
-            "hindi_transliteration_simple": "aaj mausam kaafi thanda hai.",
-            "english": "The weather is pretty cold today."
+            "hindi_devanagari": "उसका स्वास्थ्य अत्यधिक ठीक नहीं है, परंतु वह कार्य कर सकता है।",
+            "hindi_transliteration_simple": "uska swasthya atyadhik thik nahin hai, parantu vah kary kar sakta hai.",
+            "english": "His health is not overly good, but he can work."
           },
           "usage_note": "Used as a softener before adjectives, much like English 'fairly' or 'quite'."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "265B1818C5727B5914F0817BE4",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "e7b5734c4bde61452361ed8d8421094d07d319ffb42e6373d51b360038888e6f",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:28:10.196Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/pretty",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "pretty",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "pleasant to look at; attractive in appearance",
+            "formal_hindi": {
+              "devanagari": "मनोरम",
+              "transliteration_simple": "manoram",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सुंदर",
+                "transliteration_simple": "sundar",
+                "gender": null
+              },
+              {
+                "devanagari": "आकर्षक",
+                "transliteration_simple": "aakarshak",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "प्यारा",
+                "roman": "pyaara",
+                "kind": "everyday",
+                "note": "Warm everyday word for something cute or lovely."
+              },
+              {
+                "devanagari": "अच्छा",
+                "roman": "achha",
+                "kind": "everyday",
+                "note": "Casual stand-in when praising looks."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बगीचे में मनोरम फूल खिले हैं।",
+              "hindi_transliteration_simple": "bageeche mein manoram phool khile hain.",
+              "english": "Beautiful flowers have bloomed in the garden."
+            },
+            "usage_note": "मनोरम is a slightly literary formal choice; सुंदर is the most common neutral formal word for looks."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "to a moderately high degree; fairly",
+            "formal_hindi": {
+              "devanagari": "काफ़ी",
+              "transliteration_simple": "kaafi",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अत्यधिक",
+                "transliteration_simple": "atyadhik",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "काफी",
+                "roman": "kaafi",
+                "kind": "everyday",
+                "note": "Same word without the nuqta spelling, very common in speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "आज मौसम काफ़ी ठंडा है।",
+              "hindi_transliteration_simple": "aaj mausam kaafi thanda hai.",
+              "english": "The weather is pretty cold today."
+            },
+            "usage_note": "Used as a softener before adjectives, much like English 'fairly' or 'quite'."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

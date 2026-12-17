@@ -7,19 +7,21 @@
   "freq_rank": 1473,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "4F0882C381BBCB9C6F142BC1F6",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "844707672d14ee11c2cc902bda182bce8480ed503bf071e98d66d9cf95e26152",
+    "revision_id": "0821C17C7C6284109E6098EE9C",
+    "revision_number": 2,
+    "parent_revision_id": "4F0882C381BBCB9C6F142BC1F6",
+    "content_sha256": "7a06968c9ad865d53b728f34b1432f49481c1146aa6f76f6330ae771da0bef2c",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:42:32.550Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/airport",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +49,14 @@
           "pos": "noun",
           "english_gloss": "a place with runways and terminals where aircraft take off and land",
           "formal_hindi": {
-            "devanagari": "हवाई अड्डा",
-            "transliteration_simple": "havai adda",
+            "devanagari": "विमानतल",
+            "transliteration_simple": "vimanatal",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "विमानतल",
-              "transliteration_simple": "vimanatal",
+              "devanagari": "हवाई अड्डा",
+              "transliteration_simple": "havai adda",
               "gender": "m"
             }
           ],
@@ -62,16 +69,82 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "हम हवाई अड्डे पर समय से पहले पहुँच गए।",
-            "hindi_transliteration_simple": "ham havai adde par samay se pahle pahunch gaye.",
-            "english": "We reached the airport well before time."
+            "hindi_devanagari": "यात्री विमानतल पर पहुँचकर अपना सामान लेने लगे।",
+            "hindi_transliteration_simple": "yatri vimantal par pahunchkar apna saamaan lene lage.",
+            "english": "The passengers, having arrived at the airport, began to collect their luggage."
           },
           "usage_note": "Standard everyday term for a commercial or civil airport."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "4F0882C381BBCB9C6F142BC1F6",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "844707672d14ee11c2cc902bda182bce8480ed503bf071e98d66d9cf95e26152",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:42:32.550Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/airport",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "airport",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a place with runways and terminals where aircraft take off and land",
+            "formal_hindi": {
+              "devanagari": "हवाई अड्डा",
+              "transliteration_simple": "havai adda",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विमानतल",
+                "transliteration_simple": "vimanatal",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एयरपोर्ट",
+                "roman": "airport",
+                "kind": "english_loan",
+                "note": "Very common in everyday urban speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "हम हवाई अड्डे पर समय से पहले पहुँच गए।",
+              "hindi_transliteration_simple": "ham havai adde par samay se pahle pahunch gaye.",
+              "english": "We reached the airport well before time."
+            },
+            "usage_note": "Standard everyday term for a commercial or civil airport."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": null,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "05A03972CA519264BE80967CC3",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "0b3182a7c63d2fc749a2d2174f17eac8d05bbb0eafb5c32201ee4c5a025bf49d",
+    "revision_id": "A10C461BC213862724CA57082F",
+    "revision_number": 2,
+    "parent_revision_id": "05A03972CA519264BE80967CC3",
+    "content_sha256": "b934ea03d9472c4d41043c3d423efb3c0df3d4dfe5c0cb861cea6583d5a3b1fc",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:48:11.669Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/scanner",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:scanner#s1,s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,16 +54,29 @@
           "pos": "noun",
           "english_gloss": "a device that scans documents or images and converts them into a digital form",
           "formal_hindi": {
-            "devanagari": "स्कैनर",
-            "transliteration_simple": "skainar",
+            "devanagari": "क्रमवीक्षक",
+            "transliteration_simple": "kramaveekshak",
             "gender": "m"
           },
-          "alt_formal_hindi": [],
-          "also_heard": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "चित्रान्वीक्षक",
+              "transliteration_simple": "chitraanveekshak",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "स्कैनर",
+              "roman": "skainar",
+              "kind": "english_loan",
+              "note": "English loan used in everyday speech"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "दुकानदार ने बिल की प्रति स्कैनर से कंप्यूटर में डाली।",
-            "hindi_transliteration_simple": "dukandar ne bil ki prati skainar se computer mein daali.",
-            "english": "The shopkeeper put a copy of the bill into the computer using a scanner."
+            "hindi_devanagari": "कार्यालय में पुराने दस्तावेज़ों को क्रमवीक्षक से अंकीय रूप में परिवर्तित किया जा रहा है।",
+            "hindi_transliteration_simple": "karyalay mein purane dastavezon ko kramaveekshak se ankiy roop mein parivartit kiya ja raha hai.",
+            "english": "In the office, old documents are being converted into digital form with a scanner."
           },
           "usage_note": "Naturalized loanword; the standard everyday term for a document or image scanner."
         },
@@ -61,23 +86,102 @@
           "pos": "noun",
           "english_gloss": "a handheld or counter device that reads barcodes or QR codes, used for billing, price checks, or stock handling",
           "formal_hindi": {
-            "devanagari": "स्कैनर",
-            "transliteration_simple": "skainar",
+            "devanagari": "क्रमवीक्षक",
+            "transliteration_simple": "kramaveekshak",
             "gender": "m"
           },
           "alt_formal_hindi": [],
-          "also_heard": [],
+          "also_heard": [
+            {
+              "devanagari": "स्कैनर",
+              "roman": "skainar",
+              "kind": "english_loan",
+              "note": "English loan used at billing counters"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "कैशियर ने सामान का बारकोड स्कैनर से पढ़ा।",
-            "hindi_transliteration_simple": "kaishiyar ne saamaan ka barcode skainar se padha.",
-            "english": "The cashier read the item's barcode with the scanner."
+            "hindi_devanagari": "दुकानदार ने वस्तु का मूल्य जानने के लिए क्रमवीक्षक से पटलिका पढ़ी।",
+            "hindi_transliteration_simple": "dukandar ne vastu ka mulya jaanne ke liye kramaveekshak se patlika padhi.",
+            "english": "The shopkeeper read the barcode with a scanner to find out the price of the item."
           },
           "usage_note": "Same naturalized loanword is used for barcode and QR code readers in shops and warehouses."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "05A03972CA519264BE80967CC3",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "0b3182a7c63d2fc749a2d2174f17eac8d05bbb0eafb5c32201ee4c5a025bf49d",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:48:11.669Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/scanner",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "scanner",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a device that scans documents or images and converts them into a digital form",
+            "formal_hindi": {
+              "devanagari": "स्कैनर",
+              "transliteration_simple": "skainar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "दुकानदार ने बिल की प्रति स्कैनर से कंप्यूटर में डाली।",
+              "hindi_transliteration_simple": "dukandar ne bil ki prati skainar se computer mein daali.",
+              "english": "The shopkeeper put a copy of the bill into the computer using a scanner."
+            },
+            "usage_note": "Naturalized loanword; the standard everyday term for a document or image scanner."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a handheld or counter device that reads barcodes or QR codes, used for billing, price checks, or stock handling",
+            "formal_hindi": {
+              "devanagari": "स्कैनर",
+              "transliteration_simple": "skainar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "कैशियर ने सामान का बारकोड स्कैनर से पढ़ा।",
+              "hindi_transliteration_simple": "kaishiyar ne saamaan ka barcode skainar se padha.",
+              "english": "The cashier read the item's barcode with the scanner."
+            },
+            "usage_note": "Same naturalized loanword is used for barcode and QR code readers in shops and warehouses."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

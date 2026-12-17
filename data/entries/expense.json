@@ -7,19 +7,21 @@
   "freq_rank": 4004,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "C2EF5959653EFAC5010F2C7E06",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "da481b1f82f97b37a194ece95b0d502c72e2013885f8e187f1b30d45578f8e02",
+    "revision_id": "20877279391F506D9886817617",
+    "revision_number": 2,
+    "parent_revision_id": "C2EF5959653EFAC5010F2C7E06",
+    "content_sha256": "9e62a6504847495664504b1f19b8eadeb9eb7fdd0a815f1ff048f2eda6fb7b7c",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:21:11.491Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/expense",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +49,14 @@
           "pos": "noun",
           "english_gloss": "money spent on something; a cost or disbursement",
           "formal_hindi": {
-            "devanagari": "खर्च",
-            "transliteration_simple": "kharch",
+            "devanagari": "व्यय",
+            "transliteration_simple": "vyay",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "व्यय",
-              "transliteration_simple": "vyay",
+              "devanagari": "खर्च",
+              "transliteration_simple": "kharch",
               "gender": "m"
             }
           ],
@@ -62,9 +69,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "यात्रा का खर्च कंपनी उठाएगी।",
-            "hindi_transliteration_simple": "yatra ka kharch kampani uthayegi.",
-            "english": "The company will bear the travel expense."
+            "hindi_devanagari": "इस योजना का व्यय सरकार वहन करेगी।",
+            "hindi_transliteration_simple": "is yojana ka vyay sarkar vahan karegi.",
+            "english": "The government will bear the expense of this scheme."
           },
           "usage_note": "खर्च is the everyday formal term; व्यय is more formal and common in official and accounting writing."
         },
@@ -94,9 +101,100 @@
           "usage_note": "Used for the consumption or using up of resources such as time or energy."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "C2EF5959653EFAC5010F2C7E06",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "da481b1f82f97b37a194ece95b0d502c72e2013885f8e187f1b30d45578f8e02",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:21:11.491Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/expense",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "expense",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "money spent on something; a cost or disbursement",
+            "formal_hindi": {
+              "devanagari": "खर्च",
+              "transliteration_simple": "kharch",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "व्यय",
+                "transliteration_simple": "vyay",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एक्सपेंस",
+                "roman": "expense",
+                "kind": "english_loan",
+                "note": "Common in office and accounting contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यात्रा का खर्च कंपनी उठाएगी।",
+              "hindi_transliteration_simple": "yatra ka kharch kampani uthayegi.",
+              "english": "The company will bear the travel expense."
+            },
+            "usage_note": "खर्च is the everyday formal term; व्यय is more formal and common in official and accounting writing."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the using up or consumption of something, often with loss or damage",
+            "formal_hindi": {
+              "devanagari": "व्यय",
+              "transliteration_simple": "vyay",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "उपभोग",
+                "transliteration_simple": "upabhog",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "इस कार्य में बहुत समय का व्यय हुआ।",
+              "hindi_transliteration_simple": "is kary mein bahut samay ka vyay hua.",
+              "english": "Much time was expended in this task."
+            },
+            "usage_note": "Used for the consumption or using up of resources such as time or energy."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

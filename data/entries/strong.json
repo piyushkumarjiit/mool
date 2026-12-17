@@ -7,19 +7,21 @@
   "freq_rank": 584,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "F8DF06476C5943E6A3E1D65D65",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "e122473836c2c46cc2c0309f129d18cea1e60f16936dcfb3e4eef0a1264cc16b",
+    "revision_id": "C54509D0F7A518EB599A1B85EE",
+    "revision_number": 2,
+    "parent_revision_id": "F8DF06476C5943E6A3E1D65D65",
+    "content_sha256": "872694c6aa4b07600f2efbc73bb7b1133b12fb92e44552ea4ec327057e26c75f",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:58:34.920Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/strong",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:strong#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,19 +54,19 @@
           "pos": "adjective",
           "english_gloss": "having great physical power or force",
           "formal_hindi": {
-            "devanagari": "मज़बूत",
-            "transliteration_simple": "mazboot",
+            "devanagari": "बलवान",
+            "transliteration_simple": "balvaan",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "बलवान",
-              "transliteration_simple": "balvaan",
+              "devanagari": "सशक्त",
+              "transliteration_simple": "sashakt",
               "gender": null
             },
             {
-              "devanagari": "सशक्त",
-              "transliteration_simple": "sashakt",
+              "devanagari": "प्रबल",
+              "transliteration_simple": "prabal",
               "gender": null
             }
           ],
@@ -67,9 +79,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "वह आदमी बहुत मज़बूत है और भारी सामान उठा सकता है।",
-            "hindi_transliteration_simple": "vah aadmi bahut mazboot hai aur bhaari saamaan utha sakta hai.",
-            "english": "That man is very strong and can lift heavy things."
+            "hindi_devanagari": "वह बलवान पुरुष भारी शिला को सरलता से उठा लेता है।",
+            "hindi_transliteration_simple": "vah balvaan purush bhaari shila ko saralta se utha leta hai.",
+            "english": "That strong man lifts the heavy rock with ease."
           },
           "usage_note": "The most common everyday adjective for physical strength; बलवान and सशक्त are more formal or literary."
         },
@@ -79,14 +91,19 @@
           "pos": "adjective",
           "english_gloss": "able to withstand pressure, damage, or wear",
           "formal_hindi": {
-            "devanagari": "मज़बूत",
-            "transliteration_simple": "mazboot",
+            "devanagari": "दृढ़",
+            "transliteration_simple": "dridh",
             "gender": null
           },
           "alt_formal_hindi": [
             {
               "devanagari": "टिकाऊ",
               "transliteration_simple": "tikaau",
+              "gender": null
+            },
+            {
+              "devanagari": "अभंगुर",
+              "transliteration_simple": "abhangur",
               "gender": null
             }
           ],
@@ -99,9 +116,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "इस कुर्सी की मज़बूत बनावट है, यह बहुत दिनों तक चलेगी।",
-            "hindi_transliteration_simple": "is kursi ki mazboot banaavat hai, yah bahut dinon tak chalegi.",
-            "english": "This chair has a strong build; it will last a long time."
+            "hindi_devanagari": "इस भवन की दीवारें अत्यंत दृढ़ हैं और वर्षों तक टिकी रहेंगी।",
+            "hindi_transliteration_simple": "is bhavan ki deevaaren atyant dridh hain aur varshon tak tiki rahengi.",
+            "english": "The walls of this building are extremely strong and will last for years."
           },
           "usage_note": "Used for durable materials, structures, and objects; टिकाऊ emphasizes lasting quality."
         },
@@ -138,9 +155,144 @@
           "usage_note": "Formal term for strength of will or character; अटल suggests unwavering determination."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "F8DF06476C5943E6A3E1D65D65",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "e122473836c2c46cc2c0309f129d18cea1e60f16936dcfb3e4eef0a1264cc16b",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:58:34.920Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/strong",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "strong",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "having great physical power or force",
+            "formal_hindi": {
+              "devanagari": "मज़बूत",
+              "transliteration_simple": "mazboot",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बलवान",
+                "transliteration_simple": "balvaan",
+                "gender": null
+              },
+              {
+                "devanagari": "सशक्त",
+                "transliteration_simple": "sashakt",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "तगड़ा",
+                "roman": "tagda",
+                "kind": "everyday",
+                "note": "Common in informal speech for a physically strong person."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह आदमी बहुत मज़बूत है और भारी सामान उठा सकता है।",
+              "hindi_transliteration_simple": "vah aadmi bahut mazboot hai aur bhaari saamaan utha sakta hai.",
+              "english": "That man is very strong and can lift heavy things."
+            },
+            "usage_note": "The most common everyday adjective for physical strength; बलवान and सशक्त are more formal or literary."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "able to withstand pressure, damage, or wear",
+            "formal_hindi": {
+              "devanagari": "मज़बूत",
+              "transliteration_simple": "mazboot",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "टिकाऊ",
+                "transliteration_simple": "tikaau",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पक्का",
+                "roman": "pakka",
+                "kind": "everyday",
+                "note": "Used informally for something solid or durable."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस कुर्सी की मज़बूत बनावट है, यह बहुत दिनों तक चलेगी।",
+              "hindi_transliteration_simple": "is kursi ki mazboot banaavat hai, yah bahut dinon tak chalegi.",
+              "english": "This chair has a strong build; it will last a long time."
+            },
+            "usage_note": "Used for durable materials, structures, and objects; टिकाऊ emphasizes lasting quality."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "firm in will or conviction; not easily discouraged",
+            "formal_hindi": {
+              "devanagari": "दृढ़",
+              "transliteration_simple": "dridh",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अटल",
+                "transliteration_simple": "atal",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पक्का",
+                "roman": "pakka",
+                "kind": "everyday",
+                "note": "Spoken for a firm decision or resolve."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसका संकल्प बहुत दृढ़ है, वह कठिनाइयों से नहीं डरता।",
+              "hindi_transliteration_simple": "uska sankalp bahut dridh hai, vah kathinaiyon se nahin darta.",
+              "english": "His resolve is very strong; he is not afraid of difficulties."
+            },
+            "usage_note": "Formal term for strength of will or character; अटल suggests unwavering determination."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

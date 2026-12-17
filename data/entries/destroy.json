@@ -7,19 +7,21 @@
   "freq_rank": 2382,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "431C03E3598C9FD778054318C5",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "d8a3f8448d144f3f1590ae19306cfb507da3b878befb13fb37d4eef3ae677568",
+    "revision_id": "D53D8C89C67A11035650B8D665",
+    "revision_number": 2,
+    "parent_revision_id": "431C03E3598C9FD778054318C5",
+    "content_sha256": "8044156be56eae625b6dae6179e1f4b1ec07ea9723d0ac98bd4d189775606928",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:52:58.413Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/destroy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:destroy#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,8 +97,8 @@
           "pos": "verb",
           "english_gloss": "to ruin someone's life, hopes, or peace of mind",
           "formal_hindi": {
-            "devanagari": "बर्बाद करना",
-            "transliteration_simple": "barbaad karna",
+            "devanagari": "नाश करना",
+            "transliteration_simple": "naash karna",
             "gender": null
           },
           "alt_formal_hindi": [
@@ -94,27 +106,141 @@
               "devanagari": "नष्ट करना",
               "transliteration_simple": "nasht karna",
               "gender": null
+            },
+            {
+              "devanagari": "क्षय करना",
+              "transliteration_simple": "kshay karna",
+              "gender": null
             }
           ],
           "also_heard": [
             {
-              "devanagari": "ब्रबाद करना",
+              "devanagari": "बर्बाद करना",
               "roman": "barbaad karna",
               "kind": "everyday",
-              "note": "Spoken variant often heard for ruining someone's prospects."
+              "note": "Perso-Arabic everyday word for ruin"
             }
           ],
           "example": {
-            "hindi_devanagari": "झूठे आरोपों ने उसकी प्रतिष्ठा बर्बाद कर दी।",
-            "hindi_transliteration_simple": "jhoothe aaropon ne uski pratishtha barbaad kar di.",
-            "english": "False accusations destroyed his reputation."
+            "hindi_devanagari": "उसके कपट ने मेरे जीवन की सारी आशाओं का नाश कर दिया।",
+            "hindi_transliteration_simple": "uske kapat ne mere jeevan ki saari aashaon ka naash kar diya.",
+            "english": "His deceit destroyed all the hopes of my life."
           },
           "usage_note": "Used for reputations, careers, and lives rather than physical objects."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "431C03E3598C9FD778054318C5",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "d8a3f8448d144f3f1590ae19306cfb507da3b878befb13fb37d4eef3ae677568",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:52:58.413Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/destroy",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "destroy",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to damage something so badly that it can no longer be used or does not exist",
+            "formal_hindi": {
+              "devanagari": "नष्ट करना",
+              "transliteration_simple": "nasht karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "ध्वस्त करना",
+                "transliteration_simple": "dhvast karna",
+                "gender": null
+              },
+              {
+                "devanagari": "बर्बाद करना",
+                "transliteration_simple": "barbaad karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "तबाह करना",
+                "roman": "tabaah karna",
+                "kind": "everyday",
+                "note": "Common in speech for ruining something completely."
+              },
+              {
+                "devanagari": "उजाड़ना",
+                "roman": "ujaadna",
+                "kind": "everyday",
+                "note": "Everyday word, often used for laying something waste."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "आग ने पुराने भवन को पूरी तरह नष्ट कर दिया।",
+              "hindi_transliteration_simple": "aag ne purane bhavan ko poori tarah nasht kar diya.",
+              "english": "The fire completely destroyed the old building."
+            },
+            "usage_note": "The standard formal verb for ruining or wiping something out; used for objects, places, and documents."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to ruin someone's life, hopes, or peace of mind",
+            "formal_hindi": {
+              "devanagari": "बर्बाद करना",
+              "transliteration_simple": "barbaad karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "नष्ट करना",
+                "transliteration_simple": "nasht karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ब्रबाद करना",
+                "roman": "barbaad karna",
+                "kind": "everyday",
+                "note": "Spoken variant often heard for ruining someone's prospects."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "झूठे आरोपों ने उसकी प्रतिष्ठा बर्बाद कर दी।",
+              "hindi_transliteration_simple": "jhoothe aaropon ne uski pratishtha barbaad kar di.",
+              "english": "False accusations destroyed his reputation."
+            },
+            "usage_note": "Used for reputations, careers, and lives rather than physical objects."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

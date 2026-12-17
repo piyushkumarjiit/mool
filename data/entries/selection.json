@@ -7,19 +7,21 @@
   "freq_rank": 2349,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "8DD00D222C2C23A9A63594F9B0",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "9f2f913887c2cb4474752dc80d896fbd4afe0797cf9aca57f89029eb4c463667",
+    "revision_id": "99CAF552CD8B8137B2B3DE6DC1",
+    "revision_number": 2,
+    "parent_revision_id": "8DD00D222C2C23A9A63594F9B0",
+    "content_sha256": "c5d31d1e4b4df89c6f315ab6ba14223f28f2bd0f538f68e03b17e278e641ec4b",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:52:32.365Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:selection#s1",
+        "source_ref": "iitb-hwn:selection#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/selection",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,30 +92,151 @@
           "pos": "noun",
           "english_gloss": "a thing or set of things that has been chosen",
           "formal_hindi": {
-            "devanagari": "चयनित वस्तु",
-            "transliteration_simple": "chayanit vastu",
-            "gender": "f"
+            "devanagari": "चयन",
+            "transliteration_simple": "chayan",
+            "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वरण",
+              "transliteration_simple": "varan",
+              "gender": "m"
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "चुनी हुई चीज़",
               "roman": "chuni hui cheez",
               "kind": "everyday",
               "note": "Colloquial way to refer to a selected item."
+            },
+            {
+              "devanagari": "चयनित वस्तु",
+              "roman": "chayanit vastu",
+              "kind": "everyday",
+              "note": "descriptive coinage for 'the selected item'"
+            },
+            {
+              "devanagari": "पसंद",
+              "roman": "pasand",
+              "kind": "everyday",
+              "note": "Perso-Arabic everyday word for a pick"
             }
           ],
           "example": {
-            "hindi_devanagari": "प्रदर्शनी में चयनित वस्तुओं को विशेष स्थान दिया गया।",
-            "hindi_transliteration_simple": "pradarshani mein chayanit vastuon ko vishesh sthan diya gaya.",
-            "english": "The selected items were given a special place in the exhibition."
+            "hindi_devanagari": "समिति ने प्रतियोगिता के लिए सर्वोत्तम चयन किया है।",
+            "hindi_transliteration_simple": "samiti ne pratiyogita ke liye sarvottam chayan kiya hai.",
+            "english": "The committee has made the best selection for the competition."
           },
           "usage_note": "Used when referring to the specific items or collection that has been chosen."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "8DD00D222C2C23A9A63594F9B0",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "9f2f913887c2cb4474752dc80d896fbd4afe0797cf9aca57f89029eb4c463667",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:52:32.365Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:selection#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/selection",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "selection",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the act or process of choosing someone or something",
+            "formal_hindi": {
+              "devanagari": "चयन",
+              "transliteration_simple": "chayan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "चुनाव",
+                "transliteration_simple": "chunav",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "इंतखाब",
+                "roman": "intakhaab",
+                "kind": "everyday",
+                "note": "Common in Urdu-influenced Hindi, especially in speech."
+              },
+              {
+                "devanagari": "सिलेक्शन",
+                "roman": "selection",
+                "kind": "english_loan",
+                "note": "Widely used in informal and urban contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "समिति ने नए सदस्यों का चयन सर्वसम्मति से किया।",
+              "hindi_transliteration_simple": "samiti ne naye sadyon ka chayan sarvasammati se kiya.",
+              "english": "The committee made the selection of new members unanimously."
+            },
+            "usage_note": "Standard term for the act of choosing; common in formal and everyday contexts."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a thing or set of things that has been chosen",
+            "formal_hindi": {
+              "devanagari": "चयनित वस्तु",
+              "transliteration_simple": "chayanit vastu",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "चुनी हुई चीज़",
+                "roman": "chuni hui cheez",
+                "kind": "everyday",
+                "note": "Colloquial way to refer to a selected item."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "प्रदर्शनी में चयनित वस्तुओं को विशेष स्थान दिया गया।",
+              "hindi_transliteration_simple": "pradarshani mein chayanit vastuon ko vishesh sthan diya gaya.",
+              "english": "The selected items were given a special place in the exhibition."
+            },
+            "usage_note": "Used when referring to the specific items or collection that has been chosen."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

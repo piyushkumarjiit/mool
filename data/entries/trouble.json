@@ -7,19 +7,21 @@
   "freq_rank": 1661,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "C3978DEDF70F148B4876AFF811",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "54b1185313353fdc68612ee2a2fc831545d401d45aca6b488533b415b2eea780",
+    "revision_id": "828E1B33F3D273F70C8475D240",
+    "revision_number": 2,
+    "parent_revision_id": "C3978DEDF70F148B4876AFF811",
+    "content_sha256": "e2ebf31ec07f3404020bcf5d52c7f721d3035c9df46e449484f7a64d57176b15",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:41:23.901Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/trouble",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:trouble#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,19 +54,19 @@
           "pos": "noun",
           "english_gloss": "a problem or difficult situation that causes worry or distress",
           "formal_hindi": {
-            "devanagari": "मुसीबत",
-            "transliteration_simple": "musibat",
+            "devanagari": "उलझन",
+            "transliteration_simple": "ulajhan",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "परेशानी",
-              "transliteration_simple": "pareshani",
+              "devanagari": "समस्या",
+              "transliteration_simple": "samasya",
               "gender": "f"
             },
             {
-              "devanagari": "उलझन",
-              "transliteration_simple": "ulajhan",
+              "devanagari": "गुत्थी",
+              "transliteration_simple": "gutthi",
               "gender": "f"
             }
           ],
@@ -70,12 +82,24 @@
               "roman": "trouble",
               "kind": "english_loan",
               "note": "Used informally in urban speech."
+            },
+            {
+              "devanagari": "मुसीबत",
+              "roman": "musibat",
+              "kind": "everyday",
+              "note": "Perso-Arabic everyday word for trouble"
+            },
+            {
+              "devanagari": "परेशानी",
+              "roman": "pareshani",
+              "kind": "everyday",
+              "note": "Perso-Arabic everyday word for bother"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसे नौकरी में बहुत मुसीबत का सामना करना पड़ा।",
-            "hindi_transliteration_simple": "use naukari mein bahut musibat ka saamna karna pada.",
-            "english": "He faced a lot of trouble at work."
+            "hindi_devanagari": "इस कठिन समय में उसके मन में गहरी उलझन है।",
+            "hindi_transliteration_simple": "is kathin samay mein uske man mein gahri ulajhan hai.",
+            "english": "In this difficult time, there is deep trouble in his mind."
           },
           "usage_note": "Standard formal term for a difficult situation; परेशानी is also very common."
         },
@@ -112,9 +136,118 @@
           "usage_note": "चिंता is the everyday formal word for worry; व्याकुलता is more literary."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "C3978DEDF70F148B4876AFF811",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "54b1185313353fdc68612ee2a2fc831545d401d45aca6b488533b415b2eea780",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:41:23.901Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/trouble",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "trouble",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a problem or difficult situation that causes worry or distress",
+            "formal_hindi": {
+              "devanagari": "मुसीबत",
+              "transliteration_simple": "musibat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "परेशानी",
+                "transliteration_simple": "pareshani",
+                "gender": "f"
+              },
+              {
+                "devanagari": "उलझन",
+                "transliteration_simple": "ulajhan",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "दिक्कत",
+                "roman": "dikkat",
+                "kind": "everyday",
+                "note": "Very common in everyday conversation for a minor problem."
+              },
+              {
+                "devanagari": "ट्रबल",
+                "roman": "trouble",
+                "kind": "english_loan",
+                "note": "Used informally in urban speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसे नौकरी में बहुत मुसीबत का सामना करना पड़ा।",
+              "hindi_transliteration_simple": "use naukari mein bahut musibat ka saamna karna pada.",
+              "english": "He faced a lot of trouble at work."
+            },
+            "usage_note": "Standard formal term for a difficult situation; परेशानी is also very common."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a state of mental unease or worry",
+            "formal_hindi": {
+              "devanagari": "चिंता",
+              "transliteration_simple": "chinta",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "व्याकुलता",
+                "transliteration_simple": "vyakulta",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "टेंशन",
+                "roman": "tension",
+                "kind": "english_loan",
+                "note": "Colloquial for stress or worry."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "परीक्षा के परिणाम की चिंता ने उसे सोने नहीं दिया।",
+              "hindi_transliteration_simple": "pariksha ke parinaam ki chinta ne use sone nahin diya.",
+              "english": "Worry about the exam results kept him from sleeping."
+            },
+            "usage_note": "चिंता is the everyday formal word for worry; व्याकुलता is more literary."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

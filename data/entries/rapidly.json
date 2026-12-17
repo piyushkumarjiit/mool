@@ -7,19 +7,21 @@
   "freq_rank": 3964,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "3E46D9B7D162A44053B755C28A",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "10b34a60f493d21df65c57530ddc6101e1a9080bef93a35882a410d94b38a795",
+    "revision_id": "F3846D0028FF104FA6CE311E31",
+    "revision_number": 2,
+    "parent_revision_id": "3E46D9B7D162A44053B755C28A",
+    "content_sha256": "6e87b9269109d30155ea66d0edc62c8dcf650017bd430affa66d1283b4ef6bcf",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:20:23.741Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/rapidly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,47 +49,130 @@
           "pos": "adverb",
           "english_gloss": "at a fast speed; in a quick manner",
           "formal_hindi": {
-            "devanagari": "त्वरित गति से",
-            "transliteration_simple": "tvarit gati se",
+            "devanagari": "शीघ्रता से",
+            "transliteration_simple": "shighrata se",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "शीघ्रता से",
-              "transliteration_simple": "shighrata se",
+              "devanagari": "त्वरित गति से",
+              "transliteration_simple": "tvarit gati se",
               "gender": null
             },
             {
-              "devanagari": "तेज़ी से",
-              "transliteration_simple": "tezi se",
+              "devanagari": "अतिशीघ्र",
+              "transliteration_simple": "atishighra",
               "gender": null
             }
           ],
           "also_heard": [
             {
-              "devanagari": "जल्दी से",
-              "roman": "jaldi se",
-              "kind": "everyday",
-              "note": "The most common spoken way to say 'quickly' in everyday conversation."
-            },
-            {
               "devanagari": "फटाफट",
               "roman": "phataphat",
               "kind": "everyday",
               "note": "Colloquial, often used for doing something briskly or without delay."
+            },
+            {
+              "devanagari": "तेज़ी से",
+              "roman": "tezi se",
+              "kind": "everyday",
+              "note": "everyday 'fast' (tez is Persian-derived)"
+            },
+            {
+              "devanagari": "जल्दी से",
+              "roman": "jaldi se",
+              "kind": "everyday",
+              "note": "common everyday 'quickly'"
             }
           ],
           "example": {
-            "hindi_devanagari": "बारिश के बाद नदी का जलस्तर त्वरित गति से बढ़ने लगा।",
-            "hindi_transliteration_simple": "barish ke baad nadi ka jalastar tvarit gati se badhne laga.",
-            "english": "After the rain, the river's water level began to rise rapidly."
+            "hindi_devanagari": "वह शीघ्रता से अपने गंतव्य की ओर बढ़ा।",
+            "hindi_transliteration_simple": "vah shighrata se apne gantavya ki or badha.",
+            "english": "He moved rapidly toward his destination."
           },
           "usage_note": "Used for describing fast movement, change, or action; common in formal writing and news."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "3E46D9B7D162A44053B755C28A",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "10b34a60f493d21df65c57530ddc6101e1a9080bef93a35882a410d94b38a795",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:20:23.741Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/rapidly",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "rapidly",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "at a fast speed; in a quick manner",
+            "formal_hindi": {
+              "devanagari": "त्वरित गति से",
+              "transliteration_simple": "tvarit gati se",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "शीघ्रता से",
+                "transliteration_simple": "shighrata se",
+                "gender": null
+              },
+              {
+                "devanagari": "तेज़ी से",
+                "transliteration_simple": "tezi se",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "जल्दी से",
+                "roman": "jaldi se",
+                "kind": "everyday",
+                "note": "The most common spoken way to say 'quickly' in everyday conversation."
+              },
+              {
+                "devanagari": "फटाफट",
+                "roman": "phataphat",
+                "kind": "everyday",
+                "note": "Colloquial, often used for doing something briskly or without delay."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बारिश के बाद नदी का जलस्तर त्वरित गति से बढ़ने लगा।",
+              "hindi_transliteration_simple": "barish ke baad nadi ka jalastar tvarit gati se badhne laga.",
+              "english": "After the rain, the river's water level began to rise rapidly."
+            },
+            "usage_note": "Used for describing fast movement, change, or action; common in formal writing and news."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

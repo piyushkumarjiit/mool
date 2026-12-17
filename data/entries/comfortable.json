@@ -7,19 +7,21 @@
   "freq_rank": 2140,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "B67613DD9B69D52C822DF31D1C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "d43737980bfa5d4cb73a2eeea2cdd1de31b928c8e2afd535147fa93421f40940",
+    "revision_id": "302256830389D704370B3B0CB2",
+    "revision_number": 2,
+    "parent_revision_id": "B67613DD9B69D52C822DF31D1C",
+    "content_sha256": "df39837aee911ddfaf4662c8e543d8eaa5875023760f6e315e65dbfd188829f1",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:49:16.688Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/comfortable",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:comfortable#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,8 +54,8 @@
           "pos": "adjective",
           "english_gloss": "giving physical ease and relaxation",
           "formal_hindi": {
-            "devanagari": "आरामदायक",
-            "transliteration_simple": "aaramdayak",
+            "devanagari": "सुखद",
+            "transliteration_simple": "sukhad",
             "gender": null
           },
           "alt_formal_hindi": [
@@ -59,12 +71,18 @@
               "roman": "comfortable",
               "kind": "english_loan",
               "note": "Common in urban speech, especially for clothes and furniture."
+            },
+            {
+              "devanagari": "आरामदायक",
+              "roman": "aaramdayak",
+              "kind": "everyday",
+              "note": "Persian-origin aaram + dayak; common but not native-rooted"
             }
           ],
           "example": {
-            "hindi_devanagari": "यह कुर्सी बहुत आरामदायक है।",
-            "hindi_transliteration_simple": "yah kursi bahut aaramdayak hai.",
-            "english": "This chair is very comfortable."
+            "hindi_devanagari": "इस कुर्सी पर बैठना अत्यंत सुखद है।",
+            "hindi_transliteration_simple": "is kursi par baithna atyant sukhad hai.",
+            "english": "Sitting on this chair is extremely comfortable."
           },
           "usage_note": "Standard adjective for things that provide physical ease, such as furniture, clothing, or beds."
         },
@@ -101,9 +119,107 @@
           "usage_note": "Used for a person's relaxed state or ease in a situation; सहज is the most natural formal choice."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "B67613DD9B69D52C822DF31D1C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "d43737980bfa5d4cb73a2eeea2cdd1de31b928c8e2afd535147fa93421f40940",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:49:16.688Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/comfortable",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "comfortable",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "giving physical ease and relaxation",
+            "formal_hindi": {
+              "devanagari": "आरामदायक",
+              "transliteration_simple": "aaramdayak",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सुविधाजनक",
+                "transliteration_simple": "suvidhajanak",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कम्फर्टेबल",
+                "roman": "comfortable",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for clothes and furniture."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह कुर्सी बहुत आरामदायक है।",
+              "hindi_transliteration_simple": "yah kursi bahut aaramdayak hai.",
+              "english": "This chair is very comfortable."
+            },
+            "usage_note": "Standard adjective for things that provide physical ease, such as furniture, clothing, or beds."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "feeling at ease and free from worry",
+            "formal_hindi": {
+              "devanagari": "सहज",
+              "transliteration_simple": "sahaj",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "निश्चिंत",
+                "transliteration_simple": "nishchint",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "आराम से",
+                "roman": "aaram se",
+                "kind": "everyday",
+                "note": "Used adverbially in speech for feeling relaxed."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "नई जगह पर वह जल्दी सहज हो गया।",
+              "hindi_transliteration_simple": "nayi jagah par vah jaldi sahaj ho gaya.",
+              "english": "He soon became comfortable in the new place."
+            },
+            "usage_note": "Used for a person's relaxed state or ease in a situation; सहज is the most natural formal choice."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

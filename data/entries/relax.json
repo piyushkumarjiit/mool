@@ -7,19 +7,21 @@
   "freq_rank": 4321,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "F34648FA0D6B353FF11B639B37",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "a262712bb539f5616f4a76b4d835fb54f5025479dd22f8fd451d37023738d39a",
+    "revision_id": "B78429A28B9698AF8807CDD349",
+    "revision_number": 2,
+    "parent_revision_id": "F34648FA0D6B353FF11B639B37",
+    "content_sha256": "ee63ab66b8d91eb489622948e1ee97d10b2502d22c8cba55c340e6eeb5527e7f",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:27:48.669Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/relax",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:relax#s1,s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,19 @@
           "pos": "verb",
           "english_gloss": "to become less tense or to rest and calm down",
           "formal_hindi": {
-            "devanagari": "आराम करना",
-            "transliteration_simple": "aaram karna",
+            "devanagari": "विश्राम करना",
+            "transliteration_simple": "vishram karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
               "devanagari": "शिथिल होना",
               "transliteration_simple": "shithil hona",
+              "gender": null
+            },
+            {
+              "devanagari": "आराम करना",
+              "transliteration_simple": "aaram karna",
               "gender": null
             }
           ],
@@ -68,9 +85,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "काम के बाद थोड़ा आराम करना ज़रूरी है।",
-            "hindi_transliteration_simple": "kaam ke baad thoda aaram karna zaroori hai.",
-            "english": "It is important to relax a little after work."
+            "hindi_devanagari": "परिश्रम के पश्चात् उसने कुछ क्षण विश्राम किया।",
+            "hindi_transliteration_simple": "parishram ke pashchat usne kuchh kshan vishram kiya.",
+            "english": "After the labor he rested for a few moments."
           },
           "usage_note": "Used for resting the body or calming the mind; the loan phrase is common in informal speech."
         },
@@ -80,14 +97,14 @@
           "pos": "verb",
           "english_gloss": "to make something less tight or loose",
           "formal_hindi": {
-            "devanagari": "ढीला करना",
-            "transliteration_simple": "dheela karna",
+            "devanagari": "शिथिल करना",
+            "transliteration_simple": "shithil karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "शिथिल करना",
-              "transliteration_simple": "shithil karna",
+              "devanagari": "ढीला करना",
+              "transliteration_simple": "dheela karna",
               "gender": null
             }
           ],
@@ -100,16 +117,120 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने अपनी पकड़ ढीली कर दी।",
-            "hindi_transliteration_simple": "usne apni pakad dheela kar di.",
-            "english": "He relaxed his grip."
+            "hindi_devanagari": "उसने अपनी कमर की पट्टी को शिथिल किया।",
+            "hindi_transliteration_simple": "usne apni kamar ki patti ko shithil kiya.",
+            "english": "He loosened the belt around his waist."
           },
           "usage_note": "Used for loosening a grip, knot, clothing, or tension."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "F34648FA0D6B353FF11B639B37",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "a262712bb539f5616f4a76b4d835fb54f5025479dd22f8fd451d37023738d39a",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:27:48.669Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/relax",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "relax",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to become less tense or to rest and calm down",
+            "formal_hindi": {
+              "devanagari": "आराम करना",
+              "transliteration_simple": "aaram karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "शिथिल होना",
+                "transliteration_simple": "shithil hona",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रिलैक्स करना",
+                "roman": "relax karna",
+                "kind": "english_loan",
+                "note": "Very common in casual urban speech."
+              },
+              {
+                "devanagari": "सुस्ताना",
+                "roman": "sustana",
+                "kind": "everyday",
+                "note": "Everyday word for resting or taking it easy."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "काम के बाद थोड़ा आराम करना ज़रूरी है।",
+              "hindi_transliteration_simple": "kaam ke baad thoda aaram karna zaroori hai.",
+              "english": "It is important to relax a little after work."
+            },
+            "usage_note": "Used for resting the body or calming the mind; the loan phrase is common in informal speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to make something less tight or loose",
+            "formal_hindi": {
+              "devanagari": "ढीला करना",
+              "transliteration_simple": "dheela karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "शिथिल करना",
+                "transliteration_simple": "shithil karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "खोलना",
+                "roman": "kholna",
+                "kind": "everyday",
+                "note": "Common when loosening a knot, belt, or grip."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपनी पकड़ ढीली कर दी।",
+              "hindi_transliteration_simple": "usne apni pakad dheela kar di.",
+              "english": "He relaxed his grip."
+            },
+            "usage_note": "Used for loosening a grip, knot, clothing, or tension."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

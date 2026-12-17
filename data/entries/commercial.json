@@ -7,19 +7,21 @@
   "freq_rank": 1227,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "796E2E6FECB2F43127042F911F",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "6e6890ace94cb303839ed25f21cf798d2db88a65bacb866cb944aeb035bd6309",
+    "revision_id": "A4FD7EA87B0260CC6800F87266",
+    "revision_number": 2,
+    "parent_revision_id": "796E2E6FECB2F43127042F911F",
+    "content_sha256": "264e12acbe6fd3511fbc031dffaa2e1d5d18633d6886dda1d3687e01ab3ddb89",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:12:48.118Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/commercial",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:commercial#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,19 @@
           "pos": "adjective",
           "english_gloss": "relating to commerce, trade, or business",
           "formal_hindi": {
-            "devanagari": "व्यावसायिक",
-            "transliteration_simple": "vyavsayik",
+            "devanagari": "वाणिज्यिक",
+            "transliteration_simple": "vaanijyik",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "वाणिज्यिक",
-              "transliteration_simple": "vanijyik",
+              "devanagari": "व्यावसायिक",
+              "transliteration_simple": "vyaavsaayik",
+              "gender": null
+            },
+            {
+              "devanagari": "व्यापारिक",
+              "transliteration_simple": "vyaapaarik",
               "gender": null
             }
           ],
@@ -58,13 +75,13 @@
               "devanagari": "कमर्शियल",
               "roman": "commercial",
               "kind": "english_loan",
-              "note": "Commonly used in business and media contexts."
+              "note": "English loan used in everyday speech"
             }
           ],
           "example": {
-            "hindi_devanagari": "शहर के व्यावसायिक क्षेत्र में नई दुकानें खुली हैं।",
-            "hindi_transliteration_simple": "shahar ke vyavsayik kshetra mein nayi dukaanein khuli hain.",
-            "english": "New shops have opened in the commercial area of the city."
+            "hindi_devanagari": "इस नगर में वाणिज्यिक गतिविधियाँ प्रतिदिन बढ़ रही हैं।",
+            "hindi_transliteration_simple": "is nagar mein vanijyik gatividhiyan pratidin badh rahi hain.",
+            "english": "Commercial activities are increasing every day in this city."
           },
           "usage_note": "Used as an adjective for business, trade, or profit-oriented activities."
         },
@@ -107,9 +124,113 @@
           "usage_note": "In Hindi, the general word for an advertisement is used for a broadcast commercial; the English loan is common in media contexts."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "796E2E6FECB2F43127042F911F",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "6e6890ace94cb303839ed25f21cf798d2db88a65bacb866cb944aeb035bd6309",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:12:48.118Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/commercial",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "commercial",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "relating to commerce, trade, or business",
+            "formal_hindi": {
+              "devanagari": "व्यावसायिक",
+              "transliteration_simple": "vyavsayik",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वाणिज्यिक",
+                "transliteration_simple": "vanijyik",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कमर्शियल",
+                "roman": "commercial",
+                "kind": "english_loan",
+                "note": "Commonly used in business and media contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "शहर के व्यावसायिक क्षेत्र में नई दुकानें खुली हैं।",
+              "hindi_transliteration_simple": "shahar ke vyavsayik kshetra mein nayi dukaanein khuli hain.",
+              "english": "New shops have opened in the commercial area of the city."
+            },
+            "usage_note": "Used as an adjective for business, trade, or profit-oriented activities."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a paid advertisement broadcast on radio or television",
+            "formal_hindi": {
+              "devanagari": "विज्ञापन",
+              "transliteration_simple": "vigyapan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "इश्तिहार",
+                "transliteration_simple": "ishtihaar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कमर्शियल",
+                "roman": "commercial",
+                "kind": "english_loan",
+                "note": "Common in media and advertising talk."
+              },
+              {
+                "devanagari": "जाहिरात",
+                "roman": "jaahiraat",
+                "kind": "everyday",
+                "note": "Everyday spoken word for an ad, especially in broadcast contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "टीवी पर नया विज्ञापन बहुत लोकप्रिय हो गया।",
+              "hindi_transliteration_simple": "tv par naya vigyapan bahut lokpriya ho gaya.",
+              "english": "The new commercial on TV became very popular."
+            },
+            "usage_note": "In Hindi, the general word for an advertisement is used for a broadcast commercial; the English loan is common in media contexts."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

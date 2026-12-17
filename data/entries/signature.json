@@ -7,19 +7,21 @@
   "freq_rank": 4627,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "8710190E2B0893A106FDEB53C7",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "bb856278845f5f05c2e879564893f8ce5cca0536386aa6f9ebcc46febd0b15d5",
+    "revision_id": "48866783C6FC1E24DCA6ED9D6A",
+    "revision_number": 2,
+    "parent_revision_id": "8710190E2B0893A106FDEB53C7",
+    "content_sha256": "91781ab2f226cb92c0a1c6792328a314e5218bc3f838c4851b8e7705fd463bf3",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:48:34.751Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:signature#s1",
+        "source_ref": "iitb-hwn:signature#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/signature",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,30 +92,139 @@
           "pos": "noun",
           "english_gloss": "the act of signing one's name",
           "formal_hindi": {
-            "devanagari": "हस्ताक्षरण",
-            "transliteration_simple": "hastaksharan",
+            "devanagari": "हस्ताक्षर",
+            "transliteration_simple": "hastakshar",
             "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "हस्ताक्षरण",
+              "transliteration_simple": "hastaksharan",
+              "gender": "m"
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "साइन करना",
               "roman": "sign karna",
               "kind": "english_loan",
-              "note": "Common spoken phrase for the act of signing."
+              "note": "everyday English-loan phrase for signing"
             }
           ],
           "example": {
-            "hindi_devanagari": "अनुबंध पर हस्ताक्षरण के बाद ही वह लागू होगा।",
-            "hindi_transliteration_simple": "anubandh par hastaksharan ke baad hi vah lagu hoga.",
-            "english": "The contract will take effect only after the act of signing."
+            "hindi_devanagari": "इस पत्र पर हस्ताक्षर करने के बाद ही वह प्रभावी होगा।",
+            "hindi_transliteration_simple": "is patra par hastakshar karne ke baad hi vah prabhavi hoga.",
+            "english": "This letter will become effective only after the act of signing it."
           },
           "usage_note": "Used when referring to the action of signing rather than the written mark itself."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "8710190E2B0893A106FDEB53C7",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "bb856278845f5f05c2e879564893f8ce5cca0536386aa6f9ebcc46febd0b15d5",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:48:34.751Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:signature#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/signature",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "signature",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person's name written by that person, used as identification or to show approval",
+            "formal_hindi": {
+              "devanagari": "हस्ताक्षर",
+              "transliteration_simple": "hastakshar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दस्तख़त",
+                "transliteration_simple": "dastakhat",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "साइन",
+                "roman": "sign",
+                "kind": "english_loan",
+                "note": "Common in informal speech, especially for signing a form or register."
+              },
+              {
+                "devanagari": "सही",
+                "roman": "sahi",
+                "kind": "everyday",
+                "note": "Everyday word for a signature, often used for signing documents."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कृपया इस पत्र पर अपना हस्ताक्षर करें।",
+              "hindi_transliteration_simple": "kripya is patra par apna hastakshar karen.",
+              "english": "Please put your signature on this letter."
+            },
+            "usage_note": "The standard formal term for a handwritten name used for identification or approval."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the act of signing one's name",
+            "formal_hindi": {
+              "devanagari": "हस्ताक्षरण",
+              "transliteration_simple": "hastaksharan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "साइन करना",
+                "roman": "sign karna",
+                "kind": "english_loan",
+                "note": "Common spoken phrase for the act of signing."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "अनुबंध पर हस्ताक्षरण के बाद ही वह लागू होगा।",
+              "hindi_transliteration_simple": "anubandh par hastaksharan ke baad hi vah lagu hoga.",
+              "english": "The contract will take effect only after the act of signing."
+            },
+            "usage_note": "Used when referring to the action of signing rather than the written mark itself."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

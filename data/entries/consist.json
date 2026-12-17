@@ -7,19 +7,21 @@
   "freq_rank": 3609,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "1236426A9F6B3C8F33CF3FA895",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "ddda2f9ed74286b5f728ea4c1c605e7a147bf5e3798badccfed47c8b4c60fcd2",
+    "revision_id": "F7415CA039F934F98D3D690DCE",
+    "revision_number": 2,
+    "parent_revision_id": "1236426A9F6B3C8F33CF3FA895",
+    "content_sha256": "70ae04c71d8c737c17328d4822f596ca13d6a77d61001c1b9cfe4bcb667943c0",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:13:53.595Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/consist",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -73,14 +80,14 @@
           "pos": "verb",
           "english_gloss": "to be compatible or in agreement with something",
           "formal_hindi": {
-            "devanagari": "मेल खाना",
-            "transliteration_simple": "mel khana",
+            "devanagari": "अनुरूप होना",
+            "transliteration_simple": "anuroop hona",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अनुरूप होना",
-              "transliteration_simple": "anuroop hona",
+              "devanagari": "मेल खाना",
+              "transliteration_simple": "mel khana",
               "gender": null
             }
           ],
@@ -93,16 +100,113 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसका व्यवहार उसके वचन से मेल खाता है।",
-            "hindi_transliteration_simple": "uska vyavhaar uske vachan se mel khata hai.",
-            "english": "His behavior is consistent with his words."
+            "hindi_devanagari": "उसका व्यवहार उसके वचनों के अनुरूप होता है।",
+            "hindi_transliteration_simple": "uska vyavhar uske vachnon ke anurup hota hai.",
+            "english": "His conduct is in agreement with his words."
           },
           "usage_note": "Often used in the phrase 'consist with' to mean agree or fit."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "1236426A9F6B3C8F33CF3FA895",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "ddda2f9ed74286b5f728ea4c1c605e7a147bf5e3798badccfed47c8b4c60fcd2",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:13:53.595Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:consist#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/consist",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "consist",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to be made up of or have as parts",
+            "formal_hindi": {
+              "devanagari": "बना होना",
+              "transliteration_simple": "bana hona",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "में होना",
+                "roman": "mein hona",
+                "kind": "everyday",
+                "note": "Common spoken phrasing for 'to be made up of'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस भोजन में दाल, चावल और सब्जी शामिल हैं।",
+              "hindi_transliteration_simple": "is bhojan mein daal, chaawal aur sabzi shaamil hain.",
+              "english": "This meal consists of lentils, rice, and vegetables."
+            },
+            "usage_note": "Used for describing the parts or ingredients that make up something."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to be compatible or in agreement with something",
+            "formal_hindi": {
+              "devanagari": "मेल खाना",
+              "transliteration_simple": "mel khana",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अनुरूप होना",
+                "transliteration_simple": "anuroop hona",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "जमना",
+                "roman": "jamna",
+                "kind": "everyday",
+                "note": "Colloquial for things fitting or agreeing well together."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसका व्यवहार उसके वचन से मेल खाता है।",
+              "hindi_transliteration_simple": "uska vyavhaar uske vachan se mel khata hai.",
+              "english": "His behavior is consistent with his words."
+            },
+            "usage_note": "Often used in the phrase 'consist with' to mean agree or fit."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

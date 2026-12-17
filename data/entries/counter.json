@@ -7,19 +7,21 @@
   "freq_rank": 2605,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "F9D53CB7CC73AFFFA92D9517BE",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "b2493daa5f12a006c63e848e16682a2577d491defe2b18f3e6fbaf5e15fa1b82",
+    "revision_id": "9C98285363B19531542C372868",
+    "revision_number": 2,
+    "parent_revision_id": "F9D53CB7CC73AFFFA92D9517BE",
+    "content_sha256": "62771e9a52a4766447585cbd5dfa1071b935963c6a2f5883a2c629a019f3b774",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1, s2, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:57:05.058Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/counter",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:counter#s3",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,16 +54,23 @@
           "pos": "noun",
           "english_gloss": "a long flat surface in a shop or bank where customers are served",
           "formal_hindi": {
-            "devanagari": "काउंटर",
-            "transliteration_simple": "kauntar",
+            "devanagari": "प्रतिपालन पटल",
+            "transliteration_simple": "pratipalan patal",
             "gender": "m"
           },
           "alt_formal_hindi": [],
-          "also_heard": [],
+          "also_heard": [
+            {
+              "devanagari": "काउंटर",
+              "roman": "kauntar",
+              "kind": "english_loan",
+              "note": "everyday English loan for the shop/bank desk"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "ग्राहक ने काउंटर पर बिल का भुगतान किया।",
-            "hindi_transliteration_simple": "grahak ne kauntar par bil ka bhugtan kiya.",
-            "english": "The customer paid the bill at the counter."
+            "hindi_devanagari": "बैंक में ग्राहकों की सेवा के लिए एक लंबा प्रतिपालन पटल बना हुआ है।",
+            "hindi_transliteration_simple": "bank mein grahakon ki seva ke liye ek lamba pratipalan patal bana hua hai.",
+            "english": "A long service counter has been set up in the bank for serving customers."
           },
           "usage_note": "Naturalized loanword; the standard everyday term for a service counter."
         },
@@ -61,15 +80,15 @@
           "pos": "noun",
           "english_gloss": "a small disc or token used for counting or in games",
           "formal_hindi": {
-            "devanagari": "गिनती का टोकन",
-            "transliteration_simple": "ginti ka token",
+            "devanagari": "गिनती का सिक्का",
+            "transliteration_simple": "ginti ka sikka",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "गिनती का सिक्का",
-              "transliteration_simple": "ginti ka sikka",
-              "gender": "m"
+              "devanagari": "गणना मुद्रा",
+              "transliteration_simple": "ganana mudra",
+              "gender": "f"
             }
           ],
           "also_heard": [
@@ -78,12 +97,18 @@
               "roman": "kauntar",
               "kind": "english_loan",
               "note": "Common in board games and counting contexts."
+            },
+            {
+              "devanagari": "टोकन",
+              "roman": "token",
+              "kind": "english_loan",
+              "note": "English loan for a token"
             }
           ],
           "example": {
-            "hindi_devanagari": "खेल में हर खिलाड़ी को दस गिनती के टोकन मिले।",
-            "hindi_transliteration_simple": "khel mein har khiladi ko das ginti ke token mile.",
-            "english": "Each player received ten counting tokens in the game."
+            "hindi_devanagari": "बच्चों ने खेल में गिनती का सिक्का उठाकर अपने अंक बढ़ाए।",
+            "hindi_transliteration_simple": "bachchon ne khel mein ginti ka sikka uthakar apne ank badhaye.",
+            "english": "The children picked up the counting token in the game and increased their score."
           },
           "usage_note": "Used for a physical marker or token in games and counting."
         },
@@ -93,11 +118,16 @@
           "pos": "noun",
           "english_gloss": "a device or mechanism that counts revolutions or pulses",
           "formal_hindi": {
-            "devanagari": "गणक",
-            "transliteration_simple": "ganak",
+            "devanagari": "गणित्र",
+            "transliteration_simple": "ganitra",
             "gender": "m"
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "गणक",
+              "transliteration_simple": "ganak",
+              "gender": "m"
+            },
             {
               "devanagari": "गणना यंत्र",
               "transliteration_simple": "ganana yantra",
@@ -113,16 +143,133 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "मशीन में लगा गणक प्रत्येक चक्कर की गिनती करता है।",
-            "hindi_transliteration_simple": "mashin mein laga ganak pratyek chakkar ki ginti karta hai.",
-            "english": "The counter attached to the machine counts each revolution."
+            "hindi_devanagari": "इस यंत्र में लगा गणित्र प्रत्येक चक्कर की गणना करता है।",
+            "hindi_transliteration_simple": "is yantra mein laga ganitra pratyek chakkar ki ganana karta hai.",
+            "english": "The counter fitted in this machine counts every revolution."
           },
           "usage_note": "Standard term for a counting device or mechanical counter."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "F9D53CB7CC73AFFFA92D9517BE",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "b2493daa5f12a006c63e848e16682a2577d491defe2b18f3e6fbaf5e15fa1b82",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:57:05.058Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/counter",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "counter",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a long flat surface in a shop or bank where customers are served",
+            "formal_hindi": {
+              "devanagari": "काउंटर",
+              "transliteration_simple": "kauntar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "ग्राहक ने काउंटर पर बिल का भुगतान किया।",
+              "hindi_transliteration_simple": "grahak ne kauntar par bil ka bhugtan kiya.",
+              "english": "The customer paid the bill at the counter."
+            },
+            "usage_note": "Naturalized loanword; the standard everyday term for a service counter."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a small disc or token used for counting or in games",
+            "formal_hindi": {
+              "devanagari": "गिनती का टोकन",
+              "transliteration_simple": "ginti ka token",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "गिनती का सिक्का",
+                "transliteration_simple": "ginti ka sikka",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "काउंटर",
+                "roman": "kauntar",
+                "kind": "english_loan",
+                "note": "Common in board games and counting contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "खेल में हर खिलाड़ी को दस गिनती के टोकन मिले।",
+              "hindi_transliteration_simple": "khel mein har khiladi ko das ginti ke token mile.",
+              "english": "Each player received ten counting tokens in the game."
+            },
+            "usage_note": "Used for a physical marker or token in games and counting."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a device or mechanism that counts revolutions or pulses",
+            "formal_hindi": {
+              "devanagari": "गणक",
+              "transliteration_simple": "ganak",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "गणना यंत्र",
+                "transliteration_simple": "ganana yantra",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "काउंटर",
+                "roman": "kauntar",
+                "kind": "english_loan",
+                "note": "Common in technical and workshop settings."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मशीन में लगा गणक प्रत्येक चक्कर की गिनती करता है।",
+              "hindi_transliteration_simple": "mashin mein laga ganak pratyek chakkar ki ginti karta hai.",
+              "english": "The counter attached to the machine counts each revolution."
+            },
+            "usage_note": "Standard term for a counting device or mechanical counter."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

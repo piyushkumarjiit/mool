@@ -7,19 +7,21 @@
   "freq_rank": 1844,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "478CDD9426C1F25931A4FF028D",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "eb1abbb1bdfd2b4395b90fe5bffb5bd746c3369774aab008371527dcde993f48",
+    "revision_id": "0347449EB04B4C52FF7020BB51",
+    "revision_number": 2,
+    "parent_revision_id": "478CDD9426C1F25931A4FF028D",
+    "content_sha256": "18cc382742eb907cdd97456a44f17b0fc3db13ec253c5d1c1cd979973c3a6bcf",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:44:30.673Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/core",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -90,8 +97,8 @@
           "pos": "noun",
           "english_gloss": "the central inner part of a fruit, containing the seeds",
           "formal_hindi": {
-            "devanagari": "गूदा",
-            "transliteration_simple": "gooda",
+            "devanagari": "बीजकोष",
+            "transliteration_simple": "beejkosh",
             "gender": "m"
           },
           "alt_formal_hindi": [
@@ -103,23 +110,137 @@
           ],
           "also_heard": [
             {
-              "devanagari": "बीजकोष",
-              "roman": "beejkosh",
+              "devanagari": "गूदा",
+              "roman": "gooda",
               "kind": "everyday",
-              "note": "Used for the seed-bearing middle of a fruit."
+              "note": "pulp/flesh, not the seed-bearing core"
             }
           ],
           "example": {
-            "hindi_devanagari": "सेब का गूदा काटकर बीज निकाल दो।",
-            "hindi_transliteration_simple": "seb ka gooda kaatkar beej nikaal do.",
-            "english": "Cut out the core of the apple and remove the seeds."
+            "hindi_devanagari": "सेब को काटने पर उसके मध्य में बीजकोष स्पष्ट दिखाई दिया।",
+            "hindi_transliteration_simple": "seb ko katne par uske madhya mein beejkosh spasht dikhai diya.",
+            "english": "When the apple was cut, its core was clearly visible in the middle."
           },
           "usage_note": "Refers to the fleshy inner part of fruit around the seeds."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "478CDD9426C1F25931A4FF028D",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "eb1abbb1bdfd2b4395b90fe5bffb5bd746c3369774aab008371527dcde993f48",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:44:30.673Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:core#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/core",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "core",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the central or most important part of something",
+            "formal_hindi": {
+              "devanagari": "सार",
+              "transliteration_simple": "saar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "निचोड़",
+                "transliteration_simple": "nichod",
+                "gender": "m"
+              },
+              {
+                "devanagari": "निष्कर्ष",
+                "transliteration_simple": "nishkarsh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कोर",
+                "roman": "core",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for the main point."
+              },
+              {
+                "devanagari": "मूल",
+                "roman": "mool",
+                "kind": "everyday",
+                "note": "Everyday word for the root or basic part."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बात का सार यही है कि हमें समय पर पहुँचना है।",
+              "hindi_transliteration_simple": "baat ka saar yahi hai ki hamein samay par pahunchana hai.",
+              "english": "The core of the matter is simply that we must arrive on time."
+            },
+            "usage_note": "Standard formal term for the essential point of an argument or issue."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the central inner part of a fruit, containing the seeds",
+            "formal_hindi": {
+              "devanagari": "गूदा",
+              "transliteration_simple": "gooda",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मध्य भाग",
+                "transliteration_simple": "madhy bhaag",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बीजकोष",
+                "roman": "beejkosh",
+                "kind": "everyday",
+                "note": "Used for the seed-bearing middle of a fruit."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "सेब का गूदा काटकर बीज निकाल दो।",
+              "hindi_transliteration_simple": "seb ka gooda kaatkar beej nikaal do.",
+              "english": "Cut out the core of the apple and remove the seeds."
+            },
+            "usage_note": "Refers to the fleshy inner part of fruit around the seeds."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

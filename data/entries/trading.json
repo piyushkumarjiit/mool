@@ -7,19 +7,21 @@
   "freq_rank": 2317,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "70DF6E07920F02D115A0EF56A0",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "7404d4d2d3711358def6c83be8b3e3c757eafa78bfb8c1f3929225094068538e",
+    "revision_id": "E3C18F9C7B52FBCB0F1BAC2D6B",
+    "revision_number": 2,
+    "parent_revision_id": "70DF6E07920F02D115A0EF56A0",
+    "content_sha256": "f989dfa0eacb3f48d4e2d6f44577ec5bc52b0c3af6cf149e449ac8be625acdbd",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:51:54.788Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/trading",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:trading#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,30 +97,145 @@
           "pos": "noun",
           "english_gloss": "the buying and selling of shares or securities in markets",
           "formal_hindi": {
-            "devanagari": "शेयर व्यापार",
-            "transliteration_simple": "sheyar vyaapaar",
+            "devanagari": "विनिमय व्यापार",
+            "transliteration_simple": "vinimay vyaapaar",
             "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "विनिमय लेन-देन",
+              "transliteration_simple": "vinimay len-den",
+              "gender": "m"
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "ट्रेडिंग",
               "roman": "trading",
               "kind": "english_loan",
               "note": "Standard in financial news and market talk."
+            },
+            {
+              "devanagari": "शेयर व्यापार",
+              "roman": "sheyar vyaapaar",
+              "kind": "english_loan",
+              "note": "Uses English loan 'share' with व्यापार"
             }
           ],
           "example": {
-            "hindi_devanagari": "शेयर बाज़ार में व्यापार जोखिम भरा होता है।",
-            "hindi_transliteration_simple": "sheyar bazaar mein vyaapaar jokhim bhara hota hai.",
-            "english": "Trading in the stock market carries risk."
+            "hindi_devanagari": "बाजार में विनिमय व्यापार के कारण शेयरों की कीमतों में उतार-चढ़ाव आता है।",
+            "hindi_transliteration_simple": "bazaar mein vinimay vyapaar ke kaaran shayaron ki keematon mein utaar-chadhaav aata hai.",
+            "english": "Fluctuations in share prices occur in the market due to the trading of securities."
           },
           "usage_note": "Used for market or share trading; the loanword is often preferred in finance contexts."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "70DF6E07920F02D115A0EF56A0",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "7404d4d2d3711358def6c83be8b3e3c757eafa78bfb8c1f3929225094068538e",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:51:54.788Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/trading",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "trading",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the activity of buying and selling goods or shares",
+            "formal_hindi": {
+              "devanagari": "व्यापार",
+              "transliteration_simple": "vyaapaar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वाणिज्य",
+                "transliteration_simple": "vaanijya",
+                "gender": "m"
+              },
+              {
+                "devanagari": "तिजारत",
+                "transliteration_simple": "tijaarat",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ट्रेडिंग",
+                "roman": "trading",
+                "kind": "english_loan",
+                "note": "Very common in stock-market and business talk."
+              },
+              {
+                "devanagari": "खरीद-फरोख्त",
+                "roman": "khareed-farokht",
+                "kind": "everyday",
+                "note": "Everyday phrase for buying and selling."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी कंपनी विदेशों में व्यापार करती है।",
+              "hindi_transliteration_simple": "uski company videshon mein vyaapaar karti hai.",
+              "english": "His company trades with foreign countries."
+            },
+            "usage_note": "The general everyday word for commerce and business activity."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the buying and selling of shares or securities in markets",
+            "formal_hindi": {
+              "devanagari": "शेयर व्यापार",
+              "transliteration_simple": "sheyar vyaapaar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "ट्रेडिंग",
+                "roman": "trading",
+                "kind": "english_loan",
+                "note": "Standard in financial news and market talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "शेयर बाज़ार में व्यापार जोखिम भरा होता है।",
+              "hindi_transliteration_simple": "sheyar bazaar mein vyaapaar jokhim bhara hota hai.",
+              "english": "Trading in the stock market carries risk."
+            },
+            "usage_note": "Used for market or share trading; the loanword is often preferred in finance contexts."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

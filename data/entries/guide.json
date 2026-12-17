@@ -7,19 +7,21 @@
   "freq_rank": 1782,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "27A2FE470D3230F61C54C8453A",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "d82f98abec7933116b3e5bee397e0484254139ceeb2ea63b549f7adc8da8bce4",
+    "revision_id": "4B243D71FC97AEFCD08BC37667",
+    "revision_number": 2,
+    "parent_revision_id": "27A2FE470D3230F61C54C8453A",
+    "content_sha256": "55ab92bf7b00e52f8c4639e3fff93d06debc130ba99e401fa4f99439c8d78cef",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:43:14.545Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/guide",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,14 +86,14 @@
           "pos": "noun",
           "english_gloss": "a book or document that gives information or instructions",
           "formal_hindi": {
-            "devanagari": "पुस्तिका",
-            "transliteration_simple": "pustika",
+            "devanagari": "निर्देशिका",
+            "transliteration_simple": "nirdeshika",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "निर्देशिका",
-              "transliteration_simple": "nirdeshika",
+              "devanagari": "पुस्तिका",
+              "transliteration_simple": "pustika",
               "gender": "f"
             }
           ],
@@ -99,9 +106,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "यात्रा पुस्तिका में हर स्थान का पता दिया गया है।",
-            "hindi_transliteration_simple": "yaatra pustika mein har sthaan ka pata diya gaya hai.",
-            "english": "The travel guide gives the address of every place."
+            "hindi_devanagari": "इस नगर की यात्रा के लिए एक विस्तृत निर्देशिका प्रकाशित की गई है।",
+            "hindi_transliteration_simple": "is nagar ki yatra ke liye ek vistrit nirdeshika prakashit ki gayi hai.",
+            "english": "A detailed guide has been published for travelling in this city."
           },
           "usage_note": "Used for a guidebook or instruction booklet."
         },
@@ -138,9 +145,144 @@
           "usage_note": "Verb form uses the noun मार्गदर्शन with करना."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "27A2FE470D3230F61C54C8453A",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "d82f98abec7933116b3e5bee397e0484254139ceeb2ea63b549f7adc8da8bce4",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:43:14.545Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:guide#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/guide",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "guide",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person who shows visitors around a place and explains things",
+            "formal_hindi": {
+              "devanagari": "मार्गदर्शक",
+              "transliteration_simple": "maargdarshak",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पथप्रदर्शक",
+                "transliteration_simple": "pathpradarshak",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गाइड",
+                "roman": "guide",
+                "kind": "english_loan",
+                "note": "Very common for a tour guide."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मार्गदर्शक ने हमें संग्रहालय की हर वस्तु के बारे में बताया।",
+              "hindi_transliteration_simple": "maargdarshak ne hamein sangrahalay ki har vastu ke baare mein bataya.",
+              "english": "The guide told us about every object in the museum."
+            },
+            "usage_note": "Standard term for a person who guides visitors."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a book or document that gives information or instructions",
+            "formal_hindi": {
+              "devanagari": "पुस्तिका",
+              "transliteration_simple": "pustika",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "निर्देशिका",
+                "transliteration_simple": "nirdeshika",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गाइड",
+                "roman": "guide",
+                "kind": "english_loan",
+                "note": "Common in titles like city guide or travel guide."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यात्रा पुस्तिका में हर स्थान का पता दिया गया है।",
+              "hindi_transliteration_simple": "yaatra pustika mein har sthaan ka pata diya gaya hai.",
+              "english": "The travel guide gives the address of every place."
+            },
+            "usage_note": "Used for a guidebook or instruction booklet."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to show the way or lead someone",
+            "formal_hindi": {
+              "devanagari": "मार्गदर्शन करना",
+              "transliteration_simple": "maargdarshan karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "राह दिखाना",
+                "transliteration_simple": "raah dikhana",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गाइड करना",
+                "roman": "guide karna",
+                "kind": "english_loan",
+                "note": "Common in spoken Hindi for leading a tour."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "शिक्षक ने विद्यार्थियों का मार्गदर्शन किया।",
+              "hindi_transliteration_simple": "shikshak ne vidyaarthiyon ka maargdarshan kiya.",
+              "english": "The teacher guided the students."
+            },
+            "usage_note": "Verb form uses the noun मार्गदर्शन with करना."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

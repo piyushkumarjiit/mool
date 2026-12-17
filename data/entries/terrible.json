@@ -7,19 +7,21 @@
   "freq_rank": 1970,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "223429369A3B3BAC9A86D4080D",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "8973634c1ea8477afa1ab3665d02144c9601ac589f1eb36b71566376ea1585e9",
+    "revision_id": "ED7F0BFB21CF5C19A179053C13",
+    "revision_number": 2,
+    "parent_revision_id": "223429369A3B3BAC9A86D4080D",
+    "content_sha256": "4d59e88b8cb42c83de664208f3c69bb7cfc781973bf987436a690cae2519f3ad",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:46:26.810Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/terrible",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:terrible#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,19 +54,14 @@
           "pos": "adjective",
           "english_gloss": "extremely bad or unpleasant",
           "formal_hindi": {
-            "devanagari": "भयानक",
-            "transliteration_simple": "bhayanak",
+            "devanagari": "भीषण",
+            "transliteration_simple": "bheeshan",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "भयंकर",
-              "transliteration_simple": "bhayankar",
-              "gender": null
-            },
-            {
-              "devanagari": "ख़ौफ़नाक",
-              "transliteration_simple": "khaufnaak",
+              "devanagari": "प्रचंड",
+              "transliteration_simple": "prachand",
               "gender": null
             }
           ],
@@ -70,12 +77,24 @@
               "roman": "terrible",
               "kind": "english_loan",
               "note": "Heard among English-influenced urban speakers."
+            },
+            {
+              "devanagari": "भयानक",
+              "roman": "bhayanak",
+              "kind": "everyday",
+              "note": "fear-focused word, better suited to sense 2"
+            },
+            {
+              "devanagari": "ख़ौफ़नाक",
+              "roman": "khaufnaak",
+              "kind": "everyday",
+              "note": "Urdu-origin word for dreadful"
             }
           ],
           "example": {
-            "hindi_devanagari": "आज मौसम बहुत भयानक है।",
-            "hindi_transliteration_simple": "aaj mausam bahut bhayanak hai.",
-            "english": "The weather is terrible today."
+            "hindi_devanagari": "इस वर्ष की भीषण गर्मी ने सबको बेहाल कर दिया।",
+            "hindi_transliteration_simple": "is varsh ki bhishan garmi ne sabko behal kar diya.",
+            "english": "The terrible heat of this year left everyone distressed."
           },
           "usage_note": "The most general word for something dreadful or very bad; fits both weather and experiences."
         },
@@ -85,11 +104,16 @@
           "pos": "adjective",
           "english_gloss": "causing great fear or dread",
           "formal_hindi": {
-            "devanagari": "डरावना",
-            "transliteration_simple": "daraavna",
+            "devanagari": "भयानक",
+            "transliteration_simple": "bhayanak",
             "gender": null
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "भयंकर",
+              "transliteration_simple": "bhayankar",
+              "gender": null
+            },
             {
               "devanagari": "भयप्रद",
               "transliteration_simple": "bhayaprad",
@@ -102,12 +126,18 @@
               "roman": "khaufnaak",
               "kind": "everyday",
               "note": "Common in speech for something frightening."
+            },
+            {
+              "devanagari": "डरावना",
+              "roman": "daraavna",
+              "kind": "everyday",
+              "note": "common Hindi-native word for scary"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने एक डरावना सपना देखा।",
-            "hindi_transliteration_simple": "usne ek daraavna sapna dekha.",
-            "english": "She had a frightening dream."
+            "hindi_devanagari": "उस भयानक दृश्य को देखकर बच्चे काँपने लगे।",
+            "hindi_transliteration_simple": "us bhayanak drishya ko dekhkar bachche kaanpne lage.",
+            "english": "Seeing that dreadful sight, the children began to tremble."
           },
           "usage_note": "Use for things that scare people, such as dreams, sounds, or stories."
         },
@@ -144,9 +174,150 @@
           "usage_note": "Used for overwhelming force or intensity, as in heat, speed, or a storm."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "223429369A3B3BAC9A86D4080D",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "8973634c1ea8477afa1ab3665d02144c9601ac589f1eb36b71566376ea1585e9",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:46:26.810Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/terrible",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "terrible",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "extremely bad or unpleasant",
+            "formal_hindi": {
+              "devanagari": "भयानक",
+              "transliteration_simple": "bhayanak",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "भयंकर",
+                "transliteration_simple": "bhayankar",
+                "gender": null
+              },
+              {
+                "devanagari": "ख़ौफ़नाक",
+                "transliteration_simple": "khaufnaak",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बहुत बुरा",
+                "roman": "bahut bura",
+                "kind": "everyday",
+                "note": "Plain everyday way to say something is very bad."
+              },
+              {
+                "devanagari": "टेरिबल",
+                "roman": "terrible",
+                "kind": "english_loan",
+                "note": "Heard among English-influenced urban speakers."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "आज मौसम बहुत भयानक है।",
+              "hindi_transliteration_simple": "aaj mausam bahut bhayanak hai.",
+              "english": "The weather is terrible today."
+            },
+            "usage_note": "The most general word for something dreadful or very bad; fits both weather and experiences."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "causing great fear or dread",
+            "formal_hindi": {
+              "devanagari": "डरावना",
+              "transliteration_simple": "daraavna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "भयप्रद",
+                "transliteration_simple": "bhayaprad",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ख़ौफ़नाक",
+                "roman": "khaufnaak",
+                "kind": "everyday",
+                "note": "Common in speech for something frightening."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने एक डरावना सपना देखा।",
+              "hindi_transliteration_simple": "usne ek daraavna sapna dekha.",
+              "english": "She had a frightening dream."
+            },
+            "usage_note": "Use for things that scare people, such as dreams, sounds, or stories."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "extreme in degree; intense",
+            "formal_hindi": {
+              "devanagari": "प्रचंड",
+              "transliteration_simple": "prachand",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "तीव्र",
+                "transliteration_simple": "tivr",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ज़बरदस्त",
+                "roman": "zabardast",
+                "kind": "everyday",
+                "note": "Often used for something intense or overwhelming."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "शहर में प्रचंड गर्मी पड़ रही है।",
+              "hindi_transliteration_simple": "shahar mein prachand garmi pad rahi hai.",
+              "english": "The city is experiencing intense heat."
+            },
+            "usage_note": "Used for overwhelming force or intensity, as in heat, speed, or a storm."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

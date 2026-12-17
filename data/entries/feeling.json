@@ -7,19 +7,21 @@
   "freq_rank": 1948,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "5C85203D92DC1C84AE8DC2A7C5",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "6d6de990ccbd4dc8982842a0d2ca5ead96efbefe23ac58a09558dc292280aae5",
+    "revision_id": "54AEAE35639A1E66BDF192B101",
+    "revision_number": 2,
+    "parent_revision_id": "5C85203D92DC1C84AE8DC2A7C5",
+    "content_sha256": "7101036fbd2399918dcd3de0b80f951c80020542a03916b6acb9dc69c0cbef24",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:46:07.379Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:feeling#s3",
+        "source_ref": "iitb-hwn:feeling#s2,s3",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/feeling",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,11 +92,16 @@
           "pos": "noun",
           "english_gloss": "a physical sensation felt in the body",
           "formal_hindi": {
-            "devanagari": "अनुभूति",
-            "transliteration_simple": "anubhooti",
-            "gender": "f"
+            "devanagari": "इंद्रियबोध",
+            "transliteration_simple": "indriyabodh",
+            "gender": "m"
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "अनुभूति",
+              "transliteration_simple": "anubhooti",
+              "gender": "f"
+            },
             {
               "devanagari": "संवेदना",
               "transliteration_simple": "sanvedna",
@@ -105,9 +117,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "ठंडी हवा से त्वचा पर एक सुखद अनुभूति हुई।",
-            "hindi_transliteration_simple": "thandi hawa se tvacha par ek sukhad anubhooti hui.",
-            "english": "The cold breeze gave a pleasant feeling on the skin."
+            "hindi_devanagari": "ठंडे जल के स्पर्श से त्वचा पर एक सुखद इंद्रियबोध उत्पन्न हुआ।",
+            "hindi_transliteration_simple": "thande jal ke sparsh se tvacha par ek sukhad indriyabodh utpann hua.",
+            "english": "The touch of cold water produced a pleasant physical sensation on the skin."
           },
           "usage_note": "Used for bodily sensations and felt experiences."
         },
@@ -144,9 +156,150 @@
           "usage_note": "Conveys a held view or impression rather than a strong emotion."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "5C85203D92DC1C84AE8DC2A7C5",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "6d6de990ccbd4dc8982842a0d2ca5ead96efbefe23ac58a09558dc292280aae5",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:46:07.379Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:feeling#s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/feeling",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "feeling",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "an emotional state or an emotion you experience",
+            "formal_hindi": {
+              "devanagari": "भावना",
+              "transliteration_simple": "bhaavna",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "भाव",
+                "transliteration_simple": "bhaav",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एहसास",
+                "roman": "ehsaas",
+                "kind": "everyday",
+                "note": "Very common in speech for an inner emotional sense."
+              },
+              {
+                "devanagari": "फीलिंग",
+                "roman": "feeling",
+                "kind": "english_loan",
+                "note": "Casual urban borrowing, often for mood or vibe."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी बातों में गहरी भावना थी।",
+              "hindi_transliteration_simple": "uski baaton mein gahri bhaavna thi.",
+              "english": "There was deep feeling in his words."
+            },
+            "usage_note": "The standard word for emotion or sentiment in everyday Hindi."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a physical sensation felt in the body",
+            "formal_hindi": {
+              "devanagari": "अनुभूति",
+              "transliteration_simple": "anubhooti",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "संवेदना",
+                "transliteration_simple": "sanvedna",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एहसास",
+                "roman": "ehsaas",
+                "kind": "everyday",
+                "note": "Used for both bodily and emotional sensations."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "ठंडी हवा से त्वचा पर एक सुखद अनुभूति हुई।",
+              "hindi_transliteration_simple": "thandi hawa se tvacha par ek sukhad anubhooti hui.",
+              "english": "The cold breeze gave a pleasant feeling on the skin."
+            },
+            "usage_note": "Used for bodily sensations and felt experiences."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "an opinion or belief about something",
+            "formal_hindi": {
+              "devanagari": "धारणा",
+              "transliteration_simple": "dhaarna",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विचार",
+                "transliteration_simple": "vichaar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "राय",
+                "roman": "raay",
+                "kind": "everyday",
+                "note": "Common for a personal view or opinion."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मेरी धारणा है कि यह निर्णय सही है।",
+              "hindi_transliteration_simple": "meri dhaarna hai ki yah nirnay sahi hai.",
+              "english": "My feeling is that this decision is right."
+            },
+            "usage_note": "Conveys a held view or impression rather than a strong emotion."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 546,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "06B602BF84FF660483B46075F7",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "a33bf5bbd522ad8b79264b392a7de1c3e523908a066ea85f73e4870a534b25a8",
+    "revision_id": "A250953FC9FE3227E3D4B61D99",
+    "revision_number": 2,
+    "parent_revision_id": "06B602BF84FF660483B46075F7",
+    "content_sha256": "6f7d5d33cd58fd3495bf9d726031796d08d9576e7bd7c263ebd0c08548e577d6",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:57:48.036Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:moment#s1",
+        "source_ref": "iitb-hwn:moment#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/moment",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -90,11 +97,16 @@
           "pos": "noun",
           "english_gloss": "a particular point in time, especially one that is significant",
           "formal_hindi": {
-            "devanagari": "अवसर",
-            "transliteration_simple": "avsar",
+            "devanagari": "क्षण",
+            "transliteration_simple": "kshan",
             "gender": "m"
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "अवसर",
+              "transliteration_simple": "avsar",
+              "gender": "m"
+            },
             {
               "devanagari": "समय",
               "transliteration_simple": "samay",
@@ -110,16 +122,130 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "यह उसके जीवन का निर्णायक अवसर था।",
-            "hindi_transliteration_simple": "yah uske jeevan ka nirnayak avsar tha.",
-            "english": "That was a decisive moment in his life."
+            "hindi_devanagari": "उस क्षण को हम सदा स्मरण रखेंगे।",
+            "hindi_transliteration_simple": "us kshan ko hum sada smaran rakhenge.",
+            "english": "We will always remember that moment."
           },
           "usage_note": "Used for a notable occasion or turning point; अवसर is more formal than मौका."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "06B602BF84FF660483B46075F7",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "a33bf5bbd522ad8b79264b392a7de1c3e523908a066ea85f73e4870a534b25a8",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:57:48.036Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:moment#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/moment",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "moment",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a very short period of time; an instant",
+            "formal_hindi": {
+              "devanagari": "क्षण",
+              "transliteration_simple": "kshan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पल",
+                "transliteration_simple": "pal",
+                "gender": "m"
+              },
+              {
+                "devanagari": "निमेष",
+                "transliteration_simple": "nimesh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "लम्हा",
+                "roman": "lamha",
+                "kind": "everyday",
+                "note": "Common in spoken and poetic Hindi for a fleeting moment."
+              },
+              {
+                "devanagari": "मोमेंट",
+                "roman": "moment",
+                "kind": "english_loan",
+                "note": "Frequent in casual urban speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कृपया एक क्षण प्रतीक्षा करें।",
+              "hindi_transliteration_simple": "kripya ek kshan pratiksha karen.",
+              "english": "Please wait for a moment."
+            },
+            "usage_note": "Standard formal term for a brief instant; पल and लम्हा are common in everyday speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a particular point in time, especially one that is significant",
+            "formal_hindi": {
+              "devanagari": "अवसर",
+              "transliteration_simple": "avsar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "समय",
+                "transliteration_simple": "samay",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मौका",
+                "roman": "mauka",
+                "kind": "everyday",
+                "note": "Everyday word for an occasion or point in time."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह उसके जीवन का निर्णायक अवसर था।",
+              "hindi_transliteration_simple": "yah uske jeevan ka nirnayak avsar tha.",
+              "english": "That was a decisive moment in his life."
+            },
+            "usage_note": "Used for a notable occasion or turning point; अवसर is more formal than मौका."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

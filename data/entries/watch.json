@@ -7,19 +7,21 @@
   "freq_rank": 436,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "72A2BE6083C7475FAEB8FBE6E6",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "c814148b633985c64d7a362255f254a61a6d1cd8e02c0e40997c0b87bac59c47",
+    "revision_id": "BDE170FC3020D05FEFEE5013CA",
+    "revision_number": 2,
+    "parent_revision_id": "72A2BE6083C7475FAEB8FBE6E6",
+    "content_sha256": "0487fa90063c6f09953b9e92680c2fcb793d013153cc6948f2b601bd275cfe99",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:55:53.719Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:watch#s2",
+        "source_ref": "iitb-hwn:watch#s2,s3",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/watch",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -105,14 +112,14 @@
           "pos": "noun",
           "english_gloss": "the act of guarding or keeping observation over someone or something",
           "formal_hindi": {
-            "devanagari": "निगरानी",
-            "transliteration_simple": "nigrani",
+            "devanagari": "चौकसी",
+            "transliteration_simple": "chaukasi",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "चौकसी",
-              "transliteration_simple": "chaukasi",
+              "devanagari": "निगरानी",
+              "transliteration_simple": "nigrani",
               "gender": "f"
             }
           ],
@@ -121,20 +128,149 @@
               "devanagari": "पहरा",
               "roman": "pahra",
               "kind": "everyday",
-              "note": "Everyday word for a guard or watch kept over a place."
+              "note": "common everyday word for a watch/guard"
             }
           ],
           "example": {
-            "hindi_devanagari": "रात भर द्वार पर निगरानी रखी गई।",
-            "hindi_transliteration_simple": "raat bhar dvar par nigrani rakhi gayi.",
-            "english": "A watch was kept at the gate throughout the night."
+            "hindi_devanagari": "रात्रि में सीमा पर सैनिकों की चौकसी कठिन होती है।",
+            "hindi_transliteration_simple": "ratri mein seema par sainikon ki chaukasi kathin hoti hai.",
+            "english": "At night, the guarding of the border by soldiers is difficult."
           },
           "usage_note": "Formal noun for guarding or surveillance; common in news and official contexts."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "72A2BE6083C7475FAEB8FBE6E6",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "c814148b633985c64d7a362255f254a61a6d1cd8e02c0e40997c0b87bac59c47",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:55:53.719Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:watch#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/watch",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "watch",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a small portable or wearable timepiece",
+            "formal_hindi": {
+              "devanagari": "घड़ी",
+              "transliteration_simple": "ghadi",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "वॉच",
+                "roman": "watch",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for wristwatches."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मेरी घड़ी धीमी चल रही है।",
+              "hindi_transliteration_simple": "meri ghadi dheemi chal rahi hai.",
+              "english": "My watch is running slow."
+            },
+            "usage_note": "Standard everyday word for a clock or watch; context usually makes the meaning clear."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to look at or observe something attentively",
+            "formal_hindi": {
+              "devanagari": "देखना",
+              "transliteration_simple": "dekhna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "ध्यान से देखना",
+                "transliteration_simple": "dhyan se dekhna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "नज़र रखना",
+                "roman": "nazar rakhna",
+                "kind": "everyday",
+                "note": "Common spoken phrase for keeping an eye on something."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बच्चे को ध्यान से देखो, वह सड़क के पास है।",
+              "hindi_transliteration_simple": "bachche ko dhyan se dekho, vah sadak ke paas hai.",
+              "english": "Watch the child carefully; he is near the road."
+            },
+            "usage_note": "Used for attentive looking or keeping an eye on someone or something."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "the act of guarding or keeping observation over someone or something",
+            "formal_hindi": {
+              "devanagari": "निगरानी",
+              "transliteration_simple": "nigrani",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "चौकसी",
+                "transliteration_simple": "chaukasi",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पहरा",
+                "roman": "pahra",
+                "kind": "everyday",
+                "note": "Everyday word for a guard or watch kept over a place."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "रात भर द्वार पर निगरानी रखी गई।",
+              "hindi_transliteration_simple": "raat bhar dvar par nigrani rakhi gayi.",
+              "english": "A watch was kept at the gate throughout the night."
+            },
+            "usage_note": "Formal noun for guarding or surveillance; common in news and official contexts."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
+  ]
 }

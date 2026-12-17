@@ -7,19 +7,21 @@
   "freq_rank": 1852,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "DBCCABCB3DDC3BA3AE5C2EB92C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "43c850db7aace8387dcf233a078e5920b0a769402f94ad0292436d21de10dd14",
+    "revision_id": "B341239C3CBE085D7DAC429434",
+    "revision_number": 2,
+    "parent_revision_id": "DBCCABCB3DDC3BA3AE5C2EB92C",
+    "content_sha256": "4d6f9bc63f62d8a9618d3e4ddc28dff0c2ed3f7362a3a798be3a3b91ca07f09f",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:44:33.615Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,16 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/guard",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:guard#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,35 +59,35 @@
           "pos": "noun",
           "english_gloss": "a person who protects or watches over a place or people",
           "formal_hindi": {
-            "devanagari": "पहरेदार",
-            "transliteration_simple": "pahredaar",
+            "devanagari": "रक्षक",
+            "transliteration_simple": "rakshak",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "रक्षक",
-              "transliteration_simple": "rakshak",
+              "devanagari": "पहरेदार",
+              "transliteration_simple": "pahredaar",
               "gender": "m"
             }
           ],
           "also_heard": [
             {
-              "devanagari": "गार्ड",
-              "roman": "guard",
-              "kind": "english_loan",
-              "note": "Common in urban and workplace contexts."
-            },
-            {
               "devanagari": "चौकीदार",
               "roman": "chaukidaar",
               "kind": "everyday",
               "note": "Everyday term for a watchman or gatekeeper."
+            },
+            {
+              "devanagari": "गार्ड",
+              "roman": "gaard",
+              "kind": "english_loan",
+              "note": "English loan, everyday word for guard"
             }
           ],
           "example": {
-            "hindi_devanagari": "पहरेदार ने द्वार पर सभी को रोका।",
-            "hindi_transliteration_simple": "pahredaar ne dvaar par sabhi ko roka.",
-            "english": "The guard stopped everyone at the gate."
+            "hindi_devanagari": "द्वार पर खड़ा रक्षक सभी आगंतुकों की जाँच करता है।",
+            "hindi_transliteration_simple": "dwar par khada rakshak sabhi aagantukon ki jaanch karta hai.",
+            "english": "The guard standing at the gate checks all visitors."
           },
           "usage_note": "Standard formal term for a person who guards a place; चौकीदार is the common everyday equivalent."
         },
@@ -112,9 +124,118 @@
           "usage_note": "Refers to the duty or activity of guarding, not the person; चौकीदारी is also widely used."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "DBCCABCB3DDC3BA3AE5C2EB92C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "43c850db7aace8387dcf233a078e5920b0a769402f94ad0292436d21de10dd14",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:44:33.615Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:guard#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/guard",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "guard",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person who protects or watches over a place or people",
+            "formal_hindi": {
+              "devanagari": "पहरेदार",
+              "transliteration_simple": "pahredaar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "रक्षक",
+                "transliteration_simple": "rakshak",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गार्ड",
+                "roman": "guard",
+                "kind": "english_loan",
+                "note": "Common in urban and workplace contexts."
+              },
+              {
+                "devanagari": "चौकीदार",
+                "roman": "chaukidaar",
+                "kind": "everyday",
+                "note": "Everyday term for a watchman or gatekeeper."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पहरेदार ने द्वार पर सभी को रोका।",
+              "hindi_transliteration_simple": "pahredaar ne dvaar par sabhi ko roka.",
+              "english": "The guard stopped everyone at the gate."
+            },
+            "usage_note": "Standard formal term for a person who guards a place; चौकीदार is the common everyday equivalent."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the act or duty of watching over and protecting a place",
+            "formal_hindi": {
+              "devanagari": "पहरेदारी",
+              "transliteration_simple": "pahredaari",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "चौकीदारी",
+                "transliteration_simple": "chaukidaari",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गार्ड ड्यूटी",
+                "roman": "guard duty",
+                "kind": "english_loan",
+                "note": "Common in security and workplace settings."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "रात में पहरेदारी के लिए दो लोग नियुक्त हैं।",
+              "hindi_transliteration_simple": "raat mein pahredaari ke liye do log niyukt hain.",
+              "english": "Two people are assigned to guard duty at night."
+            },
+            "usage_note": "Refers to the duty or activity of guarding, not the person; चौकीदारी is also widely used."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
+  ]
 }

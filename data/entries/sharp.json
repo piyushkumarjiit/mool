@@ -7,19 +7,21 @@
   "freq_rank": 3073,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "6DB52E0E00311BB90F496FC0F9",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "9b102903044cf5ee3d3b1a23e1e2e3461c6bdade6995e64429c3154e4f425ef4",
+    "revision_id": "E5C14CBF5CDF16B6AC08E1EE9C",
+    "revision_number": 2,
+    "parent_revision_id": "6DB52E0E00311BB90F496FC0F9",
+    "content_sha256": "d1765a2564350f8ccd40d4b7d30b87643d50ac156110ba9b543276c5af7fce5f",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:05:01.813Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:sharp#s2",
+        "source_ref": "iitb-hwn:sharp#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/sharp",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -47,8 +54,8 @@
           "pos": "adjective",
           "english_gloss": "having a fine edge or point that cuts or pierces easily",
           "formal_hindi": {
-            "devanagari": "तेज़",
-            "transliteration_simple": "tez",
+            "devanagari": "धारदार",
+            "transliteration_simple": "dhaardaar",
             "gender": null
           },
           "alt_formal_hindi": [
@@ -58,8 +65,8 @@
               "gender": null
             },
             {
-              "devanagari": "धारदार",
-              "transliteration_simple": "dhardar",
+              "devanagari": "पैना",
+              "transliteration_simple": "painaa",
               "gender": null
             }
           ],
@@ -69,12 +76,18 @@
               "roman": "sharp",
               "kind": "english_loan",
               "note": "Occasional in urban speech, especially for blades or pencils."
+            },
+            {
+              "devanagari": "तेज़",
+              "roman": "tez",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan; common but not the native formal word"
             }
           ],
           "example": {
-            "hindi_devanagari": "इस चाकू की धार बहुत तेज़ है।",
-            "hindi_transliteration_simple": "is chaku ki dhar bahut tez hai.",
-            "english": "The edge of this knife is very sharp."
+            "hindi_devanagari": "इस धारदार छुरी से फल आसानी से कट जाता है।",
+            "hindi_transliteration_simple": "is dhaardar chhuri se phal aasani se kat jata hai.",
+            "english": "With this sharp knife, the fruit is cut easily."
           },
           "usage_note": "The most common everyday adjective for a cutting edge or pointed tip; नुकीला is preferred when the emphasis is on a pointed shape."
         },
@@ -143,9 +156,149 @@
           "usage_note": "तीव्र is the standard formal choice for intense pain, cold, or sensation; चुभता describes a piercing quality."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "6DB52E0E00311BB90F496FC0F9",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "9b102903044cf5ee3d3b1a23e1e2e3461c6bdade6995e64429c3154e4f425ef4",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:05:01.813Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:sharp#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/sharp",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "sharp",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "having a fine edge or point that cuts or pierces easily",
+            "formal_hindi": {
+              "devanagari": "तेज़",
+              "transliteration_simple": "tez",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "नुकीला",
+                "transliteration_simple": "nukila",
+                "gender": null
+              },
+              {
+                "devanagari": "धारदार",
+                "transliteration_simple": "dhardar",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "शार्प",
+                "roman": "sharp",
+                "kind": "english_loan",
+                "note": "Occasional in urban speech, especially for blades or pencils."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस चाकू की धार बहुत तेज़ है।",
+              "hindi_transliteration_simple": "is chaku ki dhar bahut tez hai.",
+              "english": "The edge of this knife is very sharp."
+            },
+            "usage_note": "The most common everyday adjective for a cutting edge or pointed tip; नुकीला is preferred when the emphasis is on a pointed shape."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "quick to notice or understand; mentally acute",
+            "formal_hindi": {
+              "devanagari": "कुशाग्र",
+              "transliteration_simple": "kushagra",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "कुशाग्रबुद्धि",
+                "transliteration_simple": "kushagrabuddhi",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "तेज़",
+                "roman": "tez",
+                "kind": "everyday",
+                "note": "Used in phrases like तेज़ दिमाग for a quick mind."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी कुशाग्र बुद्धि से सब प्रभावित हुए।",
+              "hindi_transliteration_simple": "uski kushagra buddhi se sab prabhavit hue.",
+              "english": "Everyone was impressed by her sharp mind."
+            },
+            "usage_note": "कुशाग्र is the standard formal term for mental sharpness; in casual speech people more often say तेज़ दिमाग."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "sudden and intense, as of pain or a sensation",
+            "formal_hindi": {
+              "devanagari": "तीव्र",
+              "transliteration_simple": "tivra",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "तेज़",
+                "transliteration_simple": "tez",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "चुभता",
+                "roman": "chubhta",
+                "kind": "everyday",
+                "note": "Common for a stinging or piercing pain."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसके घुटने में तीव्र दर्द उठा।",
+              "hindi_transliteration_simple": "uske ghutne mein tivra dard utha.",
+              "english": "A sharp pain rose in his knee."
+            },
+            "usage_note": "तीव्र is the standard formal choice for intense pain, cold, or sensation; चुभता describes a piercing quality."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
+  ]
 }

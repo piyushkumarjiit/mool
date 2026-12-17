@@ -7,19 +7,21 @@
   "freq_rank": 2000,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "55E13830731D0BB6F53BD18DEC",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "2d09c05b776c34110e01c73546bdf2eccd38d8e626cad284924c7a8951d6459f",
+    "revision_id": "9F1880973E8E0B02B30B275DA4",
+    "revision_number": 2,
+    "parent_revision_id": "55E13830731D0BB6F53BD18DEC",
+    "content_sha256": "770e445fc6b2cc21785d53e111b24e6b30908f6164dd29b452c13bd33b84dec0",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:46:59.953Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:profit#s2",
+        "source_ref": "iitb-hwn:profit#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/profit",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -47,19 +54,19 @@
           "pos": "noun",
           "english_gloss": "the money left over after all costs and expenses have been paid",
           "formal_hindi": {
-            "devanagari": "लाभ",
-            "transliteration_simple": "laabh",
+            "devanagari": "शुद्ध लाभ",
+            "transliteration_simple": "shuddh laabh",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "मुनाफ़ा",
-              "transliteration_simple": "munafa",
+              "devanagari": "लाभ",
+              "transliteration_simple": "laabh",
               "gender": "m"
             },
             {
-              "devanagari": "नफ़ा",
-              "transliteration_simple": "nafa",
+              "devanagari": "निवल लाभ",
+              "transliteration_simple": "nival laabh",
               "gender": "m"
             }
           ],
@@ -75,12 +82,24 @@
               "roman": "profit",
               "kind": "english_loan",
               "note": "Frequent in business and urban conversation."
+            },
+            {
+              "devanagari": "मुनाफ़ा",
+              "roman": "munafa",
+              "kind": "everyday",
+              "note": "Perso-Arabic everyday word for profit"
+            },
+            {
+              "devanagari": "नफ़ा",
+              "roman": "nafa",
+              "kind": "everyday",
+              "note": "Perso-Arabic everyday word for gain"
             }
           ],
           "example": {
-            "hindi_devanagari": "इस वर्ष कंपनी को अच्छा लाभ हुआ।",
-            "hindi_transliteration_simple": "is varsh kampani ko achha laabh hua.",
-            "english": "The company made a good profit this year."
+            "hindi_devanagari": "व्यापारी ने सब खर्च निकालकर शुद्ध लाभ की गणना की।",
+            "hindi_transliteration_simple": "vyapari ne sab kharch nikalakar shuddh labh ki ganana ki.",
+            "english": "The trader calculated the net profit after deducting all expenses."
           },
           "usage_note": "Standard formal term for financial gain; मुनाफ़ा is equally common in trade contexts."
         },
@@ -117,9 +136,123 @@
           "usage_note": "Used for non-financial advantage; फ़ायदा is the natural spoken choice."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "55E13830731D0BB6F53BD18DEC",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "2d09c05b776c34110e01c73546bdf2eccd38d8e626cad284924c7a8951d6459f",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:46:59.953Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:profit#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/profit",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "profit",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the money left over after all costs and expenses have been paid",
+            "formal_hindi": {
+              "devanagari": "लाभ",
+              "transliteration_simple": "laabh",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मुनाफ़ा",
+                "transliteration_simple": "munafa",
+                "gender": "m"
+              },
+              {
+                "devanagari": "नफ़ा",
+                "transliteration_simple": "nafa",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फ़ायदा",
+                "roman": "faayda",
+                "kind": "everyday",
+                "note": "Very common in everyday speech for any gain or benefit."
+              },
+              {
+                "devanagari": "प्रॉफिट",
+                "roman": "profit",
+                "kind": "english_loan",
+                "note": "Frequent in business and urban conversation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस वर्ष कंपनी को अच्छा लाभ हुआ।",
+              "hindi_transliteration_simple": "is varsh kampani ko achha laabh hua.",
+              "english": "The company made a good profit this year."
+            },
+            "usage_note": "Standard formal term for financial gain; मुनाफ़ा is equally common in trade contexts."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "an advantage or benefit gained from something",
+            "formal_hindi": {
+              "devanagari": "फ़ायदा",
+              "transliteration_simple": "faayda",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "हित",
+                "transliteration_simple": "hit",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "लाभ",
+                "roman": "laabh",
+                "kind": "everyday",
+                "note": "Used broadly for both financial and general benefit."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस काम से समाज को फ़ायदा होगा।",
+              "hindi_transliteration_simple": "is kaam se samaj ko faayda hoga.",
+              "english": "Society will benefit from this work."
+            },
+            "usage_note": "Used for non-financial advantage; फ़ायदा is the natural spoken choice."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
+  ]
 }

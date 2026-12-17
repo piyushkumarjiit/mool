@@ -7,19 +7,21 @@
   "freq_rank": 3378,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "FA60CD1464D17FF542DB86C16C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "f93135be292dfbf2716806dd3b91dbfcf75b5b3a93bf5af710915153c3adbdfd",
+    "revision_id": "2922AD7F1D8DB6E27CA397F95D",
+    "revision_number": 2,
+    "parent_revision_id": "FA60CD1464D17FF542DB86C16C",
+    "content_sha256": "5957d8e4bffab40579c68a5a5de1a71cd92aab3547162c316da2dd09a3c07223",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:10:05.215Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/plain",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:plain#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,19 +54,19 @@
           "pos": "adjective",
           "english_gloss": "simple and without decoration or ornamentation",
           "formal_hindi": {
-            "devanagari": "सादा",
-            "transliteration_simple": "saada",
+            "devanagari": "अनलंकृत",
+            "transliteration_simple": "anlankrit",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अनलंकृत",
-              "transliteration_simple": "anlankrit",
+              "devanagari": "अलंकारहीन",
+              "transliteration_simple": "alankarahin",
               "gender": null
             },
             {
-              "devanagari": "अलंकारहीन",
-              "transliteration_simple": "alankarahin",
+              "devanagari": "अविभूषित",
+              "transliteration_simple": "avibhushit",
               "gender": null
             }
           ],
@@ -64,12 +76,18 @@
               "roman": "simple",
               "kind": "english_loan",
               "note": "Common in casual urban speech."
+            },
+            {
+              "devanagari": "सादा",
+              "roman": "saada",
+              "kind": "everyday",
+              "note": "everyday word for plain/simple; also used for plain colour"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने सादा कपड़ा पहना।",
-            "hindi_transliteration_simple": "usne saada kapda pehna.",
-            "english": "He wore plain cloth."
+            "hindi_devanagari": "उसने अनलंकृत वस्त्र धारण किए और सभा में प्रवेश किया।",
+            "hindi_transliteration_simple": "usne analankrit vastra dhaaran kiye aur sabha mein pravesh kiya.",
+            "english": "She wore plain clothes and entered the assembly."
           },
           "usage_note": "Everyday adjective for unadorned or simple things."
         },
@@ -138,9 +156,144 @@
           "usage_note": "Used for ordinary or unremarkable things."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "FA60CD1464D17FF542DB86C16C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "f93135be292dfbf2716806dd3b91dbfcf75b5b3a93bf5af710915153c3adbdfd",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:10:05.215Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/plain",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "plain",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "simple and without decoration or ornamentation",
+            "formal_hindi": {
+              "devanagari": "सादा",
+              "transliteration_simple": "saada",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अनलंकृत",
+                "transliteration_simple": "anlankrit",
+                "gender": null
+              },
+              {
+                "devanagari": "अलंकारहीन",
+                "transliteration_simple": "alankarahin",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सिंपल",
+                "roman": "simple",
+                "kind": "english_loan",
+                "note": "Common in casual urban speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने सादा कपड़ा पहना।",
+              "hindi_transliteration_simple": "usne saada kapda pehna.",
+              "english": "He wore plain cloth."
+            },
+            "usage_note": "Everyday adjective for unadorned or simple things."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "flat and level, without hills or bumps",
+            "formal_hindi": {
+              "devanagari": "समतल",
+              "transliteration_simple": "samtal",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मैदान",
+                "transliteration_simple": "maidaan",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फ्लैट",
+                "roman": "flat",
+                "kind": "english_loan",
+                "note": "Common in urban speech for flat surfaces."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह मैदान समतल है।",
+              "hindi_transliteration_simple": "yah maidaan samtal hai.",
+              "english": "This field is flat."
+            },
+            "usage_note": "Used for land or surfaces that are level."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "ordinary and not special or fancy",
+            "formal_hindi": {
+              "devanagari": "साधारण",
+              "transliteration_simple": "saadharan",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सामान्य",
+                "transliteration_simple": "saamanya",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सिंपल",
+                "roman": "simple",
+                "kind": "english_loan",
+                "note": "Common in casual urban speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह साधारण भोजन है।",
+              "hindi_transliteration_simple": "yah saadharan bhojan hai.",
+              "english": "This is plain food."
+            },
+            "usage_note": "Used for ordinary or unremarkable things."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

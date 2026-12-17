@@ -7,19 +7,21 @@
   "freq_rank": 4272,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "C4DCE14B1B9B1476F1FE137A71",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "4e9facc8d6037f3b471550704cf1a2352225d27e93a6115a8173c7e8715acd51",
+    "revision_id": "6A6AF3233A7FB9C7F0DC3D2CEE",
+    "revision_number": 2,
+    "parent_revision_id": "C4DCE14B1B9B1476F1FE137A71",
+    "content_sha256": "eacca72cd0f75bd083bd7438f85f7651fd04a7d483c770e577f5da93171295fc",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:26:44.034Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/celebration",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:celebration#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -80,14 +92,14 @@
           "pos": "noun",
           "english_gloss": "the act of observing a holiday or special day with ceremony",
           "formal_hindi": {
-            "devanagari": "उत्सव",
-            "transliteration_simple": "utsav",
+            "devanagari": "पर्व",
+            "transliteration_simple": "parv",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "पर्व",
-              "transliteration_simple": "parv",
+              "devanagari": "उत्सव",
+              "transliteration_simple": "utsav",
               "gender": "m"
             }
           ],
@@ -100,16 +112,120 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "स्वतंत्रता दिवस का उत्सव विद्यालय में धूमधाम से मनाया गया।",
-            "hindi_transliteration_simple": "svatantrata divas ka utsav vidyalay mein dhumdham se manaya gaya.",
-            "english": "The Independence Day celebration was observed at the school with great enthusiasm."
+            "hindi_devanagari": "गाँव में हर पर्व बड़े उत्साह से मनाया जाता है।",
+            "hindi_transliteration_simple": "gaon mein har parv bade utsah se manaya jata hai.",
+            "english": "In the village, every festival is celebrated with great enthusiasm."
           },
           "usage_note": "Used for the ceremonial observance of a national or religious day."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "C4DCE14B1B9B1476F1FE137A71",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "4e9facc8d6037f3b471550704cf1a2352225d27e93a6115a8173c7e8715acd51",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:26:44.034Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/celebration",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "celebration",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a joyful social event or gathering held to mark a happy occasion",
+            "formal_hindi": {
+              "devanagari": "उत्सव",
+              "transliteration_simple": "utsav",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "समारोह",
+                "transliteration_simple": "samaroh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "जश्न",
+                "roman": "jashn",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi for a festive celebration."
+              },
+              {
+                "devanagari": "सेलिब्रेशन",
+                "roman": "celebration",
+                "kind": "english_loan",
+                "note": "Frequently used in urban speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "गाँव में फसल कटाई का उत्सव बड़े उल्लास से मनाया गया।",
+              "hindi_transliteration_simple": "gaon mein fasal katai ka utsav bade ullas se manaya gaya.",
+              "english": "The harvest celebration in the village was held with great joy."
+            },
+            "usage_note": "Standard term for a festive occasion or public celebration."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the act of observing a holiday or special day with ceremony",
+            "formal_hindi": {
+              "devanagari": "उत्सव",
+              "transliteration_simple": "utsav",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पर्व",
+                "transliteration_simple": "parv",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "त्योहार",
+                "roman": "tyohar",
+                "kind": "everyday",
+                "note": "Everyday word for a festival or holiday observance."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "स्वतंत्रता दिवस का उत्सव विद्यालय में धूमधाम से मनाया गया।",
+              "hindi_transliteration_simple": "svatantrata divas ka utsav vidyalay mein dhumdham se manaya gaya.",
+              "english": "The Independence Day celebration was observed at the school with great enthusiasm."
+            },
+            "usage_note": "Used for the ceremonial observance of a national or religious day."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

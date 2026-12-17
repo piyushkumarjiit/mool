@@ -7,19 +7,21 @@
   "freq_rank": 3098,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "2773E7A1A3793EF7723C5C3028",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "8abea88f7e4dec5306bd0e2ff2ea81def16c973f8c208a21847f9366bb858bd8",
+    "revision_id": "105D96B0B5CA996CE2FB052039",
+    "revision_number": 2,
+    "parent_revision_id": "2773E7A1A3793EF7723C5C3028",
+    "content_sha256": "9387a89f6a6310572afd51b5431334618ed04a43b6e2839d7a16125a6f8e7f2c",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:05:26.730Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/everyday",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,8 +49,8 @@
           "pos": "adjective",
           "english_gloss": "ordinary and suitable for normal, routine use rather than special occasions",
           "formal_hindi": {
-            "devanagari": "रोज़मर्रा",
-            "transliteration_simple": "rozmarra",
+            "devanagari": "सामान्य",
+            "transliteration_simple": "samanya",
             "gender": null
           },
           "alt_formal_hindi": [
@@ -53,8 +60,8 @@
               "gender": null
             },
             {
-              "devanagari": "सामान्य",
-              "transliteration_simple": "samanya",
+              "devanagari": "रोज़मर्रा",
+              "transliteration_simple": "rozmarra",
               "gender": null
             }
           ],
@@ -67,9 +74,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "यह रोज़मर्रा के इस्तेमाल के लिए एक मज़बूत बस्ता है।",
-            "hindi_transliteration_simple": "yah rozmarra ke istemal ke liye ek mazboot basta hai.",
-            "english": "This is a sturdy bag for everyday use."
+            "hindi_devanagari": "यह सामान्य वस्त्र प्रतिदिन के उपयोग के लिए उपयुक्त है।",
+            "hindi_transliteration_simple": "yah samanya vastra pratidin ke upayog ke liye upayukt hai.",
+            "english": "This ordinary garment is suitable for daily use."
           },
           "usage_note": "रोज़मर्रा is the natural formal choice for routine, non-special items; साधारण and सामान्य are broader words for ordinary or general."
         },
@@ -106,9 +113,112 @@
           "usage_note": "दैनिक is the standard formal adjective for daily recurrence; प्रतिदिन is also attested but often functions adverbially."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "2773E7A1A3793EF7723C5C3028",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "8abea88f7e4dec5306bd0e2ff2ea81def16c973f8c208a21847f9366bb858bd8",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:05:26.730Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/everyday",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "everyday",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "ordinary and suitable for normal, routine use rather than special occasions",
+            "formal_hindi": {
+              "devanagari": "रोज़मर्रा",
+              "transliteration_simple": "rozmarra",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "साधारण",
+                "transliteration_simple": "sadharan",
+                "gender": null
+              },
+              {
+                "devanagari": "सामान्य",
+                "transliteration_simple": "samanya",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "आम",
+                "roman": "aam",
+                "kind": "everyday",
+                "note": "Very common in speech for something ordinary or usual."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह रोज़मर्रा के इस्तेमाल के लिए एक मज़बूत बस्ता है।",
+              "hindi_transliteration_simple": "yah rozmarra ke istemal ke liye ek mazboot basta hai.",
+              "english": "This is a sturdy bag for everyday use."
+            },
+            "usage_note": "रोज़मर्रा is the natural formal choice for routine, non-special items; साधारण and सामान्य are broader words for ordinary or general."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "happening or occurring each day",
+            "formal_hindi": {
+              "devanagari": "दैनिक",
+              "transliteration_simple": "dainik",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रतिदिन",
+                "transliteration_simple": "pratidin",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रोज़ाना",
+                "roman": "rozana",
+                "kind": "everyday",
+                "note": "Common spoken word for something done every day."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी दैनिक दिनचर्या बहुत सरल है।",
+              "hindi_transliteration_simple": "uski dainik dincharya bahut saral hai.",
+              "english": "His daily routine is very simple."
+            },
+            "usage_note": "दैनिक is the standard formal adjective for daily recurrence; प्रतिदिन is also attested but often functions adverbially."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 3897,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "28B4483E844B056840975685C9",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "b4cc3c5e068b74c00ab27c6fdf57fcf30d1b79aa1d78321d9b4b502119b2bb9b",
+    "revision_id": "76411B88C026DB841638CB3A70",
+    "revision_number": 2,
+    "parent_revision_id": "28B4483E844B056840975685C9",
+    "content_sha256": "d0c8be2d2559aad9e0b68f4f4e4fb530c54fc2cf9c8917bd5342f0ee2f53c3a7",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:19:06.396Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/removal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:removal#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,8 +54,8 @@
           "pos": "noun",
           "english_gloss": "the act or process of taking something away or getting rid of it",
           "formal_hindi": {
-            "devanagari": "हटाना",
-            "transliteration_simple": "hatana",
+            "devanagari": "अपसारण",
+            "transliteration_simple": "apsaran",
             "gender": "m"
           },
           "alt_formal_hindi": [
@@ -53,8 +65,8 @@
               "gender": "m"
             },
             {
-              "devanagari": "अपसारण",
-              "transliteration_simple": "apsaran",
+              "devanagari": "अपाकरण",
+              "transliteration_simple": "apakaran",
               "gender": "m"
             }
           ],
@@ -70,12 +82,18 @@
               "roman": "removal",
               "kind": "english_loan",
               "note": "Used in urban and official contexts."
+            },
+            {
+              "devanagari": "हटाना",
+              "roman": "hatana",
+              "kind": "everyday",
+              "note": "everyday verb form; kept as common speech"
             }
           ],
           "example": {
-            "hindi_devanagari": "कर्मचारियों ने पुराने सामान की हटाना जल्दी पूरा किया।",
-            "hindi_transliteration_simple": "karmachariyon ne purane samaan ki hatana jaldi pura kiya.",
-            "english": "The workers completed the removal of the old goods quickly."
+            "hindi_devanagari": "रोगी के शरीर से विष का अपसारण औषधि द्वारा किया गया।",
+            "hindi_transliteration_simple": "rogi ke sharir se vish ka apasaran aushadhi dwara kiya gaya.",
+            "english": "The removal of poison from the patient's body was done by medicine."
           },
           "usage_note": "General everyday sense; हटाना is the most natural formal choice, while निवारण is common for removal of a problem or nuisance."
         },
@@ -112,9 +130,118 @@
           "usage_note": "Used for removal from office or a post; पदच्युति is formal and neutral, while बर्खास्तगी often implies dismissal."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "28B4483E844B056840975685C9",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "b4cc3c5e068b74c00ab27c6fdf57fcf30d1b79aa1d78321d9b4b502119b2bb9b",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:19:06.396Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/removal",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "removal",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the act or process of taking something away or getting rid of it",
+            "formal_hindi": {
+              "devanagari": "हटाना",
+              "transliteration_simple": "hatana",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "निवारण",
+                "transliteration_simple": "nivaran",
+                "gender": "m"
+              },
+              {
+                "devanagari": "अपसारण",
+                "transliteration_simple": "apsaran",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "हटाई",
+                "roman": "hatai",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi for the act of removing something."
+              },
+              {
+                "devanagari": "रिमूवल",
+                "roman": "removal",
+                "kind": "english_loan",
+                "note": "Used in urban and official contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कर्मचारियों ने पुराने सामान की हटाना जल्दी पूरा किया।",
+              "hindi_transliteration_simple": "karmachariyon ne purane samaan ki hatana jaldi pura kiya.",
+              "english": "The workers completed the removal of the old goods quickly."
+            },
+            "usage_note": "General everyday sense; हटाना is the most natural formal choice, while निवारण is common for removal of a problem or nuisance."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the dismissal of someone from a position or office",
+            "formal_hindi": {
+              "devanagari": "पदच्युति",
+              "transliteration_simple": "padachyuti",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बर्खास्तगी",
+                "transliteration_simple": "barkhastagi",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "हटाया जाना",
+                "roman": "hataya jana",
+                "kind": "everyday",
+                "note": "Plain spoken phrasing for being removed from a post."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "अधिकारी की पदच्युति के बाद नई नियुक्ति हुई।",
+              "hindi_transliteration_simple": "adhikari ki padachyuti ke baad nayi niyukti hui.",
+              "english": "A new appointment was made after the officer's removal."
+            },
+            "usage_note": "Used for removal from office or a post; पदच्युति is formal and neutral, while बर्खास्तगी often implies dismissal."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

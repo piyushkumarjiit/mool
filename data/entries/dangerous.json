@@ -7,19 +7,21 @@
   "freq_rank": 1644,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "E69CA93BB7189C6431585BE9F0",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "2b408cc3eab98cd520bd3431caa2ee75253f1c4426b3cdab8051e8e5a2c13e9f",
+    "revision_id": "F0B4062A7F6FD35B02E445B6EB",
+    "revision_number": 2,
+    "parent_revision_id": "E69CA93BB7189C6431585BE9F0",
+    "content_sha256": "dc1c8189b86e5df5226c9d3d6380dc684a30a0f77b596a5da396e75b29aa21f3",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:41:13.387Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/dangerous",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,35 +49,41 @@
           "pos": "adjective",
           "english_gloss": "likely to cause harm, injury, or serious problems",
           "formal_hindi": {
-            "devanagari": "खतरनाक",
-            "transliteration_simple": "khatarnaak",
+            "devanagari": "भयावह",
+            "transliteration_simple": "bhayaavah",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "भयावह",
-              "transliteration_simple": "bhayaavah",
+              "devanagari": "संकटकर",
+              "transliteration_simple": "sankatkar",
               "gender": null
             }
           ],
           "also_heard": [
             {
+              "devanagari": "खतरनाक",
+              "roman": "khatarnaak",
+              "kind": "everyday",
+              "note": "common Perso-Arabic loan for 'dangerous'"
+            },
+            {
               "devanagari": "जोखिम भरा",
               "roman": "jokhim bhara",
               "kind": "everyday",
-              "note": "Common in spoken Hindi for risky situations."
+              "note": "everyday Urdu-derived phrase"
             },
             {
               "devanagari": "डेंजरस",
               "roman": "dangerous",
               "kind": "english_loan",
-              "note": "Heard in casual urban speech, often for dramatic effect."
+              "note": "English loan"
             }
           ],
           "example": {
-            "hindi_devanagari": "इस पहाड़ी रास्ते पर चलना बहुत खतरनाक है।",
-            "hindi_transliteration_simple": "is pahaadi raaste par chalna bahut khatarnaak hai.",
-            "english": "Walking on this mountain path is very dangerous."
+            "hindi_devanagari": "यह रास्ता अत्यंत भयावह है, इसलिए यात्रियों को सावधानी बरतनी चाहिए।",
+            "hindi_transliteration_simple": "yah raasta atyant bhayaavah hai, isliye yaatriyon ko saavdhani baratni chaahiye.",
+            "english": "This road is extremely dangerous, so travellers should take care."
           },
           "usage_note": "The everyday standard adjective for anything risky or harmful; नाज़ुक is better reserved for delicate or fragile things."
         },
@@ -107,9 +120,113 @@
           "usage_note": "Used for a critical medical condition, usually in the phrase गंभीर हालत."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "E69CA93BB7189C6431585BE9F0",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "2b408cc3eab98cd520bd3431caa2ee75253f1c4426b3cdab8051e8e5a2c13e9f",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:41:13.387Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/dangerous",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "dangerous",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "likely to cause harm, injury, or serious problems",
+            "formal_hindi": {
+              "devanagari": "खतरनाक",
+              "transliteration_simple": "khatarnaak",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "भयावह",
+                "transliteration_simple": "bhayaavah",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "जोखिम भरा",
+                "roman": "jokhim bhara",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi for risky situations."
+              },
+              {
+                "devanagari": "डेंजरस",
+                "roman": "dangerous",
+                "kind": "english_loan",
+                "note": "Heard in casual urban speech, often for dramatic effect."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस पहाड़ी रास्ते पर चलना बहुत खतरनाक है।",
+              "hindi_transliteration_simple": "is pahaadi raaste par chalna bahut khatarnaak hai.",
+              "english": "Walking on this mountain path is very dangerous."
+            },
+            "usage_note": "The everyday standard adjective for anything risky or harmful; नाज़ुक is better reserved for delicate or fragile things."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "seriously ill or close to death",
+            "formal_hindi": {
+              "devanagari": "गंभीर",
+              "transliteration_simple": "gambhir",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "संकटग्रस्त",
+                "transliteration_simple": "sankatgrast",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "नाज़ुक हालत",
+                "roman": "naazuk haalat",
+                "kind": "everyday",
+                "note": "Said of a patient whose condition is critical."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "रोगी की हालत अभी गंभीर बनी हुई है।",
+              "hindi_transliteration_simple": "rogi ki haalat abhi gambhir bani hui hai.",
+              "english": "The patient's condition is still serious."
+            },
+            "usage_note": "Used for a critical medical condition, usually in the phrase गंभीर हालत."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 1647,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "D431312DF3ADC104B0C4659779",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "059a4f62f80b1a24457bb2ccec57fbb682b05e41f5aed3b1e73ea4457be07e35",
+    "revision_id": "7B93FE9B975554BB67BBD4C064",
+    "revision_number": 2,
+    "parent_revision_id": "D431312DF3ADC104B0C4659779",
+    "content_sha256": "0fcd6a377802342aa5fb4db2401539300666397ad6187a87f296b918e1c9e7d7",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:41:10.796Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/firm",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,15 +54,20 @@
           "pos": "noun",
           "english_gloss": "a business company or enterprise",
           "formal_hindi": {
-            "devanagari": "फर्म",
-            "transliteration_simple": "farm",
+            "devanagari": "व्यापारिक संस्था",
+            "transliteration_simple": "vyaapaarik sanstha",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "व्यापारिक संस्था",
-              "transliteration_simple": "vyaapaarik sanstha",
+              "devanagari": "संस्था",
+              "transliteration_simple": "sanstha",
               "gender": "f"
+            },
+            {
+              "devanagari": "उद्यम",
+              "transliteration_simple": "udyam",
+              "gender": "m"
             }
           ],
           "also_heard": [
@@ -70,12 +82,18 @@
               "roman": "dukaan",
               "kind": "everyday",
               "note": "Used loosely for a small family business."
+            },
+            {
+              "devanagari": "फर्म",
+              "roman": "farm",
+              "kind": "english_loan",
+              "note": "English loan used for a business firm"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने अपनी फर्म में दो नए कर्मचारी रखे।",
-            "hindi_transliteration_simple": "usne apni farm mein do naye karmachari rakhe.",
-            "english": "He hired two new employees at his firm."
+            "hindi_devanagari": "उसने अपने पिता की व्यापारिक संस्था को नई ऊँचाइयों तक पहुँचाया।",
+            "hindi_transliteration_simple": "usne apne pita ki vyaparik sanstha ko nai unchaaiyon tak pahunchaya.",
+            "english": "He took his father's business firm to new heights."
           },
           "usage_note": "Naturalized loanword widely used for a business firm; the descriptive phrase is used in formal writing."
         },
@@ -117,9 +135,123 @@
           "usage_note": "Used for firm stands, decisions, and beliefs; the everyday word is more casual."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "D431312DF3ADC104B0C4659779",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "059a4f62f80b1a24457bb2ccec57fbb682b05e41f5aed3b1e73ea4457be07e35",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:41:10.796Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:firm#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/firm",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "firm",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a business company or enterprise",
+            "formal_hindi": {
+              "devanagari": "फर्म",
+              "transliteration_simple": "farm",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "व्यापारिक संस्था",
+                "transliteration_simple": "vyaapaarik sanstha",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कंपनी",
+                "roman": "kampani",
+                "kind": "english_loan",
+                "note": "Very common for any business company."
+              },
+              {
+                "devanagari": "दुकान",
+                "roman": "dukaan",
+                "kind": "everyday",
+                "note": "Used loosely for a small family business."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपनी फर्म में दो नए कर्मचारी रखे।",
+              "hindi_transliteration_simple": "usne apni farm mein do naye karmachari rakhe.",
+              "english": "He hired two new employees at his firm."
+            },
+            "usage_note": "Naturalized loanword widely used for a business firm; the descriptive phrase is used in formal writing."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "solid, steady, and not likely to move or change",
+            "formal_hindi": {
+              "devanagari": "अटल",
+              "transliteration_simple": "atal",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अविचल",
+                "transliteration_simple": "avichal",
+                "gender": null
+              },
+              {
+                "devanagari": "दृढ़",
+                "transliteration_simple": "dridh",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पक्का",
+                "roman": "pakka",
+                "kind": "everyday",
+                "note": "Common in speech for a firm decision or stand."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसका निर्णय अटल रहा।",
+              "hindi_transliteration_simple": "uska nirnay atal raha.",
+              "english": "His decision remained firm."
+            },
+            "usage_note": "Used for firm stands, decisions, and beliefs; the everyday word is more casual."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
+  ]
 }

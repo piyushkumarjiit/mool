@@ -7,19 +7,21 @@
   "freq_rank": 1504,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "00E85EA73F271A18CC36483BA5",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "7abb27c0df2964414f32e06c96ba01c8da409706caee0fb62a50bc2ba05d119c",
+    "revision_id": "87FBC476D514F5BADDBF44D172",
+    "revision_number": 2,
+    "parent_revision_id": "00E85EA73F271A18CC36483BA5",
+    "content_sha256": "4213c4b9fa93afe53cc53067efada756b16d3ffbb85eb4027edaebb371d4285a",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1, s2, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:32:15.823Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/wind",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,27 +49,29 @@
           "pos": "noun",
           "english_gloss": "natural movement of air outdoors",
           "formal_hindi": {
-            "devanagari": "हवा",
-            "transliteration_simple": "hava",
+            "devanagari": "वायु",
+            "transliteration_simple": "vaayu",
             "gender": "f"
           },
           "alt_formal_hindi": [
-            {
-              "devanagari": "वायु",
-              "transliteration_simple": "vayu",
-              "gender": "f"
-            },
             {
               "devanagari": "पवन",
               "transliteration_simple": "pavan",
               "gender": "m"
             }
           ],
-          "also_heard": [],
+          "also_heard": [
+            {
+              "devanagari": "हवा",
+              "roman": "hava",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan; everyday word for wind"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "आज सुबह तेज़ हवा चल रही है।",
-            "hindi_transliteration_simple": "aaj subah tez hava chal rahi hai.",
-            "english": "A strong wind is blowing this morning."
+            "hindi_devanagari": "प्रातःकाल खुले मैदान में शीतल वायु चल रही थी।",
+            "hindi_transliteration_simple": "pratahkal khule maidan mein shital vayu chal rahi thi.",
+            "english": "In the early morning, a cool wind was blowing in the open field."
           },
           "usage_note": "हवा is the everyday spoken word; वायु and पवन are more formal or literary."
         },
@@ -72,22 +81,22 @@
           "pos": "noun",
           "english_gloss": "breath or the ability to breathe normally",
           "formal_hindi": {
-            "devanagari": "साँस",
-            "transliteration_simple": "saans",
-            "gender": "f"
+            "devanagari": "श्वास",
+            "transliteration_simple": "shvaas",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "श्वास",
-              "transliteration_simple": "shvaas",
-              "gender": "m"
+              "devanagari": "साँस",
+              "transliteration_simple": "saans",
+              "gender": "f"
             }
           ],
           "also_heard": [],
           "example": {
-            "hindi_devanagari": "दौड़ने के बाद उसकी साँस फूल गई।",
-            "hindi_transliteration_simple": "daudne ke baad uski saans phool gayi.",
-            "english": "After running, he was out of breath."
+            "hindi_devanagari": "पर्वतारोही ने गहरी श्वास लेकर अपने को शांत किया।",
+            "hindi_transliteration_simple": "parvatarohi ne gahri shvas lekar apne ko shant kiya.",
+            "english": "The mountaineer took a deep breath and calmed himself."
           },
           "usage_note": "Used in the phrase 'out of wind' meaning unable to breathe easily; साँस is the common word."
         },
@@ -97,29 +106,150 @@
           "pos": "noun",
           "english_gloss": "air moved artificially by a fan or similar device",
           "formal_hindi": {
-            "devanagari": "हवा",
-            "transliteration_simple": "hava",
+            "devanagari": "वायु",
+            "transliteration_simple": "vaayu",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "वायु",
-              "transliteration_simple": "vayu",
-              "gender": "f"
+              "devanagari": "पवन",
+              "transliteration_simple": "pavan",
+              "gender": "m"
             }
           ],
-          "also_heard": [],
+          "also_heard": [
+            {
+              "devanagari": "हवा",
+              "roman": "hava",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan; everyday word for air moved by a fan"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "पंखे से कमरे में हवा आ रही है।",
-            "hindi_transliteration_simple": "pankhe se kamre mein hava aa rahi hai.",
-            "english": "Air is coming into the room from the fan."
+            "hindi_devanagari": "पंखे से आती वायु ने कमरे की गर्मी दूर कर दी।",
+            "hindi_transliteration_simple": "pankhe se aati vayu ne kamre ki garmi door kar di.",
+            "english": "The air coming from the fan removed the heat of the room."
           },
           "usage_note": "Same everyday word as sense 1; context distinguishes natural from fan-driven air."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "00E85EA73F271A18CC36483BA5",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "7abb27c0df2964414f32e06c96ba01c8da409706caee0fb62a50bc2ba05d119c",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:32:15.823Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/wind",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "wind",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "natural movement of air outdoors",
+            "formal_hindi": {
+              "devanagari": "हवा",
+              "transliteration_simple": "hava",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वायु",
+                "transliteration_simple": "vayu",
+                "gender": "f"
+              },
+              {
+                "devanagari": "पवन",
+                "transliteration_simple": "pavan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "आज सुबह तेज़ हवा चल रही है।",
+              "hindi_transliteration_simple": "aaj subah tez hava chal rahi hai.",
+              "english": "A strong wind is blowing this morning."
+            },
+            "usage_note": "हवा is the everyday spoken word; वायु and पवन are more formal or literary."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "breath or the ability to breathe normally",
+            "formal_hindi": {
+              "devanagari": "साँस",
+              "transliteration_simple": "saans",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "श्वास",
+                "transliteration_simple": "shvaas",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "दौड़ने के बाद उसकी साँस फूल गई।",
+              "hindi_transliteration_simple": "daudne ke baad uski saans phool gayi.",
+              "english": "After running, he was out of breath."
+            },
+            "usage_note": "Used in the phrase 'out of wind' meaning unable to breathe easily; साँस is the common word."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "air moved artificially by a fan or similar device",
+            "formal_hindi": {
+              "devanagari": "हवा",
+              "transliteration_simple": "hava",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वायु",
+                "transliteration_simple": "vayu",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "पंखे से कमरे में हवा आ रही है।",
+              "hindi_transliteration_simple": "pankhe se kamre mein hava aa rahi hai.",
+              "english": "Air is coming into the room from the fan."
+            },
+            "usage_note": "Same everyday word as sense 1; context distinguishes natural from fan-driven air."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

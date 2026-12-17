@@ -7,19 +7,21 @@
   "freq_rank": 1222,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "3B9642EEC3FDEDCB724C2551CB",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "caaec0bc65823e13d86612d3be7d1be1666b0afcece80a9658182c0bc95e0a7e",
+    "revision_id": "4858DCA968FEBFA8C653328F2B",
+    "revision_number": 2,
+    "parent_revision_id": "3B9642EEC3FDEDCB724C2551CB",
+    "content_sha256": "800a822edfff7d4264d3625f493722d717ed2cfabc17a61de5cd5d430ccc69f7",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:12:44.666Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/awesome",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,19 +49,19 @@
           "pos": "adjective",
           "english_gloss": "extremely impressive or exciting; excellent",
           "formal_hindi": {
-            "devanagari": "शानदार",
-            "transliteration_simple": "shaanadaar",
+            "devanagari": "अद्भुत",
+            "transliteration_simple": "adbhut",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अद्भुत",
-              "transliteration_simple": "adbhut",
+              "devanagari": "प्रभावशाली",
+              "transliteration_simple": "prabhaavashaali",
               "gender": null
             },
             {
-              "devanagari": "प्रभावशाली",
-              "transliteration_simple": "prabhaavashaali",
+              "devanagari": "विलक्षण",
+              "transliteration_simple": "vilakshan",
               "gender": null
             }
           ],
@@ -70,12 +77,18 @@
               "roman": "kamaal ka",
               "kind": "everyday",
               "note": "Very common colloquial phrase for something excellent."
+            },
+            {
+              "devanagari": "शानदार",
+              "roman": "shaanadaar",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan, common for 'excellent'"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसका प्रदर्शन बहुत शानदार था।",
-            "hindi_transliteration_simple": "uska pradarshan bahut shaanadaar tha.",
-            "english": "His performance was very awesome."
+            "hindi_devanagari": "उस पर्वत की चोटी से दिखने वाला सूर्योदय अद्भुत था।",
+            "hindi_transliteration_simple": "us parvat ki choti se dikhne wala suryoday adbhut tha.",
+            "english": "The sunrise seen from that mountain peak was awesome."
           },
           "usage_note": "Used for something remarkably good or impressive; the English loanword is frequent in informal speech."
         },
@@ -112,9 +125,118 @@
           "usage_note": "More formal and literary than the first sense; often used for natural scenery or extraordinary sights."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "3B9642EEC3FDEDCB724C2551CB",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "caaec0bc65823e13d86612d3be7d1be1666b0afcece80a9658182c0bc95e0a7e",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:12:44.666Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/awesome",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "awesome",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "extremely impressive or exciting; excellent",
+            "formal_hindi": {
+              "devanagari": "शानदार",
+              "transliteration_simple": "shaanadaar",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अद्भुत",
+                "transliteration_simple": "adbhut",
+                "gender": null
+              },
+              {
+                "devanagari": "प्रभावशाली",
+                "transliteration_simple": "prabhaavashaali",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ऑसम",
+                "roman": "awesome",
+                "kind": "english_loan",
+                "note": "Common in casual urban speech, especially among younger speakers."
+              },
+              {
+                "devanagari": "कमाल का",
+                "roman": "kamaal ka",
+                "kind": "everyday",
+                "note": "Very common colloquial phrase for something excellent."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसका प्रदर्शन बहुत शानदार था।",
+              "hindi_transliteration_simple": "uska pradarshan bahut shaanadaar tha.",
+              "english": "His performance was very awesome."
+            },
+            "usage_note": "Used for something remarkably good or impressive; the English loanword is frequent in informal speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "inspiring awe or wonder; breathtaking",
+            "formal_hindi": {
+              "devanagari": "विस्मयकारी",
+              "transliteration_simple": "vismayakaari",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विहंगम",
+                "transliteration_simple": "vihangam",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अद्भुत",
+                "roman": "adbhut",
+                "kind": "everyday",
+                "note": "Common everyday word for something wonderful or amazing."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पहाड़ से दिखने वाला दृश्य विस्मयकारी था।",
+              "hindi_transliteration_simple": "pahaad se dikhne wala drishya vismayakaari tha.",
+              "english": "The view from the mountain was awesome."
+            },
+            "usage_note": "More formal and literary than the first sense; often used for natural scenery or extraordinary sights."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

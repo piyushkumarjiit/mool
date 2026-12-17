@@ -7,19 +7,21 @@
   "freq_rank": 3121,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "A2690831586A26FB4A3B628ED8",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "d142d8219d243b1bb1bf8c7c166f3a9946b3a267847e3e0940387e1d0f20ca26",
+    "revision_id": "6BFFA0D7DB5D6CD2DAA4F36197",
+    "revision_number": 2,
+    "parent_revision_id": "A2690831586A26FB4A3B628ED8",
+    "content_sha256": "1480e1ed2a14cfb913ddb589c55cdeb0e0510511b700419e800c382f1f8e089b",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:05:50.858Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/mount",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,29 +81,27 @@
           "pos": "verb",
           "english_gloss": "to get on a horse, bicycle, or similar thing",
           "formal_hindi": {
-            "devanagari": "सवार होना",
-            "transliteration_simple": "savaar hona",
+            "devanagari": "आरोहण करना",
+            "transliteration_simple": "aarohan karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "आरोहण करना",
-              "transliteration_simple": "aarohan karna",
+              "devanagari": "सवार होना",
+              "transliteration_simple": "savaar hona",
+              "gender": null
+            },
+            {
+              "devanagari": "चढ़ना",
+              "transliteration_simple": "chadhna",
               "gender": null
             }
           ],
-          "also_heard": [
-            {
-              "devanagari": "चढ़ना",
-              "roman": "chadhna",
-              "kind": "everyday",
-              "note": "Common everyday verb for climbing onto something."
-            }
-          ],
+          "also_heard": [],
           "example": {
-            "hindi_devanagari": "उसने घोड़े पर सवार होकर यात्रा शुरू की।",
-            "hindi_transliteration_simple": "usne ghode par savaar hokar yatra shuru ki.",
-            "english": "He began the journey by mounting the horse."
+            "hindi_devanagari": "सैनिक ने घोड़े पर आरोहण करना शुरू किया।",
+            "hindi_transliteration_simple": "sainik ne ghode par aarohan karna shuru kiya.",
+            "english": "The soldier began to mount the horse."
           },
           "usage_note": "Used for getting onto an animal or vehicle; सवार होना is the natural formal phrase."
         },
@@ -106,14 +111,19 @@
           "pos": "verb",
           "english_gloss": "to fix or attach something in position",
           "formal_hindi": {
-            "devanagari": "लगाना",
-            "transliteration_simple": "lagana",
+            "devanagari": "जड़ना",
+            "transliteration_simple": "jadna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "जड़ना",
-              "transliteration_simple": "jadna",
+              "devanagari": "लगाना",
+              "transliteration_simple": "lagana",
+              "gender": null
+            },
+            {
+              "devanagari": "जड़ावट",
+              "transliteration_simple": "jadavat",
               "gender": null
             }
           ],
@@ -126,16 +136,146 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "कर्मचारी ने दीवार पर नया पंखा लगाया।",
-            "hindi_transliteration_simple": "karmachari ne deewar par naya pankha lagaya.",
-            "english": "The worker mounted a new fan on the wall."
+            "hindi_devanagari": "कारीगर ने दीवार में मूर्ति जड़ना आरंभ किया।",
+            "hindi_transliteration_simple": "kaarigar ne deewar mein murti jadna aarambh kiya.",
+            "english": "The craftsman began to mount the statue in the wall."
           },
           "usage_note": "For attaching or installing an object; लगाना is the most natural formal verb."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "A2690831586A26FB4A3B628ED8",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "d142d8219d243b1bb1bf8c7c166f3a9946b3a267847e3e0940387e1d0f20ca26",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:05:50.858Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/mount",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "mount",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a mountain or high hill",
+            "formal_hindi": {
+              "devanagari": "पर्वत",
+              "transliteration_simple": "parvat",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अचल",
+                "transliteration_simple": "achal",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पहाड़",
+                "roman": "pahaad",
+                "kind": "everyday",
+                "note": "The ordinary spoken word for a hill or mountain."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यात्री दूर से ऊँचा पर्वत देखकर रुक गए।",
+              "hindi_transliteration_simple": "yatri door se ooncha parvat dekhkar ruk gaye.",
+              "english": "The travellers stopped on seeing the high mountain from afar."
+            },
+            "usage_note": "In English, 'mount' as a noun is mostly literary or appears in proper names; the standard Hindi equivalent is पर्वत."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to get on a horse, bicycle, or similar thing",
+            "formal_hindi": {
+              "devanagari": "सवार होना",
+              "transliteration_simple": "savaar hona",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आरोहण करना",
+                "transliteration_simple": "aarohan karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "चढ़ना",
+                "roman": "chadhna",
+                "kind": "everyday",
+                "note": "Common everyday verb for climbing onto something."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने घोड़े पर सवार होकर यात्रा शुरू की।",
+              "hindi_transliteration_simple": "usne ghode par savaar hokar yatra shuru ki.",
+              "english": "He began the journey by mounting the horse."
+            },
+            "usage_note": "Used for getting onto an animal or vehicle; सवार होना is the natural formal phrase."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to fix or attach something in position",
+            "formal_hindi": {
+              "devanagari": "लगाना",
+              "transliteration_simple": "lagana",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "जड़ना",
+                "transliteration_simple": "jadna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फिट करना",
+                "roman": "fit karna",
+                "kind": "english_loan",
+                "note": "Common in technical and household contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कर्मचारी ने दीवार पर नया पंखा लगाया।",
+              "hindi_transliteration_simple": "karmachari ne deewar par naya pankha lagaya.",
+              "english": "The worker mounted a new fan on the wall."
+            },
+            "usage_note": "For attaching or installing an object; लगाना is the most natural formal verb."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

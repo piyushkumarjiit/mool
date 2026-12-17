@@ -7,19 +7,21 @@
   "freq_rank": 2404,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "9FBC046BB9FFEF8CF2097DE36F",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "f86773a6b7ffd78fd3f163e7df01d72d34d85f475fab5fe121267112569c9d41",
+    "revision_id": "63DE47FCA486271BE4A237BBE8",
+    "revision_number": 2,
+    "parent_revision_id": "9FBC046BB9FFEF8CF2097DE36F",
+    "content_sha256": "83af383d1696b3ac16d781528829798a9f5414cd6e8f4ebf782c2ac2fa33140d",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:53:09.018Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/recommend",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,29 +49,29 @@
           "pos": "verb",
           "english_gloss": "to suggest that something or someone is a good choice",
           "formal_hindi": {
-            "devanagari": "सिफ़ारिश करना",
-            "transliteration_simple": "sifaarish karna",
+            "devanagari": "अनुशंसा करना",
+            "transliteration_simple": "anushansa karna",
             "gender": null
           },
-          "alt_formal_hindi": [
-            {
-              "devanagari": "अनुशंसा करना",
-              "transliteration_simple": "anushansa karna",
-              "gender": null
-            }
-          ],
+          "alt_formal_hindi": [],
           "also_heard": [
             {
               "devanagari": "सलाह देना",
               "roman": "salah dena",
               "kind": "everyday",
               "note": "Everyday way to say you are advising a choice."
+            },
+            {
+              "devanagari": "सिफ़ारिश करना",
+              "roman": "sifaarish karna",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan; everyday word for recommending"
             }
           ],
           "example": {
-            "hindi_devanagari": "मैं इस पुस्तक की सिफ़ारिश करता हूँ।",
-            "hindi_transliteration_simple": "main is pustak ki sifaarish karta hoon.",
-            "english": "I recommend this book."
+            "hindi_devanagari": "समिति ने इस पुस्तक की अनुशंसा की है।",
+            "hindi_transliteration_simple": "samiti ne is pustak ki anushansa ki hai.",
+            "english": "The committee has recommended this book."
           },
           "usage_note": "The standard everyday way to recommend a person or thing; अनुशंसा is more formal and official."
         },
@@ -95,9 +102,101 @@
           "usage_note": "Used when advising a course of action, often in formal or medical contexts."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "9FBC046BB9FFEF8CF2097DE36F",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "f86773a6b7ffd78fd3f163e7df01d72d34d85f475fab5fe121267112569c9d41",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:53:09.018Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/recommend",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "recommend",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to suggest that something or someone is a good choice",
+            "formal_hindi": {
+              "devanagari": "सिफ़ारिश करना",
+              "transliteration_simple": "sifaarish karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अनुशंसा करना",
+                "transliteration_simple": "anushansa karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सलाह देना",
+                "roman": "salah dena",
+                "kind": "everyday",
+                "note": "Everyday way to say you are advising a choice."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मैं इस पुस्तक की सिफ़ारिश करता हूँ।",
+              "hindi_transliteration_simple": "main is pustak ki sifaarish karta hoon.",
+              "english": "I recommend this book."
+            },
+            "usage_note": "The standard everyday way to recommend a person or thing; अनुशंसा is more formal and official."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to advise a course of action",
+            "formal_hindi": {
+              "devanagari": "परामर्श देना",
+              "transliteration_simple": "paraamarsh dena",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "सलाह देना",
+                "roman": "salah dena",
+                "kind": "everyday",
+                "note": "Common in spoken advice-giving contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "चिकित्सक ने विश्राम का परामर्श दिया।",
+              "hindi_transliteration_simple": "chikitsak ne vishraam ka paraamarsh diya.",
+              "english": "The doctor recommended rest."
+            },
+            "usage_note": "Used when advising a course of action, often in formal or medical contexts."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 1196,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "56FEE6E0ECEFB4C76E41D63CBC",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "b753994aade3b30bf4a3c679d51776a170b9b0762aa5f3b20245f86d514963bc",
+    "revision_id": "69D68A9ABB772464FADEBBF694",
+    "revision_number": 2,
+    "parent_revision_id": "56FEE6E0ECEFB4C76E41D63CBC",
+    "content_sha256": "1a26635e44c24d447709f10cbe1dbec2cdf9786b209bb006387b7a664b5f9e8a",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:29:34.069Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/seriously",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +92,14 @@
           "pos": "adverb",
           "english_gloss": "to a great or intense degree; very much",
           "formal_hindi": {
-            "devanagari": "बहुत अधिक",
-            "transliteration_simple": "bahut adhik",
+            "devanagari": "अत्यधिक",
+            "transliteration_simple": "atyadhik",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अत्यधिक",
-              "transliteration_simple": "atyadhik",
+              "devanagari": "बहुत अधिक",
+              "transliteration_simple": "bahut adhik",
               "gender": null
             }
           ],
@@ -105,9 +112,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "मुझे इस बात की बहुत अधिक चिंता है।",
-            "hindi_transliteration_simple": "mujhe is baat ki bahut adhik chinta hai.",
-            "english": "I am seriously worried about this matter."
+            "hindi_devanagari": "उसकी बातों से मुझे अत्यधिक कष्ट हुआ।",
+            "hindi_transliteration_simple": "uski baaton se mujhe atyadhik kasht hua.",
+            "english": "I was greatly distressed by his words."
           },
           "usage_note": "Used as an intensifier before adjectives or verbs of feeling; the formal phrase is neutral and widely understood."
         },
@@ -150,9 +157,156 @@
           "usage_note": "Conversational discourse marker expressing surprise or emphasis; the formal options are neutral and widely used."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "56FEE6E0ECEFB4C76E41D63CBC",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "b753994aade3b30bf4a3c679d51776a170b9b0762aa5f3b20245f86d514963bc",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:29:34.069Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:seriously#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/seriously",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "seriously",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "in a serious, earnest, or literal manner",
+            "formal_hindi": {
+              "devanagari": "गंभीर रूप से",
+              "transliteration_simple": "gambhir roop se",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "गंभीरता से",
+                "transliteration_simple": "gambhirta se",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सीरियसली",
+                "roman": "seriously",
+                "kind": "english_loan",
+                "note": "Common in informal urban speech."
+              },
+              {
+                "devanagari": "गंभीरता पूर्वक",
+                "roman": "gambhirta poorvak",
+                "kind": "everyday",
+                "note": "Formal-sounding but used in speech and writing."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने गंभीर रूप से कहा कि वह इस बार सच बोल रहा है।",
+              "hindi_transliteration_simple": "usne gambhir roop se kaha ki vah is baar sach bol raha hai.",
+              "english": "He said seriously that he is telling the truth this time."
+            },
+            "usage_note": "Standard adverbial phrase for acting or speaking in earnest; fits both formal writing and neutral speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "to a great or intense degree; very much",
+            "formal_hindi": {
+              "devanagari": "बहुत अधिक",
+              "transliteration_simple": "bahut adhik",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अत्यधिक",
+                "transliteration_simple": "atyadhik",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बहुत ज़्यादा",
+                "roman": "bahut zyada",
+                "kind": "everyday",
+                "note": "Everyday spoken intensifier."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मुझे इस बात की बहुत अधिक चिंता है।",
+              "hindi_transliteration_simple": "mujhe is baat ki bahut adhik chinta hai.",
+              "english": "I am seriously worried about this matter."
+            },
+            "usage_note": "Used as an intensifier before adjectives or verbs of feeling; the formal phrase is neutral and widely understood."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adverb",
+            "english_gloss": "used to express disbelief or to emphasize a point in conversation",
+            "formal_hindi": {
+              "devanagari": "सचमुच",
+              "transliteration_simple": "sachmuch",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वास्तव में",
+                "transliteration_simple": "vastav mein",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सच में",
+                "roman": "sach mein",
+                "kind": "everyday",
+                "note": "Very common conversational equivalent."
+              },
+              {
+                "devanagari": "सीरियसली",
+                "roman": "seriously",
+                "kind": "english_loan",
+                "note": "Frequent in casual urban conversation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "सचमुच, तुमने यह काम अकेले किया?",
+              "hindi_transliteration_simple": "sachmuch, tumne yah kaam akele kiya?",
+              "english": "Seriously, you did this work alone?"
+            },
+            "usage_note": "Conversational discourse marker expressing surprise or emphasis; the formal options are neutral and widely used."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 1643,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "0466CDF04095FFD82D574BA0A0",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "c8f947f517b90607bc4c7f72b4969d1ce10c52aebb4e96dd20f4ba269d813b1f",
+    "revision_id": "F772C8E21442BBF41C4332D53E",
+    "revision_number": 2,
+    "parent_revision_id": "0466CDF04095FFD82D574BA0A0",
+    "content_sha256": "09e8826c9b994e8821e52804b1954cab5e4a50c7d282b1f6601b5b94165199d0",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:41:07.625Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/correct",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -116,11 +123,16 @@
           "pos": "adverb",
           "english_gloss": "in a correct manner; rightly",
           "formal_hindi": {
-            "devanagari": "सही ढंग से",
-            "transliteration_simple": "sahi dhang se",
+            "devanagari": "शुद्ध रूप से",
+            "transliteration_simple": "shuddh roop se",
             "gender": null
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "उचित रूप से",
+              "transliteration_simple": "uchit roop se",
+              "gender": null
+            },
             {
               "devanagari": "ठीक प्रकार से",
               "transliteration_simple": "theek prakar se",
@@ -133,19 +145,165 @@
               "roman": "theek",
               "kind": "everyday",
               "note": "Very common spoken word for 'rightly' or 'fine'."
+            },
+            {
+              "devanagari": "सही ढंग से",
+              "roman": "sahi dhang se",
+              "kind": "everyday",
+              "note": "everyday phrasing with Urdu-origin सही; replaced by Sanskrit-rooted शुद्ध रूप से"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने सही ढंग से काम पूरा किया।",
-            "hindi_transliteration_simple": "usne sahi dhang se kaam poora kiya.",
-            "english": "He completed the work in the correct manner."
+            "hindi_devanagari": "उसने प्रश्न का उत्तर शुद्ध रूप से दिया।",
+            "hindi_transliteration_simple": "usne prashn ka uttar shuddh roop se diya.",
+            "english": "He answered the question in a correct manner."
           },
           "usage_note": "Adverbial use describing how something is done rightly."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "0466CDF04095FFD82D574BA0A0",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "c8f947f517b90607bc4c7f72b4969d1ce10c52aebb4e96dd20f4ba269d813b1f",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:41:07.625Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:correct#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/correct",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "correct",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "free from error; accurate or true",
+            "formal_hindi": {
+              "devanagari": "सही",
+              "transliteration_simple": "sahi",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "शुद्ध",
+                "transliteration_simple": "shuddh",
+                "gender": null
+              },
+              {
+                "devanagari": "त्रुटिरहित",
+                "transliteration_simple": "trutirahit",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "दुरुस्त",
+                "roman": "durust",
+                "kind": "everyday",
+                "note": "Common in speech for 'right' or 'in order'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "आपका उत्तर बिलकुल सही है।",
+              "hindi_transliteration_simple": "aapka uttar bilkul sahi hai.",
+              "english": "Your answer is completely correct."
+            },
+            "usage_note": "The most common everyday adjective for something accurate or right."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "conforming to accepted standards of behaviour; proper",
+            "formal_hindi": {
+              "devanagari": "उचित",
+              "transliteration_simple": "uchit",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "शिष्ट",
+                "transliteration_simple": "shisht",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सभ्य",
+                "roman": "sabhy",
+                "kind": "everyday",
+                "note": "Often used for polite or well-mannered behaviour."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "सभा में उचित आचरण रखना चाहिए।",
+              "hindi_transliteration_simple": "sabha mein uchit aacharan rakhna chahiye.",
+              "english": "One should keep proper conduct in a gathering."
+            },
+            "usage_note": "Used for behaviour or manners that meet accepted standards."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adverb",
+            "english_gloss": "in a correct manner; rightly",
+            "formal_hindi": {
+              "devanagari": "सही ढंग से",
+              "transliteration_simple": "sahi dhang se",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "ठीक प्रकार से",
+                "transliteration_simple": "theek prakar se",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ठीक",
+                "roman": "theek",
+                "kind": "everyday",
+                "note": "Very common spoken word for 'rightly' or 'fine'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने सही ढंग से काम पूरा किया।",
+              "hindi_transliteration_simple": "usne sahi dhang se kaam poora kiya.",
+              "english": "He completed the work in the correct manner."
+            },
+            "usage_note": "Adverbial use describing how something is done rightly."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

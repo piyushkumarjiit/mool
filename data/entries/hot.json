@@ -7,19 +7,21 @@
   "freq_rank": 678,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "EBAAD716564210BACD15FF813A",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "4eed1a9f249dd0753dd56ae261b31edc9d27c7ed82089c9709db9c6c9fc6d625",
+    "revision_id": "8C652EB0549F3F0065D650A3E5",
+    "revision_number": 2,
+    "parent_revision_id": "EBAAD716564210BACD15FF813A",
+    "content_sha256": "11cd4af5159a4633333522bb935208a017177198cd4bf76d1e182fcfa8df67f5",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:00:06.797Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/hot",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,14 +86,14 @@
           "pos": "adjective",
           "english_gloss": "spicy or pungent in taste",
           "formal_hindi": {
-            "devanagari": "चटपटा",
-            "transliteration_simple": "chatpata",
+            "devanagari": "तीखा",
+            "transliteration_simple": "tikha",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "तीखा",
-              "transliteration_simple": "tikha",
+              "devanagari": "चटपटा",
+              "transliteration_simple": "chatpata",
               "gender": null
             }
           ],
@@ -99,9 +106,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "यह मसाला बहुत चटपटा है, ज़्यादा मत डालो।",
-            "hindi_transliteration_simple": "yah masala bahut chatpata hai, zyada mat daalo.",
-            "english": "This spice mix is very hot; do not add too much."
+            "hindi_devanagari": "इस मिर्च की चटनी बहुत तीखी है, इसलिए इसे थोड़ा-थोड़ा ही खाइए।",
+            "hindi_transliteration_simple": "is mirch ki chatni bahut tikhi hai, isliye ise thoda-thoda hi khaiye.",
+            "english": "This chilli chutney is very pungent, so eat it only in small amounts."
           },
           "usage_note": "Used for strongly spiced food; 'तीखा' is the more literal term for pungency."
         },
@@ -138,9 +145,144 @@
           "usage_note": "For trending or popular things, formal Hindi prefers 'लोकप्रिय'; the English loan 'हॉट' is informal and media-driven."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "EBAAD716564210BACD15FF813A",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "4eed1a9f249dd0753dd56ae261b31edc9d27c7ed82089c9709db9c6c9fc6d625",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:00:06.797Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:hot#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/hot",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "hot",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "having or giving off a high temperature",
+            "formal_hindi": {
+              "devanagari": "गरम",
+              "transliteration_simple": "garam",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "उष्ण",
+                "transliteration_simple": "ushn",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गर्म",
+                "roman": "garm",
+                "kind": "everyday",
+                "note": "Common spelling variant in everyday speech and writing."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "चाय अभी बहुत गरम है, थोड़ा ठंडा होने दो।",
+              "hindi_transliteration_simple": "chay abhi bahut garam hai, thoda thanda hone do.",
+              "english": "The tea is very hot right now; let it cool a little."
+            },
+            "usage_note": "The standard everyday adjective for high temperature, used for food, drinks, weather, and objects."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "spicy or pungent in taste",
+            "formal_hindi": {
+              "devanagari": "चटपटा",
+              "transliteration_simple": "chatpata",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "तीखा",
+                "transliteration_simple": "tikha",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "चटकदार",
+                "roman": "chatakdaar",
+                "kind": "everyday",
+                "note": "Often used for food with a sharp, lively taste."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह मसाला बहुत चटपटा है, ज़्यादा मत डालो।",
+              "hindi_transliteration_simple": "yah masala bahut chatpata hai, zyada mat daalo.",
+              "english": "This spice mix is very hot; do not add too much."
+            },
+            "usage_note": "Used for strongly spiced food; 'तीखा' is the more literal term for pungency."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "currently popular or in great demand",
+            "formal_hindi": {
+              "devanagari": "लोकप्रिय",
+              "transliteration_simple": "lokapriy",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रचलित",
+                "transliteration_simple": "prachalit",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "हॉट",
+                "roman": "hot",
+                "kind": "english_loan",
+                "note": "Common in media and marketing for trending items."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह गीत आजकल बहुत लोकप्रिय है।",
+              "hindi_transliteration_simple": "yah geet aajkal bahut lokapriy hai.",
+              "english": "This song is very hot these days."
+            },
+            "usage_note": "For trending or popular things, formal Hindi prefers 'लोकप्रिय'; the English loan 'हॉट' is informal and media-driven."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

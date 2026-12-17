@@ -7,19 +7,21 @@
   "freq_rank": null,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "BC31F6BB3F84771BEF3423E253",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "d2ee5255832f18643089fc6063fdd29ab0bd310af39cf1bfc5e987b733a8e645",
+    "revision_id": "8ECE5D364F9EE05DEC0E783D67",
+    "revision_number": 2,
+    "parent_revision_id": "BC31F6BB3F84771BEF3423E253",
+    "content_sha256": "6c14e838d1978741fbed4d689c539c70b43369477bccecac0a989bd40ad48c85",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:50:19.830Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/zip",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -100,19 +107,19 @@
           "pos": "noun",
           "english_gloss": "energy or liveliness",
           "formal_hindi": {
-            "devanagari": "जोश",
-            "transliteration_simple": "josh",
-            "gender": "m"
+            "devanagari": "ऊर्जा",
+            "transliteration_simple": "urja",
+            "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "ऊर्जा",
-              "transliteration_simple": "urja",
+              "devanagari": "फुर्ती",
+              "transliteration_simple": "phurti",
               "gender": "f"
             },
             {
-              "devanagari": "फुर्ती",
-              "transliteration_simple": "phurti",
+              "devanagari": "स्फूर्ति",
+              "transliteration_simple": "sphurti",
               "gender": "f"
             }
           ],
@@ -122,19 +129,154 @@
               "roman": "zip",
               "kind": "english_loan",
               "note": "Informal English loan used for energy or drive."
+            },
+            {
+              "devanagari": "जोश",
+              "roman": "josh",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan used for 'energy/enthusiasm'"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसके काम में हमेशा जोश दिखाई देता है।",
-            "hindi_transliteration_simple": "uske kaam mein hamesha josh dikhai deta hai.",
-            "english": "There is always energy in his work."
+            "hindi_devanagari": "उसके भाषण में एक विशेष ऊर्जा थी।",
+            "hindi_transliteration_simple": "uske bhashan mein ek vishesh urja thi.",
+            "english": "There was a special energy in his speech."
           },
           "usage_note": "Common formal equivalents for liveliness or drive."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "BC31F6BB3F84771BEF3423E253",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "d2ee5255832f18643089fc6063fdd29ab0bd310af39cf1bfc5e987b733a8e645",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:50:19.830Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/zip",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "zip",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a fastener with interlocking teeth used to close clothing or bags",
+            "formal_hindi": {
+              "devanagari": "जिप",
+              "transliteration_simple": "jip",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "ज़िपर",
+                "roman": "zipar",
+                "kind": "everyday",
+                "note": "Very common in everyday speech for the fastener."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपने बैग की जिप बंद कर दी।",
+              "hindi_transliteration_simple": "usne apne baig ki jip band kar di.",
+              "english": "She closed the zip of her bag."
+            },
+            "usage_note": "Naturalized loanword; the everyday variant ज़िपर is also widely used."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a short high-pitched sound made by something moving fast",
+            "formal_hindi": {
+              "devanagari": "सनसनाहट",
+              "transliteration_simple": "sansanahat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सरसराहट",
+                "transliteration_simple": "sarsarahat",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ज़िप",
+                "roman": "zip",
+                "kind": "english_loan",
+                "note": "Used for the whizzing sound of a fast-moving object."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "तेज़ हवा में तीर की सनसनाहट सुनाई दी।",
+              "hindi_transliteration_simple": "tez hava mein tir ki sansanahat sunai di.",
+              "english": "The whizzing sound of the arrow was heard in the strong wind."
+            },
+            "usage_note": "Formal Hindi uses sound-echo nouns like सनसनाहट for this sense."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "energy or liveliness",
+            "formal_hindi": {
+              "devanagari": "जोश",
+              "transliteration_simple": "josh",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "ऊर्जा",
+                "transliteration_simple": "urja",
+                "gender": "f"
+              },
+              {
+                "devanagari": "फुर्ती",
+                "transliteration_simple": "phurti",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ज़िप",
+                "roman": "zip",
+                "kind": "english_loan",
+                "note": "Informal English loan used for energy or drive."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसके काम में हमेशा जोश दिखाई देता है।",
+              "hindi_transliteration_simple": "uske kaam mein hamesha josh dikhai deta hai.",
+              "english": "There is always energy in his work."
+            },
+            "usage_note": "Common formal equivalents for liveliness or drive."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

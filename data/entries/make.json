@@ -7,19 +7,21 @@
   "freq_rank": 84,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "BE1762DE040DE4B6A4FEA0C106",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "781d7f97ee8267a5fe03351ffa6b26769d97d71c2d945d3df7f844ffd2d4ded0",
+    "revision_id": "5EC8A50EB8596FB5071A95B4C4",
+    "revision_number": 2,
+    "parent_revision_id": "BE1762DE040DE4B6A4FEA0C106",
+    "content_sha256": "b8e672df041d7827b43fcd13133eaf9bf6cabcc3e5e320444a4d4c0d5eacea62",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:50:35.331Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/make",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -111,14 +118,14 @@
           "pos": "verb",
           "english_gloss": "to cause something to happen or bring it about",
           "formal_hindi": {
-            "devanagari": "करना",
-            "transliteration_simple": "karna",
+            "devanagari": "उत्पन्न करना",
+            "transliteration_simple": "utpann karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "उत्पन्न करना",
-              "transliteration_simple": "utpann karna",
+              "devanagari": "कारण होना",
+              "transliteration_simple": "karan hona",
               "gender": null
             }
           ],
@@ -128,19 +135,160 @@
               "roman": "paida karna",
               "kind": "everyday",
               "note": "Common spoken phrase for causing or producing something."
+            },
+            {
+              "devanagari": "करना",
+              "roman": "karna",
+              "kind": "everyday",
+              "note": "generic 'do', too vague for 'bring about'"
             }
           ],
           "example": {
-            "hindi_devanagari": "इस बात ने उसे बहुत खुश कर दिया।",
-            "hindi_transliteration_simple": "is baat ne use bahut khush kar diya.",
-            "english": "This matter made him very happy."
+            "hindi_devanagari": "इस नीति से ग्रामीण क्षेत्रों में नए रोज़गार उत्पन्न हुए।",
+            "hindi_transliteration_simple": "is niti se gramin kshetron mein naye rojgar utpann hue.",
+            "english": "This policy brought about new employment in rural areas."
           },
           "usage_note": "In causative expressions Hindi typically uses करना with an adjective or noun rather than a single verb for make."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "BE1762DE040DE4B6A4FEA0C106",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "781d7f97ee8267a5fe03351ffa6b26769d97d71c2d945d3df7f844ffd2d4ded0",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:50:35.331Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/make",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "make",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to create, build, or produce something",
+            "formal_hindi": {
+              "devanagari": "बनाना",
+              "transliteration_simple": "banana",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "रचना",
+                "transliteration_simple": "rachna",
+                "gender": null
+              },
+              {
+                "devanagari": "निर्माण करना",
+                "transliteration_simple": "nirman karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बनवाना",
+                "roman": "banvana",
+                "kind": "everyday",
+                "note": "Causative form, common when someone gets something made."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कारीगर ने मेज़ बनाई।",
+              "hindi_transliteration_simple": "karigar ne mez banai.",
+              "english": "The craftsman made a table."
+            },
+            "usage_note": "The most general verb for making or producing anything; रचना is more literary and निर्माण करना more formal."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to write or compose a piece of work",
+            "formal_hindi": {
+              "devanagari": "रचना",
+              "transliteration_simple": "rachna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "रचना करना",
+                "transliteration_simple": "rachna karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "लिखना",
+                "roman": "likhna",
+                "kind": "everyday",
+                "note": "Everyday word for writing, often used where English says make a poem or song."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कवि ने एक सुंदर कविता रची।",
+              "hindi_transliteration_simple": "kavi ne ek sundar kavita rachi.",
+              "english": "The poet composed a beautiful poem."
+            },
+            "usage_note": "Used for composing poems, songs, or stories; लिखना is the plainer everyday alternative."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to cause something to happen or bring it about",
+            "formal_hindi": {
+              "devanagari": "करना",
+              "transliteration_simple": "karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "उत्पन्न करना",
+                "transliteration_simple": "utpann karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पैदा करना",
+                "roman": "paida karna",
+                "kind": "everyday",
+                "note": "Common spoken phrase for causing or producing something."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस बात ने उसे बहुत खुश कर दिया।",
+              "hindi_transliteration_simple": "is baat ne use bahut khush kar diya.",
+              "english": "This matter made him very happy."
+            },
+            "usage_note": "In causative expressions Hindi typically uses करना with an adjective or noun rather than a single verb for make."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

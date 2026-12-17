@@ -7,19 +7,21 @@
   "freq_rank": 4045,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "612511850FD8391B128D3FBFBE",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "e622a4cf7a91292233a5832ae25436e49ded23f4585278bbaedc088a8210aab9",
+    "revision_id": "29ACB4A883FA7C7E75E61E031F",
+    "revision_number": 2,
+    "parent_revision_id": "612511850FD8391B128D3FBFBE",
+    "content_sha256": "c9542a7ab2f1bb0104a1d117abc4ae4d8b82227bd59850ca033369d8a8a150d7",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:22:01.990Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/stat",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,19 +49,19 @@
           "pos": "adverb",
           "english_gloss": "immediately, at once, with no delay (informal, chiefly in medical or urgent contexts)",
           "formal_hindi": {
-            "devanagari": "तुरंत",
-            "transliteration_simple": "turant",
+            "devanagari": "तत्काल",
+            "transliteration_simple": "tatkaal",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "फौरन",
-              "transliteration_simple": "phauran",
+              "devanagari": "तुरंत",
+              "transliteration_simple": "turant",
               "gender": null
             },
             {
-              "devanagari": "तत्काल",
-              "transliteration_simple": "tatkaal",
+              "devanagari": "शीघ्र",
+              "transliteration_simple": "shighra",
               "gender": null
             }
           ],
@@ -64,12 +71,18 @@
               "roman": "stat",
               "kind": "english_loan",
               "note": "Used in informal speech, especially in hospital or emergency settings."
+            },
+            {
+              "devanagari": "फौरन",
+              "roman": "phauran",
+              "kind": "everyday",
+              "note": "Urdu/Persian loan for 'at once'; not formal"
             }
           ],
           "example": {
-            "hindi_devanagari": "रोगी को तुरंत चिकित्सक के पास ले जाओ।",
-            "hindi_transliteration_simple": "rogi ko turant chikitsak ke paas le jao.",
-            "english": "Take the patient to the doctor immediately."
+            "hindi_devanagari": "रोगी की दशा बिगड़ती देख चिकित्सक ने तत्काल उपचार आरंभ करने का आदेश दिया।",
+            "hindi_transliteration_simple": "rogi ki dasha bigadti dekh chikitsak ne tatkaal upchar aarambh karne ka aadesh diya.",
+            "english": "Seeing the patient's condition worsen, the physician ordered treatment to begin immediately."
           },
           "usage_note": "Informal English clipping used as an urgent adverb; the standard Hindi equivalents are तुरंत and तत्काल."
         },
@@ -106,9 +119,112 @@
           "usage_note": "Informal clipping of 'statistic'; in formal Hindi use आँकड़ा or सांख्यिकीय आँकड़ा."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "612511850FD8391B128D3FBFBE",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "e622a4cf7a91292233a5832ae25436e49ded23f4585278bbaedc088a8210aab9",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:22:01.990Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/stat",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "stat",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "immediately, at once, with no delay (informal, chiefly in medical or urgent contexts)",
+            "formal_hindi": {
+              "devanagari": "तुरंत",
+              "transliteration_simple": "turant",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "फौरन",
+                "transliteration_simple": "phauran",
+                "gender": null
+              },
+              {
+                "devanagari": "तत्काल",
+                "transliteration_simple": "tatkaal",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "स्टैट",
+                "roman": "stat",
+                "kind": "english_loan",
+                "note": "Used in informal speech, especially in hospital or emergency settings."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "रोगी को तुरंत चिकित्सक के पास ले जाओ।",
+              "hindi_transliteration_simple": "rogi ko turant chikitsak ke paas le jao.",
+              "english": "Take the patient to the doctor immediately."
+            },
+            "usage_note": "Informal English clipping used as an urgent adverb; the standard Hindi equivalents are तुरंत and तत्काल."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a statistic or numerical figure, especially in sports or data summaries (informal clipping)",
+            "formal_hindi": {
+              "devanagari": "आँकड़ा",
+              "transliteration_simple": "aankda",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सांख्यिकीय आँकड़ा",
+                "transliteration_simple": "saankhyikiy aankda",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "स्टैट",
+                "roman": "stat",
+                "kind": "english_loan",
+                "note": "Common in sports commentary and informal data talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "खिलाड़ी का यह आँकड़ा बहुत प्रभावशाली है।",
+              "hindi_transliteration_simple": "khiladi ka yah aankda bahut prabhavshali hai.",
+              "english": "This statistic for the player is very impressive."
+            },
+            "usage_note": "Informal clipping of 'statistic'; in formal Hindi use आँकड़ा or सांख्यिकीय आँकड़ा."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

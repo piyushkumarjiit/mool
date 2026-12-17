@@ -7,19 +7,21 @@
   "freq_rank": 275,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "0A833B5D9B212C4E3D02AAC972",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "1876602db74e828df5d82d2bad64c67f50d7a314b538e7f39e0b698834d2b394",
+    "revision_id": "7CAC61861A3E489947F8C60500",
+    "revision_number": 2,
+    "parent_revision_id": "0A833B5D9B212C4E3D02AAC972",
+    "content_sha256": "c545816d31cf6233fe8c62bee7c1653ec1253eb6c8a289a93a161913ca775e35",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:53:19.142Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/white",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:white#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,34 +54,32 @@
           "pos": "adjective",
           "english_gloss": "having the bright, colourless appearance of fresh snow or milk",
           "formal_hindi": {
-            "devanagari": "सफ़ेद",
-            "transliteration_simple": "safed",
+            "devanagari": "श्वेत",
+            "transliteration_simple": "shvet",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "श्वेत",
-              "transliteration_simple": "shvet",
+              "devanagari": "धवल",
+              "transliteration_simple": "dhaval",
               "gender": null
             },
             {
               "devanagari": "उजला",
               "transliteration_simple": "ujla",
               "gender": null
-            }
-          ],
-          "also_heard": [
+            },
             {
-              "devanagari": "धवल",
-              "roman": "dhaval",
-              "kind": "everyday",
-              "note": "Literary and formal register, common in poetry and descriptive writing."
+              "devanagari": "शुक्ल",
+              "transliteration_simple": "shukla",
+              "gender": null
             }
           ],
+          "also_heard": [],
           "example": {
-            "hindi_devanagari": "उसने सफ़ेद कुर्ता पहना था।",
-            "hindi_transliteration_simple": "usne safed kurta pehna tha.",
-            "english": "He was wearing a white kurta."
+            "hindi_devanagari": "पर्वत की चोटी पर श्वेत हिम खिल रहा है।",
+            "hindi_transliteration_simple": "parvat ki choti par shvet him khil raha hai.",
+            "english": "White snow is shining on the mountain peak."
           },
           "usage_note": "The everyday spoken word is सफ़ेद; श्वेत is the more formal or literary equivalent."
         },
@@ -79,36 +89,137 @@
           "pos": "noun",
           "english_gloss": "the colour of fresh snow or milk",
           "formal_hindi": {
-            "devanagari": "सफ़ेदी",
-            "transliteration_simple": "safedi",
+            "devanagari": "श्वेतता",
+            "transliteration_simple": "shvettata",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "श्वेतता",
-              "transliteration_simple": "shvetta",
+              "devanagari": "धवलता",
+              "transliteration_simple": "dhavalta",
+              "gender": "f"
+            },
+            {
+              "devanagari": "शुभ्रता",
+              "transliteration_simple": "shubhrata",
               "gender": "f"
             }
           ],
-          "also_heard": [
-            {
-              "devanagari": "सफ़ेद रंग",
-              "roman": "safed rang",
-              "kind": "everyday",
-              "note": "Common colloquial way to name the colour."
-            }
-          ],
+          "also_heard": [],
           "example": {
-            "hindi_devanagari": "दीवार की सफ़ेदी कमरे को उजला बनाती है।",
-            "hindi_transliteration_simple": "deewar ki safedi kamre ko ujla banati hai.",
-            "english": "The white of the wall makes the room bright."
+            "hindi_devanagari": "इस वस्त्र की श्वेतता सूर्य के प्रकाश में और निखर उठी।",
+            "hindi_transliteration_simple": "is vastra ki shvetata surya ke prakash mein aur nikhar uthi.",
+            "english": "The whiteness of this garment became even brighter in the sunlight."
           },
           "usage_note": "सफ़ेदी is the natural noun for the colour white; श्वेतता is more formal and abstract."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "0A833B5D9B212C4E3D02AAC972",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "1876602db74e828df5d82d2bad64c67f50d7a314b538e7f39e0b698834d2b394",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:53:19.142Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/white",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "white",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "having the bright, colourless appearance of fresh snow or milk",
+            "formal_hindi": {
+              "devanagari": "सफ़ेद",
+              "transliteration_simple": "safed",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "श्वेत",
+                "transliteration_simple": "shvet",
+                "gender": null
+              },
+              {
+                "devanagari": "उजला",
+                "transliteration_simple": "ujla",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "धवल",
+                "roman": "dhaval",
+                "kind": "everyday",
+                "note": "Literary and formal register, common in poetry and descriptive writing."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने सफ़ेद कुर्ता पहना था।",
+              "hindi_transliteration_simple": "usne safed kurta pehna tha.",
+              "english": "He was wearing a white kurta."
+            },
+            "usage_note": "The everyday spoken word is सफ़ेद; श्वेत is the more formal or literary equivalent."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the colour of fresh snow or milk",
+            "formal_hindi": {
+              "devanagari": "सफ़ेदी",
+              "transliteration_simple": "safedi",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "श्वेतता",
+                "transliteration_simple": "shvetta",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सफ़ेद रंग",
+                "roman": "safed rang",
+                "kind": "everyday",
+                "note": "Common colloquial way to name the colour."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दीवार की सफ़ेदी कमरे को उजला बनाती है।",
+              "hindi_transliteration_simple": "deewar ki safedi kamre ko ujla banati hai.",
+              "english": "The white of the wall makes the room bright."
+            },
+            "usage_note": "सफ़ेदी is the natural noun for the colour white; श्वेतता is more formal and abstract."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

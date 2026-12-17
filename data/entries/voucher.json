@@ -7,19 +7,21 @@
   "freq_rank": null,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "A3648E91C500FCC839E420B8C0",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "2c5ed5885373b9ad89b68129eba8ed63fe0fd44ae949f9f12bc11702cd35b2f2",
+    "revision_id": "58EB41BC9A06DAB007F4A04C7C",
+    "revision_number": 2,
+    "parent_revision_id": "A3648E91C500FCC839E420B8C0",
+    "content_sha256": "ed4605863ab000ee779a4cf99ad34433930d73cd4c236541b8ba1445d69103f2",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:49:59.295Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/voucher",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:voucher#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -73,15 +85,20 @@
           "pos": "noun",
           "english_gloss": "a receipt or written proof of payment",
           "formal_hindi": {
-            "devanagari": "रसीद",
-            "transliteration_simple": "rasid",
-            "gender": "f"
+            "devanagari": "प्रमाणक",
+            "transliteration_simple": "pramaanak",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "प्राप्ति रसीद",
-              "transliteration_simple": "praapti rasid",
-              "gender": "f"
+              "devanagari": "प्रमाणलेख",
+              "transliteration_simple": "pramaanalekh",
+              "gender": "m"
+            },
+            {
+              "devanagari": "बीजक",
+              "transliteration_simple": "beejak",
+              "gender": "m"
             }
           ],
           "also_heard": [
@@ -90,19 +107,122 @@
               "roman": "voucher",
               "kind": "english_loan",
               "note": "Used in accounting for a payment record."
+            },
+            {
+              "devanagari": "रसीद",
+              "roman": "rasid",
+              "kind": "everyday",
+              "note": "Urdu/Persian loan for receipt, replaced by Sanskrit-rooted pramaanak"
             }
           ],
           "example": {
-            "hindi_devanagari": "कृपया भुगतान की रसीद संभालकर रखें।",
-            "hindi_transliteration_simple": "kripya bhugtan ki rasid sambhalkar rakhen.",
-            "english": "Please keep the payment receipt safely."
+            "hindi_devanagari": "भुगतान के समय कार्यालय ने मुझे एक प्रमाणक दिया।",
+            "hindi_transliteration_simple": "bhugatan ke samay karyalay ne mujhe ek pramanak diya.",
+            "english": "At the time of payment, the office gave me a voucher."
           },
           "usage_note": "Everyday formal term for a receipt; in accounting contexts the loanword is common."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "A3648E91C500FCC839E420B8C0",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "2c5ed5885373b9ad89b68129eba8ed63fe0fd44ae949f9f12bc11702cd35b2f2",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:49:59.295Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:voucher#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/voucher",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "voucher",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a paper slip or token that can be exchanged for goods or services, or that gives the holder a discount",
+            "formal_hindi": {
+              "devanagari": "कूपन",
+              "transliteration_simple": "kupan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "वाउचर",
+                "roman": "voucher",
+                "kind": "english_loan",
+                "note": "Common in retail and office settings."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने दुकान में कूपन दिखाकर छूट ली।",
+              "hindi_transliteration_simple": "usne dukaan mein kupan dikhakar chhoot li.",
+              "english": "He showed the voucher at the shop and took the discount."
+            },
+            "usage_note": "Standard term for a discount or exchange slip; the loanword is also widely used."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a receipt or written proof of payment",
+            "formal_hindi": {
+              "devanagari": "रसीद",
+              "transliteration_simple": "rasid",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्राप्ति रसीद",
+                "transliteration_simple": "praapti rasid",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "वाउचर",
+                "roman": "voucher",
+                "kind": "english_loan",
+                "note": "Used in accounting for a payment record."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कृपया भुगतान की रसीद संभालकर रखें।",
+              "hindi_transliteration_simple": "kripya bhugtan ki rasid sambhalkar rakhen.",
+              "english": "Please keep the payment receipt safely."
+            },
+            "usage_note": "Everyday formal term for a receipt; in accounting contexts the loanword is common."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

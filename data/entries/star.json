@@ -7,19 +7,21 @@
   "freq_rank": 634,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "ABDB9A0954A343E717D09DBAED",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "2832152bbbd8cdd457c8568db40c4af652045cfa4e4ce57e5a54f6742b2e1330",
+    "revision_id": "C264F3E8D9644F687ECE405D8A",
+    "revision_number": 2,
+    "parent_revision_id": "ABDB9A0954A343E717D09DBAED",
+    "content_sha256": "60ba6701927fa05da97e130866ba60004beb1cd06f8e34904e0e4786d9eece17",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:59:18.148Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/star",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:star#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,23 +86,40 @@
           "pos": "noun",
           "english_gloss": "a famous and highly successful performer or public figure",
           "formal_hindi": {
-            "devanagari": "सितारा",
-            "transliteration_simple": "sitara",
+            "devanagari": "प्रवीण",
+            "transliteration_simple": "praveen",
             "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "निपुण",
+              "transliteration_simple": "nipun",
+              "gender": "m"
+            },
+            {
+              "devanagari": "सिद्धहस्त",
+              "transliteration_simple": "siddhahast",
+              "gender": "m"
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "स्टार",
               "roman": "star",
               "kind": "english_loan",
               "note": "Very common in film and entertainment contexts."
+            },
+            {
+              "devanagari": "सितारा",
+              "roman": "sitara",
+              "kind": "everyday",
+              "note": "Perso-Arabic everyday word for a celebrity"
             }
           ],
           "example": {
-            "hindi_devanagari": "वह अभिनेता आज एक बड़ा सितारा बन गया है।",
-            "hindi_transliteration_simple": "vah abhineta aaj ek bada sitara ban gaya hai.",
-            "english": "That actor has become a big star today."
+            "hindi_devanagari": "इस संगीत समारोह में देश के सबसे प्रवीण कलाकारों ने अपनी प्रस्तुति दी।",
+            "hindi_transliteration_simple": "is sangeet samaroh mein desh ke sabse praveen kalakaron ne apni prastuti di.",
+            "english": "At this music festival, the country's most accomplished performers gave their presentation."
           },
           "usage_note": "Used for celebrities, especially in cinema and sports."
         },
@@ -121,9 +150,127 @@
           "usage_note": "Used for star-shaped symbols, ratings, and decorations."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "ABDB9A0954A343E717D09DBAED",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "2832152bbbd8cdd457c8568db40c4af652045cfa4e4ce57e5a54f6742b2e1330",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:59:18.148Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/star",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "star",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a bright point of light seen in the night sky",
+            "formal_hindi": {
+              "devanagari": "तारा",
+              "transliteration_simple": "tara",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "तारक",
+                "transliteration_simple": "tarak",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सितारा",
+                "roman": "sitara",
+                "kind": "everyday",
+                "note": "Common in everyday speech and poetry."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "रात के आकाश में एक चमकता तारा दिखाई दिया।",
+              "hindi_transliteration_simple": "raat ke aakash mein ek chamakta tara dikhai diya.",
+              "english": "A bright star appeared in the night sky."
+            },
+            "usage_note": "The standard everyday word for a star in the sky."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a famous and highly successful performer or public figure",
+            "formal_hindi": {
+              "devanagari": "सितारा",
+              "transliteration_simple": "sitara",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "स्टार",
+                "roman": "star",
+                "kind": "english_loan",
+                "note": "Very common in film and entertainment contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह अभिनेता आज एक बड़ा सितारा बन गया है।",
+              "hindi_transliteration_simple": "vah abhineta aaj ek bada sitara ban gaya hai.",
+              "english": "That actor has become a big star today."
+            },
+            "usage_note": "Used for celebrities, especially in cinema and sports."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a five-pointed shape or symbol",
+            "formal_hindi": {
+              "devanagari": "तारा",
+              "transliteration_simple": "tara",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "स्टार",
+                "roman": "star",
+                "kind": "english_loan",
+                "note": "Common for rating symbols and decorative shapes."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने कागज़ पर एक तारे का चिह्न बनाया।",
+              "hindi_transliteration_simple": "usne kagaz par ek tare ka chinh banaya.",
+              "english": "He drew a star symbol on the paper."
+            },
+            "usage_note": "Used for star-shaped symbols, ratings, and decorations."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

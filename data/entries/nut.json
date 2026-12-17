@@ -7,19 +7,21 @@
   "freq_rank": 4234,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "9DD06268D18DE6AB6E3B048FFA",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "ee03e6f6f2bb75c383899c74c087093e8cfbf14a5ec17580ec6fe50c2d68bf3e",
+    "revision_id": "31752B6D6879B4CA4E1D3A65F4",
+    "revision_number": 2,
+    "parent_revision_id": "9DD06268D18DE6AB6E3B048FFA",
+    "content_sha256": "85f44a615d1125ab2c779faf64989d24874743d1c821b06112620ed99ad831f9",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:25:52.582Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,16 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/nut",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:nut#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,11 +59,16 @@
           "pos": "noun",
           "english_gloss": "a hard-shelled dry fruit or seed that can be eaten",
           "formal_hindi": {
-            "devanagari": "मेवा",
-            "transliteration_simple": "meva",
+            "devanagari": "दृढ़फल",
+            "transliteration_simple": "dridhphal",
             "gender": "m"
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "मेवा",
+              "transliteration_simple": "meva",
+              "gender": "m"
+            },
             {
               "devanagari": "अखरोट",
               "transliteration_simple": "akhrot",
@@ -73,9 +90,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "बच्चे मेवे खाना पसंद करते हैं।",
-            "hindi_transliteration_simple": "bachche meve khana pasand karte hain.",
-            "english": "Children like to eat nuts."
+            "hindi_devanagari": "बच्चों को दृढ़फल खाना बहुत पसंद है।",
+            "hindi_transliteration_simple": "bacchon ko dridhphal khana bahut pasand hai.",
+            "english": "Children like eating nuts very much."
           },
           "usage_note": "मेवा is the standard formal term for edible nuts and dried fruits; अखरोट is the everyday word for walnut."
         },
@@ -99,9 +116,105 @@
           "usage_note": "Naturalized loanword used for the hardware fastener; no common non-loan Hindi equivalent."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "9DD06268D18DE6AB6E3B048FFA",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "ee03e6f6f2bb75c383899c74c087093e8cfbf14a5ec17580ec6fe50c2d68bf3e",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:25:52.582Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:nut#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/nut",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "nut",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a hard-shelled dry fruit or seed that can be eaten",
+            "formal_hindi": {
+              "devanagari": "मेवा",
+              "transliteration_simple": "meva",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अखरोट",
+                "transliteration_simple": "akhrot",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "नट",
+                "roman": "nat",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for mixed nuts."
+              },
+              {
+                "devanagari": "मूंगफली",
+                "roman": "moongphali",
+                "kind": "everyday",
+                "note": "Everyday word for peanut, a common nut."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बच्चे मेवे खाना पसंद करते हैं।",
+              "hindi_transliteration_simple": "bachche meve khana pasand karte hain.",
+              "english": "Children like to eat nuts."
+            },
+            "usage_note": "मेवा is the standard formal term for edible nuts and dried fruits; अखरोट is the everyday word for walnut."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a small metal piece with a threaded hole that fits onto a bolt",
+            "formal_hindi": {
+              "devanagari": "नट",
+              "transliteration_simple": "nat",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "मिस्त्री ने बोल्ट पर नट कस दिया।",
+              "hindi_transliteration_simple": "mistri ne bolt par nat kas diya.",
+              "english": "The mechanic tightened the nut onto the bolt."
+            },
+            "usage_note": "Naturalized loanword used for the hardware fastener; no common non-loan Hindi equivalent."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
+  ]
 }

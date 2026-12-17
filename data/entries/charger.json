@@ -7,19 +7,21 @@
   "freq_rank": null,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "A99FF735C164A1BE2CEE97DB76",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "182ce2732966610a00d53010b577aaaaadd4ab4bd4280d9a2c224784909da754",
+    "revision_id": "1FBE92E54E477C19F61AB63C14",
+    "revision_number": 2,
+    "parent_revision_id": "A99FF735C164A1BE2CEE97DB76",
+    "content_sha256": "d7776f171b387f1859c87497e0c8c7f77ed7e6f66a483e5733ad50b2fac03954",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:43:40.668Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/charger",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,23 +49,83 @@
           "pos": "noun",
           "english_gloss": "a device used to charge or recharge a battery or electronic gadget",
           "formal_hindi": {
-            "devanagari": "चार्जर",
-            "transliteration_simple": "charger",
+            "devanagari": "आवेशक",
+            "transliteration_simple": "aaveshak",
             "gender": "m"
           },
           "alt_formal_hindi": [],
-          "also_heard": [],
+          "also_heard": [
+            {
+              "devanagari": "चार्जर",
+              "roman": "charger",
+              "kind": "english_loan",
+              "note": "everyday English loan for a battery charger"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "मेरा फोन चार्जर से चार्ज हो रहा है।",
-            "hindi_transliteration_simple": "mera phone charger se charge ho raha hai.",
-            "english": "My phone is charging with the charger."
+            "hindi_devanagari": "मोबाइल फ़ोन की बैटरी को आवेशक से आवेशित करना चाहिए।",
+            "hindi_transliteration_simple": "mobile phone ki battery ko aaveshak se aaveshit karna chahiye.",
+            "english": "The battery of a mobile phone should be charged with a charger."
           },
           "usage_note": "Naturalized loanword; the standard everyday term for a battery or phone charger in Hindi."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "A99FF735C164A1BE2CEE97DB76",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "182ce2732966610a00d53010b577aaaaadd4ab4bd4280d9a2c224784909da754",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:43:40.668Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/charger",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "charger",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a device used to charge or recharge a battery or electronic gadget",
+            "formal_hindi": {
+              "devanagari": "चार्जर",
+              "transliteration_simple": "charger",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "मेरा फोन चार्जर से चार्ज हो रहा है।",
+              "hindi_transliteration_simple": "mera phone charger se charge ho raha hai.",
+              "english": "My phone is charging with the charger."
+            },
+            "usage_note": "Naturalized loanword; the standard everyday term for a battery or phone charger in Hindi."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

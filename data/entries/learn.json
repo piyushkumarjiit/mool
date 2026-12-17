@@ -7,19 +7,21 @@
   "freq_rank": 665,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "3AE968B7BFC7812F377C0D89BF",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "648c4c53c0bb23e4c826b9a2d5a42a19f377d01c5b1954cee8141e434d5e9a6f",
+    "revision_id": "F2166B5962529EBA57003E7CEA",
+    "revision_number": 2,
+    "parent_revision_id": "3AE968B7BFC7812F377C0D89BF",
+    "content_sha256": "5064e0ac82c0930d533143dd3e24c02862371f4eb28db672af506bf250b7d96f",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:59:55.112Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/learn",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -111,30 +118,165 @@
           "pos": "verb",
           "english_gloss": "to gain knowledge from a bad experience so as to improve",
           "formal_hindi": {
-            "devanagari": "सबक लेना",
-            "transliteration_simple": "sabak lena",
+            "devanagari": "सीख लेना",
+            "transliteration_simple": "seekh lena",
             "gender": null
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "शिक्षा ग्रहण करना",
+              "transliteration_simple": "shiksha grahan karna",
+              "gender": null
+            }
+          ],
           "also_heard": [
             {
-              "devanagari": "सीख लेना",
-              "roman": "seekh lena",
+              "devanagari": "सबक लेना",
+              "roman": "sabak lena",
               "kind": "everyday",
-              "note": "Common spoken phrase for learning from experience."
+              "note": "Urdu-origin 'sabak' (lesson); common but not native"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने अपनी गलती से सबक लिया।",
-            "hindi_transliteration_simple": "usne apni galti se sabak liya.",
-            "english": "He learned a lesson from his mistake."
+            "hindi_devanagari": "उसने अपनी गलती से सीख लिया कि समय पर काम पूरा करना कितना आवश्यक है।",
+            "hindi_transliteration_simple": "usne apni galti se seekh liya ki samay par kaam pura karna kitna aavashyak hai.",
+            "english": "He learned from his mistake how essential it is to finish work on time."
           },
           "usage_note": "Idiomatic phrase for learning from a mistake or bad experience."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "3AE968B7BFC7812F377C0D89BF",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "648c4c53c0bb23e4c826b9a2d5a42a19f377d01c5b1954cee8141e434d5e9a6f",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:59:55.112Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:learn#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/learn",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "learn",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to gain knowledge or a skill by study, practice, or experience",
+            "formal_hindi": {
+              "devanagari": "सीखना",
+              "transliteration_simple": "seekhna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "शिक्षा प्राप्त करना",
+                "transliteration_simple": "shiksha prapt karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सिखना",
+                "roman": "sikhna",
+                "kind": "everyday",
+                "note": "Common colloquial pronunciation in speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बच्चे स्कूल में नई भाषा सीखते हैं।",
+              "hindi_transliteration_simple": "bachche school mein nayi bhasha seekhte hain.",
+              "english": "Children learn a new language at school."
+            },
+            "usage_note": "The standard everyday verb for acquiring knowledge or a skill."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to attend a course or educational activity",
+            "formal_hindi": {
+              "devanagari": "अध्ययन करना",
+              "transliteration_simple": "adhyayan karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पढ़ाई करना",
+                "transliteration_simple": "padhai karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पढ़ना",
+                "roman": "padhna",
+                "kind": "everyday",
+                "note": "Everyday word for studying or attending classes."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह विश्वविद्यालय में विज्ञान का अध्ययन कर रहा है।",
+              "hindi_transliteration_simple": "vah vishvavidyalay mein vigyan ka adhyayan kar raha hai.",
+              "english": "He is studying science at the university."
+            },
+            "usage_note": "Used for formal study or attending an educational course."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to gain knowledge from a bad experience so as to improve",
+            "formal_hindi": {
+              "devanagari": "सबक लेना",
+              "transliteration_simple": "sabak lena",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "सीख लेना",
+                "roman": "seekh lena",
+                "kind": "everyday",
+                "note": "Common spoken phrase for learning from experience."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपनी गलती से सबक लिया।",
+              "hindi_transliteration_simple": "usne apni galti se sabak liya.",
+              "english": "He learned a lesson from his mistake."
+            },
+            "usage_note": "Idiomatic phrase for learning from a mistake or bad experience."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

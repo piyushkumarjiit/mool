@@ -7,19 +7,21 @@
   "freq_rank": 1649,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "9DD65E7D3696D872A53D1EE033",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "28d02e989fde7fe57e9b48558041d57a91c29952a11b7e9d25b5f20c48da3819",
+    "revision_id": "F45605FAB21B9EFAA6F4A91F28",
+    "revision_number": 2,
+    "parent_revision_id": "9DD65E7D3696D872A53D1EE033",
+    "content_sha256": "11b28a2b949840f25c0d0220b97cc5c9a76acaac71218c8f0b0ee2dbb519bc7e",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:41:12.135Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:handle#s1",
+        "source_ref": "iitb-hwn:handle#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/handle",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -84,11 +91,16 @@
           "pos": "verb",
           "english_gloss": "to deal with or manage a situation or person",
           "formal_hindi": {
-            "devanagari": "सँभालना",
+            "devanagari": "संभालना",
             "transliteration_simple": "sanbhaalna",
             "gender": null
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "सँभालना",
+              "transliteration_simple": "sanbhaalna",
+              "gender": null
+            },
             {
               "devanagari": "निपटाना",
               "transliteration_simple": "nipataana",
@@ -100,20 +112,128 @@
               "devanagari": "हैंडल करना",
               "roman": "handle karna",
               "kind": "english_loan",
-              "note": "Often used in informal contexts for managing tasks."
+              "note": "everyday English-loan verb"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसे कठिन परिस्थिति सँभालनी पड़ी।",
-            "hindi_transliteration_simple": "use kathin paristhiti sanbhaalni padi.",
-            "english": "He had to handle a difficult situation."
+            "hindi_devanagari": "कठिन परिस्थिति को धैर्य से संभालना ही बुद्धिमानी है।",
+            "hindi_transliteration_simple": "kathin paristhiti ko dhairya se sambhalna hi buddhimani hai.",
+            "english": "Handling a difficult situation with patience is indeed wisdom."
           },
           "usage_note": "Commonly used for managing situations or responsibilities."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "9DD65E7D3696D872A53D1EE033",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "28d02e989fde7fe57e9b48558041d57a91c29952a11b7e9d25b5f20c48da3819",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:41:12.135Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:handle#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/handle",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "handle",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the part of an object designed to be held in the hand",
+            "formal_hindi": {
+              "devanagari": "दस्ता",
+              "transliteration_simple": "dasta",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मूठ",
+                "transliteration_simple": "mooth",
+                "gender": "f"
+              },
+              {
+                "devanagari": "हत्था",
+                "transliteration_simple": "hattha",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "हैंडल",
+                "roman": "handle",
+                "kind": "english_loan",
+                "note": "Common in urban speech for objects like doors or bags."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "चाकू का दस्ता लकड़ी का बना है।",
+              "hindi_transliteration_simple": "chaaku ka dasta lakdi ka bana hai.",
+              "english": "The handle of the knife is made of wood."
+            },
+            "usage_note": "Standard term for the handle of tools or utensils."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to deal with or manage a situation or person",
+            "formal_hindi": {
+              "devanagari": "सँभालना",
+              "transliteration_simple": "sanbhaalna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "निपटाना",
+                "transliteration_simple": "nipataana",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "हैंडल करना",
+                "roman": "handle karna",
+                "kind": "english_loan",
+                "note": "Often used in informal contexts for managing tasks."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसे कठिन परिस्थिति सँभालनी पड़ी।",
+              "hindi_transliteration_simple": "use kathin paristhiti sanbhaalni padi.",
+              "english": "He had to handle a difficult situation."
+            },
+            "usage_note": "Commonly used for managing situations or responsibilities."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

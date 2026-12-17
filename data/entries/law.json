@@ -7,19 +7,21 @@
   "freq_rank": 309,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "E2B635B94859B86864C6B7DA64",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "54eca44b0aa78db4283e6a1063a02fa8f637d3efc86e956588bc52cb1914606b",
+    "revision_id": "DE5C5D849C76B274AC53A28890",
+    "revision_number": 2,
+    "parent_revision_id": "E2B635B94859B86864C6B7DA64",
+    "content_sha256": "ddf19ecc6c91117efba13d7440ecae71be03bd763707006fe6d53115718630fd",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:46:19.245Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:law#s1",
+        "source_ref": "iitb-hwn:law#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/law",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -90,11 +97,16 @@
           "pos": "noun",
           "english_gloss": "a single rule or regulation made by an authority",
           "formal_hindi": {
-            "devanagari": "नियम",
-            "transliteration_simple": "niyam",
-            "gender": "m"
+            "devanagari": "विधि",
+            "transliteration_simple": "vidhi",
+            "gender": "f"
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "नियम",
+              "transliteration_simple": "niyam",
+              "gender": "m"
+            },
             {
               "devanagari": "विधान",
               "transliteration_simple": "vidhan",
@@ -107,12 +119,18 @@
               "roman": "kayda",
               "kind": "everyday",
               "note": "Common in spoken Hindi for a rule or regulation."
+            },
+            {
+              "devanagari": "कानून",
+              "roman": "kaanoon",
+              "kind": "everyday",
+              "note": "common Perso-Arabic word for law"
             }
           ],
           "example": {
-            "hindi_devanagari": "विद्यालय ने अनुशासन के लिए नया नियम बनाया।",
-            "hindi_transliteration_simple": "vidyalay ne anushasan ke liye naya niyam banaya.",
-            "english": "The school made a new rule for discipline."
+            "hindi_devanagari": "राज्य ने नए विधि के अनुसार कर वसूलने का आदेश दिया।",
+            "hindi_transliteration_simple": "rajya ne nae vidhi ke anusar kar vasoolne ka aadesh diya.",
+            "english": "The state ordered the collection of tax according to the new rule."
           },
           "usage_note": "Used when referring to an individual rule rather than the whole legal system."
         },
@@ -149,9 +167,155 @@
           "usage_note": "Refers to law as an academic subject; the English loanword लॉ is widely used in this sense."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "E2B635B94859B86864C6B7DA64",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "54eca44b0aa78db4283e6a1063a02fa8f637d3efc86e956588bc52cb1914606b",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:46:19.245Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:law#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/law",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "law",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the system of rules that a society or government makes and enforces",
+            "formal_hindi": {
+              "devanagari": "क़ानून",
+              "transliteration_simple": "qanoon",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विधि",
+                "transliteration_simple": "vidhi",
+                "gender": "f"
+              },
+              {
+                "devanagari": "न्याय",
+                "transliteration_simple": "nyay",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कानून",
+                "roman": "kanoon",
+                "kind": "everyday",
+                "note": "Common spelling without the nuqta in everyday writing."
+              },
+              {
+                "devanagari": "आईन",
+                "roman": "aain",
+                "kind": "everyday",
+                "note": "Older or literary word for law, still heard in formal speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "हर नागरिक को देश के क़ानून का पालन करना चाहिए।",
+              "hindi_transliteration_simple": "har nagrik ko desh ke qanoon ka palan karna chahiye.",
+              "english": "Every citizen should obey the law of the country."
+            },
+            "usage_note": "The standard everyday word for law in general; विधि is more formal and often appears in official or legal writing."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a single rule or regulation made by an authority",
+            "formal_hindi": {
+              "devanagari": "नियम",
+              "transliteration_simple": "niyam",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विधान",
+                "transliteration_simple": "vidhan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कायदा",
+                "roman": "kayda",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi for a rule or regulation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "विद्यालय ने अनुशासन के लिए नया नियम बनाया।",
+              "hindi_transliteration_simple": "vidyalay ne anushasan ke liye naya niyam banaya.",
+              "english": "The school made a new rule for discipline."
+            },
+            "usage_note": "Used when referring to an individual rule rather than the whole legal system."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "the branch of study concerned with legal rules and principles",
+            "formal_hindi": {
+              "devanagari": "विधिशास्त्र",
+              "transliteration_simple": "vidhishastra",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "क़ानूनी शास्त्र",
+                "transliteration_simple": "qanooni shastra",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "लॉ",
+                "roman": "law",
+                "kind": "english_loan",
+                "note": "Very common in urban speech for the subject of law."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने विश्वविद्यालय में विधिशास्त्र का अध्ययन किया।",
+              "hindi_transliteration_simple": "usne vishvavidyalay mein vidhishastra ka adhyayan kiya.",
+              "english": "He studied law at the university."
+            },
+            "usage_note": "Refers to law as an academic subject; the English loanword लॉ is widely used in this sense."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

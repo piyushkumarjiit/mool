@@ -7,19 +7,21 @@
   "freq_rank": 929,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "A2C46397D07BD311371087F85B",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "643d15acc3e23b306ebec2f588530569ee3487aa6055f28e3b3b5da90a1387d2",
+    "revision_id": "FABE2CFAC86DEBB6A9D5A36FC6",
+    "revision_number": 2,
+    "parent_revision_id": "A2C46397D07BD311371087F85B",
+    "content_sha256": "981c8ce8662f37f7c12d2be1198a6349ddf5b2175ebf1e7f4ddc2d247499b5d6",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:08:06.027Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/district",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:district#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,19 +54,14 @@
           "pos": "noun",
           "english_gloss": "an administrative division of a state or region, typically headed by a district officer",
           "formal_hindi": {
-            "devanagari": "ज़िला",
-            "transliteration_simple": "zila",
+            "devanagari": "जनपद",
+            "transliteration_simple": "janpad",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
               "devanagari": "जिला",
               "transliteration_simple": "jila",
-              "gender": "m"
-            },
-            {
-              "devanagari": "जनपद",
-              "transliteration_simple": "janpad",
               "gender": "m"
             }
           ],
@@ -63,13 +70,13 @@
               "devanagari": "डिस्ट्रिक्ट",
               "roman": "district",
               "kind": "english_loan",
-              "note": "Common in urban and official English-influenced speech."
+              "note": "English loan"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसका ज़िला राज्य के उत्तर में स्थित है।",
-            "hindi_transliteration_simple": "uska zila rajya ke uttar mein sthit hai.",
-            "english": "His district is located in the north of the state."
+            "hindi_devanagari": "इस जनपद के अधिकारी ने गाँवों में नई योजना की घोषणा की।",
+            "hindi_transliteration_simple": "is janapad ke adhikari ne gaonon mein nai yojana ki ghoshna ki.",
+            "english": "The officer of this district announced a new scheme in the villages."
           },
           "usage_note": "The standard everyday term for an administrative district in India; जनपद is a formal alternative often used in official contexts."
         },
@@ -106,9 +113,112 @@
           "usage_note": "Used when referring to a region defined by a characteristic rather than by administrative boundaries."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "A2C46397D07BD311371087F85B",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "643d15acc3e23b306ebec2f588530569ee3487aa6055f28e3b3b5da90a1387d2",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:08:06.027Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/district",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "district",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "an administrative division of a state or region, typically headed by a district officer",
+            "formal_hindi": {
+              "devanagari": "ज़िला",
+              "transliteration_simple": "zila",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "जिला",
+                "transliteration_simple": "jila",
+                "gender": "m"
+              },
+              {
+                "devanagari": "जनपद",
+                "transliteration_simple": "janpad",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "डिस्ट्रिक्ट",
+                "roman": "district",
+                "kind": "english_loan",
+                "note": "Common in urban and official English-influenced speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसका ज़िला राज्य के उत्तर में स्थित है।",
+              "hindi_transliteration_simple": "uska zila rajya ke uttar mein sthit hai.",
+              "english": "His district is located in the north of the state."
+            },
+            "usage_note": "The standard everyday term for an administrative district in India; जनपद is a formal alternative often used in official contexts."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a particular area or region with a distinctive character or feature",
+            "formal_hindi": {
+              "devanagari": "क्षेत्र",
+              "transliteration_simple": "kshetra",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अंचल",
+                "transliteration_simple": "anchal",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "इलाका",
+                "roman": "ilaka",
+                "kind": "everyday",
+                "note": "Very common in spoken Hindi for a locality or area."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह क्षेत्र अपने हस्तशिल्प के लिए प्रसिद्ध है।",
+              "hindi_transliteration_simple": "yah kshetra apne hastashilp ke liye prasiddh hai.",
+              "english": "This district is famous for its handicrafts."
+            },
+            "usage_note": "Used when referring to a region defined by a characteristic rather than by administrative boundaries."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

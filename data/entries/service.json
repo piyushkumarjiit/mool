@@ -7,19 +7,21 @@
   "freq_rank": 293,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "96D9196F6DEBA77059C699A2F8",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "da5f82441ef5f36d4341846c917b74d0362f74c39c2090073bd454c96a0452b7",
+    "revision_id": "A6C538D450C2D8379C1F6084B8",
+    "revision_number": 2,
+    "parent_revision_id": "96D9196F6DEBA77059C699A2F8",
+    "content_sha256": "6d395a3cd26d9c30d80612f739ef907b457ddbce9d64416505bf0c7752c841bd",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:48:27.659Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/service",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:service#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -94,14 +106,14 @@
           "pos": "noun",
           "english_gloss": "employment in an organization, especially government or armed forces",
           "formal_hindi": {
-            "devanagari": "नौकरी",
-            "transliteration_simple": "naukri",
+            "devanagari": "सेवा",
+            "transliteration_simple": "seva",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "सेवा",
-              "transliteration_simple": "seva",
+              "devanagari": "चाकरी",
+              "transliteration_simple": "chaakari",
               "gender": "f"
             }
           ],
@@ -111,19 +123,143 @@
               "roman": "service",
               "kind": "english_loan",
               "note": "Common in phrases like army service or government service."
+            },
+            {
+              "devanagari": "नौकरी",
+              "roman": "naukri",
+              "kind": "everyday",
+              "note": "Persian-derived everyday word for employment"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने सरकारी सेवा में तीस वर्ष पूरे किए।",
-            "hindi_transliteration_simple": "usne sarkaari seva mein tees varsh poore kiye.",
-            "english": "He completed thirty years in government service."
+            "hindi_devanagari": "उन्होंने तीस वर्ष तक सरकारी सेवा में ईमानदारी से कार्य किया।",
+            "hindi_transliteration_simple": "unhone tees varsh tak sarkari seva mein imandari se kary kiya.",
+            "english": "He worked honestly in government service for thirty years."
           },
           "usage_note": "For employment, नौकरी is the everyday formal word; सेवा is the formal term in official and military contexts."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "96D9196F6DEBA77059C699A2F8",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "da5f82441ef5f36d4341846c917b74d0362f74c39c2090073bd454c96a0452b7",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:48:27.659Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/service",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "service",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the act of helping or assisting someone",
+            "formal_hindi": {
+              "devanagari": "सेवा",
+              "transliteration_simple": "seva",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "सर्विस",
+                "roman": "service",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for commercial or customer service."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने बीमार पड़ोसी की सेवा में पूरा सहयोग किया।",
+              "hindi_transliteration_simple": "usne bimaar padosi ki seva mein poora sahyog kiya.",
+              "english": "He gave full support in serving his sick neighbour."
+            },
+            "usage_note": "The standard Hindi term for help or assistance; also used for service in general."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a system or organization that provides a public facility or assistance",
+            "formal_hindi": {
+              "devanagari": "सेवा",
+              "transliteration_simple": "seva",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "सर्विस",
+                "roman": "service",
+                "kind": "english_loan",
+                "note": "Frequently used for public utilities and customer service."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "डाक विभाग की सेवा गाँव तक पहुँचती है।",
+              "hindi_transliteration_simple": "daak vibhaag ki seva gaanv tak pahunchti hai.",
+              "english": "The postal department's service reaches the village."
+            },
+            "usage_note": "Used for public services and facilities; the same formal term covers both assistance and organized service."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "employment in an organization, especially government or armed forces",
+            "formal_hindi": {
+              "devanagari": "नौकरी",
+              "transliteration_simple": "naukri",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सेवा",
+                "transliteration_simple": "seva",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सर्विस",
+                "roman": "service",
+                "kind": "english_loan",
+                "note": "Common in phrases like army service or government service."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने सरकारी सेवा में तीस वर्ष पूरे किए।",
+              "hindi_transliteration_simple": "usne sarkaari seva mein tees varsh poore kiye.",
+              "english": "He completed thirty years in government service."
+            },
+            "usage_note": "For employment, नौकरी is the everyday formal word; सेवा is the formal term in official and military contexts."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

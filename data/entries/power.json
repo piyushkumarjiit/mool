@@ -7,19 +7,21 @@
   "freq_rank": 262,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "2DC38227F27638F0677C021B09",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "d434a1d3c82391ed65e6cad4212c371178ec072213042a1082824e3e5e292086",
+    "revision_id": "24892F8E4F73EE5DE82A156430",
+    "revision_number": 2,
+    "parent_revision_id": "2DC38227F27638F0677C021B09",
+    "content_sha256": "03603a819963391c008b5a7e6f26f641671a72f1136c597b7d276ce636c307d4",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:53:08.702Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/power",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:power#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -80,11 +92,16 @@
           "pos": "noun",
           "english_gloss": "the ability to influence or control people or events",
           "formal_hindi": {
-            "devanagari": "अधिकार",
-            "transliteration_simple": "adhikaar",
-            "gender": "m"
+            "devanagari": "नियंत्रण शक्ति",
+            "transliteration_simple": "niyantran shakti",
+            "gender": "f"
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "प्रभाव",
+              "transliteration_simple": "prabhaav",
+              "gender": "m"
+            },
             {
               "devanagari": "नियंत्रण",
               "transliteration_simple": "niyantran",
@@ -103,12 +120,18 @@
               "roman": "dabdaba",
               "kind": "everyday",
               "note": "Everyday word for influence or clout."
+            },
+            {
+              "devanagari": "अधिकार",
+              "roman": "adhikaar",
+              "kind": "everyday",
+              "note": "more commonly 'right/authority' than influence"
             }
           ],
           "example": {
-            "hindi_devanagari": "प्रधानमंत्री के पास बहुत अधिकार है।",
-            "hindi_transliteration_simple": "pradhanmantri ke paas bahut adhikaar hai.",
-            "english": "The prime minister has a lot of power."
+            "hindi_devanagari": "राजा की नियंत्रण शक्ति से प्रजा शांति से रहती थी।",
+            "hindi_transliteration_simple": "raja ki niyantran shakti se praja shanti se rahti thi.",
+            "english": "The subjects lived in peace because of the king's power of control."
           },
           "usage_note": "Used for authority or control over people and decisions."
         },
@@ -145,9 +168,151 @@
           "usage_note": "Refers to electricity or electrical supply; बिजली is the everyday spoken form."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "2DC38227F27638F0677C021B09",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "d434a1d3c82391ed65e6cad4212c371178ec072213042a1082824e3e5e292086",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:53:08.702Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/power",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "power",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the ability or capacity to do something",
+            "formal_hindi": {
+              "devanagari": "शक्ति",
+              "transliteration_simple": "shakti",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सामर्थ्य",
+                "transliteration_simple": "samarthya",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ताकत",
+                "roman": "taakat",
+                "kind": "everyday",
+                "note": "Very common in everyday speech for physical or general strength."
+              },
+              {
+                "devanagari": "पावर",
+                "roman": "paavar",
+                "kind": "english_loan",
+                "note": "Frequent in urban speech, especially for electrical or machine power."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसके पास बहुत शक्ति है।",
+              "hindi_transliteration_simple": "uske paas bahut shakti hai.",
+              "english": "He has a lot of power."
+            },
+            "usage_note": "Standard general term for ability or strength; also used for physical and mental capacity."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the ability to influence or control people or events",
+            "formal_hindi": {
+              "devanagari": "अधिकार",
+              "transliteration_simple": "adhikaar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "नियंत्रण",
+                "transliteration_simple": "niyantran",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पावर",
+                "roman": "paavar",
+                "kind": "english_loan",
+                "note": "Common in political and official contexts."
+              },
+              {
+                "devanagari": "दबदबा",
+                "roman": "dabdaba",
+                "kind": "everyday",
+                "note": "Everyday word for influence or clout."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "प्रधानमंत्री के पास बहुत अधिकार है।",
+              "hindi_transliteration_simple": "pradhanmantri ke paas bahut adhikaar hai.",
+              "english": "The prime minister has a lot of power."
+            },
+            "usage_note": "Used for authority or control over people and decisions."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "electrical energy supplied to a device or building",
+            "formal_hindi": {
+              "devanagari": "विद्युत",
+              "transliteration_simple": "vidyut",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बिजली",
+                "transliteration_simple": "bijli",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पावर",
+                "roman": "paavar",
+                "kind": "english_loan",
+                "note": "Very common for electricity supply or power backup."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बिजली की आपूर्ति बंद हो गई।",
+              "hindi_transliteration_simple": "bijli ki aapurti band ho gayi.",
+              "english": "The power supply has been cut off."
+            },
+            "usage_note": "Refers to electricity or electrical supply; बिजली is the everyday spoken form."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

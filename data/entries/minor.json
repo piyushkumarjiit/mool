@@ -7,19 +7,21 @@
   "freq_rank": 2342,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "43DC2A7F6CEC2596213C21E3D7",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "4066eb728e33bdcf7e9c000775c35474051c82c96991109a80adca8eac39d3bb",
+    "revision_id": "82F5D635811ED13A133763C66D",
+    "revision_number": 2,
+    "parent_revision_id": "43DC2A7F6CEC2596213C21E3D7",
+    "content_sha256": "5fc1504e55575cf427972ebf1c2e72a5c2d8cf0384cb087f0b9e6e596ad32b41",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:52:27.274Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/minor",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,29 +54,40 @@
           "pos": "adjective",
           "english_gloss": "lesser in importance, size, or seriousness compared to something else",
           "formal_hindi": {
-            "devanagari": "मामूली",
-            "transliteration_simple": "mamooli",
+            "devanagari": "छोटा",
+            "transliteration_simple": "chhota",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "छोटा",
-              "transliteration_simple": "chhota",
+              "devanagari": "अल्प",
+              "transliteration_simple": "alp",
+              "gender": null
+            },
+            {
+              "devanagari": "गौण",
+              "transliteration_simple": "gaun",
               "gender": null
             }
           ],
           "also_heard": [
             {
+              "devanagari": "मामूली",
+              "roman": "mamooli",
+              "kind": "everyday",
+              "note": "Urdu-origin everyday word for 'trivial/slight'"
+            },
+            {
               "devanagari": "माइनर",
               "roman": "minor",
               "kind": "english_loan",
-              "note": "Common in informal speech, especially for minor issues."
+              "note": "English loan used in speech"
             }
           ],
           "example": {
-            "hindi_devanagari": "यह एक मामूली समस्या है, इसे जल्दी हल किया जा सकता है।",
-            "hindi_transliteration_simple": "yah ek mamooli samasya hai, ise jaldi hal kiya ja sakta hai.",
-            "english": "This is a minor problem; it can be solved quickly."
+            "hindi_devanagari": "यह केवल एक छोटा दोष है, इसलिए चिंता की कोई बात नहीं।",
+            "hindi_transliteration_simple": "yah keval ek chhota dosh hai, isliye chinta ki koi baat nahin.",
+            "english": "This is only a minor flaw, so there is nothing to worry about."
           },
           "usage_note": "Used for things of little importance or seriousness."
         },
@@ -106,9 +124,112 @@
           "usage_note": "Formal term for a person below the legal age of majority."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "43DC2A7F6CEC2596213C21E3D7",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "4066eb728e33bdcf7e9c000775c35474051c82c96991109a80adca8eac39d3bb",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:52:27.274Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:minor#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/minor",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "minor",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "lesser in importance, size, or seriousness compared to something else",
+            "formal_hindi": {
+              "devanagari": "मामूली",
+              "transliteration_simple": "mamooli",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "छोटा",
+                "transliteration_simple": "chhota",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "माइनर",
+                "roman": "minor",
+                "kind": "english_loan",
+                "note": "Common in informal speech, especially for minor issues."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह एक मामूली समस्या है, इसे जल्दी हल किया जा सकता है।",
+              "hindi_transliteration_simple": "yah ek mamooli samasya hai, ise jaldi hal kiya ja sakta hai.",
+              "english": "This is a minor problem; it can be solved quickly."
+            },
+            "usage_note": "Used for things of little importance or seriousness."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "underage, not having reached legal majority",
+            "formal_hindi": {
+              "devanagari": "अवयस्क",
+              "transliteration_simple": "avayask",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "नाबालिग़",
+                "transliteration_simple": "nabalig",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "माइनर",
+                "roman": "minor",
+                "kind": "english_loan",
+                "note": "Used in legal or formal contexts, often for underage persons."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "अवयस्क बच्चों को वोट डालने की अनुमति नहीं है।",
+              "hindi_transliteration_simple": "avayask bachchon ko vot dalne ki anumati nahin hai.",
+              "english": "Minor children are not allowed to vote."
+            },
+            "usage_note": "Formal term for a person below the legal age of majority."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
+  ]
 }

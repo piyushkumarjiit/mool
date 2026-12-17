@@ -7,19 +7,21 @@
   "freq_rank": 1716,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "21B287FFD41A191BE0113FF64C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "571aab70a01b77da390ae0e81d407db09d370d59a6c375c1a4b7a6d97645e8c6",
+    "revision_id": "718FDAAF915F49BDB264C4AD7C",
+    "revision_number": 2,
+    "parent_revision_id": "21B287FFD41A191BE0113FF64C",
+    "content_sha256": "24cbdf5655a600cd3f1fd9dfb72a006d5f67d32921c635ec61e00f9ca8fd6d06",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:46:02.853Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/journal",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,14 +54,14 @@
           "pos": "noun",
           "english_gloss": "a personal diary or daily record of events",
           "formal_hindi": {
-            "devanagari": "डायरी",
-            "transliteration_simple": "daayari",
+            "devanagari": "दैनंदिनी",
+            "transliteration_simple": "dainandini",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "दैनंदिनी",
-              "transliteration_simple": "dainandini",
+              "devanagari": "दिनचर्या",
+              "transliteration_simple": "dinacharya",
               "gender": "f"
             }
           ],
@@ -64,12 +71,18 @@
               "roman": "journal",
               "kind": "english_loan",
               "note": "Common in academic and professional contexts, less so for a personal diary."
+            },
+            {
+              "devanagari": "डायरी",
+              "roman": "daayari",
+              "kind": "english_loan",
+              "note": "everyday English loan for a personal diary"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने अपनी डायरी में रोज़ की घटनाएँ लिखीं।",
-            "hindi_transliteration_simple": "usne apni daayari mein roz ki ghatnaayein likhin.",
-            "english": "She wrote the day's events in her diary."
+            "hindi_devanagari": "वह प्रतिदिन अपने विचारों को दैनंदिनी में लिखता है।",
+            "hindi_transliteration_simple": "vah pratidin apne vicharon ko dainandini mein likhta hai.",
+            "english": "He writes his thoughts in his diary every day."
           },
           "usage_note": "For a personal daily record, डायरी is the natural everyday term; दैनंदिनी is a formal equivalent."
         },
@@ -106,9 +119,112 @@
           "usage_note": "जर्नल is the standard term for an academic or specialist periodical; पत्रिका is a broader word for a magazine."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "21B287FFD41A191BE0113FF64C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "571aab70a01b77da390ae0e81d407db09d370d59a6c375c1a4b7a6d97645e8c6",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:46:02.853Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:journal#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/journal",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "journal",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a personal diary or daily record of events",
+            "formal_hindi": {
+              "devanagari": "डायरी",
+              "transliteration_simple": "daayari",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दैनंदिनी",
+                "transliteration_simple": "dainandini",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "जर्नल",
+                "roman": "journal",
+                "kind": "english_loan",
+                "note": "Common in academic and professional contexts, less so for a personal diary."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपनी डायरी में रोज़ की घटनाएँ लिखीं।",
+              "hindi_transliteration_simple": "usne apni daayari mein roz ki ghatnaayein likhin.",
+              "english": "She wrote the day's events in her diary."
+            },
+            "usage_note": "For a personal daily record, डायरी is the natural everyday term; दैनंदिनी is a formal equivalent."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a periodical publication dealing with a particular subject",
+            "formal_hindi": {
+              "devanagari": "शोध पत्रिका",
+              "transliteration_simple": "shodh patrika",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पत्रिका",
+                "transliteration_simple": "patrika",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "जर्नल",
+                "roman": "journal",
+                "kind": "english_loan",
+                "note": "Commonly used in academic and professional contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह शोध पत्रिका हर महीने प्रकाशित होती है।",
+              "hindi_transliteration_simple": "yah shodh patrika har maheene prakashit hoti hai.",
+              "english": "This research journal is published every month."
+            },
+            "usage_note": "जर्नल is the standard term for an academic or specialist periodical; पत्रिका is a broader word for a magazine."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
+  ]
 }

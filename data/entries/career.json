@@ -7,19 +7,21 @@
   "freq_rank": 859,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "65F31977DECC9AB869797A3C6B",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "bd075ca523e6267992a0ab6ce741e8a820e4e37e5c38481e024a4e0a06166b17",
+    "revision_id": "141F940C7657ABE3E9F960A141",
+    "revision_number": 2,
+    "parent_revision_id": "65F31977DECC9AB869797A3C6B",
+    "content_sha256": "f6557f91c4f156c7ef011e9f446d7026c4c409d2e67fea9e476be6256f3ce0c9",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:03:24.249Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/career",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:career#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,9 +54,9 @@
           "pos": "noun",
           "english_gloss": "a person's working life or profession, especially one pursued over a long period",
           "formal_hindi": {
-            "devanagari": "करियर",
-            "transliteration_simple": "kariyar",
-            "gender": "m"
+            "devanagari": "जीविका",
+            "transliteration_simple": "jeevika",
+            "gender": "f"
           },
           "alt_formal_hindi": [
             {
@@ -55,6 +67,11 @@
             {
               "devanagari": "वृत्ति",
               "transliteration_simple": "vritti",
+              "gender": "f"
+            },
+            {
+              "devanagari": "जीवनवृत्ति",
+              "transliteration_simple": "jeevanvritti",
               "gender": "f"
             }
           ],
@@ -70,12 +87,18 @@
               "roman": "naukri",
               "kind": "everyday",
               "note": "Everyday term for a job, often used loosely for career."
+            },
+            {
+              "devanagari": "करियर",
+              "roman": "kariyar",
+              "kind": "english_loan",
+              "note": "English loan used for career"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने अपने करियर की शुरुआत एक छोटे अधिकोष से की।",
-            "hindi_transliteration_simple": "usne apne kariyar ki shuruaat ek chhote adhikosh se ki.",
-            "english": "He began his career at a small bank."
+            "hindi_devanagari": "उसने अपनी जीविका शिक्षण में बिताई।",
+            "hindi_transliteration_simple": "usne apni jivika shikshan mein bitai.",
+            "english": "He spent his career in teaching."
           },
           "usage_note": "The naturalized loanword करियर is the usual formal and everyday term; आजीविका and वृत्ति are more formal alternatives."
         },
@@ -85,14 +108,14 @@
           "pos": "noun",
           "english_gloss": "the course or progression of a person's working life in a particular field",
           "formal_hindi": {
-            "devanagari": "करियर",
-            "transliteration_simple": "kariyar",
-            "gender": "m"
+            "devanagari": "वृत्ति",
+            "transliteration_simple": "vritti",
+            "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "वृत्ति",
-              "transliteration_simple": "vritti",
+              "devanagari": "जीवनवृत्ति",
+              "transliteration_simple": "jeevanvritti",
               "gender": "f"
             }
           ],
@@ -102,19 +125,134 @@
               "roman": "pesha",
               "kind": "everyday",
               "note": "Used for the field or profession in which one advances."
+            },
+            {
+              "devanagari": "करियर",
+              "roman": "kariyar",
+              "kind": "english_loan",
+              "note": "English loan used for career"
             }
           ],
           "example": {
-            "hindi_devanagari": "शिक्षण के क्षेत्र में उसका करियर तेजी से आगे बढ़ा।",
-            "hindi_transliteration_simple": "shikshan ke kshetra mein uska kariyar teji se aage badha.",
-            "english": "His career in teaching advanced rapidly."
+            "hindi_devanagari": "चिकित्सा की वृत्ति में उसने धीरे-धीरे प्रतिष्ठा अर्जित की।",
+            "hindi_transliteration_simple": "chikitsa ki vritti mein usne dheere-dheere pratishtha arjit ki.",
+            "english": "In the medical profession he gradually earned renown."
           },
           "usage_note": "Used for the trajectory or advancement of working life in a field."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "65F31977DECC9AB869797A3C6B",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "bd075ca523e6267992a0ab6ce741e8a820e4e37e5c38481e024a4e0a06166b17",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:03:24.249Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/career",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "career",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person's working life or profession, especially one pursued over a long period",
+            "formal_hindi": {
+              "devanagari": "करियर",
+              "transliteration_simple": "kariyar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आजीविका",
+                "transliteration_simple": "aajivika",
+                "gender": "f"
+              },
+              {
+                "devanagari": "वृत्ति",
+                "transliteration_simple": "vritti",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पेशा",
+                "roman": "pesha",
+                "kind": "everyday",
+                "note": "Common everyday word for one's occupation or line of work."
+              },
+              {
+                "devanagari": "नौकरी",
+                "roman": "naukri",
+                "kind": "everyday",
+                "note": "Everyday term for a job, often used loosely for career."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपने करियर की शुरुआत एक छोटे अधिकोष से की।",
+              "hindi_transliteration_simple": "usne apne kariyar ki shuruaat ek chhote adhikosh se ki.",
+              "english": "He began his career at a small bank."
+            },
+            "usage_note": "The naturalized loanword करियर is the usual formal and everyday term; आजीविका and वृत्ति are more formal alternatives."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the course or progression of a person's working life in a particular field",
+            "formal_hindi": {
+              "devanagari": "करियर",
+              "transliteration_simple": "kariyar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वृत्ति",
+                "transliteration_simple": "vritti",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पेशा",
+                "roman": "pesha",
+                "kind": "everyday",
+                "note": "Used for the field or profession in which one advances."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "शिक्षण के क्षेत्र में उसका करियर तेजी से आगे बढ़ा।",
+              "hindi_transliteration_simple": "shikshan ke kshetra mein uska kariyar teji se aage badha.",
+              "english": "His career in teaching advanced rapidly."
+            },
+            "usage_note": "Used for the trajectory or advancement of working life in a field."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

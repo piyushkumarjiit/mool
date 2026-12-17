@@ -7,19 +7,21 @@
   "freq_rank": 3561,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "609575FC28F26B31CF5687F964",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "a6674a495ed0017e8276468b72975b3ac7f4927db57ef3107c1c1f2a6a0fe74d",
+    "revision_id": "569F7E987396254E985FED29FF",
+    "revision_number": 2,
+    "parent_revision_id": "609575FC28F26B31CF5687F964",
+    "content_sha256": "965f3f91989c56a47769a0c8a761f50def0142add848df6b36c6897d3b67cfb1",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:13:03.461Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/insane",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,8 +49,8 @@
           "pos": "adjective",
           "english_gloss": "mentally ill or severely disturbed; not sane",
           "formal_hindi": {
-            "devanagari": "पागल",
-            "transliteration_simple": "pagal",
+            "devanagari": "उन्मत्त",
+            "transliteration_simple": "unmatt",
             "gender": null
           },
           "alt_formal_hindi": [
@@ -53,8 +60,8 @@
               "gender": null
             },
             {
-              "devanagari": "उन्मत्त",
-              "transliteration_simple": "unmatt",
+              "devanagari": "चित्तविक्षिप्त",
+              "transliteration_simple": "chittavikshipt",
               "gender": null
             }
           ],
@@ -64,12 +71,18 @@
               "roman": "baavla",
               "kind": "everyday",
               "note": "Colloquial and often affectionate or teasing."
+            },
+            {
+              "devanagari": "पागल",
+              "roman": "pagal",
+              "kind": "everyday",
+              "note": "everyday word for mad; also used for 'foolish'"
             }
           ],
           "example": {
-            "hindi_devanagari": "लंबी बीमारी के बाद वह विक्षिप्त हो गया था।",
-            "hindi_transliteration_simple": "lambi bimari ke baad vah vikshipt ho gaya tha.",
-            "english": "After a long illness he became mentally disturbed."
+            "hindi_devanagari": "वह उन्मत्त होकर नगर की सड़कों पर भटकने लगा।",
+            "hindi_transliteration_simple": "vah unmatt hokar nagar ki sadkon par bhatakne laga.",
+            "english": "He became insane and began to wander the streets of the city."
           },
           "usage_note": "In everyday speech पागल is the usual word; विक्षिप्त is the more formal or clinical choice."
         },
@@ -106,9 +119,112 @@
           "usage_note": "Used for absurd plans, ideas, or behaviour rather than for a person's mental state."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "609575FC28F26B31CF5687F964",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "a6674a495ed0017e8276468b72975b3ac7f4927db57ef3107c1c1f2a6a0fe74d",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:13:03.461Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/insane",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "insane",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "mentally ill or severely disturbed; not sane",
+            "formal_hindi": {
+              "devanagari": "पागल",
+              "transliteration_simple": "pagal",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विक्षिप्त",
+                "transliteration_simple": "vikshipt",
+                "gender": null
+              },
+              {
+                "devanagari": "उन्मत्त",
+                "transliteration_simple": "unmatt",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बावला",
+                "roman": "baavla",
+                "kind": "everyday",
+                "note": "Colloquial and often affectionate or teasing."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "लंबी बीमारी के बाद वह विक्षिप्त हो गया था।",
+              "hindi_transliteration_simple": "lambi bimari ke baad vah vikshipt ho gaya tha.",
+              "english": "After a long illness he became mentally disturbed."
+            },
+            "usage_note": "In everyday speech पागल is the usual word; विक्षिप्त is the more formal or clinical choice."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "extremely foolish or wildly unreasonable",
+            "formal_hindi": {
+              "devanagari": "मूर्खतापूर्ण",
+              "transliteration_simple": "moorkhtapurn",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बेतुका",
+                "transliteration_simple": "betuka",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पागलपन भरा",
+                "roman": "pagalpan bhara",
+                "kind": "everyday",
+                "note": "Common spoken way to describe a crazy or absurd idea."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इतनी देर रात अकेले यात्रा करना मूर्खतापूर्ण है।",
+              "hindi_transliteration_simple": "itni der raat akele yatra karna moorkhtapurn hai.",
+              "english": "Travelling alone so late at night is foolish."
+            },
+            "usage_note": "Used for absurd plans, ideas, or behaviour rather than for a person's mental state."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

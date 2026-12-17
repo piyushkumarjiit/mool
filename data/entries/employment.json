@@ -7,19 +7,21 @@
   "freq_rank": 2616,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "E5CCC8E0979D9B739B6FAF23DA",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "b0999dff30b976ea22d8cc64eac906708009f4e17e3af820836c277a2483873a",
+    "revision_id": "D08BCE006B096A653B38D68BF1",
+    "revision_number": 2,
+    "parent_revision_id": "E5CCC8E0979D9B739B6FAF23DA",
+    "content_sha256": "765f908fdfd164e603e017a1ea040cb7ae51f69a0d8e92b03abcd64b8e3c3095",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:57:06.110Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,16 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/employment",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:employment#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,29 +59,35 @@
           "pos": "noun",
           "english_gloss": "the state of having a paid job or being employed",
           "formal_hindi": {
-            "devanagari": "रोज़गार",
-            "transliteration_simple": "rozgaar",
+            "devanagari": "सेवायोजन",
+            "transliteration_simple": "sevayojan",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "नौकरी",
-              "transliteration_simple": "naukri",
-              "gender": "f"
+              "devanagari": "नियोजन",
+              "transliteration_simple": "niyojan",
+              "gender": "m"
             }
           ],
           "also_heard": [
             {
-              "devanagari": "जॉब",
-              "roman": "job",
-              "kind": "english_loan",
-              "note": "Common in urban speech for a paid position."
+              "devanagari": "रोज़गार",
+              "roman": "rozgaar",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan; everyday word for employment"
+            },
+            {
+              "devanagari": "नौकरी",
+              "roman": "naukri",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan; everyday word for a job"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसे शहर में अच्छा रोज़गार मिल गया है।",
-            "hindi_transliteration_simple": "use shahar mein achha rozgaar mil gaya hai.",
-            "english": "He has found good employment in the city."
+            "hindi_devanagari": "सरकार ने ग्रामीण युवाओं के लिए सेवायोजन के नए अवसर उपलब्ध कराए हैं।",
+            "hindi_transliteration_simple": "sarkar ne gramin yuvaon ke liye sevayojan ke naye avsar uplabdh karaye hain.",
+            "english": "The government has made new opportunities of employment available for rural youth."
           },
           "usage_note": "Standard formal term for paid work or the condition of being employed."
         },
@@ -106,9 +124,112 @@
           "usage_note": "Formal sense referring to the application or use of a thing or method."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "E5CCC8E0979D9B739B6FAF23DA",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "b0999dff30b976ea22d8cc64eac906708009f4e17e3af820836c277a2483873a",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:57:06.110Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:employment#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/employment",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "employment",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the state of having a paid job or being employed",
+            "formal_hindi": {
+              "devanagari": "रोज़गार",
+              "transliteration_simple": "rozgaar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "नौकरी",
+                "transliteration_simple": "naukri",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "जॉब",
+                "roman": "job",
+                "kind": "english_loan",
+                "note": "Common in urban speech for a paid position."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसे शहर में अच्छा रोज़गार मिल गया है।",
+              "hindi_transliteration_simple": "use shahar mein achha rozgaar mil gaya hai.",
+              "english": "He has found good employment in the city."
+            },
+            "usage_note": "Standard formal term for paid work or the condition of being employed."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the act of using something for a particular purpose",
+            "formal_hindi": {
+              "devanagari": "उपयोग",
+              "transliteration_simple": "upyog",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रयोग",
+                "transliteration_simple": "prayog",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "इस्तेमाल",
+                "roman": "istemal",
+                "kind": "everyday",
+                "note": "Very common in everyday speech for using something."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस यंत्र का उपयोग केवल प्रयोगशाला में किया जाता है।",
+              "hindi_transliteration_simple": "is yantra ka upyog keval prayogshala mein kiya jata hai.",
+              "english": "The use of this device is limited to the laboratory."
+            },
+            "usage_note": "Formal sense referring to the application or use of a thing or method."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
+  ]
 }

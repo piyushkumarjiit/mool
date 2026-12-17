@@ -7,19 +7,21 @@
   "freq_rank": 3201,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "BD98F3E75679BB77DFDA06C612",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "522d5272b45b91b94d23b8d9b9438b9fa482cf90fb313bbc5841a2fb34b9ddf2",
+    "revision_id": "8E2C0DA86F4846D623E2912484",
+    "revision_number": 2,
+    "parent_revision_id": "BD98F3E75679BB77DFDA06C612",
+    "content_sha256": "c26177422fea6520bc5a12120a965b26d5f398b61db70753513ef9d72e5433ba",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:06:54.662Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/ton",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -61,30 +68,109 @@
           "pos": "noun",
           "english_gloss": "a large amount or a great quantity",
           "formal_hindi": {
-            "devanagari": "टन",
-            "transliteration_simple": "tan",
+            "devanagari": "ढेर",
+            "transliteration_simple": "dher",
             "gender": "m"
           },
           "alt_formal_hindi": [],
           "also_heard": [
             {
-              "devanagari": "ढेर",
-              "roman": "dher",
-              "kind": "everyday",
-              "note": "Common spoken word for a heap or a large quantity."
+              "devanagari": "टन",
+              "roman": "tan",
+              "kind": "english_loan",
+              "note": "English loan used informally for 'a lot'"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसके पास काम का टन भार है।",
-            "hindi_transliteration_simple": "uske paas kaam ka tan bhar hai.",
-            "english": "He has a ton of work to do."
+            "hindi_devanagari": "उसने मेज़ पर किताबों का ढेर लगा दिया।",
+            "hindi_transliteration_simple": "usne mez par kitabon ka dher laga diya.",
+            "english": "He piled up a large heap of books on the table."
           },
           "usage_note": "Used figuratively in informal speech to mean a very large amount."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "BD98F3E75679BB77DFDA06C612",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "522d5272b45b91b94d23b8d9b9438b9fa482cf90fb313bbc5841a2fb34b9ddf2",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:06:54.662Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/ton",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "ton",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a unit of mass equal to 1000 kilograms (the metric ton)",
+            "formal_hindi": {
+              "devanagari": "टन",
+              "transliteration_simple": "tan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "इस कारखाने में हर दिन दस टन अनाज की प्रक्रिया होती है।",
+              "hindi_transliteration_simple": "is karkhane mein har din das tan anaj ki prakriya hoti hai.",
+              "english": "This factory processes ten tons of grain every day."
+            },
+            "usage_note": "The standard Hindi term for the metric ton; widely used in trade, transport, and industry."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a large amount or a great quantity",
+            "formal_hindi": {
+              "devanagari": "टन",
+              "transliteration_simple": "tan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "ढेर",
+                "roman": "dher",
+                "kind": "everyday",
+                "note": "Common spoken word for a heap or a large quantity."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसके पास काम का टन भार है।",
+              "hindi_transliteration_simple": "uske paas kaam ka tan bhar hai.",
+              "english": "He has a ton of work to do."
+            },
+            "usage_note": "Used figuratively in informal speech to mean a very large amount."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

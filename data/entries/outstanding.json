@@ -7,19 +7,21 @@
   "freq_rank": 2951,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "85503456B08A80697B0719F40A",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "06f072d598c0b3ce6d9dac4a6d1585c0d737fb309551768e6514ae7129ffdd6e",
+    "revision_id": "4F6F7E1DCACC15ED98AA7DEEBC",
+    "revision_number": 2,
+    "parent_revision_id": "85503456B08A80697B0719F40A",
+    "content_sha256": "3573000c02d15fec7cf55d05334441f62c786168c107a4ccd55d19246f87d4f4",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:03:03.984Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/outstanding",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:outstanding#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +97,19 @@
           "pos": "adjective",
           "english_gloss": "still unpaid or not yet settled, as a debt or dues",
           "formal_hindi": {
-            "devanagari": "बकाया",
-            "transliteration_simple": "bakaya",
+            "devanagari": "देय",
+            "transliteration_simple": "dey",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "देय",
-              "transliteration_simple": "dey",
+              "devanagari": "दातव्य",
+              "transliteration_simple": "daatavy",
+              "gender": null
+            },
+            {
+              "devanagari": "दाय",
+              "transliteration_simple": "daay",
               "gender": null
             }
           ],
@@ -102,12 +119,18 @@
               "roman": "baaki",
               "kind": "everyday",
               "note": "Everyday word for an amount still remaining to be paid."
+            },
+            {
+              "devanagari": "बकाया",
+              "roman": "bakaya",
+              "kind": "everyday",
+              "note": "Perso-Arabic everyday word for dues/arrears"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसका बकाया भुगतान अभी शेष है।",
-            "hindi_transliteration_simple": "uska bakaya bhugtan abhi shesh hai.",
-            "english": "His outstanding payment is still pending."
+            "hindi_devanagari": "उसने कहा कि उसका देय धन अभी तक अदत्त है।",
+            "hindi_transliteration_simple": "usne kaha ki uska deya dhan abhi tak adatt hai.",
+            "english": "He said that his payable amount is still unpaid."
           },
           "usage_note": "Standard in financial and administrative contexts for dues not yet cleared."
         },
@@ -144,9 +167,150 @@
           "usage_note": "Used when something is prominent or easily distinguished from its surroundings."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "85503456B08A80697B0719F40A",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "06f072d598c0b3ce6d9dac4a6d1585c0d737fb309551768e6514ae7129ffdd6e",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:03:03.984Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/outstanding",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "outstanding",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "exceptionally good; far better than others",
+            "formal_hindi": {
+              "devanagari": "उत्कृष्ट",
+              "transliteration_simple": "utkrisht",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "श्रेष्ठ",
+                "transliteration_simple": "shreshth",
+                "gender": null
+              },
+              {
+                "devanagari": "उदात्त",
+                "transliteration_simple": "udatt",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बढ़िया",
+                "roman": "badhiya",
+                "kind": "everyday",
+                "note": "Very common in casual speech for anything excellent."
+              },
+              {
+                "devanagari": "जबरदस्त",
+                "roman": "jabardast",
+                "kind": "everyday",
+                "note": "Colloquial intensifier used for impressive quality."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी कार्यशैली उत्कृष्ट है।",
+              "hindi_transliteration_simple": "uski karyashaili utkrisht hai.",
+              "english": "Her working style is outstanding."
+            },
+            "usage_note": "Used for people, work, or performance that stands clearly above the ordinary."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "still unpaid or not yet settled, as a debt or dues",
+            "formal_hindi": {
+              "devanagari": "बकाया",
+              "transliteration_simple": "bakaya",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "देय",
+                "transliteration_simple": "dey",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बाकी",
+                "roman": "baaki",
+                "kind": "everyday",
+                "note": "Everyday word for an amount still remaining to be paid."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसका बकाया भुगतान अभी शेष है।",
+              "hindi_transliteration_simple": "uska bakaya bhugtan abhi shesh hai.",
+              "english": "His outstanding payment is still pending."
+            },
+            "usage_note": "Standard in financial and administrative contexts for dues not yet cleared."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "clearly noticeable or standing out from the surroundings",
+            "formal_hindi": {
+              "devanagari": "विशिष्ट",
+              "transliteration_simple": "vishisht",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रमुख",
+                "transliteration_simple": "pramukh",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अलग",
+                "roman": "alag",
+                "kind": "everyday",
+                "note": "Spoken use for something that stands apart from the rest."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "भीड़ में उसका विशिष्ट परिचय स्पष्ट दिखाई दिया।",
+              "hindi_transliteration_simple": "bheed mein uska vishisht parichay spasht dikhai diya.",
+              "english": "His distinctive identity was clearly noticeable in the crowd."
+            },
+            "usage_note": "Used when something is prominent or easily distinguished from its surroundings."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 3120,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "B22A96418B87561537A1162532",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "9b7f8d23632ee1f00e6193cc1e4ebe5480690753d539616975aa6f9fb704d5ac",
+    "revision_id": "432347FA376E69C118A145686A",
+    "revision_number": 2,
+    "parent_revision_id": "B22A96418B87561537A1162532",
+    "content_sha256": "1379ec4b65beec95b7a4c1708a958a9e229359db71a108103e137346e0cb7c4e",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:05:45.152Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/mirror",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:mirror#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,14 +91,14 @@
           "pos": "noun",
           "english_gloss": "something that reflects or gives a picture of another thing or situation",
           "formal_hindi": {
-            "devanagari": "प्रतिबिंब",
-            "transliteration_simple": "pratibimb",
+            "devanagari": "दर्पण",
+            "transliteration_simple": "darpan",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "दर्पण",
-              "transliteration_simple": "darpana",
+              "devanagari": "प्रतिबिंब",
+              "transliteration_simple": "pratibimb",
               "gender": "m"
             }
           ],
@@ -99,16 +111,119 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "यह पुस्तक समाज का प्रतिबिंब है।",
-            "hindi_transliteration_simple": "yah pustak samaj ka pratibimb hai.",
-            "english": "This book is a mirror of society."
+            "hindi_devanagari": "यह पुस्तक उस युग की सच्ची दर्पण है।",
+            "hindi_transliteration_simple": "yah pustak us yug ki sachchi darpan hai.",
+            "english": "This book is a true mirror of that era."
           },
           "usage_note": "Figurative use; प्रतिबिंब is the standard formal choice, while दर्पण is also used metaphorically."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "B22A96418B87561537A1162532",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "9b7f8d23632ee1f00e6193cc1e4ebe5480690753d539616975aa6f9fb704d5ac",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:05:45.152Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:mirror#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/mirror",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "mirror",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a smooth reflective surface, usually glass, that shows an image of what is in front of it",
+            "formal_hindi": {
+              "devanagari": "दर्पण",
+              "transliteration_simple": "darpana",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "शीशा",
+                "transliteration_simple": "sheesha",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "आईना",
+                "roman": "aaina",
+                "kind": "everyday",
+                "note": "Very common in everyday speech, especially in northern India."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने दीवार पर एक बड़ा दर्पण लगाया।",
+              "hindi_transliteration_simple": "usne deewar par ek bada darpana lagaya.",
+              "english": "He hung a large mirror on the wall."
+            },
+            "usage_note": "Standard formal term for a looking glass; शीशा is also widely used but can mean glass more generally."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "something that reflects or gives a picture of another thing or situation",
+            "formal_hindi": {
+              "devanagari": "प्रतिबिंब",
+              "transliteration_simple": "pratibimb",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दर्पण",
+                "transliteration_simple": "darpana",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "आईना",
+                "roman": "aaina",
+                "kind": "everyday",
+                "note": "Used figuratively in phrases like 'society is a mirror of...'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह पुस्तक समाज का प्रतिबिंब है।",
+              "hindi_transliteration_simple": "yah pustak samaj ka pratibimb hai.",
+              "english": "This book is a mirror of society."
+            },
+            "usage_note": "Figurative use; प्रतिबिंब is the standard formal choice, while दर्पण is also used metaphorically."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }
