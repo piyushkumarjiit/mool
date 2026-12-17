@@ -42,7 +42,7 @@ Comments posted by the relay use the same inert JSON escaping as feedback issue 
 
 ## Reviewer sign-in and admin endpoints
 
-Reviewer and admin eligibility comes from `data/experts.json` on `main` of the public `mool` repository: the handle must be `active`, have role `reviewer` or `admin`, and have accepted Contributor Terms `v1`. The relay caches the registry for 5 minutes and refreshes it on invite redemption, admin bootstrap, and every admin action.
+Reviewer and admin eligibility comes from `data/experts.json` on `main` of the public `mool` repository: the handle must be `active`, have role `reviewer` or `admin`, and have accepted Contributor Terms `v1`. The relay caches the registry for 5 minutes and refreshes it on invite redemption, admin bootstrap, and every admin action; these forced refreshes send `Cache-Control: no-cache` to bypass the Cloudflare fetch cache, though `raw.githubusercontent.com` may still serve the old file for up to ~5 minutes after a merge.
 
 | Endpoint                            | Auth                    | Purpose                                                                                                                                                                                                                                                                                                 |
 | ----------------------------------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

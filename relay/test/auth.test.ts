@@ -350,4 +350,17 @@ describe("relay invite-code auth & admin", () => {
     for (let i = 0; i < 30; i++) expect(await me()).toBe(401);
     expect(await me()).toBe(429);
   });
+  it("ExpertsCache.load(true) sends Cache-Control: no-cache header", async () => {
+    const seenHeaders: Array<Record<string, string> | undefined> = [];
+    const cache = new ExpertsCache("https://example.test/e.json", {
+      fetchFn: async (_url, init) => {
+        seenHeaders.push(init?.headers as Record<string, string> | undefined);
+        return new Response(JSON.stringify({ schema_version: 1, experts: [] }), { status: 200 });
+      },
+    });
+    await cache.load(false);
+    await cache.load(true);
+    expect(seenHeaders[0]?.["Cache-Control"]).toBeUndefined();
+    expect(seenHeaders[1]?.["Cache-Control"]).toBe("no-cache");
+  });
 });

@@ -30,7 +30,9 @@ export class ExpertsCache {
   async load(force = false): Promise<RelayExpert[]> {
     const t = this.now();
     if (!force && this.cache && t - this.cache.fetchedAt < 300) return this.cache.experts;
-    const res = await this.f(this.url, { headers: { Accept: "application/json" } });
+    const headers: Record<string, string> = { Accept: "application/json" };
+    if (force) headers["Cache-Control"] = "no-cache";
+    const res = await this.f(this.url, { headers });
     if (!res.ok) throw new Error(`experts fetch failed: HTTP ${res.status}`);
     const data = (await res.json()) as { schema_version?: unknown; experts?: unknown };
     if (data?.schema_version !== 1 || !Array.isArray(data.experts))
