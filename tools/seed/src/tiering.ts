@@ -62,8 +62,9 @@ const NON_HEADWORD_TAGS = new Set([
   "initialism",
   "acronym",
   "form-of",
-  "alt-of",
   "letter",
+  "misspelling",
+  "pronunciation-spelling",
 ]);
 const NON_HEADWORD_TOPICS = new Set(["heraldry"]);
 const SYNONYM_OF_RE = /^Synonym of /;
@@ -172,18 +173,35 @@ export function buildSeedList(options: BuildSeedOptions): SeedWordEntry[] {
   return [...tier1, ...tier2];
 }
 
+interface RawKaikkiSense {
+  glosses?: string[];
+  tags?: string[];
+  topics?: string[];
+  form_of?: unknown[];
+  alt_of?: Array<{ word?: string }>;
+}
+
 interface RawKaikkiLine {
   word?: string;
   lang_code?: string;
   pos?: string;
-  senses?: Array<{
-    glosses?: string[];
-    tags?: string[];
-    topics?: string[];
-    form_of?: unknown[];
-    alt_of?: unknown[];
-  }>;
+  senses?: RawKaikkiSense[];
   translations?: Array<{ code?: string; lang_code?: string; word?: string }>;
+}
+
+function isExcludedAltOf(sense: RawKaikkiSense, norm: string): boolean {
+  const targets = sense.alt_of ?? [];
+  const isAltOf = targets.length > 0 || (sense.tags ?? []).includes("alt-of");
+  if (!isAltOf) return false;
+  if (targets.length === 0) return true;
+  return targets.every((alt) => {
+    const target = alt.word?.normalize("NFC").trim() ?? "";
+    if (!target || target.endsWith(".")) return true;
+    const firstToken = target.split(/\s+/)[0] ?? "";
+    const stripped = firstToken.replace(/\.+$/g, "");
+    if (stripped.toLowerCase() === norm) return true;
+    return target !== target.toLowerCase() && target !== "OK";
+  });
 }
 
 export function indexKaikki(
@@ -200,31 +218,37 @@ export function indexKaikki(
     const word = entry.word?.normalize("NFC").trim() ?? "";
     const norm = word.toLowerCase();
     if (!word || !wanted.has(norm)) continue;
-    const b = byWord.get(norm) ?? {
-      glosses: new Set<string>(),
-      hindi: new Set<string>(),
-      coreSenses: new Set<string>(),
-      commonSenses: new Set<string>(),
-      properName: false,
-    };
-    byWord.set(norm, b);
+    let b = byWord.get(norm);
+    if (!b) {
+      b = {
+        glosses: new Set<string>(),
+        hindi: new Set<string>(),
+        coreSenses: new Set<string>(),
+        commonSenses: new Set<string>(),
+        properName: false,
+      };
+      byWord.set(norm, b);
+    }
     if (word !== norm) {
       if (entry.pos === "name") b.properName = true;
       continue;
     }
     const lexical = LEXICAL_POS.has(entry.pos ?? "");
-    for (const s of entry.senses ?? []) {
+    for (const sense of entry.senses ?? []) {
+      const tags = sense.tags ?? [];
+      const topics = sense.topics ?? [];
+      const first = (sense.glosses?.[0] ?? "").normalize("NFC").trim();
       const core =
         lexical &&
-        !(s.form_of?.length ?? 0) &&
-        !(s.alt_of?.length ?? 0) &&
-        !(s.tags ?? []).some((t) => NON_HEADWORD_TAGS.has(t)) &&
-        !(s.topics ?? []).some((t) => NON_HEADWORD_TOPICS.has(t)) &&
-        !SYNONYM_OF_RE.test(s.glosses?.[0] ?? "");
-      const common = core && !(s.tags ?? []).some((t) => MINOR_SENSE_TAGS.has(t));
-      for (const g of s.glosses ?? []) {
-        if (!g.trim()) continue;
+        !(sense.form_of?.length ?? 0) &&
+        !isExcludedAltOf(sense, norm) &&
+        !tags.some((t) => NON_HEADWORD_TAGS.has(t)) &&
+        !topics.some((t) => NON_HEADWORD_TOPICS.has(t)) &&
+        !SYNONYM_OF_RE.test(first);
+      const common = core && !tags.some((t) => MINOR_SENSE_TAGS.has(t));
+      for (const g of sense.glosses ?? []) {
         const gloss = g.normalize("NFC").trim();
+        if (!gloss) continue;
         b.glosses.add(gloss);
         if (core) b.coreSenses.add(gloss);
         if (common) b.commonSenses.add(gloss);

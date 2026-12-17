@@ -96,6 +96,7 @@ describe("seed inputs (PR 5a)", () => {
       }
     }
     expect(manifest.sources.wordfreq?.sha256).toMatch(SHA256_RE);
+    expect(manifest.sources.kaikki_en_wiktionary?.sha256).toMatch(SHA256_RE);
     expect(manifest.sources.kaikki_en_wiktionary?.requires_source_ref).toBe(true);
   });
 
