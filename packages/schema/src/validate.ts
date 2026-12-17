@@ -29,6 +29,7 @@ export type ValidationResult<T> = { ok: true; value: T } | { ok: false; errors: 
 const SHA256_RE = /^[0-9a-f]{64}$/;
 const FB_RE = /^feedback:[^\s]+$/;
 const URL_RE = /https?:\/\/|www\./i;
+const HANDLE_RE = /^[a-z0-9][a-z0-9_-]{1,31}$/;
 type Obj = Record<string, unknown>;
 
 const isObj = (v: unknown): v is Obj => v !== null && typeof v === "object" && !Array.isArray(v);
@@ -319,6 +320,7 @@ export function validateExpertsRegistry(d: unknown): ValidationResult<ExpertsReg
   if (!isObj(d)) return { ok: false, errors: ["experts: expected object"] };
   const e: string[] = [];
   if (d["schema_version"] !== 1) e.push("schema_version: expected 1");
+  const seenHandles = new Set<string>();
   arr(e, "experts", d["experts"], (x, p) => {
     if (!isObj(x)) return void e.push(`${p}: expected object`);
     strs(e, p, x, [
@@ -327,6 +329,15 @@ export function validateExpertsRegistry(d: unknown): ValidationResult<ExpertsReg
       "contributor_terms_accepted_at",
       "created_at",
     ]);
+    if (typeof x["handle"] === "string" && x["handle"].trim().length > 0) {
+      if (!HANDLE_RE.test(x["handle"])) {
+        e.push(`${p}.handle: must match /^[a-z0-9][a-z0-9_-]{1,31}$/`);
+      } else {
+        const lower = x["handle"].toLowerCase();
+        if (seenHandles.has(lower)) e.push(`${p}.handle: duplicate handle '${x["handle"]}'`);
+        seenHandles.add(lower);
+      }
+    }
     if (x["github_username"] === null) {
       if (x["role"] === "admin") e.push(`${p}.github_username: required for admin`);
     } else str(e, `${p}.github_username`, x["github_username"]);

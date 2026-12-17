@@ -1,0 +1,115 @@
+name: Add Reviewer
+
+on:
+  workflow_dispatch:
+    inputs:
+      handle:
+        description: "Lowercase slug, e.g. sunita"
+        required: true
+        type: string
+      display_name:
+        description: "Display name, e.g. Sunita K."
+        required: true
+        type: string
+      role:
+        description: "Reviewer role"
+        required: false
+        type: choice
+        default: reviewer
+        options:
+          - reviewer
+          - admin
+          - expert_editor
+      github_username:
+        description: "GitHub username (leave blank for family reviewers)"
+        required: false
+        type: string
+        default: ""
+      bio:
+        description: "Short bio (optional, no URLs)"
+        required: false
+        type: string
+        default: ""
+      is_hindi_expert:
+        description: "Hindi expert"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  add-reviewer:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Update data/experts.json
+        env:
+          INPUT_HANDLE: ${{ inputs.handle }}
+          INPUT_DISPLAY_NAME: ${{ inputs.display_name }}
+          INPUT_ROLE: ${{ inputs.role }}
+          INPUT_GITHUB_USERNAME: ${{ inputs.github_username }}
+          INPUT_BIO: ${{ inputs.bio }}
+          INPUT_IS_HINDI_EXPERT: ${{ inputs.is_hindi_expert }}
+        run: |
+          args=(
+            add
+            --handle "$INPUT_HANDLE"
+            --name "$INPUT_DISPLAY_NAME"
+            --role "$INPUT_ROLE"
+            --github "$INPUT_GITHUB_USERNAME"
+            --bio "$INPUT_BIO"
+          )
+          if [ "$INPUT_IS_HINDI_EXPERT" = "true" ]; then
+            args+=(--hindi-expert)
+          fi
+          node tools/experts/bin/experts.mjs "${args[@]}"
+
+      - name: Validate formatting and review gate
+        run: |
+          npm run format:check
+          node tools/verify-review-gate/bin/verify-review-gate.mjs
+
+      - name: Push branch
+        env:
+          INPUT_HANDLE: ${{ inputs.handle }}
+        run: |
+          BRANCH="experts/add-${INPUT_HANDLE}"
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
+            echo "Branch $BRANCH already exists on origin; delete or merge it first." >&2
+            exit 1
+          fi
+          git config user.name "${GITHUB_ACTOR}"
+          git config user.email "${GITHUB_ACTOR}@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add data/experts.json
+          git commit -m "chore(experts): add ${INPUT_HANDLE}"
+          git push origin "$BRANCH"
+
+      - name: Write PR link summary
+        env:
+          INPUT_HANDLE: ${{ inputs.handle }}
+        run: |
+          BRANCH="experts/add-${INPUT_HANDLE}"
+          PR_URL="https://github.com/${GITHUB_REPOSITORY}/compare/main...${BRANCH}?expand=1&title=chore(experts)%3A%20add%20${INPUT_HANDLE}"
+          {
+            echo "## Reviewer branch ready: \`${BRANCH}\`"
+            echo ""
+            echo "[Open Pull Request](${PR_URL})"
+            echo ""
+            echo "After merging, wait up to ~5 minutes for GitHub raw CDN, then tap **Refresh** in **Mool → Settings → Reviewer → Manage reviewers**."
+          } >> "$GITHUB_STEP_SUMMARY"

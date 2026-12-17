@@ -453,6 +453,27 @@ describe("canonical hashing, payload, provenance, registry, and mool-accept-v1 c
     expect(validateExpertsRegistry(exp("reviewer", null)).ok).toBe(true);
     const ba = validateExpertsRegistry(exp("admin", null));
     expect(!ba.ok && ba.errors).toContain("experts[0].github_username: required for admin");
+    const mkExpert = (handle: string) => ({
+      ...exp("reviewer", null).experts[0]!,
+      handle,
+    });
+    expect(
+      validateExpertsRegistry({
+        schema_version: 1,
+        experts: [mkExpert("sunita"), mkExpert("piyush_1"), mkExpert("aunt-ji")],
+      }).ok,
+    ).toBe(true);
+    const dup = validateExpertsRegistry({
+      schema_version: 1,
+      experts: [mkExpert("sunita"), mkExpert("sunita")],
+    });
+    expect(!dup.ok && dup.errors).toContain("experts[1].handle: duplicate handle 'sunita'");
+    for (const badHandle of ["Sunita", "sun ita", "a", "a".repeat(33), "-sunita"]) {
+      const r = validateExpertsRegistry({ schema_version: 1, experts: [mkExpert(badHandle)] });
+      expect(!r.ok && r.errors).toContain(
+        "experts[0].handle: must match /^[a-z0-9][a-z0-9_-]{1,31}$/",
+      );
+    }
     const att = {
       v: 1,
       schema: "mool-accept-attested-v1",
