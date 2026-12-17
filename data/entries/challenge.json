@@ -7,19 +7,21 @@
   "freq_rank": 1347,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "C05E5FA842334A3A9E537F5523",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "c4cbf2006e6d965d7c4d8fa0a5713e4c0d9b7dda0993832f1b1cab0bdaf5589d",
+    "revision_id": "CB596876DC12BF0ABBB8144AA3",
+    "revision_number": 2,
+    "parent_revision_id": "C05E5FA842334A3A9E537F5523",
+    "content_sha256": "fcea057a09d42a194432a6f9ccca6430907f04ee6e6af79cdbd5dd9800ceb18b",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:29:55.262Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:challenge#s3",
+        "source_ref": "iitb-hwn:challenge#s1,s3",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/challenge",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -47,14 +54,14 @@
           "pos": "noun",
           "english_gloss": "a dare or invitation to someone to do something difficult or risky",
           "formal_hindi": {
-            "devanagari": "चुनौती",
-            "transliteration_simple": "chunauti",
+            "devanagari": "ललकार",
+            "transliteration_simple": "lalkaar",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "ललकार",
-              "transliteration_simple": "lalkar",
+              "devanagari": "चुनौती",
+              "transliteration_simple": "chunauti",
               "gender": "f"
             }
           ],
@@ -67,9 +74,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने मुझे दौड़ में भाग लेने की चुनौती दी।",
-            "hindi_transliteration_simple": "usne mujhe daud mein bhaag lene ki chunauti di.",
-            "english": "He challenged me to take part in the race."
+            "hindi_devanagari": "योद्धा ने शत्रु की ललकार सुनकर अपना धनुष उठा लिया।",
+            "hindi_transliteration_simple": "yoddha ne shatru ki lalkar sunkar apna dhanush utha liya.",
+            "english": "Hearing the enemy's challenge, the warrior picked up his bow."
           },
           "usage_note": "The standard everyday noun for a dare or test of ability; often used with the verb देना."
         },
@@ -132,9 +139,138 @@
           "usage_note": "The verb is normally expressed as the phrase चुनौती देना; ललकारना is a more forceful, confrontational alternative."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "C05E5FA842334A3A9E537F5523",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "c4cbf2006e6d965d7c4d8fa0a5713e4c0d9b7dda0993832f1b1cab0bdaf5589d",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:29:55.262Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:challenge#s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/challenge",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "challenge",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a dare or invitation to someone to do something difficult or risky",
+            "formal_hindi": {
+              "devanagari": "चुनौती",
+              "transliteration_simple": "chunauti",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "ललकार",
+                "transliteration_simple": "lalkar",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "चैलेंज",
+                "roman": "challenge",
+                "kind": "english_loan",
+                "note": "Common in informal urban speech, especially among younger speakers."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने मुझे दौड़ में भाग लेने की चुनौती दी।",
+              "hindi_transliteration_simple": "usne mujhe daud mein bhaag lene ki chunauti di.",
+              "english": "He challenged me to take part in the race."
+            },
+            "usage_note": "The standard everyday noun for a dare or test of ability; often used with the verb देना."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a difficult task or problem that tests one's ability",
+            "formal_hindi": {
+              "devanagari": "चुनौती",
+              "transliteration_simple": "chunauti",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "चैलेंज",
+                "roman": "challenge",
+                "kind": "english_loan",
+                "note": "Used informally for a tough task or problem."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "नई नौकरी में बहुत सी चुनौतियाँ हैं।",
+              "hindi_transliteration_simple": "nayi naukri mein bahut si chunautiyan hain.",
+              "english": "There are many challenges in the new job."
+            },
+            "usage_note": "Very common in modern formal and everyday Hindi for a demanding situation or problem."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to invite or dare someone to do something",
+            "formal_hindi": {
+              "devanagari": "चुनौती देना",
+              "transliteration_simple": "chunauti dena",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "ललकारना",
+                "transliteration_simple": "lalkarna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "चैलेंज करना",
+                "roman": "challenge karna",
+                "kind": "english_loan",
+                "note": "Common in informal speech, especially in sports and games."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपने मित्र को शतरंज खेलने की चुनौती दी।",
+              "hindi_transliteration_simple": "usne apne mitra ko shatranj khelne ki chunauti di.",
+              "english": "He challenged his friend to a game of chess."
+            },
+            "usage_note": "The verb is normally expressed as the phrase चुनौती देना; ललकारना is a more forceful, confrontational alternative."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
+  ]
 }

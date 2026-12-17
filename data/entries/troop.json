@@ -7,19 +7,21 @@
   "freq_rank": 2267,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "239B4D914FF2EBF3A20876CB50",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "5ab2a4b571fd44d31eb2217e9d8e72a9f89f462528483333fead70f7c03f3ece",
+    "revision_id": "253767C1203A9D42F1B6BA3157",
+    "revision_number": 2,
+    "parent_revision_id": "239B4D914FF2EBF3A20876CB50",
+    "content_sha256": "0f319260bde3449bfbb3dedf0397fff5f0778722ccb0d1987c4010494d465bd9",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:51:05.628Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/troop",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:troop#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,8 +54,8 @@
           "pos": "noun",
           "english_gloss": "soldiers or military forces as a group",
           "formal_hindi": {
-            "devanagari": "सैन्य दल",
-            "transliteration_simple": "sainya dal",
+            "devanagari": "सैन्यदल",
+            "transliteration_simple": "sainyadal",
             "gender": "m"
           },
           "alt_formal_hindi": [
@@ -68,9 +80,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "सीमा पर सैन्य दल तैनात है।",
-            "hindi_transliteration_simple": "sima par sainya dal tainat hai.",
-            "english": "Troops are deployed at the border."
+            "hindi_devanagari": "सीमा पर तैनात सैन्यदल ने शत्रु के आक्रमण को विफल कर दिया।",
+            "hindi_transliteration_simple": "seema par tainat sainyadal ne shatru ke aakraman ko vifal kar diya.",
+            "english": "The troop deployed at the border foiled the enemy's attack."
           },
           "usage_note": "Usually plural in English; in Hindi, सैन्य दल is a standard collective term."
         },
@@ -107,9 +119,113 @@
           "usage_note": "टुकड़ी is the everyday word for a small detachment."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "239B4D914FF2EBF3A20876CB50",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "5ab2a4b571fd44d31eb2217e9d8e72a9f89f462528483333fead70f7c03f3ece",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:51:05.628Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/troop",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "troop",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "soldiers or military forces as a group",
+            "formal_hindi": {
+              "devanagari": "सैन्य दल",
+              "transliteration_simple": "sainya dal",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सेना",
+                "transliteration_simple": "sena",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फौज",
+                "roman": "fauj",
+                "kind": "everyday",
+                "note": "Very common in everyday speech for an army or troops."
+              },
+              {
+                "devanagari": "टुकड़ी",
+                "roman": "tukri",
+                "kind": "everyday",
+                "note": "Used for a small detachment or squad."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "सीमा पर सैन्य दल तैनात है।",
+              "hindi_transliteration_simple": "sima par sainya dal tainat hai.",
+              "english": "Troops are deployed at the border."
+            },
+            "usage_note": "Usually plural in English; in Hindi, सैन्य दल is a standard collective term."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a small unit of soldiers or police",
+            "formal_hindi": {
+              "devanagari": "टुकड़ी",
+              "transliteration_simple": "tukri",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दल",
+                "transliteration_simple": "dal",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पलटन",
+                "roman": "paltan",
+                "kind": "everyday",
+                "note": "Commonly used for a platoon or small unit."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पुलिस की एक टुकड़ी घटनास्थल पर पहुँची।",
+              "hindi_transliteration_simple": "pulis ki ek tukri ghatnasthal par pahunchi.",
+              "english": "A police troop reached the scene."
+            },
+            "usage_note": "टुकड़ी is the everyday word for a small detachment."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

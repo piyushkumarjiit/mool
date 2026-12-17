@@ -7,19 +7,21 @@
   "freq_rank": 2220,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "0346AAE2A8AE956D51252F03AC",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "467d1070fa2d9f41c641cae4cf393070309ffe4ce87bf79e1a0fe5aeebab3bc7",
+    "revision_id": "2B329112ADD8AB3EB7FD1EFBE0",
+    "revision_number": 2,
+    "parent_revision_id": "0346AAE2A8AE956D51252F03AC",
+    "content_sha256": "6d369e234c2c23f92622e3c73eef84b91cb21384c96486b1b9619286b1df1986",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:50:17.145Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/urban",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +49,14 @@
           "pos": "adjective",
           "english_gloss": "relating to or characteristic of a city or town",
           "formal_hindi": {
-            "devanagari": "शहरी",
-            "transliteration_simple": "shahri",
+            "devanagari": "नगरीय",
+            "transliteration_simple": "nagariya",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "नगरीय",
-              "transliteration_simple": "nagariya",
+              "devanagari": "नगर का",
+              "transliteration_simple": "nagar ka",
               "gender": null
             }
           ],
@@ -59,12 +66,18 @@
               "roman": "arban",
               "kind": "english_loan",
               "note": "Common in urban contexts, especially in media and advertising."
+            },
+            {
+              "devanagari": "शहरी",
+              "roman": "shahri",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan (shahr) used for 'urban'; not Sanskrit-rooted"
             }
           ],
           "example": {
-            "hindi_devanagari": "शहरी जीवन में भागदौड़ बहुत है।",
-            "hindi_transliteration_simple": "shahri jeevan mein bhaagdaud bahut hai.",
-            "english": "There is a lot of hustle in urban life."
+            "hindi_devanagari": "नगरीय जीवन में सुविधाएँ अधिक होती हैं।",
+            "hindi_transliteration_simple": "nagariya jeevan mein suvidhaen adhik hoti hain.",
+            "english": "In urban life, amenities are more plentiful."
           },
           "usage_note": "Standard adjective for things related to cities."
         },
@@ -74,29 +87,127 @@
           "pos": "adjective",
           "english_gloss": "living in a city or town",
           "formal_hindi": {
-            "devanagari": "शहरी",
-            "transliteration_simple": "shahri",
+            "devanagari": "नगरवासी",
+            "transliteration_simple": "nagarvaasi",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "नगरवासी",
-              "transliteration_simple": "nagarvaasi",
+              "devanagari": "नगर में रहने वाला",
+              "transliteration_simple": "nagar mein rahne wala",
               "gender": null
             }
           ],
-          "also_heard": [],
+          "also_heard": [
+            {
+              "devanagari": "शहरी",
+              "roman": "shahri",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan commonly used for 'city-dweller'"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "शहरी लोग अक्सर सार्वजनिक परिवहन का उपयोग करते हैं।",
-            "hindi_transliteration_simple": "shahri log aksar saarvajanik parivahan ka upyog karte hain.",
-            "english": "Urban people often use public transport."
+            "hindi_devanagari": "नगरवासी लोग प्रायः सार्वजनिक यातायात का प्रयोग करते हैं।",
+            "hindi_transliteration_simple": "nagarvaasi log praayah saarvajanik yaatayaat ka prayog karte hain.",
+            "english": "Urban residents generally use public transport."
           },
           "usage_note": "Used to describe people who live in cities."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "0346AAE2A8AE956D51252F03AC",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "467d1070fa2d9f41c641cae4cf393070309ffe4ce87bf79e1a0fe5aeebab3bc7",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:50:17.145Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/urban",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "urban",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "relating to or characteristic of a city or town",
+            "formal_hindi": {
+              "devanagari": "शहरी",
+              "transliteration_simple": "shahri",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "नगरीय",
+                "transliteration_simple": "nagariya",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अर्बन",
+                "roman": "arban",
+                "kind": "english_loan",
+                "note": "Common in urban contexts, especially in media and advertising."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "शहरी जीवन में भागदौड़ बहुत है।",
+              "hindi_transliteration_simple": "shahri jeevan mein bhaagdaud bahut hai.",
+              "english": "There is a lot of hustle in urban life."
+            },
+            "usage_note": "Standard adjective for things related to cities."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "living in a city or town",
+            "formal_hindi": {
+              "devanagari": "शहरी",
+              "transliteration_simple": "shahri",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "नगरवासी",
+                "transliteration_simple": "nagarvaasi",
+                "gender": null
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "शहरी लोग अक्सर सार्वजनिक परिवहन का उपयोग करते हैं।",
+              "hindi_transliteration_simple": "shahri log aksar saarvajanik parivahan ka upyog karte hain.",
+              "english": "Urban people often use public transport."
+            },
+            "usage_note": "Used to describe people who live in cities."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

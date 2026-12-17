@@ -7,19 +7,21 @@
   "freq_rank": 2381,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "83358B382DF7DD853DFAB9F40E",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "0556ff5d7d03d1a14250c52e836426cc7d532aa2e47b189cb6b6fd761073c689",
+    "revision_id": "7C99A7F86153240547D465332E",
+    "revision_number": 2,
+    "parent_revision_id": "83358B382DF7DD853DFAB9F40E",
+    "content_sha256": "da12403c3904a6251c56b769cf57470bbcd3141681888d9812412ea544ea45f8",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:52:57.906Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/desire",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:desire#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,11 +97,16 @@
           "pos": "verb",
           "english_gloss": "to want or wish for something strongly",
           "formal_hindi": {
-            "devanagari": "चाहना",
-            "transliteration_simple": "chaahna",
+            "devanagari": "इच्छा करना",
+            "transliteration_simple": "ichchha karna",
             "gender": null
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "कामना करना",
+              "transliteration_simple": "kaamana karna",
+              "gender": null
+            },
             {
               "devanagari": "अभिलाषा करना",
               "transliteration_simple": "abhilaasha karna",
@@ -102,19 +119,134 @@
               "roman": "khwaahish karna",
               "kind": "everyday",
               "note": "Spoken variant, common in informal conversation."
+            },
+            {
+              "devanagari": "चाहना",
+              "roman": "chaahna",
+              "kind": "everyday",
+              "note": "common everyday verb for 'to want'"
             }
           ],
           "example": {
-            "hindi_devanagari": "वह अपने परिवार के लिए बेहतर जीवन चाहता है।",
-            "hindi_transliteration_simple": "vah apne parivaar ke liye behtar jeevan chaahata hai.",
-            "english": "He desires a better life for his family."
+            "hindi_devanagari": "वह अपने जीवन में सफलता की इच्छा करता है।",
+            "hindi_transliteration_simple": "vah apne jivan mein saphalta ki ichchha karta hai.",
+            "english": "He desires success in his life."
           },
           "usage_note": "चाहना is the plain everyday verb; अभिलाषा करना is its formal written counterpart."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "83358B382DF7DD853DFAB9F40E",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "0556ff5d7d03d1a14250c52e836426cc7d532aa2e47b189cb6b6fd761073c689",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:52:57.906Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/desire",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "desire",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a strong feeling of wanting something",
+            "formal_hindi": {
+              "devanagari": "इच्छा",
+              "transliteration_simple": "ichchha",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अभिलाषा",
+                "transliteration_simple": "abhilaasha",
+                "gender": "f"
+              },
+              {
+                "devanagari": "चाह",
+                "transliteration_simple": "chaah",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ख्वाहिश",
+                "roman": "khwaahish",
+                "kind": "everyday",
+                "note": "Common in everyday speech, especially in cities."
+              },
+              {
+                "devanagari": "डिज़ायर",
+                "roman": "dizayar",
+                "kind": "english_loan",
+                "note": "Occasional urban loanword, mostly in casual talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी सबसे बड़ी इच्छा अपने गाँव लौटने की है।",
+              "hindi_transliteration_simple": "uski sabse badi ichchha apne gaanv lautne ki hai.",
+              "english": "Her greatest desire is to return to her village."
+            },
+            "usage_note": "The most neutral everyday noun for wanting something; अभिलाषा is a slightly more literary synonym."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to want or wish for something strongly",
+            "formal_hindi": {
+              "devanagari": "चाहना",
+              "transliteration_simple": "chaahna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अभिलाषा करना",
+                "transliteration_simple": "abhilaasha karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ख्वाहिश करना",
+                "roman": "khwaahish karna",
+                "kind": "everyday",
+                "note": "Spoken variant, common in informal conversation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह अपने परिवार के लिए बेहतर जीवन चाहता है।",
+              "hindi_transliteration_simple": "vah apne parivaar ke liye behtar jeevan chaahata hai.",
+              "english": "He desires a better life for his family."
+            },
+            "usage_note": "चाहना is the plain everyday verb; अभिलाषा करना is its formal written counterpart."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

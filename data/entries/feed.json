@@ -7,19 +7,21 @@
   "freq_rank": 2101,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "A77DC6029785F8738857DF2016",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "78ae5c01569c7386820d0380eafe528ac6f16feaa9ce9a549e23ca846a369048",
+    "revision_id": "774FB2BC091A31015E74D8A450",
+    "revision_number": 2,
+    "parent_revision_id": "A77DC6029785F8738857DF2016",
+    "content_sha256": "687ce63941cc03b73ba82e124656f2121026ff1b1e3e534bc1138daf2829577d",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:48:16.937Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/feed",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -105,30 +112,153 @@
           "pos": "verb",
           "english_gloss": "to give to a machine to be processed",
           "formal_hindi": {
-            "devanagari": "फ़ीड करना",
-            "transliteration_simple": "feed karana",
+            "devanagari": "डालना",
+            "transliteration_simple": "dalna",
             "gender": null
           },
           "alt_formal_hindi": [],
           "also_heard": [
             {
-              "devanagari": "डालना",
-              "roman": "dalna",
-              "kind": "everyday",
-              "note": "Common verb for putting something into a machine."
+              "devanagari": "फ़ीड करना",
+              "roman": "feed karana",
+              "kind": "english_loan",
+              "note": "English loan 'feed' + karana; not a native formal word"
             }
           ],
           "example": {
-            "hindi_devanagari": "मशीन में कागज़ फ़ीड करें।",
-            "hindi_transliteration_simple": "mashin mein kagaz feed karen.",
-            "english": "Feed the paper into the machine."
+            "hindi_devanagari": "कारखाने में कच्चा माल मशीन में डालना पड़ता है।",
+            "hindi_transliteration_simple": "karkhane mein kachcha maal mashin mein daalna padta hai.",
+            "english": "In the factory, raw material has to be fed into the machine."
           },
           "usage_note": "Naturalized loanword used for feeding machines or devices."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "A77DC6029785F8738857DF2016",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "78ae5c01569c7386820d0380eafe528ac6f16feaa9ce9a549e23ca846a369048",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:48:16.937Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:feed#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/feed",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "feed",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to give food to a person or animal",
+            "formal_hindi": {
+              "devanagari": "खिलाना",
+              "transliteration_simple": "khilana",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "भोजन कराना",
+                "transliteration_simple": "bhojan karana",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फ़ीड",
+                "roman": "feed",
+                "kind": "english_loan",
+                "note": "Used in modern contexts, especially for animals or machines."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "माँ ने बच्चे को खाना खिलाया।",
+              "hindi_transliteration_simple": "maa ne bachche ko khana khilaya.",
+              "english": "The mother fed the child food."
+            },
+            "usage_note": "Standard verb for feeding someone."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to eat (usually of animals)",
+            "formal_hindi": {
+              "devanagari": "चरना",
+              "transliteration_simple": "charna",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "खाना",
+                "roman": "khana",
+                "kind": "everyday",
+                "note": "Common everyday verb for eating, used for animals too."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "गाय मैदान में चर रही है।",
+              "hindi_transliteration_simple": "gaay maidan mein char rahi hai.",
+              "english": "The cow is grazing in the field."
+            },
+            "usage_note": "Used for animals eating grass or fodder."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to give to a machine to be processed",
+            "formal_hindi": {
+              "devanagari": "फ़ीड करना",
+              "transliteration_simple": "feed karana",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "डालना",
+                "roman": "dalna",
+                "kind": "everyday",
+                "note": "Common verb for putting something into a machine."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मशीन में कागज़ फ़ीड करें।",
+              "hindi_transliteration_simple": "mashin mein kagaz feed karen.",
+              "english": "Feed the paper into the machine."
+            },
+            "usage_note": "Naturalized loanword used for feeding machines or devices."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

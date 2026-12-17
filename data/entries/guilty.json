@@ -7,19 +7,21 @@
   "freq_rank": 2390,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "D423B64A02358494CACBD9A519",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "2969d42c68eb44e43a21cc30f0d212c5758b42a207a2f9018034ee812f322568",
+    "revision_id": "64596C2C3480B56C0FFBA26038",
+    "revision_number": 2,
+    "parent_revision_id": "D423B64A02358494CACBD9A519",
+    "content_sha256": "afe8c813e57e54ae231516145f6799616827400ce756900a20c781cc20d712ee",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:53:04.951Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:guilty#s1",
+        "source_ref": "iitb-hwn:guilty#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/guilty",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -90,30 +97,144 @@
           "pos": "adjective",
           "english_gloss": "feeling or showing a sense of guilt",
           "formal_hindi": {
-            "devanagari": "अपराधबोध से भरा",
-            "transliteration_simple": "apradhbodh se bhara",
+            "devanagari": "दोषी",
+            "transliteration_simple": "doshee",
             "gender": null
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सदोष",
+              "transliteration_simple": "sadosh",
+              "gender": null
+            }
+          ],
           "also_heard": [
             {
-              "devanagari": "दोषी",
-              "roman": "doshee",
+              "devanagari": "अपराधबोध से भरा",
+              "roman": "apradhbodh se bhara",
               "kind": "everyday",
-              "note": "Used in phrases like 'दोषी महसूस करना' for feeling guilty."
+              "note": "descriptive phrase, not a single word"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसे अपने व्यवहार पर अपराधबोध से भरा महसूस हुआ।",
-            "hindi_transliteration_simple": "use apne vyavhar par apradhbodh se bhara mehsoos hua.",
-            "english": "He felt guilty about his behavior."
+            "hindi_devanagari": "उसने अपने किए पर दोषी अनुभव करते हुए क्षमा माँगी।",
+            "hindi_transliteration_simple": "usne apne kiye par doshi anubhav karte hue kshama maangi.",
+            "english": "Feeling guilty about what he had done, he asked for forgiveness."
           },
           "usage_note": "For the emotional sense, Hindi commonly uses 'अपराधबोध' or 'दोषी महसूस करना' rather than a single adjective."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "D423B64A02358494CACBD9A519",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "2969d42c68eb44e43a21cc30f0d212c5758b42a207a2f9018034ee812f322568",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:53:04.951Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:guilty#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/guilty",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "guilty",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "responsible for a wrongdoing or dishonest act",
+            "formal_hindi": {
+              "devanagari": "दोषी",
+              "transliteration_simple": "doshee",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अपराधी",
+                "transliteration_simple": "apradhi",
+                "gender": null
+              },
+              {
+                "devanagari": "कसूरवार",
+                "transliteration_simple": "kasoorvaar",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गुनहगार",
+                "roman": "gunahgaar",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi, especially in legal or moral contexts."
+              },
+              {
+                "devanagari": "मुजरिम",
+                "roman": "mujrim",
+                "kind": "everyday",
+                "note": "Frequently heard in colloquial speech for a culprit."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "न्यायालय ने उसे चोरी का दोषी पाया।",
+              "hindi_transliteration_simple": "nyayalay ne use choree ka doshee paya.",
+              "english": "The court found him guilty of theft."
+            },
+            "usage_note": "Standard adjective for being responsible for an offense; often used with 'का' before the offense."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "feeling or showing a sense of guilt",
+            "formal_hindi": {
+              "devanagari": "अपराधबोध से भरा",
+              "transliteration_simple": "apradhbodh se bhara",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "दोषी",
+                "roman": "doshee",
+                "kind": "everyday",
+                "note": "Used in phrases like 'दोषी महसूस करना' for feeling guilty."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसे अपने व्यवहार पर अपराधबोध से भरा महसूस हुआ।",
+              "hindi_transliteration_simple": "use apne vyavhar par apradhbodh se bhara mehsoos hua.",
+              "english": "He felt guilty about his behavior."
+            },
+            "usage_note": "For the emotional sense, Hindi commonly uses 'अपराधबोध' or 'दोषी महसूस करना' rather than a single adjective."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

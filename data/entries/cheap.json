@@ -7,19 +7,21 @@
   "freq_rank": 1941,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "569AE4DEFE8A881385DFC38595",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "07205dd6c57c20edb56bfac0c9f45fd26031c35fc34b5893b7ea0a6f82fb21d0",
+    "revision_id": "29CE93D328B64FEBF7B7A41D83",
+    "revision_number": 2,
+    "parent_revision_id": "569AE4DEFE8A881385DFC38595",
+    "content_sha256": "41af6e5a331aa7e485051a63e8a7f8819138263ea03a866c804f78f5c1540607",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:46:05.950Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:cheap#s3",
+        "source_ref": "iitb-hwn:cheap#s1,s2,s3",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/cheap",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -47,19 +54,14 @@
           "pos": "adjective",
           "english_gloss": "low in price or costing little money",
           "formal_hindi": {
-            "devanagari": "सस्ता",
-            "transliteration_simple": "sasta",
+            "devanagari": "अल्पमूल्य",
+            "transliteration_simple": "alpamoolya",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अल्पमूल्य",
-              "transliteration_simple": "alpamoolya",
-              "gender": null
-            },
-            {
-              "devanagari": "किफ़ायती",
-              "transliteration_simple": "kifaayati",
+              "devanagari": "सस्ता",
+              "transliteration_simple": "sasta",
               "gender": null
             }
           ],
@@ -69,12 +71,18 @@
               "roman": "kam daam",
               "kind": "everyday",
               "note": "Common spoken phrase for a low price."
+            },
+            {
+              "devanagari": "किफ़ायती",
+              "roman": "kifaayati",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan, common in speech"
             }
           ],
           "example": {
-            "hindi_devanagari": "इस बाजार में सब्ज़ियाँ सस्ती मिलती हैं।",
-            "hindi_transliteration_simple": "is bazaar mein sabziyaan sasti milti hain.",
-            "english": "Vegetables are available cheap in this market."
+            "hindi_devanagari": "इस बाजार में अल्पमूल्य वस्तुएँ भी सुंदर मिलती हैं।",
+            "hindi_transliteration_simple": "is bazaar mein alpamulya vastuen bhi sundar milti hain.",
+            "english": "In this market, even low-priced goods are found to be beautiful."
           },
           "usage_note": "The everyday word for low price; किफ़ायती often implies good value for money."
         },
@@ -84,8 +92,8 @@
           "pos": "adjective",
           "english_gloss": "of poor or inferior quality",
           "formal_hindi": {
-            "devanagari": "घटिया",
-            "transliteration_simple": "ghatiya",
+            "devanagari": "नीच",
+            "transliteration_simple": "neech",
             "gender": null
           },
           "alt_formal_hindi": [
@@ -101,12 +109,18 @@
               "roman": "bakwaas",
               "kind": "everyday",
               "note": "Slangy spoken word for something worthless or poor."
+            },
+            {
+              "devanagari": "घटिया",
+              "roman": "ghatiya",
+              "kind": "everyday",
+              "note": "colloquial word for inferior quality"
             }
           ],
           "example": {
-            "hindi_devanagari": "यह घटिया सामान ज़्यादा दिन नहीं चलेगा।",
-            "hindi_transliteration_simple": "yah ghatiya saamaan zyaada din nahin chalega.",
-            "english": "This cheap stuff will not last many days."
+            "hindi_devanagari": "नीच वस्तु का प्रयोग करने से हानि होती है।",
+            "hindi_transliteration_simple": "neech vastu ka prayog karne se haani hoti hai.",
+            "english": "Using an inferior article causes harm."
           },
           "usage_note": "Used for goods of low quality; घटिया is the most natural everyday choice."
         },
@@ -143,9 +157,149 @@
           "usage_note": "Describes underhanded conduct; strong and somewhat harsh in tone."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "569AE4DEFE8A881385DFC38595",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "07205dd6c57c20edb56bfac0c9f45fd26031c35fc34b5893b7ea0a6f82fb21d0",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:46:05.950Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:cheap#s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/cheap",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "cheap",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "low in price or costing little money",
+            "formal_hindi": {
+              "devanagari": "सस्ता",
+              "transliteration_simple": "sasta",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अल्पमूल्य",
+                "transliteration_simple": "alpamoolya",
+                "gender": null
+              },
+              {
+                "devanagari": "किफ़ायती",
+                "transliteration_simple": "kifaayati",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कम दाम",
+                "roman": "kam daam",
+                "kind": "everyday",
+                "note": "Common spoken phrase for a low price."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस बाजार में सब्ज़ियाँ सस्ती मिलती हैं।",
+              "hindi_transliteration_simple": "is bazaar mein sabziyaan sasti milti hain.",
+              "english": "Vegetables are available cheap in this market."
+            },
+            "usage_note": "The everyday word for low price; किफ़ायती often implies good value for money."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "of poor or inferior quality",
+            "formal_hindi": {
+              "devanagari": "घटिया",
+              "transliteration_simple": "ghatiya",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "निम्न",
+                "transliteration_simple": "nimn",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बकवास",
+                "roman": "bakwaas",
+                "kind": "everyday",
+                "note": "Slangy spoken word for something worthless or poor."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह घटिया सामान ज़्यादा दिन नहीं चलेगा।",
+              "hindi_transliteration_simple": "yah ghatiya saamaan zyaada din nahin chalega.",
+              "english": "This cheap stuff will not last many days."
+            },
+            "usage_note": "Used for goods of low quality; घटिया is the most natural everyday choice."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "mean or unfair in behavior",
+            "formal_hindi": {
+              "devanagari": "नीच",
+              "transliteration_simple": "neech",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अधम",
+                "transliteration_simple": "adham",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गिरा हुआ",
+                "roman": "gira hua",
+                "kind": "everyday",
+                "note": "Spoken phrase for a person of low conduct."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने नीच काम करके सबको धोखा दिया।",
+              "hindi_transliteration_simple": "usne neech kaam karke sabko dhokha diya.",
+              "english": "He cheated everyone by doing a mean deed."
+            },
+            "usage_note": "Describes underhanded conduct; strong and somewhat harsh in tone."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
+  ]
 }

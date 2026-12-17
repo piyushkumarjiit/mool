@@ -7,19 +7,21 @@
   "freq_rank": 2493,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "1FC4D498F2E6417BC1496117B6",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "0f61c634a51fee07234e1517e9576fad31b88e9d4614eb5f18ffc6ba51b91196",
+    "revision_id": "35BB94D343D8F18C45EA2DA247",
+    "revision_number": 2,
+    "parent_revision_id": "1FC4D498F2E6417BC1496117B6",
+    "content_sha256": "dd859561d6f13102ebecd201ac297c81743abcb029a26b0b9431460ecaf0a96a",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:55:04.546Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/prize",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:prize#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,14 +86,14 @@
           "pos": "noun",
           "english_gloss": "something valuable offered to be won by chance, as in a lottery",
           "formal_hindi": {
-            "devanagari": "इनाम",
-            "transliteration_simple": "inaam",
+            "devanagari": "पुरस्कार",
+            "transliteration_simple": "puraskar",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "पुरस्कार",
-              "transliteration_simple": "puraskar",
+              "devanagari": "पारितोषिक",
+              "transliteration_simple": "paaritoshiq",
               "gender": "m"
             }
           ],
@@ -91,19 +103,123 @@
               "roman": "praiz",
               "kind": "english_loan",
               "note": "Heard in urban contexts for lottery winnings."
+            },
+            {
+              "devanagari": "इनाम",
+              "roman": "inaam",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan, everyday word for a lottery prize"
             }
           ],
           "example": {
-            "hindi_devanagari": "लॉटरी का बड़ा इनाम उसी के नाम आया।",
-            "hindi_transliteration_simple": "lotri ka bada inaam usi ke naam aaya.",
-            "english": "The big lottery prize went to him."
+            "hindi_devanagari": "इस लॉटरी में भाग्यशाली विजेता को बहुमूल्य पुरस्कार मिलेगा।",
+            "hindi_transliteration_simple": "is lottery mein bhagyashali vijeta ko bahumulya puraskar milega.",
+            "english": "In this lottery, the lucky winner will receive a valuable prize."
           },
           "usage_note": "Used for winnings of chance such as lotteries and raffles."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "1FC4D498F2E6417BC1496117B6",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "0f61c634a51fee07234e1517e9576fad31b88e9d4614eb5f18ffc6ba51b91196",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:55:04.546Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/prize",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "prize",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a reward or honour given to the winner of a contest or competition",
+            "formal_hindi": {
+              "devanagari": "पुरस्कार",
+              "transliteration_simple": "puraskar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "इनाम",
+                "transliteration_simple": "inaam",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "प्राइज़",
+                "roman": "praiz",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for contest prizes."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसे निबंध प्रतियोगिता में प्रथम पुरस्कार मिला।",
+              "hindi_transliteration_simple": "use nibandh pratiyogita mein pratham puraskar mila.",
+              "english": "He received the first prize in the essay competition."
+            },
+            "usage_note": "The standard formal term for an award won in a contest; इनाम is equally common for smaller rewards."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "something valuable offered to be won by chance, as in a lottery",
+            "formal_hindi": {
+              "devanagari": "इनाम",
+              "transliteration_simple": "inaam",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पुरस्कार",
+                "transliteration_simple": "puraskar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "प्राइज़",
+                "roman": "praiz",
+                "kind": "english_loan",
+                "note": "Heard in urban contexts for lottery winnings."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "लॉटरी का बड़ा इनाम उसी के नाम आया।",
+              "hindi_transliteration_simple": "lotri ka bada inaam usi ke naam aaya.",
+              "english": "The big lottery prize went to him."
+            },
+            "usage_note": "Used for winnings of chance such as lotteries and raffles."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

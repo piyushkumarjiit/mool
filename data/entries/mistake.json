@@ -7,19 +7,21 @@
   "freq_rank": 2112,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "1AF560CC0DE75C3277D133E201",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "e2ce4656c03cd0f178fdfa7f53fdcfc8fffc54753e8ed8550efeb357eb5eeac1",
+    "revision_id": "093BC80E456E9E50DA2E825454",
+    "revision_number": 2,
+    "parent_revision_id": "1AF560CC0DE75C3277D133E201",
+    "content_sha256": "f59d4f8879f370d81f722afbec53b0bba9571eed380604af6cefe600882aec9a",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:48:22.539Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/mistake",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:mistake#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,14 @@
           "pos": "noun",
           "english_gloss": "something done or thought incorrectly; an error",
           "formal_hindi": {
-            "devanagari": "गलती",
-            "transliteration_simple": "galti",
+            "devanagari": "भूल",
+            "transliteration_simple": "bhool",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "भूल",
-              "transliteration_simple": "bhool",
+              "devanagari": "त्रुटि",
+              "transliteration_simple": "truti",
               "gender": "f"
             },
             {
@@ -64,12 +76,18 @@
               "roman": "khata",
               "kind": "everyday",
               "note": "Common in speech and light writing for a slip or lapse."
+            },
+            {
+              "devanagari": "गलती",
+              "roman": "galti",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan, everyday word for a mistake"
             }
           ],
           "example": {
-            "hindi_devanagari": "फ़ॉर्म भरते समय उससे एक छोटी गलती हो गई।",
-            "hindi_transliteration_simple": "form bharte samay usse ek chhoti galti ho gayi.",
-            "english": "He made a small mistake while filling out the form."
+            "hindi_devanagari": "इस पत्र में एक गंभीर भूल रह गई है।",
+            "hindi_transliteration_simple": "is patra mein ek gambhir bhool rah gayi hai.",
+            "english": "A serious mistake has been left in this letter."
           },
           "usage_note": "The everyday word for an error of any kind; भूल is slightly more literary and अशुद्धि often refers to a textual or factual inaccuracy."
         },
@@ -79,14 +97,14 @@
           "pos": "verb",
           "english_gloss": "to understand wrongly or identify incorrectly",
           "formal_hindi": {
-            "devanagari": "गलत समझना",
-            "transliteration_simple": "galat samajhna",
+            "devanagari": "भूल करना",
+            "transliteration_simple": "bhool karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "भूल करना",
-              "transliteration_simple": "bhool karna",
+              "devanagari": "चूकना",
+              "transliteration_simple": "chookna",
               "gender": null
             }
           ],
@@ -96,19 +114,128 @@
               "roman": "galatfehmi karna",
               "kind": "everyday",
               "note": "Said when someone misreads a situation or a person's intent."
+            },
+            {
+              "devanagari": "गलत समझना",
+              "roman": "galat samajhna",
+              "kind": "everyday",
+              "note": "everyday phrase using the Perso-Arabic loan galat"
             }
           ],
           "example": {
-            "hindi_devanagari": "मुझे गलत समझना आसान है, क्योंकि मैं चुप रहा।",
-            "hindi_transliteration_simple": "mujhe galat samajhna aasan hai, kyonki main chup raha.",
-            "english": "It is easy to mistake me, since I stayed silent."
+            "hindi_devanagari": "कृपया मुझे भूल करना मत, मैं वही व्यक्ति हूँ जो कल आया था।",
+            "hindi_transliteration_simple": "kripya mujhe bhool karna mat, main wahi vyakti hoon jo kal aaya tha.",
+            "english": "Please do not mistake me, I am the same person who came yesterday."
           },
           "usage_note": "Used for misreading a person, word, or situation; the noun form is far more common in daily speech."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "1AF560CC0DE75C3277D133E201",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "e2ce4656c03cd0f178fdfa7f53fdcfc8fffc54753e8ed8550efeb357eb5eeac1",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:48:22.539Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/mistake",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "mistake",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "something done or thought incorrectly; an error",
+            "formal_hindi": {
+              "devanagari": "गलती",
+              "transliteration_simple": "galti",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "भूल",
+                "transliteration_simple": "bhool",
+                "gender": "f"
+              },
+              {
+                "devanagari": "अशुद्धि",
+                "transliteration_simple": "ashuddhi",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ख़ता",
+                "roman": "khata",
+                "kind": "everyday",
+                "note": "Common in speech and light writing for a slip or lapse."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "फ़ॉर्म भरते समय उससे एक छोटी गलती हो गई।",
+              "hindi_transliteration_simple": "form bharte samay usse ek chhoti galti ho gayi.",
+              "english": "He made a small mistake while filling out the form."
+            },
+            "usage_note": "The everyday word for an error of any kind; भूल is slightly more literary and अशुद्धि often refers to a textual or factual inaccuracy."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to understand wrongly or identify incorrectly",
+            "formal_hindi": {
+              "devanagari": "गलत समझना",
+              "transliteration_simple": "galat samajhna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "भूल करना",
+                "transliteration_simple": "bhool karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ग़लतफ़हमी करना",
+                "roman": "galatfehmi karna",
+                "kind": "everyday",
+                "note": "Said when someone misreads a situation or a person's intent."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मुझे गलत समझना आसान है, क्योंकि मैं चुप रहा।",
+              "hindi_transliteration_simple": "mujhe galat samajhna aasan hai, kyonki main chup raha.",
+              "english": "It is easy to mistake me, since I stayed silent."
+            },
+            "usage_note": "Used for misreading a person, word, or situation; the noun form is far more common in daily speech."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

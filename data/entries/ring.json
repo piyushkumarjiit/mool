@@ -7,19 +7,21 @@
   "freq_rank": 1598,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "D7E743AF7347471A6FFBC75457",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "b25ca6ba03a48180974c14dd7c1808651b321ad1ec514fdb46500c8ddb87405c",
+    "revision_id": "D736C806FF29B9AFE2F68F78EC",
+    "revision_number": 2,
+    "parent_revision_id": "D7E743AF7347471A6FFBC75457",
+    "content_sha256": "0b0534d57d4c6a203492771f6172fb04a03e7df56dc330ef811a981e945e2038",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:33:55.170Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:ring#s1",
+        "source_ref": "iitb-hwn:ring#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/ring",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -84,11 +91,16 @@
           "pos": "noun",
           "english_gloss": "a circular shape or loop, such as a ring drawn on the ground or a ring of people",
           "formal_hindi": {
-            "devanagari": "घेरा",
-            "transliteration_simple": "ghera",
+            "devanagari": "वलय",
+            "transliteration_simple": "valay",
             "gender": "m"
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "घेरा",
+              "transliteration_simple": "ghera",
+              "gender": "m"
+            },
             {
               "devanagari": "वृत्त",
               "transliteration_simple": "vritt",
@@ -104,9 +116,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "बच्चों ने मैदान में एक घेरा बनाया।",
-            "hindi_transliteration_simple": "bachchon ne maidan mein ek ghera banaya.",
-            "english": "The children made a ring in the field."
+            "hindi_devanagari": "बच्चों ने आँगन में खड़े होकर एक वलय बनाया।",
+            "hindi_transliteration_simple": "bacchon ne aangan mein khade hokar ek valay banaya.",
+            "english": "The children stood in the courtyard and formed a ring."
           },
           "usage_note": "घेरा is the natural everyday term for a circle or loop of people or objects; वृत्त is more geometric or formal."
         },
@@ -143,9 +155,149 @@
           "usage_note": "घंटी refers to the bell itself and by extension its ringing sound; for phone rings, रिंग is common in speech."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "D7E743AF7347471A6FFBC75457",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "b25ca6ba03a48180974c14dd7c1808651b321ad1ec514fdb46500c8ddb87405c",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:33:55.170Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:ring#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/ring",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "ring",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a circular band of metal worn on the finger as jewelry",
+            "formal_hindi": {
+              "devanagari": "अँगूठी",
+              "transliteration_simple": "angoothi",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अंगूठी",
+                "transliteration_simple": "angoothi",
+                "gender": "f"
+              },
+              {
+                "devanagari": "अंगुश्तरी",
+                "transliteration_simple": "angushtari",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रिंग",
+                "roman": "ring",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for engagement rings."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने शादी के लिए सोने की अँगूठी खरीदी।",
+              "hindi_transliteration_simple": "usne shaadi ke liye sone ki angoothi kharidi.",
+              "english": "She bought a gold ring for the wedding."
+            },
+            "usage_note": "The standard everyday word for a finger ring; अंगुश्तरी is more literary or formal."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a circular shape or loop, such as a ring drawn on the ground or a ring of people",
+            "formal_hindi": {
+              "devanagari": "घेरा",
+              "transliteration_simple": "ghera",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वृत्त",
+                "transliteration_simple": "vritt",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रिंग",
+                "roman": "ring",
+                "kind": "english_loan",
+                "note": "Used for circular formations in sports and games."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बच्चों ने मैदान में एक घेरा बनाया।",
+              "hindi_transliteration_simple": "bachchon ne maidan mein ek ghera banaya.",
+              "english": "The children made a ring in the field."
+            },
+            "usage_note": "घेरा is the natural everyday term for a circle or loop of people or objects; वृत्त is more geometric or formal."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "the sound of a bell or a phone ringing",
+            "formal_hindi": {
+              "devanagari": "घंटी",
+              "transliteration_simple": "ghanti",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "घंटी की ध्वनि",
+                "transliteration_simple": "ghanti ki dhvani",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रिंग",
+                "roman": "ring",
+                "kind": "english_loan",
+                "note": "Common for a phone ringtone or bell sound."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दरवाज़े की घंटी की आवाज़ सुनकर वह दौड़ा।",
+              "hindi_transliteration_simple": "darwaze ki ghanti ki aawaz sunkar vah dauda.",
+              "english": "Hearing the ring of the doorbell, he ran."
+            },
+            "usage_note": "घंटी refers to the bell itself and by extension its ringing sound; for phone rings, रिंग is common in speech."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

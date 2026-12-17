@@ -7,19 +7,21 @@
   "freq_rank": 759,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "C3A21F4286E5AA6FA7931CB26F",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "65c6257d0bc2279cf5b5c090ce80f43fb0f6e0e08c5be93f449a984a72c127dc",
+    "revision_id": "23D5394FD0404F1A6ABEF834E8",
+    "revision_number": 2,
+    "parent_revision_id": "C3A21F4286E5AA6FA7931CB26F",
+    "content_sha256": "fca263cd104a78a627c13f4cef5aeab4d7cb877f200d3a08cf9be370a3212057",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:01:30.488Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/review",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,14 +81,14 @@
           "pos": "noun",
           "english_gloss": "a formal reassessment or examination of a situation or case",
           "formal_hindi": {
-            "devanagari": "पुनरावलोकन",
-            "transliteration_simple": "punaravalokan",
+            "devanagari": "पुनरीक्षण",
+            "transliteration_simple": "punarikshan",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "पुनरीक्षण",
-              "transliteration_simple": "punarikshan",
+              "devanagari": "पुनरावलोकन",
+              "transliteration_simple": "punaravalokan",
               "gender": "m"
             }
           ],
@@ -94,16 +101,114 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "समिति ने मामले का पुनरावलोकन किया।",
-            "hindi_transliteration_simple": "samiti ne maamle ka punaravalokan kiya.",
-            "english": "The committee conducted a review of the case."
+            "hindi_devanagari": "न्यायालय ने इस मामले का पुनरीक्षण करने का आदेश दिया।",
+            "hindi_transliteration_simple": "nyayalay ne is mamle ka punarikshan karne ka aadesh diya.",
+            "english": "The court ordered a review of this case."
           },
           "usage_note": "Used for official or formal reassessment."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "C3A21F4286E5AA6FA7931CB26F",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "65c6257d0bc2279cf5b5c090ce80f43fb0f6e0e08c5be93f449a984a72c127dc",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:01:30.488Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/review",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "review",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a critical evaluation of a book, film, or other work",
+            "formal_hindi": {
+              "devanagari": "समीक्षा",
+              "transliteration_simple": "samiksha",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आलोचना",
+                "transliteration_simple": "aalochana",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रिव्यू",
+                "roman": "review",
+                "kind": "english_loan",
+                "note": "Common in informal speech, especially for online reviews."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने नई पुस्तक की समीक्षा लिखी।",
+              "hindi_transliteration_simple": "usne nayi pustak ki samiksha likhi.",
+              "english": "She wrote a review of the new book."
+            },
+            "usage_note": "Standard term for a critical appraisal of a work."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a formal reassessment or examination of a situation or case",
+            "formal_hindi": {
+              "devanagari": "पुनरावलोकन",
+              "transliteration_simple": "punaravalokan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पुनरीक्षण",
+                "transliteration_simple": "punarikshan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रिव्यू",
+                "roman": "review",
+                "kind": "english_loan",
+                "note": "Frequently used in workplace and administrative contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "समिति ने मामले का पुनरावलोकन किया।",
+              "hindi_transliteration_simple": "samiti ne maamle ka punaravalokan kiya.",
+              "english": "The committee conducted a review of the case."
+            },
+            "usage_note": "Used for official or formal reassessment."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 178,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "CDC5583AFD83336507D2C675B6",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "d84b39d4600cf565a5ff88ba9eb99ae4fe51e15d5b6270f2aa46bf9c01c9ab52",
+    "revision_id": "C35AD7391C2DC247FE9420028F",
+    "revision_number": 2,
+    "parent_revision_id": "CDC5583AFD83336507D2C675B6",
+    "content_sha256": "0f8faadc7c27cc9f1bb32589eff404fe807522ff896dd76c1ed510ae0ad1fc44",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2, s3.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:51:40.029Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/next",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -73,14 +80,19 @@
           "pos": "adverb",
           "english_gloss": "immediately afterwards; at the following point in time",
           "formal_hindi": {
-            "devanagari": "इसके बाद",
-            "transliteration_simple": "iske baad",
+            "devanagari": "तत्पश्चात",
+            "transliteration_simple": "tatpashchat",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "तत्पश्चात",
-              "transliteration_simple": "tatpashchat",
+              "devanagari": "इसके बाद",
+              "transliteration_simple": "iske baad",
+              "gender": null
+            },
+            {
+              "devanagari": "अनंतर",
+              "transliteration_simple": "anantar",
               "gender": null
             }
           ],
@@ -93,9 +105,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "पहले भोजन करें, इसके बाद विश्राम करें।",
-            "hindi_transliteration_simple": "pahle bhojan karen, iske baad vishram karen.",
-            "english": "Eat first, and next take some rest."
+            "hindi_devanagari": "भोजन के तत्पश्चात वह प्रार्थना करने बैठ गया।",
+            "hindi_transliteration_simple": "bhojan ke tatpashchat vah prarthana karne baith gaya.",
+            "english": "Immediately after the meal, he sat down to pray."
           },
           "usage_note": "Used adverbially to link two successive actions; 'तत्पश्चात' is more formal and written."
         },
@@ -105,14 +117,19 @@
           "pos": "adjective",
           "english_gloss": "nearest in place; immediately adjacent",
           "formal_hindi": {
-            "devanagari": "निकटतम",
-            "transliteration_simple": "nikattam",
+            "devanagari": "सन्निकट",
+            "transliteration_simple": "sannikat",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "सन्निकट",
-              "transliteration_simple": "sannikat",
+              "devanagari": "निकटतम",
+              "transliteration_simple": "nikattam",
+              "gender": null
+            },
+            {
+              "devanagari": "निकटवर्ती",
+              "transliteration_simple": "nikatvarti",
               "gender": null
             }
           ],
@@ -125,16 +142,145 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "अगले कमरे में बैठक होगी।",
-            "hindi_transliteration_simple": "agle kamre mein baithak hogi.",
-            "english": "The meeting will be held in the next room."
+            "hindi_devanagari": "विद्यालय के सन्निकट एक पुस्तकालय स्थित है।",
+            "hindi_transliteration_simple": "vidyalay ke sannikat ek pustakalay sthit hai.",
+            "english": "A library is situated adjacent to the school."
           },
           "usage_note": "For physical adjacency, 'अगला' is the most natural choice; 'निकटतम' and 'सन्निकट' are more formal."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "CDC5583AFD83336507D2C675B6",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "d84b39d4600cf565a5ff88ba9eb99ae4fe51e15d5b6270f2aa46bf9c01c9ab52",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:51:40.029Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:next#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/next",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "next",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "coming immediately after the present one in order or time",
+            "formal_hindi": {
+              "devanagari": "अगला",
+              "transliteration_simple": "agla",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "नेक्स्ट",
+                "roman": "next",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for schedules and appointments."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "अगली गाड़ी सुबह सात बजे आएगी।",
+              "hindi_transliteration_simple": "agli gaadi subah saat baje aayegi.",
+              "english": "The next train will arrive at seven in the morning."
+            },
+            "usage_note": "The standard everyday adjective for the following item in a sequence or schedule."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "immediately afterwards; at the following point in time",
+            "formal_hindi": {
+              "devanagari": "इसके बाद",
+              "transliteration_simple": "iske baad",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "तत्पश्चात",
+                "transliteration_simple": "tatpashchat",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फिर",
+                "roman": "phir",
+                "kind": "everyday",
+                "note": "Very common spoken word for 'then' or 'next'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पहले भोजन करें, इसके बाद विश्राम करें।",
+              "hindi_transliteration_simple": "pahle bhojan karen, iske baad vishram karen.",
+              "english": "Eat first, and next take some rest."
+            },
+            "usage_note": "Used adverbially to link two successive actions; 'तत्पश्चात' is more formal and written."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "nearest in place; immediately adjacent",
+            "formal_hindi": {
+              "devanagari": "निकटतम",
+              "transliteration_simple": "nikattam",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सन्निकट",
+                "transliteration_simple": "sannikat",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बगल का",
+                "roman": "bagal ka",
+                "kind": "everyday",
+                "note": "Spoken phrase for the one right beside something."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "अगले कमरे में बैठक होगी।",
+              "hindi_transliteration_simple": "agle kamre mein baithak hogi.",
+              "english": "The meeting will be held in the next room."
+            },
+            "usage_note": "For physical adjacency, 'अगला' is the most natural choice; 'निकटतम' and 'सन्निकट' are more formal."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

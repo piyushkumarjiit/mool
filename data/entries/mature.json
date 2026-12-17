@@ -7,19 +7,21 @@
   "freq_rank": 4385,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "0414D7C101E7C5AA52AEA66E56",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "3504c176ae1aef74e7ef358dff6713e7d4cebbb00ddbad06017cbef698b597b9",
+    "revision_id": "9CC5060DA4A3230E2043ABCDBF",
+    "revision_number": 2,
+    "parent_revision_id": "0414D7C101E7C5AA52AEA66E56",
+    "content_sha256": "2533b7aaeec9bd56ed0e8f2ce7734f89dd5c94b5afd97e52b8f3784354f11fa6",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:28:56.433Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:mature#s1,s2",
+        "source_ref": "iitb-hwn:mature#s1,s2,s3",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/mature",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -111,11 +118,16 @@
           "pos": "adjective",
           "english_gloss": "showing the good judgment and steadiness of an adult",
           "formal_hindi": {
-            "devanagari": "समझदार",
-            "transliteration_simple": "samajhdaar",
+            "devanagari": "परिपक्व",
+            "transliteration_simple": "paripakv",
             "gender": null
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "समझदार",
+              "transliteration_simple": "samajhdaar",
+              "gender": null
+            },
             {
               "devanagari": "गंभीर",
               "transliteration_simple": "gambheer",
@@ -131,16 +143,151 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसका व्यवहार उम्र से अधिक समझदार है।",
-            "hindi_transliteration_simple": "uska vyavhaar umr se adhik samajhdaar hai.",
-            "english": "His behavior is more mature than his age."
+            "hindi_devanagari": "उसने परिपक्व विवेक से कठिन निर्णय लिया।",
+            "hindi_transliteration_simple": "usne paripakv vivek se kathin nirnay liya.",
+            "english": "He took a difficult decision with mature judgment."
           },
           "usage_note": "Used for behavior or thinking that reflects adult judgment."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "0414D7C101E7C5AA52AEA66E56",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "3504c176ae1aef74e7ef358dff6713e7d4cebbb00ddbad06017cbef698b597b9",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:28:56.433Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:mature#s1,s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/mature",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "mature",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "fully grown or developed, as a person, animal, or plant",
+            "formal_hindi": {
+              "devanagari": "परिपक्व",
+              "transliteration_simple": "paripakv",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रौढ़",
+                "transliteration_simple": "praudh",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बड़ा",
+                "roman": "bada",
+                "kind": "everyday",
+                "note": "Common in speech for a grown-up person or child."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह पेड़ अब पूरी तरह परिपक्व हो गया है।",
+              "hindi_transliteration_simple": "yah ped ab poori tarah paripakv ho gaya hai.",
+              "english": "This tree has now become fully mature."
+            },
+            "usage_note": "Standard formal adjective for living things that have reached full growth."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "ripe or ready to be used or eaten, as fruit or grain",
+            "formal_hindi": {
+              "devanagari": "पका",
+              "transliteration_simple": "paka",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पक्व",
+                "transliteration_simple": "pakv",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "तैयार",
+                "roman": "taiyar",
+                "kind": "everyday",
+                "note": "Used loosely for fruit that is ready to eat."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बाजार में पके आम मिल रहे हैं।",
+              "hindi_transliteration_simple": "bazaar mein pake aam mil rahe hain.",
+              "english": "Ripe mangoes are available in the market."
+            },
+            "usage_note": "Everyday sense for fruit and crops; पका is the usual spoken form."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "showing the good judgment and steadiness of an adult",
+            "formal_hindi": {
+              "devanagari": "समझदार",
+              "transliteration_simple": "samajhdaar",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "गंभीर",
+                "transliteration_simple": "gambheer",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सयाना",
+                "roman": "sayana",
+                "kind": "everyday",
+                "note": "Familiar word for a sensible, grown-up-minded person."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसका व्यवहार उम्र से अधिक समझदार है।",
+              "hindi_transliteration_simple": "uska vyavhaar umr se adhik samajhdaar hai.",
+              "english": "His behavior is more mature than his age."
+            },
+            "usage_note": "Used for behavior or thinking that reflects adult judgment."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 1409,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "6E4DDD3EB6415C7E4FB36DC256",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "48584c9dba4420b5ed400feeeb8c1b78a16215fa3a6dca780547ced3cf3c9cc3",
+    "revision_id": "C9D16469758244ACE929CC5AA0",
+    "revision_number": 2,
+    "parent_revision_id": "6E4DDD3EB6415C7E4FB36DC256",
+    "content_sha256": "907bc6b574b168d6cda00d3a76815b39e233a4d88b82bc099b61715265df54f1",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:30:52.255Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/division",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:division#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,14 +86,14 @@
           "pos": "noun",
           "english_gloss": "a section or department of an organization",
           "formal_hindi": {
-            "devanagari": "प्रभाग",
-            "transliteration_simple": "prabhag",
+            "devanagari": "विभाग",
+            "transliteration_simple": "vibhag",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "विभाग",
-              "transliteration_simple": "vibhag",
+              "devanagari": "प्रभाग",
+              "transliteration_simple": "prabhag",
               "gender": "m"
             }
           ],
@@ -94,9 +106,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "कंपनी ने नया प्रभाग खोला है।",
-            "hindi_transliteration_simple": "kampani ne naya prabhag khola hai.",
-            "english": "The company has opened a new division."
+            "hindi_devanagari": "हमारे कार्यालय का लेखा विभाग नए नियमों का पालन करता है।",
+            "hindi_transliteration_simple": "hamare karyalay ka lekha vibhag naye niyamon ka palan karta hai.",
+            "english": "The accounts division of our office follows the new rules."
           },
           "usage_note": "Used for an organizational unit or section."
         },
@@ -133,9 +145,139 @@
           "usage_note": "Standard arithmetic term for division."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "6E4DDD3EB6415C7E4FB36DC256",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "48584c9dba4420b5ed400feeeb8c1b78a16215fa3a6dca780547ced3cf3c9cc3",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:30:52.255Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/division",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "division",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the act of separating something into parts or groups",
+            "formal_hindi": {
+              "devanagari": "विभाजन",
+              "transliteration_simple": "vibhajan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बँटवारा",
+                "transliteration_simple": "bantwara",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "डिवीज़न",
+                "roman": "division",
+                "kind": "english_loan",
+                "note": "Common in office and sports contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "संपत्ति का विभाजन परिवार में शांति से हुआ।",
+              "hindi_transliteration_simple": "sampatti ka vibhajan parivar mein shanti se hua.",
+              "english": "The division of the property happened peacefully within the family."
+            },
+            "usage_note": "Standard formal term for the act of dividing or separating."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a section or department of an organization",
+            "formal_hindi": {
+              "devanagari": "प्रभाग",
+              "transliteration_simple": "prabhag",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विभाग",
+                "transliteration_simple": "vibhag",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "डिवीज़न",
+                "roman": "division",
+                "kind": "english_loan",
+                "note": "Frequently used for administrative or company units."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कंपनी ने नया प्रभाग खोला है।",
+              "hindi_transliteration_simple": "kampani ne naya prabhag khola hai.",
+              "english": "The company has opened a new division."
+            },
+            "usage_note": "Used for an organizational unit or section."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "the mathematical operation of dividing one number by another",
+            "formal_hindi": {
+              "devanagari": "भाग",
+              "transliteration_simple": "bhag",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विभाजन",
+                "transliteration_simple": "vibhajan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "डिवीज़न",
+                "roman": "division",
+                "kind": "english_loan",
+                "note": "Common in school mathematics."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "गणित की कक्षा में भाग के सवाल हल हुए।",
+              "hindi_transliteration_simple": "ganit ki kaksha mein bhag ke sawal hal hue.",
+              "english": "Division problems were solved in the mathematics class."
+            },
+            "usage_note": "Standard arithmetic term for division."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

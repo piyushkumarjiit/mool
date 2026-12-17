@@ -7,19 +7,21 @@
   "freq_rank": 1764,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "A2B1E30249A3565A81D4DDCC56",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "9817af23aaed7a56f730d5169115f81adadab340e244d47c61281095bde931b4",
+    "revision_id": "E125DB3BF9458E8172A271323F",
+    "revision_number": 2,
+    "parent_revision_id": "A2B1E30249A3565A81D4DDCC56",
+    "content_sha256": "28cdee9ec774c486e2bc8444a5439d1c2c2efafc8da233f94b581a012797fd79",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:42:54.304Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:billion#s1",
+        "source_ref": "iitb-hwn:billion#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/billion",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -72,30 +79,132 @@
           "pos": "noun",
           "english_gloss": "an extremely large number of something, used loosely in speech",
           "formal_hindi": {
-            "devanagari": "अरबों",
-            "transliteration_simple": "arabo.n",
+            "devanagari": "अरब",
+            "transliteration_simple": "arab",
             "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अरबों",
+              "transliteration_simple": "arabon",
+              "gender": "m"
+            }
+          ],
           "also_heard": [
             {
+              "devanagari": "बिलियन",
+              "roman": "biliyan",
+              "kind": "english_loan",
+              "note": "English loan for billion"
+            },
+            {
               "devanagari": "करोड़ों",
-              "roman": "karodo.n",
+              "roman": "karodon",
               "kind": "everyday",
-              "note": "The usual hyperbolic word for a huge count in everyday speech."
+              "note": "loose everyday word for 'crores of'"
             }
           ],
           "example": {
-            "hindi_devanagari": "आकाश में अरबों तारे चमक रहे हैं।",
-            "hindi_transliteration_simple": "aakash mein arabo.n taare chamak rahe hain.",
-            "english": "Billions of stars are shining in the sky."
+            "hindi_devanagari": "उसकी आँखों में अरबों सपने थे।",
+            "hindi_transliteration_simple": "uski aankhon mein arbon sapne the.",
+            "english": "There were billions of dreams in his eyes."
           },
           "usage_note": "The plural oblique अरबों is the natural way to say 'billions of' in informal Hindi."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "A2B1E30249A3565A81D4DDCC56",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "9817af23aaed7a56f730d5169115f81adadab340e244d47c61281095bde931b4",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:42:54.304Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:billion#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/billion",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "billion",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the number one thousand million, written as 1 followed by nine zeros",
+            "formal_hindi": {
+              "devanagari": "अरब",
+              "transliteration_simple": "arab",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बिलियन",
+                "transliteration_simple": "biliyan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "भारत की जनसंख्या एक अरब से अधिक है।",
+              "hindi_transliteration_simple": "bharat ki jansankhya ek arab se adhik hai.",
+              "english": "India's population is more than one billion."
+            },
+            "usage_note": "In the Indian numbering system अरब is the standard everyday word for 10^9; बिलियन is understood but less common in speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "an extremely large number of something, used loosely in speech",
+            "formal_hindi": {
+              "devanagari": "अरबों",
+              "transliteration_simple": "arabo.n",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "करोड़ों",
+                "roman": "karodo.n",
+                "kind": "everyday",
+                "note": "The usual hyperbolic word for a huge count in everyday speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "आकाश में अरबों तारे चमक रहे हैं।",
+              "hindi_transliteration_simple": "aakash mein arabo.n taare chamak rahe hain.",
+              "english": "Billions of stars are shining in the sky."
+            },
+            "usage_note": "The plural oblique अरबों is the natural way to say 'billions of' in informal Hindi."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

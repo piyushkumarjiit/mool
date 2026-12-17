@@ -7,19 +7,21 @@
   "freq_rank": 3354,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "1E9C4C00A5F0AB1E91C01EAD2A",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "620656adc057e99f0fd05c9548aa9b93efddb12dc6a14d87d3b7a9c2f96ac460",
+    "revision_id": "CFFB2B25F85C8BFB9176C6EA79",
+    "revision_number": 2,
+    "parent_revision_id": "1E9C4C00A5F0AB1E91C01EAD2A",
+    "content_sha256": "86313f90caf0fcbee178d6db2ae3a77351334f158f07e37892463461efa70f5e",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:09:30.346Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/deny",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +49,14 @@
           "pos": "verb",
           "english_gloss": "to state that something is not true or to reject an accusation",
           "formal_hindi": {
-            "devanagari": "इनकार करना",
-            "transliteration_simple": "inkaar karna",
+            "devanagari": "नकारना",
+            "transliteration_simple": "nakarna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "नकारना",
-              "transliteration_simple": "nakarna",
+              "devanagari": "अस्वीकार करना",
+              "transliteration_simple": "asweekaar karna",
               "gender": null
             }
           ],
@@ -59,12 +66,18 @@
               "roman": "mukarna",
               "kind": "everyday",
               "note": "Common in spoken Hindi for denying a charge or statement."
+            },
+            {
+              "devanagari": "इनकार करना",
+              "roman": "inkaar karna",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan; common but not native"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने आरोप को इनकार किया।",
-            "hindi_transliteration_simple": "usne aarop ko inkaar kiya.",
-            "english": "He denied the accusation."
+            "hindi_devanagari": "उसने अपने ऊपर लगे आरोप को दृढ़ता से नकारा।",
+            "hindi_transliteration_simple": "usne apne upar lage aarop ko dridhta se nakara.",
+            "english": "He firmly denied the accusation leveled against him."
           },
           "usage_note": "Used for rejecting a claim, charge, or statement as untrue."
         },
@@ -101,9 +114,107 @@
           "usage_note": "Used when someone refuses a request, right, or permission."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "1E9C4C00A5F0AB1E91C01EAD2A",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "620656adc057e99f0fd05c9548aa9b93efddb12dc6a14d87d3b7a9c2f96ac460",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:09:30.346Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/deny",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "deny",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to state that something is not true or to reject an accusation",
+            "formal_hindi": {
+              "devanagari": "इनकार करना",
+              "transliteration_simple": "inkaar karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "नकारना",
+                "transliteration_simple": "nakarna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मुकरना",
+                "roman": "mukarna",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi for denying a charge or statement."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने आरोप को इनकार किया।",
+              "hindi_transliteration_simple": "usne aarop ko inkaar kiya.",
+              "english": "He denied the accusation."
+            },
+            "usage_note": "Used for rejecting a claim, charge, or statement as untrue."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to refuse to give or grant something to someone",
+            "formal_hindi": {
+              "devanagari": "अस्वीकार करना",
+              "transliteration_simple": "asweekaar karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "इनकार करना",
+                "transliteration_simple": "inkaar karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मना करना",
+                "roman": "mana karna",
+                "kind": "everyday",
+                "note": "Everyday spoken form for refusing a request."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "अधिकारी ने उसे अनुमति देने से अस्वीकार कर दिया।",
+              "hindi_transliteration_simple": "adhikari ne use anumati dene se asweekaar kar diya.",
+              "english": "The official refused to grant him permission."
+            },
+            "usage_note": "Used when someone refuses a request, right, or permission."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

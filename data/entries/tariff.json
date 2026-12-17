@@ -7,19 +7,21 @@
   "freq_rank": null,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "2DFB01CB3C3B036E54C606F31C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "eed429b5ba40ccb3f9a353a6567bf16ccb8a9a934bae3069640c14aea75f2918",
+    "revision_id": "254857F957D307306F259E6A36",
+    "revision_number": 2,
+    "parent_revision_id": "2DFB01CB3C3B036E54C606F31C",
+    "content_sha256": "1f8061f0a601d8e1fc7f0a7beb31b3abd87de44ec00b08d071ce02c3208bc664",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:48:46.564Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/tariff",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:tariff#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -80,11 +92,16 @@
           "pos": "noun",
           "english_gloss": "an official list or schedule of fixed rates or charges for a service",
           "formal_hindi": {
-            "devanagari": "दर सूची",
-            "transliteration_simple": "dar soochi",
-            "gender": "f"
+            "devanagari": "प्रशुल्क",
+            "transliteration_simple": "prashulk",
+            "gender": "m"
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "दर सूची",
+              "transliteration_simple": "dar soochi",
+              "gender": "f"
+            },
             {
               "devanagari": "मूल्य सूची",
               "transliteration_simple": "moolya soochi",
@@ -100,16 +117,120 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "विद्युत कंपनी ने नई दर सूची जारी की।",
-            "hindi_transliteration_simple": "vidyut kampani ne nayi dar soochi jaari ki.",
-            "english": "The electricity company issued a new schedule of rates."
+            "hindi_devanagari": "रेलवे ने यात्रियों के लिए नई प्रशुल्क सूची जारी की।",
+            "hindi_transliteration_simple": "railve ne yatriyon ke liye nai prashulk suchi jari ki.",
+            "english": "The railway issued a new tariff schedule for passengers."
           },
           "usage_note": "Used for published rate schedules such as power, rail, or hotel charges."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "2DFB01CB3C3B036E54C606F31C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "eed429b5ba40ccb3f9a353a6567bf16ccb8a9a934bae3069640c14aea75f2918",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:48:46.564Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/tariff",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "tariff",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a government tax charged on goods brought into or sent out of a country",
+            "formal_hindi": {
+              "devanagari": "सीमा शुल्क",
+              "transliteration_simple": "seema shulk",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आयात शुल्क",
+                "transliteration_simple": "aayaat shulk",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "टैरिफ",
+                "roman": "tariff",
+                "kind": "english_loan",
+                "note": "Common in news and trade talk."
+              },
+              {
+                "devanagari": "ड्यूटी",
+                "roman": "duty",
+                "kind": "english_loan",
+                "note": "Widely used in customs and trade contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "सरकार ने आयातित वस्तुओं पर सीमा शुल्क बढ़ा दिया।",
+              "hindi_transliteration_simple": "sarkaar ne aayaatit vastuon par seema shulk badha diya.",
+              "english": "The government raised the customs duty on imported goods."
+            },
+            "usage_note": "The standard formal term for customs duties; the loanword टैरिफ is also common in trade reporting."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "an official list or schedule of fixed rates or charges for a service",
+            "formal_hindi": {
+              "devanagari": "दर सूची",
+              "transliteration_simple": "dar soochi",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मूल्य सूची",
+                "transliteration_simple": "moolya soochi",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "टैरिफ",
+                "roman": "tariff",
+                "kind": "english_loan",
+                "note": "Frequently used for rate schedules in transport and utilities."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "विद्युत कंपनी ने नई दर सूची जारी की।",
+              "hindi_transliteration_simple": "vidyut kampani ne nayi dar soochi jaari ki.",
+              "english": "The electricity company issued a new schedule of rates."
+            },
+            "usage_note": "Used for published rate schedules such as power, rail, or hotel charges."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

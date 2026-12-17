@@ -7,19 +7,21 @@
   "freq_rank": 2457,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "4CE0C42D553E4F7713233166C9",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "e1b5908511b5581124f06cff8adef7117dd249fb53a7eaa3bd251b55e9e3153f",
+    "revision_id": "E50DCED14F523963AA0F72113B",
+    "revision_number": 2,
+    "parent_revision_id": "4CE0C42D553E4F7713233166C9",
+    "content_sha256": "eb7275186cd9d9197214c72a8ed4a8df245641ae4f922cc719192553495a562c",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:53:52.129Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/aside",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:aside#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -90,11 +102,17 @@
           "pos": "noun",
           "english_gloss": "a remark made quietly to a person nearby, not meant for everyone",
           "formal_hindi": {
-            "devanagari": "कानाफूसी",
-            "transliteration_simple": "kaanafoosi",
-            "gender": "f"
+            "devanagari": "स्वगत",
+            "transliteration_simple": "swagat",
+            "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "कानाफूसी",
+              "transliteration_simple": "kaanafoosi",
+              "gender": "f"
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "फुसफुसाहट",
@@ -104,16 +122,124 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने मेरे कान में एक कानाफूसी की।",
-            "hindi_transliteration_simple": "usne mere kaan mein ek kaanafoosi ki.",
-            "english": "He made an aside in my ear."
+            "hindi_devanagari": "वक्ता ने भाषण के मध्य में एक स्वगत कहा, जिसे केवल पास बैठे व्यक्ति ने सुना।",
+            "hindi_transliteration_simple": "vakta ne bhashan ke madhya mein ek swagat kaha, jise keval paas baithe vyakti ne suna.",
+            "english": "The speaker made an aside in the middle of the speech, which only the person sitting nearby heard."
           },
           "usage_note": "Refers to a whispered private remark; the theatrical 'aside' is usually expressed with a phrase."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "4CE0C42D553E4F7713233166C9",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "e1b5908511b5581124f06cff8adef7117dd249fb53a7eaa3bd251b55e9e3153f",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:53:52.129Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:aside#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/aside",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "aside",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "to one side, out of the way",
+            "formal_hindi": {
+              "devanagari": "अलग",
+              "transliteration_simple": "alag",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "एक ओर",
+                "transliteration_simple": "ek or",
+                "gender": null
+              },
+              {
+                "devanagari": "दूर",
+                "transliteration_simple": "door",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एक तरफ़",
+                "roman": "ek taraf",
+                "kind": "everyday",
+                "note": "Common in speech for 'to one side'."
+              },
+              {
+                "devanagari": "दरकिनार",
+                "roman": "darkinaar",
+                "kind": "everyday",
+                "note": "Used for setting something aside or ignoring it."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने किताबें अलग रख दीं।",
+              "hindi_transliteration_simple": "usne kitaabein alag rakh deen.",
+              "english": "She put the books aside."
+            },
+            "usage_note": "Used for physically moving something out of the way."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a remark made quietly to a person nearby, not meant for everyone",
+            "formal_hindi": {
+              "devanagari": "कानाफूसी",
+              "transliteration_simple": "kaanafoosi",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "फुसफुसाहट",
+                "roman": "phusphusaahat",
+                "kind": "everyday",
+                "note": "Everyday word for whispered talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने मेरे कान में एक कानाफूसी की।",
+              "hindi_transliteration_simple": "usne mere kaan mein ek kaanafoosi ki.",
+              "english": "He made an aside in my ear."
+            },
+            "usage_note": "Refers to a whispered private remark; the theatrical 'aside' is usually expressed with a phrase."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

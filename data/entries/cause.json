@@ -7,19 +7,21 @@
   "freq_rank": 416,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "14317C7EB01EABCF4DA678BC4C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "909be6b36cb771c32d41c2ae2dec01a3974489eff7b2ae4c60add16baea2cf4e",
+    "revision_id": "0FD2FAA37DFDD75FB69EE6233F",
+    "revision_number": 2,
+    "parent_revision_id": "14317C7EB01EABCF4DA678BC4C",
+    "content_sha256": "d32b9a0a224b42a3d2d87a519c82d8cdaac71ca9201efb20c5ebc61f6d9658f3",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:55:27.530Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/cause",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:cause#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -68,14 +80,19 @@
           "pos": "noun",
           "english_gloss": "a principle, aim, or movement that people support",
           "formal_hindi": {
-            "devanagari": "उद्देश्य",
-            "transliteration_simple": "uddeshya",
+            "devanagari": "अभियान",
+            "transliteration_simple": "abhiyan",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अभियान",
-              "transliteration_simple": "abhiyan",
+              "devanagari": "आंदोलन",
+              "transliteration_simple": "aandolan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "उद्देश्य",
+              "transliteration_simple": "uddeshya",
               "gender": "m"
             }
           ],
@@ -85,19 +102,117 @@
               "roman": "maksad",
               "kind": "everyday",
               "note": "Common in speech for an aim or purpose."
+            },
+            {
+              "devanagari": "मुहिम",
+              "roman": "muhim",
+              "kind": "everyday",
+              "note": "Urdu-origin word for campaign/cause"
             }
           ],
           "example": {
-            "hindi_devanagari": "वह सामाजिक न्याय के उद्देश्य के लिए काम कर रहा है।",
-            "hindi_transliteration_simple": "vah samajik nyay ke uddeshya ke liye kaam kar raha hai.",
-            "english": "He is working for the cause of social justice."
+            "hindi_devanagari": "उन्होंने स्वच्छता के अभियान में सक्रिय भाग लिया।",
+            "hindi_transliteration_simple": "unhone svachchhata ke abhiyan mein sakriya bhag liya.",
+            "english": "They took an active part in the cleanliness cause."
           },
           "usage_note": "Used for a supported aim or movement; उद्देश्य is the general formal term, while अभियान often refers to an organized campaign."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "14317C7EB01EABCF4DA678BC4C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "909be6b36cb771c32d41c2ae2dec01a3974489eff7b2ae4c60add16baea2cf4e",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:55:27.530Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/cause",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "cause",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the reason or source that makes something happen",
+            "formal_hindi": {
+              "devanagari": "कारण",
+              "transliteration_simple": "karan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "वजह",
+                "roman": "vajah",
+                "kind": "everyday",
+                "note": "Very common in everyday speech, especially in informal conversation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दुर्घटना का कारण अभी स्पष्ट नहीं है।",
+              "hindi_transliteration_simple": "durghatna ka karan abhi spasht nahin hai.",
+              "english": "The cause of the accident is not clear yet."
+            },
+            "usage_note": "The standard formal noun for a reason or source; वजह is the common spoken alternative."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a principle, aim, or movement that people support",
+            "formal_hindi": {
+              "devanagari": "उद्देश्य",
+              "transliteration_simple": "uddeshya",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अभियान",
+                "transliteration_simple": "abhiyan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मकसद",
+                "roman": "maksad",
+                "kind": "everyday",
+                "note": "Common in speech for an aim or purpose."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह सामाजिक न्याय के उद्देश्य के लिए काम कर रहा है।",
+              "hindi_transliteration_simple": "vah samajik nyay ke uddeshya ke liye kaam kar raha hai.",
+              "english": "He is working for the cause of social justice."
+            },
+            "usage_note": "Used for a supported aim or movement; उद्देश्य is the general formal term, while अभियान often refers to an organized campaign."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

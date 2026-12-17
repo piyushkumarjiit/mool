@@ -7,19 +7,21 @@
   "freq_rank": 3849,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "42685102217197C57B0259794F",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "45cfb8a6458f5c6223173b3bd2e51d1ba15bcd27fa7db3a4fb39c0c023e90bc4",
+    "revision_id": "59757D2145408357B29AB6A14D",
+    "revision_number": 2,
+    "parent_revision_id": "42685102217197C57B0259794F",
+    "content_sha256": "57e3e30b92cd68949b4e5fc994dbe673f338cd914bc655e3fe58e06b9da6b3d2",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:18:06.018Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/banking",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:banking#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,8 +54,8 @@
           "pos": "noun",
           "english_gloss": "the business or activity of operating a bank and handling deposits, loans, and payments",
           "formal_hindi": {
-            "devanagari": "बैंकिंग",
-            "transliteration_simple": "banking",
+            "devanagari": "महाजनी",
+            "transliteration_simple": "mahajani",
             "gender": "f"
           },
           "alt_formal_hindi": [
@@ -51,20 +63,25 @@
               "devanagari": "बैंक व्यवसाय",
               "transliteration_simple": "bank vyavsay",
               "gender": "m"
+            },
+            {
+              "devanagari": "साहूकारी",
+              "transliteration_simple": "sahukari",
+              "gender": "f"
             }
           ],
           "also_heard": [
             {
-              "devanagari": "महाजनी",
-              "roman": "mahajani",
-              "kind": "everyday",
-              "note": "Traditional term still heard for moneylending and banking work, especially in older speech."
+              "devanagari": "बैंकिंग",
+              "roman": "banking",
+              "kind": "english_loan",
+              "note": "English loanword used for the banking business"
             }
           ],
           "example": {
-            "hindi_devanagari": "आज बैंकिंग का काम पहले से अधिक सुविधाजनक हो गया है।",
-            "hindi_transliteration_simple": "aaj banking ka kaam pehle se adhik suvidhajanak ho gaya hai.",
-            "english": "Today the work of banking has become more convenient than before."
+            "hindi_devanagari": "ग्रामीण क्षेत्रों में महाजनी का व्यवसाय लोगों के धन की सुरक्षा और वृद्धि में सहायक होता है।",
+            "hindi_transliteration_simple": "gramin kshetron mein mahajani ka vyavasay logon ke dhan ki suraksha aur vriddhi mein sahayak hota hai.",
+            "english": "In rural areas, the business of banking helps in the safety and growth of people's wealth."
           },
           "usage_note": "The naturalized loanword बैंकिंग is the usual modern term; बैंक व्यवसाय is a transparent formal alternative."
         },
@@ -74,23 +91,121 @@
           "pos": "noun",
           "english_gloss": "the occupation or profession of working in a bank",
           "formal_hindi": {
-            "devanagari": "बैंकिंग",
-            "transliteration_simple": "banking",
+            "devanagari": "बैंक कर्मचारी वृत्ति",
+            "transliteration_simple": "bank karmachari vritti",
             "gender": "f"
           },
-          "alt_formal_hindi": [],
-          "also_heard": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बैंक सेवा",
+              "transliteration_simple": "bank seva",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "बैंकिंग",
+              "roman": "banking",
+              "kind": "english_loan",
+              "note": "English loanword for the banking profession"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "उसने बैंकिंग को अपना पेशा बनाया।",
-            "hindi_transliteration_simple": "usne banking ko apna pesha banaya.",
-            "english": "He made banking his profession."
+            "hindi_devanagari": "उसने बैंक कर्मचारी वृत्ति अपनाकर अपने परिवार की आर्थिक स्थिति सुधारी।",
+            "hindi_transliteration_simple": "usne bank karmachari vritti apnakar apne parivar ki aarthik sthiti sudhari.",
+            "english": "By adopting the profession of working in a bank, he improved his family's financial condition."
           },
           "usage_note": "Used for the career or occupation, not for a specific bank branch or transaction."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "42685102217197C57B0259794F",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "45cfb8a6458f5c6223173b3bd2e51d1ba15bcd27fa7db3a4fb39c0c023e90bc4",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:18:06.018Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/banking",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "banking",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the business or activity of operating a bank and handling deposits, loans, and payments",
+            "formal_hindi": {
+              "devanagari": "बैंकिंग",
+              "transliteration_simple": "banking",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बैंक व्यवसाय",
+                "transliteration_simple": "bank vyavsay",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "महाजनी",
+                "roman": "mahajani",
+                "kind": "everyday",
+                "note": "Traditional term still heard for moneylending and banking work, especially in older speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "आज बैंकिंग का काम पहले से अधिक सुविधाजनक हो गया है।",
+              "hindi_transliteration_simple": "aaj banking ka kaam pehle se adhik suvidhajanak ho gaya hai.",
+              "english": "Today the work of banking has become more convenient than before."
+            },
+            "usage_note": "The naturalized loanword बैंकिंग is the usual modern term; बैंक व्यवसाय is a transparent formal alternative."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the occupation or profession of working in a bank",
+            "formal_hindi": {
+              "devanagari": "बैंकिंग",
+              "transliteration_simple": "banking",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "उसने बैंकिंग को अपना पेशा बनाया।",
+              "hindi_transliteration_simple": "usne banking ko apna pesha banaya.",
+              "english": "He made banking his profession."
+            },
+            "usage_note": "Used for the career or occupation, not for a specific bank branch or transaction."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

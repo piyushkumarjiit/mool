@@ -7,19 +7,21 @@
   "freq_rank": 3743,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "2235FD6ECA5DA7B1ED1D0372B5",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "bc3f7d544114fb3aac974af9db3da7e62e757a6077be1dc00401275a8fd00fbe",
+    "revision_id": "73DE73088421EDFA4A99E33ADB",
+    "revision_number": 2,
+    "parent_revision_id": "2235FD6ECA5DA7B1ED1D0372B5",
+    "content_sha256": "eeb451f97791fa5195d21fa4aedbaf69b6bb4a90d26fb97fe9c211b66f34d2a6",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:16:09.856Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/hunter",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hunter#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,19 +54,24 @@
           "pos": "noun",
           "english_gloss": "a person who hunts wild animals for food or sport",
           "formal_hindi": {
-            "devanagari": "शिकारी",
-            "transliteration_simple": "shikari",
+            "devanagari": "आखेटक",
+            "transliteration_simple": "aakhetak",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "आखेटक",
-              "transliteration_simple": "aakhetak",
+              "devanagari": "व्याध",
+              "transliteration_simple": "vyadh",
               "gender": "m"
             },
             {
-              "devanagari": "व्याध",
-              "transliteration_simple": "vyadh",
+              "devanagari": "आखेटी",
+              "transliteration_simple": "aakheti",
+              "gender": "m"
+            },
+            {
+              "devanagari": "मृगयू",
+              "transliteration_simple": "mrigayu",
               "gender": "m"
             }
           ],
@@ -64,12 +81,18 @@
               "roman": "aheri",
               "kind": "everyday",
               "note": "Rural and dialectal word for a hunter, common in storytelling."
+            },
+            {
+              "devanagari": "शिकारी",
+              "roman": "shikari",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan; everyday word for hunter"
             }
           ],
           "example": {
-            "hindi_devanagari": "शिकारी ने जंगल में हिरण का पीछा किया।",
-            "hindi_transliteration_simple": "shikari ne jangal mein hiran ka peecha kiya.",
-            "english": "The hunter chased the deer in the forest."
+            "hindi_devanagari": "वन में आखेटक ने एक हिरण का पीछा किया।",
+            "hindi_transliteration_simple": "van mein aakhetak ne ek hiran ka peecha kiya.",
+            "english": "In the forest, the hunter pursued a deer."
           },
           "usage_note": "The most common everyday Hindi word for a person who hunts; आखेटक is a more formal or literary synonym."
         },
@@ -79,30 +102,139 @@
           "pos": "noun",
           "english_gloss": "a dog bred or trained for hunting",
           "formal_hindi": {
-            "devanagari": "शिकारी कुत्ता",
-            "transliteration_simple": "shikari kutta",
+            "devanagari": "आखेटक श्वान",
+            "transliteration_simple": "aakhetak shvaan",
             "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "मृगया श्वान",
+              "transliteration_simple": "mrigaya shvaan",
+              "gender": "m"
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "हाउंड",
               "roman": "hound",
               "kind": "english_loan",
               "note": "Used for specific hunting-dog breeds, especially in urban contexts."
+            },
+            {
+              "devanagari": "शिकारी कुत्ता",
+              "roman": "shikari kutta",
+              "kind": "everyday",
+              "note": "Everyday phrase; शिकारी is a Perso-Arabic loan"
             }
           ],
           "example": {
-            "hindi_devanagari": "शिकारी कुत्ता तेज़ी से निशान का पीछा करने लगा।",
-            "hindi_transliteration_simple": "shikari kutta tezi se nishan ka peecha karne laga.",
-            "english": "The hunting dog quickly began following the scent."
+            "hindi_devanagari": "आखेटक श्वान ने झाड़ियों में छिपे शिकार को सूँघ लिया।",
+            "hindi_transliteration_simple": "aakhetak shvaan ne jhaadiyon mein chhipe shikaar ko soongh liya.",
+            "english": "The hunting dog sniffed out the prey hidden in the bushes."
           },
           "usage_note": "A descriptive compound is the natural Hindi way to refer to a hunting dog; no single everyday formal noun is standard."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "2235FD6ECA5DA7B1ED1D0372B5",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "bc3f7d544114fb3aac974af9db3da7e62e757a6077be1dc00401275a8fd00fbe",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:16:09.856Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/hunter",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "hunter",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person who hunts wild animals for food or sport",
+            "formal_hindi": {
+              "devanagari": "शिकारी",
+              "transliteration_simple": "shikari",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आखेटक",
+                "transliteration_simple": "aakhetak",
+                "gender": "m"
+              },
+              {
+                "devanagari": "व्याध",
+                "transliteration_simple": "vyadh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अहेरी",
+                "roman": "aheri",
+                "kind": "everyday",
+                "note": "Rural and dialectal word for a hunter, common in storytelling."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "शिकारी ने जंगल में हिरण का पीछा किया।",
+              "hindi_transliteration_simple": "shikari ne jangal mein hiran ka peecha kiya.",
+              "english": "The hunter chased the deer in the forest."
+            },
+            "usage_note": "The most common everyday Hindi word for a person who hunts; आखेटक is a more formal or literary synonym."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a dog bred or trained for hunting",
+            "formal_hindi": {
+              "devanagari": "शिकारी कुत्ता",
+              "transliteration_simple": "shikari kutta",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "हाउंड",
+                "roman": "hound",
+                "kind": "english_loan",
+                "note": "Used for specific hunting-dog breeds, especially in urban contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "शिकारी कुत्ता तेज़ी से निशान का पीछा करने लगा।",
+              "hindi_transliteration_simple": "shikari kutta tezi se nishan ka peecha karne laga.",
+              "english": "The hunting dog quickly began following the scent."
+            },
+            "usage_note": "A descriptive compound is the natural Hindi way to refer to a hunting dog; no single everyday formal noun is standard."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

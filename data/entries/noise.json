@@ -7,19 +7,21 @@
   "freq_rank": 2687,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "D021409767BE71605EE1894EC5",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "dda48f7f2e481d42057fd07fdee0930a2c7cb9483d5c7b022be10288c65a72dc",
+    "revision_id": "4CAADC19369FFD71881307AFE1",
+    "revision_number": 2,
+    "parent_revision_id": "D021409767BE71605EE1894EC5",
+    "content_sha256": "9607123b483307d1245a577133bbeb77a5d0544fd68587a1de0a35007b9b0d58",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:58:29.549Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/noise",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +49,14 @@
           "pos": "noun",
           "english_gloss": "unwanted or unpleasant sound that disturbs the surroundings",
           "formal_hindi": {
-            "devanagari": "शोर",
-            "transliteration_simple": "shor",
+            "devanagari": "कोलाहल",
+            "transliteration_simple": "kolahal",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "कोलाहल",
-              "transliteration_simple": "kolahal",
+              "devanagari": "शोर",
+              "transliteration_simple": "shor",
               "gender": "m"
             }
           ],
@@ -62,9 +69,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "बाहर का शोर मुझे पढ़ने नहीं दे रहा।",
-            "hindi_transliteration_simple": "bahar ka shor mujhe padhne nahin de raha.",
-            "english": "The noise outside is not letting me study."
+            "hindi_devanagari": "रात के समय नगर का कोलाहल मन को व्याकुल कर देता है।",
+            "hindi_transliteration_simple": "raat ke samay nagar ka kolahal man ko vyaakul kar deta hai.",
+            "english": "At night, the noise of the city makes the mind restless."
           },
           "usage_note": "The everyday word for loud or disturbing sound; बेसुरापन and सुरहीनता are narrower and refer to being off-key or tuneless."
         },
@@ -101,9 +108,107 @@
           "usage_note": "Used for unwanted interference in audio, video, or data; शोर is also understood in this sense."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "D021409767BE71605EE1894EC5",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "dda48f7f2e481d42057fd07fdee0930a2c7cb9483d5c7b022be10288c65a72dc",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:58:29.549Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/noise",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "noise",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "unwanted or unpleasant sound that disturbs the surroundings",
+            "formal_hindi": {
+              "devanagari": "शोर",
+              "transliteration_simple": "shor",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "कोलाहल",
+                "transliteration_simple": "kolahal",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "नॉइज़",
+                "roman": "noiz",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for recorded or technical sound."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बाहर का शोर मुझे पढ़ने नहीं दे रहा।",
+              "hindi_transliteration_simple": "bahar ka shor mujhe padhne nahin de raha.",
+              "english": "The noise outside is not letting me study."
+            },
+            "usage_note": "The everyday word for loud or disturbing sound; बेसुरापन and सुरहीनता are narrower and refer to being off-key or tuneless."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "random unwanted disturbance in a signal, image, or recording",
+            "formal_hindi": {
+              "devanagari": "विक्षोभ",
+              "transliteration_simple": "vikshobh",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "शोर",
+                "transliteration_simple": "shor",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "नॉइज़",
+                "roman": "noiz",
+                "kind": "english_loan",
+                "note": "Frequent in technical and media contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस रिकॉर्डिंग में बहुत विक्षोभ है।",
+              "hindi_transliteration_simple": "is rikording mein bahut vikshobh hai.",
+              "english": "There is a lot of noise in this recording."
+            },
+            "usage_note": "Used for unwanted interference in audio, video, or data; शोर is also understood in this sense."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

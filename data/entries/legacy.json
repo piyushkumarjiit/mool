@@ -7,19 +7,21 @@
   "freq_rank": 3751,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "36FB164CAB2256E6EDCAD4387D",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "a81f0dac368c73655e0867368bac89a147b2b9af576aa570acd15d8b36e714b8",
+    "revision_id": "9BC3B683D0A607652663DCE8D4",
+    "revision_number": 2,
+    "parent_revision_id": "36FB164CAB2256E6EDCAD4387D",
+    "content_sha256": "d848969b3eff8e25c17731fe15b0312db8a7923228f6d0f313208a754cc77e31",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:16:28.642Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/legacy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -122,14 +129,14 @@
           "pos": "adjective",
           "english_gloss": "left over from the past and no longer current",
           "formal_hindi": {
-            "devanagari": "पुराना",
-            "transliteration_simple": "purana",
+            "devanagari": "अप्रचलित",
+            "transliteration_simple": "aprachalit",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अप्रचलित",
-              "transliteration_simple": "aprachalit",
+              "devanagari": "पुराना",
+              "transliteration_simple": "purana",
               "gender": null
             }
           ],
@@ -142,16 +149,162 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "यह पुराना तरीका अब अप्रचलित हो गया है।",
-            "hindi_transliteration_simple": "yah purana tarika ab aprachalit ho gaya hai.",
-            "english": "This legacy method has now become obsolete."
+            "hindi_devanagari": "यह अप्रचलित प्रथा अब गाँवों में भी नहीं दिखती।",
+            "hindi_transliteration_simple": "yah aprachalit pratha ab gaonon mein bhi nahin dikhti.",
+            "english": "This obsolete custom is no longer seen even in the villages."
           },
           "usage_note": "Adjectival use is common in technical and institutional contexts for outdated systems or practices."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "36FB164CAB2256E6EDCAD4387D",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "a81f0dac368c73655e0867368bac89a147b2b9af576aa570acd15d8b36e714b8",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:16:28.642Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:legacy#s1,s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/legacy",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "legacy",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "money or property left to someone by a person who has died",
+            "formal_hindi": {
+              "devanagari": "विरासत",
+              "transliteration_simple": "virasat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "उत्तराधिकार",
+                "transliteration_simple": "uttaradhikar",
+                "gender": "m"
+              },
+              {
+                "devanagari": "पैतृक संपत्ति",
+                "transliteration_simple": "paitrik sampatti",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "वरासत",
+                "roman": "varasat",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi, especially in property and family contexts."
+              },
+              {
+                "devanagari": "मौरूसी जायदाद",
+                "roman": "maurusi jaydad",
+                "kind": "everyday",
+                "note": "Older colloquial phrase often used for inherited property."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसे अपने पिता से एक बड़ी विरासत मिली।",
+              "hindi_transliteration_simple": "use apne pita se ek badi virasat mili.",
+              "english": "He received a large legacy from his father."
+            },
+            "usage_note": "Standard formal term for inherited money or property; also used figuratively for a lasting inheritance."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "something handed down from an earlier period or predecessor",
+            "formal_hindi": {
+              "devanagari": "विरासत",
+              "transliteration_simple": "virasat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "धरोहर",
+                "transliteration_simple": "dharohar",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "वरासत",
+                "roman": "varasat",
+                "kind": "everyday",
+                "note": "Frequently used in speech for a tradition or inheritance from the past."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह भवन हमारी सांस्कृतिक विरासत का हिस्सा है।",
+              "hindi_transliteration_simple": "yah bhavan hamari sanskritik virasat ka hissa hai.",
+              "english": "This building is part of our cultural legacy."
+            },
+            "usage_note": "Used for cultural, historical, or personal inheritances from earlier generations."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "left over from the past and no longer current",
+            "formal_hindi": {
+              "devanagari": "पुराना",
+              "transliteration_simple": "purana",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अप्रचलित",
+                "transliteration_simple": "aprachalit",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पुराने ढंग का",
+                "roman": "purane dhang ka",
+                "kind": "everyday",
+                "note": "Everyday spoken phrase for something old-fashioned or outdated."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह पुराना तरीका अब अप्रचलित हो गया है।",
+              "hindi_transliteration_simple": "yah purana tarika ab aprachalit ho gaya hai.",
+              "english": "This legacy method has now become obsolete."
+            },
+            "usage_note": "Adjectival use is common in technical and institutional contexts for outdated systems or practices."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+    }
+  ]
 }

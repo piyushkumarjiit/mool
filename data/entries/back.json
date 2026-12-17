@@ -7,19 +7,21 @@
   "freq_rank": 90,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "72286B21560D732172327B432C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "9798cb580941eed3547b46dec98d07669daac0a4d4d4e26059439406a820863c",
+    "revision_id": "152CED484C7671C54FF823C667",
+    "revision_number": 2,
+    "parent_revision_id": "72286B21560D732172327B432C",
+    "content_sha256": "c11fa91fd7fcf9ee3d7a411eed954434359e150ed4b274f2eb83b640528ef90f",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:27:35.195Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/back",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,14 +81,14 @@
           "pos": "noun",
           "english_gloss": "the rear side of something, opposite the front",
           "formal_hindi": {
-            "devanagari": "पिछला भाग",
-            "transliteration_simple": "pichhla bhaag",
+            "devanagari": "पृष्ठ भाग",
+            "transliteration_simple": "prishth bhaag",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "पृष्ठ भाग",
-              "transliteration_simple": "prishth bhaag",
+              "devanagari": "पिछला भाग",
+              "transliteration_simple": "pichhla bhaag",
               "gender": "m"
             }
           ],
@@ -94,9 +101,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "कागज़ की पिछली तरफ़ अपना नाम लिखिए।",
-            "hindi_transliteration_simple": "kaagaz ki pichhli taraf apna naam likhiye.",
-            "english": "Write your name on the back of the paper."
+            "hindi_devanagari": "इस भवन का पृष्ठ भाग सघन वृक्षों से घिरा हुआ है।",
+            "hindi_transliteration_simple": "is bhavan ka prishth bhag saghan vrikshon se ghira hua hai.",
+            "english": "The rear side of this building is surrounded by dense trees."
           },
           "usage_note": "Used for the rear side of objects; पृष्ठ भाग is more formal and bookish."
         },
@@ -133,9 +140,139 @@
           "usage_note": "The standard adverb for returning; लौटकर stresses the act of turning back."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "72286B21560D732172327B432C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "9798cb580941eed3547b46dec98d07669daac0a4d4d4e26059439406a820863c",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:27:35.195Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/back",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "back",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the rear part of the human body from the shoulders to the hips",
+            "formal_hindi": {
+              "devanagari": "पीठ",
+              "transliteration_simple": "peeth",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पुश्त",
+                "transliteration_simple": "pusht",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बैक",
+                "roman": "back",
+                "kind": "english_loan",
+                "note": "Heard in gym and medical talk among urban speakers."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "भारी बोरी उठाने से उसकी पीठ में दर्द हो गया।",
+              "hindi_transliteration_simple": "bhaari bori uthane se uski peeth mein dard ho gaya.",
+              "english": "Lifting the heavy sack gave him a pain in his back."
+            },
+            "usage_note": "The everyday word for the body part; पुश्त is more literary and often refers to generations."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the rear side of something, opposite the front",
+            "formal_hindi": {
+              "devanagari": "पिछला भाग",
+              "transliteration_simple": "pichhla bhaag",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पृष्ठ भाग",
+                "transliteration_simple": "prishth bhaag",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बैक",
+                "roman": "back",
+                "kind": "english_loan",
+                "note": "Common on signs and in directions, as in the back of a building."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कागज़ की पिछली तरफ़ अपना नाम लिखिए।",
+              "hindi_transliteration_simple": "kaagaz ki pichhli taraf apna naam likhiye.",
+              "english": "Write your name on the back of the paper."
+            },
+            "usage_note": "Used for the rear side of objects; पृष्ठ भाग is more formal and bookish."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adverb",
+            "english_gloss": "toward or to a previous place or state",
+            "formal_hindi": {
+              "devanagari": "वापस",
+              "transliteration_simple": "vaapas",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "लौटकर",
+                "transliteration_simple": "lautkar",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बैक",
+                "roman": "back",
+                "kind": "english_loan",
+                "note": "Heard in casual speech such as coming back soon."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह थोड़ी देर में वापस आ जाएगा।",
+              "hindi_transliteration_simple": "vah thodi der mein vaapas aa jaayega.",
+              "english": "He will come back in a little while."
+            },
+            "usage_note": "The standard adverb for returning; लौटकर stresses the act of turning back."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

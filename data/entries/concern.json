@@ -7,19 +7,21 @@
   "freq_rank": 1768,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "18173736CA8BD6A2C3EDA7F75F",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "445f655c07b7ef40e95e98fe0cf2d182640e8fe4dfdaba90b2332488e786a6e4",
+    "revision_id": "D534AB70CEACB8E56E67ECA3F8",
+    "revision_number": 2,
+    "parent_revision_id": "18173736CA8BD6A2C3EDA7F75F",
+    "content_sha256": "063a5e9416f221315755cf4e6e4b7d20df5af57f64a4c5906b42be74839ece52",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:43:00.626Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/concern",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +49,19 @@
           "pos": "noun",
           "english_gloss": "a matter that affects someone's welfare or is important to them",
           "formal_hindi": {
-            "devanagari": "चिंता",
-            "transliteration_simple": "chinta",
-            "gender": "f"
+            "devanagari": "सरोकार",
+            "transliteration_simple": "sarokar",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "सरोकार",
-              "transliteration_simple": "sarokar",
+              "devanagari": "चिंता",
+              "transliteration_simple": "chinta",
+              "gender": "f"
+            },
+            {
+              "devanagari": "प्रयोजन",
+              "transliteration_simple": "prayojan",
               "gender": "m"
             }
           ],
@@ -62,9 +74,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "बच्चों की शिक्षा उसकी सबसे बड़ी चिंता है।",
-            "hindi_transliteration_simple": "bachchon ki shiksha uski sabse badi chinta hai.",
-            "english": "Her children's education is her biggest concern."
+            "hindi_devanagari": "गरीबों की भलाई हम सबका सरोकार है।",
+            "hindi_transliteration_simple": "garibon ki bhalai ham sabka sarokar hai.",
+            "english": "The welfare of the poor is a concern for all of us."
           },
           "usage_note": "Used for a matter of personal importance or worry; सरोकार is more formal and often appears in public-affairs contexts."
         },
@@ -106,14 +118,19 @@
           "pos": "noun",
           "english_gloss": "a feeling of care or sympathy for someone or something",
           "formal_hindi": {
-            "devanagari": "परवाह",
-            "transliteration_simple": "parvah",
+            "devanagari": "सहानुभूति",
+            "transliteration_simple": "sahanubhuti",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "सहानुभूति",
-              "transliteration_simple": "sahanubhuti",
+              "devanagari": "परवाह",
+              "transliteration_simple": "parvah",
+              "gender": "f"
+            },
+            {
+              "devanagari": "अनुकंपा",
+              "transliteration_simple": "anukampa",
               "gender": "f"
             }
           ],
@@ -126,16 +143,146 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने बीमार पड़ोसी के लिए गहरी परवाह दिखाई।",
-            "hindi_transliteration_simple": "usne bimar padosi ke liye gahri parvah dikhai.",
-            "english": "She showed deep concern for her sick neighbor."
+            "hindi_devanagari": "उसने दुखी पड़ोसी के प्रति सच्ची सहानुभूति दिखाई।",
+            "hindi_transliteration_simple": "usne dukhi padosi ke prati sachchi sahanubhuti dikhai.",
+            "english": "He showed genuine sympathy for his distressed neighbour."
           },
           "usage_note": "Expresses solicitude or compassionate care; सहानुभूति emphasizes sympathy rather than worry."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "18173736CA8BD6A2C3EDA7F75F",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "445f655c07b7ef40e95e98fe0cf2d182640e8fe4dfdaba90b2332488e786a6e4",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:43:00.626Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/concern",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "concern",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a matter that affects someone's welfare or is important to them",
+            "formal_hindi": {
+              "devanagari": "चिंता",
+              "transliteration_simple": "chinta",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सरोकार",
+                "transliteration_simple": "sarokar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फिक्र",
+                "roman": "fikr",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi for personal worry or care."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बच्चों की शिक्षा उसकी सबसे बड़ी चिंता है।",
+              "hindi_transliteration_simple": "bachchon ki shiksha uski sabse badi chinta hai.",
+              "english": "Her children's education is her biggest concern."
+            },
+            "usage_note": "Used for a matter of personal importance or worry; सरोकार is more formal and often appears in public-affairs contexts."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a feeling of worry or anxiety that something may be wrong",
+            "formal_hindi": {
+              "devanagari": "चिंता",
+              "transliteration_simple": "chinta",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "व्याकुलता",
+                "transliteration_simple": "vyakulta",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "टेंशन",
+                "roman": "tension",
+                "kind": "english_loan",
+                "note": "Very common in casual urban speech for stress or worry."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसके चेहरे पर गहरी चिंता दिखाई दे रही थी।",
+              "hindi_transliteration_simple": "uske chehre par gahri chinta dikhai de rahi thi.",
+              "english": "Deep concern was visible on his face."
+            },
+            "usage_note": "Refers to the emotional state of worry; व्याकुलता is stronger and more literary."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a feeling of care or sympathy for someone or something",
+            "formal_hindi": {
+              "devanagari": "परवाह",
+              "transliteration_simple": "parvah",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सहानुभूति",
+                "transliteration_simple": "sahanubhuti",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फिक्र",
+                "roman": "fikr",
+                "kind": "everyday",
+                "note": "Everyday spoken word for care or worry about someone."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने बीमार पड़ोसी के लिए गहरी परवाह दिखाई।",
+              "hindi_transliteration_simple": "usne bimar padosi ke liye gahri parvah dikhai.",
+              "english": "She showed deep concern for her sick neighbor."
+            },
+            "usage_note": "Expresses solicitude or compassionate care; सहानुभूति emphasizes sympathy rather than worry."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

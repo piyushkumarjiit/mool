@@ -7,19 +7,21 @@
   "freq_rank": 3713,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "AF366361B72D6040D6F99A3280",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "b1d835a395dcbcc98c931ea7f31d1e05eddb496cecdc7d5fef421d1863df5b45",
+    "revision_id": "FC67ED869D6481154B2FE82C69",
+    "revision_number": 2,
+    "parent_revision_id": "AF366361B72D6040D6F99A3280",
+    "content_sha256": "13a68eab5ec99a9883c94fddaf5fbb8b85dfa89f6aa2b80a34f1fe67d942d7ed",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:15:32.061Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/sixth",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -116,29 +123,162 @@
           "pos": "noun",
           "english_gloss": "one of six equal parts of a whole",
           "formal_hindi": {
-            "devanagari": "छठा भाग",
-            "transliteration_simple": "chhatha bhaag",
+            "devanagari": "षष्ठांश",
+            "transliteration_simple": "shashthansh",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "षष्ठांश",
-              "transliteration_simple": "shashthansh",
+              "devanagari": "छठा भाग",
+              "transliteration_simple": "chhatha bhaag",
               "gender": "m"
             }
           ],
           "also_heard": [],
           "example": {
-            "hindi_devanagari": "केक का छठा भाग उसने लिया।",
-            "hindi_transliteration_simple": "kek ka chhatha bhaag usne liya.",
-            "english": "He took a sixth of the cake."
+            "hindi_devanagari": "उसने अपनी संपत्ति का षष्ठांश अपने छोटे पुत्र को दिया।",
+            "hindi_transliteration_simple": "usne apni sampatti ka shashthansh apne chhote putra ko diya.",
+            "english": "He gave one-sixth of his property to his younger son."
           },
           "usage_note": "Expressed as a fraction; षष्ठांश is the formal literary term."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "AF366361B72D6040D6F99A3280",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "b1d835a395dcbcc98c931ea7f31d1e05eddb496cecdc7d5fef421d1863df5b45",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:15:32.061Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:sixth#s1,s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/sixth",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "sixth",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "coming after the fifth in a series; the ordinal form of six",
+            "formal_hindi": {
+              "devanagari": "छठा",
+              "transliteration_simple": "chhatha",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "छठवाँ",
+                "transliteration_simple": "chhathvaan",
+                "gender": null
+              },
+              {
+                "devanagari": "षष्ठ",
+                "transliteration_simple": "shashth",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "छठाँ",
+                "roman": "chhathaan",
+                "kind": "everyday",
+                "note": "Colloquial spoken variant common in northern speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह कक्षा में छठा विद्यार्थी है।",
+              "hindi_transliteration_simple": "yah kaksha mein chhatha vidyarthi hai.",
+              "english": "This is the sixth student in the class."
+            },
+            "usage_note": "Standard ordinal adjective; छठा is the most common everyday form, while षष्ठ is more formal or literary."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the person or thing in the sixth position",
+            "formal_hindi": {
+              "devanagari": "छठा",
+              "transliteration_simple": "chhatha",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "छठवाँ",
+                "transliteration_simple": "chhathvaan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "छठाँ",
+                "roman": "chhathaan",
+                "kind": "everyday",
+                "note": "Spoken variant used when referring to position in a list."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दौड़ में छठा स्थान पर रहा।",
+              "hindi_transliteration_simple": "daud mein chhatha sthan par raha.",
+              "english": "He finished in sixth place in the race."
+            },
+            "usage_note": "Used as a noun for a rank or position; the same form serves adjectivally and nominally."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "one of six equal parts of a whole",
+            "formal_hindi": {
+              "devanagari": "छठा भाग",
+              "transliteration_simple": "chhatha bhaag",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "षष्ठांश",
+                "transliteration_simple": "shashthansh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "केक का छठा भाग उसने लिया।",
+              "hindi_transliteration_simple": "kek ka chhatha bhaag usne liya.",
+              "english": "He took a sixth of the cake."
+            },
+            "usage_note": "Expressed as a fraction; षष्ठांश is the formal literary term."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s3)."
+    }
+  ]
 }

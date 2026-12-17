@@ -7,19 +7,21 @@
   "freq_rank": 3486,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "459566B008515B66D053E13164",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "5de0826ca2013c1aeb21f61536c22b3fdf4b1ab6c365a405da34b2f358d354d7",
+    "revision_id": "D1DA54A746A6FC993A56A9F153",
+    "revision_number": 2,
+    "parent_revision_id": "459566B008515B66D053E13164",
+    "content_sha256": "73e9525d009189f22dfd64eddb3dabf72a5b14f39e95cbe50dc0661307cf98eb",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:11:42.053Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/dragon",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:dragon#s1,s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,14 @@
           "pos": "noun",
           "english_gloss": "a mythical creature, typically depicted as a large reptile with wings and fiery breath in European tradition",
           "formal_hindi": {
-            "devanagari": "अज़दहा",
-            "transliteration_simple": "azdaha",
+            "devanagari": "सपक्ष नाग",
+            "transliteration_simple": "sapaksh naag",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "ड्रेगन",
-              "transliteration_simple": "dregun",
+              "devanagari": "नागदैत्य",
+              "transliteration_simple": "naagdaity",
               "gender": "m"
             }
           ],
@@ -59,12 +71,18 @@
               "roman": "draigan",
               "kind": "english_loan",
               "note": "Common in modern fantasy and popular culture contexts."
+            },
+            {
+              "devanagari": "अज़दहा",
+              "roman": "azdaha",
+              "kind": "everyday",
+              "note": "Persian-origin everyday word for dragon"
             }
           ],
           "example": {
-            "hindi_devanagari": "कहानी में अज़दहा आग उगलता है।",
-            "hindi_transliteration_simple": "kahani mein azdaha aag ugalta hai.",
-            "english": "In the story, the dragon breathes fire."
+            "hindi_devanagari": "पुरानी कथाओं में सपक्ष नाग को अग्नि उगलने वाला भयंकर प्राणी बताया गया है।",
+            "hindi_transliteration_simple": "purani kathaon mein sapaksh naag ko agni ugalne wala bhayankar prani bataya gaya hai.",
+            "english": "In old tales, the winged dragon is described as a fearsome creature that breathes fire."
           },
           "usage_note": "Standard formal term for the mythical creature; the loanword is also widely used."
         },
@@ -74,30 +92,134 @@
           "pos": "noun",
           "english_gloss": "a large serpentine mythical creature in East Asian tradition, often beneficent",
           "formal_hindi": {
-            "devanagari": "अज़दहा",
-            "transliteration_simple": "azdaha",
+            "devanagari": "नागदैत्य",
+            "transliteration_simple": "naagdaity",
             "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सपक्ष नाग",
+              "transliteration_simple": "sapaksh naag",
+              "gender": "m"
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "ड्रैगन",
               "roman": "draigan",
               "kind": "english_loan",
               "note": "Frequently used in discussions of East Asian mythology."
+            },
+            {
+              "devanagari": "अज़दहा",
+              "roman": "azdaha",
+              "kind": "everyday",
+              "note": "Persian-origin everyday word for dragon"
             }
           ],
           "example": {
-            "hindi_devanagari": "पूर्वी परंपरा में अज़दहा शुभ माना जाता है।",
-            "hindi_transliteration_simple": "poorvi parampara mein azdaha shubh mana jata hai.",
-            "english": "In Eastern tradition, the dragon is considered auspicious."
+            "hindi_devanagari": "पूर्वी परंपरा में नागदैत्य को प्रायः कल्याणकारी और वर्षा का दाता माना जाता है।",
+            "hindi_transliteration_simple": "purvi parampara mein naagdaity ko prayah kalyaankari aur varsha ka data mana jata hai.",
+            "english": "In the Eastern tradition, the dragon is often regarded as beneficent and a giver of rain."
           },
           "usage_note": "Same formal term covers both European and Asian mythical creatures."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "459566B008515B66D053E13164",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "5de0826ca2013c1aeb21f61536c22b3fdf4b1ab6c365a405da34b2f358d354d7",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:11:42.053Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/dragon",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "dragon",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a mythical creature, typically depicted as a large reptile with wings and fiery breath in European tradition",
+            "formal_hindi": {
+              "devanagari": "अज़दहा",
+              "transliteration_simple": "azdaha",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "ड्रेगन",
+                "transliteration_simple": "dregun",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ड्रैगन",
+                "roman": "draigan",
+                "kind": "english_loan",
+                "note": "Common in modern fantasy and popular culture contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कहानी में अज़दहा आग उगलता है।",
+              "hindi_transliteration_simple": "kahani mein azdaha aag ugalta hai.",
+              "english": "In the story, the dragon breathes fire."
+            },
+            "usage_note": "Standard formal term for the mythical creature; the loanword is also widely used."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a large serpentine mythical creature in East Asian tradition, often beneficent",
+            "formal_hindi": {
+              "devanagari": "अज़दहा",
+              "transliteration_simple": "azdaha",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "ड्रैगन",
+                "roman": "draigan",
+                "kind": "english_loan",
+                "note": "Frequently used in discussions of East Asian mythology."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पूर्वी परंपरा में अज़दहा शुभ माना जाता है।",
+              "hindi_transliteration_simple": "poorvi parampara mein azdaha shubh mana jata hai.",
+              "english": "In Eastern tradition, the dragon is considered auspicious."
+            },
+            "usage_note": "Same formal term covers both European and Asian mythical creatures."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

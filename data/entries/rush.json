@@ -7,19 +7,21 @@
   "freq_rank": 3070,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "444E65B5B8D0B07E0AE81B099D",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "66d2fc2e1d48527bdd77fd78d0326fed001f4bfc24e11fb6edd719935a832e93",
+    "revision_id": "F0CA1D40D6EA47E59D02434F97",
+    "revision_number": 2,
+    "parent_revision_id": "444E65B5B8D0B07E0AE81B099D",
+    "content_sha256": "6e0ae5a89b91c930e25c0d95d7f85e1868aad169c48e01844fa51bbe605fcced",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:05:00.228Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:rush#s1",
+        "source_ref": "iitb-hwn:rush#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/rush",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -90,14 +97,14 @@
           "pos": "noun",
           "english_gloss": "a sudden fast forward movement or surge of people or things",
           "formal_hindi": {
-            "devanagari": "धावा",
-            "transliteration_simple": "dhaava",
+            "devanagari": "रेला",
+            "transliteration_simple": "rela",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "रेला",
-              "transliteration_simple": "rela",
+              "devanagari": "तोड़",
+              "transliteration_simple": "tod",
               "gender": "m"
             }
           ],
@@ -107,19 +114,139 @@
               "roman": "bheed",
               "kind": "everyday",
               "note": "Used when the rush is mainly a crowd of people."
+            },
+            {
+              "devanagari": "धावा",
+              "roman": "dhaava",
+              "kind": "everyday",
+              "note": "more 'raid/charge' than a surge of people or things"
             }
           ],
           "example": {
-            "hindi_devanagari": "दुकान खुलते ही ग्राहकों का धावा शुरू हो गया।",
-            "hindi_transliteration_simple": "dukan khulte hi grahakon ka dhaava shuru ho gaya.",
-            "english": "As soon as the shop opened, a rush of customers began."
+            "hindi_devanagari": "बाज़ार खुलते ही ग्राहकों का रेला उमड़ पड़ा।",
+            "hindi_transliteration_simple": "bazaar khulte hi grahakon ka rela umad pada.",
+            "english": "As soon as the market opened, a rush of customers surged forward."
           },
           "usage_note": "Used for a sudden surge or stampede-like movement; 'rela' is common for a crowd surge."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "444E65B5B8D0B07E0AE81B099D",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "66d2fc2e1d48527bdd77fd78d0326fed001f4bfc24e11fb6edd719935a832e93",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:05:00.228Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:rush#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/rush",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "rush",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "hurry or haste, especially when people are pressed for time",
+            "formal_hindi": {
+              "devanagari": "जल्दबाज़ी",
+              "transliteration_simple": "jaldbaazi",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "हड़बड़ी",
+                "transliteration_simple": "hadbadi",
+                "gender": "f"
+              },
+              {
+                "devanagari": "उतावली",
+                "transliteration_simple": "utavli",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "जल्दी",
+                "roman": "jaldi",
+                "kind": "everyday",
+                "note": "The most common spoken word for hurry in daily conversation."
+              },
+              {
+                "devanagari": "रश",
+                "roman": "rash",
+                "kind": "english_loan",
+                "note": "Heard in urban speech, especially for traffic or office rush."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "सुबह के समय स्टेशन पर बहुत जल्दबाज़ी रहती है।",
+              "hindi_transliteration_simple": "subah ke samay station par bahut jaldbaazi rahti hai.",
+              "english": "There is a lot of hurry at the station in the morning."
+            },
+            "usage_note": "Standard noun for haste or hurried activity; often used with 'mein' as in 'jaldbaazi mein'."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a sudden fast forward movement or surge of people or things",
+            "formal_hindi": {
+              "devanagari": "धावा",
+              "transliteration_simple": "dhaava",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "रेला",
+                "transliteration_simple": "rela",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "भीड़",
+                "roman": "bheed",
+                "kind": "everyday",
+                "note": "Used when the rush is mainly a crowd of people."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दुकान खुलते ही ग्राहकों का धावा शुरू हो गया।",
+              "hindi_transliteration_simple": "dukan khulte hi grahakon ka dhaava shuru ho gaya.",
+              "english": "As soon as the shop opened, a rush of customers began."
+            },
+            "usage_note": "Used for a sudden surge or stampede-like movement; 'rela' is common for a crowd surge."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

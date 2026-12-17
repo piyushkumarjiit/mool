@@ -7,19 +7,21 @@
   "freq_rank": 347,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "E658D838EDBA6498E0C8E11A79",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "7043938b930e10c64f7717bd0db02af57021b70b02976da321e15dec3cecbe7c",
+    "revision_id": "65C5178A44C5A039487E9F8FAC",
+    "revision_number": 2,
+    "parent_revision_id": "E658D838EDBA6498E0C8E11A79",
+    "content_sha256": "fbfd9bf20d98aec176a470f0993b37edac1f3544504172e569fa9b2c5a845072",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:54:24.704Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/talk",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:talk#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,29 +54,35 @@
           "pos": "verb",
           "english_gloss": "to communicate by speaking with someone",
           "formal_hindi": {
-            "devanagari": "बात करना",
-            "transliteration_simple": "baat karna",
+            "devanagari": "बोलना",
+            "transliteration_simple": "bolna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "बोलना",
-              "transliteration_simple": "bolna",
+              "devanagari": "कहना",
+              "transliteration_simple": "kahna",
               "gender": null
             }
           ],
           "also_heard": [
             {
+              "devanagari": "बात करना",
+              "roman": "baat karna",
+              "kind": "everyday",
+              "note": "everyday 'to talk/have a chat'"
+            },
+            {
               "devanagari": "बातचीत करना",
               "roman": "baatcheet karna",
               "kind": "everyday",
-              "note": "Common in everyday conversation for chatting or conversing."
+              "note": "everyday 'to converse'"
             }
           ],
           "example": {
-            "hindi_devanagari": "हमें इस विषय पर शांति से बात करनी चाहिए।",
-            "hindi_transliteration_simple": "hamein is vishay par shanti se baat karni chahiye.",
-            "english": "We should talk about this matter calmly."
+            "hindi_devanagari": "हमें अपने माता-पिता से प्रतिदिन प्रेमपूर्वक बोलना चाहिए।",
+            "hindi_transliteration_simple": "hamein apne mata-pita se pratidin prem-purvak bolna chahiye.",
+            "english": "We should speak lovingly with our parents every day."
           },
           "usage_note": "The most natural everyday Hindi expression for talking with someone."
         },
@@ -74,36 +92,140 @@
           "pos": "noun",
           "english_gloss": "a conversation or discussion",
           "formal_hindi": {
-            "devanagari": "बातचीत",
-            "transliteration_simple": "baatcheet",
-            "gender": "f"
+            "devanagari": "वार्तालाप",
+            "transliteration_simple": "vaartalaap",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "वार्तालाप",
-              "transliteration_simple": "vaartalaap",
+              "devanagari": "संभाषण",
+              "transliteration_simple": "sambhaashan",
               "gender": "m"
             }
           ],
           "also_heard": [
             {
+              "devanagari": "बातचीत",
+              "roman": "baatcheet",
+              "kind": "everyday",
+              "note": "everyday word for conversation"
+            },
+            {
               "devanagari": "बात",
               "roman": "baat",
               "kind": "everyday",
-              "note": "Very common short word for a talk or conversation."
+              "note": "everyday 'talk/matter'"
             }
           ],
           "example": {
-            "hindi_devanagari": "उनकी बातचीत बहुत सार्थक रही।",
-            "hindi_transliteration_simple": "unki baatcheet bahut saarthak rahi.",
-            "english": "Their conversation was very meaningful."
+            "hindi_devanagari": "इस विषय पर दोनों मित्रों के बीच गंभीर वार्तालाप हुआ।",
+            "hindi_transliteration_simple": "is vishay par donon mitron ke beech gambhir vartalap hua.",
+            "english": "A serious conversation took place between the two friends on this subject."
           },
           "usage_note": "Standard noun for a conversation; वार्तालाप is more formal."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "E658D838EDBA6498E0C8E11A79",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "7043938b930e10c64f7717bd0db02af57021b70b02976da321e15dec3cecbe7c",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:54:24.704Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/talk",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "talk",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to communicate by speaking with someone",
+            "formal_hindi": {
+              "devanagari": "बात करना",
+              "transliteration_simple": "baat karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बोलना",
+                "transliteration_simple": "bolna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बातचीत करना",
+                "roman": "baatcheet karna",
+                "kind": "everyday",
+                "note": "Common in everyday conversation for chatting or conversing."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "हमें इस विषय पर शांति से बात करनी चाहिए।",
+              "hindi_transliteration_simple": "hamein is vishay par shanti se baat karni chahiye.",
+              "english": "We should talk about this matter calmly."
+            },
+            "usage_note": "The most natural everyday Hindi expression for talking with someone."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a conversation or discussion",
+            "formal_hindi": {
+              "devanagari": "बातचीत",
+              "transliteration_simple": "baatcheet",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वार्तालाप",
+                "transliteration_simple": "vaartalaap",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बात",
+                "roman": "baat",
+                "kind": "everyday",
+                "note": "Very common short word for a talk or conversation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उनकी बातचीत बहुत सार्थक रही।",
+              "hindi_transliteration_simple": "unki baatcheet bahut saarthak rahi.",
+              "english": "Their conversation was very meaningful."
+            },
+            "usage_note": "Standard noun for a conversation; वार्तालाप is more formal."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 2773,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "8A88517276DB7DF4AFE4EC46FE",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "c8fa6a0651d39cf44e08ba5e23f48b4adaccfd3f9567eb0471d9114fc17eecdb",
+    "revision_id": "6182DCA5F2B702B15A64F982F7",
+    "revision_number": 2,
+    "parent_revision_id": "8A88517276DB7DF4AFE4EC46FE",
+    "content_sha256": "177d998bb228911aceef441637f009afe651201f0fc67d87685b29e8fda767e3",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:00:00.206Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/hardly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:hardly#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,19 +54,19 @@
           "pos": "adverb",
           "english_gloss": "almost not; only just",
           "formal_hindi": {
-            "devanagari": "मुश्किल से",
-            "transliteration_simple": "mushkil se",
+            "devanagari": "अल्पतः",
+            "transliteration_simple": "alptah",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "कठिनाई से",
-              "transliteration_simple": "kathinai se",
+              "devanagari": "अल्पशः",
+              "transliteration_simple": "alpshah",
               "gender": null
             },
             {
-              "devanagari": "अल्पतः",
-              "transliteration_simple": "alptah",
+              "devanagari": "थोड़ा-थोड़ा",
+              "transliteration_simple": "thoda-thoda",
               "gender": null
             }
           ],
@@ -70,12 +82,24 @@
               "roman": "hardly",
               "kind": "english_loan",
               "note": "Common in urban speech, especially among younger speakers."
+            },
+            {
+              "devanagari": "मुश्किल से",
+              "roman": "mushkil se",
+              "kind": "everyday",
+              "note": "Perso-Arabic mushkil; everyday for 'barely'"
+            },
+            {
+              "devanagari": "कठिनाई से",
+              "roman": "kathinai se",
+              "kind": "everyday",
+              "note": "Hindi-native but common phrasing, not the formal adverb"
             }
           ],
           "example": {
-            "hindi_devanagari": "मैं उसे मुश्किल से पहचान पाया।",
-            "hindi_transliteration_simple": "main use mushkil se pahchan paya.",
-            "english": "I could hardly recognize him."
+            "hindi_devanagari": "उसकी बातें अल्पतः ही समझ में आईं।",
+            "hindi_transliteration_simple": "uski baaten alpatah hi samajh mein aayin.",
+            "english": "His words were hardly understood."
           },
           "usage_note": "The most natural formal rendering for the 'almost not' sense; 'अल्पतः' is more literary and less common in speech."
         },
@@ -85,14 +109,14 @@
           "pos": "adverb",
           "english_gloss": "certainly not; not at all",
           "formal_hindi": {
-            "devanagari": "बिलकुल नहीं",
-            "transliteration_simple": "bilkul nahin",
+            "devanagari": "कदापि नहीं",
+            "transliteration_simple": "kadapi nahin",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "कदापि नहीं",
-              "transliteration_simple": "kadapi nahin",
+              "devanagari": "बिलकुल नहीं",
+              "transliteration_simple": "bilkul nahin",
               "gender": null
             }
           ],
@@ -105,16 +129,125 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "यह बात बिलकुल नहीं कही जा सकती।",
-            "hindi_transliteration_simple": "yah baat bilkul nahin kahi ja sakti.",
-            "english": "That is hardly something that can be said."
+            "hindi_devanagari": "मैं यह कार्य कदापि नहीं करूँगा।",
+            "hindi_transliteration_simple": "main yah kary kadapi nahin karunga.",
+            "english": "I will certainly not do this task."
           },
           "usage_note": "Used for emphatic denial; 'कदापि नहीं' is more formal and literary."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "8A88517276DB7DF4AFE4EC46FE",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "c8fa6a0651d39cf44e08ba5e23f48b4adaccfd3f9567eb0471d9114fc17eecdb",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:00:00.206Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/hardly",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "hardly",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "almost not; only just",
+            "formal_hindi": {
+              "devanagari": "मुश्किल से",
+              "transliteration_simple": "mushkil se",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "कठिनाई से",
+                "transliteration_simple": "kathinai se",
+                "gender": null
+              },
+              {
+                "devanagari": "अल्पतः",
+                "transliteration_simple": "alptah",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बड़ी मुश्किल से",
+                "roman": "badi mushkil se",
+                "kind": "everyday",
+                "note": "Emphatic spoken form meaning with great difficulty."
+              },
+              {
+                "devanagari": "हार्डली",
+                "roman": "hardly",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially among younger speakers."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मैं उसे मुश्किल से पहचान पाया।",
+              "hindi_transliteration_simple": "main use mushkil se pahchan paya.",
+              "english": "I could hardly recognize him."
+            },
+            "usage_note": "The most natural formal rendering for the 'almost not' sense; 'अल्पतः' is more literary and less common in speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "certainly not; not at all",
+            "formal_hindi": {
+              "devanagari": "बिलकुल नहीं",
+              "transliteration_simple": "bilkul nahin",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "कदापि नहीं",
+                "transliteration_simple": "kadapi nahin",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "हरगिज़ नहीं",
+                "roman": "hargiz nahin",
+                "kind": "everyday",
+                "note": "Emphatic everyday refusal, common in northern speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह बात बिलकुल नहीं कही जा सकती।",
+              "hindi_transliteration_simple": "yah baat bilkul nahin kahi ja sakti.",
+              "english": "That is hardly something that can be said."
+            },
+            "usage_note": "Used for emphatic denial; 'कदापि नहीं' is more formal and literary."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

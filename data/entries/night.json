@@ -7,19 +7,21 @@
   "freq_rank": 208,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "5D402E9520D192E353B9A9140F",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "59143f1d89a3f8ad5836473c70eff4a63c7778aa1b58c5336b47ab8cb4b8d43b",
+    "revision_id": "3E1FAD4054D81DAA829DA8C1AB",
+    "revision_number": 2,
+    "parent_revision_id": "5D402E9520D192E353B9A9140F",
+    "content_sha256": "717563199312ff6fe9e41e3291632a4ab47d86654574647acacc71722b87531c",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:52:10.098Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/night",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:night#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,24 @@
           "pos": "noun",
           "english_gloss": "the dark period of time between sunset and sunrise",
           "formal_hindi": {
-            "devanagari": "रात",
-            "transliteration_simple": "raat",
+            "devanagari": "रात्रि",
+            "transliteration_simple": "raatri",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "रात्रि",
-              "transliteration_simple": "raatri",
+              "devanagari": "रात",
+              "transliteration_simple": "raat",
+              "gender": "f"
+            },
+            {
+              "devanagari": "रजनी",
+              "transliteration_simple": "rajani",
+              "gender": "f"
+            },
+            {
+              "devanagari": "निशा",
+              "transliteration_simple": "nisha",
               "gender": "f"
             }
           ],
@@ -62,9 +84,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "रात में आकाश तारों से भरा था।",
-            "hindi_transliteration_simple": "raat mein aakash taaron se bhara tha.",
-            "english": "The sky was full of stars at night."
+            "hindi_devanagari": "रात्रि में आकाश तारों से भरा हुआ था।",
+            "hindi_transliteration_simple": "ratri mein aakash taron se bhara hua tha.",
+            "english": "At night the sky was full of stars."
           },
           "usage_note": "The everyday word for the dark hours; रात्रि is the more formal or literary variant."
         },
@@ -74,11 +96,17 @@
           "pos": "noun",
           "english_gloss": "an evening or night spent doing a particular activity",
           "formal_hindi": {
-            "devanagari": "रात",
-            "transliteration_simple": "raat",
+            "devanagari": "रात्रि",
+            "transliteration_simple": "raatri",
             "gender": "f"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "रात",
+              "transliteration_simple": "raat",
+              "gender": "f"
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "नाइट",
@@ -88,16 +116,108 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "हमने फिल्म देखने की रात बिताई।",
-            "hindi_transliteration_simple": "humne film dekhne ki raat bitayi.",
-            "english": "We spent the night watching a film."
+            "hindi_devanagari": "हमने संगीत की रात्रि का आनंद लिया।",
+            "hindi_transliteration_simple": "hamne sangeet ki ratri ka aanand liya.",
+            "english": "We enjoyed the night of music."
           },
           "usage_note": "Used in compounds and phrases for an occasion or activity held in the evening or at night."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "5D402E9520D192E353B9A9140F",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "59143f1d89a3f8ad5836473c70eff4a63c7778aa1b58c5336b47ab8cb4b8d43b",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:52:10.098Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/night",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "night",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the dark period of time between sunset and sunrise",
+            "formal_hindi": {
+              "devanagari": "रात",
+              "transliteration_simple": "raat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "रात्रि",
+                "transliteration_simple": "raatri",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "नाइट",
+                "roman": "night",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for events or outings."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "रात में आकाश तारों से भरा था।",
+              "hindi_transliteration_simple": "raat mein aakash taaron se bhara tha.",
+              "english": "The sky was full of stars at night."
+            },
+            "usage_note": "The everyday word for the dark hours; रात्रि is the more formal or literary variant."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "an evening or night spent doing a particular activity",
+            "formal_hindi": {
+              "devanagari": "रात",
+              "transliteration_simple": "raat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "नाइट",
+                "roman": "night",
+                "kind": "english_loan",
+                "note": "Used in phrases like film night or game night."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "हमने फिल्म देखने की रात बिताई।",
+              "hindi_transliteration_simple": "humne film dekhne ki raat bitayi.",
+              "english": "We spent the night watching a film."
+            },
+            "usage_note": "Used in compounds and phrases for an occasion or activity held in the evening or at night."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 2549,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "D877C32B3182C3715720A59703",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "ba94e07f3d86957ebfd56774352777624fb14c4fc84c5778c2beda31faff7c22",
+    "revision_id": "C3D3ADD62822976BAD9AF8B4CA",
+    "revision_number": 2,
+    "parent_revision_id": "D877C32B3182C3715720A59703",
+    "content_sha256": "8ac7ac9c3ae9b5febb4d0c046437d91710d1cec0ddfc6567fb283d78bb1835c9",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:55:48.031Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/accurate",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -80,14 +87,14 @@
           "pos": "adjective",
           "english_gloss": "well-aimed and able to hit a target reliably",
           "formal_hindi": {
-            "devanagari": "सटीक",
-            "transliteration_simple": "sateek",
+            "devanagari": "अचूक",
+            "transliteration_simple": "achook",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अचूक",
-              "transliteration_simple": "achook",
+              "devanagari": "सटीक",
+              "transliteration_simple": "sateek",
               "gender": null
             }
           ],
@@ -100,16 +107,120 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसका निशाना सटीक था।",
-            "hindi_transliteration_simple": "uska nishana sateek tha.",
-            "english": "His aim was accurate."
+            "hindi_devanagari": "उस धनुर्धर का अचूक निशाना कभी चूकता नहीं।",
+            "hindi_transliteration_simple": "us dhanurdhar ka achuk nishana kabhi chukta nahin.",
+            "english": "That archer's unerring aim never misses."
           },
           "usage_note": "Used for aiming, shooting, or throwing that reliably hits the target."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "D877C32B3182C3715720A59703",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "ba94e07f3d86957ebfd56774352777624fb14c4fc84c5778c2beda31faff7c22",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:55:48.031Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/accurate",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "accurate",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "correct and exact, giving a true result without error",
+            "formal_hindi": {
+              "devanagari": "सटीक",
+              "transliteration_simple": "sateek",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "यथार्थ",
+                "transliteration_simple": "yatharth",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सही",
+                "roman": "sahi",
+                "kind": "everyday",
+                "note": "Everyday spoken word for correct or right."
+              },
+              {
+                "devanagari": "एक्यूरेट",
+                "roman": "accurate",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for measurements and results."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस मशीन की गणना बहुत सटीक है।",
+              "hindi_transliteration_simple": "is machine ki ganana bahut sateek hai.",
+              "english": "This machine's calculation is very accurate."
+            },
+            "usage_note": "Standard formal adjective for exactness in results, measurements, and statements."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "well-aimed and able to hit a target reliably",
+            "formal_hindi": {
+              "devanagari": "सटीक",
+              "transliteration_simple": "sateek",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अचूक",
+                "transliteration_simple": "achook",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सही निशाने वाला",
+                "roman": "sahi nishane wala",
+                "kind": "everyday",
+                "note": "Descriptive everyday phrase for a well-aimed shot."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसका निशाना सटीक था।",
+              "hindi_transliteration_simple": "uska nishana sateek tha.",
+              "english": "His aim was accurate."
+            },
+            "usage_note": "Used for aiming, shooting, or throwing that reliably hits the target."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

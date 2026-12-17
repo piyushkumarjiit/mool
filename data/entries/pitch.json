@@ -7,19 +7,21 @@
   "freq_rank": 3376,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "F51D1A076172000C1E3198D942",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "0ef998967401546364c4a1a0ea9509ff311fcdeb90ed0e5edc01e3c0e2380d06",
+    "revision_id": "AF30054E0DFC25E49CCA29FA4B",
+    "revision_number": 2,
+    "parent_revision_id": "F51D1A076172000C1E3198D942",
+    "content_sha256": "552a52bbadeaf7a141d1b3a6d900d86923c3cabb530c02a616e40e0f24c636d7",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:09:52.860Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/pitch",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:pitch#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -80,14 +92,19 @@
           "pos": "noun",
           "english_gloss": "the highness or lowness of a sound or voice",
           "formal_hindi": {
-            "devanagari": "सुर",
-            "transliteration_simple": "sur",
+            "devanagari": "तारत्व",
+            "transliteration_simple": "taaratv",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "स्वर",
-              "transliteration_simple": "svar",
+              "devanagari": "स्वरमान",
+              "transliteration_simple": "svaramaan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "सुर",
+              "transliteration_simple": "sur",
               "gender": "m"
             }
           ],
@@ -100,9 +117,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "गायक ने अपनी आवाज का सुर ऊँचा किया।",
-            "hindi_transliteration_simple": "gaayak ne apni aawaz ka sur ooncha kiya.",
-            "english": "The singer raised the pitch of his voice."
+            "hindi_devanagari": "गायक की मधुर वाणी का तारत्व श्रोताओं को मंत्रमुग्ध कर देता है।",
+            "hindi_transliteration_simple": "gaayak ki madhur vaani ka taaratv shrotaon ko mantramugdh kar deta hai.",
+            "english": "The high pitch of the singer's sweet voice enchants the listeners."
           },
           "usage_note": "Used for musical or vocal pitch; स्वर is the broader formal term for sound or note."
         },
@@ -139,9 +156,145 @@
           "usage_note": "Everyday verb sense for throwing; फेंकना is the general formal equivalent."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "F51D1A076172000C1E3198D942",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "0ef998967401546364c4a1a0ea9509ff311fcdeb90ed0e5edc01e3c0e2380d06",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:09:52.860Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/pitch",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "pitch",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a thick, sticky black substance used for sealing or waterproofing",
+            "formal_hindi": {
+              "devanagari": "डामर",
+              "transliteration_simple": "daamar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "राल",
+                "transliteration_simple": "raal",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पिच",
+                "roman": "pitch",
+                "kind": "english_loan",
+                "note": "Common in technical and construction contexts."
+              },
+              {
+                "devanagari": "तारकोल",
+                "roman": "taarkol",
+                "kind": "everyday",
+                "note": "Everyday term for tar-like pitch used on roads."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मजदूरों ने छत की दरारों में गरम डामर भरा।",
+              "hindi_transliteration_simple": "majdooron ne chhat ki daraaron mein garam daamar bhara.",
+              "english": "The workers filled the roof cracks with hot pitch."
+            },
+            "usage_note": "Standard term for the sticky black sealing substance; राल is also used for natural resinous pitch."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the highness or lowness of a sound or voice",
+            "formal_hindi": {
+              "devanagari": "सुर",
+              "transliteration_simple": "sur",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "स्वर",
+                "transliteration_simple": "svar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पिच",
+                "roman": "pitch",
+                "kind": "english_loan",
+                "note": "Frequent in music and singing discussions."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "गायक ने अपनी आवाज का सुर ऊँचा किया।",
+              "hindi_transliteration_simple": "gaayak ne apni aawaz ka sur ooncha kiya.",
+              "english": "The singer raised the pitch of his voice."
+            },
+            "usage_note": "Used for musical or vocal pitch; स्वर is the broader formal term for sound or note."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to throw or toss something with force",
+            "formal_hindi": {
+              "devanagari": "फेंकना",
+              "transliteration_simple": "phenkna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "उछालना",
+                "transliteration_simple": "uchhalna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पिच करना",
+                "roman": "pitch karna",
+                "kind": "english_loan",
+                "note": "Common in sports and informal speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "खिलाड़ी ने गेंद को दूर फेंका।",
+              "hindi_transliteration_simple": "khilaadi ne gend ko door phenka.",
+              "english": "The player pitched the ball far."
+            },
+            "usage_note": "Everyday verb sense for throwing; फेंकना is the general formal equivalent."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

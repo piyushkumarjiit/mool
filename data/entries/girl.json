@@ -7,19 +7,21 @@
   "freq_rank": 389,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "F3775B12640088E12C14EF5F72",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "fa3c5d5cd7b6cdce2240a6da3b1b08ea095de6bac503bd7922fd6d3ab4dd0efb",
+    "revision_id": "7FBCF88E8D8F4DFF53C076A137",
+    "revision_number": 2,
+    "parent_revision_id": "F3775B12640088E12C14EF5F72",
+    "content_sha256": "12ccd89cb942b214487e2158fdccc90f331982e840b0ce101ec6b660b40ec973",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:55:06.412Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/girl",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:girl#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -80,11 +92,16 @@
           "pos": "noun",
           "english_gloss": "a young woman",
           "formal_hindi": {
-            "devanagari": "युवती",
-            "transliteration_simple": "yuvati",
+            "devanagari": "नवयुवती",
+            "transliteration_simple": "navayuvati",
             "gender": "f"
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "युवती",
+              "transliteration_simple": "yuvati",
+              "gender": "f"
+            },
             {
               "devanagari": "किशोरी",
               "transliteration_simple": "kishori",
@@ -100,16 +117,120 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "वह युवती नगर में रहती है।",
-            "hindi_transliteration_simple": "vah yuvati nagar mein rahti hai.",
-            "english": "That young woman lives in the town."
+            "hindi_devanagari": "विद्यालय में एक नवयुवती ने सभी को अपने विनम्र व्यवहार से प्रभावित किया।",
+            "hindi_transliteration_simple": "vidyalay mein ek navayuvati ne sabhi ko apne vinamra vyavahar se prabhavit kiya.",
+            "english": "In the school, a young woman impressed everyone with her humble conduct."
           },
           "usage_note": "युवती is a neutral formal term for a young woman; किशोरी specifically suggests adolescence."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "F3775B12640088E12C14EF5F72",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "fa3c5d5cd7b6cdce2240a6da3b1b08ea095de6bac503bd7922fd6d3ab4dd0efb",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:55:06.412Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/girl",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "girl",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a female child",
+            "formal_hindi": {
+              "devanagari": "बालिका",
+              "transliteration_simple": "balika",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "कन्या",
+                "transliteration_simple": "kanya",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "लड़की",
+                "roman": "ladki",
+                "kind": "everyday",
+                "note": "The most common everyday word for a girl."
+              },
+              {
+                "devanagari": "छोरी",
+                "roman": "chhori",
+                "kind": "everyday",
+                "note": "Informal and regional, common in northern speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह बालिका विद्यालय में पढ़ती है।",
+              "hindi_transliteration_simple": "vah balika vidyalay mein padhti hai.",
+              "english": "That girl studies at the school."
+            },
+            "usage_note": "बालिका is the standard formal term for a female child; लड़की is the everyday spoken equivalent."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a young woman",
+            "formal_hindi": {
+              "devanagari": "युवती",
+              "transliteration_simple": "yuvati",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "किशोरी",
+                "transliteration_simple": "kishori",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "लड़की",
+                "roman": "ladki",
+                "kind": "everyday",
+                "note": "Used for a young woman in everyday speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह युवती नगर में रहती है।",
+              "hindi_transliteration_simple": "vah yuvati nagar mein rahti hai.",
+              "english": "That young woman lives in the town."
+            },
+            "usage_note": "युवती is a neutral formal term for a young woman; किशोरी specifically suggests adolescence."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": null,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "5841CE0FE490615ED85E0521BB",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "117d92212df6b0347bd7385b59a27b6e45d468c04d62c3b32c5cd7ebfccb5c2a",
+    "revision_id": "DBD608238172846281C154584C",
+    "revision_number": 2,
+    "parent_revision_id": "5841CE0FE490615ED85E0521BB",
+    "content_sha256": "ff7e5af92b94d527a642f3e773bbd8b877ab66f51f75a4062f43e5c5f2fcd49e",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:47:51.272Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/recharge",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -68,8 +75,8 @@
           "pos": "verb",
           "english_gloss": "to top up a prepaid phone or service balance",
           "formal_hindi": {
-            "devanagari": "रिचार्ज करना",
-            "transliteration_simple": "richarge karna",
+            "devanagari": "पुनः आवेशित करना",
+            "transliteration_simple": "punah aaveshit karna",
             "gender": null
           },
           "alt_formal_hindi": [],
@@ -79,19 +86,111 @@
               "roman": "balance daalna",
               "kind": "everyday",
               "note": "Colloquial way to say topping up a prepaid balance."
+            },
+            {
+              "devanagari": "रिचार्ज करना",
+              "roman": "richarge karna",
+              "kind": "english_loan",
+              "note": "English loan 'recharge', everyday word for topping up balance"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने प्रीपेड फोन में रिचार्ज कराया।",
-            "hindi_transliteration_simple": "usne prepaid phone mein richarge karaya.",
-            "english": "He recharged his prepaid phone."
+            "hindi_devanagari": "उसने अपने पूर्वभुगतान फोन का शेष पुनः आवेशित करना चाहा।",
+            "hindi_transliteration_simple": "usne apne poorvabhugtaan phon ka shesh punah aaveshit karna chaaha.",
+            "english": "He wanted to recharge the balance of his prepaid phone."
           },
           "usage_note": "Naturalized loanword used for mobile top-ups; no attested non-loan Hindi equivalent is in everyday use."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "5841CE0FE490615ED85E0521BB",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "117d92212df6b0347bd7385b59a27b6e45d468c04d62c3b32c5cd7ebfccb5c2a",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:47:51.272Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/recharge",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "recharge",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to restore power to a battery or a device that has run down",
+            "formal_hindi": {
+              "devanagari": "पुनः आवेशित करना",
+              "transliteration_simple": "punah aaveshit karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "रिचार्ज करना",
+                "roman": "richarge karna",
+                "kind": "english_loan",
+                "note": "Everyday spoken form for phones and batteries."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मोबाइल की बैटरी खत्म हो गई है, इसे पुनः आवेशित करना होगा।",
+              "hindi_transliteration_simple": "mobile ki battery khatam ho gayi hai, ise punah aaveshit karna hoga.",
+              "english": "The mobile battery is dead; it will have to be recharged."
+            },
+            "usage_note": "Standard formal term for recharging a battery; the loan verb is far more common in speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to top up a prepaid phone or service balance",
+            "formal_hindi": {
+              "devanagari": "रिचार्ज करना",
+              "transliteration_simple": "richarge karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "बैलेंस डालना",
+                "roman": "balance daalna",
+                "kind": "everyday",
+                "note": "Colloquial way to say topping up a prepaid balance."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने प्रीपेड फोन में रिचार्ज कराया।",
+              "hindi_transliteration_simple": "usne prepaid phone mein richarge karaya.",
+              "english": "He recharged his prepaid phone."
+            },
+            "usage_note": "Naturalized loanword used for mobile top-ups; no attested non-loan Hindi equivalent is in everyday use."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

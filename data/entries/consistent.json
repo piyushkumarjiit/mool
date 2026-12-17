@@ -7,19 +7,21 @@
   "freq_rank": 3037,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "4EB4A4E260582886050BA6E8A8",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "891ca19ad6ec4dcf99ab40194540985029c9aaf38e2d6962058d40befdf9b54c",
+    "revision_id": "D4E85A2C50C1E5C661CDFE4741",
+    "revision_number": 2,
+    "parent_revision_id": "4EB4A4E260582886050BA6E8A8",
+    "content_sha256": "0f57d6d79a656048b711b821d5c1ec61f7dbd68b53ef6a5a86a4da57538dcccb",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:04:30.526Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/consistent",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,19 +54,19 @@
           "pos": "adjective",
           "english_gloss": "regular and dependable in behavior or quality",
           "formal_hindi": {
-            "devanagari": "निरंतर",
-            "transliteration_simple": "nirantar",
+            "devanagari": "नियमित",
+            "transliteration_simple": "niyamit",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "नियमित",
-              "transliteration_simple": "niyamit",
+              "devanagari": "स्थिर",
+              "transliteration_simple": "sthir",
               "gender": null
             },
             {
-              "devanagari": "स्थिर",
-              "transliteration_simple": "sthir",
+              "devanagari": "निरंतर",
+              "transliteration_simple": "nirantar",
               "gender": null
             }
           ],
@@ -72,9 +79,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसकी मेहनत हर दिन निरंतर रही।",
-            "hindi_transliteration_simple": "uski mehnat har din nirantar rahi.",
-            "english": "His effort remained consistent every day."
+            "hindi_devanagari": "वह विद्यार्थी अपने अध्ययन में नियमित है और प्रतिदिन समय पर पाठशाला जाता है।",
+            "hindi_transliteration_simple": "vah vidyarthi apne adhyayan mein niyamit hai aur pratidin samay par pathshala jata hai.",
+            "english": "That student is consistent in his studies and goes to school on time every day."
           },
           "usage_note": "Used for steady, reliable behavior or quality over time."
         },
@@ -136,9 +143,142 @@
           "usage_note": "Used for reasoning or a set of statements that does not contradict itself."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "4EB4A4E260582886050BA6E8A8",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "891ca19ad6ec4dcf99ab40194540985029c9aaf38e2d6962058d40befdf9b54c",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:04:30.526Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:consistent#s2,s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/consistent",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "consistent",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "regular and dependable in behavior or quality",
+            "formal_hindi": {
+              "devanagari": "निरंतर",
+              "transliteration_simple": "nirantar",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "नियमित",
+                "transliteration_simple": "niyamit",
+                "gender": null
+              },
+              {
+                "devanagari": "स्थिर",
+                "transliteration_simple": "sthir",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कंसिस्टेंट",
+                "roman": "consistent",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially about performance or results."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी मेहनत हर दिन निरंतर रही।",
+              "hindi_transliteration_simple": "uski mehnat har din nirantar rahi.",
+              "english": "His effort remained consistent every day."
+            },
+            "usage_note": "Used for steady, reliable behavior or quality over time."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "in agreement with something else; compatible",
+            "formal_hindi": {
+              "devanagari": "तर्कसंगत",
+              "transliteration_simple": "tarkasangat",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "संगत",
+                "transliteration_simple": "sangat",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कंसिस्टेंट",
+                "roman": "consistent",
+                "kind": "english_loan",
+                "note": "Often used in discussions of rules, data, or statements."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसका बयान पहले के तथ्यों से तर्कसंगत है।",
+              "hindi_transliteration_simple": "uska bayan pehle ke tathyon se tarkasangat hai.",
+              "english": "His statement is consistent with the earlier facts."
+            },
+            "usage_note": "Used when statements, facts, or actions agree with one another."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "logically coherent, with no contradiction",
+            "formal_hindi": {
+              "devanagari": "तार्किक",
+              "transliteration_simple": "tarkik",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "तर्कगम्य",
+                "transliteration_simple": "tarkagamy",
+                "gender": null
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "यह तर्क पूरी तरह तार्किक है।",
+              "hindi_transliteration_simple": "yah tark poori tarah tarkik hai.",
+              "english": "This argument is fully consistent."
+            },
+            "usage_note": "Used for reasoning or a set of statements that does not contradict itself."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
+  ]
 }

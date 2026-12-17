@@ -7,19 +7,21 @@
   "freq_rank": 4066,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "989060BE6DF09A7AC55220AF49",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "2206933db1ded3bf9bb469c5aef37606eddb2ba1c413820891f1e0781c3d8109",
+    "revision_id": "214CB856A6EB1C98656BC2A041",
+    "revision_number": 2,
+    "parent_revision_id": "989060BE6DF09A7AC55220AF49",
+    "content_sha256": "abb11c59eb06fd6126378a251af13827d2a878d1852f142ce370d2783761660f",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:43:56.212Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/complaint",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:complaint#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,15 +54,20 @@
           "pos": "noun",
           "english_gloss": "a statement expressing dissatisfaction or a problem one wants addressed",
           "formal_hindi": {
-            "devanagari": "शिकायत",
-            "transliteration_simple": "shikayat",
-            "gender": "f"
+            "devanagari": "उपालंभ",
+            "transliteration_simple": "upalambh",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "फरियाद",
-              "transliteration_simple": "fariyad",
-              "gender": "f"
+              "devanagari": "उलाहना",
+              "transliteration_simple": "ulahna",
+              "gender": "m"
+            },
+            {
+              "devanagari": "शिकवा",
+              "transliteration_simple": "shikwa",
+              "gender": "m"
             }
           ],
           "also_heard": [
@@ -59,12 +76,24 @@
               "roman": "complaint",
               "kind": "english_loan",
               "note": "Common in urban and customer-service contexts."
+            },
+            {
+              "devanagari": "शिकायत",
+              "roman": "shikayat",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan, the everyday word for a complaint"
+            },
+            {
+              "devanagari": "फरियाद",
+              "roman": "fariyad",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan, common in speech"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने दुकानदार से खराब सामान की शिकायत की।",
-            "hindi_transliteration_simple": "usne dukandar se kharab samaan ki shikayat ki.",
-            "english": "He complained to the shopkeeper about the defective goods."
+            "hindi_devanagari": "उपभोक्ता ने सेवा में हुई देरी के विषय में लिखित उपालंभ प्रस्तुत किया।",
+            "hindi_transliteration_simple": "upabhokta ne seva mein hui deri ke vishay mein likhit upalambh prastut kiya.",
+            "english": "The consumer submitted a written complaint regarding the delay in service."
           },
           "usage_note": "The standard everyday word for lodging a complaint or expressing dissatisfaction."
         },
@@ -74,15 +103,20 @@
           "pos": "noun",
           "english_gloss": "an illness or physical ailment",
           "formal_hindi": {
-            "devanagari": "बीमारी",
-            "transliteration_simple": "bimari",
-            "gender": "f"
+            "devanagari": "रोग",
+            "transliteration_simple": "rog",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "रोग",
-              "transliteration_simple": "rog",
-              "gender": "m"
+              "devanagari": "व्याधि",
+              "transliteration_simple": "vyadhi",
+              "gender": "f"
+            },
+            {
+              "devanagari": "बीमारी",
+              "transliteration_simple": "bimari",
+              "gender": "f"
             }
           ],
           "also_heard": [
@@ -94,16 +128,114 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "बुजुर्गों को अक्सर जोड़ों की बीमारी रहती है।",
-            "hindi_transliteration_simple": "buzurgon ko aksar jodon ki bimari rahti hai.",
-            "english": "Elderly people often suffer from joint ailments."
+            "hindi_devanagari": "वृद्ध चिकित्सक ने उसके उदर के रोग का निदान शीघ्र किया।",
+            "hindi_transliteration_simple": "vriddh chikitsak ne uske udar ke rog ka nidan shighra kiya.",
+            "english": "The elderly physician quickly diagnosed his abdominal ailment."
           },
           "usage_note": "Used for a medical complaint or ailment; बीमारी is the most natural everyday choice."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "989060BE6DF09A7AC55220AF49",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "2206933db1ded3bf9bb469c5aef37606eddb2ba1c413820891f1e0781c3d8109",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:43:56.212Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/complaint",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "complaint",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a statement expressing dissatisfaction or a problem one wants addressed",
+            "formal_hindi": {
+              "devanagari": "शिकायत",
+              "transliteration_simple": "shikayat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "फरियाद",
+                "transliteration_simple": "fariyad",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कंप्लेंट",
+                "roman": "complaint",
+                "kind": "english_loan",
+                "note": "Common in urban and customer-service contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने दुकानदार से खराब सामान की शिकायत की।",
+              "hindi_transliteration_simple": "usne dukandar se kharab samaan ki shikayat ki.",
+              "english": "He complained to the shopkeeper about the defective goods."
+            },
+            "usage_note": "The standard everyday word for lodging a complaint or expressing dissatisfaction."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "an illness or physical ailment",
+            "formal_hindi": {
+              "devanagari": "बीमारी",
+              "transliteration_simple": "bimari",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "रोग",
+                "transliteration_simple": "rog",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "आज़ार",
+                "roman": "aazar",
+                "kind": "everyday",
+                "note": "Older everyday word for an ailment, still understood."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बुजुर्गों को अक्सर जोड़ों की बीमारी रहती है।",
+              "hindi_transliteration_simple": "buzurgon ko aksar jodon ki bimari rahti hai.",
+              "english": "Elderly people often suffer from joint ailments."
+            },
+            "usage_note": "Used for a medical complaint or ailment; बीमारी is the most natural everyday choice."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

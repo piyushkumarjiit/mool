@@ -7,19 +7,21 @@
   "freq_rank": 301,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "E22007F478645D69ED14B1E1ED",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "6aa1c658381c1122b947e80e20bc59c7e2bceca0a0f30df2f88b74c47687c98c",
+    "revision_id": "CEEBF6D29EE39191E4023B3658",
+    "revision_number": 2,
+    "parent_revision_id": "E22007F478645D69ED14B1E1ED",
+    "content_sha256": "12b5b74efed65912bae6c4f904a48f86d6eeabf6735d76cc53c397b35afb98be",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:53:41.853Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/general",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -112,23 +119,159 @@
           "pos": "noun",
           "english_gloss": "a high-ranking military officer",
           "formal_hindi": {
-            "devanagari": "जनरल",
-            "transliteration_simple": "janaral",
+            "devanagari": "सेनापति",
+            "transliteration_simple": "senapati",
             "gender": "m"
           },
-          "alt_formal_hindi": [],
-          "also_heard": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "प्रधान सेनापति",
+              "transliteration_simple": "pradhan senapati",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "जनरल",
+              "roman": "janaral",
+              "kind": "english_loan",
+              "note": "English loan for the military rank"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "जनरल ने सैनिकों को संबोधित किया।",
-            "hindi_transliteration_simple": "janaral ne sainikon ko sambodhit kiya.",
-            "english": "The general addressed the soldiers."
+            "hindi_devanagari": "युद्ध से पूर्व सेनापति ने अपने सैनिकों को संबोधित किया।",
+            "hindi_transliteration_simple": "yuddh se poorv senapati ne apne sainikon ko sambodhit kiya.",
+            "english": "Before the war, the general addressed his soldiers."
           },
           "usage_note": "Established naturalized loanword for the military rank; the reference candidates like प्रमुख जनरल अधिकारी are specialized expansions and not the everyday noun."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "E22007F478645D69ED14B1E1ED",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "6aa1c658381c1122b947e80e20bc59c7e2bceca0a0f30df2f88b74c47687c98c",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:53:41.853Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/general",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "general",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "common to all or most people; not limited to a particular group or case",
+            "formal_hindi": {
+              "devanagari": "सामान्य",
+              "transliteration_simple": "samanya",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सार्वभौम",
+                "transliteration_simple": "sarvabhaum",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "जनरल",
+                "roman": "janaral",
+                "kind": "english_loan",
+                "note": "Common in spoken Hindi, especially in phrases like 'general knowledge'."
+              },
+              {
+                "devanagari": "आम",
+                "roman": "aam",
+                "kind": "everyday",
+                "note": "Everyday word for 'common' or 'ordinary'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह बात सामान्य ज्ञान का हिस्सा है।",
+              "hindi_transliteration_simple": "yah baat samanya gyan ka hissa hai.",
+              "english": "This matter is part of general knowledge."
+            },
+            "usage_note": "Use सामान्य for the everyday sense of 'common' or 'ordinary'; जनरल is widely heard in colloquial speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "covering a broad range; not specialized or restricted",
+            "formal_hindi": {
+              "devanagari": "व्यापक",
+              "transliteration_simple": "vyapak",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सामान्य",
+                "transliteration_simple": "samanya",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "जनरल",
+                "roman": "janaral",
+                "kind": "english_loan",
+                "note": "Frequent in labels such as 'general category' or 'general ward'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस पुस्तक में विषय का व्यापक परिचय दिया गया है।",
+              "hindi_transliteration_simple": "is pustak mein vishay ka vyapak parichay diya gaya hai.",
+              "english": "This book gives a broad introduction to the subject."
+            },
+            "usage_note": "व्यापक is the standard formal choice when 'general' means broad or wide-ranging."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a high-ranking military officer",
+            "formal_hindi": {
+              "devanagari": "जनरल",
+              "transliteration_simple": "janaral",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "जनरल ने सैनिकों को संबोधित किया।",
+              "hindi_transliteration_simple": "janaral ne sainikon ko sambodhit kiya.",
+              "english": "The general addressed the soldiers."
+            },
+            "usage_note": "Established naturalized loanword for the military rank; the reference candidates like प्रमुख जनरल अधिकारी are specialized expansions and not the everyday noun."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

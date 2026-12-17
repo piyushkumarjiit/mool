@@ -7,19 +7,21 @@
   "freq_rank": 2668,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "33522B8C489B3DC9E4A283CDEE",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "04bab2d53703b877049cd0e2ad5272cc31331dc434522283ffab7868723dd6d8",
+    "revision_id": "ECE3C8D0899859E2C5F022C9F7",
+    "revision_number": 2,
+    "parent_revision_id": "33522B8C489B3DC9E4A283CDEE",
+    "content_sha256": "9829f832bb15e721768eea6dd8e366d5087fe46dae47999f72601dd4e855bffa",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:58:10.436Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/dirty",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:dirty#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,40 +54,45 @@
           "pos": "adjective",
           "english_gloss": "covered with or containing dirt or grime; not clean",
           "formal_hindi": {
-            "devanagari": "गंदा",
-            "transliteration_simple": "ganda",
+            "devanagari": "मलिन",
+            "transliteration_simple": "malin",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अपरिष्कृत",
-              "transliteration_simple": "aparishkrit",
+              "devanagari": "अशुचि",
+              "transliteration_simple": "ashuchi",
               "gender": null
             },
             {
-              "devanagari": "अशुचि",
-              "transliteration_simple": "ashuchi",
+              "devanagari": "अस्वच्छ",
+              "transliteration_simple": "asvachchh",
+              "gender": null
+            },
+            {
+              "devanagari": "मैला",
+              "transliteration_simple": "maila",
               "gender": null
             }
           ],
           "also_heard": [
             {
-              "devanagari": "मैला",
-              "roman": "maila",
+              "devanagari": "गंदा",
+              "roman": "ganda",
               "kind": "everyday",
-              "note": "Very common spoken word for soiled or grimy things."
+              "note": "common everyday word for dirty"
             },
             {
               "devanagari": "डर्टी",
               "roman": "dirty",
               "kind": "english_loan",
-              "note": "Used informally in urban speech, often for clothes or slang."
+              "note": "English loan"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसके जूते बहुत गंदे हैं।",
-            "hindi_transliteration_simple": "uske joote bahut gande hain.",
-            "english": "His shoes are very dirty."
+            "hindi_devanagari": "वर्षा के बाद कीचड़ में खेलने से उसके वस्त्र मलिन हो गए।",
+            "hindi_transliteration_simple": "varsha ke baad keechad mein khelne se uske vastra malin ho gaye.",
+            "english": "After playing in the mud following the rain, his clothes became dirty."
           },
           "usage_note": "The everyday adjective for physically unclean things; गंदा is the natural spoken and written choice."
         },
@@ -144,9 +161,150 @@
           "usage_note": "For unfair or dishonest conduct, अनुचित is the standard formal choice; गंदा is common in colloquial phrases."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "33522B8C489B3DC9E4A283CDEE",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "04bab2d53703b877049cd0e2ad5272cc31331dc434522283ffab7868723dd6d8",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:58:10.436Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/dirty",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "dirty",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "covered with or containing dirt or grime; not clean",
+            "formal_hindi": {
+              "devanagari": "गंदा",
+              "transliteration_simple": "ganda",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अपरिष्कृत",
+                "transliteration_simple": "aparishkrit",
+                "gender": null
+              },
+              {
+                "devanagari": "अशुचि",
+                "transliteration_simple": "ashuchi",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मैला",
+                "roman": "maila",
+                "kind": "everyday",
+                "note": "Very common spoken word for soiled or grimy things."
+              },
+              {
+                "devanagari": "डर्टी",
+                "roman": "dirty",
+                "kind": "english_loan",
+                "note": "Used informally in urban speech, often for clothes or slang."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसके जूते बहुत गंदे हैं।",
+              "hindi_transliteration_simple": "uske joote bahut gande hain.",
+              "english": "His shoes are very dirty."
+            },
+            "usage_note": "The everyday adjective for physically unclean things; गंदा is the natural spoken and written choice."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "obscene or indecent, especially in a sexual way",
+            "formal_hindi": {
+              "devanagari": "अश्लील",
+              "transliteration_simple": "ashleel",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "गंदा",
+                "transliteration_simple": "ganda",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "भद्दा",
+                "roman": "bhadda",
+                "kind": "everyday",
+                "note": "Common spoken word for crude or vulgar language."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अश्लील चुटकुले सुनाए।",
+              "hindi_transliteration_simple": "usne ashleel chutkule sunaye.",
+              "english": "He told dirty jokes."
+            },
+            "usage_note": "Use अश्लील for obscene content; गंदा also works informally for vulgar talk."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "dishonest or unfair; violating accepted standards or rules",
+            "formal_hindi": {
+              "devanagari": "अनुचित",
+              "transliteration_simple": "anuchit",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बेईमान",
+                "transliteration_simple": "beimaan",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गंदा",
+                "roman": "ganda",
+                "kind": "everyday",
+                "note": "Used in phrases like गंदा खेल for unfair play."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह अनुचित खेल है।",
+              "hindi_transliteration_simple": "yah anuchit khel hai.",
+              "english": "This is dirty play."
+            },
+            "usage_note": "For unfair or dishonest conduct, अनुचित is the standard formal choice; गंदा is common in colloquial phrases."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

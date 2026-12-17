@@ -7,19 +7,21 @@
   "freq_rank": 3210,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "A11725EAE076F554C07BE4510A",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "a42155b5bde5b6ae80d7c2f2c33100edb71192d1e8947d5096b273bf8c71f609",
+    "revision_id": "B7395C8AC61580BF58EA065F03",
+    "revision_number": 2,
+    "parent_revision_id": "A11725EAE076F554C07BE4510A",
+    "content_sha256": "577df26340edd64608be678dd5fa9e76f4bef69e5449c02dbb1518b87165c4b2",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:07:07.502Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/alongside",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:alongside#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,14 @@
           "pos": "adverb",
           "english_gloss": "beside something, at its side",
           "formal_hindi": {
-            "devanagari": "पास",
-            "transliteration_simple": "paas",
+            "devanagari": "पार्श्व में",
+            "transliteration_simple": "paarshv mein",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "बगल में",
-              "transliteration_simple": "bagal mein",
+              "devanagari": "पास",
+              "transliteration_simple": "paas",
               "gender": null
             }
           ],
@@ -59,12 +71,18 @@
               "roman": "saath mein",
               "kind": "everyday",
               "note": "Common in everyday speech for being together or nearby."
+            },
+            {
+              "devanagari": "बगल में",
+              "roman": "bagal mein",
+              "kind": "everyday",
+              "note": "Perso-Arabic 'bagal'; everyday for 'beside'"
             }
           ],
           "example": {
-            "hindi_devanagari": "नाव किनारे के पास रुकी हुई थी।",
-            "hindi_transliteration_simple": "naav kinare ke paas ruki hui thi.",
-            "english": "The boat was stopped alongside the bank."
+            "hindi_devanagari": "वह नदी के पार्श्व में चलने लगा।",
+            "hindi_transliteration_simple": "vah nadi ke parshv mein chalne laga.",
+            "english": "He began to walk alongside the river."
           },
           "usage_note": "Used for physical proximity, especially beside a vehicle, boat, or road."
         },
@@ -94,9 +112,100 @@
           "usage_note": "Used when two people or things act together or at the same time."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "A11725EAE076F554C07BE4510A",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "a42155b5bde5b6ae80d7c2f2c33100edb71192d1e8947d5096b273bf8c71f609",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:07:07.502Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/alongside",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "alongside",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "beside something, at its side",
+            "formal_hindi": {
+              "devanagari": "पास",
+              "transliteration_simple": "paas",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बगल में",
+                "transliteration_simple": "bagal mein",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "साथ में",
+                "roman": "saath mein",
+                "kind": "everyday",
+                "note": "Common in everyday speech for being together or nearby."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "नाव किनारे के पास रुकी हुई थी।",
+              "hindi_transliteration_simple": "naav kinare ke paas ruki hui thi.",
+              "english": "The boat was stopped alongside the bank."
+            },
+            "usage_note": "Used for physical proximity, especially beside a vehicle, boat, or road."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "preposition",
+            "english_gloss": "together with or at the same time as",
+            "formal_hindi": {
+              "devanagari": "के साथ",
+              "transliteration_simple": "ke saath",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "साथ-साथ",
+                "transliteration_simple": "saath-saath",
+                "gender": null
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "उसने अपने भाई के साथ काम किया।",
+              "hindi_transliteration_simple": "usne apne bhai ke saath kaam kiya.",
+              "english": "He worked alongside his brother."
+            },
+            "usage_note": "Used when two people or things act together or at the same time."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

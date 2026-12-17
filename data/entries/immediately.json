@@ -7,19 +7,21 @@
   "freq_rank": 1082,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "BA88050073926AFC9E5EBC5938",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "197e095c1566154976ee80f33147518ca79a639426fd2cfbafe639d58ee5cda4",
+    "revision_id": "835BD2DE5EBD3F07649A3BBBE6",
+    "revision_number": 2,
+    "parent_revision_id": "BA88050073926AFC9E5EBC5938",
+    "content_sha256": "c9e01683f1d481e89bc5ff426c8cc7feb50f79231c1f10c485af28a2063b181f",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:29:19.732Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/immediately",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +92,14 @@
           "pos": "adverb",
           "english_gloss": "with nothing in between; directly adjacent in time or space",
           "formal_hindi": {
-            "devanagari": "ठीक",
-            "transliteration_simple": "thik",
+            "devanagari": "सटाकर",
+            "transliteration_simple": "satakar",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "सटाकर",
-              "transliteration_simple": "satakar",
+              "devanagari": "सटा",
+              "transliteration_simple": "sata",
               "gender": null
             }
           ],
@@ -102,19 +109,134 @@
               "roman": "bilkul",
               "kind": "everyday",
               "note": "Used in phrases like 'बिल्कुल पीछे' for 'immediately behind'."
+            },
+            {
+              "devanagari": "ठीक",
+              "roman": "thik",
+              "kind": "everyday",
+              "note": "means 'exactly/right', not 'immediately adjacent'"
             }
           ],
           "example": {
-            "hindi_devanagari": "दुकान ठीक मंदिर के सामने है।",
-            "hindi_transliteration_simple": "dukan thik mandir ke samne hai.",
-            "english": "The shop is immediately in front of the temple."
+            "hindi_devanagari": "उसने द्वार के पास सटाकर एक छोटा पौधा लगाया।",
+            "hindi_transliteration_simple": "usne dwar ke paas satakar ek chhota paudha lagaya.",
+            "english": "He planted a small plant right next to the door."
           },
           "usage_note": "In spatial or sequential senses, Hindi often uses 'ठीक' (exactly/right) or 'सटाकर' (close against) rather than a single adverb."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "BA88050073926AFC9E5EBC5938",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "197e095c1566154976ee80f33147518ca79a639426fd2cfbafe639d58ee5cda4",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:29:19.732Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/immediately",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "immediately",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "at once, without any delay",
+            "formal_hindi": {
+              "devanagari": "तुरंत",
+              "transliteration_simple": "turant",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अविलंब",
+                "transliteration_simple": "avilamb",
+                "gender": null
+              },
+              {
+                "devanagari": "फौरन",
+                "transliteration_simple": "phauran",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एकदम",
+                "roman": "ekdam",
+                "kind": "everyday",
+                "note": "Very common in spoken Hindi for 'right away'."
+              },
+              {
+                "devanagari": "इकदम",
+                "roman": "ikdam",
+                "kind": "everyday",
+                "note": "Colloquial variant of 'ekdam', often used in northern speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कृपया इस पत्र का उत्तर तुरंत भेजें।",
+              "hindi_transliteration_simple": "kripya is patra ka uttar turant bhejen.",
+              "english": "Please send the reply to this letter immediately."
+            },
+            "usage_note": "The most neutral and widely used formal adverb for 'without delay'; 'अविलंब' is slightly more literary or official."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "with nothing in between; directly adjacent in time or space",
+            "formal_hindi": {
+              "devanagari": "ठीक",
+              "transliteration_simple": "thik",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सटाकर",
+                "transliteration_simple": "satakar",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बिल्कुल",
+                "roman": "bilkul",
+                "kind": "everyday",
+                "note": "Used in phrases like 'बिल्कुल पीछे' for 'immediately behind'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दुकान ठीक मंदिर के सामने है।",
+              "hindi_transliteration_simple": "dukan thik mandir ke samne hai.",
+              "english": "The shop is immediately in front of the temple."
+            },
+            "usage_note": "In spatial or sequential senses, Hindi often uses 'ठीक' (exactly/right) or 'सटाकर' (close against) rather than a single adverb."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

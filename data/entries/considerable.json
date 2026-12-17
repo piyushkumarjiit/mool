@@ -7,19 +7,21 @@
   "freq_rank": 4575,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "3E2033B291E4FDEA30DD529720",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "5c751114be190f4c6efd3a99458de94ba26039ca9d4b203d634c3d565a6cafe8",
+    "revision_id": "84C88188A2FB9DAE0BEA30CBB2",
+    "revision_number": 2,
+    "parent_revision_id": "3E2033B291E4FDEA30DD529720",
+    "content_sha256": "db93daca1d127bf6a3f95e16ba194a0ac3907b0f7b4a648926d121b2338fcb6a",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:31:52.187Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/considerable",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +49,14 @@
           "pos": "adjective",
           "english_gloss": "large in amount, size, or degree",
           "formal_hindi": {
-            "devanagari": "काफ़ी",
-            "transliteration_simple": "kaafi",
+            "devanagari": "अधिक",
+            "transliteration_simple": "adhik",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अधिक",
-              "transliteration_simple": "adhik",
+              "devanagari": "विशेष",
+              "transliteration_simple": "vishesh",
               "gender": null
             },
             {
@@ -67,9 +74,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने काफ़ी समय तक प्रतीक्षा की।",
-            "hindi_transliteration_simple": "usne kaafi samay tak pratiksha ki.",
-            "english": "He waited for a considerable amount of time."
+            "hindi_devanagari": "इस कार्य में अधिक धन और समय लगेगा।",
+            "hindi_transliteration_simple": "is kary mein adhik dhan aur samay lagega.",
+            "english": "This task will require a considerable amount of money and time."
           },
           "usage_note": "Used before nouns to indicate a notably large quantity or degree."
         },
@@ -106,9 +113,112 @@
           "usage_note": "Used when something is notable enough to matter or be considered."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "3E2033B291E4FDEA30DD529720",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "5c751114be190f4c6efd3a99458de94ba26039ca9d4b203d634c3d565a6cafe8",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:31:52.187Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/considerable",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "considerable",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "large in amount, size, or degree",
+            "formal_hindi": {
+              "devanagari": "काफ़ी",
+              "transliteration_simple": "kaafi",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अधिक",
+                "transliteration_simple": "adhik",
+                "gender": null
+              },
+              {
+                "devanagari": "बड़ा",
+                "transliteration_simple": "bada",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "खासा",
+                "roman": "khaasa",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi for a sizable amount."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने काफ़ी समय तक प्रतीक्षा की।",
+              "hindi_transliteration_simple": "usne kaafi samay tak pratiksha ki.",
+              "english": "He waited for a considerable amount of time."
+            },
+            "usage_note": "Used before nouns to indicate a notably large quantity or degree."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "significant or worth taking into account",
+            "formal_hindi": {
+              "devanagari": "महत्वपूर्ण",
+              "transliteration_simple": "mahatvapurn",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "उल्लेखनीय",
+                "transliteration_simple": "ullekhaniya",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "खास",
+                "roman": "khaas",
+                "kind": "everyday",
+                "note": "Everyday spoken word for something notable."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह एक महत्वपूर्ण सुधार है।",
+              "hindi_transliteration_simple": "yah ek mahatvapurn sudhar hai.",
+              "english": "This is a considerable improvement."
+            },
+            "usage_note": "Used when something is notable enough to matter or be considered."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

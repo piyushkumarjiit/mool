@@ -7,19 +7,21 @@
   "freq_rank": 1502,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "2C98E65B92511A502682687DFC",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "ddd500dacfc5782040359a5394af1bd9392e32d07119dba5d0c6a36e9582b11b",
+    "revision_id": "1A7FC2082FC205D55601CF51F3",
+    "revision_number": 2,
+    "parent_revision_id": "2C98E65B92511A502682687DFC",
+    "content_sha256": "a5c40de7fb305e6c5a6dfd915669a82d8ac90a1994517ca0054bf45ba3968b56",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:32:09.685Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:traditional#s1",
+        "source_ref": "iitb-hwn:traditional#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/traditional",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,11 +86,16 @@
           "pos": "adjective",
           "english_gloss": "old-fashioned or following long-established ways",
           "formal_hindi": {
-            "devanagari": "पुराने ढंग का",
-            "transliteration_simple": "purane dhang ka",
+            "devanagari": "परम्परागत",
+            "transliteration_simple": "paramparagat",
             "gender": null
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "पारंपरिक",
+              "transliteration_simple": "paramparik",
+              "gender": null
+            },
             {
               "devanagari": "रूढ़िवादी",
               "transliteration_simple": "rudhivadi",
@@ -96,19 +108,128 @@
               "roman": "purane khayalon wala",
               "kind": "everyday",
               "note": "Spoken phrasing for someone set in old ways."
+            },
+            {
+              "devanagari": "पुराने ढंग का",
+              "roman": "purane dhang ka",
+              "kind": "everyday",
+              "note": "descriptive phrase for old-fashioned"
             }
           ],
           "example": {
-            "hindi_devanagari": "वह पुराने ढंग का व्यक्ति है और बदलाव पसंद नहीं करता।",
-            "hindi_transliteration_simple": "vah purane dhang ka vyakti hai aur badlav pasand nahin karta.",
-            "english": "He is a traditional person and does not like change."
+            "hindi_devanagari": "हमारे गाँव में परम्परागत ढंग से खेती की जाती है।",
+            "hindi_transliteration_simple": "hamare gaanv mein paramparagat dhang se kheti ki jaati hai.",
+            "english": "In our village, farming is done in the traditional manner."
           },
           "usage_note": "Used when describing a person or habit as conservative or old-fashioned."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "2C98E65B92511A502682687DFC",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "ddd500dacfc5782040359a5394af1bd9392e32d07119dba5d0c6a36e9582b11b",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:32:09.685Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:traditional#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/traditional",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "traditional",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "relating to or handed down from tradition",
+            "formal_hindi": {
+              "devanagari": "पारंपरिक",
+              "transliteration_simple": "paramparik",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "परंपरागत",
+                "transliteration_simple": "paramparagat",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ट्रेडिशनल",
+                "roman": "traditional",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for styles and events."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उनके घर में पारंपरिक भोजन बनता है।",
+              "hindi_transliteration_simple": "unke ghar mein paramparik bhojan banta hai.",
+              "english": "Traditional food is cooked in their home."
+            },
+            "usage_note": "The standard formal adjective for customs, food, dress, and styles."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "old-fashioned or following long-established ways",
+            "formal_hindi": {
+              "devanagari": "पुराने ढंग का",
+              "transliteration_simple": "purane dhang ka",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "रूढ़िवादी",
+                "transliteration_simple": "rudhivadi",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पुराने खयालों वाला",
+                "roman": "purane khayalon wala",
+                "kind": "everyday",
+                "note": "Spoken phrasing for someone set in old ways."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह पुराने ढंग का व्यक्ति है और बदलाव पसंद नहीं करता।",
+              "hindi_transliteration_simple": "vah purane dhang ka vyakti hai aur badlav pasand nahin karta.",
+              "english": "He is a traditional person and does not like change."
+            },
+            "usage_note": "Used when describing a person or habit as conservative or old-fashioned."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

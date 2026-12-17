@@ -7,19 +7,21 @@
   "freq_rank": 627,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "10B2989D9361588B47658251BF",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "3be4441a8a62c40cf2e930c21ebbe40b84cfd3eb14b74e5c50e6fad49e83fb32",
+    "revision_id": "820362E70AFF16706C92CEF925",
+    "revision_number": 2,
+    "parent_revision_id": "10B2989D9361588B47658251BF",
+    "content_sha256": "121fa119cb8117994cd6526cc09136c224a68d23a4338d08e16cc5640af8aca6",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:47:07.663Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/online",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:online#s1,s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,16 +54,29 @@
           "pos": "adjective",
           "english_gloss": "connected to the internet or a communications network",
           "formal_hindi": {
-            "devanagari": "ऑनलाइन",
-            "transliteration_simple": "online",
+            "devanagari": "अधिजालम्",
+            "transliteration_simple": "adhijaalam",
             "gender": null
           },
-          "alt_formal_hindi": [],
-          "also_heard": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लब्धसम्पर्क",
+              "transliteration_simple": "labdhasampark",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऑनलाइन",
+              "roman": "online",
+              "kind": "english_loan",
+              "note": "English loan used in everyday speech"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "मेरा संगणक अब ऑनलाइन है।",
-            "hindi_transliteration_simple": "mera sanganak ab online hai.",
-            "english": "My computer is online now."
+            "hindi_devanagari": "अस्माकं विद्यालयस्य सर्वे गणकयन्त्राणि अधिजालम् अभवन्।",
+            "hindi_transliteration_simple": "asmakam vidyalayasya sarve ganakayantrani adhijalam abhavan.",
+            "english": "All the computers of our school became connected to the network."
           },
           "usage_note": "Naturalized loanword; standard in everyday and formal Hindi for network connectivity."
         },
@@ -61,23 +86,108 @@
           "pos": "adjective",
           "english_gloss": "available or delivered over the internet",
           "formal_hindi": {
-            "devanagari": "ऑनलाइन",
-            "transliteration_simple": "online",
+            "devanagari": "अधिजालम्",
+            "transliteration_simple": "adhijaalam",
             "gender": null
           },
-          "alt_formal_hindi": [],
-          "also_heard": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "लब्धसम्पर्क",
+              "transliteration_simple": "labdhasampark",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "ऑनलाइन",
+              "roman": "online",
+              "kind": "english_loan",
+              "note": "English loan used in everyday speech"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "यह पुस्तक ऑनलाइन उपलब्ध है।",
-            "hindi_transliteration_simple": "yah pustak online uplabdh hai.",
-            "english": "This book is available online."
+            "hindi_devanagari": "अधिजालम् पुस्तकालयः विद्यार्थिभ्यः पुस्तकानि प्रददाति।",
+            "hindi_transliteration_simple": "adhijalam pustakalayah vidyarthibhyah pustakani pradadati.",
+            "english": "The online library delivers books to the students."
           },
           "usage_note": "Same naturalized loanword used for internet-delivered services and content."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "10B2989D9361588B47658251BF",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "3be4441a8a62c40cf2e930c21ebbe40b84cfd3eb14b74e5c50e6fad49e83fb32",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:47:07.663Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/online",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "online",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "connected to the internet or a communications network",
+            "formal_hindi": {
+              "devanagari": "ऑनलाइन",
+              "transliteration_simple": "online",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "मेरा संगणक अब ऑनलाइन है।",
+              "hindi_transliteration_simple": "mera sanganak ab online hai.",
+              "english": "My computer is online now."
+            },
+            "usage_note": "Naturalized loanword; standard in everyday and formal Hindi for network connectivity."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "available or delivered over the internet",
+            "formal_hindi": {
+              "devanagari": "ऑनलाइन",
+              "transliteration_simple": "online",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "यह पुस्तक ऑनलाइन उपलब्ध है।",
+              "hindi_transliteration_simple": "yah pustak online uplabdh hai.",
+              "english": "This book is available online."
+            },
+            "usage_note": "Same naturalized loanword used for internet-delivered services and content."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

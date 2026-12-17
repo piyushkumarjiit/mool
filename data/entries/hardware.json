@@ -7,19 +7,21 @@
   "freq_rank": 4225,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "CFFFD3DB139B4FF573C4ED7852",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "45554e22c393e0e6b4814020048624973b5497cee1c33ec5648ae82c7cd6e731",
+    "revision_id": "2C4E361090EBF20A80CED671FA",
+    "revision_number": 2,
+    "parent_revision_id": "CFFFD3DB139B4FF573C4ED7852",
+    "content_sha256": "0e08682a8a7c5d638a3c9fd871304ebc78da19476051c8670821bb4b1104c007",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:25:48.347Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:hardware#s1",
+        "source_ref": "iitb-hwn:hardware#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/hardware",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -72,11 +79,16 @@
           "pos": "noun",
           "english_gloss": "tools, fasteners, and metal fittings sold for construction and repair work",
           "formal_hindi": {
-            "devanagari": "लोहे का सामान",
-            "transliteration_simple": "lohe ka saamaan",
+            "devanagari": "लोखंड",
+            "transliteration_simple": "lokhand",
             "gender": "m"
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "लोहे का सामान",
+              "transliteration_simple": "lohe ka saamaan",
+              "gender": "m"
+            },
             {
               "devanagari": "औजार",
               "transliteration_simple": "aujaar",
@@ -92,16 +104,112 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "दुकानदार ने मरम्मत के लिए लोहे का सामान दिया।",
-            "hindi_transliteration_simple": "dukandaar ne marmmat ke liye lohe ka saamaan diya.",
-            "english": "The shopkeeper gave iron fittings for the repair work."
+            "hindi_devanagari": "निर्माण और मरम्मत के कार्य के लिए दुकान से लोखंड खरीदना पड़ता है।",
+            "hindi_transliteration_simple": "nirman aur marmmat ke kary ke liye dukan se lokhand kharidna padta hai.",
+            "english": "For construction and repair work, one has to buy hardware from the shop."
           },
           "usage_note": "In everyday Hindi this sense is usually expressed as लोहे का सामान or औजार; the English loanword is common in shop names."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "CFFFD3DB139B4FF573C4ED7852",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "45554e22c393e0e6b4814020048624973b5497cee1c33ec5648ae82c7cd6e731",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:25:48.347Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:hardware#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/hardware",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "hardware",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the physical parts of a computer, such as the motherboard, drives, and expansion cards",
+            "formal_hindi": {
+              "devanagari": "हार्डवेयर",
+              "transliteration_simple": "hardware",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "कंप्यूटर हार्डवेयर",
+                "transliteration_simple": "computer hardware",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "इस कंप्यूटर का हार्डवेयर पुराना हो गया है।",
+              "hindi_transliteration_simple": "is computer ka hardware purana ho gaya hai.",
+              "english": "The hardware of this computer has become outdated."
+            },
+            "usage_note": "Established naturalized loanword used for computer hardware; the fuller form कंप्यूटर हार्डवेयर is also common when clarity is needed."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "tools, fasteners, and metal fittings sold for construction and repair work",
+            "formal_hindi": {
+              "devanagari": "लोहे का सामान",
+              "transliteration_simple": "lohe ka saamaan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "औजार",
+                "transliteration_simple": "aujaar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "हार्डवेयर",
+                "roman": "hardware",
+                "kind": "english_loan",
+                "note": "Commonly used for a hardware shop or its stock."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दुकानदार ने मरम्मत के लिए लोहे का सामान दिया।",
+              "hindi_transliteration_simple": "dukandaar ne marmmat ke liye lohe ka saamaan diya.",
+              "english": "The shopkeeper gave iron fittings for the repair work."
+            },
+            "usage_note": "In everyday Hindi this sense is usually expressed as लोहे का सामान or औजार; the English loanword is common in shop names."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

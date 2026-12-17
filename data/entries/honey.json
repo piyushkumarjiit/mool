@@ -7,19 +7,21 @@
   "freq_rank": 3740,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "FC45630138534FE375504D35C8",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "9835bc88278651e5a6bcce9881ff943a65eea40e6bd8c30cbdbb9faefca82c74",
+    "revision_id": "BE5D1A3AE4F871E3579B454BAA",
+    "revision_number": 2,
+    "parent_revision_id": "FC45630138534FE375504D35C8",
+    "content_sha256": "0bf691580d3b1be47ffb56f1bd527974f29f0c146e3ded2330cc24c337756016",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:16:01.757Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/honey",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:honey#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,22 +54,22 @@
           "pos": "noun",
           "english_gloss": "a sweet, thick, golden liquid made by bees from flower nectar and eaten as food",
           "formal_hindi": {
-            "devanagari": "शहद",
-            "transliteration_simple": "shahad",
+            "devanagari": "मधु",
+            "transliteration_simple": "madhu",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "मधु",
-              "transliteration_simple": "madhu",
+              "devanagari": "शहद",
+              "transliteration_simple": "shahad",
               "gender": "m"
             }
           ],
           "also_heard": [],
           "example": {
-            "hindi_devanagari": "सुबह खाली पेट एक चम्मच शहद लेना अच्छा माना जाता है।",
-            "hindi_transliteration_simple": "subah khali pet ek chammach shahad lena achha mana jata hai.",
-            "english": "Taking a spoonful of honey on an empty stomach in the morning is considered good."
+            "hindi_devanagari": "मधुमक्खियाँ फूलों के रस से मधु बनाती हैं।",
+            "hindi_transliteration_simple": "madhumakkhiyaan phoolon ke ras se madhu banati hain.",
+            "english": "Honeybees make honey from the nectar of flowers."
           },
           "usage_note": "शहद is the ordinary everyday word; मधु is the more literary or formal variant and also appears in compounds."
         },
@@ -94,9 +106,100 @@
           "usage_note": "In English 'honey' is used as an affectionate address; Hindi uses terms like प्रिय or प्यारा rather than a food word."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "FC45630138534FE375504D35C8",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "9835bc88278651e5a6bcce9881ff943a65eea40e6bd8c30cbdbb9faefca82c74",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:16:01.757Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/honey",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "honey",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a sweet, thick, golden liquid made by bees from flower nectar and eaten as food",
+            "formal_hindi": {
+              "devanagari": "शहद",
+              "transliteration_simple": "shahad",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मधु",
+                "transliteration_simple": "madhu",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "सुबह खाली पेट एक चम्मच शहद लेना अच्छा माना जाता है।",
+              "hindi_transliteration_simple": "subah khali pet ek chammach shahad lena achha mana jata hai.",
+              "english": "Taking a spoonful of honey on an empty stomach in the morning is considered good."
+            },
+            "usage_note": "शहद is the ordinary everyday word; मधु is the more literary or formal variant and also appears in compounds."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a term of endearment for a loved one",
+            "formal_hindi": {
+              "devanagari": "प्रिय",
+              "transliteration_simple": "priya",
+              "gender": "mf"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्यारा",
+                "transliteration_simple": "pyara",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "जान",
+                "roman": "jaan",
+                "kind": "everyday",
+                "note": "Very common affectionate address in spoken Hindi."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपनी बेटी को प्रिय कहकर बुलाया।",
+              "hindi_transliteration_simple": "usne apni beti ko priya kahkar bulaya.",
+              "english": "She called her daughter by the affectionate term 'priya'."
+            },
+            "usage_note": "In English 'honey' is used as an affectionate address; Hindi uses terms like प्रिय or प्यारा rather than a food word."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

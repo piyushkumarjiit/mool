@@ -7,19 +7,21 @@
   "freq_rank": 4025,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "DAA6ABC0643F7FA3556C5343BE",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "82d6104a4c1cd940f955514ddf1d7bdabae4788c740cc092c175d314f0ce6946",
+    "revision_id": "901130BA9BD69CDFAD3215FBF8",
+    "revision_number": 2,
+    "parent_revision_id": "DAA6ABC0643F7FA3556C5343BE",
+    "content_sha256": "e14f82c911a7f9bfc7bb72d4f97c92f278f2d865cdc04aea7039bdf172fac1a6",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:21:36.298Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/precious",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -84,14 +91,19 @@
           "pos": "adjective",
           "english_gloss": "deeply loved or cherished",
           "formal_hindi": {
-            "devanagari": "प्यारा",
-            "transliteration_simple": "pyara",
+            "devanagari": "प्रिय",
+            "transliteration_simple": "priya",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "प्रिय",
-              "transliteration_simple": "priya",
+              "devanagari": "प्यारा",
+              "transliteration_simple": "pyara",
+              "gender": null
+            },
+            {
+              "devanagari": "चहेता",
+              "transliteration_simple": "chehta",
               "gender": null
             }
           ],
@@ -100,20 +112,128 @@
               "devanagari": "अनमोल",
               "roman": "anmol",
               "kind": "everyday",
-              "note": "Often used for a beloved person or memory."
+              "note": "everyday word for priceless; also used for 'dear' loosely"
             }
           ],
           "example": {
-            "hindi_devanagari": "मेरी प्यारी बेटी मेरे लिए सबसे अनमोल है।",
-            "hindi_transliteration_simple": "meri pyari beti mere liye sabse anmol hai.",
-            "english": "My precious daughter is the most cherished person to me."
+            "hindi_devanagari": "यह पुस्तक मेरे लिए अत्यंत प्रिय है।",
+            "hindi_transliteration_simple": "yah pustak mere liye atyant priy hai.",
+            "english": "This book is extremely dear to me."
           },
           "usage_note": "Used for people or memories held dear; प्यारा is the natural everyday formal choice."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "DAA6ABC0643F7FA3556C5343BE",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "82d6104a4c1cd940f955514ddf1d7bdabae4788c740cc092c175d314f0ce6946",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:21:36.298Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:precious#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/precious",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "precious",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "of high value or worth; very valuable",
+            "formal_hindi": {
+              "devanagari": "मूल्यवान",
+              "transliteration_simple": "mulyavaan",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बहुमूल्य",
+                "transliteration_simple": "bahumulya",
+                "gender": null
+              },
+              {
+                "devanagari": "क़ीमती",
+                "transliteration_simple": "qimati",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अनमोल",
+                "roman": "anmol",
+                "kind": "everyday",
+                "note": "Very common in speech for something priceless or irreplaceable."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह मूल्यवान हार पीढ़ियों से हमारे परिवार में है।",
+              "hindi_transliteration_simple": "yah mulyavaan haar peedhiyon se hamare parivaar mein hai.",
+              "english": "This precious necklace has been in our family for generations."
+            },
+            "usage_note": "Standard formal adjective for valuable objects, time, or relationships."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "deeply loved or cherished",
+            "formal_hindi": {
+              "devanagari": "प्यारा",
+              "transliteration_simple": "pyara",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रिय",
+                "transliteration_simple": "priya",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अनमोल",
+                "roman": "anmol",
+                "kind": "everyday",
+                "note": "Often used for a beloved person or memory."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मेरी प्यारी बेटी मेरे लिए सबसे अनमोल है।",
+              "hindi_transliteration_simple": "meri pyari beti mere liye sabse anmol hai.",
+              "english": "My precious daughter is the most cherished person to me."
+            },
+            "usage_note": "Used for people or memories held dear; प्यारा is the natural everyday formal choice."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

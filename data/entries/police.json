@@ -7,19 +7,21 @@
   "freq_rank": 445,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "10DD8AD3345273A7666A379F44",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "5f8509cfc79e4b751489a3c6c41cb36aa4a57efa2b26facc9953206707a702f7",
+    "revision_id": "2CDCBBA1C4FA2D64C44C17B6A3",
+    "revision_number": 2,
+    "parent_revision_id": "10DD8AD3345273A7666A379F44",
+    "content_sha256": "465234229714d3e8a428062a83bcea3839d4d1b8fb528689f3384a42c4b03cd1",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:55:59.201Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/police",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +49,14 @@
           "pos": "noun",
           "english_gloss": "the civil force of a state or city that maintains public order and enforces the law",
           "formal_hindi": {
-            "devanagari": "पुलिस",
-            "transliteration_simple": "pulis",
-            "gender": "f"
+            "devanagari": "आरक्षी बल",
+            "transliteration_simple": "aarakshi bal",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "आरक्षी बल",
-              "transliteration_simple": "aarakshi bal",
+              "devanagari": "पुलिस बल",
+              "transliteration_simple": "pulis bal",
               "gender": "m"
             }
           ],
@@ -59,19 +66,91 @@
               "roman": "puliswala",
               "kind": "everyday",
               "note": "Colloquial term for a police officer, not the institution."
+            },
+            {
+              "devanagari": "पुलिस",
+              "roman": "pulis",
+              "kind": "english_loan",
+              "note": "English loanword; everyday word for the police force"
             }
           ],
           "example": {
-            "hindi_devanagari": "पुलिस ने चोरी के मामले की जाँच शुरू कर दी है।",
-            "hindi_transliteration_simple": "pulis ne chori ke maamle ki jaanch shuru kar di hai.",
-            "english": "The police have started investigating the theft case."
+            "hindi_devanagari": "नगर की शांति और व्यवस्था बनाए रखने का दायित्व आरक्षी बल पर है।",
+            "hindi_transliteration_simple": "nagar ki shanti aur vyavastha banaye rakhne ka dayitva aarakshi bal par hai.",
+            "english": "The responsibility of maintaining peace and order in the city rests with the police force."
           },
           "usage_note": "The naturalized loanword पुलिस is the standard everyday and formal term for the police institution in Hindi; आरक्षी बल is a more formal alternative."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "10DD8AD3345273A7666A379F44",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "5f8509cfc79e4b751489a3c6c41cb36aa4a57efa2b26facc9953206707a702f7",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:55:59.201Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/police",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "police",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the civil force of a state or city that maintains public order and enforces the law",
+            "formal_hindi": {
+              "devanagari": "पुलिस",
+              "transliteration_simple": "pulis",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आरक्षी बल",
+                "transliteration_simple": "aarakshi bal",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "पुलिसवाला",
+                "roman": "puliswala",
+                "kind": "everyday",
+                "note": "Colloquial term for a police officer, not the institution."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पुलिस ने चोरी के मामले की जाँच शुरू कर दी है।",
+              "hindi_transliteration_simple": "pulis ne chori ke maamle ki jaanch shuru kar di hai.",
+              "english": "The police have started investigating the theft case."
+            },
+            "usage_note": "The naturalized loanword पुलिस is the standard everyday and formal term for the police institution in Hindi; आरक्षी बल is a more formal alternative."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 2749,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "3A42862C1D6D03080CBE1C090F",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "651ab25254853d5509cf75cd24f5787c3e88fad06b7a646721f928175d7cb26e",
+    "revision_id": "00E6CDB677AA2ED55247300E4A",
+    "revision_number": 2,
+    "parent_revision_id": "3A42862C1D6D03080CBE1C090F",
+    "content_sha256": "cb1c41eea1dd91563cbdae4d3fcc1b851529bc615d6965536508bcf59ae6785a",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:59:33.493Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/significantly",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:significantly#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,8 +54,8 @@
           "pos": "adverb",
           "english_gloss": "to a noticeably large extent; considerably",
           "formal_hindi": {
-            "devanagari": "काफ़ी",
-            "transliteration_simple": "kaafi",
+            "devanagari": "पर्याप्त",
+            "transliteration_simple": "paryapt",
             "gender": null
           },
           "alt_formal_hindi": [
@@ -53,8 +65,8 @@
               "gender": null
             },
             {
-              "devanagari": "पर्याप्त",
-              "transliteration_simple": "paryapt",
+              "devanagari": "काफ़ी",
+              "transliteration_simple": "kaafi",
               "gender": null
             }
           ],
@@ -73,9 +85,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "इस वर्ष बिक्री काफ़ी बढ़ी है।",
-            "hindi_transliteration_simple": "is varsh bikri kaafi badhi hai.",
-            "english": "Sales have increased significantly this year."
+            "hindi_devanagari": "इस वर्ष कृषि उत्पादन में पर्याप्त वृद्धि हुई है।",
+            "hindi_transliteration_simple": "is varsh krishi utpadan mein paryapt vriddhi hui hai.",
+            "english": "This year there has been a significantly large increase in agricultural production."
           },
           "usage_note": "Used before adjectives or verbs to indicate a large, noticeable degree; काफ़ी is the most natural formal choice."
         },
@@ -85,11 +97,16 @@
           "pos": "adverb",
           "english_gloss": "in a way that is important or meaningful",
           "formal_hindi": {
-            "devanagari": "महत्वपूर्ण ढंग से",
-            "transliteration_simple": "mahatvapurn dhang se",
+            "devanagari": "सार्थक रूप से",
+            "transliteration_simple": "saarthak roop se",
             "gender": null
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "महत्वपूर्ण ढंग से",
+              "transliteration_simple": "mahatvapurn dhang se",
+              "gender": null
+            },
             {
               "devanagari": "अर्थपूर्ण रूप से",
               "transliteration_simple": "arthapurn roop se",
@@ -105,16 +122,125 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उनके निर्णय ने परियोजना को महत्वपूर्ण ढंग से प्रभावित किया।",
-            "hindi_transliteration_simple": "unke nirnay ne pariyojana ko mahatvapurn dhang se prabhavit kiya.",
-            "english": "Their decision significantly affected the project."
+            "hindi_devanagari": "उनके निर्णय ने संस्था की दिशा को सार्थक रूप से बदल दिया।",
+            "hindi_transliteration_simple": "unke nirnay ne sanstha ki disha ko sarthak roop se badal diya.",
+            "english": "Their decision changed the direction of the institution in a meaningful way."
           },
           "usage_note": "Used when emphasizing importance or meaningful impact rather than mere quantity."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "3A42862C1D6D03080CBE1C090F",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "651ab25254853d5509cf75cd24f5787c3e88fad06b7a646721f928175d7cb26e",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:59:33.493Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/significantly",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "significantly",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "to a noticeably large extent; considerably",
+            "formal_hindi": {
+              "devanagari": "काफ़ी",
+              "transliteration_simple": "kaafi",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "उल्लेखनीय रूप से",
+                "transliteration_simple": "ullekhaniya roop se",
+                "gender": null
+              },
+              {
+                "devanagari": "पर्याप्त",
+                "transliteration_simple": "paryapt",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सिग्निफिकेंटली",
+                "roman": "significantly",
+                "kind": "english_loan",
+                "note": "Common in urban speech and media."
+              },
+              {
+                "devanagari": "बहुत ज़्यादा",
+                "roman": "bahut zyada",
+                "kind": "everyday",
+                "note": "Everyday spoken equivalent for a large extent."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस वर्ष बिक्री काफ़ी बढ़ी है।",
+              "hindi_transliteration_simple": "is varsh bikri kaafi badhi hai.",
+              "english": "Sales have increased significantly this year."
+            },
+            "usage_note": "Used before adjectives or verbs to indicate a large, noticeable degree; काफ़ी is the most natural formal choice."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "in a way that is important or meaningful",
+            "formal_hindi": {
+              "devanagari": "महत्वपूर्ण ढंग से",
+              "transliteration_simple": "mahatvapurn dhang se",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अर्थपूर्ण रूप से",
+                "transliteration_simple": "arthapurn roop se",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सिग्निफिकेंटली",
+                "roman": "significantly",
+                "kind": "english_loan",
+                "note": "Used in formal and media contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उनके निर्णय ने परियोजना को महत्वपूर्ण ढंग से प्रभावित किया।",
+              "hindi_transliteration_simple": "unke nirnay ne pariyojana ko mahatvapurn dhang se prabhavit kiya.",
+              "english": "Their decision significantly affected the project."
+            },
+            "usage_note": "Used when emphasizing importance or meaningful impact rather than mere quantity."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

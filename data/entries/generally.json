@@ -7,19 +7,21 @@
   "freq_rank": 1147,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "0448A68742599B1F59FCA41FB5",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "aba17304896f15c042a14f34354f74f96161275710743f7ef4da2ff426d75783",
+    "revision_id": "E8C3DB78E7BA8DAEAE4536FC58",
+    "revision_number": 2,
+    "parent_revision_id": "0448A68742599B1F59FCA41FB5",
+    "content_sha256": "05a3e68c7676d2c0a9a2ea7d9f84afdc0b37bb27eefa48156c26c09423c2a472",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:29:25.223Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/generally",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,14 +81,14 @@
           "pos": "adverb",
           "english_gloss": "without reference to specific details; broadly",
           "formal_hindi": {
-            "devanagari": "मोटे तौर पर",
-            "transliteration_simple": "mote taur par",
+            "devanagari": "व्यापक रूप से",
+            "transliteration_simple": "vyapak roop se",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "व्यापक रूप से",
-              "transliteration_simple": "vyapak roop se",
+              "devanagari": "सामान्य रूप से",
+              "transliteration_simple": "samanya roop se",
               "gender": null
             }
           ],
@@ -91,19 +98,123 @@
               "roman": "sadharan taur par",
               "kind": "everyday",
               "note": "Everyday spoken phrase meaning 'broadly speaking'."
+            },
+            {
+              "devanagari": "मोटे तौर पर",
+              "roman": "mote taur par",
+              "kind": "everyday",
+              "note": "Perso-Arabic 'taur' phrase; everyday for 'broadly'"
             }
           ],
           "example": {
-            "hindi_devanagari": "मोटे तौर पर यह योजना सफल रही।",
-            "hindi_transliteration_simple": "mote taur par yah yojana safal rahi.",
-            "english": "Broadly speaking, this plan was successful."
+            "hindi_devanagari": "इस विषय पर व्यापक रूप से विचार किया गया है।",
+            "hindi_transliteration_simple": "is vishay par vyapak roop se vichar kiya gaya hai.",
+            "english": "This subject has been considered broadly."
           },
           "usage_note": "Used when speaking in broad terms rather than exact detail."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "0448A68742599B1F59FCA41FB5",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "aba17304896f15c042a14f34354f74f96161275710743f7ef4da2ff426d75783",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:29:25.223Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/generally",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "generally",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "usually; in most cases",
+            "formal_hindi": {
+              "devanagari": "सामान्यतः",
+              "transliteration_simple": "samanyatah",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आमतौर पर",
+                "transliteration_simple": "aamtaur par",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "आम तौर से",
+                "roman": "aam taur se",
+                "kind": "everyday",
+                "note": "Common in spoken Hindi for 'usually'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "सामान्यतः वह सुबह जल्दी उठता है।",
+              "hindi_transliteration_simple": "samanyatah vah subah jaldi uthta hai.",
+              "english": "He generally gets up early in the morning."
+            },
+            "usage_note": "Standard formal adverb for 'usually' or 'in most cases'."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "without reference to specific details; broadly",
+            "formal_hindi": {
+              "devanagari": "मोटे तौर पर",
+              "transliteration_simple": "mote taur par",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "व्यापक रूप से",
+                "transliteration_simple": "vyapak roop se",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "साधारण तौर पर",
+                "roman": "sadharan taur par",
+                "kind": "everyday",
+                "note": "Everyday spoken phrase meaning 'broadly speaking'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मोटे तौर पर यह योजना सफल रही।",
+              "hindi_transliteration_simple": "mote taur par yah yojana safal rahi.",
+              "english": "Broadly speaking, this plan was successful."
+            },
+            "usage_note": "Used when speaking in broad terms rather than exact detail."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 542,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "89D9D7D1EA9F54E32AF22DC38E",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "858042ee7fcac4bf3a8b1a578cf49d0bc4a5537fc0cb434d1f77f84fb3b56818",
+    "revision_id": "70FA20F5A1C59FA45C008C71CC",
+    "revision_number": 2,
+    "parent_revision_id": "89D9D7D1EA9F54E32AF22DC38E",
+    "content_sha256": "50630da73b9c08825a67a0b907f7d083a30525bd6fee0cf38a1df390c71c5d5e",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:57:45.367Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/field",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,8 +86,8 @@
           "pos": "noun",
           "english_gloss": "an area of ground marked out for a sport or game",
           "formal_hindi": {
-            "devanagari": "मैदान",
-            "transliteration_simple": "maidan",
+            "devanagari": "क्रीड़ांगन",
+            "transliteration_simple": "kridangan",
             "gender": "m"
           },
           "alt_formal_hindi": [
@@ -96,12 +103,18 @@
               "roman": "field",
               "kind": "english_loan",
               "note": "Very common in cricket and other sports talk."
+            },
+            {
+              "devanagari": "मैदान",
+              "roman": "maidan",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan; common everyday word for a playing ground"
             }
           ],
           "example": {
-            "hindi_devanagari": "खिलाड़ी मैदान में उतरे।",
-            "hindi_transliteration_simple": "khiladi maidan mein utre.",
-            "english": "The players came out onto the field."
+            "hindi_devanagari": "बालक क्रीड़ांगन में खेल रहे हैं।",
+            "hindi_transliteration_simple": "balak kridangan mein khel rahe hain.",
+            "english": "The children are playing in the sports field."
           },
           "usage_note": "मैदान is the general word for a playing ground; क्रीड़ाक्षेत्र is the formal sports term."
         },
@@ -138,9 +151,144 @@
           "usage_note": "Used for a domain of study or expertise; क्षेत्र is the standard formal choice."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "89D9D7D1EA9F54E32AF22DC38E",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "858042ee7fcac4bf3a8b1a578cf49d0bc4a5537fc0cb434d1f77f84fb3b56818",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:57:45.367Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:field#s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/field",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "field",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "an area of open land used for growing crops or keeping farm animals",
+            "formal_hindi": {
+              "devanagari": "खेत",
+              "transliteration_simple": "khet",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "क्षेत्र",
+                "transliteration_simple": "kshetra",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फ़ील्ड",
+                "roman": "field",
+                "kind": "english_loan",
+                "note": "Common in sports and technical contexts, less so for farmland."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "किसान ने खेत में गेहूँ बोया।",
+              "hindi_transliteration_simple": "kisan ne khet mein gehoon boya.",
+              "english": "The farmer sowed wheat in the field."
+            },
+            "usage_note": "The everyday word for an agricultural field; क्षेत्र is broader and more formal."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "an area of ground marked out for a sport or game",
+            "formal_hindi": {
+              "devanagari": "मैदान",
+              "transliteration_simple": "maidan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "क्रीड़ाक्षेत्र",
+                "transliteration_simple": "kridakshetra",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फ़ील्ड",
+                "roman": "field",
+                "kind": "english_loan",
+                "note": "Very common in cricket and other sports talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "खिलाड़ी मैदान में उतरे।",
+              "hindi_transliteration_simple": "khiladi maidan mein utre.",
+              "english": "The players came out onto the field."
+            },
+            "usage_note": "मैदान is the general word for a playing ground; क्रीड़ाक्षेत्र is the formal sports term."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a particular branch of study, work, or activity",
+            "formal_hindi": {
+              "devanagari": "क्षेत्र",
+              "transliteration_simple": "kshetra",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विषय",
+                "transliteration_simple": "vishay",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फ़ील्ड",
+                "roman": "field",
+                "kind": "english_loan",
+                "note": "Common in academic and professional speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने विज्ञान के क्षेत्र में नाम कमाया।",
+              "hindi_transliteration_simple": "usne vigyan ke kshetra mein naam kamaya.",
+              "english": "He made a name for himself in the field of science."
+            },
+            "usage_note": "Used for a domain of study or expertise; क्षेत्र is the standard formal choice."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
+  ]
 }

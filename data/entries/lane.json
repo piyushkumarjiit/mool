@@ -7,19 +7,21 @@
   "freq_rank": 2572,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "68795970332567180D4315D57C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "9a9637035cf96afa15e822e540eec9f2d056a613336bb81c2ef9b1a03b79e106",
+    "revision_id": "C6E5001358A1798B451D6678A1",
+    "revision_number": 2,
+    "parent_revision_id": "68795970332567180D4315D57C",
+    "content_sha256": "177a1dd38da628401bd38c5247122835787a3f5c2b2b266e31fef32c52e4a188",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:56:09.672Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/lane",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,30 +81,128 @@
           "pos": "noun",
           "english_gloss": "a marked strip of a road for one line of vehicles",
           "formal_hindi": {
-            "devanagari": "लेन",
-            "transliteration_simple": "lane",
+            "devanagari": "मार्गपट्टी",
+            "transliteration_simple": "maargpatti",
             "gender": "f"
           },
-          "alt_formal_hindi": [],
-          "also_heard": [
+          "alt_formal_hindi": [
             {
               "devanagari": "पट्टी",
-              "roman": "patti",
-              "kind": "everyday",
-              "note": "Used informally for a strip or marked band on a road."
+              "transliteration_simple": "patti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "लेन",
+              "roman": "lane",
+              "kind": "english_loan",
+              "note": "English loan used for a traffic lane"
             }
           ],
           "example": {
-            "hindi_devanagari": "दाहिनी लेन में वाहन धीरे चलाएँ।",
-            "hindi_transliteration_simple": "dahini lane mein vahan dhire chalayein.",
-            "english": "Drive slowly in the right lane."
+            "hindi_devanagari": "राजमार्ग पर प्रत्येक वाहन को अपनी मार्गपट्टी में ही चलना चाहिए।",
+            "hindi_transliteration_simple": "rajmarg par pratyek vahan ko apni margpatti mein hi chalna chahiye.",
+            "english": "On the highway, every vehicle should travel only in its own lane."
           },
           "usage_note": "For traffic lanes, लेन is the established naturalized term in Hindi."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "68795970332567180D4315D57C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "9a9637035cf96afa15e822e540eec9f2d056a613336bb81c2ef9b1a03b79e106",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:56:09.672Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/lane",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "lane",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a narrow passageway or small road between walls, hedges, or buildings",
+            "formal_hindi": {
+              "devanagari": "गली",
+              "transliteration_simple": "gali",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पतली गली",
+                "transliteration_simple": "patli gali",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "लेन",
+                "roman": "lane",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for named lanes."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "हमारा घर उस पतली गली के अंत में है।",
+              "hindi_transliteration_simple": "hamara ghar us patli gali ke ant mein hai.",
+              "english": "Our house is at the end of that narrow lane."
+            },
+            "usage_note": "The everyday Hindi word for a narrow lane is गली; लेन is common in city addresses and signage."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a marked strip of a road for one line of vehicles",
+            "formal_hindi": {
+              "devanagari": "लेन",
+              "transliteration_simple": "lane",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "पट्टी",
+                "roman": "patti",
+                "kind": "everyday",
+                "note": "Used informally for a strip or marked band on a road."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दाहिनी लेन में वाहन धीरे चलाएँ।",
+              "hindi_transliteration_simple": "dahini lane mein vahan dhire chalayein.",
+              "english": "Drive slowly in the right lane."
+            },
+            "usage_note": "For traffic lanes, लेन is the established naturalized term in Hindi."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

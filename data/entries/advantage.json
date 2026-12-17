@@ -7,19 +7,21 @@
   "freq_rank": 1664,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "5D4A4F728A193ED23F15E7C8F4",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "20260ca64c07f29078f330c1a62311489420623422f61efedd871f27932c27d3",
+    "revision_id": "3A5F55896754BB9474B69AF8E1",
+    "revision_number": 2,
+    "parent_revision_id": "5D4A4F728A193ED23F15E7C8F4",
+    "content_sha256": "8c239640a50ca8d84985467ad7cd6dd066ffac07adc3eaafb32660106d6dd685",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:41:23.453Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/advantage",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,15 +86,15 @@
           "pos": "noun",
           "english_gloss": "a benefit or gain obtained from something",
           "formal_hindi": {
-            "devanagari": "फ़ायदा",
-            "transliteration_simple": "faayda",
+            "devanagari": "लाभ",
+            "transliteration_simple": "laabh",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "लाभ",
-              "transliteration_simple": "laabh",
-              "gender": "m"
+              "devanagari": "प्राप्ति",
+              "transliteration_simple": "praapti",
+              "gender": "f"
             }
           ],
           "also_heard": [
@@ -96,19 +103,128 @@
               "roman": "munaafa",
               "kind": "everyday",
               "note": "Usually about money or profit."
+            },
+            {
+              "devanagari": "फ़ायदा",
+              "roman": "faayda",
+              "kind": "everyday",
+              "note": "Urdu-origin everyday word for gain"
             }
           ],
           "example": {
-            "hindi_devanagari": "इस योजना का फ़ायदा सबको मिलेगा।",
-            "hindi_transliteration_simple": "is yojana ka faayda sabko milega.",
-            "english": "Everyone will get the benefit of this scheme."
+            "hindi_devanagari": "इस नई योजना से ग्रामीण किसानों को प्रत्यक्ष लाभ होगा।",
+            "hindi_transliteration_simple": "is nai yojana se gramin kisanon ko pratyaksh labh hoga.",
+            "english": "This new scheme will bring direct benefit to rural farmers."
           },
           "usage_note": "Everyday word for a practical gain or profit."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "5D4A4F728A193ED23F15E7C8F4",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "20260ca64c07f29078f330c1a62311489420623422f61efedd871f27932c27d3",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:41:23.453Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/advantage",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "advantage",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a condition or circumstance that puts someone in a better position",
+            "formal_hindi": {
+              "devanagari": "लाभ",
+              "transliteration_simple": "laabh",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "फ़ायदा",
+                "transliteration_simple": "faayda",
+                "gender": "m"
+              },
+              {
+                "devanagari": "बढ़त",
+                "transliteration_simple": "badhat",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एडवांटेज",
+                "roman": "advantage",
+                "kind": "english_loan",
+                "note": "Common in sports and business talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "अच्छी तैयारी से परीक्षा में लाभ मिलता है।",
+              "hindi_transliteration_simple": "achchhi taiyari se pariksha mein laabh milta hai.",
+              "english": "Good preparation gives an advantage in the exam."
+            },
+            "usage_note": "General everyday term for a benefit or favorable position."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a benefit or gain obtained from something",
+            "formal_hindi": {
+              "devanagari": "फ़ायदा",
+              "transliteration_simple": "faayda",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "लाभ",
+                "transliteration_simple": "laabh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मुनाफ़ा",
+                "roman": "munaafa",
+                "kind": "everyday",
+                "note": "Usually about money or profit."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस योजना का फ़ायदा सबको मिलेगा।",
+              "hindi_transliteration_simple": "is yojana ka faayda sabko milega.",
+              "english": "Everyone will get the benefit of this scheme."
+            },
+            "usage_note": "Everyday word for a practical gain or profit."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

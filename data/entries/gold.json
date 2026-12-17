@@ -7,19 +7,21 @@
   "freq_rank": 659,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "2C046F0D5C689F10C4042ABB13",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "5880af32025f90bcd7b67acdc20f86cb0bf2e0fb72f476d2db4825d18fb3d0a7",
+    "revision_id": "EADD867BF9BD1117D01B88815A",
+    "revision_number": 2,
+    "parent_revision_id": "2C046F0D5C689F10C4042ABB13",
+    "content_sha256": "8654813ec1db32d3b714e06a130660c472d705f754564820a2d65eb23ee2547a",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:59:48.322Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/gold",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:gold#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -111,14 +123,19 @@
           "pos": "noun",
           "english_gloss": "a deep yellow colour like the metal",
           "formal_hindi": {
-            "devanagari": "सुनहरा",
-            "transliteration_simple": "sunhara",
+            "devanagari": "सुनहरा रंग",
+            "transliteration_simple": "sunhara rang",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "स्वर्णिम",
-              "transliteration_simple": "svarnim",
+              "devanagari": "स्वर्णिम रंग",
+              "transliteration_simple": "svarnim rang",
+              "gender": "m"
+            },
+            {
+              "devanagari": "हेम रंग",
+              "transliteration_simple": "hem rang",
               "gender": "m"
             }
           ],
@@ -128,19 +145,160 @@
               "roman": "golden",
               "kind": "english_loan",
               "note": "Very common for the colour in everyday speech."
+            },
+            {
+              "devanagari": "सुनहरा",
+              "roman": "sunhara",
+              "kind": "everyday",
+              "note": "adjective form; the colour noun is सुनहरा रंग"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसकी साड़ी का रंग सुनहरा था।",
-            "hindi_transliteration_simple": "uski saadi ka rang sunhara tha.",
-            "english": "The colour of her sari was golden."
+            "hindi_devanagari": "उसके वस्त्रों का सुनहरा रंग सभा में सबका ध्यान खींच रहा था।",
+            "hindi_transliteration_simple": "uske vastron ka sunahara rang sabha mein sabka dhyan khinch raha tha.",
+            "english": "The golden colour of his clothes was drawing everyone's attention in the assembly."
           },
           "usage_note": "For the colour sense, सुनहरा is the natural everyday adjective-noun form; स्वर्णिम is more literary."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "2C046F0D5C689F10C4042ABB13",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "5880af32025f90bcd7b67acdc20f86cb0bf2e0fb72f476d2db4825d18fb3d0a7",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:59:48.322Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/gold",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "gold",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a heavy yellow precious metal used for jewellery and coins",
+            "formal_hindi": {
+              "devanagari": "सोना",
+              "transliteration_simple": "sona",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "स्वर्ण",
+                "transliteration_simple": "svarn",
+                "gender": "m"
+              },
+              {
+                "devanagari": "कनक",
+                "transliteration_simple": "kanak",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गोल्ड",
+                "roman": "gold",
+                "kind": "english_loan",
+                "note": "Common in urban jewellery and finance talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दुकान में सोने के आभूषण बहुत महँगे थे।",
+              "hindi_transliteration_simple": "dukaan mein sone ke aabhushan bahut mahange the.",
+              "english": "The gold ornaments in the shop were very expensive."
+            },
+            "usage_note": "The everyday word for the metal; स्वर्ण is the more formal or literary choice."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "coins or jewellery made of this metal",
+            "formal_hindi": {
+              "devanagari": "स्वर्ण",
+              "transliteration_simple": "svarn",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सोना",
+                "transliteration_simple": "sona",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गोल्ड",
+                "roman": "gold",
+                "kind": "english_loan",
+                "note": "Used for gold coins and bullion in trade."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने संग्रह के लिए पुराने स्वर्ण सिक्के खरीदे।",
+              "hindi_transliteration_simple": "usne sangrah ke liye puraane svarn sikke khareede.",
+              "english": "He bought old gold coins for his collection."
+            },
+            "usage_note": "Used when referring to gold as coinage or bullion rather than the raw metal."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a deep yellow colour like the metal",
+            "formal_hindi": {
+              "devanagari": "सुनहरा",
+              "transliteration_simple": "sunhara",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "स्वर्णिम",
+                "transliteration_simple": "svarnim",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गोल्डन",
+                "roman": "golden",
+                "kind": "english_loan",
+                "note": "Very common for the colour in everyday speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी साड़ी का रंग सुनहरा था।",
+              "hindi_transliteration_simple": "uski saadi ka rang sunhara tha.",
+              "english": "The colour of her sari was golden."
+            },
+            "usage_note": "For the colour sense, सुनहरा is the natural everyday adjective-noun form; स्वर्णिम is more literary."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

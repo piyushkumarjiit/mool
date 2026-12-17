@@ -7,19 +7,21 @@
   "freq_rank": 1651,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "7A3F39A8B960353E61201F40F4",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "a00e28880c82e3a74126cea24fc5746700955bfd0344ad1b6ce80e4fbf2c2a39",
+    "revision_id": "7B9C71AEDAEE65713E0B43A42B",
+    "revision_number": 2,
+    "parent_revision_id": "7A3F39A8B960353E61201F40F4",
+    "content_sha256": "34529cb4e0934f052f1c8e3d30b074e6d5e3cfaf1b99473553f0a60d3ae3d44b",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:41:14.894Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/indeed",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +92,14 @@
           "pos": "adverb",
           "english_gloss": "used to agree with or confirm what another speaker has just said",
           "formal_hindi": {
-            "devanagari": "बिल्कुल",
-            "transliteration_simple": "bilkul",
+            "devanagari": "निश्चय ही",
+            "transliteration_simple": "nishchay hi",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "निश्चय ही",
-              "transliteration_simple": "nishchay hi",
+              "devanagari": "सचमुच",
+              "transliteration_simple": "sachmuch",
               "gender": null
             }
           ],
@@ -102,19 +109,134 @@
               "roman": "haan bilkul",
               "kind": "everyday",
               "note": "Common spoken confirmation."
+            },
+            {
+              "devanagari": "बिल्कुल",
+              "roman": "bilkul",
+              "kind": "everyday",
+              "note": "Perso-Arabic everyday word for 'absolutely'"
             }
           ],
           "example": {
-            "hindi_devanagari": "बिल्कुल, आपकी बात सही है।",
-            "hindi_transliteration_simple": "bilkul, aapki baat sahi hai.",
-            "english": "Indeed, what you say is correct."
+            "hindi_devanagari": "आपने जो कहा वह सत्य है, निश्चय ही मैं इस बात से सहमत हूँ।",
+            "hindi_transliteration_simple": "aapne jo kaha vah satya hai, nishchay hi main is baat se sahmat hoon.",
+            "english": "What you said is true; indeed, I agree with this."
           },
           "usage_note": "Often stands alone or at the start of a reply to show agreement."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "7A3F39A8B960353E61201F40F4",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "a00e28880c82e3a74126cea24fc5746700955bfd0344ad1b6ce80e4fbf2c2a39",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:41:14.894Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/indeed",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "indeed",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "used to emphasize that something is really true; truly or actually",
+            "formal_hindi": {
+              "devanagari": "वास्तव में",
+              "transliteration_simple": "vaastav mein",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सचमुच",
+                "transliteration_simple": "sachmuch",
+                "gender": null
+              },
+              {
+                "devanagari": "निश्चय ही",
+                "transliteration_simple": "nishchay hi",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "असल में",
+                "roman": "asal mein",
+                "kind": "everyday",
+                "note": "Very common in everyday speech for 'really'."
+              },
+              {
+                "devanagari": "डिंड",
+                "roman": "dind",
+                "kind": "english_loan",
+                "note": "Rare; not standard, listed only as a spoken variant."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह कार्य वास्तव में कठिन है।",
+              "hindi_transliteration_simple": "yah kaarya vaastav mein kathin hai.",
+              "english": "This task is indeed difficult."
+            },
+            "usage_note": "Placed before an adjective or statement to stress its truth."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "used to agree with or confirm what another speaker has just said",
+            "formal_hindi": {
+              "devanagari": "बिल्कुल",
+              "transliteration_simple": "bilkul",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "निश्चय ही",
+                "transliteration_simple": "nishchay hi",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "हाँ बिल्कुल",
+                "roman": "haan bilkul",
+                "kind": "everyday",
+                "note": "Common spoken confirmation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बिल्कुल, आपकी बात सही है।",
+              "hindi_transliteration_simple": "bilkul, aapki baat sahi hai.",
+              "english": "Indeed, what you say is correct."
+            },
+            "usage_note": "Often stands alone or at the start of a reply to show agreement."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

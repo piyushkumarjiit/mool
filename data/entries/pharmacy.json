@@ -7,19 +7,21 @@
   "freq_rank": null,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "267FB545815CCF24DD8E82A49B",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "e9b06c0973edb9ffc99406b457a0a246a7014b7ca73abe4a4430325eb8f70f9c",
+    "revision_id": "2469BF7D7D1F0815B039773DB2",
+    "revision_number": 2,
+    "parent_revision_id": "267FB545815CCF24DD8E82A49B",
+    "content_sha256": "1ddb40031a7832e5c1c4859c936fda0eae4956312a8099aa4c74f10da90ea55e",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:47:28.516Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/pharmacy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:pharmacy#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -90,29 +102,143 @@
           "pos": "noun",
           "english_gloss": "the science or profession of preparing and dispensing medicines",
           "formal_hindi": {
-            "devanagari": "औषधि विज्ञान",
-            "transliteration_simple": "aushadhi vigyan",
-            "gender": "m"
+            "devanagari": "भेषजी",
+            "transliteration_simple": "bheshaji",
+            "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "फार्मेसी",
-              "transliteration_simple": "pharmacy",
-              "gender": "f"
+              "devanagari": "औषधि विज्ञान",
+              "transliteration_simple": "aushadhi vigyan",
+              "gender": "m"
             }
           ],
-          "also_heard": [],
+          "also_heard": [
+            {
+              "devanagari": "फार्मेसी",
+              "roman": "pharmacy",
+              "kind": "english_loan",
+              "note": "English loan word for the profession"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "उसने औषधि विज्ञान में स्नातक किया।",
-            "hindi_transliteration_simple": "usne aushadhi vigyan mein snatak kiya.",
-            "english": "He graduated in pharmacy."
+            "hindi_devanagari": "भेषजी का अध्ययन करने के लिए विद्यार्थी औषधियों के निर्माण और वितरण की विधि सीखते हैं।",
+            "hindi_transliteration_simple": "bheshaji ka adhyayan karne ke liye vidyarthi aushadhiyon ke nirman aur vitaran ki vidhi seekhte hain.",
+            "english": "To study pharmacy, students learn the method of preparing and dispensing medicines."
           },
           "usage_note": "Used for the academic discipline or profession; फार्मेसी is also common in institutional names."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "267FB545815CCF24DD8E82A49B",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "e9b06c0973edb9ffc99406b457a0a246a7014b7ca73abe4a4430325eb8f70f9c",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:47:28.516Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:pharmacy#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/pharmacy",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "pharmacy",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a shop or place where medicines are sold or dispensed",
+            "formal_hindi": {
+              "devanagari": "औषधालय",
+              "transliteration_simple": "aushadhalay",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "औषध की दुकान",
+                "transliteration_simple": "aushadh ki dukaan",
+                "gender": "f"
+              },
+              {
+                "devanagari": "दवाघर",
+                "transliteration_simple": "davaghar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "दवा की दुकान",
+                "roman": "dava ki dukaan",
+                "kind": "everyday",
+                "note": "The most common spoken way to refer to a medicine shop."
+              },
+              {
+                "devanagari": "फार्मेसी",
+                "roman": "pharmacy",
+                "kind": "english_loan",
+                "note": "Common on shop signs and in urban speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने औषधालय से दवा खरीदी।",
+              "hindi_transliteration_simple": "usne aushadhalay se dava kharidi.",
+              "english": "She bought medicine from the pharmacy."
+            },
+            "usage_note": "Standard formal term for a medicine shop; दवा की दुकान is the usual everyday equivalent."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the science or profession of preparing and dispensing medicines",
+            "formal_hindi": {
+              "devanagari": "औषधि विज्ञान",
+              "transliteration_simple": "aushadhi vigyan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "फार्मेसी",
+                "transliteration_simple": "pharmacy",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "उसने औषधि विज्ञान में स्नातक किया।",
+              "hindi_transliteration_simple": "usne aushadhi vigyan mein snatak kiya.",
+              "english": "He graduated in pharmacy."
+            },
+            "usage_note": "Used for the academic discipline or profession; फार्मेसी is also common in institutional names."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

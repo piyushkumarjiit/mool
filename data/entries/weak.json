@@ -7,19 +7,21 @@
   "freq_rank": 2183,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "A1670337432E8C891D0DE96DFF",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "a7d6dbeb729003b2f615fcc0d1049ac7f6881931ca790fb445eed897603bb23a",
+    "revision_id": "07F6F08C10A4DAA5703BDC361F",
+    "revision_number": 2,
+    "parent_revision_id": "A1670337432E8C891D0DE96DFF",
+    "content_sha256": "d6b89d283d6c205e7ac0670bc18392f07087afff5d55181015b5d8ab35177755",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:49:49.488Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/weak",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:weak#s1,s2,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,19 @@
           "pos": "adjective",
           "english_gloss": "lacking physical strength or force",
           "formal_hindi": {
-            "devanagari": "कमजोर",
-            "transliteration_simple": "kamzor",
+            "devanagari": "दुर्बल",
+            "transliteration_simple": "durbal",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अक्षम",
-              "transliteration_simple": "aksham",
+              "devanagari": "अशक्त",
+              "transliteration_simple": "ashakt",
+              "gender": null
+            },
+            {
+              "devanagari": "शक्तिहीन",
+              "transliteration_simple": "shaktiheen",
               "gender": null
             },
             {
@@ -60,22 +77,16 @@
           ],
           "also_heard": [
             {
-              "devanagari": "निर्बल",
-              "roman": "nirbal",
+              "devanagari": "कमजोर",
+              "roman": "kamzor",
               "kind": "everyday",
-              "note": "Common in everyday speech for physical weakness."
-            },
-            {
-              "devanagari": "दुर्बल",
-              "roman": "durbal",
-              "kind": "everyday",
-              "note": "Often used in formal or literary contexts."
+              "note": "Perso-Arabic loan, everyday word for weak"
             }
           ],
           "example": {
-            "hindi_devanagari": "बीमारी के बाद वह बहुत कमजोर हो गया।",
-            "hindi_transliteration_simple": "bimari ke baad vah bahut kamzor ho gaya.",
-            "english": "After the illness, he became very weak."
+            "hindi_devanagari": "रोग के बाद वह दुर्बल हो गया था।",
+            "hindi_transliteration_simple": "rog ke baad vah durbal ho gaya tha.",
+            "english": "After the illness he had become weak."
           },
           "usage_note": "Standard term for physical weakness; अक्षम is more formal."
         },
@@ -85,14 +96,14 @@
           "pos": "adjective",
           "english_gloss": "not strong or effective; easily broken or damaged",
           "formal_hindi": {
-            "devanagari": "कमजोर",
-            "transliteration_simple": "kamzor",
+            "devanagari": "अपुष्ट",
+            "transliteration_simple": "apusht",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अपुष्ट",
-              "transliteration_simple": "apusht",
+              "devanagari": "अशक्त",
+              "transliteration_simple": "ashakt",
               "gender": null
             }
           ],
@@ -102,12 +113,18 @@
               "roman": "kachcha",
               "kind": "everyday",
               "note": "Used for weak construction or fragile items."
+            },
+            {
+              "devanagari": "कमजोर",
+              "roman": "kamzor",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan, everyday word for weak"
             }
           ],
           "example": {
-            "hindi_devanagari": "यह पुल बहुत कमजोर है, इससे भारी वाहन नहीं गुजर सकते।",
-            "hindi_transliteration_simple": "yah pul bahut kamzor hai, isse bhari vahan nahin guzar sakte.",
-            "english": "This bridge is very weak; heavy vehicles cannot pass over it."
+            "hindi_devanagari": "यह अपुष्ट आधार पर बना तर्क टिक नहीं सकता।",
+            "hindi_transliteration_simple": "yah apusht aadhar par bana tark tik nahin sakta.",
+            "english": "This argument built on a weak foundation cannot hold."
           },
           "usage_note": "Used for objects or structures lacking strength."
         },
@@ -117,14 +134,14 @@
           "pos": "adjective",
           "english_gloss": "easily influenced or persuaded; vulnerable",
           "formal_hindi": {
-            "devanagari": "कमजोर",
-            "transliteration_simple": "kamzor",
+            "devanagari": "अबल",
+            "transliteration_simple": "abal",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अवर",
-              "transliteration_simple": "avar",
+              "devanagari": "अशक्त",
+              "transliteration_simple": "ashakt",
               "gender": null
             }
           ],
@@ -134,19 +151,166 @@
               "roman": "naram",
               "kind": "everyday",
               "note": "Used for a weak will or soft nature."
+            },
+            {
+              "devanagari": "कमजोर",
+              "roman": "kamzor",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan, everyday word for weak"
             }
           ],
           "example": {
-            "hindi_devanagari": "वह मानसिक रूप से कमजोर है और जल्दी प्रभावित हो जाता है।",
-            "hindi_transliteration_simple": "vah manasik roop se kamzor hai aur jaldi prabhavit ho jata hai.",
-            "english": "He is mentally weak and gets influenced easily."
+            "hindi_devanagari": "अबल जन को सहायता देने का कर्तव्य समाज का है।",
+            "hindi_transliteration_simple": "abal jan ko sahayata dene ka kartavya samaj ka hai.",
+            "english": "It is society's duty to help the vulnerable."
           },
           "usage_note": "Refers to lack of mental or emotional strength."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "A1670337432E8C891D0DE96DFF",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "a7d6dbeb729003b2f615fcc0d1049ac7f6881931ca790fb445eed897603bb23a",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:49:49.488Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/weak",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "weak",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "lacking physical strength or force",
+            "formal_hindi": {
+              "devanagari": "कमजोर",
+              "transliteration_simple": "kamzor",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अक्षम",
+                "transliteration_simple": "aksham",
+                "gender": null
+              },
+              {
+                "devanagari": "अबल",
+                "transliteration_simple": "abal",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "निर्बल",
+                "roman": "nirbal",
+                "kind": "everyday",
+                "note": "Common in everyday speech for physical weakness."
+              },
+              {
+                "devanagari": "दुर्बल",
+                "roman": "durbal",
+                "kind": "everyday",
+                "note": "Often used in formal or literary contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बीमारी के बाद वह बहुत कमजोर हो गया।",
+              "hindi_transliteration_simple": "bimari ke baad vah bahut kamzor ho gaya.",
+              "english": "After the illness, he became very weak."
+            },
+            "usage_note": "Standard term for physical weakness; अक्षम is more formal."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "not strong or effective; easily broken or damaged",
+            "formal_hindi": {
+              "devanagari": "कमजोर",
+              "transliteration_simple": "kamzor",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अपुष्ट",
+                "transliteration_simple": "apusht",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कच्चा",
+                "roman": "kachcha",
+                "kind": "everyday",
+                "note": "Used for weak construction or fragile items."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह पुल बहुत कमजोर है, इससे भारी वाहन नहीं गुजर सकते।",
+              "hindi_transliteration_simple": "yah pul bahut kamzor hai, isse bhari vahan nahin guzar sakte.",
+              "english": "This bridge is very weak; heavy vehicles cannot pass over it."
+            },
+            "usage_note": "Used for objects or structures lacking strength."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "easily influenced or persuaded; vulnerable",
+            "formal_hindi": {
+              "devanagari": "कमजोर",
+              "transliteration_simple": "kamzor",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अवर",
+                "transliteration_simple": "avar",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "नरम",
+                "roman": "naram",
+                "kind": "everyday",
+                "note": "Used for a weak will or soft nature."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह मानसिक रूप से कमजोर है और जल्दी प्रभावित हो जाता है।",
+              "hindi_transliteration_simple": "vah manasik roop se kamzor hai aur jaldi prabhavit ho jata hai.",
+              "english": "He is mentally weak and gets influenced easily."
+            },
+            "usage_note": "Refers to lack of mental or emotional strength."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

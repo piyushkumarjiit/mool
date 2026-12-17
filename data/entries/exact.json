@@ -7,19 +7,21 @@
   "freq_rank": 2881,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "DDF545668D0278CEE6D6F08CFF",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "a5a2cfc91d1ad1541be028c4c8b4526fb36150d52787c77ed4c5dcf6f4b97abe",
+    "revision_id": "AB50F7050817F3D43E531E59A3",
+    "revision_number": 2,
+    "parent_revision_id": "DDF545668D0278CEE6D6F08CFF",
+    "content_sha256": "f69c624b5129171aa81b7456c26572253630793b9456efd04e15c2490b904351",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:02:02.183Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/exact",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +92,19 @@
           "pos": "adjective",
           "english_gloss": "careful and strict about rules, promises, or details",
           "formal_hindi": {
-            "devanagari": "कठोर",
-            "transliteration_simple": "kathor",
+            "devanagari": "नियमबद्ध",
+            "transliteration_simple": "niyambaddh",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "नियमबद्ध",
-              "transliteration_simple": "niyambaddh",
+              "devanagari": "कठोर",
+              "transliteration_simple": "kathor",
+              "gender": null
+            },
+            {
+              "devanagari": "अनुशासित",
+              "transliteration_simple": "anushasit",
               "gender": null
             }
           ],
@@ -105,16 +117,125 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "वह नियमों के प्रति कठोर है।",
-            "hindi_transliteration_simple": "vah niyamon ke prati kathor hai.",
-            "english": "He is exact about the rules."
+            "hindi_devanagari": "वह अपने वचनों के विषय में नियमबद्ध रहता है।",
+            "hindi_transliteration_simple": "vah apne vachanon ke vishay mein niyamabaddh rahata hai.",
+            "english": "He remains strict and rule-bound about his promises."
           },
           "usage_note": "Used for strict adherence to rules or promises."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "DDF545668D0278CEE6D6F08CFF",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "a5a2cfc91d1ad1541be028c4c8b4526fb36150d52787c77ed4c5dcf6f4b97abe",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:02:02.183Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/exact",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "exact",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "precisely correct or accurate, with nothing more or less than required",
+            "formal_hindi": {
+              "devanagari": "सटीक",
+              "transliteration_simple": "sateek",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "यथार्थ",
+                "transliteration_simple": "yatharth",
+                "gender": null
+              },
+              {
+                "devanagari": "शुद्ध",
+                "transliteration_simple": "shuddh",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "एक्सैक्ट",
+                "roman": "exact",
+                "kind": "english_loan",
+                "note": "Common in casual urban speech."
+              },
+              {
+                "devanagari": "बिल्कुल सही",
+                "roman": "bilkul sahi",
+                "kind": "everyday",
+                "note": "Everyday spoken phrase for 'exactly right'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने सटीक उत्तर दिया।",
+              "hindi_transliteration_simple": "usne sateek uttar diya.",
+              "english": "He gave an exact answer."
+            },
+            "usage_note": "Standard adjective for precise, accurate results or answers."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "careful and strict about rules, promises, or details",
+            "formal_hindi": {
+              "devanagari": "कठोर",
+              "transliteration_simple": "kathor",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "नियमबद्ध",
+                "transliteration_simple": "niyambaddh",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सख्त",
+                "roman": "sakht",
+                "kind": "everyday",
+                "note": "Common spoken word for strict."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह नियमों के प्रति कठोर है।",
+              "hindi_transliteration_simple": "vah niyamon ke prati kathor hai.",
+              "english": "He is exact about the rules."
+            },
+            "usage_note": "Used for strict adherence to rules or promises."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

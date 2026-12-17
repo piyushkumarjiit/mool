@@ -7,19 +7,21 @@
   "freq_rank": 4444,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "3B7BCE0A923AD56D24CE7C53D3",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "13efade9e8edf9803a1281d8721a90950822b361e2955d6d1515557ac143e54b",
+    "revision_id": "5E50DE614D7BCE7C53D32F8997",
+    "revision_number": 2,
+    "parent_revision_id": "3B7BCE0A923AD56D24CE7C53D3",
+    "content_sha256": "6a914163023f0a4de312cb74c857c152bbf61c3777343a2843f603373a73215e",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:29:43.981Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/frequent",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:frequent#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,11 +54,16 @@
           "pos": "adjective",
           "english_gloss": "happening or done often; common",
           "formal_hindi": {
-            "devanagari": "बार-बार होने वाला",
-            "transliteration_simple": "baar-baar hone wala",
+            "devanagari": "बारंबार",
+            "transliteration_simple": "baaranbaar",
             "gender": null
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "बार-बार होने वाला",
+              "transliteration_simple": "baar-baar hone wala",
+              "gender": null
+            },
             {
               "devanagari": "प्रायः होने वाला",
               "transliteration_simple": "praayah hone wala",
@@ -62,9 +79,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "इस मार्ग पर बार-बार होने वाली दुर्घटनाएँ चिंता का विषय हैं।",
-            "hindi_transliteration_simple": "is maarg par baar-baar hone wali durghatnaayein chinta ka vishay hain.",
-            "english": "The frequent accidents on this route are a matter of concern."
+            "hindi_devanagari": "इस मार्ग पर बारंबार वर्षा के कारण यातायात बाधित होता है।",
+            "hindi_transliteration_simple": "is marg par barambar varsha ke karan yatayat badhit hota hai.",
+            "english": "On this route, traffic is disrupted because of frequent rain."
           },
           "usage_note": "Standard descriptive adjective for repeated or common occurrences; the loanword is common in informal urban speech."
         },
@@ -74,8 +91,8 @@
           "pos": "adjective",
           "english_gloss": "occurring at short intervals",
           "formal_hindi": {
-            "devanagari": "नित्य आने वाला",
-            "transliteration_simple": "nitya aane wala",
+            "devanagari": "बार-बार आने वाला",
+            "transliteration_simple": "baar-baar aane wala",
             "gender": null
           },
           "alt_formal_hindi": [
@@ -83,20 +100,116 @@
               "devanagari": "प्रायः आने वाला",
               "transliteration_simple": "praayah aane wala",
               "gender": null
+            },
+            {
+              "devanagari": "नित्य आने वाला",
+              "transliteration_simple": "nitya aane wala",
+              "gender": null
             }
           ],
           "also_heard": [],
           "example": {
-            "hindi_devanagari": "यहाँ नित्य आने वाला वाहन कई बार रुकता है।",
-            "hindi_transliteration_simple": "yahaan nitya aane wala vaahan kai baar rukta hai.",
-            "english": "The vehicle that comes here at short intervals stops many times."
+            "hindi_devanagari": "इस मार्ग पर बार-बार आने वाला वाहन यात्रियों को सुविधा देता है।",
+            "hindi_transliteration_simple": "is marg par baar-baar aane wala vahan yatriyon ko suvidha deta hai.",
+            "english": "A vehicle that comes frequently on this route provides convenience to the travellers."
           },
           "usage_note": "Used for things that come or happen at close intervals; more formal than the everyday phrase बार-बार आने वाला."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "3B7BCE0A923AD56D24CE7C53D3",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "13efade9e8edf9803a1281d8721a90950822b361e2955d6d1515557ac143e54b",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:29:43.981Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/frequent",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "frequent",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "happening or done often; common",
+            "formal_hindi": {
+              "devanagari": "बार-बार होने वाला",
+              "transliteration_simple": "baar-baar hone wala",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रायः होने वाला",
+                "transliteration_simple": "praayah hone wala",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फ्रीक्वेंट",
+                "roman": "frequent",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for frequent flyers or frequent visitors."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस मार्ग पर बार-बार होने वाली दुर्घटनाएँ चिंता का विषय हैं।",
+              "hindi_transliteration_simple": "is maarg par baar-baar hone wali durghatnaayein chinta ka vishay hain.",
+              "english": "The frequent accidents on this route are a matter of concern."
+            },
+            "usage_note": "Standard descriptive adjective for repeated or common occurrences; the loanword is common in informal urban speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "occurring at short intervals",
+            "formal_hindi": {
+              "devanagari": "नित्य आने वाला",
+              "transliteration_simple": "nitya aane wala",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रायः आने वाला",
+                "transliteration_simple": "praayah aane wala",
+                "gender": null
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "यहाँ नित्य आने वाला वाहन कई बार रुकता है।",
+              "hindi_transliteration_simple": "yahaan nitya aane wala vaahan kai baar rukta hai.",
+              "english": "The vehicle that comes here at short intervals stops many times."
+            },
+            "usage_note": "Used for things that come or happen at close intervals; more formal than the everyday phrase बार-बार आने वाला."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 796,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "5679A666377032FA853FA4EE2E",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "8118eea598836c965fb48ab02f8755f5473dac2e34eb3fa08510b4f5bb8b4ab0",
+    "revision_id": "819DA71BBB2D62E3D110D50490",
+    "revision_number": 2,
+    "parent_revision_id": "5679A666377032FA853FA4EE2E",
+    "content_sha256": "c429bf810c327b4663a8743c6aa05bd82519dbf9048871330bad847c6e0854ca",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:02:11.906Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/lord",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:lord#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +97,19 @@
           "pos": "noun",
           "english_gloss": "a title of respect for a nobleman or high-ranking person",
           "formal_hindi": {
-            "devanagari": "अधिराज",
-            "transliteration_simple": "adhiraj",
+            "devanagari": "अधीश्वर",
+            "transliteration_simple": "adhishwar",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अधीश्वर",
-              "transliteration_simple": "adhishwar",
+              "devanagari": "अधिराज",
+              "transliteration_simple": "adhiraj",
+              "gender": "m"
+            },
+            {
+              "devanagari": "नाथ",
+              "transliteration_simple": "naath",
               "gender": "m"
             }
           ],
@@ -105,16 +122,125 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "अधिराज ने अपने प्रजाजनों की रक्षा का वचन दिया।",
-            "hindi_transliteration_simple": "adhiraj ne apne prajajanon ki raksha ka vachan diya.",
-            "english": "The lord promised to protect his subjects."
+            "hindi_devanagari": "राजसभा में उपस्थित सभी लोगों ने उस अधीश्वर को आदरपूर्वक प्रणाम किया।",
+            "hindi_transliteration_simple": "raajasabhaa mein upasthit sabhee logon ne us adheeshvar ko aadarpoorvak pranaam kiya.",
+            "english": "Everyone present in the royal court respectfully bowed to that lord."
           },
           "usage_note": "Formal title for a noble or sovereign ruler."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "5679A666377032FA853FA4EE2E",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "8118eea598836c965fb48ab02f8755f5473dac2e34eb3fa08510b4f5bb8b4ab0",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:02:11.906Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/lord",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "lord",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person who has authority, ownership, or mastery over others; a master or ruler",
+            "formal_hindi": {
+              "devanagari": "स्वामी",
+              "transliteration_simple": "swami",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रभु",
+                "transliteration_simple": "prabhu",
+                "gender": "m"
+              },
+              {
+                "devanagari": "अधिपति",
+                "transliteration_simple": "adhipati",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मालिक",
+                "roman": "malik",
+                "kind": "everyday",
+                "note": "Common everyday word for owner or master."
+              },
+              {
+                "devanagari": "साहब",
+                "roman": "sahab",
+                "kind": "everyday",
+                "note": "Respectful address for a master or superior."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "गाँव के स्वामी ने सबको न्याय दिया।",
+              "hindi_transliteration_simple": "gaon ke swami ne sabko nyay diya.",
+              "english": "The lord of the village gave justice to everyone."
+            },
+            "usage_note": "Used for a master, owner, or ruler with authority over others."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a title of respect for a nobleman or high-ranking person",
+            "formal_hindi": {
+              "devanagari": "अधिराज",
+              "transliteration_simple": "adhiraj",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अधीश्वर",
+                "transliteration_simple": "adhishwar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सरदार",
+                "roman": "sardar",
+                "kind": "everyday",
+                "note": "Common for a chief or noble leader."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "अधिराज ने अपने प्रजाजनों की रक्षा का वचन दिया।",
+              "hindi_transliteration_simple": "adhiraj ne apne prajajanon ki raksha ka vachan diya.",
+              "english": "The lord promised to protect his subjects."
+            },
+            "usage_note": "Formal title for a noble or sovereign ruler."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

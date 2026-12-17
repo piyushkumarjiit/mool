@@ -7,19 +7,21 @@
   "freq_rank": 4016,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "D7E5B481B086A377B45AB5E64E",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "6de752a0582d25964f8bb9581aa003a47c1a7538eaf6ae220fffad962f271ae8",
+    "revision_id": "F2C7467DC5A4F1FA2F5CE7AE91",
+    "revision_number": 2,
+    "parent_revision_id": "D7E5B481B086A377B45AB5E64E",
+    "content_sha256": "29498eb956b6aaf2b28918b9ac94abf859ebd6f7c4670f67c044d83dd3b7b386",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:21:29.787Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/intention",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,20 +49,15 @@
           "pos": "noun",
           "english_gloss": "a plan or aim that someone means to carry out",
           "formal_hindi": {
-            "devanagari": "इरादा",
-            "transliteration_simple": "iraada",
+            "devanagari": "आशय",
+            "transliteration_simple": "aashay",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "आशय",
-              "transliteration_simple": "aashay",
+              "devanagari": "अभिप्राय",
+              "transliteration_simple": "abhipraay",
               "gender": "m"
-            },
-            {
-              "devanagari": "मंशा",
-              "transliteration_simple": "mansha",
-              "gender": "f"
             }
           ],
           "also_heard": [
@@ -64,12 +66,24 @@
               "roman": "niyat",
               "kind": "everyday",
               "note": "Common in speech, often with a moral tone about someone's motives."
+            },
+            {
+              "devanagari": "इरादा",
+              "roman": "iraada",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan, everyday word for intent"
+            },
+            {
+              "devanagari": "मंशा",
+              "roman": "mansha",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan, common in speech"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने साफ कहा कि उसका इरादा किसी को नुकसान पहुँचाना नहीं है।",
-            "hindi_transliteration_simple": "usne saaf kaha ki uska iraada kisi ko nuksan pahunchana nahin hai.",
-            "english": "He said clearly that his intention is not to harm anyone."
+            "hindi_devanagari": "उसका आशय यह था कि वह समय पर पहुँच जाए।",
+            "hindi_transliteration_simple": "uska aashay yah tha ki vah samay par pahunch jae.",
+            "english": "His intention was that he should arrive on time."
           },
           "usage_note": "The most common everyday word for a person's plan or aim; आशय is more formal and often appears in written contexts."
         },
@@ -106,9 +120,112 @@
           "usage_note": "Used when the focus is on the purpose or goal rather than a personal plan."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "D7E5B481B086A377B45AB5E64E",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "6de752a0582d25964f8bb9581aa003a47c1a7538eaf6ae220fffad962f271ae8",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:21:29.787Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/intention",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "intention",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a plan or aim that someone means to carry out",
+            "formal_hindi": {
+              "devanagari": "इरादा",
+              "transliteration_simple": "iraada",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आशय",
+                "transliteration_simple": "aashay",
+                "gender": "m"
+              },
+              {
+                "devanagari": "मंशा",
+                "transliteration_simple": "mansha",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "नीयत",
+                "roman": "niyat",
+                "kind": "everyday",
+                "note": "Common in speech, often with a moral tone about someone's motives."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने साफ कहा कि उसका इरादा किसी को नुकसान पहुँचाना नहीं है।",
+              "hindi_transliteration_simple": "usne saaf kaha ki uska iraada kisi ko nuksan pahunchana nahin hai.",
+              "english": "He said clearly that his intention is not to harm anyone."
+            },
+            "usage_note": "The most common everyday word for a person's plan or aim; आशय is more formal and often appears in written contexts."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the purpose or goal behind an action",
+            "formal_hindi": {
+              "devanagari": "उद्देश्य",
+              "transliteration_simple": "uddeshya",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रयोजन",
+                "transliteration_simple": "prayojan",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मकसद",
+                "roman": "maksad",
+                "kind": "everyday",
+                "note": "Widely used in speech for the purpose behind something."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस बैठक का उद्देश्य साझा योजना बनाना है।",
+              "hindi_transliteration_simple": "is baithak ka uddeshya saajha yojana banana hai.",
+              "english": "The purpose of this meeting is to make a shared plan."
+            },
+            "usage_note": "Used when the focus is on the purpose or goal rather than a personal plan."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

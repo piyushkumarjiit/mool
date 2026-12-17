@@ -7,19 +7,21 @@
   "freq_rank": 1962,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "1610440A5E97C4BF12544271D1",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "12abc3741a3105fe8f467325d6763a5f71d8bd017e868f5980ffea09b0de08f3",
+    "revision_id": "A98A5CD87F389751FD358A52AD",
+    "revision_number": 2,
+    "parent_revision_id": "1610440A5E97C4BF12544271D1",
+    "content_sha256": "d2534512ca58cfb2bb6c5274762e228cf904260203d8c28567bf0465a81c1c87",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1, s2, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:46:24.390Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/purchase",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,15 +49,15 @@
           "pos": "noun",
           "english_gloss": "the act of buying something with money",
           "formal_hindi": {
-            "devanagari": "खरीद",
-            "transliteration_simple": "khareed",
-            "gender": "f"
+            "devanagari": "क्रय",
+            "transliteration_simple": "kray",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "क्रय",
-              "transliteration_simple": "kray",
-              "gender": "m"
+              "devanagari": "खरीद",
+              "transliteration_simple": "khareed",
+              "gender": "f"
             }
           ],
           "also_heard": [
@@ -62,9 +69,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "नई मशीन की खरीद से पहले कीमत की तुलना करें।",
-            "hindi_transliteration_simple": "nai machine ki khareed se pehle keemat ki tulna karen.",
-            "english": "Compare prices before the purchase of a new machine."
+            "hindi_devanagari": "उसने नई भूमि का क्रय किया।",
+            "hindi_transliteration_simple": "usne nai bhumi ka kray kiya.",
+            "english": "He made the purchase of new land."
           },
           "usage_note": "खरीद is the everyday standard noun; क्रय is its formal, often commercial or legal counterpart."
         },
@@ -74,16 +81,22 @@
           "pos": "noun",
           "english_gloss": "something that has been bought",
           "formal_hindi": {
-            "devanagari": "खरीदी हुई वस्तु",
-            "transliteration_simple": "khareedi hui vastu",
+            "devanagari": "क्रय वस्तु",
+            "transliteration_simple": "kray vastu",
             "gender": "f"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "खरीदी हुई वस्तु",
+              "transliteration_simple": "khareedi hui vastu",
+              "gender": "f"
+            }
+          ],
           "also_heard": [],
           "example": {
-            "hindi_devanagari": "यह घड़ी मेरी सबसे पसंदीदा खरीदी हुई वस्तु है।",
-            "hindi_transliteration_simple": "yah ghadi meri sabse pasandida khareedi hui vastu hai.",
-            "english": "This watch is my favorite purchased item."
+            "hindi_devanagari": "यह पुस्तक मेरी सबसे प्रिय क्रय वस्तु है।",
+            "hindi_transliteration_simple": "yah pustak meri sabse priy kray vastu hai.",
+            "english": "This book is my most beloved purchase."
           },
           "usage_note": "Used when referring to the thing bought rather than the act of buying."
         },
@@ -93,14 +106,14 @@
           "pos": "verb",
           "english_gloss": "to buy something by paying money",
           "formal_hindi": {
-            "devanagari": "खरीदना",
-            "transliteration_simple": "khareedna",
+            "devanagari": "क्रय करना",
+            "transliteration_simple": "kray karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "क्रय करना",
-              "transliteration_simple": "kray karna",
+              "devanagari": "खरीदना",
+              "transliteration_simple": "khareedna",
               "gender": null
             }
           ],
@@ -113,16 +126,133 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने बाजार से ताज़ी सब्ज़ियाँ खरीदीं।",
-            "hindi_transliteration_simple": "usne bazaar se taazi sabziyan khareedin.",
-            "english": "She purchased fresh vegetables from the market."
+            "hindi_devanagari": "वह प्रतिदिन बाजार से फल क्रय करता है।",
+            "hindi_transliteration_simple": "vah pratidin bajar se phal kray karta hai.",
+            "english": "He purchases fruit from the market every day."
           },
           "usage_note": "As a verb, खरीदना is the natural everyday form; क्रय करना is its formal equivalent."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "1610440A5E97C4BF12544271D1",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "12abc3741a3105fe8f467325d6763a5f71d8bd017e868f5980ffea09b0de08f3",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:46:24.390Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/purchase",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "purchase",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the act of buying something with money",
+            "formal_hindi": {
+              "devanagari": "खरीद",
+              "transliteration_simple": "khareed",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "क्रय",
+                "transliteration_simple": "kray",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "खरीदारी",
+                "roman": "khareedaari",
+                "kind": "everyday",
+                "note": "Very common for shopping or buying in daily talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "नई मशीन की खरीद से पहले कीमत की तुलना करें।",
+              "hindi_transliteration_simple": "nai machine ki khareed se pehle keemat ki tulna karen.",
+              "english": "Compare prices before the purchase of a new machine."
+            },
+            "usage_note": "खरीद is the everyday standard noun; क्रय is its formal, often commercial or legal counterpart."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "something that has been bought",
+            "formal_hindi": {
+              "devanagari": "खरीदी हुई वस्तु",
+              "transliteration_simple": "khareedi hui vastu",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "यह घड़ी मेरी सबसे पसंदीदा खरीदी हुई वस्तु है।",
+              "hindi_transliteration_simple": "yah ghadi meri sabse pasandida khareedi hui vastu hai.",
+              "english": "This watch is my favorite purchased item."
+            },
+            "usage_note": "Used when referring to the thing bought rather than the act of buying."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to buy something by paying money",
+            "formal_hindi": {
+              "devanagari": "खरीदना",
+              "transliteration_simple": "khareedna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "क्रय करना",
+                "transliteration_simple": "kray karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मोल लेना",
+                "roman": "mol lena",
+                "kind": "everyday",
+                "note": "Traditional spoken phrase, common in rural and literary contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने बाजार से ताज़ी सब्ज़ियाँ खरीदीं।",
+              "hindi_transliteration_simple": "usne bazaar se taazi sabziyan khareedin.",
+              "english": "She purchased fresh vegetables from the market."
+            },
+            "usage_note": "As a verb, खरीदना is the natural everyday form; क्रय करना is its formal equivalent."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

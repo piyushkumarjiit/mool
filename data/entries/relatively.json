@@ -7,19 +7,21 @@
   "freq_rank": 2174,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "999DC81E4C322DB78BABC3F695",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "cb7455633f2698ff97d244ced30fbb529497b184f72d59c7dc12c9eeb8037a40",
+    "revision_id": "E0089BA2BE2CC74E85EF50D6D0",
+    "revision_number": 2,
+    "parent_revision_id": "999DC81E4C322DB78BABC3F695",
+    "content_sha256": "559e7b9d0e6296790b75ab8f2b1281d09093efc59a8876013e2f1b60d13614e5",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:49:40.292Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:relatively#s1",
+        "source_ref": "iitb-hwn:relatively#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/relatively",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +92,14 @@
           "pos": "adverb",
           "english_gloss": "to a moderate degree; fairly or somewhat",
           "formal_hindi": {
-            "devanagari": "कुछ हद तक",
-            "transliteration_simple": "kuchh had tak",
+            "devanagari": "अपेक्षाकृत",
+            "transliteration_simple": "apekshakrit",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अपेक्षाकृत",
-              "transliteration_simple": "apekshakrit",
+              "devanagari": "कुछ हद तक",
+              "transliteration_simple": "kuchh had tak",
               "gender": null
             }
           ],
@@ -105,16 +112,125 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "मौसम कुछ हद तक ठंडा है।",
-            "hindi_transliteration_simple": "mausam kuchh had tak thanda hai.",
-            "english": "The weather is relatively cold."
+            "hindi_devanagari": "इस वर्ष की वर्षा अपेक्षाकृत कम रही।",
+            "hindi_transliteration_simple": "is varsh ki varsha apekshakrit kam rahi.",
+            "english": "This year's rainfall remained relatively low."
           },
           "usage_note": "Used when 'relatively' means 'to some extent'; 'अपेक्षाकृत' also works but is more formal."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "999DC81E4C322DB78BABC3F695",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "cb7455633f2698ff97d244ced30fbb529497b184f72d59c7dc12c9eeb8037a40",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:49:40.292Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:relatively#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/relatively",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "relatively",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "when compared with something else; in relation to something",
+            "formal_hindi": {
+              "devanagari": "अपेक्षाकृत",
+              "transliteration_simple": "apekshakrit",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "तुलनात्मक रूप से",
+                "transliteration_simple": "tulnatmak roop se",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "तुलना में",
+                "roman": "tulna mein",
+                "kind": "everyday",
+                "note": "Very common in spoken comparisons."
+              },
+              {
+                "devanagari": "मुकाबले",
+                "roman": "mukable",
+                "kind": "everyday",
+                "note": "Colloquial, often used with 'ke'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह कमरा अपेक्षाकृत छोटा है।",
+              "hindi_transliteration_simple": "yah kamra apekshakrit chhota hai.",
+              "english": "This room is relatively small."
+            },
+            "usage_note": "Standard formal adverb for comparisons; common in written and news Hindi."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "to a moderate degree; fairly or somewhat",
+            "formal_hindi": {
+              "devanagari": "कुछ हद तक",
+              "transliteration_simple": "kuchh had tak",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अपेक्षाकृत",
+                "transliteration_simple": "apekshakrit",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "थोड़ा",
+                "roman": "thoda",
+                "kind": "everyday",
+                "note": "Everyday word for 'a little'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मौसम कुछ हद तक ठंडा है।",
+              "hindi_transliteration_simple": "mausam kuchh had tak thanda hai.",
+              "english": "The weather is relatively cold."
+            },
+            "usage_note": "Used when 'relatively' means 'to some extent'; 'अपेक्षाकृत' also works but is more formal."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

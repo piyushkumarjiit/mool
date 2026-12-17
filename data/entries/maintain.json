@@ -7,19 +7,21 @@
   "freq_rank": 2205,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "5D3E7EA79FD60B99255FB27525",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "acb3e166aee60bd006201f25345e49292d119c0e9b2ad721c74460950eff37e0",
+    "revision_id": "B9C319B1C3C2D7514C9618E9DF",
+    "revision_number": 2,
+    "parent_revision_id": "5D3E7EA79FD60B99255FB27525",
+    "content_sha256": "3add640462dc1a2d1e2906c0e26cf4872dad1c3fb8bf7399ee78d8efc5ecb046",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:50:08.052Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/maintain",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:maintain#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,14 @@
           "pos": "verb",
           "english_gloss": "to keep something in good condition or working order",
           "formal_hindi": {
-            "devanagari": "रखरखाव करना",
-            "transliteration_simple": "rakhrakhaav karna",
+            "devanagari": "सँभालना",
+            "transliteration_simple": "sanbhaalna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "सँभालना",
-              "transliteration_simple": "sanbhaalna",
+              "devanagari": "रखरखाव करना",
+              "transliteration_simple": "rakhrakhaav karna",
               "gender": null
             }
           ],
@@ -62,9 +74,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसे अपनी साइकिल का नियमित रखरखाव करना चाहिए।",
-            "hindi_transliteration_simple": "use apni cycle ka niyamit rakhrakhaav karna chahiye.",
-            "english": "He should maintain his bicycle regularly."
+            "hindi_devanagari": "वह अपनी पुरानी गाड़ी को बड़े ध्यान से सँभालता है।",
+            "hindi_transliteration_simple": "vah apni purani gaadi ko bade dhyan se sambhalta hai.",
+            "english": "He maintains his old car with great care."
           },
           "usage_note": "Use for upkeep of equipment, property, or systems."
         },
@@ -126,9 +138,132 @@
           "usage_note": "Used in formal or argumentative contexts for stating a firm claim."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "5D3E7EA79FD60B99255FB27525",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "acb3e166aee60bd006201f25345e49292d119c0e9b2ad721c74460950eff37e0",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:50:08.052Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/maintain",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "maintain",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to keep something in good condition or working order",
+            "formal_hindi": {
+              "devanagari": "रखरखाव करना",
+              "transliteration_simple": "rakhrakhaav karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सँभालना",
+                "transliteration_simple": "sanbhaalna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मेंटेन करना",
+                "roman": "maintain karna",
+                "kind": "english_loan",
+                "note": "Common in informal speech, especially for machines or schedules."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसे अपनी साइकिल का नियमित रखरखाव करना चाहिए।",
+              "hindi_transliteration_simple": "use apni cycle ka niyamit rakhrakhaav karna chahiye.",
+              "english": "He should maintain his bicycle regularly."
+            },
+            "usage_note": "Use for upkeep of equipment, property, or systems."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to keep a state, condition, or standard continuing",
+            "formal_hindi": {
+              "devanagari": "बनाए रखना",
+              "transliteration_simple": "banaae rakhna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "कायम रखना",
+                "transliteration_simple": "kaayam rakhna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मेंटेन रखना",
+                "roman": "maintain rakhna",
+                "kind": "english_loan",
+                "note": "Mixed English-Hindi phrase heard in casual conversation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कक्षा में अनुशासन बनाए रखना ज़रूरी है।",
+              "hindi_transliteration_simple": "kaksha mein anushasan banaae rakhna zaroori hai.",
+              "english": "It is important to maintain discipline in the classroom."
+            },
+            "usage_note": "Often used with abstract nouns like discipline, balance, or speed."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to strongly assert or affirm something to be true",
+            "formal_hindi": {
+              "devanagari": "दावा करना",
+              "transliteration_simple": "daava karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दृढ़ता से कहना",
+                "transliteration_simple": "dridhta se kahna",
+                "gender": null
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "उसने दावा किया कि वह निर्दोष है।",
+              "hindi_transliteration_simple": "usne daava kiya ki vah nirdosh hai.",
+              "english": "He maintained that he was innocent."
+            },
+            "usage_note": "Used in formal or argumentative contexts for stating a firm claim."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

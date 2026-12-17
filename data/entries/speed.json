@@ -7,19 +7,21 @@
   "freq_rank": 1060,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "619A1B06FB3C21B82920A3BC50",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "59f76fb389f7d65f42f5bc6a8117998febfb57cdf99bd2e5ef0af3b1cca6625a",
+    "revision_id": "01C83D0ED5372E7CD19A654A09",
+    "revision_number": 2,
+    "parent_revision_id": "619A1B06FB3C21B82920A3BC50",
+    "content_sha256": "357795c3862e8be00acd469fa0f148f089dd70479fdf045d356af37d658fba4f",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:10:10.415Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/speed",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:speed#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -90,14 +102,14 @@
           "pos": "noun",
           "english_gloss": "the quality of moving or acting quickly",
           "formal_hindi": {
-            "devanagari": "त्वरा",
-            "transliteration_simple": "tvarita",
+            "devanagari": "शीघ्रता",
+            "transliteration_simple": "shighrata",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "शीघ्रता",
-              "transliteration_simple": "shighrata",
+              "devanagari": "त्वरा",
+              "transliteration_simple": "tvarita",
               "gender": "f"
             }
           ],
@@ -106,26 +118,146 @@
               "devanagari": "तेज़ी",
               "roman": "tezi",
               "kind": "everyday",
-              "note": "Common spoken word for quickness."
+              "note": "common everyday word for quickness"
             },
             {
               "devanagari": "रफ़्तार",
               "roman": "raftaar",
               "kind": "everyday",
-              "note": "Also used for briskness or pace."
+              "note": "Urdu-origin everyday word for speed"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसकी त्वरा देखकर सब चकित रह गए।",
-            "hindi_transliteration_simple": "uski tvarita dekhkar sab chakit rah gaye.",
-            "english": "Everyone was amazed to see his speed."
+            "hindi_devanagari": "कार्य में शीघ्रता आवश्यक है।",
+            "hindi_transliteration_simple": "kary mein shighrata avashyak hai.",
+            "english": "Promptness in work is necessary."
           },
           "usage_note": "For the abstract quality of quickness, शीघ्रता is the most natural formal choice; त्वरा is attested but less common."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "619A1B06FB3C21B82920A3BC50",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "59f76fb389f7d65f42f5bc6a8117998febfb57cdf99bd2e5ef0af3b1cca6625a",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:10:10.415Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:speed#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/speed",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "speed",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the rate at which something moves or operates",
+            "formal_hindi": {
+              "devanagari": "गति",
+              "transliteration_simple": "gati",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "चाल",
+                "transliteration_simple": "chaal",
+                "gender": "f"
+              },
+              {
+                "devanagari": "वेग",
+                "transliteration_simple": "veg",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रफ़्तार",
+                "roman": "raftaar",
+                "kind": "everyday",
+                "note": "Very common in speech for vehicles and processes."
+              },
+              {
+                "devanagari": "स्पीड",
+                "roman": "speed",
+                "kind": "english_loan",
+                "note": "Widely used in urban speech and media."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस मोटर की गति बहुत अधिक है।",
+              "hindi_transliteration_simple": "is motor ki gati bahut adhik hai.",
+              "english": "The speed of this motor is very high."
+            },
+            "usage_note": "गति is the standard formal term for rate of motion; चाल and वेग are also attested formal alternatives."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the quality of moving or acting quickly",
+            "formal_hindi": {
+              "devanagari": "त्वरा",
+              "transliteration_simple": "tvarita",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "शीघ्रता",
+                "transliteration_simple": "shighrata",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "तेज़ी",
+                "roman": "tezi",
+                "kind": "everyday",
+                "note": "Common spoken word for quickness."
+              },
+              {
+                "devanagari": "रफ़्तार",
+                "roman": "raftaar",
+                "kind": "everyday",
+                "note": "Also used for briskness or pace."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसकी त्वरा देखकर सब चकित रह गए।",
+              "hindi_transliteration_simple": "uski tvarita dekhkar sab chakit rah gaye.",
+              "english": "Everyone was amazed to see his speed."
+            },
+            "usage_note": "For the abstract quality of quickness, शीघ्रता is the most natural formal choice; त्वरा is attested but less common."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

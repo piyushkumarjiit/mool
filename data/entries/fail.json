@@ -7,19 +7,21 @@
   "freq_rank": 1551,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "5E5339DDAD82B1535D4F5B406D",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "9d585473e8ddcb418b129da0dcb2585c121c7c23ecc6638d45a75237d48df119",
+    "revision_id": "C51C3112C0A3E2B319470E32AB",
+    "revision_number": 2,
+    "parent_revision_id": "5E5339DDAD82B1535D4F5B406D",
+    "content_sha256": "d2e6b6755af5ca7e5c3685e98f122b6ec8924451cf81660e33cf3730523e81ab",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:33:00.269Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:fail#s1",
+        "source_ref": "iitb-hwn:fail#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/fail",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -90,14 +97,14 @@
           "pos": "verb",
           "english_gloss": "of a machine or system, to stop working correctly",
           "formal_hindi": {
-            "devanagari": "खराब होना",
-            "transliteration_simple": "kharaab hona",
+            "devanagari": "विफल होना",
+            "transliteration_simple": "viphal hona",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "विफल होना",
-              "transliteration_simple": "viphal hona",
+              "devanagari": "खराब होना",
+              "transliteration_simple": "kharaab hona",
               "gender": null
             }
           ],
@@ -106,26 +113,146 @@
               "devanagari": "फेल होना",
               "roman": "fail hona",
               "kind": "english_loan",
-              "note": "Common in speech for machines, brakes, and systems."
+              "note": "English loan, everyday for a machine failing"
             },
             {
               "devanagari": "बंद होना",
               "roman": "band hona",
               "kind": "everyday",
-              "note": "Everyday way to say a device has stopped working."
+              "note": "colloquial 'stop working'"
             }
           ],
           "example": {
-            "hindi_devanagari": "बारिश में गाड़ी का ब्रेक खराब हो गया।",
-            "hindi_transliteration_simple": "baarish mein gaadi ka brake kharaab ho gaya.",
-            "english": "The car's brake failed in the rain."
+            "hindi_devanagari": "यह यंत्र बार-बार विफल हो रहा है।",
+            "hindi_transliteration_simple": "yah yantr baar-baar viphal ho raha hai.",
+            "english": "This machine is failing again and again."
           },
           "usage_note": "खराब होना is the natural formal choice for equipment; विफल होना is more formal and often used for systems or plans."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "5E5339DDAD82B1535D4F5B406D",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "9d585473e8ddcb418b129da0dcb2585c121c7c23ecc6638d45a75237d48df119",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:33:00.269Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:fail#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/fail",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "fail",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to be unsuccessful in achieving a goal or in an attempt",
+            "formal_hindi": {
+              "devanagari": "असफल होना",
+              "transliteration_simple": "asaphal hona",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विफल होना",
+                "transliteration_simple": "viphal hona",
+                "gender": null
+              },
+              {
+                "devanagari": "अनुत्तीर्ण होना",
+                "transliteration_simple": "anuttirn hona",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फेल होना",
+                "roman": "fail hona",
+                "kind": "english_loan",
+                "note": "Extremely common in speech, especially for exams and attempts."
+              },
+              {
+                "devanagari": "नाकाम होना",
+                "roman": "naakaam hona",
+                "kind": "everyday",
+                "note": "Common in everyday speech for an unsuccessful effort."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह परीक्षा में असफल हो गया।",
+              "hindi_transliteration_simple": "vah pariksha mein asaphal ho gaya.",
+              "english": "He failed in the examination."
+            },
+            "usage_note": "The most neutral formal choice for not succeeding; अनुत्तीर्ण होना is especially used for exams."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "of a machine or system, to stop working correctly",
+            "formal_hindi": {
+              "devanagari": "खराब होना",
+              "transliteration_simple": "kharaab hona",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "विफल होना",
+                "transliteration_simple": "viphal hona",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फेल होना",
+                "roman": "fail hona",
+                "kind": "english_loan",
+                "note": "Common in speech for machines, brakes, and systems."
+              },
+              {
+                "devanagari": "बंद होना",
+                "roman": "band hona",
+                "kind": "everyday",
+                "note": "Everyday way to say a device has stopped working."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बारिश में गाड़ी का ब्रेक खराब हो गया।",
+              "hindi_transliteration_simple": "baarish mein gaadi ka brake kharaab ho gaya.",
+              "english": "The car's brake failed in the rain."
+            },
+            "usage_note": "खराब होना is the natural formal choice for equipment; विफल होना is more formal and often used for systems or plans."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

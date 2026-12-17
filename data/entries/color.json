@@ -7,19 +7,21 @@
   "freq_rank": 1259,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "B40EDFB009049E717D8F6B417C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "5067ee9d634d1e78938b8f12b733c946a958e887e176dc4834bdfa21483abe94",
+    "revision_id": "C745736C18E60F19108D6404DC",
+    "revision_number": 2,
+    "parent_revision_id": "B40EDFB009049E717D8F6B417C",
+    "content_sha256": "23c80127f70c540ed761d5f04c5a196484b40ef7e2f2d9705aca50c5740f8268",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:13:18.781Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/color",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,14 +81,14 @@
           "pos": "noun",
           "english_gloss": "a substance used to give color to something, such as paint or dye",
           "formal_hindi": {
-            "devanagari": "रंग",
-            "transliteration_simple": "rang",
+            "devanagari": "रंजक",
+            "transliteration_simple": "ranjak",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "रंजक",
-              "transliteration_simple": "ranjak",
+              "devanagari": "रंग",
+              "transliteration_simple": "rang",
               "gender": "m"
             }
           ],
@@ -94,16 +101,114 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "दीवार पर नया रंग लगाया गया।",
-            "hindi_transliteration_simple": "deevar par naya rang lagaya gaya.",
-            "english": "A new coat of paint was applied to the wall."
+            "hindi_devanagari": "चित्रकार ने कपड़े को रंगने के लिए प्राकृतिक रंजक का प्रयोग किया।",
+            "hindi_transliteration_simple": "chitrakar ne kapde ko rangne ke liye prakritik ranjak ka prayog kiya.",
+            "english": "The painter used a natural dye to color the cloth."
           },
           "usage_note": "Used for paint or coloring material; रंजक is more technical."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "B40EDFB009049E717D8F6B417C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "5067ee9d634d1e78938b8f12b733c946a958e887e176dc4834bdfa21483abe94",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:13:18.781Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/color",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "color",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the quality of an object or light as perceived by the eye, such as red, blue, or green",
+            "formal_hindi": {
+              "devanagari": "रंग",
+              "transliteration_simple": "rang",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वर्ण",
+                "transliteration_simple": "varn",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कलर",
+                "roman": "color",
+                "kind": "english_loan",
+                "note": "Common in urban speech and commercial contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस कपड़े का रंग बहुत सुंदर है।",
+              "hindi_transliteration_simple": "is kapde ka rang bahut sundar hai.",
+              "english": "The color of this cloth is very beautiful."
+            },
+            "usage_note": "The standard everyday Hindi word for color; वर्ण is more formal or literary."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a substance used to give color to something, such as paint or dye",
+            "formal_hindi": {
+              "devanagari": "रंग",
+              "transliteration_simple": "rang",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "रंजक",
+                "transliteration_simple": "ranjak",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "डाई",
+                "roman": "daai",
+                "kind": "english_loan",
+                "note": "Common for dye used on fabric or hair."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दीवार पर नया रंग लगाया गया।",
+              "hindi_transliteration_simple": "deevar par naya rang lagaya gaya.",
+              "english": "A new coat of paint was applied to the wall."
+            },
+            "usage_note": "Used for paint or coloring material; रंजक is more technical."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

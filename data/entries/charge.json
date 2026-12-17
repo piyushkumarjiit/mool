@@ -7,19 +7,21 @@
   "freq_rank": 973,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "DC3A7513CCC8BB78C63CAED44A",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "f6b9bb9bc4823739a1575ca9f23aa058ad95602c2890c6fd3eba4b8a3debfd4d",
+    "revision_id": "242E3C15871642BA23F8643F8A",
+    "revision_number": 2,
+    "parent_revision_id": "DC3A7513CCC8BB78C63CAED44A",
+    "content_sha256": "781a2bb2d86e3e1726d48f73da3241f1c5b18c6f63b298408a2a5b60377d2a49",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:43:43.769Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/charge",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:charge#s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -80,11 +92,16 @@
           "pos": "noun",
           "english_gloss": "a formal accusation that someone has done something wrong",
           "formal_hindi": {
-            "devanagari": "आरोप",
-            "transliteration_simple": "aarop",
+            "devanagari": "दोषारोपण",
+            "transliteration_simple": "doshaaropan",
             "gender": "m"
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "आरोप",
+              "transliteration_simple": "aarop",
+              "gender": "m"
+            },
             {
               "devanagari": "अभियोग",
               "transliteration_simple": "abhiyog",
@@ -96,13 +113,13 @@
               "devanagari": "इल्ज़ाम",
               "roman": "ilzaam",
               "kind": "everyday",
-              "note": "Common spoken word for blame or accusation."
+              "note": "Urdu-origin everyday word for accusation"
             }
           ],
           "example": {
-            "hindi_devanagari": "पुलिस ने उस पर चोरी का आरोप लगाया।",
-            "hindi_transliteration_simple": "pulis ne us par chori ka aarop lagaya.",
-            "english": "The police brought a charge of theft against him."
+            "hindi_devanagari": "न्यायालय में उसके विरुद्ध गंभीर दोषारोपण किया गया।",
+            "hindi_transliteration_simple": "nyayalay mein uske viruddh gambhir dosharopan kiya gaya.",
+            "english": "A serious accusation was made against him in the court."
           },
           "usage_note": "Standard term for an accusation in legal and formal contexts."
         },
@@ -133,9 +150,139 @@
           "usage_note": "Used for a sudden forceful rush or attack, especially in military or sports contexts."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "DC3A7513CCC8BB78C63CAED44A",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "f6b9bb9bc4823739a1575ca9f23aa058ad95602c2890c6fd3eba4b8a3debfd4d",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:43:43.769Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/charge",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "charge",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the amount of money asked for a service or item",
+            "formal_hindi": {
+              "devanagari": "शुल्क",
+              "transliteration_simple": "shulk",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मूल्य",
+                "transliteration_simple": "mulya",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "चार्ज",
+                "roman": "charge",
+                "kind": "english_loan",
+                "note": "Very common in shops, bills, and service contexts."
+              },
+              {
+                "devanagari": "दाम",
+                "roman": "daam",
+                "kind": "everyday",
+                "note": "Everyday word for price or rate."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस सेवा का शुल्क पचास रुपये है।",
+              "hindi_transliteration_simple": "is seva ka shulk pachas rupaye hai.",
+              "english": "The charge for this service is fifty rupees."
+            },
+            "usage_note": "Standard formal term for a fee or price charged for a service."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a formal accusation that someone has done something wrong",
+            "formal_hindi": {
+              "devanagari": "आरोप",
+              "transliteration_simple": "aarop",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अभियोग",
+                "transliteration_simple": "abhiyog",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "इल्ज़ाम",
+                "roman": "ilzaam",
+                "kind": "everyday",
+                "note": "Common spoken word for blame or accusation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पुलिस ने उस पर चोरी का आरोप लगाया।",
+              "hindi_transliteration_simple": "pulis ne us par chori ka aarop lagaya.",
+              "english": "The police brought a charge of theft against him."
+            },
+            "usage_note": "Standard term for an accusation in legal and formal contexts."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a forceful forward rush or attack",
+            "formal_hindi": {
+              "devanagari": "धावा",
+              "transliteration_simple": "dhaava",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "हमला",
+                "roman": "hamla",
+                "kind": "everyday",
+                "note": "Common everyday word for an attack."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "सैनिकों ने शत्रु पर धावा बोला।",
+              "hindi_transliteration_simple": "sainikon ne shatru par dhaava bola.",
+              "english": "The soldiers made a charge against the enemy."
+            },
+            "usage_note": "Used for a sudden forceful rush or attack, especially in military or sports contexts."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

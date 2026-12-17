@@ -7,19 +7,21 @@
   "freq_rank": 5552,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "B375685BB91A2394801CF25B3C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "c553d2738738bc3c46aa31373bb72a40c8bfa22bcd484060da77e1a1b2376735",
+    "revision_id": "333E67D1B2BB1926770DDA2C64",
+    "revision_number": 2,
+    "parent_revision_id": "B375685BB91A2394801CF25B3C",
+    "content_sha256": "23f0e79f11b609628470c0ae7f868e00f1a8c56fb0977b5f0ebb0b4818eb0721",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:50:00.478Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/wallet",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,30 +86,133 @@
           "pos": "noun",
           "english_gloss": "a digital wallet or stored-value account on a phone or online service",
           "formal_hindi": {
-            "devanagari": "वॉलेट",
-            "transliteration_simple": "wallet",
+            "devanagari": "डिजिटल बटुआ",
+            "transliteration_simple": "digital batua",
             "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "बटुआ",
+              "transliteration_simple": "batua",
+              "gender": "m"
+            }
+          ],
           "also_heard": [
             {
-              "devanagari": "डिजिटल बटुआ",
-              "roman": "digital batua",
-              "kind": "everyday",
-              "note": "Descriptive spoken phrase used when the digital sense needs to be made explicit."
+              "devanagari": "वॉलेट",
+              "roman": "wallet",
+              "kind": "english_loan",
+              "note": "English loan used for phone/online wallet"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने वॉलेट में पैसे डालकर बिल का भुगतान किया।",
-            "hindi_transliteration_simple": "usne wallet mein paise daal kar bill ka bhugtan kiya.",
-            "english": "She added money to the wallet and paid the bill."
+            "hindi_devanagari": "उसने अपने डिजिटल बटुए से भुगतान किया।",
+            "hindi_transliteration_simple": "usne apne digital butue se bhugtan kiya.",
+            "english": "He made the payment from his digital wallet."
           },
           "usage_note": "For the digital sense, the naturalized loanword वॉलेट is the established term in real usage; avoid forcing a literal calque."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "B375685BB91A2394801CF25B3C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "c553d2738738bc3c46aa31373bb72a40c8bfa22bcd484060da77e1a1b2376735",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:50:00.478Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:wallet#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/wallet",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "wallet",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a small flat case, usually of leather, for carrying paper money, cards, and similar items",
+            "formal_hindi": {
+              "devanagari": "बटुआ",
+              "transliteration_simple": "batua",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "पर्स",
+                "transliteration_simple": "pars",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "वॉलेट",
+                "roman": "wallet",
+                "kind": "english_loan",
+                "note": "Common in urban speech, especially for slim card holders."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने बटुए से नोट निकालकर भुगतान किया।",
+              "hindi_transliteration_simple": "usne batue se not nikal kar bhugtan kiya.",
+              "english": "He took a note out of his wallet and paid."
+            },
+            "usage_note": "The standard everyday Hindi word for a money wallet; पर्स is also widely used and is treated here as an alternative formal form."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a digital wallet or stored-value account on a phone or online service",
+            "formal_hindi": {
+              "devanagari": "वॉलेट",
+              "transliteration_simple": "wallet",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "डिजिटल बटुआ",
+                "roman": "digital batua",
+                "kind": "everyday",
+                "note": "Descriptive spoken phrase used when the digital sense needs to be made explicit."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने वॉलेट में पैसे डालकर बिल का भुगतान किया।",
+              "hindi_transliteration_simple": "usne wallet mein paise daal kar bill ka bhugtan kiya.",
+              "english": "She added money to the wallet and paid the bill."
+            },
+            "usage_note": "For the digital sense, the naturalized loanword वॉलेट is the established term in real usage; avoid forcing a literal calque."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

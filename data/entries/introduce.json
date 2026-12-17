@@ -7,19 +7,21 @@
   "freq_rank": 1900,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "340506774E8A162657E47FC43D",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "8f1663b67c85537b7b24cde810b255c0d729f8ec3658bac2a8641f88740bf4ae",
+    "revision_id": "BFEA7B74B4078578A000B397B8",
+    "revision_number": 2,
+    "parent_revision_id": "340506774E8A162657E47FC43D",
+    "content_sha256": "607e99eb1c862316f5eb43698b184f58bceeb0af9a7f412ad823f0594298751d",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:45:18.186Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/introduce",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -117,36 +124,188 @@
           "pos": "verb",
           "english_gloss": "to bring something into use or practice for the first time",
           "formal_hindi": {
-            "devanagari": "लागू करना",
-            "transliteration_simple": "laagu karana",
+            "devanagari": "प्रचलन में लाना",
+            "transliteration_simple": "prachalan mein laana",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "शुरू करना",
-              "transliteration_simple": "shuru karana",
+              "devanagari": "लागू करना",
+              "transliteration_simple": "laagu karana",
+              "gender": null
+            },
+            {
+              "devanagari": "आरंभ करना",
+              "transliteration_simple": "aarambh karana",
               "gender": null
             }
           ],
           "also_heard": [
             {
+              "devanagari": "शुरू करना",
+              "roman": "shuru karna",
+              "kind": "everyday",
+              "note": "everyday Perso-Arabic word for 'start'"
+            },
+            {
               "devanagari": "चालू करना",
               "roman": "chaalu karna",
               "kind": "everyday",
-              "note": "Common spoken phrase for starting a system or practice."
+              "note": "everyday word for 'switch on/start'"
             }
           ],
           "example": {
-            "hindi_devanagari": "सरकार ने नई योजना लागू की।",
-            "hindi_transliteration_simple": "sarkar ne nayi yojana laagu ki.",
-            "english": "The government introduced a new scheme."
+            "hindi_devanagari": "सरकार ने नई शिक्षा नीति को प्रचलन में लाना निश्चित किया है।",
+            "hindi_transliteration_simple": "sarkar ne nai shiksha niti ko prachalan mein laana nishchit kiya hai.",
+            "english": "The government has decided to bring the new education policy into practice."
           },
           "usage_note": "Standard for implementing rules, schemes, or practices."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "340506774E8A162657E47FC43D",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "8f1663b67c85537b7b24cde810b255c0d729f8ec3658bac2a8641f88740bf4ae",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:45:18.186Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:introduce#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/introduce",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "introduce",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to cause two people to become acquainted with each other",
+            "formal_hindi": {
+              "devanagari": "परिचय कराना",
+              "transliteration_simple": "parichay karana",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "मिलाना",
+                "roman": "milana",
+                "kind": "everyday",
+                "note": "Common in casual speech for bringing people together."
+              },
+              {
+                "devanagari": "इंट्रोड्यूस करना",
+                "roman": "introduce karna",
+                "kind": "english_loan",
+                "note": "Frequent in urban and bilingual conversation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपने मित्र का परिचय अपने पिता से कराया।",
+              "hindi_transliteration_simple": "usne apne mitra ka parichay apne pita se karaya.",
+              "english": "He introduced his friend to his father."
+            },
+            "usage_note": "Standard formal expression for introducing people to one another."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to present or announce something publicly for the first time",
+            "formal_hindi": {
+              "devanagari": "प्रस्तुत करना",
+              "transliteration_simple": "prastut karana",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आरंभ करना",
+                "transliteration_simple": "aarambh karana",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "शुरू करना",
+                "roman": "shuru karna",
+                "kind": "everyday",
+                "note": "Everyday spoken term for starting or launching something."
+              },
+              {
+                "devanagari": "लॉन्च करना",
+                "roman": "launch karna",
+                "kind": "english_loan",
+                "note": "Common in media and business contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कंपनी ने नया उत्पाद बाजार में प्रस्तुत किया।",
+              "hindi_transliteration_simple": "kampani ne naya utpad bazaar mein prastut kiya.",
+              "english": "The company introduced a new product in the market."
+            },
+            "usage_note": "Used for launching products, ideas, or formal announcements."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to bring something into use or practice for the first time",
+            "formal_hindi": {
+              "devanagari": "लागू करना",
+              "transliteration_simple": "laagu karana",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "शुरू करना",
+                "transliteration_simple": "shuru karana",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "चालू करना",
+                "roman": "chaalu karna",
+                "kind": "everyday",
+                "note": "Common spoken phrase for starting a system or practice."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "सरकार ने नई योजना लागू की।",
+              "hindi_transliteration_simple": "sarkar ne nayi yojana laagu ki.",
+              "english": "The government introduced a new scheme."
+            },
+            "usage_note": "Standard for implementing rules, schemes, or practices."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

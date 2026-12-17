@@ -7,19 +7,21 @@
   "freq_rank": 605,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "65293286820364C3CE10E30419",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "64bf211f9990b5f2081e56a46599ae8c2319764496a14023a602509be5e5ae8d",
+    "revision_id": "C63B1FFC10CEEF532819E4ECAA",
+    "revision_number": 2,
+    "parent_revision_id": "65293286820364C3CE10E30419",
+    "content_sha256": "cbdc6f5ef747dcb8dd8148fa3d3017fa1881ad893b1407725be7110d50fcdb0e",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:58:56.807Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/lead",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -111,14 +118,19 @@
           "pos": "verb",
           "english_gloss": "to guide or show the way to someone",
           "formal_hindi": {
-            "devanagari": "राह दिखाना",
-            "transliteration_simple": "raah dikhana",
+            "devanagari": "मार्गदर्शन करना",
+            "transliteration_simple": "margdarshan karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "मार्गदर्शन करना",
-              "transliteration_simple": "margdarshan karna",
+              "devanagari": "राह दिखाना",
+              "transliteration_simple": "raah dikhana",
+              "gender": null
+            },
+            {
+              "devanagari": "पथ दिखाना",
+              "transliteration_simple": "path dikhana",
               "gender": null
             }
           ],
@@ -131,16 +143,151 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "मार्गदर्शक ने यात्रियों को राह दिखाई।",
-            "hindi_transliteration_simple": "margdarshak ne yatriyon ko raah dikhai.",
-            "english": "The guide led the travellers along the way."
+            "hindi_devanagari": "गुरुजी ने निराश्रित यात्रियों का मार्गदर्शन करके उन्हें सुरक्षित स्थान तक पहुँचाया।",
+            "hindi_transliteration_simple": "guruji ne nirashrit yatriyon ka margdarshan karke unhen surakshit sthan tak pahunchaya.",
+            "english": "The teacher guided the stranded travellers and brought them to a safe place."
           },
           "usage_note": "Verb sense covering guidance of people or groups; for leading a team, नेतृत्व करना is also used."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "65293286820364C3CE10E30419",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "64bf211f9990b5f2081e56a46599ae8c2319764496a14023a602509be5e5ae8d",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:58:56.807Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:lead#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/lead",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "lead",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a heavy soft bluish-grey metal used in pipes, batteries and weights",
+            "formal_hindi": {
+              "devanagari": "सीसा",
+              "transliteration_simple": "seesa",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "लेड",
+                "transliteration_simple": "led",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सीसे",
+                "roman": "seese",
+                "kind": "everyday",
+                "note": "Oblique form often heard in speech when referring to the metal."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पुरानी इमारतों की पाइपें सीसे की बनी होती थीं।",
+              "hindi_transliteration_simple": "purani imaraton ki paipen seesa ki bani hoti thin.",
+              "english": "The pipes of old buildings used to be made of lead."
+            },
+            "usage_note": "Standard Hindi name for the metal; the loanword लेड is also widely understood."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the position of being ahead of others in a race or competition",
+            "formal_hindi": {
+              "devanagari": "बढ़त",
+              "transliteration_simple": "badhat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अग्रता",
+                "transliteration_simple": "agrata",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "लीड",
+                "roman": "lead",
+                "kind": "english_loan",
+                "note": "Common in sports commentary and everyday talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दौड़ के आखिरी चक्कर में उसने बढ़त बना ली।",
+              "hindi_transliteration_simple": "daud ke aakhri chakkar mein usne badhat bana li.",
+              "english": "He took the lead in the final lap of the race."
+            },
+            "usage_note": "Used for a margin of advantage in races, polls and competitions."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to guide or show the way to someone",
+            "formal_hindi": {
+              "devanagari": "राह दिखाना",
+              "transliteration_simple": "raah dikhana",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मार्गदर्शन करना",
+                "transliteration_simple": "margdarshan karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "आगे ले जाना",
+                "roman": "aage le jaana",
+                "kind": "everyday",
+                "note": "Spoken phrasing for physically leading someone somewhere."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मार्गदर्शक ने यात्रियों को राह दिखाई।",
+              "hindi_transliteration_simple": "margdarshak ne yatriyon ko raah dikhai.",
+              "english": "The guide led the travellers along the way."
+            },
+            "usage_note": "Verb sense covering guidance of people or groups; for leading a team, नेतृत्व करना is also used."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
+  ]
 }

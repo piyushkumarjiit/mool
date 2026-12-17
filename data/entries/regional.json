@@ -7,19 +7,21 @@
   "freq_rank": 1916,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "5358ABF3252A1FB518C47D7892",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "a748f8ed1274d64cc67a4dec25d9ad3abe702baae8e07ce94ddc7908dd2c8e87",
+    "revision_id": "400E17BB9823FDD7FE22FA5AF6",
+    "revision_number": 2,
+    "parent_revision_id": "5358ABF3252A1FB518C47D7892",
+    "content_sha256": "81f0e09128a0d4e32eda4d472e65f0edb0c452749ea06785af1a65b7b49b8c4d",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:45:34.066Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/regional",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:regional#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,14 +86,19 @@
           "pos": "adjective",
           "english_gloss": "relating to a large geographic area or part of a country",
           "formal_hindi": {
-            "devanagari": "क्षेत्रीय",
-            "transliteration_simple": "kshetriya",
+            "devanagari": "प्रादेशिक",
+            "transliteration_simple": "pradeshik",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "प्रादेशिक",
-              "transliteration_simple": "pradeshik",
+              "devanagari": "क्षेत्रीय",
+              "transliteration_simple": "kshetriya",
+              "gender": null
+            },
+            {
+              "devanagari": "आंचलिक",
+              "transliteration_simple": "aanchalik",
               "gender": null
             }
           ],
@@ -94,9 +111,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "क्षेत्रीय सहयोग बढ़ रहा है।",
-            "hindi_transliteration_simple": "kshetriya sahyog badh raha hai.",
-            "english": "Regional cooperation is increasing."
+            "hindi_devanagari": "प्रादेशिक विकास परिषद ने इस क्षेत्र की सड़कों और विद्यालयों के लिए नई योजना स्वीकृत की।",
+            "hindi_transliteration_simple": "praadeshik vikaas parishad ne is kshetra ki sadkon aur vidyalayon ke liye nai yojana sveekrit ki.",
+            "english": "The regional development council approved a new plan for the roads and schools of this area."
           },
           "usage_note": "Used for broad geographic or administrative regions."
         },
@@ -133,9 +150,139 @@
           "usage_note": "Used in medical contexts for a localized body area."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "5358ABF3252A1FB518C47D7892",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "a748f8ed1274d64cc67a4dec25d9ad3abe702baae8e07ce94ddc7908dd2c8e87",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:45:34.066Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/regional",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "regional",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "relating to a particular region or district",
+            "formal_hindi": {
+              "devanagari": "क्षेत्रीय",
+              "transliteration_simple": "kshetriya",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रादेशिक",
+                "transliteration_simple": "pradeshik",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रीजनल",
+                "roman": "regional",
+                "kind": "english_loan",
+                "note": "Common in urban and media contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह क्षेत्रीय भाषा है।",
+              "hindi_transliteration_simple": "yah kshetriya bhasha hai.",
+              "english": "This is a regional language."
+            },
+            "usage_note": "Standard formal term for regional matters; प्रादेशिक is also common in official contexts."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "relating to a large geographic area or part of a country",
+            "formal_hindi": {
+              "devanagari": "क्षेत्रीय",
+              "transliteration_simple": "kshetriya",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रादेशिक",
+                "transliteration_simple": "pradeshik",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रीजनल",
+                "roman": "regional",
+                "kind": "english_loan",
+                "note": "Frequently used in news and business language."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "क्षेत्रीय सहयोग बढ़ रहा है।",
+              "hindi_transliteration_simple": "kshetriya sahyog badh raha hai.",
+              "english": "Regional cooperation is increasing."
+            },
+            "usage_note": "Used for broad geographic or administrative regions."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "relating to a part of the body",
+            "formal_hindi": {
+              "devanagari": "क्षेत्रीय",
+              "transliteration_simple": "kshetriya",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रादेशिक",
+                "transliteration_simple": "pradeshik",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रीजनल",
+                "roman": "regional",
+                "kind": "english_loan",
+                "note": "Used in medical and technical contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "क्षेत्रीय दर्द के लिए यह दवा है।",
+              "hindi_transliteration_simple": "kshetriya dard ke liye yah dava hai.",
+              "english": "This medicine is for regional pain."
+            },
+            "usage_note": "Used in medical contexts for a localized body area."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 1919,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "7B2079C650E31A67A39ED951B0",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "a7453514bc1c4a4af898c59a7fefd2b1a87b2506019c6c47a921d1de7d8feb36",
+    "revision_id": "FF2824EEDBC2C4DEDA3DDC1FFC",
+    "revision_number": 2,
+    "parent_revision_id": "7B2079C650E31A67A39ED951B0",
+    "content_sha256": "4891dbb3a3c38b5abbac1e0926af49c293323ae907c76611542d5c8226571f6b",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:45:36.442Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/shape",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +92,14 @@
           "pos": "noun",
           "english_gloss": "the condition or state of something, especially health or fitness",
           "formal_hindi": {
-            "devanagari": "हालत",
-            "transliteration_simple": "haalat",
+            "devanagari": "दशा",
+            "transliteration_simple": "dasha",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "दशा",
-              "transliteration_simple": "dasha",
+              "devanagari": "स्थिति",
+              "transliteration_simple": "sthiti",
               "gender": "f"
             }
           ],
@@ -102,19 +109,134 @@
               "roman": "haal",
               "kind": "everyday",
               "note": "Very common in spoken Hindi for one's condition."
+            },
+            {
+              "devanagari": "हालत",
+              "roman": "haalat",
+              "kind": "everyday",
+              "note": "Urdu/Perso-Arabic loan for condition or state"
             }
           ],
           "example": {
-            "hindi_devanagari": "कई दिनों की बीमारी के बाद उसकी हालत सुधर रही है।",
-            "hindi_transliteration_simple": "kai dinon ki bimari ke baad uski haalat sudhar rahi hai.",
-            "english": "After days of illness, his condition is improving."
+            "hindi_devanagari": "उसकी दशा अब पहले से बहुत अच्छी है।",
+            "hindi_transliteration_simple": "uski dasha ab pahle se bahut achchhi hai.",
+            "english": "His condition is now much better than before."
           },
           "usage_note": "Used for physical condition or general state, often in health contexts."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "7B2079C650E31A67A39ED951B0",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "a7453514bc1c4a4af898c59a7fefd2b1a87b2506019c6c47a921d1de7d8feb36",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:45:36.442Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:shape#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/shape",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "shape",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the outline or outer form of something",
+            "formal_hindi": {
+              "devanagari": "आकृति",
+              "transliteration_simple": "aakriti",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "आकार",
+                "transliteration_simple": "aakaar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "शेप",
+                "roman": "shape",
+                "kind": "english_loan",
+                "note": "Common in casual urban speech."
+              },
+              {
+                "devanagari": "ढांचा",
+                "roman": "dhaancha",
+                "kind": "everyday",
+                "note": "Often used for a rough frame or build."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस मेज़ की आकृति गोल है।",
+              "hindi_transliteration_simple": "is mez ki aakriti gol hai.",
+              "english": "The shape of this table is round."
+            },
+            "usage_note": "Standard word for the outline or form of an object."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the condition or state of something, especially health or fitness",
+            "formal_hindi": {
+              "devanagari": "हालत",
+              "transliteration_simple": "haalat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दशा",
+                "transliteration_simple": "dasha",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "हाल",
+                "roman": "haal",
+                "kind": "everyday",
+                "note": "Very common in spoken Hindi for one's condition."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कई दिनों की बीमारी के बाद उसकी हालत सुधर रही है।",
+              "hindi_transliteration_simple": "kai dinon ki bimari ke baad uski haalat sudhar rahi hai.",
+              "english": "After days of illness, his condition is improving."
+            },
+            "usage_note": "Used for physical condition or general state, often in health contexts."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

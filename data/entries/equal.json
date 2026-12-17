@@ -7,19 +7,21 @@
   "freq_rank": 2195,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "340FDC865E53F0B539882A5473",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "4342890f51415b1c0004ef042b829f2b25cf9dab3c737c4f2a78a8f968b7e236",
+    "revision_id": "035313F62D807B4AF28D527F12",
+    "revision_number": 2,
+    "parent_revision_id": "340FDC865E53F0B539882A5473",
+    "content_sha256": "01fb0244c4c2f2d9cb66bd35aa5008809528739e2761d26624cc97392e3057dd",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:49:59.719Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/equal",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,8 +86,8 @@
           "pos": "verb",
           "english_gloss": "to be the same as; to match",
           "formal_hindi": {
-            "devanagari": "बराबर होना",
-            "transliteration_simple": "baraabar hona",
+            "devanagari": "तुल्य होना",
+            "transliteration_simple": "tulya hona",
             "gender": null
           },
           "alt_formal_hindi": [
@@ -90,18 +97,121 @@
               "gender": null
             }
           ],
-          "also_heard": [],
+          "also_heard": [
+            {
+              "devanagari": "बराबर होना",
+              "roman": "baraabar hona",
+              "kind": "everyday",
+              "note": "Everyday Perso-Arabic-based phrase for to equal/match"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "इसका मूल्य उसके बराबर होता है।",
-            "hindi_transliteration_simple": "iska mulya uske baraabar hota hai.",
-            "english": "Its value is equal to that."
+            "hindi_devanagari": "उसकी कार्यक्षमता मेरी कार्यक्षमता के तुल्य है।",
+            "hindi_transliteration_simple": "uski karyakshamta meri karyakshamta ke tulya hai.",
+            "english": "His efficiency is equal to my efficiency."
           },
           "usage_note": "Common verbal phrase for 'to be equal to'."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "340FDC865E53F0B539882A5473",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "4342890f51415b1c0004ef042b829f2b25cf9dab3c737c4f2a78a8f968b7e236",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:49:59.719Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/equal",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "equal",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "the same in size, amount, value, or status",
+            "formal_hindi": {
+              "devanagari": "समान",
+              "transliteration_simple": "samaan",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बराबर",
+                "transliteration_simple": "baraabar",
+                "gender": null
+              },
+              {
+                "devanagari": "तुल्य",
+                "transliteration_simple": "tulya",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "इकतान",
+                "roman": "iktaan",
+                "kind": "everyday",
+                "note": "Less common; used in some regions for 'identical'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दोनों पक्षों को समान अधिकार मिले।",
+              "hindi_transliteration_simple": "dono pakshon ko samaan adhikaar mile.",
+              "english": "Both sides received equal rights."
+            },
+            "usage_note": "Standard adjective for equality in rights, amount, or status."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to be the same as; to match",
+            "formal_hindi": {
+              "devanagari": "बराबर होना",
+              "transliteration_simple": "baraabar hona",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "समान होना",
+                "transliteration_simple": "samaan hona",
+                "gender": null
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "इसका मूल्य उसके बराबर होता है।",
+              "hindi_transliteration_simple": "iska mulya uske baraabar hota hai.",
+              "english": "Its value is equal to that."
+            },
+            "usage_note": "Common verbal phrase for 'to be equal to'."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

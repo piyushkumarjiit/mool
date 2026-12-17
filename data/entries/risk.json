@@ -7,19 +7,21 @@
   "freq_rank": 917,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "E21651CD732CBE547A91F2B2AE",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "2f0246ff7c17cc1db8104e35c36e59f691ec3912d36f1448a4400094ed2163fa",
+    "revision_id": "ECD8A43AAF5A58E4EC0122A9AF",
+    "revision_number": 2,
+    "parent_revision_id": "E21651CD732CBE547A91F2B2AE",
+    "content_sha256": "c8df5ee6694838cdbc789889f8f6c9e2ed864d0ba5a42869b5ca720a232e1be6",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:07:54.047Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/risk",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,35 +49,41 @@
           "pos": "noun",
           "english_gloss": "the chance that something bad or harmful may happen",
           "formal_hindi": {
-            "devanagari": "जोखिम",
-            "transliteration_simple": "jokhim",
+            "devanagari": "संकट",
+            "transliteration_simple": "sankat",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "संकट",
-              "transliteration_simple": "sankat",
-              "gender": "m"
+              "devanagari": "आपदा",
+              "transliteration_simple": "aapada",
+              "gender": "f"
             }
           ],
           "also_heard": [
-            {
-              "devanagari": "ख़तरा",
-              "roman": "khatra",
-              "kind": "everyday",
-              "note": "Very common in everyday speech for danger or risk."
-            },
             {
               "devanagari": "रिस्क",
               "roman": "risk",
               "kind": "english_loan",
               "note": "Frequent in business and urban conversation."
+            },
+            {
+              "devanagari": "जोखिम",
+              "roman": "jokhim",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan, common in speech"
+            },
+            {
+              "devanagari": "ख़तरा",
+              "roman": "khatra",
+              "kind": "everyday",
+              "note": "Urdu loan for danger"
             }
           ],
           "example": {
-            "hindi_devanagari": "इस काम में बहुत जोखिम है।",
-            "hindi_transliteration_simple": "is kaam mein bahut jokhim hai.",
-            "english": "There is a lot of risk in this work."
+            "hindi_devanagari": "यह कार्य अत्यधिक संकट से भरा हुआ है।",
+            "hindi_transliteration_simple": "yah kary atyadhik sankat se bhara hua hai.",
+            "english": "This task is filled with great risk."
           },
           "usage_note": "The standard formal noun for general risk or hazard; ख़तरा is the everyday spoken alternative."
         },
@@ -101,9 +114,107 @@
           "usage_note": "Used for financial or business exposure to loss; the same formal term covers both general and financial senses."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "E21651CD732CBE547A91F2B2AE",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "2f0246ff7c17cc1db8104e35c36e59f691ec3912d36f1448a4400094ed2163fa",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:07:54.047Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/risk",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "risk",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the chance that something bad or harmful may happen",
+            "formal_hindi": {
+              "devanagari": "जोखिम",
+              "transliteration_simple": "jokhim",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "संकट",
+                "transliteration_simple": "sankat",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ख़तरा",
+                "roman": "khatra",
+                "kind": "everyday",
+                "note": "Very common in everyday speech for danger or risk."
+              },
+              {
+                "devanagari": "रिस्क",
+                "roman": "risk",
+                "kind": "english_loan",
+                "note": "Frequent in business and urban conversation."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस काम में बहुत जोखिम है।",
+              "hindi_transliteration_simple": "is kaam mein bahut jokhim hai.",
+              "english": "There is a lot of risk in this work."
+            },
+            "usage_note": "The standard formal noun for general risk or hazard; ख़तरा is the everyday spoken alternative."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the possibility of loss or harm in a financial or business decision",
+            "formal_hindi": {
+              "devanagari": "जोखिम",
+              "transliteration_simple": "jokhim",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "रिस्क",
+                "roman": "risk",
+                "kind": "english_loan",
+                "note": "Common in finance and business talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "निवेश में जोखिम को समझना ज़रूरी है।",
+              "hindi_transliteration_simple": "nivesh mein jokhim ko samajhna zaroori hai.",
+              "english": "It is important to understand the risk in an investment."
+            },
+            "usage_note": "Used for financial or business exposure to loss; the same formal term covers both general and financial senses."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

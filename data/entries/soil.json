@@ -7,19 +7,21 @@
   "freq_rank": 3458,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "1C7CE08C39693FC2B4A97312BA",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "dcf83f21ac1436a7c0ac08753e411140dda23bfedc5167f0baae405223dc5fdb",
+    "revision_id": "160C1CDBEEC9519F9C1D664BD4",
+    "revision_number": 2,
+    "parent_revision_id": "1C7CE08C39693FC2B4A97312BA",
+    "content_sha256": "613e5085d1c8e1903f59a48fda84099c7c6efb320141dab531af52dc407e7c31",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:11:08.896Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/soil",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:soil#s1",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,14 @@
           "pos": "noun",
           "english_gloss": "the upper layer of earth in which plants grow, made of mineral particles and organic matter",
           "formal_hindi": {
-            "devanagari": "मिट्टी",
-            "transliteration_simple": "mitti",
+            "devanagari": "मृदा",
+            "transliteration_simple": "mrida",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "मृदा",
-              "transliteration_simple": "mrida",
+              "devanagari": "मिट्टी",
+              "transliteration_simple": "mitti",
               "gender": "f"
             },
             {
@@ -67,9 +79,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "इस खेत की मिट्टी बहुत उपजाऊ है।",
-            "hindi_transliteration_simple": "is khet ki mitti bahut upjaau hai.",
-            "english": "The soil of this field is very fertile."
+            "hindi_devanagari": "किसान ने खेत की मृदा की उपजाऊ शक्ति बढ़ाने के लिए जैविक खाद का प्रयोग किया।",
+            "hindi_transliteration_simple": "kisan ne khet ki mrida ki upjaau shakti badhane ke liye jaivik khad ka prayog kiya.",
+            "english": "The farmer used organic manure to increase the fertility of the field's soil."
           },
           "usage_note": "मिट्टी is the everyday word for soil; मृदा is the standard formal and scientific term."
         },
@@ -111,9 +123,117 @@
           "usage_note": "In the sense of country or homeland, देश or भूमि is standard; मिट्टी is used figuratively."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "1C7CE08C39693FC2B4A97312BA",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "dcf83f21ac1436a7c0ac08753e411140dda23bfedc5167f0baae405223dc5fdb",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:11:08.896Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/soil",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "soil",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the upper layer of earth in which plants grow, made of mineral particles and organic matter",
+            "formal_hindi": {
+              "devanagari": "मिट्टी",
+              "transliteration_simple": "mitti",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मृदा",
+                "transliteration_simple": "mrida",
+                "gender": "f"
+              },
+              {
+                "devanagari": "भूमि",
+                "transliteration_simple": "bhumi",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ख़ाक",
+                "roman": "khaak",
+                "kind": "everyday",
+                "note": "Common in rural and poetic speech for loose earth or dust."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस खेत की मिट्टी बहुत उपजाऊ है।",
+              "hindi_transliteration_simple": "is khet ki mitti bahut upjaau hai.",
+              "english": "The soil of this field is very fertile."
+            },
+            "usage_note": "मिट्टी is the everyday word for soil; मृदा is the standard formal and scientific term."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a country or territory",
+            "formal_hindi": {
+              "devanagari": "देश",
+              "transliteration_simple": "desh",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "भूमि",
+                "transliteration_simple": "bhumi",
+                "gender": "f"
+              },
+              {
+                "devanagari": "क्षेत्र",
+                "transliteration_simple": "kshetra",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "धरती",
+                "roman": "dharti",
+                "kind": "everyday",
+                "note": "Common in speech for land or country."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह अपनी जन्मभूमि की मिट्टी से गहरा लगाव रखता है।",
+              "hindi_transliteration_simple": "vah apni janmabhumi ki mitti se gahra lagaav rakhta hai.",
+              "english": "He has a deep attachment to the soil of his homeland."
+            },
+            "usage_note": "In the sense of country or homeland, देश or भूमि is standard; मिट्टी is used figuratively."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

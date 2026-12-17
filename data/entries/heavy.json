@@ -7,19 +7,21 @@
   "freq_rank": 1131,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "4C6CE03C348B5C04AB451AB174",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "1626eeef3e052b2b02549f3c3cd7787747d273c8948d0414f917dfda766535dc",
+    "revision_id": "94B3E7133C7F9227BF3189B36A",
+    "revision_number": 2,
+    "parent_revision_id": "4C6CE03C348B5C04AB451AB174",
+    "content_sha256": "28db56c54040d33fafcaa4ee60e0a1029614bd30d39dc50da9607bcd489079ca",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:11:06.264Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/heavy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,14 +86,19 @@
           "pos": "adjective",
           "english_gloss": "large and solid in build; overweight",
           "formal_hindi": {
-            "devanagari": "भारी",
-            "transliteration_simple": "bhari",
+            "devanagari": "स्थूल",
+            "transliteration_simple": "sthool",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "स्थूल",
-              "transliteration_simple": "sthool",
+              "devanagari": "भारी-भरकम",
+              "transliteration_simple": "bhari-bharakam",
+              "gender": null
+            },
+            {
+              "devanagari": "बृहत्काय",
+              "transliteration_simple": "brihatkaay",
               "gender": null
             }
           ],
@@ -96,12 +108,18 @@
               "roman": "mota",
               "kind": "everyday",
               "note": "Blunt everyday word for overweight; can sound rude."
+            },
+            {
+              "devanagari": "भारी",
+              "roman": "bhari",
+              "kind": "everyday",
+              "note": "general word for heavy; less precise for build"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसका शरीर भारी है, इसलिए वह जल्दी थक जाता है।",
-            "hindi_transliteration_simple": "uska sharir bhari hai, isliye vah jaldi thak jata hai.",
-            "english": "His build is heavy, so he tires quickly."
+            "hindi_devanagari": "वह पुरुष शरीर से स्थूल है, परंतु उसका मन अत्यंत सरल है।",
+            "hindi_transliteration_simple": "vah purush shareer se sthool hai, parantu uska man atyant saral hai.",
+            "english": "That man is heavy in build, but his mind is extremely simple."
           },
           "usage_note": "Used for body build; स्थूल is the neutral formal alternative."
         },
@@ -138,9 +156,144 @@
           "usage_note": "For intensity or burden, गंभीर and घोर are formal; भारी remains common in fixed phrases."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "4C6CE03C348B5C04AB451AB174",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "1626eeef3e052b2b02549f3c3cd7787747d273c8948d0414f917dfda766535dc",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:11:06.264Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:heavy#s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/heavy",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "heavy",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adjective",
+            "english_gloss": "having a lot of weight; difficult to lift or carry",
+            "formal_hindi": {
+              "devanagari": "भारी",
+              "transliteration_simple": "bhari",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "भारयुक्त",
+                "transliteration_simple": "bharayukt",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "वजनी",
+                "roman": "vajni",
+                "kind": "everyday",
+                "note": "Common in everyday speech for something weighty."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह बक्सा इतना भारी है कि मैं अकेले नहीं उठा सकता।",
+              "hindi_transliteration_simple": "yah baksa itna bhari hai ki main akele nahin utha sakta.",
+              "english": "This box is so heavy that I cannot lift it alone."
+            },
+            "usage_note": "The standard everyday adjective for weight; भारयुक्त is more formal and literary."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "large and solid in build; overweight",
+            "formal_hindi": {
+              "devanagari": "भारी",
+              "transliteration_simple": "bhari",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "स्थूल",
+                "transliteration_simple": "sthool",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "मोटा",
+                "roman": "mota",
+                "kind": "everyday",
+                "note": "Blunt everyday word for overweight; can sound rude."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसका शरीर भारी है, इसलिए वह जल्दी थक जाता है।",
+              "hindi_transliteration_simple": "uska sharir bhari hai, isliye vah jaldi thak jata hai.",
+              "english": "His build is heavy, so he tires quickly."
+            },
+            "usage_note": "Used for body build; स्थूल is the neutral formal alternative."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "adjective",
+            "english_gloss": "severe or intense in amount, force, or burden",
+            "formal_hindi": {
+              "devanagari": "गंभीर",
+              "transliteration_simple": "gambhir",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "घोर",
+                "transliteration_simple": "ghor",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "भारी",
+                "roman": "bhari",
+                "kind": "everyday",
+                "note": "Used in phrases such as भारी नुकसान for a heavy loss."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बारिश के कारण गंभीर नुकसान हुआ।",
+              "hindi_transliteration_simple": "barish ke karan gambhir nuksan hua.",
+              "english": "The rain caused heavy damage."
+            },
+            "usage_note": "For intensity or burden, गंभीर and घोर are formal; भारी remains common in fixed phrases."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s2)."
+    }
+  ]
 }

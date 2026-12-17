@@ -7,19 +7,21 @@
   "freq_rank": 219,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "FDEF25716A5ADFA81CEFE2A2FC",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "098d4fd2a6084a6b2d0d982bf91c5f2cee7e0854ed2eb5706420da64e7fa484e",
+    "revision_id": "4392976F87E795DFCA2345091C",
+    "revision_number": 2,
+    "parent_revision_id": "FDEF25716A5ADFA81CEFE2A2FC",
+    "content_sha256": "8ce47812e1cdbb49556799627eb4d61ad551df79aedb53b19b17f904e0e8fb37",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:52:23.342Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/set",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:set#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,14 +86,19 @@
           "pos": "verb",
           "english_gloss": "to fix or arrange something in a particular state or position",
           "formal_hindi": {
-            "devanagari": "निर्धारित करना",
-            "transliteration_simple": "nirdharit karna",
+            "devanagari": "व्यवस्थित करना",
+            "transliteration_simple": "vyavasthit karna",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "तय करना",
-              "transliteration_simple": "tay karna",
+              "devanagari": "निर्धारित करना",
+              "transliteration_simple": "nirdharit karna",
+              "gender": null
+            },
+            {
+              "devanagari": "विन्यस्त करना",
+              "transliteration_simple": "vinyast karna",
               "gender": null
             }
           ],
@@ -91,12 +108,18 @@
               "roman": "set karna",
               "kind": "english_loan",
               "note": "Widely used for adjusting a clock, device, or schedule."
+            },
+            {
+              "devanagari": "तय करना",
+              "roman": "tay karna",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan, everyday for fixing/deciding"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने घड़ी का समय निर्धारित किया।",
-            "hindi_transliteration_simple": "usne ghadi ka samay nirdharit kiya.",
-            "english": "He set the time on the clock."
+            "hindi_devanagari": "कर्मचारियों ने सभा के लिए कुर्सियों को व्यवस्थित किया।",
+            "hindi_transliteration_simple": "karmachariyon ne sabha ke liye kursiyon ko vyavasthit kiya.",
+            "english": "The workers arranged the chairs for the meeting."
           },
           "usage_note": "Used for fixing a time, rule, or condition; सेट करना is the common spoken equivalent."
         },
@@ -133,9 +156,139 @@
           "usage_note": "For starting a fire, जलाना or आग लगाना is natural; प्रज्वलित करना is more formal."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "FDEF25716A5ADFA81CEFE2A2FC",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "098d4fd2a6084a6b2d0d982bf91c5f2cee7e0854ed2eb5706420da64e7fa484e",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:52:23.342Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/set",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "set",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "verb",
+            "english_gloss": "to put something down in a particular place or position",
+            "formal_hindi": {
+              "devanagari": "रखना",
+              "transliteration_simple": "rakhna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "स्थापित करना",
+                "transliteration_simple": "sthapit karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सेट करना",
+                "roman": "set karna",
+                "kind": "english_loan",
+                "note": "Common in everyday speech for placing or arranging something."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने मेज़ पर किताब रखी।",
+              "hindi_transliteration_simple": "usne mez par kitab rakhi.",
+              "english": "She set the book on the table."
+            },
+            "usage_note": "The everyday verb for placing an object; the loan phrase सेट करना is common in casual speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to fix or arrange something in a particular state or position",
+            "formal_hindi": {
+              "devanagari": "निर्धारित करना",
+              "transliteration_simple": "nirdharit karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "तय करना",
+                "transliteration_simple": "tay karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सेट करना",
+                "roman": "set karna",
+                "kind": "english_loan",
+                "note": "Widely used for adjusting a clock, device, or schedule."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने घड़ी का समय निर्धारित किया।",
+              "hindi_transliteration_simple": "usne ghadi ka samay nirdharit kiya.",
+              "english": "He set the time on the clock."
+            },
+            "usage_note": "Used for fixing a time, rule, or condition; सेट करना is the common spoken equivalent."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to light or start a fire",
+            "formal_hindi": {
+              "devanagari": "जलाना",
+              "transliteration_simple": "jalana",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रज्वलित करना",
+                "transliteration_simple": "prajvalit karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "आग लगाना",
+                "roman": "aag lagana",
+                "kind": "everyday",
+                "note": "Common everyday phrase for starting a fire."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उन्होंने जंगल में आग जलाई।",
+              "hindi_transliteration_simple": "unhone jangal mein aag jalai.",
+              "english": "They set a fire in the forest."
+            },
+            "usage_note": "For starting a fire, जलाना or आग लगाना is natural; प्रज्वलित करना is more formal."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

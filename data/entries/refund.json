@@ -7,19 +7,21 @@
   "freq_rank": null,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "F503B46D5B7239155E876A3569",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "12dd53d2cd4e266288980c4a27dca01a97d30110a543644c03908d3fde8df8d6",
+    "revision_id": "66E223AA4FC34F7F6FD2900547",
+    "revision_number": 2,
+    "parent_revision_id": "F503B46D5B7239155E876A3569",
+    "content_sha256": "836165e0d747271df6b09438aa0bf7c2950a75c513f1335df7c5733447432884",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:47:52.301Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/refund",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:refund#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,11 +97,16 @@
           "pos": "verb",
           "english_gloss": "to pay money back to someone",
           "formal_hindi": {
-            "devanagari": "प्रतिपूर्ति करना",
-            "transliteration_simple": "pratipurti karna",
+            "devanagari": "धन लौटाना",
+            "transliteration_simple": "dhan lautana",
             "gender": null
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "प्रतिपूर्ति करना",
+              "transliteration_simple": "pratipurti karna",
+              "gender": null
+            },
             {
               "devanagari": "वापस करना",
               "transliteration_simple": "vaapas karna",
@@ -105,16 +122,125 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "कंपनी ने ग्राहक को पूरी राशि प्रतिपूर्ति कर दी।",
-            "hindi_transliteration_simple": "kampani ne graahak ko poori raashi pratipurti kar di.",
-            "english": "The company refunded the full amount to the customer."
+            "hindi_devanagari": "विक्रेता ने ग्राहक को अधिक लिया गया धन लौटाया।",
+            "hindi_transliteration_simple": "vikreta ne grahak ko adhik liya gaya dhan lautaya.",
+            "english": "The seller refunded the excess money to the customer."
           },
           "usage_note": "Used as a verb phrase with करना; the noun form is more frequent in formal writing."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "F503B46D5B7239155E876A3569",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "12dd53d2cd4e266288980c4a27dca01a97d30110a543644c03908d3fde8df8d6",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:47:52.301Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:refund#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/refund",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "refund",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "money paid back to a customer, for example for a returned item or an overpayment",
+            "formal_hindi": {
+              "devanagari": "प्रतिपूर्ति",
+              "transliteration_simple": "pratipurti",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वापसी की राशि",
+                "transliteration_simple": "vaapasi ki raashi",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रिफंड",
+                "roman": "rifand",
+                "kind": "english_loan",
+                "note": "Very common in shops, online orders, and billing counters."
+              },
+              {
+                "devanagari": "वापसी",
+                "roman": "vaapasi",
+                "kind": "everyday",
+                "note": "Everyday shorthand for money returned."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "दुकानदार ने खराब वस्तु की प्रतिपूर्ति कर दी।",
+              "hindi_transliteration_simple": "dukandaar ne kharaab vastu ki pratipurti kar di.",
+              "english": "The shopkeeper gave a refund for the defective item."
+            },
+            "usage_note": "Standard formal noun for money returned to a payer; 'रिफंड' is the usual spoken form."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to pay money back to someone",
+            "formal_hindi": {
+              "devanagari": "प्रतिपूर्ति करना",
+              "transliteration_simple": "pratipurti karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वापस करना",
+                "transliteration_simple": "vaapas karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "रिफंड करना",
+                "roman": "rifand karna",
+                "kind": "english_loan",
+                "note": "Common in customer-service and billing contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कंपनी ने ग्राहक को पूरी राशि प्रतिपूर्ति कर दी।",
+              "hindi_transliteration_simple": "kampani ne graahak ko poori raashi pratipurti kar di.",
+              "english": "The company refunded the full amount to the customer."
+            },
+            "usage_note": "Used as a verb phrase with करना; the noun form is more frequent in formal writing."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

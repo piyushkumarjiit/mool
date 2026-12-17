@@ -7,19 +7,21 @@
   "freq_rank": 1884,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "604DE798BF41C2E65A475B7E5C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "8b257e9c4eb4ad45ca968fc041b3dccc6800ac97273b95d57c6304237dd4e812",
+    "revision_id": "4A86167F807A75CBE4A7E5DFFC",
+    "revision_number": 2,
+    "parent_revision_id": "604DE798BF41C2E65A475B7E5C",
+    "content_sha256": "8c8fcdfb2f4fee86d0b624e13dbbf28acc9e589bf99b291781506765a9d47da8",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:44:57.235Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:clothe#s2",
+        "source_ref": "iitb-hwn:clothe#s2,s3",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/clothe",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -47,22 +54,22 @@
           "pos": "noun",
           "english_gloss": "garments worn on the body (clothes)",
           "formal_hindi": {
-            "devanagari": "कपड़े",
-            "transliteration_simple": "kapde",
+            "devanagari": "वस्त्र",
+            "transliteration_simple": "vastra",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "वस्त्र",
-              "transliteration_simple": "vastra",
+              "devanagari": "कपड़े",
+              "transliteration_simple": "kapde",
               "gender": "m"
             }
           ],
           "also_heard": [],
           "example": {
-            "hindi_devanagari": "उसने नए कपड़े पहने।",
-            "hindi_transliteration_simple": "usne naye kapde pahne.",
-            "english": "He put on new clothes."
+            "hindi_devanagari": "उसने अपने सारे वस्त्र धोकर सुखा दिए।",
+            "hindi_transliteration_simple": "usne apne saare vastra dhokar sukha diye.",
+            "english": "He washed and dried all his clothes."
           },
           "usage_note": "Covers the everyday plural noun 'clothes'; always used in the plural."
         },
@@ -110,11 +117,17 @@
           "pos": "verb",
           "english_gloss": "to supply someone with clothes",
           "formal_hindi": {
-            "devanagari": "वस्त्र उपलब्ध कराना",
-            "transliteration_simple": "vastra uplabdh karaana",
+            "devanagari": "पहनाना",
+            "transliteration_simple": "pahnaana",
             "gender": null
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "वस्त्र उपलब्ध कराना",
+              "transliteration_simple": "vastra uplabdh karaana",
+              "gender": null
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "कपड़े देना",
@@ -124,16 +137,144 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "संस्था गरीब बच्चों को वस्त्र उपलब्ध कराती है।",
-            "hindi_transliteration_simple": "sanstha garib bachchon ko vastra uplabdh karaati hai.",
-            "english": "The organization supplies clothes to poor children."
+            "hindi_devanagari": "माता ने बालक को नए वस्त्र पहनाए।",
+            "hindi_transliteration_simple": "maata ne baalak ko naye vastra pehnaaye.",
+            "english": "The mother clothed the child in new garments."
           },
           "usage_note": "Used when the meaning is providing clothing rather than dressing a person."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "604DE798BF41C2E65A475B7E5C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "8b257e9c4eb4ad45ca968fc041b3dccc6800ac97273b95d57c6304237dd4e812",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:44:57.235Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:clothe#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/clothe",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "clothe",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "garments worn on the body (clothes)",
+            "formal_hindi": {
+              "devanagari": "कपड़े",
+              "transliteration_simple": "kapde",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वस्त्र",
+                "transliteration_simple": "vastra",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "उसने नए कपड़े पहने।",
+              "hindi_transliteration_simple": "usne naye kapde pahne.",
+              "english": "He put on new clothes."
+            },
+            "usage_note": "Covers the everyday plural noun 'clothes'; always used in the plural."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to put clothes on someone; to dress someone",
+            "formal_hindi": {
+              "devanagari": "पहनाना",
+              "transliteration_simple": "pahnaana",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "वस्त्र पहनाना",
+                "transliteration_simple": "vastra pahnaana",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कपड़े पहनाना",
+                "roman": "kapde pahnaana",
+                "kind": "everyday",
+                "note": "The most common spoken way to say this."
+              },
+              {
+                "devanagari": "डालना",
+                "roman": "daalna",
+                "kind": "everyday",
+                "note": "Used with कपड़े, as in कपड़े डालना, but vague on its own."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "माँ ने बच्चे को गर्म कपड़े पहनाए।",
+              "hindi_transliteration_simple": "maa ne bachche ko garm kapde pahnaae.",
+              "english": "The mother put warm clothes on the child."
+            },
+            "usage_note": "Standard verb for dressing someone; usually takes the garment or the person as object."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to supply someone with clothes",
+            "formal_hindi": {
+              "devanagari": "वस्त्र उपलब्ध कराना",
+              "transliteration_simple": "vastra uplabdh karaana",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "कपड़े देना",
+                "roman": "kapde dena",
+                "kind": "everyday",
+                "note": "Plain everyday phrasing for giving clothes."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "संस्था गरीब बच्चों को वस्त्र उपलब्ध कराती है।",
+              "hindi_transliteration_simple": "sanstha garib bachchon ko vastra uplabdh karaati hai.",
+              "english": "The organization supplies clothes to poor children."
+            },
+            "usage_note": "Used when the meaning is providing clothing rather than dressing a person."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1,s3)."
+    }
+  ]
 }

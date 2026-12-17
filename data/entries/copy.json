@@ -7,19 +7,21 @@
   "freq_rank": 1706,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "2D4F24E9CD12480A24456DF42C",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "4cf55b0cb328ab0546f93d2607dce2d8a7c95d8ffa28c09c4601a19f9f7745a1",
+    "revision_id": "4CC83E02B3120BDDA5208198B4",
+    "revision_number": 2,
+    "parent_revision_id": "2D4F24E9CD12480A24456DF42C",
+    "content_sha256": "bf413479a7571a1edf04b1d5ac04677f28c559b09cfdb5cffabe4adec7bca1a1",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:42:17.739Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/copy",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:copy#s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -106,14 +118,14 @@
           "pos": "verb",
           "english_gloss": "to make a duplicate of something",
           "formal_hindi": {
-            "devanagari": "नकल करना",
-            "transliteration_simple": "nakal karna",
+            "devanagari": "प्रतिरूप बनाना",
+            "transliteration_simple": "pratirup banana",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अनुकरण करना",
-              "transliteration_simple": "anukaran karna",
+              "devanagari": "प्रतिलिपि बनाना",
+              "transliteration_simple": "pratilipi banana",
               "gender": null
             }
           ],
@@ -123,19 +135,155 @@
               "roman": "copy karna",
               "kind": "english_loan",
               "note": "Very common in informal speech."
+            },
+            {
+              "devanagari": "नकल करना",
+              "roman": "nakal karna",
+              "kind": "everyday",
+              "note": "Urdu-origin everyday word for copying"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने अपने मित्र की पद्धति की नकल की।",
-            "hindi_transliteration_simple": "usne apne mitra ki paddhati ki nakal ki.",
-            "english": "He copied his friend's method."
+            "hindi_devanagari": "कलाकार ने मूल चित्र का प्रतिरूप बनाया।",
+            "hindi_transliteration_simple": "kalaakar ne mool chitra ka pratirup banaya.",
+            "english": "The artist made a duplicate of the original painting."
           },
           "usage_note": "Common verb for imitating or duplicating."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "2D4F24E9CD12480A24456DF42C",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "4cf55b0cb328ab0546f93d2607dce2d8a7c95d8ffa28c09c4601a19f9f7745a1",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:42:17.739Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/copy",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "copy",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a duplicate of an original document or text",
+            "formal_hindi": {
+              "devanagari": "प्रतिलिपि",
+              "transliteration_simple": "pratilipi",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अनुलिपि",
+                "transliteration_simple": "anulipi",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कॉपी",
+                "roman": "copy",
+                "kind": "english_loan",
+                "note": "Very common in everyday speech and offices."
+              },
+              {
+                "devanagari": "नकल",
+                "roman": "nakal",
+                "kind": "everyday",
+                "note": "Often used for an imitation or duplicate."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कृपया इस दस्तावेज़ की एक प्रतिलिपि बनाएँ।",
+              "hindi_transliteration_simple": "kripya is dastavez ki ek pratilipi banaen.",
+              "english": "Please make a copy of this document."
+            },
+            "usage_note": "Standard formal term for a duplicate document or text."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a single specimen of a publication or work",
+            "formal_hindi": {
+              "devanagari": "प्रति",
+              "transliteration_simple": "prati",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "कॉपी",
+                "roman": "copy",
+                "kind": "english_loan",
+                "note": "Common for a book or magazine issue."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मैंने इस पुस्तक की दो प्रतियाँ खरीदीं।",
+              "hindi_transliteration_simple": "mainne is pustak ki do pratiyan kharidin.",
+              "english": "I bought two copies of this book."
+            },
+            "usage_note": "Used for individual items of a publication."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "verb",
+            "english_gloss": "to make a duplicate of something",
+            "formal_hindi": {
+              "devanagari": "नकल करना",
+              "transliteration_simple": "nakal karna",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अनुकरण करना",
+                "transliteration_simple": "anukaran karna",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कॉपी करना",
+                "roman": "copy karna",
+                "kind": "english_loan",
+                "note": "Very common in informal speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने अपने मित्र की पद्धति की नकल की।",
+              "hindi_transliteration_simple": "usne apne mitra ki paddhati ki nakal ki.",
+              "english": "He copied his friend's method."
+            },
+            "usage_note": "Common verb for imitating or duplicating."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

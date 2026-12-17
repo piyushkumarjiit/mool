@@ -7,19 +7,21 @@
   "freq_rank": 3297,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "37B8EDE16A1E0C8E1656784EC1",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "15f84d67d4d962f89f58d6d28aeb1198015ea919d96a636dac0c9e58ffa97837",
+    "revision_id": "4DB334E728068C9448D6C07305",
+    "revision_number": 2,
+    "parent_revision_id": "37B8EDE16A1E0C8E1656784EC1",
+    "content_sha256": "a1ab53425b531699ecd6c079346af214c6ae61b7ea831822cb2db934eaa56bd2",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:08:36.928Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:fiction#s1",
+        "source_ref": "iitb-hwn:fiction#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/fiction",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -90,14 +97,19 @@
           "pos": "noun",
           "english_gloss": "something invented or untrue, presented as fact",
           "formal_hindi": {
-            "devanagari": "मनगढ़ंत बात",
-            "transliteration_simple": "mangadhant baat",
+            "devanagari": "कल्पित कथा",
+            "transliteration_simple": "kalpit katha",
             "gender": "f"
           },
           "alt_formal_hindi": [
             {
               "devanagari": "झूठी बात",
               "transliteration_simple": "jhoothi baat",
+              "gender": "f"
+            },
+            {
+              "devanagari": "मनगढ़ंत बात",
+              "transliteration_simple": "mangadhant baat",
               "gender": "f"
             }
           ],
@@ -107,19 +119,139 @@
               "roman": "kalpana",
               "kind": "everyday",
               "note": "Used loosely for something imagined rather than real."
+            },
+            {
+              "devanagari": "किस्सा",
+              "roman": "kissa",
+              "kind": "everyday",
+              "note": "Urdu-origin word for a tale"
             }
           ],
           "example": {
-            "hindi_devanagari": "यह कहानी पूरी तरह मनगढ़ंत बात है।",
-            "hindi_transliteration_simple": "yah kahani poori tarah mangadhant baat hai.",
-            "english": "This story is pure fiction."
+            "hindi_devanagari": "उसने अपनी बात को सत्य बताकर प्रस्तुत किया, परंतु वह केवल एक कल्पित कथा थी।",
+            "hindi_transliteration_simple": "usne apni baat ko satya batakar prastut kiya, parantu vah keval ek kalpit katha thi.",
+            "english": "He presented his claim as truth, but it was merely an invented story."
           },
           "usage_note": "Used for an untrue claim or invented account; मनगढ़ंत बात is the natural formal phrasing."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "37B8EDE16A1E0C8E1656784EC1",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "15f84d67d4d962f89f58d6d28aeb1198015ea919d96a636dac0c9e58ffa97837",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:08:36.928Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:fiction#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/fiction",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "fiction",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "literary writing based on invented or imaginative events rather than fact",
+            "formal_hindi": {
+              "devanagari": "काल्पनिक कहानी",
+              "transliteration_simple": "kalpanik kahani",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "कल्पित कथा",
+                "transliteration_simple": "kalpit katha",
+                "gender": "f"
+              },
+              {
+                "devanagari": "आख्यायिका",
+                "transliteration_simple": "aakhyayika",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "फिक्शन",
+                "roman": "fiction",
+                "kind": "english_loan",
+                "note": "Common in bookshops and literary discussions."
+              },
+              {
+                "devanagari": "कहानी",
+                "roman": "kahani",
+                "kind": "everyday",
+                "note": "Everyday word for a story, used loosely for fiction."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसे काल्पनिक कहानी पढ़ने का शौक है।",
+              "hindi_transliteration_simple": "use kalpanik kahani padhne ka shauk hai.",
+              "english": "He enjoys reading fiction."
+            },
+            "usage_note": "Standard formal term for the literary genre; कहानी is the everyday spoken equivalent."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "something invented or untrue, presented as fact",
+            "formal_hindi": {
+              "devanagari": "मनगढ़ंत बात",
+              "transliteration_simple": "mangadhant baat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "झूठी बात",
+                "transliteration_simple": "jhoothi baat",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कल्पना",
+                "roman": "kalpana",
+                "kind": "everyday",
+                "note": "Used loosely for something imagined rather than real."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "यह कहानी पूरी तरह मनगढ़ंत बात है।",
+              "hindi_transliteration_simple": "yah kahani poori tarah mangadhant baat hai.",
+              "english": "This story is pure fiction."
+            },
+            "usage_note": "Used for an untrue claim or invented account; मनगढ़ंत बात is the natural formal phrasing."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

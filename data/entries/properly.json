@@ -7,19 +7,21 @@
   "freq_rank": 2252,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "5D901AF7F05D82A5650FB5BD34",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "92ed2caa82856917945af2e946ea70016bb75e949bf7d35bf7676ba0cbed0504",
+    "revision_id": "87322592B8D069275BD1C88E18",
+    "revision_number": 2,
+    "parent_revision_id": "5D901AF7F05D82A5650FB5BD34",
+    "content_sha256": "7c5b13a8322a6c67755062abaa3bb921ddd2e5ca6572057fbe48fbeb25a883f1",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:50:48.844Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -35,6 +37,11 @@
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/properly",
         "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
+        "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
     "payload": {
@@ -47,19 +54,19 @@
           "pos": "adverb",
           "english_gloss": "in a correct or appropriate manner",
           "formal_hindi": {
-            "devanagari": "ठीक से",
-            "transliteration_simple": "theek se",
+            "devanagari": "उचित रूप से",
+            "transliteration_simple": "uchit roop se",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "उचित रूप से",
-              "transliteration_simple": "uchit roop se",
+              "devanagari": "सभ्यतापूर्वक",
+              "transliteration_simple": "sabhyatapurvak",
               "gender": null
             },
             {
-              "devanagari": "सभ्यतापूर्वक",
-              "transliteration_simple": "sabhyatapurvak",
+              "devanagari": "शिष्टतापूर्वक",
+              "transliteration_simple": "shishtatapurvak",
               "gender": null
             }
           ],
@@ -75,12 +82,18 @@
               "roman": "properly",
               "kind": "english_loan",
               "note": "Heard among urban English-influenced speakers."
+            },
+            {
+              "devanagari": "ठीक से",
+              "roman": "theek se",
+              "kind": "everyday",
+              "note": "common everyday adverb for 'properly'"
             }
           ],
           "example": {
-            "hindi_devanagari": "काम को ठीक से करो, तभी नतीजा अच्छा मिलेगा।",
-            "hindi_transliteration_simple": "kaam ko theek se karo, tabhi nateeja achha milega.",
-            "english": "Do the work properly; only then will the result be good."
+            "hindi_devanagari": "उसने सभी दस्तावेज़ उचित रूप से जाँचे और उन पर हस्ताक्षर किए।",
+            "hindi_transliteration_simple": "usne sabhi dastavez uchit roop se jaanche aur un par hastakshar kiye.",
+            "english": "He examined all the documents properly and signed them."
           },
           "usage_note": "The everyday adverb for doing something correctly or suitably; 'theek se' is the most natural spoken choice."
         },
@@ -117,9 +130,123 @@
           "usage_note": "Formal register; used when stressing good manners or decorum rather than mere correctness."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "5D901AF7F05D82A5650FB5BD34",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "92ed2caa82856917945af2e946ea70016bb75e949bf7d35bf7676ba0cbed0504",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:50:48.844Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:properly#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/properly",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "properly",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "in a correct or appropriate manner",
+            "formal_hindi": {
+              "devanagari": "ठीक से",
+              "transliteration_simple": "theek se",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "उचित रूप से",
+                "transliteration_simple": "uchit roop se",
+                "gender": null
+              },
+              {
+                "devanagari": "सभ्यतापूर्वक",
+                "transliteration_simple": "sabhyatapurvak",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सही ढंग से",
+                "roman": "sahi dhang se",
+                "kind": "everyday",
+                "note": "Very common in everyday speech for doing something the right way."
+              },
+              {
+                "devanagari": "प्रॉपरली",
+                "roman": "properly",
+                "kind": "english_loan",
+                "note": "Heard among urban English-influenced speakers."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "काम को ठीक से करो, तभी नतीजा अच्छा मिलेगा।",
+              "hindi_transliteration_simple": "kaam ko theek se karo, tabhi nateeja achha milega.",
+              "english": "Do the work properly; only then will the result be good."
+            },
+            "usage_note": "The everyday adverb for doing something correctly or suitably; 'theek se' is the most natural spoken choice."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adverb",
+            "english_gloss": "in a socially acceptable or polite manner",
+            "formal_hindi": {
+              "devanagari": "शिष्टतापूर्वक",
+              "transliteration_simple": "shishtatapurvak",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सभ्यतापूर्वक",
+                "transliteration_simple": "sabhyatapurvak",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "तमीज़ से",
+                "roman": "tameez se",
+                "kind": "everyday",
+                "note": "Colloquial way to say behaving politely or with manners."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "अतिथि से शिष्टतापूर्वक बात करनी चाहिए।",
+              "hindi_transliteration_simple": "atithi se shishtatapurvak baat karni chahiye.",
+              "english": "One should speak to a guest politely."
+            },
+            "usage_note": "Formal register; used when stressing good manners or decorum rather than mere correctness."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
+  ]
 }

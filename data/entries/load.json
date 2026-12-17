@@ -7,19 +7,21 @@
   "freq_rank": 2530,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "DE6621431ECE91946E61DF4678",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "d88c06c7101dfcf165fc787bfac17aa75e666f1553cbc06459456c72e93d735e",
+    "revision_id": "AD61F8A8863D73991A734A9D6B",
+    "revision_number": 2,
+    "parent_revision_id": "DE6621431ECE91946E61DF4678",
+    "content_sha256": "25aed28e0a1f49a4eee0998a8cd19f77817d966c369edfd3fa9d74969782d72e",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:55:29.364Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:load#s1,s3",
+        "source_ref": "iitb-hwn:load#s1,s2,s3",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/load",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,15 +86,20 @@
           "pos": "noun",
           "english_gloss": "a worry or mental burden that one has to endure",
           "formal_hindi": {
-            "devanagari": "चिंता",
-            "transliteration_simple": "chinta",
-            "gender": "f"
+            "devanagari": "भार",
+            "transliteration_simple": "bhaar",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
               "devanagari": "बोझ",
               "transliteration_simple": "bojh",
               "gender": "m"
+            },
+            {
+              "devanagari": "चिंता",
+              "transliteration_simple": "chinta",
+              "gender": "f"
             }
           ],
           "also_heard": [
@@ -99,9 +111,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "परीक्षा की चिंता उसके मन पर भारी बोझ थी।",
-            "hindi_transliteration_simple": "pariksha ki chinta uske man par bhaari bojh thi.",
-            "english": "The worry about the exam was a heavy load on his mind."
+            "hindi_devanagari": "उसके मन पर चिंता का भार बहुत दिनों तक बना रहा।",
+            "hindi_transliteration_simple": "uske man par chinta ka bhaar bahut dinon tak bana raha.",
+            "english": "The burden of worry remained on his mind for many days."
           },
           "usage_note": "Used figuratively for emotional or mental burden; चिंता is the neutral formal choice."
         },
@@ -138,9 +150,144 @@
           "usage_note": "खेप is the attested term for a batch or quantity carried or processed at once."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "DE6621431ECE91946E61DF4678",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "d88c06c7101dfcf165fc787bfac17aa75e666f1553cbc06459456c72e93d735e",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:55:29.364Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:load#s1,s3",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/load",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "load",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a heavy thing or quantity that has to be carried or transported",
+            "formal_hindi": {
+              "devanagari": "बोझ",
+              "transliteration_simple": "bojh",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "भार",
+                "transliteration_simple": "bhaar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "लोड",
+                "roman": "load",
+                "kind": "english_loan",
+                "note": "Common in transport and delivery talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मज़दूर ने भारी बोझ कंधे पर उठाया।",
+              "hindi_transliteration_simple": "mazdoor ne bhaari bojh kandhe par uthaya.",
+              "english": "The labourer lifted the heavy load onto his shoulder."
+            },
+            "usage_note": "Standard everyday word for a physical load or burden; भार is the more formal alternative."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a worry or mental burden that one has to endure",
+            "formal_hindi": {
+              "devanagari": "चिंता",
+              "transliteration_simple": "chinta",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बोझ",
+                "transliteration_simple": "bojh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "टेंशन",
+                "roman": "tension",
+                "kind": "english_loan",
+                "note": "Very common in casual speech for stress or worry."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "परीक्षा की चिंता उसके मन पर भारी बोझ थी।",
+              "hindi_transliteration_simple": "pariksha ki chinta uske man par bhaari bojh thi.",
+              "english": "The worry about the exam was a heavy load on his mind."
+            },
+            "usage_note": "Used figuratively for emotional or mental burden; चिंता is the neutral formal choice."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "the quantity of material carried or processed at one time, as in a washing machine",
+            "formal_hindi": {
+              "devanagari": "खेप",
+              "transliteration_simple": "khep",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बोझा",
+                "transliteration_simple": "bojha",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "लोड",
+                "roman": "load",
+                "kind": "english_loan",
+                "note": "Standard in appliance and laundry contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कपड़े धोने की मशीन में एक खेप कपड़े डालें।",
+              "hindi_transliteration_simple": "kapde dhone ki mashin mein ek khep kapde daalen.",
+              "english": "Put one load of clothes into the washing machine."
+            },
+            "usage_note": "खेप is the attested term for a batch or quantity carried or processed at once."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 4501,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "147F15717935B4551A0BF399CE",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "ceabd2f01ae85f4adb02c7c030ea295e5c2c382f12c75233dbbc2865944771bd",
+    "revision_id": "F884E6EF68988473E6C60D4D35",
+    "revision_number": 2,
+    "parent_revision_id": "147F15717935B4551A0BF399CE",
+    "content_sha256": "77b0930f968e2148fff1b62802524ffe02a48699b0b41ce41324d3760557921c",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:30:39.732Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/clip",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:clip#s1,s3",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,16 +54,29 @@
           "pos": "noun",
           "english_gloss": "a small device used to hold papers or objects together",
           "formal_hindi": {
-            "devanagari": "क्लिप",
-            "transliteration_simple": "klip",
+            "devanagari": "संदंशिका",
+            "transliteration_simple": "sandanshika",
             "gender": "f"
           },
-          "alt_formal_hindi": [],
-          "also_heard": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "पकड़नी",
+              "transliteration_simple": "pakadni",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्लिप",
+              "roman": "klip",
+              "kind": "english_loan",
+              "note": "English loanword, the everyday word for a paper clip"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "कृपया इन कागज़ों को क्लिप से बाँध दीजिए।",
-            "hindi_transliteration_simple": "kripya in kagazon ko klip se baandh dijiye.",
-            "english": "Please fasten these papers with a clip."
+            "hindi_devanagari": "उसने पत्रों को संदंशिका से बाँध दिया।",
+            "hindi_transliteration_simple": "usne patron ko sandanshika se baand diya.",
+            "english": "He fastened the papers together with a clip."
           },
           "usage_note": "Naturalized loanword used for a paper clip or similar fastening device."
         },
@@ -80,23 +105,127 @@
           "pos": "noun",
           "english_gloss": "a short excerpt from a film or video",
           "formal_hindi": {
-            "devanagari": "क्लिप",
-            "transliteration_simple": "klip",
+            "devanagari": "कतरन",
+            "transliteration_simple": "kataran",
             "gender": "f"
           },
-          "alt_formal_hindi": [],
-          "also_heard": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अंश",
+              "transliteration_simple": "ansh",
+              "gender": "m"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "क्लिप",
+              "roman": "klip",
+              "kind": "english_loan",
+              "note": "English loanword used for a short video excerpt"
+            }
+          ],
           "example": {
-            "hindi_devanagari": "उसने फ़िल्म की एक छोटी क्लिप दिखाई।",
-            "hindi_transliteration_simple": "usne film ki ek chhoti klip dikhayi.",
-            "english": "He showed a short clip from the film."
+            "hindi_devanagari": "समाचार में उस चलचित्र की एक कतरन दिखाई गई।",
+            "hindi_transliteration_simple": "samachar mein us chalchitra ki ek katran dikhai gayi.",
+            "english": "A short clip from that film was shown in the news."
           },
           "usage_note": "Widely used for short video excerpts; the same loanword covers both the fastening device and the media excerpt."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "147F15717935B4551A0BF399CE",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "ceabd2f01ae85f4adb02c7c030ea295e5c2c382f12c75233dbbc2865944771bd",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:30:39.732Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/clip",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "clip",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a small device used to hold papers or objects together",
+            "formal_hindi": {
+              "devanagari": "क्लिप",
+              "transliteration_simple": "klip",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "कृपया इन कागज़ों को क्लिप से बाँध दीजिए।",
+              "hindi_transliteration_simple": "kripya in kagazon ko klip se baandh dijiye.",
+              "english": "Please fasten these papers with a clip."
+            },
+            "usage_note": "Naturalized loanword used for a paper clip or similar fastening device."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "verb",
+            "english_gloss": "to fasten or attach with a clip",
+            "formal_hindi": {
+              "devanagari": "क्लिप लगाना",
+              "transliteration_simple": "klip lagana",
+              "gender": null
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "उसने पर्ची को फ़ाइल से क्लिप लगाकर जोड़ा।",
+              "hindi_transliteration_simple": "usne parchi ko file se klip lagakar joda.",
+              "english": "He attached the slip to the file with a clip."
+            },
+            "usage_note": "Common verb phrase formed with the naturalized noun क्लिप."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a short excerpt from a film or video",
+            "formal_hindi": {
+              "devanagari": "क्लिप",
+              "transliteration_simple": "klip",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [],
+            "example": {
+              "hindi_devanagari": "उसने फ़िल्म की एक छोटी क्लिप दिखाई।",
+              "hindi_transliteration_simple": "usne film ki ek chhoti klip dikhayi.",
+              "english": "He showed a short clip from the film."
+            },
+            "usage_note": "Widely used for short video excerpts; the same loanword covers both the fastening device and the media excerpt."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

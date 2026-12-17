@@ -7,19 +7,21 @@
   "freq_rank": 2136,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "6ED3AC02FB34060F9DC91BAB2E",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "d755f2c8ae5e82cab0be68afc5a888e6e11864785f76460db796afe29b0bf1a1",
+    "revision_id": "EBD45AF744927222A272A1E430",
+    "revision_number": 2,
+    "parent_revision_id": "6ED3AC02FB34060F9DC91BAB2E",
+    "content_sha256": "fca5cadeeeebdc26aed5aa7e1470b1ef864ded6916c1a8d49c534361033b1231",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:49:20.060Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/abuse",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:abuse#s1,s3",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,14 +54,19 @@
           "pos": "noun",
           "english_gloss": "cruel or violent treatment of a person or animal",
           "formal_hindi": {
-            "devanagari": "दुर्व्यवहार",
-            "transliteration_simple": "durvyavhaar",
+            "devanagari": "अत्याचार",
+            "transliteration_simple": "atyachaar",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "अत्याचार",
-              "transliteration_simple": "atyachaar",
+              "devanagari": "दुर्व्यवहार",
+              "transliteration_simple": "durvyavhaar",
+              "gender": "m"
+            },
+            {
+              "devanagari": "अनाचार",
+              "transliteration_simple": "anachaar",
               "gender": "m"
             }
           ],
@@ -62,9 +79,9 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "बच्चों के साथ दुर्व्यवहार किसी भी हाल में स्वीकार्य नहीं है।",
-            "hindi_transliteration_simple": "bachchon ke saath durvyavhaar kisi bhi haal mein sveekaarya nahin hai.",
-            "english": "Abuse of children is never acceptable."
+            "hindi_devanagari": "शासक ने निर्दोष प्रजा पर घोर अत्याचार किया।",
+            "hindi_transliteration_simple": "shaasak ne nirdosh praja par ghor atyachar kiya.",
+            "english": "The ruler committed grave cruelty against the innocent subjects."
           },
           "usage_note": "Standard formal term for cruel or unjust treatment."
         },
@@ -106,15 +123,25 @@
           "pos": "noun",
           "english_gloss": "coarse, insulting language directed at someone",
           "formal_hindi": {
-            "devanagari": "गाली",
-            "transliteration_simple": "gaali",
-            "gender": "f"
+            "devanagari": "दुर्वचन",
+            "transliteration_simple": "durvachan",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
               "devanagari": "अपशब्द",
               "transliteration_simple": "apashabd",
               "gender": "m"
+            },
+            {
+              "devanagari": "कटुवचन",
+              "transliteration_simple": "katuvachan",
+              "gender": "m"
+            },
+            {
+              "devanagari": "गाली",
+              "transliteration_simple": "gaali",
+              "gender": "f"
             }
           ],
           "also_heard": [
@@ -126,16 +153,146 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "क्रोध में भी गाली देना उचित नहीं है।",
-            "hindi_transliteration_simple": "krodh mein bhi gaali dena uchit nahin hai.",
-            "english": "Even in anger, using abusive language is not proper."
+            "hindi_devanagari": "क्रोध में उसने अपने मित्र के प्रति दुर्वचन बोले।",
+            "hindi_transliteration_simple": "krodh mein usne apne mitra ke prati durvachan bole.",
+            "english": "In anger he spoke harsh words toward his friend."
           },
           "usage_note": "Refers to insulting or foul speech aimed at a person."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "6ED3AC02FB34060F9DC91BAB2E",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "d755f2c8ae5e82cab0be68afc5a888e6e11864785f76460db796afe29b0bf1a1",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:49:20.060Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/abuse",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "abuse",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "cruel or violent treatment of a person or animal",
+            "formal_hindi": {
+              "devanagari": "दुर्व्यवहार",
+              "transliteration_simple": "durvyavhaar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अत्याचार",
+                "transliteration_simple": "atyachaar",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ज़ुल्म",
+                "roman": "zulm",
+                "kind": "everyday",
+                "note": "Common in speech for cruel oppression."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "बच्चों के साथ दुर्व्यवहार किसी भी हाल में स्वीकार्य नहीं है।",
+              "hindi_transliteration_simple": "bachchon ke saath durvyavhaar kisi bhi haal mein sveekaarya nahin hai.",
+              "english": "Abuse of children is never acceptable."
+            },
+            "usage_note": "Standard formal term for cruel or unjust treatment."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "improper or wrong use of something",
+            "formal_hindi": {
+              "devanagari": "दुरुपयोग",
+              "transliteration_simple": "durupayog",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "दुर्विनियोग",
+                "transliteration_simple": "durviniyog",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गलत इस्तेमाल",
+                "roman": "galat istemaal",
+                "kind": "everyday",
+                "note": "Everyday phrasing for wrong use."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "अधिकार का दुरुपयोग समाज के लिए हानिकारक होता है।",
+              "hindi_transliteration_simple": "adhikaar ka durupayog samaaj ke liye haanikaarak hota hai.",
+              "english": "Abuse of power is harmful to society."
+            },
+            "usage_note": "Used for misuse of power, authority, or substances."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "coarse, insulting language directed at someone",
+            "formal_hindi": {
+              "devanagari": "गाली",
+              "transliteration_simple": "gaali",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अपशब्द",
+                "transliteration_simple": "apashabd",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "गाली-गलौज",
+                "roman": "gaali-galauj",
+                "kind": "everyday",
+                "note": "Common spoken phrase for exchange of insults."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "क्रोध में भी गाली देना उचित नहीं है।",
+              "hindi_transliteration_simple": "krodh mein bhi gaali dena uchit nahin hai.",
+              "english": "Even in anger, using abusive language is not proper."
+            },
+            "usage_note": "Refers to insulting or foul speech aimed at a person."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

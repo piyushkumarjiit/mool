@@ -7,19 +7,21 @@
   "freq_rank": 2378,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "07D7CD287E393F523E99B7B3F8",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "d4fe0f0eab94c3eac3a0763e84ad7f069e7ef5357ca00c4f70001d50b32c16b9",
+    "revision_id": "B81C042FD3E0BF724BA0A49671",
+    "revision_number": 2,
+    "parent_revision_id": "07D7CD287E393F523E99B7B3F8",
+    "content_sha256": "752599da9f076519396ba35dfcc7927f394e89e1bbc1a3ff2b53a628326ea7b6",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:52:58.052Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/conservative",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:conservative#s2",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -74,11 +86,16 @@
           "pos": "adjective",
           "english_gloss": "cautious and moderate, avoiding risk or extreme change",
           "formal_hindi": {
-            "devanagari": "रूढ़िवादी",
-            "transliteration_simple": "rudhivadi",
+            "devanagari": "अनुदार",
+            "transliteration_simple": "anudaar",
             "gender": null
           },
           "alt_formal_hindi": [
+            {
+              "devanagari": "रूढ़िवादी",
+              "transliteration_simple": "rudhivadi",
+              "gender": null
+            },
             {
               "devanagari": "अपरिवर्तनवादी",
               "transliteration_simple": "aparivartanvadi",
@@ -94,16 +111,114 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसने रूढ़िवादी अनुमान लगाया और जोखिम नहीं लिया।",
-            "hindi_transliteration_simple": "usne rudhivadi anuman lagaya aur jokhim nahin liya.",
-            "english": "He made a conservative estimate and took no risk."
+            "hindi_devanagari": "उसने अपनी बचत के प्रबंधन में अनुदार दृष्टिकोण अपनाया और जोखिम भरे निवेशों से दूर रहा।",
+            "hindi_transliteration_simple": "usne apni bachat ke prabandhan mein anudar drishtikon apnaya aur jokhim bhare niveshon se door raha.",
+            "english": "He adopted a conservative approach in managing his savings and stayed away from risky investments."
           },
           "usage_note": "Describes a cautious, moderate approach, especially in estimates or decisions."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "07D7CD287E393F523E99B7B3F8",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "d4fe0f0eab94c3eac3a0763e84ad7f069e7ef5357ca00c4f70001d50b32c16b9",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:52:58.052Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/conservative",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "conservative",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person who prefers to keep existing customs and institutions rather than change them",
+            "formal_hindi": {
+              "devanagari": "रूढ़िवादी",
+              "transliteration_simple": "rudhivadi",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "परंपरावादी",
+                "transliteration_simple": "paramparavadi",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कंजर्वेटिव",
+                "roman": "conservative",
+                "kind": "english_loan",
+                "note": "Common in political commentary and news."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह एक रूढ़िवादी है जो पुरानी परंपराओं को बनाए रखना चाहता है।",
+              "hindi_transliteration_simple": "vah ek rudhivadi hai jo purani paramparaon ko banaye rakhna chahta hai.",
+              "english": "He is a conservative who wants to preserve old traditions."
+            },
+            "usage_note": "Standard term for a person who resists change in customs or institutions."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "cautious and moderate, avoiding risk or extreme change",
+            "formal_hindi": {
+              "devanagari": "रूढ़िवादी",
+              "transliteration_simple": "rudhivadi",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अपरिवर्तनवादी",
+                "transliteration_simple": "aparivartanvadi",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "सतर्क",
+                "roman": "satark",
+                "kind": "everyday",
+                "note": "Used for a cautious attitude in everyday speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने रूढ़िवादी अनुमान लगाया और जोखिम नहीं लिया।",
+              "hindi_transliteration_simple": "usne rudhivadi anuman lagaya aur jokhim nahin liya.",
+              "english": "He made a conservative estimate and took no risk."
+            },
+            "usage_note": "Describes a cautious, moderate approach, especially in estimates or decisions."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

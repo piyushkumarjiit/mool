@@ -7,19 +7,21 @@
   "freq_rank": 4269,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "3DA7FE9FB69B94DDED1CF35C42",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "6c94d79b126de96407e63d857603125fbd2e26f76873cee3b1d28e02a1d330cb",
+    "revision_id": "6DFA301109CCE89915949E227E",
+    "revision_number": 2,
+    "parent_revision_id": "3DA7FE9FB69B94DDED1CF35C42",
+    "content_sha256": "bae9075b6643e1f03a1bc20651a766933b60fbfe69b721e9269a46b73a6332e0",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:26:39.681Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/beef",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -79,15 +86,15 @@
           "pos": "noun",
           "english_gloss": "physical strength or muscular power",
           "formal_hindi": {
-            "devanagari": "ताकत",
-            "transliteration_simple": "taakat",
-            "gender": "f"
+            "devanagari": "बल",
+            "transliteration_simple": "bal",
+            "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "बल",
-              "transliteration_simple": "bal",
-              "gender": "m"
+              "devanagari": "शक्ति",
+              "transliteration_simple": "shakti",
+              "gender": "f"
             }
           ],
           "also_heard": [
@@ -96,12 +103,18 @@
               "roman": "dam",
               "kind": "everyday",
               "note": "Everyday word for stamina or strength."
+            },
+            {
+              "devanagari": "ताकत",
+              "roman": "taakat",
+              "kind": "everyday",
+              "note": "Urdu-origin everyday word for strength"
             }
           ],
           "example": {
-            "hindi_devanagari": "पहलवान में बहुत ताकत है।",
-            "hindi_transliteration_simple": "pahalwan mein bahut taakat hai.",
-            "english": "The wrestler has a lot of strength."
+            "hindi_devanagari": "इस कार्य के लिए शारीरिक बल की आवश्यकता है।",
+            "hindi_transliteration_simple": "is kary ke liye sharirik bal ki avashyakta hai.",
+            "english": "Physical strength is required for this task."
           },
           "usage_note": "Informal English sense meaning brawn or strength; in Hindi, ordinary strength words are used."
         },
@@ -138,9 +151,144 @@
           "usage_note": "Informal English sense for the core or gist; Hindi uses standard words for essence or main part."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "3DA7FE9FB69B94DDED1CF35C42",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "6c94d79b126de96407e63d857603125fbd2e26f76873cee3b1d28e02a1d330cb",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:26:39.681Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:beef#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/beef",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "beef",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the meat of cattle, eaten as food",
+            "formal_hindi": {
+              "devanagari": "गोमांस",
+              "transliteration_simple": "gomaans",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "गो मांस",
+                "transliteration_simple": "go maans",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बीफ",
+                "roman": "beef",
+                "kind": "english_loan",
+                "note": "Common in restaurant menus and urban speech."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस भोजनालय में गोमांस परोसा जाता है।",
+              "hindi_transliteration_simple": "is bhojanalay mein gomaans parosa jata hai.",
+              "english": "Beef is served at this restaurant."
+            },
+            "usage_note": "Standard formal term for cattle meat; the loanword is frequent in menus and casual urban speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "physical strength or muscular power",
+            "formal_hindi": {
+              "devanagari": "ताकत",
+              "transliteration_simple": "taakat",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "बल",
+                "transliteration_simple": "bal",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "दम",
+                "roman": "dam",
+                "kind": "everyday",
+                "note": "Everyday word for stamina or strength."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पहलवान में बहुत ताकत है।",
+              "hindi_transliteration_simple": "pahalwan mein bahut taakat hai.",
+              "english": "The wrestler has a lot of strength."
+            },
+            "usage_note": "Informal English sense meaning brawn or strength; in Hindi, ordinary strength words are used."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "the main substance or most important part of something",
+            "formal_hindi": {
+              "devanagari": "सार",
+              "transliteration_simple": "saar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मुख्य भाग",
+                "transliteration_simple": "mukhya bhaag",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "निचोड़",
+                "roman": "nichod",
+                "kind": "everyday",
+                "note": "Colloquial for the gist or essence."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "रिपोर्ट का सार संक्षेप में लिखा गया है।",
+              "hindi_transliteration_simple": "report ka saar sankshep mein likha gaya hai.",
+              "english": "The gist of the report is written in brief."
+            },
+            "usage_note": "Informal English sense for the core or gist; Hindi uses standard words for essence or main part."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

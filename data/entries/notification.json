@@ -7,19 +7,21 @@
   "freq_rank": null,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "6F3D9792BB14568BE339DBD0E7",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "c79dfd39f745821befe3c6e27eeed4f51839e6f6f139178230c59b2bf6d57a1d",
+    "revision_id": "07844592BB33E80C74620C4934",
+    "revision_number": 2,
+    "parent_revision_id": "6F3D9792BB14568BE339DBD0E7",
+    "content_sha256": "a7befe4b0447a17de4324e399fab50508b218ad0e59237065f50e7fb6169352b",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (CSTT): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-14T23:47:02.545Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/notification",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "cstt",
+        "source_ref": "cstt:shabd:notification#s1",
+        "licence_spdx": "LicenseRef-CSTT-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -41,6 +53,43 @@
           "sense_order": 1,
           "pos": "noun",
           "english_gloss": "an official or formal notice informing someone about something",
+          "formal_hindi": {
+            "devanagari": "अधिसूचना",
+            "transliteration_simple": "adhisoochna",
+            "gender": "f"
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "सूचना",
+              "transliteration_simple": "soochna",
+              "gender": "f"
+            },
+            {
+              "devanagari": "विज्ञप्ति",
+              "transliteration_simple": "vijnyapti",
+              "gender": "f"
+            }
+          ],
+          "also_heard": [
+            {
+              "devanagari": "नोटिस",
+              "roman": "notis",
+              "kind": "english_loan",
+              "note": "Common in office and legal contexts."
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "सरकार ने नए नियमों के बारे में एक अधिसूचना जारी की।",
+            "hindi_transliteration_simple": "sarkar ne naye niyamon ke bare mein ek adhisuchana jari ki.",
+            "english": "The government issued a notification about the new rules."
+          },
+          "usage_note": "Standard formal term for an official notice or announcement."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "noun",
+          "english_gloss": "a message or alert shown by a phone or app about an event or update",
           "formal_hindi": {
             "devanagari": "सूचना",
             "transliteration_simple": "soochna",
@@ -55,38 +104,6 @@
           ],
           "also_heard": [
             {
-              "devanagari": "नोटिस",
-              "roman": "notis",
-              "kind": "english_loan",
-              "note": "Common in office and legal contexts."
-            }
-          ],
-          "example": {
-            "hindi_devanagari": "विभाग ने सभी कर्मचारियों को बैठक की सूचना भेजी।",
-            "hindi_transliteration_simple": "vibhag ne sabhi karmachariyon ko baithak ki soochna bheji.",
-            "english": "The department sent a notification of the meeting to all employees."
-          },
-          "usage_note": "Standard formal term for an official notice or announcement."
-        },
-        {
-          "sense_id": "s2",
-          "sense_order": 2,
-          "pos": "noun",
-          "english_gloss": "a message or alert shown by a phone or app about an event or update",
-          "formal_hindi": {
-            "devanagari": "अधिसूचना",
-            "transliteration_simple": "adhisoochna",
-            "gender": "f"
-          },
-          "alt_formal_hindi": [
-            {
-              "devanagari": "सूचना",
-              "transliteration_simple": "soochna",
-              "gender": "f"
-            }
-          ],
-          "also_heard": [
-            {
               "devanagari": "नोटिफिकेशन",
               "roman": "notification",
               "kind": "english_loan",
@@ -94,16 +111,114 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "फोन पर नई अधिसूचना आई है।",
-            "hindi_transliteration_simple": "phone par nayi adhisoochna aayi hai.",
-            "english": "A new notification has arrived on the phone."
+            "hindi_devanagari": "मेरे फ़ोन पर नए संदेश की सूचना तुरंत दिखाई दी।",
+            "hindi_transliteration_simple": "mere fon par naye sandesh ki suchana turant dikhai di.",
+            "english": "The notification of the new message appeared on my phone immediately."
           },
           "usage_note": "Used for system or app alerts; the English loanword is also widely heard."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "6F3D9792BB14568BE339DBD0E7",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "c79dfd39f745821befe3c6e27eeed4f51839e6f6f139178230c59b2bf6d57a1d",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-14T23:47:02.545Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/notification",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "notification",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "an official or formal notice informing someone about something",
+            "formal_hindi": {
+              "devanagari": "सूचना",
+              "transliteration_simple": "soochna",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अधिसूचना",
+                "transliteration_simple": "adhisoochna",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "नोटिस",
+                "roman": "notis",
+                "kind": "english_loan",
+                "note": "Common in office and legal contexts."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "विभाग ने सभी कर्मचारियों को बैठक की सूचना भेजी।",
+              "hindi_transliteration_simple": "vibhag ne sabhi karmachariyon ko baithak ki soochna bheji.",
+              "english": "The department sent a notification of the meeting to all employees."
+            },
+            "usage_note": "Standard formal term for an official notice or announcement."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a message or alert shown by a phone or app about an event or update",
+            "formal_hindi": {
+              "devanagari": "अधिसूचना",
+              "transliteration_simple": "adhisoochna",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "सूचना",
+                "transliteration_simple": "soochna",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "नोटिफिकेशन",
+                "roman": "notification",
+                "kind": "english_loan",
+                "note": "Very common in everyday phone and app talk."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "फोन पर नई अधिसूचना आई है।",
+              "hindi_transliteration_simple": "phone par nayi adhisoochna aayi hai.",
+              "english": "A new notification has arrived on the phone."
+            },
+            "usage_note": "Used for system or app alerts; the English loanword is also widely heard."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

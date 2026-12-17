@@ -7,19 +7,21 @@
   "freq_rank": 915,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "6ADD873ABB9750E7DAE03F5DA0",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "bcde3c6182565fc82e201e724a62364dcc50cdfcbbe0d94c6ce27300513fecf1",
+    "revision_id": "040A4F62E4533874DDDF15AC2C",
+    "revision_number": 2,
+    "parent_revision_id": "6ADD873ABB9750E7DAE03F5DA0",
+    "content_sha256": "c2830e822bbedff04a9cf85fafc77517721941856f61d5c9f6b97a754208733d",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T00:07:49.240Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,16 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/professional",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "iitb_hindi_wordnet",
+        "source_ref": "iitb-hwn:professional#s1,s2",
+        "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,13 +54,13 @@
           "pos": "noun",
           "english_gloss": "a person who works in a skilled occupation, especially one requiring special training",
           "formal_hindi": {
-            "devanagari": "पेशेवर",
-            "transliteration_simple": "peshevar",
+            "devanagari": "व्यवसायी",
+            "transliteration_simple": "vyavasayi",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "व्यवसायी",
+              "devanagari": "व्यावसायी",
               "transliteration_simple": "vyavasayi",
               "gender": "m"
             }
@@ -59,12 +71,18 @@
               "roman": "professional",
               "kind": "english_loan",
               "note": "Widely used in urban speech for a skilled worker."
+            },
+            {
+              "devanagari": "पेशेवर",
+              "roman": "peshevar",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan; common everyday word for professional"
             }
           ],
           "example": {
-            "hindi_devanagari": "वह एक अनुभवी पेशेवर है।",
-            "hindi_transliteration_simple": "vah ek anubhavi peshevar hai.",
-            "english": "He is an experienced professional."
+            "hindi_devanagari": "वह एक कुशल व्यवसायी है जो अपने कार्य में विशेष प्रशिक्षण प्राप्त कर चुका है।",
+            "hindi_transliteration_simple": "vah ek kushal vyavasayi hai jo apne kary mein vishesh prashikshan prapt kar chuka hai.",
+            "english": "He is a skilled professional who has received special training in his work."
           },
           "usage_note": "Standard term for a skilled worker or expert in a field."
         },
@@ -74,13 +92,13 @@
           "pos": "adjective",
           "english_gloss": "relating to or suitable for a profession; showing skill and competence",
           "formal_hindi": {
-            "devanagari": "पेशेवर",
-            "transliteration_simple": "peshevar",
+            "devanagari": "व्यावसायिक",
+            "transliteration_simple": "vyavasayik",
             "gender": null
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "व्यावसायिक",
+              "devanagari": "व्यवसायिक",
               "transliteration_simple": "vyavasayik",
               "gender": null
             }
@@ -91,19 +109,123 @@
               "roman": "professional",
               "kind": "english_loan",
               "note": "Common in informal speech for professional conduct."
+            },
+            {
+              "devanagari": "पेशेवर",
+              "roman": "peshevar",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan; everyday adjective for professional"
             }
           ],
           "example": {
-            "hindi_devanagari": "उसका व्यवहार बहुत पेशेवर है।",
-            "hindi_transliteration_simple": "uska vyavhar bahut peshevar hai.",
-            "english": "His behavior is very professional."
+            "hindi_devanagari": "उसने अपने व्यावसायिक जीवन में अत्यंत कुशलता और योग्यता का परिचय दिया।",
+            "hindi_transliteration_simple": "usne apne vyavsayik jeevan mein atyant kushalta aur yogyata ka parichay diya.",
+            "english": "He demonstrated great skill and competence in his professional life."
           },
           "usage_note": "Used adjectivally for conduct, attitude, or standards."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "6ADD873ABB9750E7DAE03F5DA0",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "bcde3c6182565fc82e201e724a62364dcc50cdfcbbe0d94c6ce27300513fecf1",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T00:07:49.240Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/professional",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "professional",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person who works in a skilled occupation, especially one requiring special training",
+            "formal_hindi": {
+              "devanagari": "पेशेवर",
+              "transliteration_simple": "peshevar",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "व्यवसायी",
+                "transliteration_simple": "vyavasayi",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "प्रोफेशनल",
+                "roman": "professional",
+                "kind": "english_loan",
+                "note": "Widely used in urban speech for a skilled worker."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "वह एक अनुभवी पेशेवर है।",
+              "hindi_transliteration_simple": "vah ek anubhavi peshevar hai.",
+              "english": "He is an experienced professional."
+            },
+            "usage_note": "Standard term for a skilled worker or expert in a field."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "relating to or suitable for a profession; showing skill and competence",
+            "formal_hindi": {
+              "devanagari": "पेशेवर",
+              "transliteration_simple": "peshevar",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "व्यावसायिक",
+                "transliteration_simple": "vyavasayik",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "प्रोफेशनल",
+                "roman": "professional",
+                "kind": "english_loan",
+                "note": "Common in informal speech for professional conduct."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसका व्यवहार बहुत पेशेवर है।",
+              "hindi_transliteration_simple": "uska vyavhar bahut peshevar hai.",
+              "english": "His behavior is very professional."
+            },
+            "usage_note": "Used adjectivally for conduct, attitude, or standards."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

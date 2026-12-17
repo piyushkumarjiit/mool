@@ -7,19 +7,21 @@
   "freq_rank": 287,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "231D5046BDAC93E88859D2CCBB",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "c73a259ef2b997c5483acc3745e9aa7073a6fafd7739d6a7650d86e07e75fffb",
+    "revision_id": "087B41A6EF283590231C49B02A",
+    "revision_number": 2,
+    "parent_revision_id": "231D5046BDAC93E88859D2CCBB",
+    "content_sha256": "1498388f764be535cb1bbaf262655980a5884b84cb0581ff929a020a436285a4",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s1, s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:27:55.963Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -29,6 +31,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/less",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -42,40 +49,8 @@
           "pos": "adverb",
           "english_gloss": "to a smaller extent or degree",
           "formal_hindi": {
-            "devanagari": "कम",
-            "transliteration_simple": "kam",
-            "gender": null
-          },
-          "alt_formal_hindi": [
-            {
-              "devanagari": "अल्प",
-              "transliteration_simple": "alp",
-              "gender": null
-            }
-          ],
-          "also_heard": [
-            {
-              "devanagari": "थोड़ा",
-              "roman": "thoda",
-              "kind": "everyday",
-              "note": "Very common in speech for 'a little less'."
-            }
-          ],
-          "example": {
-            "hindi_devanagari": "आज काम कल से कम है।",
-            "hindi_transliteration_simple": "aaj kaam kal se kam hai.",
-            "english": "There is less work today than yesterday."
-          },
-          "usage_note": "The everyday adverb for a smaller degree; pairs naturally with 'se' in comparisons."
-        },
-        {
-          "sense_id": "s2",
-          "sense_order": 2,
-          "pos": "adjective",
-          "english_gloss": "smaller in amount, size, or degree",
-          "formal_hindi": {
-            "devanagari": "कम",
-            "transliteration_simple": "kam",
+            "devanagari": "अल्प",
+            "transliteration_simple": "alp",
             "gender": null
           },
           "alt_formal_hindi": [
@@ -87,23 +62,165 @@
           ],
           "also_heard": [
             {
+              "devanagari": "थोड़ा",
+              "roman": "thoda",
+              "kind": "everyday",
+              "note": "Very common in speech for 'a little less'."
+            },
+            {
+              "devanagari": "कम",
+              "roman": "kam",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan used for 'less' in everyday speech"
+            }
+          ],
+          "example": {
+            "hindi_devanagari": "इस वर्ष वर्षा अल्प हुई है।",
+            "hindi_transliteration_simple": "is varsh varsha alp hui hai.",
+            "english": "This year the rainfall has been to a smaller extent."
+          },
+          "usage_note": "The everyday adverb for a smaller degree; pairs naturally with 'se' in comparisons."
+        },
+        {
+          "sense_id": "s2",
+          "sense_order": 2,
+          "pos": "adjective",
+          "english_gloss": "smaller in amount, size, or degree",
+          "formal_hindi": {
+            "devanagari": "न्यून",
+            "transliteration_simple": "nyoon",
+            "gender": null
+          },
+          "alt_formal_hindi": [
+            {
+              "devanagari": "अल्प",
+              "transliteration_simple": "alp",
+              "gender": null
+            }
+          ],
+          "also_heard": [
+            {
               "devanagari": "कमतर",
               "roman": "kamtar",
               "kind": "everyday",
               "note": "Common in spoken comparisons of quantity or quality."
+            },
+            {
+              "devanagari": "कम",
+              "roman": "kam",
+              "kind": "everyday",
+              "note": "Perso-Arabic loan used for 'less' in everyday speech"
             }
           ],
           "example": {
-            "hindi_devanagari": "इस बार वर्षा पिछले वर्ष से कम हुई।",
-            "hindi_transliteration_simple": "is baar varsha pichhle varsh se kam hui.",
-            "english": "This time the rainfall was less than last year."
+            "hindi_devanagari": "उसकी आय न्यून है, अतः वह कठिनाई से निर्वाह करता है।",
+            "hindi_transliteration_simple": "uski aay nyun hai, atah vah kathinai se nirvah karta hai.",
+            "english": "His income is small, so he manages with difficulty."
           },
           "usage_note": "Used adjectivally before nouns or predicatively with 'se' for comparison."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "231D5046BDAC93E88859D2CCBB",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "c73a259ef2b997c5483acc3745e9aa7073a6fafd7739d6a7650d86e07e75fffb",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:27:55.963Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/less",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "less",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "adverb",
+            "english_gloss": "to a smaller extent or degree",
+            "formal_hindi": {
+              "devanagari": "कम",
+              "transliteration_simple": "kam",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "अल्प",
+                "transliteration_simple": "alp",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "थोड़ा",
+                "roman": "thoda",
+                "kind": "everyday",
+                "note": "Very common in speech for 'a little less'."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "आज काम कल से कम है।",
+              "hindi_transliteration_simple": "aaj kaam kal se kam hai.",
+              "english": "There is less work today than yesterday."
+            },
+            "usage_note": "The everyday adverb for a smaller degree; pairs naturally with 'se' in comparisons."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "adjective",
+            "english_gloss": "smaller in amount, size, or degree",
+            "formal_hindi": {
+              "devanagari": "कम",
+              "transliteration_simple": "kam",
+              "gender": null
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "न्यून",
+                "transliteration_simple": "nyoon",
+                "gender": null
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "कमतर",
+                "roman": "kamtar",
+                "kind": "everyday",
+                "note": "Common in spoken comparisons of quantity or quality."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "इस बार वर्षा पिछले वर्ष से कम हुई।",
+              "hindi_transliteration_simple": "is baar varsha pichhle varsh se kam hui.",
+              "english": "This time the rainfall was less than last year."
+            },
+            "usage_note": "Used adjectivally before nouns or predicatively with 'se' for comparison."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; formal term unattested in CSTT/Hindi WordNet)."
+    }
+  ]
 }

@@ -7,19 +7,21 @@
   "freq_rank": 3195,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "A360FB2B451F31495AE9102A92",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "c5d9e81461e85f83e0f0cfe0dc13519a94fbf9f015a97beb2959721d2b900bd1",
+    "revision_id": "C6E2DDA8577494C9A45891FA2E",
+    "revision_number": 2,
+    "parent_revision_id": "A360FB2B451F31495AE9102A92",
+    "content_sha256": "8818e2e23226a8a61d2b2b510d69134e3440320ff7cec5d439b1fcc876adb84b",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s1.",
     "review_notes": null,
-    "created_at": "2026-12-15T02:06:47.606Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:silence#s2",
+        "source_ref": "iitb-hwn:silence#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/silence",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -47,9 +54,9 @@
           "pos": "noun",
           "english_gloss": "the complete absence of sound or noise",
           "formal_hindi": {
-            "devanagari": "मौन",
-            "transliteration_simple": "maun",
-            "gender": "m"
+            "devanagari": "नीरवता",
+            "transliteration_simple": "niravta",
+            "gender": "f"
           },
           "alt_formal_hindi": [
             {
@@ -58,8 +65,8 @@
               "gender": "f"
             },
             {
-              "devanagari": "नीरवता",
-              "transliteration_simple": "niravta",
+              "devanagari": "शब्दहीनता",
+              "transliteration_simple": "shabdahinta",
               "gender": "f"
             }
           ],
@@ -75,12 +82,18 @@
               "roman": "chuppi",
               "kind": "everyday",
               "note": "Often used for a deliberate or awkward silence."
+            },
+            {
+              "devanagari": "मौन",
+              "roman": "maun",
+              "kind": "everyday",
+              "note": "silence as refraining from speech, not absence of sound"
             }
           ],
           "example": {
-            "hindi_devanagari": "रात के समय गाँव में पूर्ण मौन छाया रहता है।",
-            "hindi_transliteration_simple": "raat ke samay gaanv mein purna maun chhaya rahta hai.",
-            "english": "At night, complete silence prevails in the village."
+            "hindi_devanagari": "रात्रि के समय वन में पूर्ण नीरवता छाई हुई थी।",
+            "hindi_transliteration_simple": "raatri ke samay van mein poorn neeravata chhaai hui thi.",
+            "english": "At night, complete silence prevailed in the forest."
           },
           "usage_note": "मौन is the standard formal noun for absence of sound; ख़ामोशी and चुप्पी dominate everyday speech."
         },
@@ -117,9 +130,123 @@
           "usage_note": "चुप्पी specifically emphasizes withholding speech, often deliberately."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "A360FB2B451F31495AE9102A92",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "c5d9e81461e85f83e0f0cfe0dc13519a94fbf9f015a97beb2959721d2b900bd1",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T02:06:47.606Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:silence#s2",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/silence",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "silence",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "the complete absence of sound or noise",
+            "formal_hindi": {
+              "devanagari": "मौन",
+              "transliteration_simple": "maun",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "निस्तब्धता",
+                "transliteration_simple": "nistabdhta",
+                "gender": "f"
+              },
+              {
+                "devanagari": "नीरवता",
+                "transliteration_simple": "niravta",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ख़ामोशी",
+                "roman": "khamoshi",
+                "kind": "everyday",
+                "note": "Very common in spoken Hindi for quietness or silence."
+              },
+              {
+                "devanagari": "चुप्पी",
+                "roman": "chuppi",
+                "kind": "everyday",
+                "note": "Often used for a deliberate or awkward silence."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "रात के समय गाँव में पूर्ण मौन छाया रहता है।",
+              "hindi_transliteration_simple": "raat ke samay gaanv mein purna maun chhaya rahta hai.",
+              "english": "At night, complete silence prevails in the village."
+            },
+            "usage_note": "मौन is the standard formal noun for absence of sound; ख़ामोशी and चुप्पी dominate everyday speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "the act of refraining from speaking",
+            "formal_hindi": {
+              "devanagari": "चुप्पी",
+              "transliteration_simple": "chuppi",
+              "gender": "f"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मौन",
+                "transliteration_simple": "maun",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "ख़ामोशी",
+                "roman": "khamoshi",
+                "kind": "everyday",
+                "note": "Common in speech for staying quiet."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसने प्रश्न का उत्तर देने के बजाय चुप्पी साध ली।",
+              "hindi_transliteration_simple": "usne prashn ka uttar dene ke bajay chuppi sadh li.",
+              "english": "Instead of answering the question, he kept silent."
+            },
+            "usage_note": "चुप्पी specifically emphasizes withholding speech, often deliberately."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s1)."
+    }
+  ]
 }

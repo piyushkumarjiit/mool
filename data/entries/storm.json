@@ -7,19 +7,21 @@
   "freq_rank": 2178,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "AF1F618F72D1148C5DA2464856",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "820fed5ab820e2bfea7f44085c0d94f2127fb97042fa31de8032309dea3364b9",
+    "revision_id": "FFFD946272CD52756E2F928B4C",
+    "revision_number": 2,
+    "parent_revision_id": "AF1F618F72D1148C5DA2464856",
+    "content_sha256": "1c0fd1cd936ef8a45f207339cadb2b9f11f3404371e8da342b4c167d5e425c6c",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (IITB Hindi WordNet): update s2, s3.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:49:46.380Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -28,12 +30,17 @@
       },
       {
         "source_type": "iitb_hindi_wordnet",
-        "source_ref": "iitb-hwn:storm#s1",
+        "source_ref": "iitb-hwn:storm#s1,s2",
         "licence_spdx": "LicenseRef-IITB-HWN-Permission"
       },
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/storm",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -84,23 +91,41 @@
           "pos": "noun",
           "english_gloss": "a heavy fall of rain, hail, or snow, or a bout of thunder and lightning",
           "formal_hindi": {
-            "devanagari": "वर्षा-तूफ़ान",
-            "transliteration_simple": "varsha-toofan",
+            "devanagari": "झंझावात",
+            "transliteration_simple": "jhanjhaavaat",
             "gender": "m"
           },
-          "alt_formal_hindi": [],
+          "alt_formal_hindi": [
+            {
+              "devanagari": "झंझा",
+              "transliteration_simple": "jhanjhaa",
+              "gender": "f"
+            }
+          ],
           "also_heard": [
             {
               "devanagari": "बारिश का तूफ़ान",
               "roman": "baarish ka toofan",
               "kind": "everyday",
               "note": "Descriptive spoken phrase for a rainstorm."
+            },
+            {
+              "devanagari": "वर्षा-तूफ़ान",
+              "roman": "varsha-toofan",
+              "kind": "everyday",
+              "note": "coinage using Urdu toofan; not formal"
+            },
+            {
+              "devanagari": "तूफ़ान",
+              "roman": "toofan",
+              "kind": "everyday",
+              "note": "Urdu/Persian loan for storm"
             }
           ],
           "example": {
-            "hindi_devanagari": "पहाड़ों में वर्षा-तूफ़ान से रास्ते बंद हो गए।",
-            "hindi_transliteration_simple": "pahaadon mein varsha-toofan se raaste band ho gaye.",
-            "english": "The rainstorm blocked the roads in the hills."
+            "hindi_devanagari": "वर्षा ऋतु में पर्वतों पर प्रचंड झंझावात उतरता है।",
+            "hindi_transliteration_simple": "varsha ritu mein parvaton par prachand jhanjhavat utarta hai.",
+            "english": "In the rainy season a fierce storm descends upon the mountains."
           },
           "usage_note": "Used when the emphasis is on the heavy precipitation rather than the wind."
         },
@@ -110,14 +135,14 @@
           "pos": "noun",
           "english_gloss": "a sudden violent outburst of strong feeling or activity",
           "formal_hindi": {
-            "devanagari": "हंगामा",
-            "transliteration_simple": "hangaama",
+            "devanagari": "उपद्रव",
+            "transliteration_simple": "upadrav",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "उपद्रव",
-              "transliteration_simple": "upadrav",
+              "devanagari": "हंगामा",
+              "transliteration_simple": "hangaama",
               "gender": "m"
             }
           ],
@@ -130,16 +155,150 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "उसके इस्तीफ़े से पार्टी में हंगामा मच गया।",
-            "hindi_transliteration_simple": "uske isteefe se party mein hangaama mach gaya.",
-            "english": "His resignation caused an uproar in the party."
+            "hindi_devanagari": "उसके क्रोध का उपद्रव देखकर सभी मौन हो गए।",
+            "hindi_transliteration_simple": "uske krodh ka upadrav dekhkar sabhi maun ho gaye.",
+            "english": "Seeing the violent outburst of his anger, everyone fell silent."
           },
           "usage_note": "Figurative sense; हंगामा is the natural everyday choice for a public uproar."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "AF1F618F72D1148C5DA2464856",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "820fed5ab820e2bfea7f44085c0d94f2127fb97042fa31de8032309dea3364b9",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:49:46.380Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:storm#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/storm",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "storm",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a violent weather disturbance with strong winds, often with rain, thunder, or lightning",
+            "formal_hindi": {
+              "devanagari": "तूफ़ान",
+              "transliteration_simple": "toofan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "झंझावात",
+                "transliteration_simple": "jhanjhavat",
+                "gender": "m"
+              },
+              {
+                "devanagari": "आंधी",
+                "transliteration_simple": "aandhi",
+                "gender": "f"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "अंधड़",
+                "roman": "andhad",
+                "kind": "everyday",
+                "note": "Common in rural speech for a dust-laden windstorm."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "कल रात भारी तूफ़ान आया और बिजली गुल हो गई।",
+              "hindi_transliteration_simple": "kal raat bhaari toofan aaya aur bijli gul ho gayi.",
+              "english": "A heavy storm came last night and the power went out."
+            },
+            "usage_note": "The most general everyday word for a storm; आंधी often suggests a dust storm or squall."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a heavy fall of rain, hail, or snow, or a bout of thunder and lightning",
+            "formal_hindi": {
+              "devanagari": "वर्षा-तूफ़ान",
+              "transliteration_simple": "varsha-toofan",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [],
+            "also_heard": [
+              {
+                "devanagari": "बारिश का तूफ़ान",
+                "roman": "baarish ka toofan",
+                "kind": "everyday",
+                "note": "Descriptive spoken phrase for a rainstorm."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "पहाड़ों में वर्षा-तूफ़ान से रास्ते बंद हो गए।",
+              "hindi_transliteration_simple": "pahaadon mein varsha-toofan se raaste band ho gaye.",
+              "english": "The rainstorm blocked the roads in the hills."
+            },
+            "usage_note": "Used when the emphasis is on the heavy precipitation rather than the wind."
+          },
+          {
+            "sense_id": "s3",
+            "sense_order": 3,
+            "pos": "noun",
+            "english_gloss": "a sudden violent outburst of strong feeling or activity",
+            "formal_hindi": {
+              "devanagari": "हंगामा",
+              "transliteration_simple": "hangaama",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "उपद्रव",
+                "transliteration_simple": "upadrav",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "तूफ़ान",
+                "roman": "toofan",
+                "kind": "everyday",
+                "note": "Figuratively used for an uproar or heated controversy."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "उसके इस्तीफ़े से पार्टी में हंगामा मच गया।",
+              "hindi_transliteration_simple": "uske isteefe se party mein hangaama mach gaya.",
+              "english": "His resignation caused an uproar in the party."
+            },
+            "usage_note": "Figurative sense; हंगामा is the natural everyday choice for a public uproar."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2,s3)."
+    }
+  ]
 }

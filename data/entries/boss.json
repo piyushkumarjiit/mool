@@ -7,19 +7,21 @@
   "freq_rank": 1739,
   "is_archived": false,
   "published_revision": {
-    "revision_id": "1F0970B353237514729948E8CF",
-    "revision_number": 1,
-    "parent_revision_id": null,
-    "content_sha256": "225d9c6ba8a569085860c305cc822da8c5c74c77b00e7e42ee4904f207c4fabb",
+    "revision_id": "2F3BC546E20D5456E0042925F1",
+    "revision_number": 2,
+    "parent_revision_id": "1F0970B353237514729948E8CF",
+    "content_sha256": "0e6dddc187d9c8fc33cd74c607d3b2afdac010b31c3c25b70b44255493bd10a7",
     "licence_spdx": "CC-BY-SA-4.0",
-    "author_type": "ai_seed",
-    "author_handle": null,
-    "author_model": "deepseek-v4.1-flash@draft-v3",
-    "reviewer_handle": null,
-    "self_approval_basis": null,
+    "author_type": "human",
+    "author_handle": "piyushkumarjiit",
+    "author_model": null,
+    "reviewer_handle": "piyushkumarjiit",
+    "self_approval_basis": "ai_seed_edit",
+    "review_status": "approved",
+    "change_summary": "D4 meaning review (official-source review): update s2.",
     "review_notes": null,
-    "created_at": "2026-12-15T01:42:35.024Z",
-    "reviewed_at": null,
+    "created_at": "2026-12-17T19:45:00.000Z",
+    "reviewed_at": "2026-12-17T19:45:00.000Z",
     "provenance": [
       {
         "source_type": "ai_seed",
@@ -34,6 +36,11 @@
       {
         "source_type": "wiktionary_kaikki",
         "source_ref": "https://en.wiktionary.org/wiki/boss",
+        "licence_spdx": "CC-BY-SA-4.0"
+      },
+      {
+        "source_type": "human_original",
+        "source_ref": "piyushkumarjiit",
         "licence_spdx": "CC-BY-SA-4.0"
       }
     ],
@@ -85,14 +92,19 @@
           "pos": "noun",
           "english_gloss": "a leader or head of a group or team",
           "formal_hindi": {
-            "devanagari": "नेता",
-            "transliteration_simple": "neta",
+            "devanagari": "प्रमुख",
+            "transliteration_simple": "pramukh",
             "gender": "m"
           },
           "alt_formal_hindi": [
             {
-              "devanagari": "प्रमुख",
-              "transliteration_simple": "pramukh",
+              "devanagari": "नेता",
+              "transliteration_simple": "neta",
+              "gender": "m"
+            },
+            {
+              "devanagari": "मुख्याधिकारी",
+              "transliteration_simple": "mukhya adhikari",
               "gender": "m"
             }
           ],
@@ -105,16 +117,125 @@
             }
           ],
           "example": {
-            "hindi_devanagari": "टीम का नेता बैठक में सबसे आगे बैठा।",
-            "hindi_transliteration_simple": "team ka neta baithak mein sabse aage baitha.",
-            "english": "The team leader sat at the front in the meeting."
+            "hindi_devanagari": "हमारे दल के प्रमुख ने सभी सदस्यों को कार्य समझाया।",
+            "hindi_transliteration_simple": "hamare dal ke pramukh ne sabhi sadyon ko kary samjhaya.",
+            "english": "The head of our team explained the task to all the members."
           },
           "usage_note": "This sense is broader than workplace supervision and refers to leadership of a group."
         }
       ]
-    },
-    "review_status": "ai_draft",
-    "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
   },
-  "revision_history": []
+  "revision_history": [
+    {
+      "revision_id": "1F0970B353237514729948E8CF",
+      "revision_number": 1,
+      "parent_revision_id": null,
+      "content_sha256": "225d9c6ba8a569085860c305cc822da8c5c74c77b00e7e42ee4904f207c4fabb",
+      "licence_spdx": "CC-BY-SA-4.0",
+      "author_type": "ai_seed",
+      "author_handle": null,
+      "author_model": "deepseek-v4.1-flash@draft-v3",
+      "reviewer_handle": null,
+      "self_approval_basis": null,
+      "review_notes": null,
+      "created_at": "2026-12-15T01:42:35.024Z",
+      "reviewed_at": null,
+      "provenance": [
+        {
+          "source_type": "ai_seed",
+          "source_ref": "deepseek-v4.1-flash@draft-v3",
+          "licence_spdx": "CC-BY-SA-4.0"
+        },
+        {
+          "source_type": "iitb_hindi_wordnet",
+          "source_ref": "iitb-hwn:boss#s1",
+          "licence_spdx": "LicenseRef-IITB-HWN-Permission"
+        },
+        {
+          "source_type": "wiktionary_kaikki",
+          "source_ref": "https://en.wiktionary.org/wiki/boss",
+          "licence_spdx": "CC-BY-SA-4.0"
+        }
+      ],
+      "payload": {
+        "schema_version": 1,
+        "headword": "boss",
+        "senses": [
+          {
+            "sense_id": "s1",
+            "sense_order": 1,
+            "pos": "noun",
+            "english_gloss": "a person who is in charge of workers or a workplace",
+            "formal_hindi": {
+              "devanagari": "मुख्य अधिकारी",
+              "transliteration_simple": "mukhya adhikari",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "मुख्याधिकारी",
+                "transliteration_simple": "mukhyadhikari",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बॉस",
+                "roman": "boss",
+                "kind": "english_loan",
+                "note": "Extremely common in spoken Hindi, especially in offices and cities."
+              },
+              {
+                "devanagari": "मालिक",
+                "roman": "maalik",
+                "kind": "everyday",
+                "note": "Often used for a workplace owner or person in charge."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "मुख्य अधिकारी ने सभी कर्मचारियों को निर्देश दिए।",
+              "hindi_transliteration_simple": "mukhya adhikari ne sabhi karmachariyon ko nirdesh diye.",
+              "english": "The boss gave instructions to all the employees."
+            },
+            "usage_note": "Use the formal term in official or written contexts; the loanword is normal in everyday speech."
+          },
+          {
+            "sense_id": "s2",
+            "sense_order": 2,
+            "pos": "noun",
+            "english_gloss": "a leader or head of a group or team",
+            "formal_hindi": {
+              "devanagari": "नेता",
+              "transliteration_simple": "neta",
+              "gender": "m"
+            },
+            "alt_formal_hindi": [
+              {
+                "devanagari": "प्रमुख",
+                "transliteration_simple": "pramukh",
+                "gender": "m"
+              }
+            ],
+            "also_heard": [
+              {
+                "devanagari": "बॉस",
+                "roman": "boss",
+                "kind": "english_loan",
+                "note": "Common in informal speech for a team leader."
+              }
+            ],
+            "example": {
+              "hindi_devanagari": "टीम का नेता बैठक में सबसे आगे बैठा।",
+              "hindi_transliteration_simple": "team ka neta baithak mein sabse aage baitha.",
+              "english": "The team leader sat at the front in the meeting."
+            },
+            "usage_note": "This sense is broader than workplace supervision and refers to leadership of a group."
+          }
+        ]
+      },
+      "review_status": "superseded",
+      "change_summary": "Initial AI-drafted seed entry (lint-verified, unreviewed; partially attested in CSTT/Hindi WordNet; unattested: s2)."
+    }
+  ]
 }
