@@ -46,7 +46,7 @@ Open and merge the PR, then wait up to ~5 minutes for `raw.githubusercontent.com
 
 ### 3.2 Enroll Captain's Phone
 
-Open Mool on your phone → **Settings → About → Reviewer sign-in → Admin setup**, enter your `handle` and `ADMIN_BOOTSTRAP_SECRET`, and tap **Sign in** (`POST /v1/auth/admin-bootstrap`).
+Open Mool on your phone → **Settings → About → Reviewer sign-in → Admin setup**, enter your `handle` and `ADMIN_BOOTSTRAP_SECRET`, and tap **Enroll this device** (`POST /v1/auth/admin-bootstrap`).
 
 ### 3.3 Verify In-App
 

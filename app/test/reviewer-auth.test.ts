@@ -163,10 +163,7 @@ vi.mock("../src/theme/PreferencesContext.js", () => ({
   }),
 }));
 
-import {
-  ADD_REVIEWER_WORKFLOW_URL,
-  ManageReviewersScreen,
-} from "../src/components/ManageReviewersScreen.js";
+import { ManageReviewersScreen } from "../src/components/ManageReviewersScreen.js";
 import { ReviewerSignInModal } from "../src/components/ReviewerSignInModal.js";
 import { SettingsScreen } from "../src/components/SettingsScreen.js";
 import {
@@ -642,6 +639,8 @@ describe("PR 20a UI screens", () => {
 
     expect(html).toContain("Add reviewer on GitHub");
     pressables.find((p) => p.label === "Add reviewer on GitHub")?.onPress?.();
-    expect(openUrlMock).toHaveBeenCalledWith(ADD_REVIEWER_WORKFLOW_URL);
+    expect(openUrlMock).toHaveBeenCalledWith(
+      "https://github.com/piyushkumarjiit/mool/actions/workflows/add-reviewer.yml",
+    );
   });
 });
