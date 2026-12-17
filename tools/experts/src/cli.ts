@@ -17,12 +17,32 @@ const USAGE = `Usage:
   experts set-status --handle <slug> --status active|suspended|anonymized [--anonymize-attribution] [--file <path>]
   experts list [--file <path>]`;
 
+interface SubcommandFlags {
+  value: ReadonlySet<string>;
+  boolean: ReadonlySet<string>;
+}
+
+const SUBCOMMAND_FLAGS: Record<string, SubcommandFlags> = {
+  list: {
+    value: new Set(["file"]),
+    boolean: new Set(["help"]),
+  },
+  add: {
+    value: new Set(["handle", "name", "role", "github", "bio", "file", "now"]),
+    boolean: new Set(["hindi-expert", "help"]),
+  },
+  "set-status": {
+    value: new Set(["handle", "status", "file"]),
+    boolean: new Set(["anonymize-attribution", "help"]),
+  },
+};
+
 interface ParsedArgs {
   flags: Record<string, string>;
   booleans: Set<string>;
 }
 
-function parseFlags(args: string[]): ParsedArgs {
+function parseFlags(args: string[], subcommand: string, allowed: SubcommandFlags): ParsedArgs {
   const flags: Record<string, string> = {};
   const booleans = new Set<string>();
   for (let i = 0; i < args.length; i++) {
@@ -31,12 +51,15 @@ function parseFlags(args: string[]): ParsedArgs {
       throw new Error(`Unexpected positional argument: ${arg}`);
     }
     const key = arg.slice(2);
-    if (key === "hindi-expert" || key === "anonymize-attribution" || key === "help") {
+    if (allowed.boolean.has(key)) {
       booleans.add(key);
       continue;
     }
+    if (!allowed.value.has(key)) {
+      throw new Error(`Unknown flag --${key} for '${subcommand}'`);
+    }
     const val = args[i + 1];
-    if (val === undefined) {
+    if (val === undefined || val.startsWith("--")) {
       throw new Error(`Missing value for --${key}`);
     }
     flags[key] = val;
@@ -75,7 +98,11 @@ export function runCli(argv: string[]): number {
   }
 
   try {
-    const { flags, booleans } = parseFlags(rest);
+    const allowed = SUBCOMMAND_FLAGS[subcommand];
+    if (!allowed) {
+      throw new Error(`Unknown subcommand: ${subcommand}`);
+    }
+    const { flags, booleans } = parseFlags(rest, subcommand, allowed);
     if (booleans.has("help")) {
       process.stdout.write(`${USAGE}\n`);
       return 0;
@@ -108,25 +135,21 @@ export function runCli(argv: string[]): number {
       return 0;
     }
 
-    if (subcommand === "set-status") {
-      const status = requireFlag(flags, "status") as ExpertStatus;
-      if (!(EXPERT_STATUSES as readonly string[]).includes(status)) {
-        throw new Error(
-          `Invalid --status '${status}'. Expected one of: ${EXPERT_STATUSES.join(", ")}`,
-        );
-      }
-      const handle = requireFlag(flags, "handle");
-      const next = setExpertStatus(registry, {
-        handle,
-        status,
-        ...(booleans.has("anonymize-attribution") ? { anonymize_attribution: true } : {}),
-      });
-      writeRegistry(filePath, next);
-      process.stdout.write(`Updated ${handle} status to ${status} in ${filePath}\n`);
-      return 0;
+    const status = requireFlag(flags, "status") as ExpertStatus;
+    if (!(EXPERT_STATUSES as readonly string[]).includes(status)) {
+      throw new Error(
+        `Invalid --status '${status}'. Expected one of: ${EXPERT_STATUSES.join(", ")}`,
+      );
     }
-
-    throw new Error(`Unknown subcommand: ${subcommand}`);
+    const handle = requireFlag(flags, "handle");
+    const next = setExpertStatus(registry, {
+      handle,
+      status,
+      ...(booleans.has("anonymize-attribution") ? { anonymize_attribution: true } : {}),
+    });
+    writeRegistry(filePath, next);
+    process.stdout.write(`Updated ${handle} status to ${status} in ${filePath}\n`);
+    return 0;
   } catch (err) {
     const msg = err instanceof Error ? err.message : String(err);
     process.stderr.write(`Error: ${msg}\n`);

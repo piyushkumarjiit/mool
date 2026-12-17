@@ -52,7 +52,9 @@ export function addExpert(registry: ExpertsRegistry, input: AddExpertInput): Exp
     created_at: now,
   };
 
-  const experts = [...registry.experts, expert].sort((a, b) => a.handle.localeCompare(b.handle));
+  const experts = [...registry.experts, expert].sort((a, b) =>
+    a.handle < b.handle ? -1 : a.handle > b.handle ? 1 : 0,
+  );
   return assertValidRegistry({
     schema_version: 1,
     experts,

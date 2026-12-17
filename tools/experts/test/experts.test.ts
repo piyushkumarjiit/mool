@@ -185,4 +185,58 @@ describe("@mool/experts", () => {
     expect(runCli(["add", "--handle", "Bad Handle", "--name", "Test", "--file", file])).toBe(1);
     expect(readFileSync(file, "utf8")).toBe(before);
   });
+
+  it("sorts handles deterministically by code-unit order", () => {
+    let reg = addExpert(EMPTY_REGISTRY, { handle: "ab", display_name: "AB", now: NOW });
+    reg = addExpert(reg, { handle: "a_b", display_name: "A_B", now: NOW });
+    reg = addExpert(reg, { handle: "a-b", display_name: "A-B", now: NOW });
+    expect(reg.experts.map((e) => e.handle)).toEqual(["a-b", "a_b", "ab"]);
+  });
+
+  it("rejects unknown flags and flag tokens passed as values across subcommands", () => {
+    const file = mkTempFile();
+    const before = readFileSync(file, "utf8");
+
+    expect(
+      runCli([
+        "add",
+        "--handle",
+        "piyush",
+        "--name",
+        "Piyush K.",
+        "--rol",
+        "admin",
+        "--file",
+        file,
+      ]),
+    ).toBe(1);
+    expect(
+      runCli([
+        "add",
+        "--handle",
+        "sunita",
+        "--name",
+        "Sunita K.",
+        "--github",
+        "--hindi-expert",
+        "--file",
+        file,
+      ]),
+    ).toBe(1);
+    expect(
+      runCli([
+        "set-status",
+        "--handle",
+        "sunita",
+        "--status",
+        "anonymized",
+        "--anonymize-attr",
+        "true",
+        "--file",
+        file,
+      ]),
+    ).toBe(1);
+    expect(runCli(["list", "--hindi-expert", "--file", file])).toBe(1);
+    expect(readFileSync(file, "utf8")).toBe(before);
+  });
 });
