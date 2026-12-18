@@ -36,18 +36,23 @@ export function decodeSnapshotFixture(fixture: BundledSnapshotFixture): string {
   throw new Error("Snapshot fixture must provide jsonl_gz_base64 or jsonl");
 }
 
-/** Parse and validate `tools/snapshot` JSONL output into Entry records. */
-export function parseSnapshotJsonl(jsonl: string): Entry[] {
+/** Parse `tools/snapshot` JSONL output into Entry records, validating each entry by default. */
+export function parseSnapshotJsonl(jsonl: string, opts: { validate?: boolean } = {}): Entry[] {
+  const validate = opts.validate ?? true;
   const entries: Entry[] = [];
   for (const rawLine of jsonl.split("\n")) {
     const line = rawLine.trim();
     if (!line) continue;
     const parsed: unknown = JSON.parse(line);
-    const res = validateEntry(parsed);
-    if (!res.ok) {
-      throw new Error(`Invalid snapshot entry: ${res.errors.join("; ")}`);
+    if (validate) {
+      const res = validateEntry(parsed);
+      if (!res.ok) {
+        throw new Error(`Invalid snapshot entry: ${res.errors.join("; ")}`);
+      }
+      entries.push(res.value);
+    } else {
+      entries.push(parsed as Entry);
     }
-    entries.push(res.value);
   }
   return entries;
 }
