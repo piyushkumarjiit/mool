@@ -1,5 +1,15 @@
 import { useEffect, useState } from "react";
-import { Modal, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
+import {
+  Keyboard,
+  type KeyboardEvent,
+  Modal,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  TextInput,
+  View,
+} from "react-native";
 import {
   adminBootstrap,
   redeemInviteCode,
@@ -16,6 +26,14 @@ export interface ReviewerSignInModalProps {
 }
 
 type Mode = "invite" | "admin";
+
+const getKeyboard = (): typeof Keyboard | undefined => {
+  try {
+    return Keyboard;
+  } catch {
+    return undefined;
+  }
+};
 
 /** Bottom-sheet modal for redeeming a one-time reviewer invite code or bootstrapping an admin device. */
 export function ReviewerSignInModal({
@@ -34,6 +52,8 @@ export function ReviewerSignInModal({
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [isInputError, setIsInputError] = useState(false);
+  const [keyboardHeight, setKeyboardHeight] = useState(0);
+  const [keyboardVisible, setKeyboardVisible] = useState(false);
 
   useEffect(() => {
     if (!visible) {
@@ -41,8 +61,42 @@ export function ReviewerSignInModal({
       setError(null);
       setIsInputError(false);
       setSubmitting(false);
+      setKeyboardHeight(0);
+      setKeyboardVisible(false);
     }
   }, [visible]);
+
+  useEffect(() => {
+    const kb = getKeyboard();
+    if (!visible || typeof kb?.addListener !== "function") return;
+    const onShow = (event: KeyboardEvent) => {
+      setKeyboardVisible(true);
+      setKeyboardHeight(event.endCoordinates?.height ?? 0);
+    };
+    const onHide = () => {
+      setKeyboardVisible(false);
+      setKeyboardHeight(0);
+    };
+    const subs = [
+      kb.addListener("keyboardWillShow", onShow),
+      kb.addListener("keyboardDidShow", onShow),
+      kb.addListener("keyboardWillHide", onHide),
+      kb.addListener("keyboardDidHide", onHide),
+    ];
+    return () => {
+      for (const sub of subs) {
+        sub.remove();
+      }
+    };
+  }, [visible]);
+
+  const handleRequestClose = () => {
+    if (keyboardVisible) {
+      getKeyboard()?.dismiss?.();
+      return;
+    }
+    onClose();
+  };
 
   const switchMode = (next: Mode) => {
     setMode(next);
@@ -86,192 +140,199 @@ export function ReviewerSignInModal({
   };
 
   return (
-    <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
-      <View style={s.overlay}>
+    <Modal visible={visible} transparent animationType="slide" onRequestClose={handleRequestClose}>
+      <View style={[s.overlay, keyboardHeight > 0 ? { paddingBottom: keyboardHeight } : null]}>
         <Pressable accessibilityLabel="Dismiss sign-in" onPress={onClose} style={s.scrim} />
         <View
           accessibilityViewIsModal
           style={[s.sheet, { backgroundColor: c.surface, borderColor: c.border }]}
         >
-          <View style={[s.grab, { backgroundColor: c.border }]} />
-          <View style={s.hdr}>
-            <Text accessibilityRole="header" style={[s.title, { color: c.text }]}>
-              {mode === "invite" ? "Reviewer sign-in" : "Admin setup"}
-            </Text>
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel="Close"
-              onPress={onClose}
-              style={s.closeBtn}
-            >
-              <Text style={{ color: c.text2, fontSize: 18 }}>✕</Text>
-            </Pressable>
-          </View>
-
-          {mode === "invite" ? (
-            <>
-              <Text style={[s.sub, { color: c.text2 }]}>
-                Enter the one-time invite code shared with you. No GitHub or other account is
-                needed.
+          <ScrollView
+            bounces={false}
+            keyboardShouldPersistTaps="handled"
+            showsVerticalScrollIndicator={false}
+            contentContainerStyle={s.sheetContent}
+          >
+            <View style={[s.grab, { backgroundColor: c.border }]} />
+            <View style={s.hdr}>
+              <Text accessibilityRole="header" style={[s.title, { color: c.text }]}>
+                {mode === "invite" ? "Reviewer sign-in" : "Admin setup"}
               </Text>
-              <View style={s.field}>
-                <Text style={[s.label, { color: c.text }]}>Invite code</Text>
-                <TextInput
-                  value={code}
-                  onChangeText={(v) => {
-                    setCode(v);
-                    if (error) {
-                      setError(null);
-                      setIsInputError(false);
-                    }
-                  }}
-                  placeholder="MOOL-XXXX-XXXX-XXXX"
-                  placeholderTextColor={c.text3}
-                  autoCapitalize="characters"
-                  autoCorrect={false}
-                  spellCheck={false}
-                  accessibilityLabel="Invite code"
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="Close"
+                onPress={onClose}
+                style={s.closeBtn}
+              >
+                <Text style={{ color: c.text2, fontSize: 18 }}>✕</Text>
+              </Pressable>
+            </View>
+
+            {mode === "invite" ? (
+              <>
+                <Text style={[s.sub, { color: c.text2 }]}>
+                  Enter the one-time invite code shared with you. No GitHub or other account is
+                  needed.
+                </Text>
+                <View style={s.field}>
+                  <Text style={[s.label, { color: c.text }]}>Invite code</Text>
+                  <TextInput
+                    value={code}
+                    onChangeText={(v) => {
+                      setCode(v);
+                      if (error) {
+                        setError(null);
+                        setIsInputError(false);
+                      }
+                    }}
+                    placeholder="MOOL-XXXX-XXXX-XXXX"
+                    placeholderTextColor={c.text3}
+                    autoCapitalize="characters"
+                    autoCorrect={false}
+                    spellCheck={false}
+                    accessibilityLabel="Invite code"
+                    style={[
+                      s.input,
+                      s.mono,
+                      {
+                        color: c.text,
+                        backgroundColor: c.bg,
+                        borderColor: isInputError ? c.danger : c.fieldBorder,
+                      },
+                    ]}
+                  />
+                  {error ? (
+                    <Text accessibilityLiveRegion="polite" style={[s.err, { color: c.danger }]}>
+                      {error}
+                    </Text>
+                  ) : null}
+                  <Text style={[s.hint, { color: c.text2 }]}>
+                    Codes expire after 72 hours and work once. Spaces and hyphens are optional.
+                  </Text>
+                </View>
+
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityState={{ disabled: submitting || code.trim().length === 0 }}
+                  disabled={submitting || code.trim().length === 0}
+                  onPress={() => void handleRedeem()}
                   style={[
-                    s.input,
-                    s.mono,
+                    s.primaryBtn,
                     {
-                      color: c.text,
-                      backgroundColor: c.bg,
-                      borderColor: isInputError ? c.danger : c.fieldBorder,
+                      backgroundColor: c.primary,
+                      opacity: submitting || code.trim().length === 0 ? 0.55 : 1,
                     },
                   ]}
-                />
-                {error ? (
-                  <Text accessibilityLiveRegion="polite" style={[s.err, { color: c.danger }]}>
-                    {error}
+                >
+                  <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>
+                    {submitting ? "Signing in…" : error ? "Try again" : "Sign in"}
                   </Text>
-                ) : null}
-                <Text style={[s.hint, { color: c.text2 }]}>
-                  Codes expire after 72 hours and work once. Spaces and hyphens are optional.
-                </Text>
-              </View>
+                </Pressable>
 
-              <Pressable
-                accessibilityRole="button"
-                accessibilityState={{ disabled: submitting || code.trim().length === 0 }}
-                disabled={submitting || code.trim().length === 0}
-                onPress={() => void handleRedeem()}
-                style={[
-                  s.primaryBtn,
-                  {
-                    backgroundColor: c.primary,
-                    opacity: submitting || code.trim().length === 0 ? 0.55 : 1,
-                  },
-                ]}
-              >
-                <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>
-                  {submitting ? "Signing in…" : error ? "Try again" : "Sign in"}
+                <Pressable
+                  accessibilityRole="button"
+                  onPress={() => switchMode("admin")}
+                  style={s.subtleBtn}
+                >
+                  <Text style={[s.subtleBtnText, { color: c.text2 }]}>Admin setup</Text>
+                </Pressable>
+              </>
+            ) : (
+              <>
+                <Text style={[s.sub, { color: c.text2 }]}>
+                  One-time enrollment for an active admin listed in data/experts.json.
                 </Text>
-              </Pressable>
+                <View style={s.field}>
+                  <Text style={[s.label, { color: c.text }]}>Admin handle</Text>
+                  <TextInput
+                    value={handle}
+                    onChangeText={(v) => {
+                      setHandle(v);
+                      if (error) {
+                        setError(null);
+                        setIsInputError(false);
+                      }
+                    }}
+                    placeholder="e.g. piyush"
+                    placeholderTextColor={c.text3}
+                    autoCapitalize="none"
+                    autoCorrect={false}
+                    accessibilityLabel="Admin handle"
+                    style={[
+                      s.input,
+                      { color: c.text, backgroundColor: c.bg, borderColor: c.fieldBorder },
+                    ]}
+                  />
+                </View>
+                <View style={s.field}>
+                  <Text style={[s.label, { color: c.text }]}>Bootstrap secret</Text>
+                  <TextInput
+                    value={secret}
+                    onChangeText={(v) => {
+                      setSecret(v);
+                      if (error) {
+                        setError(null);
+                        setIsInputError(false);
+                      }
+                    }}
+                    placeholder="Paste ADMIN_BOOTSTRAP_SECRET"
+                    placeholderTextColor={c.text3}
+                    secureTextEntry
+                    autoCapitalize="none"
+                    autoCorrect={false}
+                    accessibilityLabel="Bootstrap secret"
+                    style={[
+                      s.input,
+                      s.mono,
+                      {
+                        color: c.text,
+                        backgroundColor: c.bg,
+                        borderColor: isInputError ? c.danger : c.fieldBorder,
+                      },
+                    ]}
+                  />
+                  {error ? (
+                    <Text accessibilityLiveRegion="polite" style={[s.err, { color: c.danger }]}>
+                      {error}
+                    </Text>
+                  ) : null}
+                  <Text style={[s.hint, { color: c.text2 }]}>
+                    Used once and immediately discarded. Only a revocable device token is stored on
+                    this phone.
+                  </Text>
+                </View>
 
-              <Pressable
-                accessibilityRole="button"
-                onPress={() => switchMode("admin")}
-                style={s.subtleBtn}
-              >
-                <Text style={[s.subtleBtnText, { color: c.text2 }]}>Admin setup</Text>
-              </Pressable>
-            </>
-          ) : (
-            <>
-              <Text style={[s.sub, { color: c.text2 }]}>
-                One-time enrollment for an active admin listed in data/experts.json.
-              </Text>
-              <View style={s.field}>
-                <Text style={[s.label, { color: c.text }]}>Admin handle</Text>
-                <TextInput
-                  value={handle}
-                  onChangeText={(v) => {
-                    setHandle(v);
-                    if (error) {
-                      setError(null);
-                      setIsInputError(false);
-                    }
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityState={{
+                    disabled: submitting || handle.trim().length === 0 || secret.length === 0,
                   }}
-                  placeholder="e.g. piyush"
-                  placeholderTextColor={c.text3}
-                  autoCapitalize="none"
-                  autoCorrect={false}
-                  accessibilityLabel="Admin handle"
+                  disabled={submitting || handle.trim().length === 0 || secret.length === 0}
+                  onPress={() => void handleAdminEnroll()}
                   style={[
-                    s.input,
-                    { color: c.text, backgroundColor: c.bg, borderColor: c.fieldBorder },
-                  ]}
-                />
-              </View>
-              <View style={s.field}>
-                <Text style={[s.label, { color: c.text }]}>Bootstrap secret</Text>
-                <TextInput
-                  value={secret}
-                  onChangeText={(v) => {
-                    setSecret(v);
-                    if (error) {
-                      setError(null);
-                      setIsInputError(false);
-                    }
-                  }}
-                  placeholder="Paste ADMIN_BOOTSTRAP_SECRET"
-                  placeholderTextColor={c.text3}
-                  secureTextEntry
-                  autoCapitalize="none"
-                  autoCorrect={false}
-                  accessibilityLabel="Bootstrap secret"
-                  style={[
-                    s.input,
-                    s.mono,
+                    s.primaryBtn,
                     {
-                      color: c.text,
-                      backgroundColor: c.bg,
-                      borderColor: isInputError ? c.danger : c.fieldBorder,
+                      backgroundColor: c.primary,
+                      opacity:
+                        submitting || handle.trim().length === 0 || secret.length === 0 ? 0.55 : 1,
                     },
                   ]}
-                />
-                {error ? (
-                  <Text accessibilityLiveRegion="polite" style={[s.err, { color: c.danger }]}>
-                    {error}
+                >
+                  <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>
+                    {submitting ? "Enrolling…" : "Enroll this device"}
                   </Text>
-                ) : null}
-                <Text style={[s.hint, { color: c.text2 }]}>
-                  Used once and immediately discarded. Only a revocable device token is stored on
-                  this phone.
-                </Text>
-              </View>
+                </Pressable>
 
-              <Pressable
-                accessibilityRole="button"
-                accessibilityState={{
-                  disabled: submitting || handle.trim().length === 0 || secret.length === 0,
-                }}
-                disabled={submitting || handle.trim().length === 0 || secret.length === 0}
-                onPress={() => void handleAdminEnroll()}
-                style={[
-                  s.primaryBtn,
-                  {
-                    backgroundColor: c.primary,
-                    opacity:
-                      submitting || handle.trim().length === 0 || secret.length === 0 ? 0.55 : 1,
-                  },
-                ]}
-              >
-                <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>
-                  {submitting ? "Enrolling…" : "Enroll this device"}
-                </Text>
-              </Pressable>
-
-              <Pressable
-                accessibilityRole="button"
-                onPress={() => switchMode("invite")}
-                style={s.subtleBtn}
-              >
-                <Text style={[s.subtleBtnText, { color: c.text2 }]}>Back to invite code</Text>
-              </Pressable>
-            </>
-          )}
+                <Pressable
+                  accessibilityRole="button"
+                  onPress={() => switchMode("invite")}
+                  style={s.subtleBtn}
+                >
+                  <Text style={[s.subtleBtnText, { color: c.text2 }]}>Back to invite code</Text>
+                </Pressable>
+              </>
+            )}
+          </ScrollView>
         </View>
       </View>
     </Modal>
@@ -292,6 +353,9 @@ const s = StyleSheet.create({
     borderTopLeftRadius: 16,
     borderTopRightRadius: 16,
     borderTopWidth: 1,
+    maxHeight: "100%",
+  },
+  sheetContent: {
     padding: 16,
     paddingBottom: 24,
     gap: 12,
