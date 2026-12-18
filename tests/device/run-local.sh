@@ -64,5 +64,6 @@ if ! adb get-state >/dev/null 2>&1; then
   done
 fi
 
+adb shell settings put secure show_ime_with_hard_keyboard 1
 adb install -r "$APK_PATH"
 (cd "$ROOT_DIR" && node tests/device/run-flows.mjs)

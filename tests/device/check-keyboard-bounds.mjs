@@ -43,11 +43,16 @@ export function parseWindowInsets(dumpsysOutput) {
       const visMatch = line.match(/(?:mVisible|visible)=(true|false)/i);
       const frame = frameMatch ? parseFrame(frameMatch[1]) : null;
       if (frame && visMatch) {
-        ime = {
+        const candidate = {
           visible: visMatch[1].toLowerCase() === "true",
           top: frame.top,
           bottom: frame.bottom,
         };
+        const candidateHasHeight = candidate.visible && candidate.bottom > candidate.top;
+        const currentHasHeight = ime !== null && ime.visible && ime.bottom > ime.top;
+        if (!ime || candidateHasHeight || !currentHasHeight) {
+          ime = candidate;
+        }
       }
     }
     if (/(?:mType=statusBars\b|ITYPE_STATUS_BAR\b)/i.test(line)) {
@@ -134,7 +139,7 @@ export function assertKeyboardBounds({
   ctaLabel,
   requireCta = false,
 }) {
-  if (!ime || !ime.visible || ime.top >= screenHeight) {
+  if (!ime || !ime.visible || ime.bottom <= ime.top || ime.top >= screenHeight) {
     throw new Error(
       `Soft keyboard (IME) is not visible (ime=${JSON.stringify(ime)}, screenHeight=${screenHeight}). Ensure hw.keyboard=no in AVD config.`,
     );

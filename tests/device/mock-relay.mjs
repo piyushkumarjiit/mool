@@ -111,7 +111,7 @@ export function createMockRelayServer({ log = () => {} } = {}) {
       });
     }
 
-    if (method === "POST" && url.pathname === "/v1/auth/signout") {
+    if (method === "POST" && url.pathname === "/v1/auth/logout") {
       return sendJson(res, 200, { ok: true });
     }
 

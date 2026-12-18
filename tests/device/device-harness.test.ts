@@ -48,6 +48,33 @@ describe("check-keyboard-bounds", () => {
     expect(res.ctaBounds).toEqual({ left: 48, top: 1100, right: 1032, bottom: 1220 });
   });
 
+  it("prefers visible non-empty IME entry over later hidden or empty entries", () => {
+    const dump = `
+      InsetsSource: {a1 mType=statusBars mFrame=[0,0][1080,72] mVisible=true mFlags=[]}
+      InsetsSource: {b2 mType=ime mFrame=[0,1360][1080,2400] mVisible=true mFlags=[]}
+      InsetsSource: {c3 mType=ime mFrame=[0,0][0,0] mVisible=false mFlags=[]}
+    `;
+    expect(parseWindowInsets(dump)).toEqual({
+      ime: { visible: true, top: 1360, bottom: 2400 },
+      statusBottom: 72,
+    });
+  });
+
+  it("rejects zero-height IME frame as not visible", () => {
+    const nodes = parseUiNodes(
+      `<hierarchy><node class="android.widget.EditText" content-desc="Name" focused="true" bounds="[48,400][1032,520]" /></hierarchy>`,
+    );
+    expect(() =>
+      assertKeyboardBounds({
+        screenHeight: 2400,
+        ime: { visible: true, top: 0, bottom: 0 },
+        statusBottom: 72,
+        nodes,
+        inputLabel: "Name",
+      }),
+    ).toThrow(/not visible/i);
+  });
+
   it("fails when soft keyboard is not visible", () => {
     const nodes = parseUiNodes(
       `<hierarchy><node class="android.widget.EditText" content-desc="Name" focused="true" bounds="[48,400][1032,520]" /></hierarchy>`,
@@ -104,6 +131,10 @@ describe("mock-relay", () => {
       const queue = await fetch(`${base}/v1/review/queue`);
       expect(queue.status).toBe(200);
       expect((await queue.json()).items).toHaveLength(2);
+
+      const logout = await fetch(`${base}/v1/auth/logout`, { method: "POST" });
+      expect(logout.status).toBe(200);
+      expect(await logout.json()).toEqual({ ok: true });
     } finally {
       await new Promise((resolve) => server.close(resolve));
     }

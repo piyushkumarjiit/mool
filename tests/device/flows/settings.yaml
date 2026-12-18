@@ -4,8 +4,8 @@ appId: org.mool.dictionary
     clearState: true
 - tapOn: "Settings"
 - scrollUntilVisible:
-    element: "Name"
+    element: "Shown as credit if a change is accepted"
     direction: DOWN
-- tapOn: "Name"
+- tapOn: "Shown as credit if a change is accepted"
 - inputText: "Asha"
 - takeScreenshot: "artifacts/device-tests/settings-name"

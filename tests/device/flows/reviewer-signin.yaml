@@ -8,7 +8,7 @@ appId: org.mool.dictionary
     direction: DOWN
 - tapOn: "Reviewer sign-in"
 - assertVisible: "Reviewer sign-in"
-- tapOn: "Invite code"
+- tapOn: "MOOL-XXXX-XXXX-XXXX"
 - inputText: "MOOL-2345-6789-ABCD"
 - assertVisible: "Sign in"
 - takeScreenshot: "artifacts/device-tests/reviewer-signin-invite"
