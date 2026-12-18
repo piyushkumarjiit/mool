@@ -36,6 +36,7 @@ The Expo app lives in `app/` and runs offline on its bundled snapshot of the mer
 
 ```sh
 npm --workspace=app run ios       # or: run android / run start
+npm run test:device               # Maestro flows on an Android emulator (needs adb, maestro; see tests/device/run-local.sh)
 ```
 
 The Cloudflare Worker feedback relay lives in `relay/` (see [relay/README.md](relay/README.md)); `make check` typechecks it and runs its tests.
