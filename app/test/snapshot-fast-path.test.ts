@@ -133,8 +133,8 @@ describe("snapshot fast-path", () => {
   });
 
   it("does not parse or index a stored snapshot that is not newer than minVersion", async () => {
-    // Deliberately invalid JSONL: if parsed, it would throw and return null for the wrong reason.
-    files.set(ACTIVE_FILE, JSON.stringify({ version: 1, jsonl: "{not-json\n", entryCount: 1 }));
+    const firstLine = `${decodeSnapshotFixture(fixture).trim().split("\n")[0]}\n`;
+    files.set(ACTIVE_FILE, JSON.stringify({ version: 1, jsonl: firstLine, entryCount: 1 }));
 
     const res = await loadStoredSnapshot({ minVersion: 1 });
     expect(res).toBeNull();
