@@ -93,6 +93,10 @@ vi.mock("react-native", () => {
   };
   return {
     Alert: { alert: alertMock },
+    Keyboard: {
+      addListener: () => ({ remove: () => {} }),
+      dismiss: vi.fn(),
+    },
     Linking: {
       openSettings: vi.fn(async () => {}),
       sendIntent: vi.fn(async () => {}),

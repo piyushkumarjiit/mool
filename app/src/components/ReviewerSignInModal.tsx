@@ -27,14 +27,6 @@ export interface ReviewerSignInModalProps {
 
 type Mode = "invite" | "admin";
 
-const getKeyboard = (): typeof Keyboard | undefined => {
-  try {
-    return Keyboard;
-  } catch {
-    return undefined;
-  }
-};
-
 /** Bottom-sheet modal for redeeming a one-time reviewer invite code or bootstrapping an admin device. */
 export function ReviewerSignInModal({
   visible,
@@ -67,8 +59,7 @@ export function ReviewerSignInModal({
   }, [visible]);
 
   useEffect(() => {
-    const kb = getKeyboard();
-    if (!visible || typeof kb?.addListener !== "function") return;
+    if (!visible) return;
     const onShow = (event: KeyboardEvent) => {
       setKeyboardVisible(true);
       setKeyboardHeight(event.endCoordinates?.height ?? 0);
@@ -78,10 +69,10 @@ export function ReviewerSignInModal({
       setKeyboardHeight(0);
     };
     const subs = [
-      kb.addListener("keyboardWillShow", onShow),
-      kb.addListener("keyboardDidShow", onShow),
-      kb.addListener("keyboardWillHide", onHide),
-      kb.addListener("keyboardDidHide", onHide),
+      Keyboard.addListener("keyboardWillShow", onShow),
+      Keyboard.addListener("keyboardDidShow", onShow),
+      Keyboard.addListener("keyboardWillHide", onHide),
+      Keyboard.addListener("keyboardDidHide", onHide),
     ];
     return () => {
       for (const sub of subs) {
@@ -92,7 +83,7 @@ export function ReviewerSignInModal({
 
   const handleRequestClose = () => {
     if (keyboardVisible) {
-      getKeyboard()?.dismiss?.();
+      Keyboard.dismiss();
       return;
     }
     onClose();
