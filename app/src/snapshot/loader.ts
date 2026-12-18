@@ -17,9 +17,6 @@ export interface BundledSnapshot {
 }
 
 function decodeBase64(b64: string): Uint8Array {
-  if (typeof Buffer === "function") {
-    return Buffer.from(b64, "base64");
-  }
   const bin = atob(b64);
   const bytes = new Uint8Array(bin.length);
   for (let i = 0; i < bin.length; i++) {
