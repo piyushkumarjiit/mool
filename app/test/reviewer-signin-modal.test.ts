@@ -40,6 +40,7 @@ const {
   keyboardDismissMock,
   modalPropsHistory,
   viewStyles,
+  viewLayoutHandlers,
   scrollViewPropsHistory,
   pressables,
 } = vi.hoisted(() => ({
@@ -53,6 +54,9 @@ const {
     onRequestClose?: (() => void) | undefined;
   }>,
   viewStyles: [] as Array<unknown>,
+  viewLayoutHandlers: [] as Array<
+    (event: { nativeEvent: { layout: { height: number } } }) => void
+  >,
   scrollViewPropsHistory: [] as Array<{ keyboardShouldPersistTaps?: string | undefined }>,
   pressables: [] as Array<{
     label: string;
@@ -132,8 +136,13 @@ vi.mock("react-native", () => {
         "aria-label": p.accessibilityLabel,
         readOnly: true,
       }),
-    View: (p: { style?: unknown; children?: ReactNode }) => {
+    View: (p: {
+      style?: unknown;
+      onLayout?: (event: { nativeEvent: { layout: { height: number } } }) => void;
+      children?: ReactNode;
+    }) => {
       viewStyles.push(p.style);
+      if (p.onLayout) viewLayoutHandlers.push(p.onLayout);
       return createElement("div", null, p.children);
     },
   };
@@ -170,6 +179,7 @@ const renderModal = (onClose: () => void) => {
   cursor = 0;
   modalPropsHistory.length = 0;
   viewStyles.length = 0;
+  viewLayoutHandlers.length = 0;
   scrollViewPropsHistory.length = 0;
   pressables.length = 0;
   return renderToStaticMarkup(
@@ -207,6 +217,35 @@ describe("ReviewerSignInModal keyboard handling", () => {
     emitKeyboard("keyboardDidHide", 0);
     renderModal(onClose);
     expect(flattenPaddingBottom(viewStyles)).not.toContain(320);
+  });
+
+  it("does not subtract the keyboard again when the Android window already resized above it", () => {
+    const onClose = vi.fn();
+    const layoutOverlay = (height: number) => {
+      for (const h of viewLayoutHandlers) h({ nativeEvent: { layout: { height } } });
+    };
+    renderModal(onClose);
+    // Tablet modal window before the IME opens (scrim spanned y 48-1536 on device).
+    layoutOverlay(1488);
+
+    // adjustResize: the window shrinks by the full keyboard height (to y 48-864).
+    emitKeyboard("keyboardDidShow", 672);
+    layoutOverlay(816);
+    renderModal(onClose);
+    const paddings = flattenPaddingBottom(viewStyles);
+    expect(paddings).not.toContain(672);
+    expect(paddings.every((v) => v < 100)).toBe(true);
+
+    // Window shrank only partially: only the remaining overlap is padded.
+    layoutOverlay(1288);
+    renderModal(onClose);
+    expect(flattenPaddingBottom(viewStyles)).toContain(472);
+
+    // Keyboard hides and the window is restored: no keyboard offset remains.
+    emitKeyboard("keyboardDidHide", 0);
+    layoutOverlay(1488);
+    renderModal(onClose);
+    expect(flattenPaddingBottom(viewStyles).every((v) => v < 100)).toBe(true);
   });
 
   it("back press with keyboard visible dismisses keyboard without calling onClose, and closes when keyboard is hidden", () => {

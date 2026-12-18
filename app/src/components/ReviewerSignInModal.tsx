@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import {
   Keyboard,
   type KeyboardEvent,
+  type LayoutChangeEvent,
   Modal,
   Pressable,
   ScrollView,
@@ -46,6 +47,10 @@ export function ReviewerSignInModal({
   const [isInputError, setIsInputError] = useState(false);
   const [keyboardHeight, setKeyboardHeight] = useState(0);
   const [keyboardVisible, setKeyboardVisible] = useState(false);
+  // Tallest overlay height seen while open vs. the current one. On Android the modal window is
+  // often already resized above the IME; that shrink must not be subtracted a second time.
+  const [fullOverlayHeight, setFullOverlayHeight] = useState(0);
+  const [overlayHeight, setOverlayHeight] = useState(0);
 
   useEffect(() => {
     if (!visible) {
@@ -55,6 +60,8 @@ export function ReviewerSignInModal({
       setSubmitting(false);
       setKeyboardHeight(0);
       setKeyboardVisible(false);
+      setFullOverlayHeight(0);
+      setOverlayHeight(0);
     }
   }, [visible]);
 
@@ -88,6 +95,14 @@ export function ReviewerSignInModal({
     }
     onClose();
   };
+
+  const handleOverlayLayout = (event: LayoutChangeEvent) => {
+    const { height } = event.nativeEvent.layout;
+    setOverlayHeight(height);
+    setFullOverlayHeight((prev) => Math.max(prev, height));
+  };
+  const windowResizedBy = Math.max(0, fullOverlayHeight - overlayHeight);
+  const keyboardInset = Math.max(0, keyboardHeight - windowResizedBy);
 
   const switchMode = (next: Mode) => {
     setMode(next);
@@ -132,7 +147,10 @@ export function ReviewerSignInModal({
 
   return (
     <Modal visible={visible} transparent animationType="slide" onRequestClose={handleRequestClose}>
-      <View style={[s.overlay, keyboardHeight > 0 ? { paddingBottom: keyboardHeight } : null]}>
+      <View
+        onLayout={handleOverlayLayout}
+        style={[s.overlay, keyboardInset > 0 ? { paddingBottom: keyboardInset } : null]}
+      >
         <Pressable accessibilityLabel="Dismiss sign-in" onPress={onClose} style={s.scrim} />
         <View
           accessibilityViewIsModal
