@@ -54,9 +54,7 @@ const {
     onRequestClose?: (() => void) | undefined;
   }>,
   viewStyles: [] as Array<unknown>,
-  viewLayoutHandlers: [] as Array<
-    (event: { nativeEvent: { layout: { height: number } } }) => void
-  >,
+  viewLayoutHandlers: [] as Array<(event: { nativeEvent: { layout: { height: number } } }) => void>,
   scrollViewPropsHistory: [] as Array<{ keyboardShouldPersistTaps?: string | undefined }>,
   pressables: [] as Array<{
     label: string;
