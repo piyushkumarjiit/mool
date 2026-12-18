@@ -1,0 +1,9 @@
+appId: org.mool.dictionary
+---
+- launchApp:
+    clearState: true
+- assertVisible: "Word of the day"
+- tapOn: "Search English or Hindi"
+- inputText: "water"
+- assertVisible: "Clear search"
+- takeScreenshot: "artifacts/device-tests/search-typing"

@@ -1,0 +1,11 @@
+appId: org.mool.dictionary
+---
+- launchApp:
+    clearState: true
+- tapOn: "Settings"
+- scrollUntilVisible:
+    element: "Name"
+    direction: DOWN
+- tapOn: "Name"
+- inputText: "Asha"
+- takeScreenshot: "artifacts/device-tests/settings-name"

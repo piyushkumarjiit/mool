@@ -1,0 +1,16 @@
+appId: org.mool.dictionary
+---
+- launchApp:
+    clearState: true
+- tapOn: "Search English or Hindi"
+- inputText: "water"
+- pressKey: "Enter"
+- assertVisible: "Save word"
+- tapOn: "Save word"
+- tapOn: "Back"
+- hideKeyboard
+- tapOn: "Saved"
+- assertVisible: "Filter saved words"
+- tapOn: "Filter saved words"
+- inputText: "wat"
+- takeScreenshot: "artifacts/device-tests/saved-filter"

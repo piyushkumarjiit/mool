@@ -6,6 +6,7 @@ import { ActivityIndicator, AppState, View } from "react-native";
 import boldFont from "../../assets/fonts/NotoSansDevanagari-Bold.ttf";
 import regularFont from "../../assets/fonts/NotoSansDevanagari-Regular.ttf";
 import semiBoldFont from "../../assets/fonts/NotoSansDevanagari-SemiBold.ttf";
+import { flushFeedbackQueue } from "../feedback/feedbackApi";
 import { SnapshotProvider, useSnapshot } from "../snapshot/SnapshotContext";
 import { preloadBundledSnapshot } from "../snapshot/loader";
 import { PreferencesProvider, usePreferences } from "../theme/PreferencesContext";
@@ -16,8 +17,12 @@ function RootStack() {
   const { checkForUpdatesIfDue } = useSnapshot();
   useEffect(() => {
     void checkForUpdatesIfDue();
+    void flushFeedbackQueue();
     const sub = AppState.addEventListener("change", (state) => {
-      if (state === "active") void checkForUpdatesIfDue();
+      if (state === "active") {
+        void checkForUpdatesIfDue();
+        void flushFeedbackQueue();
+      }
     });
     return () => sub.remove();
   }, [checkForUpdatesIfDue]);

@@ -1,0 +1,87 @@
+name: Device UI Tests
+
+on:
+  pull_request:
+    paths:
+      - "app/**"
+      - "tests/device/**"
+      - ".github/workflows/device-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  device-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Cache Gradle
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-android-${{ hashFiles('app/package.json', 'app/app.json', 'package-lock.json') }}
+          restore-keys: |
+            gradle-android-
+
+      - name: Build Android debug APK
+        env:
+          EXPO_PUBLIC_RELAY_URL: http://10.0.2.2:8787
+        run: |
+          npx --workspace=app expo prebuild --platform android --no-install
+          (cd app/android && ./gradlew assembleDebug --no-daemon)
+
+      - name: Install Maestro CLI
+        run: |
+          curl -Ls "https://get.maestro.mobile.dev" | bash
+          echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
+
+      - name: Run Maestro device flows on Android emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          avd-name: mool-test
+          disable-animations: true
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: |
+            set -euo pipefail
+            mkdir -p artifacts/device-tests
+            # Ensure soft keyboard always opens on TextInput focus even if AVD defaults hw.keyboard=yes.
+            adb shell settings put secure show_ime_with_hard_keyboard 1
+            adb install -r app/android/app/build/outputs/apk/debug/app-debug.apk
+            node tests/device/mock-relay.mjs > artifacts/device-tests/mock-relay.log 2>&1 &
+            RELAY_PID=$!
+            trap 'kill "$RELAY_PID" 2>/dev/null || true' EXIT
+            # Retry once for transient emulator/ADB flakiness; never skips any flow or assertion.
+            node tests/device/run-flows.mjs || (sleep 5 && node tests/device/run-flows.mjs)
+
+      - name: Upload device test artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: device-test-artifacts
+          path: artifacts/device-tests/**
+          if-no-files-found: warn

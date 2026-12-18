@@ -1,0 +1,14 @@
+appId: org.mool.dictionary
+---
+- launchApp:
+    clearState: true
+- tapOn: "Settings"
+- scrollUntilVisible:
+    element: "Reviewer sign-in"
+    direction: DOWN
+- tapOn: "Reviewer sign-in"
+- assertVisible: "Reviewer sign-in"
+- tapOn: "Invite code"
+- inputText: "MOOL-2345-6789-ABCD"
+- assertVisible: "Sign in"
+- takeScreenshot: "artifacts/device-tests/reviewer-signin-invite"
