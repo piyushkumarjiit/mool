@@ -3,6 +3,7 @@ import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { useEffect, useState } from "react";
 import { ActivityIndicator, AppState, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import boldFont from "../../assets/fonts/NotoSansDevanagari-Bold.ttf";
 import regularFont from "../../assets/fonts/NotoSansDevanagari-Regular.ttf";
 import semiBoldFont from "../../assets/fonts/NotoSansDevanagari-SemiBold.ttf";
@@ -15,6 +16,7 @@ import { FONT_FAMILIES } from "../theme/tokens";
 function RootStack() {
   const { theme, hydrated } = usePreferences();
   const { checkForUpdatesIfDue } = useSnapshot();
+  const insets = useSafeAreaInsets();
   useEffect(() => {
     void checkForUpdatesIfDue();
     void flushFeedbackQueue();
@@ -31,7 +33,10 @@ function RootStack() {
     <>
       <StatusBar style={theme.mode === "dark" ? "light" : "dark"} />
       <Stack
-        screenOptions={{ headerShown: false, contentStyle: { backgroundColor: theme.colors.bg } }}
+        screenOptions={{
+          headerShown: false,
+          contentStyle: { backgroundColor: theme.colors.bg, paddingTop: insets.top },
+        }}
       >
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="all-words" />
