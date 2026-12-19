@@ -92,10 +92,6 @@ jobs:
             mkdir -p artifacts/device-tests
             # Ensure soft keyboard always opens on TextInput focus even if AVD defaults hw.keyboard=yes.
             adb shell settings put secure show_ime_with_hard_keyboard 1
-            # Suppress system crash/ANR dialogs (e.g. "Pixel Launcher isn't responding") and close any open system dialog.
-            adb shell settings put global hide_error_dialogs 1
-            adb shell settings put secure anr_show_background 0
-            adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1 || true
             adb install -r app/android/app/build/outputs/apk/release/app-release.apk
             node tests/device/mock-relay.mjs > artifacts/device-tests/mock-relay.log 2>&1 &
             RELAY_PID=$!
