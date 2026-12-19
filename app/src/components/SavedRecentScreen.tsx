@@ -226,7 +226,7 @@ function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: Local
           </View>
         </View>
       )}
-      <ScrollView contentContainerStyle={s.content}>
+      <ScrollView contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
         {items.length === 0 ? (
           <View style={s.empty}>
             <Text style={[s.b7, { color: c.text, fontSize: 18, textAlign: "center" }]}>
