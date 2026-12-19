@@ -28,6 +28,19 @@ describe("check-keyboard-bounds", () => {
     });
   });
 
+  it("parses Android 14 InsetsSource#dump id/type/frame lines from dumpsys window displays", () => {
+    // Format from AOSP InsetsSource#dump (API 34): "InsetsSource id=<hex> type=<Type> frame=... visible=...".
+    const dump = `
+      InsetsSource id=3a5b0001 type=statusBars frame=[0,0][1080,128] visible=true flags=
+      InsetsSource id=3a5b0005 type=mandatorySystemGestures frame=[0,0][1080,162] visible=true flags=
+      InsetsSource id=3 type=ime frame=[0,1515][1080,2400] visibleFrame=[0,1515][1080,2400] visible=true flags=
+    `;
+    expect(parseWindowInsets(dump)).toEqual({
+      ime: { visible: true, top: 1515, bottom: 2400 },
+      statusBottom: 128,
+    });
+  });
+
   it("passes when input and required CTA are above imeTop and below statusBottom", () => {
     const xml = `<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
       <hierarchy rotation="0">

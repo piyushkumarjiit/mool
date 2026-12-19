@@ -35,10 +35,12 @@ export function parseWindowInsets(dumpsysOutput) {
 
   // Match Android 13/14+ InsetsSource lines, e.g.:
   // InsetsSource: {8e100001 mType=ime mFrame=[0,1360][1080,2400] mVisible=true ...}
+  // Android 14 InsetsSource#dump, e.g.:
+  // InsetsSource id=3 type=ime frame=[0,1311][1080,2400] visible=true flags=
   // or older ITYPE_IME / ITYPE_STATUS_BAR formats.
   const lines = dumpsysOutput.split(/\r?\n/);
   for (const line of lines) {
-    if (/(?:mType=ime\b|ITYPE_IME\b)/i.test(line)) {
+    if (/(?:(?:mType|\btype)=ime\b|ITYPE_IME\b)/i.test(line)) {
       const frameMatch = line.match(/(?:mFrame|frame)=(\[-?\d+,-?\d+\]\[-?\d+,-?\d+\])/i);
       const visMatch = line.match(/(?:mVisible|visible)=(true|false)/i);
       const frame = frameMatch ? parseFrame(frameMatch[1]) : null;
@@ -55,7 +57,7 @@ export function parseWindowInsets(dumpsysOutput) {
         }
       }
     }
-    if (/(?:mType=statusBars\b|ITYPE_STATUS_BAR\b)/i.test(line)) {
+    if (/(?:(?:mType|\btype)=statusBars\b|ITYPE_STATUS_BAR\b)/i.test(line)) {
       const frameMatch = line.match(/(?:mFrame|frame)=(\[-?\d+,-?\d+\]\[-?\d+,-?\d+\])/i);
       const frame = frameMatch ? parseFrame(frameMatch[1]) : null;
       if (frame && frame.bottom > statusBottom && frame.bottom < 300) {
