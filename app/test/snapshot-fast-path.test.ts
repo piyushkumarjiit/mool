@@ -4,7 +4,11 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import fixture from "../assets/snapshot/fixture.json" with { type: "json" };
-import { decodeSnapshotFixture, parseSnapshotJsonl } from "../src/snapshot/loader.js";
+import {
+  decodeSnapshotFixture,
+  loadBundledSnapshot,
+  parseSnapshotJsonl,
+} from "../src/snapshot/loader.js";
 import {
   DEFAULT_MANIFEST_URL,
   checkForSnapshotUpdate,
@@ -99,6 +103,14 @@ describe("snapshot fast-path", () => {
     expect(stored?.version).toBe(2);
     expect(stored?.entries).toHaveLength(1);
     expect(spies.validateEntryCalls).toBe(0);
+  });
+
+  it("loadBundledSnapshot skips per-entry validateEntry", () => {
+    const bundled = loadBundledSnapshot();
+    expect(bundled.entries.length).toBeGreaterThan(0);
+    expect(bundled.index.size).toBe(bundled.entries.length);
+    expect(spies.validateEntryCalls).toBe(0);
+    expect(spies.createSearchIndexCalls).toBe(1);
   });
 
   it("downloaded OTA data still runs validateEntry before writing", async () => {
