@@ -2,6 +2,9 @@ appId: org.mool.dictionary
 ---
 - launchApp:
     clearState: true
+- extendedWaitUntil:
+    visible: "Settings"
+    timeout: 30000
 - tapOn: "Settings"
 - scrollUntilVisible:
     element: "Reviewer sign-in"

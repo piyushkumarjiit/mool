@@ -45,12 +45,12 @@ jobs:
           restore-keys: |
             gradle-android-
 
-      - name: Build Android debug APK
+      - name: Build Android release APK
         env:
           EXPO_PUBLIC_RELAY_URL: http://10.0.2.2:8787
         run: |
           npx --workspace=app expo prebuild --platform android --no-install
-          (cd app/android && ./gradlew assembleDebug --no-daemon --build-cache)
+          (cd app/android && ./gradlew assembleRelease --no-daemon --build-cache)
 
       # Save right after the build (not at job end) so a later emulator failure still keeps the cache.
       - name: Save Gradle cache
@@ -92,12 +92,12 @@ jobs:
             mkdir -p artifacts/device-tests
             # Ensure soft keyboard always opens on TextInput focus even if AVD defaults hw.keyboard=yes.
             adb shell settings put secure show_ime_with_hard_keyboard 1
-            adb install -r app/android/app/build/outputs/apk/debug/app-debug.apk
+            adb install -r app/android/app/build/outputs/apk/release/app-release.apk
             node tests/device/mock-relay.mjs > artifacts/device-tests/mock-relay.log 2>&1 &
             RELAY_PID=$!
             trap 'kill "$RELAY_PID" 2>/dev/null || true' EXIT
             # Retry once for transient emulator/ADB flakiness; never skips any flow or assertion.
-            node tests/device/run-flows.mjs || (sleep 5 && node tests/device/run-flows.mjs)
+            node tests/device/run-flows.mjs || (sleep 5 && node tests/device/run-flows.mjs) || { adb exec-out screencap -p > artifacts/device-tests/failure-screencap.png || true; adb logcat -d -t 200 > artifacts/device-tests/failure-logcat.txt || true; exit 1; }
 
       - name: Upload device test artifacts
         if: always()

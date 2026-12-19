@@ -2,6 +2,9 @@ appId: org.mool.dictionary
 ---
 - launchApp:
     clearState: true
+- extendedWaitUntil:
+    visible: "Word of the day"
+    timeout: 30000
 - assertVisible: "Word of the day"
 - tapOn: "Search English or Hindi"
 - inputText: "water"

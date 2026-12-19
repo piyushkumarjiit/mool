@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd -P)"
 AVD_NAME="${AVD_NAME:-mool-test}"
 RELAY_PORT="${MOCK_RELAY_PORT:-8787}"
-APK_PATH="${APK_PATH:-$ROOT_DIR/app/android/app/build/outputs/apk/debug/app-debug.apk}"
+APK_PATH="${APK_PATH:-$ROOT_DIR/app/android/app/build/outputs/apk/release/app-release.apk}"
 
 for cmd in adb maestro node; do
   if ! command -v "$cmd" >/dev/null 2>&1; then
@@ -32,17 +32,17 @@ MOCK_RELAY_PORT="$RELAY_PORT" node "$ROOT_DIR/tests/device/mock-relay.mjs" &
 RELAY_PID=$!
 
 if [[ "${SKIP_BUILD:-0}" != "1" ]]; then
-  echo "Building Android debug APK with EXPO_PUBLIC_RELAY_URL=http://10.0.2.2:$RELAY_PORT..."
+  echo "Building Android release APK with EXPO_PUBLIC_RELAY_URL=http://10.0.2.2:$RELAY_PORT..."
   (
     cd "$ROOT_DIR/app"
     EXPO_PUBLIC_RELAY_URL="http://10.0.2.2:$RELAY_PORT" npx expo prebuild --platform android --no-install
     cd android
-    ./gradlew assembleDebug
+    ./gradlew assembleRelease --no-daemon --build-cache
   )
 fi
 
 if [[ ! -f "$APK_PATH" ]]; then
-  echo "Debug APK not found at $APK_PATH" >&2
+  echo "Release APK not found at $APK_PATH" >&2
   exit 1
 fi
 

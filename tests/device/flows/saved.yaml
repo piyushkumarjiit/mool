@@ -2,6 +2,9 @@ appId: org.mool.dictionary
 ---
 - launchApp:
     clearState: true
+- extendedWaitUntil:
+    visible: "Search English or Hindi"
+    timeout: 30000
 - tapOn: "Search English or Hindi"
 - inputText: "water"
 - pressKey: "Enter"
