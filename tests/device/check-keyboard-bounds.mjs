@@ -113,6 +113,7 @@ export function parseUiNodes(xml) {
     nodes.push({
       text: attrs.text ?? "",
       contentDesc: attrs["content-desc"] ?? "",
+      resourceId: attrs["resource-id"] ?? "",
       className: attrs.class ?? "",
       focused: attrs.focused === "true",
       bounds,

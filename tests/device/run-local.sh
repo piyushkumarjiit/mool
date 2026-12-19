@@ -65,5 +65,8 @@ if ! adb get-state >/dev/null 2>&1; then
 fi
 
 adb shell settings put secure show_ime_with_hard_keyboard 1
+adb shell settings put global hide_error_dialogs 1
+adb shell settings put secure anr_show_background 0
+adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1 || true
 adb install -r "$APK_PATH"
 (cd "$ROOT_DIR" && node tests/device/run-flows.mjs)

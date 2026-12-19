@@ -8,6 +8,7 @@ export interface Bounds {
 export interface UiNode {
   text: string;
   contentDesc: string;
+  resourceId: string;
   className: string;
   focused: boolean;
   bounds: Bounds;
