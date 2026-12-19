@@ -7,6 +7,7 @@ const backMock = vi.fn();
 let routeParams: Record<string, string> = {};
 let lastInput: { onSubmitEditing?: () => void } | null = null;
 const pressables: Array<{ label: string; onPress?: () => void }> = [];
+const scrollViewProps: Array<{ keyboardShouldPersistTaps?: string }> = [];
 
 function textOf(node: ReactNode): string {
   if (typeof node === "string" || typeof node === "number") return String(node);
@@ -36,7 +37,10 @@ vi.mock("@react-native-async-storage/async-storage", () => ({
 
 vi.mock("react-native", () => ({
   View: (p: { children?: ReactNode }) => createElement("div", null, p.children),
-  ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
+  ScrollView: (p: { children?: ReactNode; keyboardShouldPersistTaps?: string }) => {
+    scrollViewProps.push(p);
+    return createElement("div", null, p.children);
+  },
   Text: (p: { children?: ReactNode; accessibilityLanguage?: string }) =>
     createElement("span", { lang: p.accessibilityLanguage }, p.children),
   TextInput: (p: { value?: string; placeholder?: string; onSubmitEditing?: () => void }) => {
@@ -119,6 +123,15 @@ describe("Search & browse screens (PR 13)", () => {
     stripAlsoHeard = false;
     lastInput = null;
     pressables.length = 0;
+    scrollViewProps.length = 0;
+  });
+
+  it("lets a result tap open the word while the soft keyboard is up", () => {
+    // React Native's default keyboardShouldPersistTaps="never" swallows the first
+    // tap on a result to dismiss the keyboard, so the word never opens.
+    render(createElement(SearchScreen, { initialQuery: "water" }));
+    expect(scrollViewProps.length).toBeGreaterThan(0);
+    for (const p of scrollViewProps) expect(p.keyboardShouldPersistTaps).toBe("handled");
   });
 
   afterEach(() => {

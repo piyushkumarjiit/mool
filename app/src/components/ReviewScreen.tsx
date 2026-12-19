@@ -789,7 +789,7 @@ const s = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     paddingHorizontal: SPACING.lg,
-    paddingTop: 52,
+    paddingTop: SPACING.md,
     paddingBottom: SPACING.md,
     borderBottomWidth: StyleSheet.hairlineWidth,
   },

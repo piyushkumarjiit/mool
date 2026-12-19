@@ -77,7 +77,7 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
           </Pressable>
         )}
       </View>
-      <ScrollView contentContainerStyle={s.content}>
+      <ScrollView contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
         {state === "idle" && (
           <>
             {wotd && wotdSense && (

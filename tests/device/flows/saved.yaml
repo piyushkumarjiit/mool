@@ -1,0 +1,21 @@
+appId: org.mool.dictionary
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Search English or Hindi"
+    timeout: 30000
+- tapOn: "Search English or Hindi"
+- inputText: "water"
+- tapOn:
+    text: "water"
+    below: "Clear search"
+- assertVisible: "Save word"
+- tapOn: "Save word"
+- tapOn: "Back"
+- hideKeyboard
+- tapOn: "Saved"
+- assertVisible: "Filter saved words"
+- tapOn: "Filter saved words"
+- inputText: "wat"
+- takeScreenshot: "artifacts/device-tests/saved-filter"

@@ -1,0 +1,108 @@
+name: Device UI Tests
+
+on:
+  pull_request:
+    paths:
+      - "app/**"
+      - "tests/device/**"
+      - ".github/workflows/device-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  device-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Setup Java
+        uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4.9.1
+        with:
+          distribution: "temurin"
+          java-version: "17"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Restore Gradle cache
+        id: gradle-cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-android-${{ hashFiles('app/package.json', 'app/app.json', 'package-lock.json') }}
+          restore-keys: |
+            gradle-android-
+
+      - name: Build Android release APK
+        env:
+          EXPO_PUBLIC_RELAY_URL: http://10.0.2.2:8787
+        run: |
+          npx --workspace=app expo prebuild --platform android --no-install
+          (cd app/android && ./gradlew assembleRelease --no-daemon --build-cache)
+
+      # Save right after the build (not at job end) so a later emulator failure still keeps the cache.
+      - name: Save Gradle cache
+        if: steps.gradle-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: ${{ steps.gradle-cache.outputs.cache-primary-key }}
+
+      - name: Enable KVM for the Android emulator
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+
+      - name: Install Maestro CLI
+        run: |
+          MAESTRO_VERSION="cli-2.14.0"
+          MAESTRO_SHA256="8ec4d45b57d8fe1cabac5063fba93fe8badd1b0768a01918be2c192b28b96500"
+          curl -fsSL -o /tmp/maestro.zip "https://github.com/mobile-dev-inc/Maestro/releases/download/${MAESTRO_VERSION}/maestro.zip"
+          echo "${MAESTRO_SHA256}  /tmp/maestro.zip" | sha256sum -c -
+          unzip -q /tmp/maestro.zip -d "$HOME"
+          rm -f /tmp/maestro.zip
+          echo "$HOME/maestro/bin" >> "$GITHUB_PATH"
+
+      - name: Run Maestro device flows on Android emulator
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          avd-name: mool-test
+          disable-animations: true
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: |
+            set -euo pipefail
+            mkdir -p artifacts/device-tests
+            # Ensure soft keyboard always opens on TextInput focus even if AVD defaults hw.keyboard=yes.
+            adb shell settings put secure show_ime_with_hard_keyboard 1
+            adb install -r app/android/app/build/outputs/apk/release/app-release.apk
+            node tests/device/mock-relay.mjs > artifacts/device-tests/mock-relay.log 2>&1 &
+            RELAY_PID=$!
+            trap 'kill "$RELAY_PID" 2>/dev/null || true' EXIT
+            # Retry once for transient emulator/ADB flakiness; never skips any flow or assertion.
+            node tests/device/run-flows.mjs || (sleep 5 && node tests/device/run-flows.mjs) || { adb exec-out screencap -p > artifacts/device-tests/failure-screencap.png || true; adb logcat -d -t 200 > artifacts/device-tests/failure-logcat.txt || true; exit 1; }
+
+      - name: Upload device test artifacts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: device-test-artifacts
+          path: artifacts/device-tests/**
+          if-no-files-found: warn

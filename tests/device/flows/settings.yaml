@@ -1,0 +1,14 @@
+appId: org.mool.dictionary
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Settings"
+    timeout: 30000
+- tapOn: "Settings"
+- scrollUntilVisible:
+    element: "Shown as credit if a change is accepted"
+    direction: DOWN
+- tapOn: "Shown as credit if a change is accepted"
+- inputText: "Asha"
+- takeScreenshot: "artifacts/device-tests/settings-name"
