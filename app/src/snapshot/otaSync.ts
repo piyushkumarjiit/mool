@@ -104,11 +104,13 @@ export function validateManifest(raw: unknown): SnapshotManifest | null {
   };
 }
 
-function parseStoredRecord(raw: string): BundledSnapshot | null {
+function parseStoredRecord(raw: string, minVersion?: number): BundledSnapshot | null {
   try {
     const rec = JSON.parse(raw) as Partial<StoredSnapshotRecord>;
     if (typeof rec.version !== "number" || typeof rec.jsonl !== "string") return null;
-    const entries = parseSnapshotJsonl(rec.jsonl);
+    if (typeof minVersion === "number" && rec.version <= minVersion) return null;
+    // Stored snapshots were already SHA-256 verified and entry-validated before being written.
+    const entries = parseSnapshotJsonl(rec.jsonl, { validate: false });
     if (typeof rec.entryCount === "number" && entries.length !== rec.entryCount) return null;
     return { version: rec.version, entries, index: createSearchIndex(entries) };
   } catch {
@@ -116,11 +118,13 @@ function parseStoredRecord(raw: string): BundledSnapshot | null {
   }
 }
 
-/** Load and validate the previously swapped OTA snapshot file, if any. */
-export async function loadStoredSnapshot(): Promise<BundledSnapshot | null> {
+/** Load the previously swapped OTA snapshot file, skipping parse/index when not newer than `minVersion`. */
+export async function loadStoredSnapshot(
+  opts: { minVersion?: number } = {},
+): Promise<BundledSnapshot | null> {
   try {
     const file = new File(Paths.document, SNAPSHOT_FILES.active);
-    return file.exists ? parseStoredRecord(await file.text()) : null;
+    return file.exists ? parseStoredRecord(await file.text(), opts.minVersion) : null;
   } catch {
     return null;
   }
