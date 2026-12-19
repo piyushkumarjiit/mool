@@ -3,15 +3,15 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it, vi } from "vitest";
 
-const validateEntry = vi.hoisted(() => ({ calls: 0 }));
+const createSearchIndex = vi.hoisted(() => ({ calls: 0 }));
 
-vi.mock("@mool/schema", async (importOriginal) => {
-  const actual = await importOriginal<typeof import("@mool/schema")>();
+vi.mock("@mool/search-core", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("@mool/search-core")>();
   return {
     ...actual,
-    validateEntry: (value: unknown) => {
-      validateEntry.calls++;
-      return actual.validateEntry(value);
+    createSearchIndex: (...args: Parameters<typeof actual.createSearchIndex>) => {
+      createSearchIndex.calls++;
+      return actual.createSearchIndex(...args);
     },
   };
 });
@@ -25,10 +25,10 @@ describe("preloadBundledSnapshot", () => {
     const mergedCount = readdirSync(DATA_ENTRIES).filter((f) => f.endsWith(".json")).length;
 
     const pending = preloadBundledSnapshot();
-    expect(validateEntry.calls).toBe(0);
+    expect(createSearchIndex.calls).toBe(0);
 
     const snapshot = await pending;
-    expect(validateEntry.calls).toBe(mergedCount);
+    expect(createSearchIndex.calls).toBe(1);
     expect(snapshot.entries).toHaveLength(mergedCount);
     expect(snapshot.index.size).toBe(mergedCount);
     expect(snapshot.index.search("hospital")[0]?.entry.headword).toBe("hospital");

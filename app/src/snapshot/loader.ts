@@ -59,11 +59,11 @@ export function parseSnapshotJsonl(jsonl: string, opts: { validate?: boolean } =
 
 let cachedBundledSnapshot: BundledSnapshot | null = null;
 
-/** Load and hydrate the bundled offline fixture snapshot. */
+/** Load and hydrate the bundled offline fixture snapshot (already validated at build time). */
 export function loadBundledSnapshot(): BundledSnapshot {
   if (cachedBundledSnapshot) return cachedBundledSnapshot;
   const fixture = bundledFixture as BundledSnapshotFixture;
-  const entries = parseSnapshotJsonl(decodeSnapshotFixture(fixture));
+  const entries = parseSnapshotJsonl(decodeSnapshotFixture(fixture), { validate: false });
   cachedBundledSnapshot = {
     version: fixture.version,
     entries,
