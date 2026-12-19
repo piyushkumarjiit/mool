@@ -7,7 +7,9 @@ appId: org.mool.dictionary
     timeout: 30000
 - tapOn: "Search English or Hindi"
 - inputText: "water"
-- pressKey: "Enter"
+- tapOn:
+    text: "water"
+    below: "Clear search"
 - assertVisible: "Save word"
 - tapOn: "Save word"
 - tapOn: "Back"
