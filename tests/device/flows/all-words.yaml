@@ -1,0 +1,12 @@
+appId: org.mool.dictionary
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "All words, A–Z"
+    timeout: 30000
+- tapOn: "All words, A–Z"
+- extendedWaitUntil:
+    visible: '\d+ words, A–Z\.'
+    timeout: 10000
+- takeScreenshot: "artifacts/device-tests/all-words"

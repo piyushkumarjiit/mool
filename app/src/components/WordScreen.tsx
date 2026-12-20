@@ -3,7 +3,7 @@ import * as Clipboard from "expo-clipboard";
 import * as Haptics from "expo-haptics";
 import { useRouter } from "expo-router";
 import * as Speech from "expo-speech";
-import { useEffect, useRef, useState } from "react";
+import { Suspense, lazy, useEffect, useRef, useState } from "react";
 import {
   AccessibilityInfo,
   Pressable,
@@ -17,6 +17,10 @@ import {
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { localStore, type LocalStore } from "../store/localStore";
 import { usePreferences } from "../theme/PreferencesContext";
+
+const FeedbackSheet = lazy(() =>
+  import("./FeedbackSheet").then((m) => ({ default: m.FeedbackSheet })),
+);
 
 const GENDER: Record<string, string> = { m: "masculine", f: "feminine", mf: "m/f" };
 const VOICE_RETRY_MS = 1500;
@@ -61,12 +65,14 @@ export function WordScreen({
   const [showTip, setShowTip] = useState(false);
   const [ttsAvailable, setTtsAvailable] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const savedTouchedRef = useRef(false);
 
   useEffect(() => {
     let active = true;
     savedTouchedRef.current = false;
+    setFeedbackOpen(false);
     if (entry) {
       void store
         .isSaved(entry.entry_id)
@@ -344,7 +350,37 @@ export function WordScreen({
               <Text style={{ color: c.text, fontSize: 14, marginTop: 4 }}>{sense.usage_note}</Text>
             </View>
           ) : null}
+
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={`Suggest a fix for ${entry.headword}, sense ${senseIdx + 1}`}
+            onPress={() => setFeedbackOpen(true)}
+            style={[card, s.feedbackCard]}
+          >
+            <View style={s.feedbackText}>
+              <Text style={[s.b6, { color: c.text, fontSize: 15 }]}>Suggest a fix</Text>
+              <Text style={{ color: c.text2, fontSize: 13, marginTop: 2 }}>
+                Wrong word, spelling, gender, or example
+              </Text>
+            </View>
+            <Text style={[s.b6, { color: c.text3, fontSize: 20 }]}>›</Text>
+          </Pressable>
         </ScrollView>
+      )}
+
+      {feedbackOpen && entry && sense && (
+        <Suspense fallback={null}>
+          <FeedbackSheet
+            visible
+            mode="fix"
+            entryId={entry.entry_id}
+            headword={entry.headword}
+            senseId={sense.sense_id}
+            senseLabel={senses.length > 1 ? `${senseIdx + 1}. ${sense.pos}` : sense.pos}
+            hindiDisplay={sense.formal_hindi.devanagari}
+            onClose={() => setFeedbackOpen(false)}
+          />
+        </Suspense>
       )}
 
       {toast && (
@@ -385,6 +421,14 @@ const s = StyleSheet.create({
     borderWidth: 1,
   },
   card: { borderRadius: 12, borderWidth: 1, padding: 16 },
+  feedbackCard: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 12,
+    minHeight: 48,
+  },
+  feedbackText: { flex: 1, minWidth: 0 },
   eyebrow: { fontSize: 11, fontWeight: "600", letterSpacing: 0.8 },
   sec: { fontSize: 13, fontWeight: "600", marginBottom: 4 },
   answerRow: {

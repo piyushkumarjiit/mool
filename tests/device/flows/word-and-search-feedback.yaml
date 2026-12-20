@@ -1,0 +1,42 @@
+appId: org.mool.dictionary
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Search English or Hindi"
+    timeout: 30000
+- tapOn: "Search English or Hindi"
+- inputText: "water"
+- tapOn: "जल"
+- scrollUntilVisible:
+    element: "Suggest a fix"
+    direction: DOWN
+    centerElement: true
+- tapOn: "Suggest a fix"
+- assertVisible: "Suggest a fix"
+- tapOn: "Suggested fix"
+- inputText: "जल (jal)"
+- assertVisible: "Send feedback"
+- takeScreenshot: "artifacts/device-tests/word-feedback-typing"
+- tapOn: "Send feedback"
+- extendedWaitUntil:
+    visible: "Feedback sent"
+    timeout: 10000
+- tapOn: "Done"
+- tapOn: "Back"
+- tapOn: "Clear search"
+- tapOn: "Search English or Hindi"
+- inputText: "xyzzy"
+- extendedWaitUntil:
+    visible: "Suggest “xyzzy”"
+    timeout: 10000
+- tapOn: "Suggest “xyzzy”"
+- assertVisible: "Suggest a new word"
+- scrollUntilVisible:
+    element: "Hindi / note"
+    direction: DOWN
+    centerElement: true
+- tapOn: "Hindi / note"
+- inputText: "नया शब्द"
+- assertVisible: "Send feedback"
+- takeScreenshot: "artifacts/device-tests/search-feedback-typing"
