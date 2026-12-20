@@ -1,3 +1,3 @@
-type: internal
+type: fixed
 
-Add the feedback API client with offline queueing and foreground flush, align profile validation with the relay, and add the Maestro Android device-test harness with baseline flows and CI workflow.
+Screens no longer draw under the phone's status bar, and tapping a search or saved-word result now opens it even while the keyboard is open. The optional profile name and email are now checked the same way the feedback service checks them, so a name containing a web address or an email longer than 254 characters is rejected up front.
