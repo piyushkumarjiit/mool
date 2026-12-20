@@ -35,7 +35,9 @@ if [[ "${SKIP_BUILD:-0}" != "1" ]]; then
   echo "Building Android release APK with EXPO_PUBLIC_RELAY_URL=http://10.0.2.2:$RELAY_PORT..."
   (
     cd "$ROOT_DIR/app"
-    EXPO_PUBLIC_RELAY_URL="http://10.0.2.2:$RELAY_PORT" npx expo prebuild --platform android --no-install
+    export EXPO_PUBLIC_RELAY_URL="http://10.0.2.2:$RELAY_PORT"
+    export EXPO_PUBLIC_ENABLE_TEST_ROUTES="1"
+    npx expo prebuild --platform android --no-install
     cd android
     ./gradlew assembleRelease --no-daemon --build-cache
   )

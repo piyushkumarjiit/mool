@@ -1,0 +1,58 @@
+appId: org.mool.dictionary
+---
+- launchApp:
+    clearState: true
+# Deep links sent before the root Stack mounts (still loading dictionary) are dropped.
+- extendedWaitUntil:
+    visible: "Search English or Hindi"
+    timeout: 30000
+- openLink: "mool://feedback-test"
+- extendedWaitUntil:
+    visible: "Open fix sheet"
+    timeout: 30000
+- tapOn: "Open fix sheet"
+- assertVisible: "Suggest a fix"
+- tapOn: "Suggested fix"
+- inputText: "चिकित्सालय"
+- assertVisible: "Send feedback"
+- takeScreenshot: "artifacts/device-tests/feedback-sheet-fix"
+- tapOn: "Add name or email"
+# Expanded fields sit below the keyboard-shrunk sheet; bring them into view first.
+- scrollUntilVisible:
+    element: "Name"
+    direction: DOWN
+    centerElement: true
+- tapOn: "Name"
+- inputText: "Asha"
+- assertVisible: "Send feedback"
+- takeScreenshot: "artifacts/device-tests/feedback-sheet-name"
+# Expanded fields sit below the keyboard-shrunk sheet; bring them into view first.
+- scrollUntilVisible:
+    element: "Email"
+    direction: DOWN
+    centerElement: true
+- tapOn: "Email"
+- inputText: "asha@example.com"
+- assertVisible: "Send feedback"
+- takeScreenshot: "artifacts/device-tests/feedback-sheet-email"
+- tapOn: "Send feedback"
+- extendedWaitUntil:
+    visible: "Feedback sent"
+    timeout: 10000
+- takeScreenshot: "artifacts/device-tests/feedback-sheet-sent"
+- tapOn: "Done"
+- tapOn: "Open new word sheet"
+- assertVisible: "Suggest a new word"
+- tapOn: "Word"
+- inputText: "stethoscope"
+- assertVisible: "Send feedback"
+- takeScreenshot: "artifacts/device-tests/feedback-sheet-word"
+# Expanded fields sit below the keyboard-shrunk sheet; bring them into view first.
+- scrollUntilVisible:
+    element: "Hindi / note"
+    direction: DOWN
+    centerElement: true
+- tapOn: "Hindi / note"
+- inputText: "आला"
+- assertVisible: "Send feedback"
+- takeScreenshot: "artifacts/device-tests/feedback-sheet-hindi-note"
