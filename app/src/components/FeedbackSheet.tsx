@@ -375,6 +375,7 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
   const summary = contact.anonymous
     ? "Sending anonymously"
     : [contact.name.trim(), contact.email.trim()].filter(Boolean).join(" · ");
+  const submitLabel = submitting ? "Sending…" : banner?.canSave ? "Try again" : "Send feedback";
 
   return (
     <Modal visible={visible} transparent animationType="slide" onRequestClose={handleRequestClose}>
@@ -675,15 +676,13 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
             ) : (
               <>
                 <Pressable
-                  accessibilityLabel="Send feedback"
+                  accessibilityLabel={submitLabel}
                   accessibilityRole="button"
                   disabled={submitting}
                   onPress={handleSubmit}
                   style={[s.btn, { backgroundColor: c.primary, opacity: submitting ? 0.65 : 1 }]}
                 >
-                  <Text style={[s.btnTxt, { color: c.onPrimary }]}>
-                    {submitting ? "Sending…" : banner?.canSave ? "Try again" : "Send feedback"}
-                  </Text>
+                  <Text style={[s.btnTxt, { color: c.onPrimary }]}>{submitLabel}</Text>
                 </Pressable>
                 {banner?.canSave ? (
                   <Pressable
