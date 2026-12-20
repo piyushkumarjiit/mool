@@ -387,11 +387,7 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
         behavior={Platform.OS === "ios" ? "padding" : "height"}
         style={s.overlay}
       >
-        <Pressable
-          accessibilityLabel="Dismiss feedback"
-          onPress={onClose}
-          style={s.scrim}
-        />
+        <Pressable accessibilityLabel="Dismiss feedback" onPress={onClose} style={s.scrim} />
         <View
           accessibilityViewIsModal
           style={[s.sheet, { backgroundColor: c.surface, borderColor: c.border }]}
