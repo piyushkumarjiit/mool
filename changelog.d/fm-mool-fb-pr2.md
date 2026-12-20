@@ -1,3 +1,3 @@
-type: added
+type: internal
 
-Added the keyboard-safe FeedbackSheet bottom-sheet component for suggesting fixes on existing words and requesting new words, along with its component tests and Maestro device flow.
+Add the keyboard-safe `FeedbackSheet` component (not yet wired to any screen), its env-gated `mool://feedback-test` harness route, component tests, and the `feedback-sheet` Maestro device flow.
