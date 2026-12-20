@@ -119,6 +119,10 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
   useEffect(() => {
     if (!visible) {
       sessionRef.current += 1;
+      // Reset outcome state on close so a reopen never renders the previous session's view.
+      setBanner(null);
+      setSubmitting(false);
+      setViewState("form");
       return;
     }
     const sessionId = ++sessionRef.current;
