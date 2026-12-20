@@ -353,6 +353,7 @@ export function SettingsScreen({
               autoComplete="email"
               keyboardType="email-address"
               autoCapitalize="none"
+              maxLength={254}
               accessibilityLabel="Email"
               style={[s.input, { color: c.text, borderColor: c.fieldBorder }]}
             />

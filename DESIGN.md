@@ -260,7 +260,7 @@ Component patterns are implemented in `app/src/app/` and `app/src/components/`:
   - Plain-text eyebrows (`11px`, `600`, `letterSpacing: 0.8`, `text2`): `FORMAL HINDI` or `FORMAL HINDI · CSTT STANDARD` (no icons).
 - **Empty States, Sheets & Toasts:**
   - Empty states: centered (`padding: 20–24px`, `gap: 10–12px`), bold heading (`18–20px`), `text2` body (`14px`, `lineHeight: 20`), and primary CTA (`Browse all words`) when actionable.
-  - Bottom sheets (`ReviewerSignInModal`, `ManageReviewersScreen`): component-local scrim (`rgba(0,0,0,0.45)`) backdrop, `surface` sheet with `RADII.lg` (`16px`) top corners, `36×4px` grab handle, `16px` padding (`24px` bottom).
+  - Bottom sheets (`ReviewerSignInModal`, `ManageReviewersScreen`, `FeedbackSheet`): component-local scrim (`rgba(0,0,0,0.45)`) backdrop, `surface` sheet with `RADII.lg` (`16px`) top corners, `36×4px` grab handle, `16px` padding (`24px` bottom). Sheets with text inputs must wrap in `KeyboardAvoidingView`, scroll form fields inside a `ScrollView` (`keyboardShouldPersistTaps="handled"`), and keep the primary CTA visible above the soft keyboard.
   - Floating toast / Undo bar: `text` background, `bg` text (`13px`), `accessibilityLiveRegion="polite"`.
 
 ```yaml

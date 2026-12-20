@@ -1,0 +1,30 @@
+appId: org.mool.dictionary
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Settings"
+    timeout: 30000
+- tapOn: "Settings"
+- scrollUntilVisible:
+    element: "Reviewer sign-in"
+    direction: DOWN
+- tapOn: "Reviewer sign-in"
+- tapOn: "Admin setup"
+- tapOn: "Admin handle"
+- inputText: "piyush"
+- scrollUntilVisible:
+    element: "Bootstrap secret"
+    direction: DOWN
+    centerElement: true
+- tapOn: "Bootstrap secret"
+- inputText: "mock-bootstrap-secret"
+- tapOn: "Enroll this device"
+- scrollUntilVisible:
+    element: "Manage reviewers"
+    direction: DOWN
+- tapOn: "Manage reviewers"
+- extendedWaitUntil:
+    visible: "Manage reviewers"
+    timeout: 10000
+- takeScreenshot: "artifacts/device-tests/manage-reviewers"

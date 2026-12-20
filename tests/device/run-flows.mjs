@@ -46,6 +46,22 @@ const FLOW_CHECKS = [
     cta: "Send feedback",
     requireCta: true,
   },
+  {
+    file: "word-and-search-feedback.yaml",
+    flow: "word-and-search-feedback",
+    step: "hindi-note",
+    input: "Hindi / note",
+    cta: "Send feedback",
+    requireCta: true,
+  },
+  {
+    file: "all-words.yaml",
+    flow: "all-words",
+  },
+  {
+    file: "manage-reviewers.yaml",
+    flow: "manage-reviewers",
+  },
 ];
 
 const SYSTEM_DIALOG_BUTTON_IDS = new Set([
@@ -120,10 +136,12 @@ function main() {
     console.log(`\n=== Running Maestro flow: ${spec.file} ===`);
     execFileSync("maestro", ["test", resolve(FLOWS_DIR, spec.file)], { stdio: "inherit" });
 
-    const args = [CHECKER, "--flow", spec.flow, "--step", spec.step, "--input", spec.input];
-    if (spec.cta) args.push("--cta", spec.cta);
-    if (spec.requireCta) args.push("--require-cta");
-    execFileSync(process.execPath, args, { stdio: "inherit" });
+    if (spec.input) {
+      const args = [CHECKER, "--flow", spec.flow, "--step", spec.step, "--input", spec.input];
+      if (spec.cta) args.push("--cta", spec.cta);
+      if (spec.requireCta) args.push("--require-cta");
+      execFileSync(process.execPath, args, { stdio: "inherit" });
+    }
   }
 
   console.log("\nAll device flows and keyboard-bounds assertions passed.");

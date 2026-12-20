@@ -1,5 +1,5 @@
 import { useRouter } from "expo-router";
-import { useState } from "react";
+import { Suspense, lazy, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import {
   getReverseSubtitle,
@@ -9,6 +9,10 @@ import {
 } from "../search/searchModel";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { usePreferences } from "../theme/PreferencesContext";
+
+const FeedbackSheet = lazy(() =>
+  import("./FeedbackSheet").then((m) => ({ default: m.FeedbackSheet })),
+);
 
 export interface SearchScreenProps {
   initialQuery?: string;
@@ -20,6 +24,7 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
   const { theme, showTransliteration } = usePreferences();
   const { entries, index } = useSnapshot();
   const [query, setQuery] = useState(initialQuery);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
   const c = theme.colors;
   const hits = query.trim() ? index.search(query) : [];
   const state = resolveSearchState(query, hits);
@@ -190,17 +195,46 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
             >{`No entry for “${query.trim()}”`}</Text>
             <Text style={{ color: c.text2, fontSize: 14, textAlign: "center", lineHeight: 20 }}>
               Mool covers about 3,000 of the most common English words. Check the spelling, or
-              browse what is here.
+              suggest it for a future update.
             </Text>
             <Pressable
-              onPress={() => router.push("/all-words")}
+              accessibilityRole="button"
+              accessibilityLabel={`Suggest “${query.trim()}”`}
+              onPress={() => setFeedbackOpen(true)}
               style={[s.btn, { backgroundColor: c.primary }]}
             >
-              <Text style={[s.b6, { color: c.onPrimary, fontSize: 16 }]}>Browse all words</Text>
+              <Text style={[s.b6, { color: c.onPrimary, fontSize: 16 }]}>
+                {`Suggest “${query.trim()}”`}
+              </Text>
+            </Pressable>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel="Browse all words"
+              onPress={() => router.push("/all-words")}
+              style={[
+                s.btn,
+                {
+                  backgroundColor: c.surface,
+                  borderWidth: 1,
+                  borderColor: c.fieldBorder,
+                },
+              ]}
+            >
+              <Text style={[s.b6, { color: c.primary, fontSize: 16 }]}>Browse all words</Text>
             </Pressable>
           </View>
         )}
       </ScrollView>
+      {feedbackOpen && (
+        <Suspense fallback={null}>
+          <FeedbackSheet
+            visible
+            mode="new_word"
+            initialHeadword={query.trim()}
+            onClose={() => setFeedbackOpen(false)}
+          />
+        </Suspense>
+      )}
     </View>
   );
 }
