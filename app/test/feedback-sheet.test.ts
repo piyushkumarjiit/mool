@@ -240,7 +240,7 @@ vi.mock("expo-router", () => ({
   },
 }));
 
-import FeedbackTestRoute from "../src/app/feedback-test.js";
+import FeedbackTestRoute, { isTestRouteEnabled } from "../src/app/feedback-test.js";
 import { FeedbackSheet, type FeedbackSheetProps } from "../src/components/FeedbackSheet.js";
 
 const renderSheet = (props: FeedbackSheetProps): string => {
@@ -742,10 +742,13 @@ describe("FeedbackSheet", () => {
     expect(keyboardDismissMock).not.toHaveBeenCalled();
   });
 
-  it("gates feedback-test route behind EXPO_PUBLIC_ENABLE_TEST_ROUTES", () => {
-    const prev = process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES;
+  it("gates feedback-test route behind EXPO_PUBLIC_ENABLE_TEST_ROUTES or local mock relay", () => {
+    const prevFlag = process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES;
+    const prevRelay = process.env.EXPO_PUBLIC_RELAY_URL;
     try {
       delete process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES;
+      delete process.env.EXPO_PUBLIC_RELAY_URL;
+      expect(isTestRouteEnabled()).toBe(false);
       cursor = 0;
       modalPropsHistory.length = 0;
       const offHtml = renderToStaticMarkup(createElement(FeedbackTestRoute));
@@ -754,16 +757,39 @@ describe("FeedbackSheet", () => {
       expect(offHtml).not.toContain("Open fix sheet");
       expect(modalPropsHistory).toHaveLength(0);
 
+      expect(isTestRouteEnabled(undefined, "https://relay.mool.org")).toBe(false);
+      expect(isTestRouteEnabled(undefined, "https://10.0.2.2.example.com")).toBe(false);
+      process.env.EXPO_PUBLIC_RELAY_URL = "https://relay.mool.org";
       redirectHistory.length = 0;
+      cursor = 0;
+      const prodHtml = renderToStaticMarkup(createElement(FeedbackTestRoute));
+      expect(redirectHistory).toEqual([{ href: "/" }]);
+      expect(prodHtml).not.toContain("Feedback Sheet Test Harness");
+
+      for (const host of ["10.0.2.2", "localhost", "127.0.0.1"]) {
+        process.env.EXPO_PUBLIC_RELAY_URL = `http://${host}:8787`;
+        expect(isTestRouteEnabled()).toBe(true);
+        redirectHistory.length = 0;
+        cursor = 0;
+        const localHtml = renderToStaticMarkup(createElement(FeedbackTestRoute));
+        expect(redirectHistory).toEqual([]);
+        expect(localHtml).toContain("Feedback Sheet Test Harness");
+      }
+
+      delete process.env.EXPO_PUBLIC_RELAY_URL;
       process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES = "1";
+      expect(isTestRouteEnabled()).toBe(true);
+      redirectHistory.length = 0;
       cursor = 0;
       const onHtml = renderToStaticMarkup(createElement(FeedbackTestRoute));
       expect(redirectHistory).toEqual([]);
       expect(onHtml).toContain("Feedback Sheet Test Harness");
       expect(onHtml).toContain("Open fix sheet");
     } finally {
-      if (prev === undefined) delete process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES;
-      else process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES = prev;
+      if (prevFlag === undefined) delete process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES;
+      else process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES = prevFlag;
+      if (prevRelay === undefined) delete process.env.EXPO_PUBLIC_RELAY_URL;
+      else process.env.EXPO_PUBLIC_RELAY_URL = prevRelay;
     }
   });
 });

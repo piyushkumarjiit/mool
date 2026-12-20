@@ -64,9 +64,25 @@ function FeedbackTestHarness() {
   );
 }
 
+const LOCAL_RELAY_HOSTS = new Set(["10.0.2.2", "localhost", "127.0.0.1"]);
+
+/** Return true when test routes are explicitly enabled or the build targets a local mock relay. */
+export function isTestRouteEnabled(
+  flag = process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES,
+  relayUrl = process.env.EXPO_PUBLIC_RELAY_URL,
+): boolean {
+  if (flag === "1") return true;
+  if (!relayUrl) return false;
+  try {
+    return LOCAL_RELAY_HOSTS.has(new URL(relayUrl).hostname);
+  } catch {
+    return false;
+  }
+}
+
 /** Test-only harness route to launch FeedbackSheet directly in device UI tests. */
 export default function FeedbackTestRoute() {
-  if (process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES !== "1") {
+  if (!isTestRouteEnabled()) {
     return <Redirect href="/" />;
   }
   return <FeedbackTestHarness />;
