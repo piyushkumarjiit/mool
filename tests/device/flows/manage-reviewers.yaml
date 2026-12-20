@@ -25,6 +25,6 @@ appId: org.mool.dictionary
     direction: DOWN
 - tapOn: "Manage reviewers"
 - extendedWaitUntil:
-    visible: "2 active reviewers"
+    visible: "2 active reviewers · .*"
     timeout: 10000
 - takeScreenshot: "artifacts/device-tests/manage-reviewers"

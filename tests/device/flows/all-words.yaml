@@ -7,6 +7,6 @@ appId: org.mool.dictionary
     timeout: 30000
 - tapOn: "All words, A–Z"
 - extendedWaitUntil:
-    visible: "words, A–Z."
+    visible: '\d+ words, A–Z\.'
     timeout: 10000
 - takeScreenshot: "artifacts/device-tests/all-words"
