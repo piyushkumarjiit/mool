@@ -2,6 +2,10 @@ appId: org.mool.dictionary
 ---
 - launchApp:
     clearState: true
+# Deep links sent before the root Stack mounts (still loading dictionary) are dropped.
+- extendedWaitUntil:
+    visible: "Search English or Hindi"
+    timeout: 30000
 - openLink: "mool://feedback-test"
 - extendedWaitUntil:
     visible: "Open fix sheet"
