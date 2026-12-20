@@ -119,6 +119,47 @@ export function createMockRelayServer({ log = () => {} } = {}) {
       return sendJson(res, 200, { items: SAMPLE_QUEUE_ITEMS });
     }
 
+    if (method === "GET" && url.pathname === "/v1/admin/reviewers") {
+      return sendJson(res, 200, {
+        reviewers: [
+          {
+            handle: "piyush",
+            display_name: "Piyush",
+            role: "admin",
+            devices: [
+              {
+                id: "mock-admin-1",
+                reviewer_handle: "piyush",
+                role: "admin",
+                platform: "android",
+                label: "Mock Android",
+                created_at: 1766052000,
+                last_used_at: 1766052000,
+              },
+            ],
+            pending_invites: [],
+          },
+          {
+            handle: "asha",
+            display_name: "Asha",
+            role: "reviewer",
+            devices: [
+              {
+                id: "mock-device-1",
+                reviewer_handle: "asha",
+                role: "reviewer",
+                platform: "android",
+                label: "Asha Pixel",
+                created_at: 1766052000,
+                last_used_at: null,
+              },
+            ],
+            pending_invites: [],
+          },
+        ],
+      });
+    }
+
     if (method === "POST" && url.pathname === "/v1/feedback") {
       await readJsonBody(req);
       feedbackSeq += 1;

@@ -11,13 +11,13 @@ appId: org.mool.dictionary
     direction: DOWN
 - tapOn: "Reviewer sign-in"
 - tapOn: "Admin setup"
-- tapOn: "Admin handle"
+- tapOn: "e.g. piyush"
 - inputText: "piyush"
 - scrollUntilVisible:
-    element: "Bootstrap secret"
+    element: "Paste ADMIN_BOOTSTRAP_SECRET"
     direction: DOWN
     centerElement: true
-- tapOn: "Bootstrap secret"
+- tapOn: "Paste ADMIN_BOOTSTRAP_SECRET"
 - inputText: "mock-bootstrap-secret"
 - tapOn: "Enroll this device"
 - scrollUntilVisible:
@@ -25,6 +25,6 @@ appId: org.mool.dictionary
     direction: DOWN
 - tapOn: "Manage reviewers"
 - extendedWaitUntil:
-    visible: "Manage reviewers"
+    visible: "2 active reviewers"
     timeout: 10000
 - takeScreenshot: "artifacts/device-tests/manage-reviewers"
