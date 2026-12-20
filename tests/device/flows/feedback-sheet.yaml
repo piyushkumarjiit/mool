@@ -1,0 +1,39 @@
+appId: org.mool.dictionary
+---
+- launchApp:
+    clearState: true
+- openLink: "mool://feedback-test"
+- extendedWaitUntil:
+    visible: "Open fix sheet"
+    timeout: 30000
+- tapOn: "Open fix sheet"
+- assertVisible: "Suggest a fix"
+- tapOn: "Suggested fix"
+- inputText: "चिकित्सालय"
+- assertVisible: "Send feedback"
+- takeScreenshot: "artifacts/device-tests/feedback-sheet-fix"
+- tapOn: "Add name or email"
+- tapOn: "Name"
+- inputText: "Asha"
+- assertVisible: "Send feedback"
+- takeScreenshot: "artifacts/device-tests/feedback-sheet-name"
+- tapOn: "Email"
+- inputText: "asha@example.com"
+- assertVisible: "Send feedback"
+- takeScreenshot: "artifacts/device-tests/feedback-sheet-email"
+- tapOn: "Send feedback"
+- extendedWaitUntil:
+    visible: "Feedback sent"
+    timeout: 10000
+- takeScreenshot: "artifacts/device-tests/feedback-sheet-sent"
+- tapOn: "Done"
+- tapOn: "Open new word sheet"
+- assertVisible: "Suggest a new word"
+- tapOn: "Word"
+- inputText: "stethoscope"
+- assertVisible: "Send feedback"
+- takeScreenshot: "artifacts/device-tests/feedback-sheet-word"
+- tapOn: "Hindi / note"
+- inputText: "आला"
+- assertVisible: "Send feedback"
+- takeScreenshot: "artifacts/device-tests/feedback-sheet-hindi-note"

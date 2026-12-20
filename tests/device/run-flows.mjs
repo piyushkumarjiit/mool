@@ -38,6 +38,14 @@ const FLOW_CHECKS = [
     cta: "Sign in",
     requireCta: true,
   },
+  {
+    file: "feedback-sheet.yaml",
+    flow: "feedback-sheet",
+    step: "hindi-note",
+    input: "Hindi / note",
+    cta: "Send feedback",
+    requireCta: true,
+  },
 ];
 
 const SYSTEM_DIALOG_BUTTON_IDS = new Set([
