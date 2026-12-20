@@ -564,4 +564,145 @@ describe("FeedbackSheet", () => {
     modalPropsHistory.at(-1)?.onRequestClose?.();
     expect(onClose).toHaveBeenCalledTimes(1);
   });
+
+  it("reuses one client_ref across retries and Save to send later, and rotates on reopen", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    const props: FeedbackSheetProps = {
+      visible: true,
+      mode: "fix",
+      entryId: "hospital",
+      headword: "hospital",
+      senseId: "s1",
+      onClose: () => {},
+      clientOpts: { store },
+    };
+
+    renderSheet(props);
+    submitFeedbackMock.mockResolvedValueOnce({
+      ok: false,
+      kind: "in_progress",
+      clientRef: "ignored",
+      message: "Already processing.",
+    });
+    await findPressable("Send feedback").onPress?.();
+    const firstRef = submitFeedbackMock.mock.calls[0]?.[0]?.client_ref as string;
+    expect(firstRef).toMatch(/^[0-9a-f-]{36}$/i);
+
+    renderSheet(props);
+    submitFeedbackMock.mockResolvedValueOnce({
+      ok: false,
+      kind: "server_error",
+      clientRef: "ignored",
+      message: "Server error.",
+    });
+    await findPressable("Try again").onPress?.();
+    expect(submitFeedbackMock.mock.calls[1]?.[0]?.client_ref).toBe(firstRef);
+
+    renderSheet(props);
+    saveFeedbackForLaterMock.mockResolvedValueOnce({ client_ref: firstRef });
+    await findPressable("Save to send later").onPress?.();
+    expect(saveFeedbackForLaterMock.mock.calls[0]?.[0]?.client_ref).toBe(firstRef);
+
+    renderSheet({ ...props, visible: false });
+    renderSheet(props);
+    submitFeedbackMock.mockResolvedValueOnce({
+      ok: true,
+      status: "sent",
+      id: "feedback:3",
+      clientRef: "new",
+    });
+    await findPressable("Send feedback").onPress?.();
+    const nextRef = submitFeedbackMock.mock.calls[2]?.[0]?.client_ref as string;
+    expect(nextRef).toMatch(/^[0-9a-f-]{36}$/i);
+    expect(nextRef).not.toBe(firstRef);
+  });
+
+  it("clears submitting on rejection and ignores stale responses after reopen", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    const onSubmitted = vi.fn();
+    const props: FeedbackSheetProps = {
+      visible: true,
+      mode: "fix",
+      entryId: "hospital",
+      headword: "hospital",
+      senseId: "s1",
+      onClose: () => {},
+      onSubmitted,
+      clientOpts: { store },
+    };
+
+    renderSheet(props);
+    submitFeedbackMock.mockRejectedValueOnce(new Error("storage failed"));
+    await findPressable("Send feedback").onPress?.();
+    const errHtml = renderSheet(props);
+    expect(errHtml).toContain("Could not save or send your feedback.");
+    expect(findPressable("Send feedback").disabled).toBe(false);
+
+    let resolveInFlight!: (v: unknown) => void;
+    submitFeedbackMock.mockReturnValueOnce(
+      new Promise((r) => {
+        resolveInFlight = r;
+      }),
+    );
+    const pending = findPressable("Send feedback").onPress?.();
+    renderSheet({ ...props, visible: false });
+    const reopenedHtml = renderSheet({
+      ...props,
+      entryId: "water",
+      headword: "water",
+    });
+    expect(reopenedHtml).toContain("Suggest a fix");
+
+    resolveInFlight({ ok: true, status: "sent", id: "feedback:stale", clientRef: "ref" });
+    await pending;
+    const afterResolveHtml = renderSheet({
+      ...props,
+      entryId: "water",
+      headword: "water",
+    });
+    expect(afterResolveHtml).not.toContain("Feedback sent");
+    expect(onSubmitted).not.toHaveBeenCalled();
+  });
+
+  it("resets inline contact on reopen even if getProfile fails and updates subtitle when typed", async () => {
+    const storage = new MemoryStorage();
+    const store = createLocalStore(storage);
+    const props: FeedbackSheetProps = {
+      visible: true,
+      mode: "fix",
+      entryId: "hospital",
+      headword: "hospital",
+      senseId: "s1",
+      onClose: () => {},
+      clientOpts: { store },
+    };
+
+    renderSheet(props);
+    await flushMicrotasks();
+    renderSheet(props);
+    findPressable("Add name or email").onPress?.();
+    renderSheet(props);
+    findInput("Name").onChangeText?.("Rohan");
+    const typedHtml = renderSheet(props);
+    expect(typedHtml).toContain("Sending as Rohan");
+
+    vi.spyOn(store, "getProfile").mockRejectedValueOnce(new Error("read failed"));
+    renderSheet({ ...props, visible: false });
+    renderSheet(props);
+    await flushMicrotasks();
+    const reopenedHtml = renderSheet(props);
+    expect(reopenedHtml).toContain("Not set in Settings · sending anonymously");
+
+    submitFeedbackMock.mockResolvedValueOnce({
+      ok: true,
+      status: "sent",
+      id: "feedback:4",
+      clientRef: "ref-4",
+    });
+    await findPressable("Send feedback").onPress?.();
+    expect(submitFeedbackMock.mock.calls[0]?.[0]).toMatchObject({
+      name: null,
+      email: null,
+    });
+  });
 });

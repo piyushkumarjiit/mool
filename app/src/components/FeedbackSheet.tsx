@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   Keyboard,
   KeyboardAvoidingView,
@@ -15,6 +15,7 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import {
+  generateClientRef,
   saveFeedbackForLater,
   submitFeedback,
   validateFeedbackDraft,
@@ -56,6 +57,15 @@ const GENDER_PICKS = [
 
 const MAX = { headword: 100, fix: 300, name: 50, email: 254 } as const;
 
+const INITIAL_CONTACT = {
+  loaded: false,
+  saved: false,
+  expanded: false,
+  anonymous: false,
+  name: "",
+  email: "",
+};
+
 export type FeedbackSheetProps = (
   | {
       mode: "fix";
@@ -92,14 +102,7 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
   const [reason, setReason] = useState<FixReason>(reasonProp);
   const [headword, setHeadword] = useState(wordProp);
   const [fix, setFix] = useState("");
-  const [contact, setContact] = useState({
-    loaded: false,
-    saved: false,
-    expanded: false,
-    anonymous: false,
-    name: "",
-    email: "",
-  });
+  const [contact, setContact] = useState(INITIAL_CONTACT);
   const [errors, setErrors] = useState<FieldErrors>({});
   const [banner, setBanner] = useState<{
     tone: "danger" | "warn";
@@ -110,42 +113,46 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
   const [submitting, setSubmitting] = useState(false);
   const [viewState, setViewState] = useState<"form" | "sent" | "offline">("form");
   const [kbdVisible, setKbdVisible] = useState(false);
+  const sessionRef = useRef(0);
+  const clientRef = useRef("");
 
   useEffect(() => {
-    if (!visible) return;
+    if (!visible) {
+      sessionRef.current += 1;
+      return;
+    }
+    const sessionId = ++sessionRef.current;
+    clientRef.current = generateClientRef();
     setReason(reasonProp);
     setHeadword(wordProp);
     setFix("");
+    setContact(INITIAL_CONTACT);
     setErrors({});
     setBanner(null);
     setSubmitting(false);
     setViewState("form");
-    let active = true;
     void store
       .getProfile()
       .then((p) => {
-        if (active)
-          setContact({
-            loaded: true,
-            saved: Boolean(p.name.trim() || p.email.trim()),
-            expanded: false,
-            anonymous: false,
-            name: p.name,
-            email: p.email,
-          });
+        if (sessionRef.current !== sessionId) return;
+        setContact({
+          loaded: true,
+          saved: Boolean(p.name.trim() || p.email.trim()),
+          expanded: false,
+          anonymous: false,
+          name: p.name,
+          email: p.email,
+        });
       })
       .catch(() => {
-        if (active)
-          setContact((prev) => ({
-            ...prev,
-            loaded: true,
-            saved: false,
-            expanded: false,
-            anonymous: false,
-          }));
+        if (sessionRef.current !== sessionId) return;
+        setContact({
+          ...INITIAL_CONTACT,
+          loaded: true,
+        });
       });
     return () => {
-      active = false;
+      sessionRef.current += 1;
     };
   }, [visible, mode, store, entryProp, senseProp, reasonProp, wordProp]);
 
@@ -175,6 +182,7 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
     name: contact.anonymous || !contact.name.trim() ? null : contact.name,
     email: contact.anonymous || !contact.email.trim() ? null : contact.email,
     snapshot,
+    client_ref: clientRef.current || (clientRef.current = generateClientRef()),
   });
 
   const validate = (draft: FeedbackDraft): boolean => {
@@ -218,30 +226,42 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
     setBanner(null);
     const draft = buildDraft();
     if (!validate(draft)) return;
+    const sessionId = sessionRef.current;
     setSubmitting(true);
-    const res = await submitFeedback(draft, clientOpts);
-    setSubmitting(false);
-    if (res.ok || res.kind === "offline") {
-      setViewState(res.ok ? "sent" : "offline");
-      onSubmitted?.(res);
-    } else if (res.kind === "rate_limited") {
-      const wait = res.retryAfterSec
-        ? ` Please wait about ${res.retryAfterSec}s before sending another.`
-        : " Please wait a few minutes before sending another.";
-      setBanner({
-        tone: "warn",
-        title: "Too many suggestions right now.",
-        body: `${res.message}${wait}`,
-      });
-    } else if (res.kind === "server_error" || res.kind === "in_progress") {
+    try {
+      const res = await submitFeedback(draft, clientOpts);
+      if (sessionRef.current !== sessionId) return;
+      if (res.ok || res.kind === "offline") {
+        setViewState(res.ok ? "sent" : "offline");
+        onSubmitted?.(res);
+      } else if (res.kind === "rate_limited") {
+        const wait = res.retryAfterSec
+          ? ` Please wait about ${res.retryAfterSec}s before sending another.`
+          : " Please wait a few minutes before sending another.";
+        setBanner({
+          tone: "warn",
+          title: "Too many suggestions right now.",
+          body: `${res.message}${wait}`,
+        });
+      } else if (res.kind === "server_error" || res.kind === "in_progress") {
+        setBanner({
+          tone: "danger",
+          title: "Couldn’t send feedback right now.",
+          body: `${res.message} Your note is still here — try again, or save it to send later.`,
+          canSave: true,
+        });
+      } else {
+        setBanner({ tone: "danger", title: "Couldn’t send feedback", body: res.message });
+      }
+    } catch {
+      if (sessionRef.current !== sessionId) return;
       setBanner({
         tone: "danger",
-        title: "Couldn’t send feedback right now.",
-        body: `${res.message} Your note is still here — try again, or save it to send later.`,
-        canSave: true,
+        title: "Couldn’t send feedback",
+        body: "Could not save or send your feedback. Please try again.",
       });
-    } else {
-      setBanner({ tone: "danger", title: "Couldn’t send feedback", body: res.message });
+    } finally {
+      if (sessionRef.current === sessionId) setSubmitting(false);
     }
   };
 
@@ -249,10 +269,22 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
     if (submitting) return;
     const draft = buildDraft();
     if (!validate(draft)) return;
+    const sessionId = sessionRef.current;
     setSubmitting(true);
-    await saveFeedbackForLater(draft, clientOpts);
-    setSubmitting(false);
-    setViewState("offline");
+    try {
+      await saveFeedbackForLater(draft, clientOpts);
+      if (sessionRef.current !== sessionId) return;
+      setViewState("offline");
+    } catch {
+      if (sessionRef.current !== sessionId) return;
+      setBanner({
+        tone: "danger",
+        title: "Couldn’t save feedback",
+        body: "Could not save your feedback locally. Please try again.",
+      });
+    } finally {
+      if (sessionRef.current === sessionId) setSubmitting(false);
+    }
   };
 
   const renderInput = (o: {
@@ -572,7 +604,9 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
                           Add name or email (optional)
                         </Text>
                         <Text style={[s.contactSub, { color: c.text2 }]}>
-                          Not set in Settings · sending anonymously
+                          {summary
+                            ? `Sending as ${summary}`
+                            : "Not set in Settings · sending anonymously"}
                         </Text>
                       </View>
                       <Text style={{ fontSize: 18, fontWeight: "600", color: c.text3 }}>
