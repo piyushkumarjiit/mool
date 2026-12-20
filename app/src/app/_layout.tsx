@@ -3,9 +3,11 @@ import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { useEffect, useState } from "react";
 import { ActivityIndicator, AppState, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import boldFont from "../../assets/fonts/NotoSansDevanagari-Bold.ttf";
 import regularFont from "../../assets/fonts/NotoSansDevanagari-Regular.ttf";
 import semiBoldFont from "../../assets/fonts/NotoSansDevanagari-SemiBold.ttf";
+import { flushFeedbackQueue } from "../feedback/feedbackApi";
 import { SnapshotProvider, useSnapshot } from "../snapshot/SnapshotContext";
 import { preloadBundledSnapshot } from "../snapshot/loader";
 import { PreferencesProvider, usePreferences } from "../theme/PreferencesContext";
@@ -14,10 +16,15 @@ import { FONT_FAMILIES } from "../theme/tokens";
 function RootStack() {
   const { theme, hydrated } = usePreferences();
   const { checkForUpdatesIfDue } = useSnapshot();
+  const insets = useSafeAreaInsets();
   useEffect(() => {
     void checkForUpdatesIfDue();
+    void flushFeedbackQueue();
     const sub = AppState.addEventListener("change", (state) => {
-      if (state === "active") void checkForUpdatesIfDue();
+      if (state === "active") {
+        void checkForUpdatesIfDue();
+        void flushFeedbackQueue();
+      }
     });
     return () => sub.remove();
   }, [checkForUpdatesIfDue]);
@@ -26,7 +33,10 @@ function RootStack() {
     <>
       <StatusBar style={theme.mode === "dark" ? "light" : "dark"} />
       <Stack
-        screenOptions={{ headerShown: false, contentStyle: { backgroundColor: theme.colors.bg } }}
+        screenOptions={{
+          headerShown: false,
+          contentStyle: { backgroundColor: theme.colors.bg, paddingTop: insets.top },
+        }}
       >
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="all-words" />

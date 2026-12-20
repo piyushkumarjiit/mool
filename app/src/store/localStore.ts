@@ -16,15 +16,40 @@ const KEYS = {
   hindiVoiceNoticeSeen: "mool:hindiVoiceNoticeSeen:v1",
   keepHistory: "mool:keepHistory:v1",
   profile: "mool:profile:v1",
+  feedbackQueue: "mool:feedbackQueue:v1",
 } as const;
 const MAX_RECENTS = 50;
+const MAX_FEEDBACK_QUEUE = 20;
+
+export type FeedbackReason =
+  "wrong_word" | "spelling" | "gender" | "example" | "better_word" | "new_word" | "other";
+
+export interface FeedbackPayload {
+  v: 1;
+  entry_id: string | null;
+  headword: string;
+  sense_id: string | null;
+  reason: FeedbackReason;
+  fix: string | null;
+  name: string | null;
+  email: string | null;
+  app: string;
+  snapshot: number;
+  platform: "ios" | "android";
+  client_ref: string;
+}
+
+export interface QueuedFeedbackItem {
+  payload: FeedbackPayload;
+  queuedAt: number;
+}
 
 export interface LocalProfile {
   name: string;
   email: string;
 }
 
-const URL_RE = /https?:\/\/|www\./i;
+const URL_RE = /(?::\/\/|www\.|\b[a-z0-9-]+\.(?:com|org|net|io|in|co|dev|app|xyz|me)\b)/i;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 /** Validate optional profile name: <= 50 chars and no URLs. */
@@ -33,10 +58,10 @@ export function isValidProfileName(name: string): boolean {
   return trimmed.length <= 50 && !URL_RE.test(trimmed);
 }
 
-/** Validate optional profile email: empty or basic user@domain.tld format. */
+/** Validate optional profile email: empty or <= 254 chars in basic user@domain.tld format. */
 export function isValidProfileEmail(email: string): boolean {
   const trimmed = email.trim();
-  return trimmed.length === 0 || EMAIL_RE.test(trimmed);
+  return trimmed.length === 0 || (trimmed.length <= 254 && EMAIL_RE.test(trimmed));
 }
 
 /** In-memory KeyValueStorage for unit tests and non-RN environments. */
@@ -64,6 +89,31 @@ async function readList(storage: KeyValueStorage, key: string): Promise<string[]
 
 async function writeList(storage: KeyValueStorage, key: string, ids: string[]): Promise<void> {
   await storage.setItem(key, JSON.stringify(ids));
+}
+
+function isQueuedFeedbackItem(v: unknown): v is QueuedFeedbackItem {
+  if (!v || typeof v !== "object" || Array.isArray(v)) return false;
+  const o = v as Record<string, unknown>;
+  if (typeof o.queuedAt !== "number" || !o.payload || typeof o.payload !== "object") return false;
+  const p = o.payload as Record<string, unknown>;
+  return (
+    p.v === 1 &&
+    typeof p.headword === "string" &&
+    typeof p.reason === "string" &&
+    typeof p.client_ref === "string" &&
+    p.client_ref.length > 0
+  );
+}
+
+async function readFeedbackQueue(storage: KeyValueStorage): Promise<QueuedFeedbackItem[]> {
+  const raw = await storage.getItem(KEYS.feedbackQueue);
+  if (!raw) return [];
+  try {
+    const parsed: unknown = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed.filter(isQueuedFeedbackItem) : [];
+  } catch {
+    return [];
+  }
 }
 
 async function insertAt(
@@ -104,6 +154,10 @@ export interface LocalStore {
   markLegendTipSeen(): Promise<void>;
   hasSeenHindiVoiceNotice(): Promise<boolean>;
   markHindiVoiceNoticeSeen(): Promise<void>;
+  getFeedbackQueue(): Promise<QueuedFeedbackItem[]>;
+  enqueueFeedback(item: QueuedFeedbackItem): Promise<QueuedFeedbackItem[]>;
+  removeFeedbackFromQueue(clientRef: string): Promise<QueuedFeedbackItem[]>;
+  clearFeedbackQueue(): Promise<void>;
 }
 
 /** Create a local store backed by AsyncStorage (or an injected KeyValueStorage). */
@@ -173,6 +227,27 @@ export function createLocalStore(storage: KeyValueStorage = AsyncStorage): Local
     markLegendTipSeen: () => storage.setItem(KEYS.legendTipSeen, "1"),
     hasSeenHindiVoiceNotice: async () => (await storage.getItem(KEYS.hindiVoiceNoticeSeen)) === "1",
     markHindiVoiceNoticeSeen: () => storage.setItem(KEYS.hindiVoiceNoticeSeen, "1"),
+    getFeedbackQueue: () => readFeedbackQueue(storage),
+    enqueueFeedback: async (item) => {
+      const rest = (await readFeedbackQueue(storage)).filter(
+        (existing) => existing.payload.client_ref !== item.payload.client_ref,
+      );
+      const next = [...rest, item].slice(-MAX_FEEDBACK_QUEUE);
+      await storage.setItem(KEYS.feedbackQueue, JSON.stringify(next));
+      return next;
+    },
+    removeFeedbackFromQueue: async (clientRef) => {
+      const next = (await readFeedbackQueue(storage)).filter(
+        (item) => item.payload.client_ref !== clientRef,
+      );
+      if (next.length === 0) {
+        await storage.removeItem(KEYS.feedbackQueue);
+      } else {
+        await storage.setItem(KEYS.feedbackQueue, JSON.stringify(next));
+      }
+      return next;
+    },
+    clearFeedbackQueue: () => storage.removeItem(KEYS.feedbackQueue),
   };
 }
 

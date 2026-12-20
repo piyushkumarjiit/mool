@@ -20,6 +20,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit && npm --workspace=app run typecheck && npm --workspace=relay run typecheck",
     "test": "vitest run",
+    "test:device": "bash tests/device/run-local.sh",
     "bench": "node packages/search-core/bin/bench.mjs",
     "experts": "node tools/experts/bin/experts.mjs",
     "review": "node tools/review-ui/bin/review-ui.mjs"
