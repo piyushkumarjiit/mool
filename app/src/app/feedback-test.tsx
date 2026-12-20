@@ -1,11 +1,11 @@
 import { useState } from "react";
+import { Redirect } from "expo-router";
 import { Pressable, Text, View } from "react-native";
 import { FeedbackSheet } from "../components/FeedbackSheet";
 import { usePreferences } from "../theme/PreferencesContext";
 import { RADII, SPACING } from "../theme/tokens";
 
-/** Test-only harness route to launch FeedbackSheet directly in device UI tests. */
-export default function FeedbackTestRoute() {
+function FeedbackTestHarness() {
   const { theme } = usePreferences();
   const c = theme.colors;
   const [mode, setMode] = useState<"fix" | "new_word" | null>(null);
@@ -62,4 +62,12 @@ export default function FeedbackTestRoute() {
       />
     </View>
   );
+}
+
+/** Test-only harness route to launch FeedbackSheet directly in device UI tests. */
+export default function FeedbackTestRoute() {
+  if (process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES !== "1") {
+    return <Redirect href="/" />;
+  }
+  return <FeedbackTestHarness />;
 }

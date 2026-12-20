@@ -58,6 +58,7 @@ const {
   switches,
   submitFeedbackMock,
   saveFeedbackForLaterMock,
+  redirectHistory,
 } = vi.hoisted(() => ({
   keyboardListeners: new Map<string, Set<() => void>>(),
   keyboardDismissMock: vi.fn(),
@@ -87,6 +88,7 @@ const {
   }>,
   submitFeedbackMock: vi.fn(),
   saveFeedbackForLaterMock: vi.fn(),
+  redirectHistory: [] as Array<{ href: string }>,
 }));
 
 const emitKeyboard = (eventName: string) => {
@@ -231,6 +233,14 @@ vi.mock("../src/feedback/feedbackApi.js", async (importOriginal) => {
   };
 });
 
+vi.mock("expo-router", () => ({
+  Redirect: (p: { href: string }) => {
+    redirectHistory.push({ href: p.href });
+    return createElement("div", { "data-redirect": p.href });
+  },
+}));
+
+import FeedbackTestRoute from "../src/app/feedback-test.js";
 import { FeedbackSheet, type FeedbackSheetProps } from "../src/components/FeedbackSheet.js";
 
 const renderSheet = (props: FeedbackSheetProps): string => {
@@ -266,6 +276,7 @@ describe("FeedbackSheet", () => {
     keyboardDismissMock.mockClear();
     submitFeedbackMock.mockReset();
     saveFeedbackForLaterMock.mockReset();
+    redirectHistory.length = 0;
   });
 
   it("uses KeyboardAvoidingView, ScrollView(handled), and safe-area padded footer", () => {
@@ -704,5 +715,55 @@ describe("FeedbackSheet", () => {
       name: null,
       email: null,
     });
+  });
+
+  it("closes on one tap from Close button and scrim even when keyboard is open", () => {
+    const store = createLocalStore(new MemoryStorage());
+    const onClose = vi.fn();
+    const props: FeedbackSheetProps = {
+      visible: true,
+      mode: "fix",
+      entryId: "hospital",
+      headword: "hospital",
+      senseId: "s1",
+      onClose,
+      clientOpts: { store },
+    };
+
+    renderSheet(props);
+    emitKeyboard("keyboardDidShow");
+    renderSheet(props);
+    findPressable("Close").onPress?.();
+    expect(onClose).toHaveBeenCalledTimes(1);
+    expect(keyboardDismissMock).not.toHaveBeenCalled();
+
+    findPressable("Dismiss feedback").onPress?.();
+    expect(onClose).toHaveBeenCalledTimes(2);
+    expect(keyboardDismissMock).not.toHaveBeenCalled();
+  });
+
+  it("gates feedback-test route behind EXPO_PUBLIC_ENABLE_TEST_ROUTES", () => {
+    const prev = process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES;
+    try {
+      delete process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES;
+      cursor = 0;
+      modalPropsHistory.length = 0;
+      const offHtml = renderToStaticMarkup(createElement(FeedbackTestRoute));
+      expect(redirectHistory).toEqual([{ href: "/" }]);
+      expect(offHtml).not.toContain("Feedback Sheet Test Harness");
+      expect(offHtml).not.toContain("Open fix sheet");
+      expect(modalPropsHistory).toHaveLength(0);
+
+      redirectHistory.length = 0;
+      process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES = "1";
+      cursor = 0;
+      const onHtml = renderToStaticMarkup(createElement(FeedbackTestRoute));
+      expect(redirectHistory).toEqual([]);
+      expect(onHtml).toContain("Feedback Sheet Test Harness");
+      expect(onHtml).toContain("Open fix sheet");
+    } finally {
+      if (prev === undefined) delete process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES;
+      else process.env.EXPO_PUBLIC_ENABLE_TEST_ROUTES = prev;
+    }
   });
 });

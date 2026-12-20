@@ -385,7 +385,7 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
       >
         <Pressable
           accessibilityLabel="Dismiss feedback"
-          onPress={handleRequestClose}
+          onPress={onClose}
           style={s.scrim}
         />
         <View
@@ -399,7 +399,7 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
               <Pressable
                 accessibilityLabel="Close"
                 accessibilityRole="button"
-                onPress={handleRequestClose}
+                onPress={onClose}
                 style={[s.closeBtn, { backgroundColor: c.surface2 }]}
               >
                 <Text style={{ fontSize: 15, fontWeight: "600", color: c.text2 }}>✕</Text>
