@@ -1,6 +1,6 @@
 # `mool-feedback` Workflow Setup Runbook
 
-Copy `accept-batch.yml` and `close-redact.yml` into the private `mool-feedback` repository under `.github/workflows/` (replacing the old per-issue `accept.yml`).
+Copy only `accept-batch.yml` and `close-redact.yml` into the private `mool-feedback` repository under `.github/workflows/`. If upgrading an existing install, delete `.github/workflows/accept.yml` — the per-issue accept workflow has been retired.
 
 In the public `mool` repository, `.github/workflows/close-feedback-on-merge.yml` handles closing listed `mool-feedback` issues when a Mool Bot batch PR merges (or rolling back `batched` + `accepted` labels if closed unmerged).
 
