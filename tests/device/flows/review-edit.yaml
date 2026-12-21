@@ -65,7 +65,7 @@ appId: org.mool.dictionary
 - tapOn: "Usage note"
 - inputText: " Everyday word."
 - scrollUntilVisible:
-    element: "Save & accept"
+    element: "Save and accept"
     direction: DOWN
-- assertVisible: "Save & accept"
+- assertVisible: "Save and accept"
 - takeScreenshot: "artifacts/device-tests/review-edit-usage-note"
