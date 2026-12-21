@@ -163,7 +163,7 @@ export async function handleReviewAccept(req: Request, d: ReviewDeps): Promise<R
   const msg = `mool-accept-attested-v1:${canonicalJson(unsigned)}`;
   const attestation_hmac = await hmacSha256Hex(d.relayAttestSecret, msg);
   try {
-    // Comment MUST succeed before adding the label that triggers accept.yml.
+    // Comment MUST succeed before adding the label picked up by accept-batch.yml.
     await d.github.createComment(b.issue_number, inertJson({ ...unsigned, attestation_hmac }));
   } catch {
     return json({ error: "Failed to post attestation comment" }, 502);
