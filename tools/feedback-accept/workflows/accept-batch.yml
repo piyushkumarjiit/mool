@@ -1,0 +1,234 @@
+name: Accept feedback batch
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+    inputs:
+      policy:
+        description: "Batch policy override (defaults to repo var BATCH_POLICY or daily_all)"
+        required: false
+        type: choice
+        options:
+          - ""
+          - daily_all
+          - daily_per_reviewer
+          - per_reviewer_session
+          - immediate
+
+concurrency:
+  group: accept-batch
+  cancel-in-progress: false
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  accept-batch:
+    runs-on: ubuntu-latest
+    env:
+      MOOL_BOT_LOGIN: ${{ vars.MOOL_BOT_LOGIN || 'mool-bot[bot]' }}
+      MOOL_REPO: ${{ vars.MOOL_REPO || 'piyushkumarjiit/mool' }}
+      BATCH_POLICY: ${{ inputs.policy || vars.BATCH_POLICY || 'daily_all' }}
+    steps:
+      - name: Mint Mool Bot token
+        id: app_token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ secrets.MOOL_BOT_APP_ID }}
+          private-key: ${{ secrets.MOOL_BOT_PRIVATE_KEY }}
+          repositories: mool,mool-feedback
+
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: ${{ env.MOOL_REPO }}
+          token: ${{ steps.app_token.outputs.token }}
+          path: mool
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+
+      - name: Collect accepted issues and run feedback-accept --batch
+        env:
+          GH_TOKEN: ${{ steps.app_token.outputs.token }}
+          RELAY_ATTEST_SECRET: ${{ secrets.RELAY_ATTEST_SECRET }}
+        run: |
+          npm --prefix mool ci --ignore-scripts
+          node -e '
+            import("node:fs").then(async ({ readFileSync, writeFileSync, existsSync }) => {
+              const headers = {
+                Authorization: `Bearer ${process.env.GH_TOKEN}`,
+                Accept: "application/vnd.github+json",
+              };
+              async function fetchAll(startUrl) {
+                const out = [];
+                let url = startUrl;
+                while (url) {
+                  const r = await fetch(url, { headers });
+                  if (!r.ok) throw new Error(`GitHub GET ${url} failed: ${r.status}`);
+                  out.push(...(await r.json()));
+                  const next = (r.headers.get("link") || "").match(/<([^>]+)>;\s*rel="next"/);
+                  url = next ? next[1] : "";
+                }
+                return out;
+              }
+              const repo = process.env.GITHUB_REPOSITORY;
+              const openAccepted = await fetchAll(
+                `https://api.github.com/repos/${repo}/issues?state=open&labels=accepted&per_page=100`,
+              );
+              const pending = openAccepted.filter(
+                (issue) =>
+                  !issue.pull_request &&
+                  !(issue.labels || []).some((l) => l.name === "batched"),
+              );
+              if (pending.length === 0) {
+                writeFileSync("batch-empty.flag", "1", "utf8");
+                process.exit(0);
+              }
+              const items = [];
+              for (const issue of pending) {
+                const [comments, events] = await Promise.all([
+                  fetchAll(`https://api.github.com/repos/${repo}/issues/${issue.number}/comments?per_page=100`),
+                  fetchAll(`https://api.github.com/repos/${repo}/issues/${issue.number}/events?per_page=100`),
+                ]);
+                const labeled = [...events]
+                  .reverse()
+                  .find((e) => e.event === "labeled" && e.label?.name === "accepted");
+                items.push({
+                  issueNumber: issue.number,
+                  actor: labeled?.actor?.login || "",
+                  comments,
+                });
+              }
+              const experts = JSON.parse(readFileSync("mool/data/experts.json", "utf8"));
+              const credits = existsSync("mool/data/credits.json")
+                ? JSON.parse(readFileSync("mool/data/credits.json", "utf8"))
+                : { schema_version: 1, credits: {} };
+              const requestedWordsText = existsSync("mool/tools/seed/requested-words.txt")
+                ? readFileSync("mool/tools/seed/requested-words.txt", "utf8")
+                : "";
+              writeFileSync(
+                "batch-input.json",
+                JSON.stringify({
+                  botLogin: process.env.MOOL_BOT_LOGIN,
+                  policy: process.env.BATCH_POLICY,
+                  experts,
+                  credits,
+                  requestedWordsText,
+                  items,
+                }),
+              );
+            });
+          '
+          if [ -f batch-empty.flag ]; then
+            echo "No unbatched accepted issues found."
+            exit 0
+          fi
+          node mool/tools/feedback-accept/bin/feedback-accept.mjs --batch --input batch-input.json --entries-dir mool/data/entries --out batch-result.json
+
+      - name: Apply rejected feedback cleanup and open batch PRs
+        if: hashFiles('batch-result.json') != ''
+        env:
+          GH_TOKEN: ${{ steps.app_token.outputs.token }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          node -e '
+            import("node:fs").then(async ({ readFileSync, writeFileSync }) => {
+              const { execFileSync } = await import("node:child_process");
+              const res = JSON.parse(readFileSync("batch-result.json", "utf8"));
+              const feedbackRepo = process.env.GITHUB_REPOSITORY;
+              const moolRepo = process.env.MOOL_REPO;
+              const headers = {
+                Authorization: `Bearer ${process.env.GH_TOKEN}`,
+                Accept: "application/vnd.github+json",
+                "Content-Type": "application/json",
+              };
+              async function ghApi(repo, path, method, body) {
+                const r = await fetch(`https://api.github.com/repos/${repo}${path}`, {
+                  method,
+                  headers,
+                  ...(body !== undefined ? { body: JSON.stringify(body) } : {}),
+                });
+                if (method === "DELETE" && r.status === 404) return null;
+                if (!r.ok) {
+                  const text = await r.text().catch(() => "");
+                  throw new Error(`GitHub ${method} ${repo}${path} failed (${r.status}): ${text}`);
+                }
+                return r.status === 204 ? null : r.json();
+              }
+
+              for (const rej of res.rejected || []) {
+                await ghApi(feedbackRepo, `/issues/${rej.issueNumber}/labels/accepted`, "DELETE");
+                await ghApi(feedbackRepo, `/issues/${rej.issueNumber}/comments`, "POST", {
+                  body: rej.comment || "Feedback accept verification failed.",
+                });
+              }
+
+              const git = (...args) => execFileSync("git", ["-C", "mool", ...args], { stdio: "inherit" });
+              git("config", "user.name", process.env.MOOL_BOT_LOGIN);
+              git("config", "user.email", `${process.env.MOOL_BOT_LOGIN}@users.noreply.github.com`);
+              const baseSha = execFileSync("git", ["-C", "mool", "rev-parse", "HEAD"], { encoding: "utf8" }).trim();
+
+              for (let i = 0; i < (res.prs || []).length; i++) {
+                const pr = res.prs[i];
+                const branch = `feedback/batch-${process.env.RUN_ID}-${i + 1}`;
+                git("checkout", "-B", branch, baseSha);
+                for (const entryItem of pr.entries || []) {
+                  writeFileSync(`mool/${entryItem.path}`, `${JSON.stringify(entryItem.entry, null, 2)}\n`, "utf8");
+                }
+                if (pr.credits) {
+                  writeFileSync("mool/data/credits.json", `${JSON.stringify(pr.credits, null, 2)}\n`, "utf8");
+                }
+                if (pr.requestedWordsText !== null && pr.requestedWordsText !== undefined) {
+                  writeFileSync("mool/tools/seed/requested-words.txt", pr.requestedWordsText, "utf8");
+                }
+                git("add", "--", ...pr.changedFiles);
+                git("commit", "-m", pr.prTitle);
+                git("push", "origin", branch);
+
+                const bodyFile = `pr-body-${i + 1}.txt`;
+                writeFileSync(bodyFile, `${pr.prBody}\n`, "utf8");
+                const prUrl = execFileSync(
+                  "gh",
+                  [
+                    "pr",
+                    "create",
+                    "--repo",
+                    moolRepo,
+                    "--base",
+                    "main",
+                    "--head",
+                    branch,
+                    "--title",
+                    pr.prTitle,
+                    "--body-file",
+                    bodyFile,
+                  ],
+                  { encoding: "utf8" },
+                ).trim();
+                const prNumber = prUrl.split("/").pop();
+
+                if (Array.isArray(pr.labels) && pr.labels.length > 0 && prNumber) {
+                  await ghApi(moolRepo, `/issues/${prNumber}/labels`, "POST", { labels: pr.labels });
+                }
+
+                if (pr.autoMerge) {
+                  execFileSync("gh", ["pr", "merge", "--repo", moolRepo, prUrl, "--auto", "--squash"], {
+                    stdio: "inherit",
+                  });
+                }
+
+                const note = pr.needsSecondExpert
+                  ? `Queued in batch PR: ${prUrl}. Held for second expert/admin approval (meaning-changing edit).`
+                  : `Queued in batch PR: ${prUrl}. Will close automatically when merged.`;
+                for (const issueNumber of pr.issueNumbers) {
+                  await ghApi(feedbackRepo, `/issues/${issueNumber}/labels`, "POST", {
+                    labels: ["batched"],
+                  });
+                  await ghApi(feedbackRepo, `/issues/${issueNumber}/comments`, "POST", { body: note });
+                }
+              }
+            });
+          '

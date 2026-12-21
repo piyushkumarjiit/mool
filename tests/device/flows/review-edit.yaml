@@ -1,0 +1,69 @@
+appId: org.mool.dictionary
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Settings"
+    timeout: 30000
+- tapOn: "Settings"
+- scrollUntilVisible:
+    element: "Reviewer sign-in"
+    direction: DOWN
+- tapOn: "Reviewer sign-in"
+- assertVisible: "Reviewer sign-in"
+- tapOn: "MOOL-XXXX-XXXX-XXXX"
+- inputText: "MOOL-2345-6789-ABCD"
+- tapOn: "Sign in"
+- extendedWaitUntil:
+    visible: "Review feedback"
+    timeout: 15000
+- tapOn: "Review feedback"
+- extendedWaitUntil:
+    visible: "Edit before accepting"
+    timeout: 15000
+- tapOn: "Edit before accepting"
+- assertVisible: "Formal Hindi Devanagari"
+- tapOn: "Formal Hindi Devanagari"
+- inputText: " "
+- takeScreenshot: "artifacts/device-tests/review-edit-formal-deva"
+- scrollUntilVisible:
+    element: "Formal Hindi transliteration"
+    direction: DOWN
+    centerElement: true
+- tapOn: "Formal Hindi transliteration"
+- inputText: " "
+- scrollUntilVisible:
+    element: "English gloss"
+    direction: DOWN
+    centerElement: true
+- tapOn: "English gloss"
+- inputText: " (pure)"
+- scrollUntilVisible:
+    element: "Example sentence Devanagari"
+    direction: DOWN
+    centerElement: true
+- tapOn: "Example sentence Devanagari"
+- inputText: " "
+- scrollUntilVisible:
+    element: "Example sentence transliteration"
+    direction: DOWN
+    centerElement: true
+- tapOn: "Example sentence transliteration"
+- inputText: " "
+- scrollUntilVisible:
+    element: "Example sentence English"
+    direction: DOWN
+    centerElement: true
+- tapOn: "Example sentence English"
+- inputText: "."
+- scrollUntilVisible:
+    element: "Usage note"
+    direction: DOWN
+    centerElement: true
+- tapOn: "Usage note"
+- inputText: " Everyday word."
+- scrollUntilVisible:
+    element: "Save & accept"
+    direction: DOWN
+- assertVisible: "Save & accept"
+- takeScreenshot: "artifacts/device-tests/review-edit-usage-note"
