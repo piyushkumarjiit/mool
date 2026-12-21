@@ -101,6 +101,7 @@ function makeEditItem(
 ): BatchIssueInput {
   return {
     issueNumber,
+    actor: "mool-bot[bot]",
     entry: base,
     comments: [
       sign(
@@ -129,6 +130,7 @@ function makeNewWordItem(
 ): BatchIssueInput {
   return {
     issueNumber,
+    actor: "mool-bot[bot]",
     comments: [
       sign(
         issueNumber,
@@ -342,7 +344,7 @@ describe("tools/feedback-accept batch engine", () => {
     ]);
   });
 
-  it("handles meaning-change hold (Q2 option B) and optional meaning-change split", () => {
+  it("holds the entire combined batch PR with needs-second-expert when any entry changes meaning", () => {
     const e1 = makeEntry(1);
     const e2 = makeEntry(2);
     expect(
@@ -379,29 +381,62 @@ describe("tools/feedback-accept batch engine", () => {
       }),
     ];
 
-    // Default Q2 Option B: single combined PR, whole PR held with needs-second-expert
     const combined = processBatch({ attestSecret: SECRET, experts, nowMs: NOW_MS, items });
     expect(combined.prs).toHaveLength(1);
     expect(combined.prs[0]!.issueNumbers).toEqual([1, 2]);
     expect(combined.prs[0]!.needsSecondExpert).toBe(true);
     expect(combined.prs[0]!.autoMerge).toBe(false);
     expect(combined.prs[0]!.labels).toEqual(["needs-second-expert"]);
+  });
 
-    // Optional splitMeaningChanges: true
-    const split = processBatch({
+  it("fails closed when actor is missing or unauthorized without aborting valid items", () => {
+    const e1 = makeEntry(1);
+    const e2 = makeEntry(2);
+    const e3 = makeEntry(3);
+    const missingActor = makeEditItem(1, e1, (p) => {
+      p.senses[0]!.usage_note = "No actor";
+    });
+    delete missingActor.actor;
+    const blankActor = makeEditItem(2, e2, (p) => {
+      p.senses[0]!.usage_note = "Blank actor";
+    });
+    blankActor.actor = "   ";
+    const validItem = makeEditItem(3, e3, (p) => {
+      p.senses[0]!.usage_note = "Valid";
+    });
+
+    const res = processBatch({
       attestSecret: SECRET,
       experts,
       nowMs: NOW_MS,
-      splitMeaningChanges: true,
-      items,
+      items: [missingActor, blankActor, validItem],
     });
-    expect(split.prs).toHaveLength(2);
-    expect(split.prs[0]!.issueNumbers).toEqual([1]);
-    expect(split.prs[0]!.autoMerge).toBe(true);
-    expect(split.prs[0]!.labels).toEqual([]);
-    expect(split.prs[1]!.issueNumbers).toEqual([2]);
-    expect(split.prs[1]!.autoMerge).toBe(false);
-    expect(split.prs[1]!.labels).toEqual(["needs-second-expert"]);
+    expect(res.prs).toHaveLength(1);
+    expect(res.prs[0]!.issueNumbers).toEqual([3]);
+    expect(res.rejected.map((r) => [r.issueNumber, r.reason])).toEqual([
+      [1, "actor"],
+      [2, "actor"],
+    ]);
+
+    const itemWithoutActor = makeEditItem(4, e1, (p) => {
+      p.senses[0]!.usage_note = "Uses batch actor";
+    });
+    delete itemWithoutActor.actor;
+    const humanOverride = makeEditItem(5, e2, (p) => {
+      p.senses[0]!.usage_note = "Human override";
+    });
+    humanOverride.actor = "human";
+
+    const withBatchActor = processBatch({
+      actor: "mool-bot[bot]",
+      attestSecret: SECRET,
+      experts,
+      nowMs: NOW_MS,
+      items: [itemWithoutActor, humanOverride],
+    });
+    expect(withBatchActor.prs).toHaveLength(1);
+    expect(withBatchActor.prs[0]!.issueNumbers).toEqual([4]);
+    expect(withBatchActor.rejected.map((r) => [r.issueNumber, r.reason])).toEqual([[5, "actor"]]);
   });
 
   it("enforces configurable maxAgeMs in both processAccept and processBatch", () => {

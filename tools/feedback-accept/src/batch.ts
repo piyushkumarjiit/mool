@@ -36,7 +36,6 @@ export interface BatchInput {
   policy?: BatchPolicy;
   maxEntriesPerPr?: number;
   maxAgeMs?: number;
-  splitMeaningChanges?: boolean;
   sessionGapMs?: number;
   nowMs?: number;
 }
@@ -138,30 +137,26 @@ function partitionBuckets(
   items: AcceptedItem[],
   policy: BatchPolicy,
   sessionGapMs: number,
-  splitMeaningChanges: boolean,
 ): AcceptedItem[][] {
   const sessionKeys =
     policy === "per_reviewer_session" ? assignSessionKeys(items, sessionGapMs) : null;
   const buckets = new Map<string, AcceptedItem[]>();
   for (const item of items) {
-    let baseKey: string;
+    let key: string;
     switch (policy) {
       case "daily_all":
-        baseKey = "all";
+        key = "all";
         break;
       case "daily_per_reviewer":
-        baseKey = `${item.reviewerHandle}:${item.envelope.attested_at.slice(0, 10)}`;
+        key = `${item.reviewerHandle}:${item.envelope.attested_at.slice(0, 10)}`;
         break;
       case "per_reviewer_session":
-        baseKey = sessionKeys!.get(item.issueNumber)!;
+        key = sessionKeys!.get(item.issueNumber)!;
         break;
       case "immediate":
-        baseKey = `issue:${item.issueNumber}`;
+        key = `issue:${item.issueNumber}`;
         break;
     }
-    const key = splitMeaningChanges
-      ? `${baseKey}:${item.meaningChange ? "meaning" : "non"}`
-      : baseKey;
     const list = buckets.get(key) ?? [];
     list.push(item);
     buckets.set(key, list);
@@ -273,7 +268,6 @@ export function processBatch(input: BatchInput): BatchResult {
     Math.min(50, input.maxEntriesPerPr ?? DEFAULT_MAX_ENTRIES_PER_PR),
   );
   const maxAgeMs = input.maxAgeMs ?? DEFAULT_BATCH_MAX_AGE_MS;
-  const splitMeaningChanges = input.splitMeaningChanges ?? false;
   const sessionGapMs = input.sessionGapMs ?? DEFAULT_SESSION_GAP_MS;
   const nowMs = input.nowMs ?? Date.now();
   const botLogin = input.botLogin ?? DEFAULT_BOT_LOGIN;
@@ -282,8 +276,15 @@ export function processBatch(input: BatchInput): BatchResult {
   const rejected: BatchRejectedItem[] = [];
 
   for (const item of input.items) {
+    const actor = item.actor ?? input.actor;
+    if (!actor || !actor.trim()) {
+      rejected.push(
+        rejectItem(item.issueNumber, "actor", `Missing label actor; must be ${botLogin}`),
+      );
+      continue;
+    }
     const res = processAccept({
-      actor: item.actor ?? input.actor ?? botLogin,
+      actor,
       botLogin,
       issueNumber: item.issueNumber,
       comments: item.comments,
@@ -359,7 +360,7 @@ export function processBatch(input: BatchInput): BatchResult {
     nonConflicting.push(item);
   }
 
-  const buckets = partitionBuckets(nonConflicting, policy, sessionGapMs, splitMeaningChanges);
+  const buckets = partitionBuckets(nonConflicting, policy, sessionGapMs);
   const prs: BatchPr[] = [];
   for (const bucket of buckets) {
     for (const chunk of chunkByMaxEntries(bucket, maxEntriesPerPr)) {
