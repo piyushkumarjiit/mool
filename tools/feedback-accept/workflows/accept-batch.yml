@@ -34,7 +34,7 @@ jobs:
     steps:
       - name: Mint Mool Bot token
         id: app_token
-        uses: actions/create-github-app-token@v1
+        uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547 # v1
         with:
           app-id: ${{ secrets.MOOL_BOT_APP_ID }}
           private-key: ${{ secrets.MOOL_BOT_PRIVATE_KEY }}
@@ -185,6 +185,25 @@ jobs:
                   writeFileSync("mool/tools/seed/requested-words.txt", pr.requestedWordsText, "utf8");
                 }
                 git("add", "--", ...pr.changedFiles);
+                let hasStagedChanges = true;
+                try {
+                  execFileSync("git", ["-C", "mool", "diff", "--cached", "--quiet"]);
+                  hasStagedChanges = false;
+                } catch {
+                  hasStagedChanges = true;
+                }
+                if (!hasStagedChanges) {
+                  for (const issueNumber of pr.issueNumbers) {
+                    await ghApi(feedbackRepo, `/issues/${issueNumber}/comments`, "POST", {
+                      body: "Requested word(s) are already queued in tools/seed/requested-words.txt; closing as already queued.",
+                    });
+                    await ghApi(feedbackRepo, `/issues/${issueNumber}`, "PATCH", {
+                      state: "closed",
+                      state_reason: "completed",
+                    });
+                  }
+                  continue;
+                }
                 git("commit", "-m", pr.prTitle);
                 git("push", "origin", branch);
 
@@ -210,16 +229,6 @@ jobs:
                 ).trim();
                 const prNumber = prUrl.split("/").pop();
 
-                if (Array.isArray(pr.labels) && pr.labels.length > 0 && prNumber) {
-                  await ghApi(moolRepo, `/issues/${prNumber}/labels`, "POST", { labels: pr.labels });
-                }
-
-                if (pr.autoMerge) {
-                  execFileSync("gh", ["pr", "merge", "--repo", moolRepo, prUrl, "--auto", "--squash"], {
-                    stdio: "inherit",
-                  });
-                }
-
                 const note = pr.needsSecondExpert
                   ? `Queued in batch PR: ${prUrl}. Held for second expert/admin approval (meaning-changing edit).`
                   : `Queued in batch PR: ${prUrl}. Will close automatically when merged.`;
@@ -228,6 +237,16 @@ jobs:
                     labels: ["batched"],
                   });
                   await ghApi(feedbackRepo, `/issues/${issueNumber}/comments`, "POST", { body: note });
+                }
+
+                if (Array.isArray(pr.labels) && pr.labels.length > 0 && prNumber) {
+                  await ghApi(moolRepo, `/issues/${prNumber}/labels`, "POST", { labels: pr.labels });
+                }
+
+                if (pr.autoMerge) {
+                  execFileSync("gh", ["pr", "merge", "--repo", moolRepo, prUrl, "--auto", "--squash"], {
+                    stdio: "inherit",
+                  });
                 }
               }
             });

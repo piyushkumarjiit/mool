@@ -19,9 +19,9 @@ appId: org.mool.dictionary
     timeout: 15000
 - tapOn: "Review feedback"
 - extendedWaitUntil:
-    visible: "Edit before accepting"
+    visible: "Edit and accept"
     timeout: 15000
-- tapOn: "Edit before accepting"
+- tapOn: "Edit and accept"
 - assertVisible: "Formal Hindi Devanagari"
 - tapOn: "Formal Hindi Devanagari"
 - inputText: " "

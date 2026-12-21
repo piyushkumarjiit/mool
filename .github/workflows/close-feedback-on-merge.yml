@@ -21,7 +21,7 @@ jobs:
           node-version: "22"
       - name: Mint Mool Bot token
         id: app_token
-        uses: actions/create-github-app-token@v1
+        uses: actions/create-github-app-token@d72941d797fd3113feb6b93fd0dec494b13a2547 # v1
         with:
           app-id: ${{ secrets.MOOL_BOT_APP_ID }}
           private-key: ${{ secrets.MOOL_BOT_PRIVATE_KEY }}

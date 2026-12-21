@@ -1,6 +1,6 @@
 const DEFAULT_BOT_LOGIN = "mool-bot[bot]";
 
-const TRAILER_RE = /<!--\s*mool-batch-issues:\s*([0-9,\s]+?)\s*-->/gi;
+const TRAILER_LINE_RE = /^<!--\s*mool-batch-issues:\s*([0-9,\s]+?)\s*-->$/i;
 
 export interface PullRequestCloseInfo {
   number: number;
@@ -25,15 +25,20 @@ export interface CloseOnMergeResult {
 /** Parse `<!-- mool-batch-issues: 1,2,3 -->` trailers from a Mool Bot PR body. */
 export function parseBatchIssuesTrailer(prBody: string | null | undefined): number[] {
   if (!prBody) return [];
+  const lines = prBody
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter((line) => line.length > 0);
+  const lastLine = lines.at(-1);
+  if (!lastLine) return [];
+  const match = lastLine.match(TRAILER_LINE_RE);
+  if (!match) return [];
   const nums = new Set<number>();
-  for (const match of prBody.matchAll(TRAILER_RE)) {
-    const rawList = match[1] ?? "";
-    for (const token of rawList.split(",")) {
-      const trimmed = token.trim();
-      if (!/^\d+$/.test(trimmed)) continue;
-      const n = Number(trimmed);
-      if (Number.isSafeInteger(n) && n > 0) nums.add(n);
-    }
+  for (const token of (match[1] ?? "").split(",")) {
+    const trimmed = token.trim();
+    if (!/^\d+$/.test(trimmed)) continue;
+    const n = Number(trimmed);
+    if (Number.isSafeInteger(n) && n > 0) nums.add(n);
   }
   return [...nums].sort((a, b) => a - b);
 }
