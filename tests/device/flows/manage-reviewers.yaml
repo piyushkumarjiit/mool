@@ -9,6 +9,8 @@ appId: org.mool.dictionary
 - scrollUntilVisible:
     element: "Reviewer sign-in"
     direction: DOWN
+    # Center the row so the tap cannot land on the bottom tab bar.
+    centerElement: true
 - tapOn: "Reviewer sign-in"
 - tapOn: "Admin setup"
 - tapOn: "e.g. piyush"
@@ -23,6 +25,8 @@ appId: org.mool.dictionary
 - scrollUntilVisible:
     element: "Manage reviewers"
     direction: DOWN
+    # Center the row so the tap cannot land on the bottom tab bar.
+    centerElement: true
 - tapOn: "Manage reviewers"
 - extendedWaitUntil:
     visible: "2 active reviewers · .*"

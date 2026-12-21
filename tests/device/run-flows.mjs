@@ -62,6 +62,14 @@ const FLOW_CHECKS = [
     file: "manage-reviewers.yaml",
     flow: "manage-reviewers",
   },
+  {
+    file: "review-edit.yaml",
+    flow: "review-edit",
+    step: "usage-note",
+    input: "Usage note",
+    cta: "Save and accept",
+    requireCta: true,
+  },
 ];
 
 const SYSTEM_DIALOG_BUTTON_IDS = new Set([

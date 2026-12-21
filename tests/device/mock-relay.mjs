@@ -14,7 +14,7 @@ const SAMPLE_QUEUE_ITEMS = [
     feedback: {
       v: 1,
       feedback_id: "feedback:mock-spelling-1",
-      entry_id: "water",
+      entry_id: "480FF632F521F28DC1F356E363",
       headword: "water",
       sense_id: "s1",
       reason: "spelling",
@@ -32,7 +32,7 @@ const SAMPLE_QUEUE_ITEMS = [
     feedback: {
       v: 1,
       feedback_id: "feedback:mock-other-2",
-      entry_id: "book",
+      entry_id: "9EE7BD6D97ED18792B55E21687",
       headword: "book",
       sense_id: "s1",
       reason: "other",

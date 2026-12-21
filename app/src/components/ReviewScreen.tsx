@@ -8,7 +8,16 @@ import {
 } from "@mool/schema";
 import { useRouter } from "expo-router";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
+import {
+  KeyboardAvoidingView,
+  Platform,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  TextInput,
+  View,
+} from "react-native";
 import { buildMoolAcceptV1, mapFeedbackToPatch, type PatchMapResult } from "../review/patchMapper";
 import {
   fetchFeedbackContact,
@@ -256,7 +265,7 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
     setSubmitting(false);
 
     if (res.ok) {
-      showToast("Accepted");
+      showToast("Accepted · queued for batch");
       advanceQueue(true);
       return;
     }
@@ -407,370 +416,379 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
           </View>
         )
       ) : (
-        <ScrollView contentContainerStyle={s.content}>
-          {errorMsg ? (
-            <View
-              accessibilityLiveRegion="polite"
-              style={[s.notice, { backgroundColor: c.warnSoft, borderColor: c.danger }]}
-            >
-              <Text style={[s.f1, { color: c.text, fontSize: 13 }]}>{errorMsg}</Text>
-            </View>
-          ) : null}
-
-          <Text style={[s.counter, { color: c.text2 }]}>
-            {`${position + 1} of ${queue.length} · Issue #${currentItem.issue_number}`}
-          </Text>
-
-          <View
-            style={[s.card, { backgroundColor: c.surface, borderColor: c.hairline }]}
-            accessibilityActions={[{ name: "skip", label: "Skip suggestion" }]}
-            onAccessibilityAction={(e) => {
-              if (e.nativeEvent.actionName === "skip") advanceQueue(false);
-            }}
-          >
-            <View style={s.cardTop}>
-              <Text accessibilityRole="header" style={[s.headword, { color: c.text }]}>
-                {currentItem.feedback.headword}
-              </Text>
-              <View style={[s.badge, { backgroundColor: c.primarySoft }]}>
-                <Text style={[s.badgeText, { color: c.primary }]}>
-                  {REASON_LABELS[currentItem.feedback.reason] ?? currentItem.feedback.reason}
-                </Text>
-              </View>
-            </View>
-
-            {currentItem.feedback.fix ? (
-              <View style={s.metaBlock}>
-                <Text style={[s.metaLabel, { color: c.text3 }]}>Reader suggestion</Text>
-                <Text style={[s.metaValue, { color: c.text, fontFamily: theme.fonts.regular }]}>
-                  {currentItem.feedback.fix}
-                </Text>
-              </View>
-            ) : null}
-
-            {currentItem.feedback.name ? (
-              <View style={s.metaBlock}>
-                <Text style={[s.metaLabel, { color: c.text3 }]}>Suggested by</Text>
-                <Text style={[s.metaValue, { color: c.text2 }]}>{currentItem.feedback.name}</Text>
-              </View>
-            ) : null}
-
-            {currentItem.feedback.has_email ? (
-              <View style={s.contactRow}>
-                {contactEmail ? (
-                  <Text style={[s.metaValue, { color: c.text }]}>{`Email: ${contactEmail}`}</Text>
-                ) : (
-                  <Pressable
-                    accessibilityRole="button"
-                    accessibilityLabel="Contact sender"
-                    disabled={contactLoading}
-                    onPress={() => void handleContactSender()}
-                    style={[s.linkBtn, { borderColor: c.border }]}
-                  >
-                    <Text style={{ color: c.primary, fontSize: 13, fontWeight: "600" }}>
-                      {contactLoading ? "Loading email…" : "Contact sender"}
-                    </Text>
-                  </Pressable>
-                )}
-              </View>
-            ) : null}
-
-            {patchResult.mode === "needs_refresh" ? (
+        <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : "height"} style={s.f1}>
+          <ScrollView contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
+            {errorMsg ? (
               <View
-                style={[
-                  s.notice,
-                  { backgroundColor: c.warnSoft, borderColor: c.warn, marginTop: 12 },
-                ]}
+                accessibilityLiveRegion="polite"
+                style={[s.notice, { backgroundColor: c.warnSoft, borderColor: c.danger }]}
               >
-                <View style={s.f1}>
-                  <Text style={{ color: c.text, fontSize: 13 }}>{patchResult.message}</Text>
-                  <Pressable
-                    accessibilityRole="button"
-                    accessibilityLabel="Refresh dictionary"
-                    disabled={refreshingSnapshot}
-                    onPress={() => void handleRefreshSnapshot()}
-                    style={[s.secondaryBtn, { borderColor: c.primary, marginTop: 10 }]}
-                  >
-                    <Text style={{ color: c.primary, fontSize: 14, fontWeight: "600" }}>
-                      {refreshingSnapshot ? "Refreshing…" : "Refresh dictionary"}
-                    </Text>
-                  </Pressable>
+                <Text style={[s.f1, { color: c.text, fontSize: 13 }]}>{errorMsg}</Text>
+              </View>
+            ) : null}
+
+            <Text style={[s.counter, { color: c.text2 }]}>
+              {`${position + 1} of ${queue.length} · Issue #${currentItem.issue_number}`}
+            </Text>
+
+            <View
+              style={[s.card, { backgroundColor: c.surface, borderColor: c.hairline }]}
+              accessibilityActions={[{ name: "skip", label: "Skip suggestion" }]}
+              onAccessibilityAction={(e) => {
+                if (e.nativeEvent.actionName === "skip") advanceQueue(false);
+              }}
+            >
+              <View style={s.cardTop}>
+                <Text accessibilityRole="header" style={[s.headword, { color: c.text }]}>
+                  {currentItem.feedback.headword}
+                </Text>
+                <View style={[s.badge, { backgroundColor: c.primarySoft }]}>
+                  <Text style={[s.badgeText, { color: c.primary }]}>
+                    {REASON_LABELS[currentItem.feedback.reason] ?? currentItem.feedback.reason}
+                  </Text>
                 </View>
               </View>
-            ) : null}
 
-            {(patchResult.mode === "one_tap" || patchResult.mode === "one_tap_new_word") &&
-            !editing ? (
-              <View style={[s.diffTable, { borderColor: c.hairline, backgroundColor: c.surface2 }]}>
-                <Text style={[s.diffHeader, { color: c.text2 }]}>Before / After</Text>
-                {patchResult.diffs.map((d) => (
-                  <View key={d.path} style={[s.diffRow, { borderTopColor: c.hairline }]}>
-                    <Text style={[s.diffField, { color: c.text3 }]}>{d.field}</Text>
-                    <Text
-                      style={[
-                        s.diffBefore,
-                        { color: c.danger, lineHeight: theme.devanagariLineHeight(15) },
-                      ]}
-                    >
-                      {d.before}
-                    </Text>
-                    <Text
-                      style={[
-                        s.diffAfter,
-                        { color: c.ok, lineHeight: theme.devanagariLineHeight(15) },
-                      ]}
-                    >
-                      {d.after}
-                    </Text>
-                  </View>
-                ))}
-              </View>
-            ) : null}
-
-            {patchResult.mode === "one_tap" &&
-            patchResult.unchangedTranslit !== null &&
-            !editing ? (
-              <Text style={{ color: c.text2, fontSize: 12 }}>
-                {`Transliteration (unchanged): ${patchResult.unchangedTranslit} — tap “Edit before accepting” if it needs updating`}
-              </Text>
-            ) : null}
-
-            {patchResult.mode === "edit_required" && !editing ? (
-              <View style={[s.infoBox, { backgroundColor: c.surface2, borderColor: c.hairline }]}>
-                <Text style={{ color: c.text2, fontSize: 13 }}>{patchResult.reason}</Text>
-              </View>
-            ) : null}
-
-            {editing && editDraft ? (
-              <View style={[s.editorBox, { borderColor: c.hairline }]}>
-                <Text style={[s.metaLabel, { color: c.text3 }]}>Formal Hindi (Devanagari)</Text>
-                <TextInput
-                  accessibilityLabel="Formal Hindi Devanagari"
-                  value={editDraft.formalDeva}
-                  onChangeText={(t) => setEditDraft({ ...editDraft, formalDeva: t })}
-                  style={[
-                    s.input,
-                    { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
-                  ]}
-                />
-
-                <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>Transliteration</Text>
-                <TextInput
-                  accessibilityLabel="Formal Hindi transliteration"
-                  value={editDraft.formalTranslit}
-                  onChangeText={(t) => setEditDraft({ ...editDraft, formalTranslit: t })}
-                  style={[
-                    s.input,
-                    { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
-                  ]}
-                />
-
-                {editDraft.isNoun ? (
-                  <>
-                    <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>Gender</Text>
-                    <View style={s.genderRow}>
-                      {GENDER_OPTIONS.map((g) => {
-                        const selected = editDraft.gender === g.value;
-                        return (
-                          <Pressable
-                            key={g.value}
-                            accessibilityRole="button"
-                            accessibilityLabel={`Gender ${g.label}`}
-                            accessibilityState={{ selected }}
-                            onPress={() => setEditDraft({ ...editDraft, gender: g.value })}
-                            style={[
-                              s.genderChip,
-                              {
-                                borderColor: selected ? c.primary : c.fieldBorder,
-                                backgroundColor: selected ? c.primarySoft : c.bg,
-                              },
-                            ]}
-                          >
-                            <Text style={{ color: selected ? c.primary : c.text2, fontSize: 13 }}>
-                              {g.label}
-                            </Text>
-                          </Pressable>
-                        );
-                      })}
-                    </View>
-                  </>
-                ) : null}
-
-                <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>English gloss</Text>
-                <TextInput
-                  accessibilityLabel="English gloss"
-                  value={editDraft.englishGloss}
-                  onChangeText={(t) => setEditDraft({ ...editDraft, englishGloss: t })}
-                  style={[
-                    s.input,
-                    { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
-                  ]}
-                />
-
-                <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>
-                  Example (Devanagari)
-                </Text>
-                <TextInput
-                  accessibilityLabel="Example sentence Devanagari"
-                  value={editDraft.exampleDeva}
-                  onChangeText={(t) => setEditDraft({ ...editDraft, exampleDeva: t })}
-                  style={[
-                    s.input,
-                    { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
-                  ]}
-                />
-
-                <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>
-                  Example transliteration
-                </Text>
-                <TextInput
-                  accessibilityLabel="Example sentence transliteration"
-                  value={editDraft.exampleTranslit}
-                  onChangeText={(t) => setEditDraft({ ...editDraft, exampleTranslit: t })}
-                  style={[
-                    s.input,
-                    { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
-                  ]}
-                />
-
-                <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>
-                  Example (English)
-                </Text>
-                <TextInput
-                  accessibilityLabel="Example sentence English"
-                  value={editDraft.exampleEnglish}
-                  onChangeText={(t) => setEditDraft({ ...editDraft, exampleEnglish: t })}
-                  style={[
-                    s.input,
-                    { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
-                  ]}
-                />
-
-                <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>Usage note</Text>
-                <TextInput
-                  accessibilityLabel="Usage note"
-                  value={editDraft.usageNote}
-                  onChangeText={(t) => setEditDraft({ ...editDraft, usageNote: t })}
-                  style={[
-                    s.input,
-                    { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
-                  ]}
-                />
-
-                {editedLint && !editedLint.ok ? (
-                  <View
-                    style={[
-                      s.notice,
-                      { backgroundColor: c.warnSoft, borderColor: c.danger, marginTop: 8 },
-                    ]}
-                  >
-                    <Text style={{ color: c.danger, fontSize: 12 }}>
-                      {editedLint.errors.map((e) => e.message).join(" · ")}
-                    </Text>
-                  </View>
-                ) : null}
-              </View>
-            ) : null}
-
-            <View style={s.actionRow}>
-              {editing && editedPayload ? (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Save and accept"
-                  disabled={submitting || !editedLint?.ok}
-                  onPress={() => void handleAccept(editedPayload)}
-                  style={[s.primaryBtn, { backgroundColor: editedLint?.ok ? c.primary : c.text3 }]}
-                >
-                  <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>
-                    {submitting ? "Saving…" : "Save & accept"}
+              {currentItem.feedback.fix ? (
+                <View style={s.metaBlock}>
+                  <Text style={[s.metaLabel, { color: c.text3 }]}>Reader suggestion</Text>
+                  <Text style={[s.metaValue, { color: c.text, fontFamily: theme.fonts.regular }]}>
+                    {currentItem.feedback.fix}
                   </Text>
-                </Pressable>
-              ) : patchResult.mode === "one_tap" || patchResult.mode === "one_tap_new_word" ? (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Accept"
-                  disabled={submitting}
-                  onPress={() => void handleAccept()}
-                  style={[s.primaryBtn, { backgroundColor: c.primary }]}
-                >
-                  <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>
-                    {submitting
-                      ? "Accepting…"
-                      : patchResult.mode === "one_tap_new_word"
-                        ? "Accept & queue word"
-                        : "Accept"}
-                  </Text>
-                </Pressable>
-              ) : patchResult.mode === "edit_required" ? (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Edit and accept"
-                  disabled={submitting}
-                  onPress={startEditing}
-                  style={[s.primaryBtn, { backgroundColor: c.primary }]}
-                >
-                  <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>Edit and accept</Text>
-                </Pressable>
+                </View>
               ) : null}
 
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel="Reject"
-                disabled={submitting}
-                onPress={() => void handleReject()}
-                style={[s.rejectBtn, { borderColor: c.danger }]}
-              >
-                <Text style={[s.rejectBtnText, { color: c.danger }]}>Reject</Text>
-              </Pressable>
-            </View>
+              {currentItem.feedback.name ? (
+                <View style={s.metaBlock}>
+                  <Text style={[s.metaLabel, { color: c.text3 }]}>Suggested by</Text>
+                  <Text style={[s.metaValue, { color: c.text2 }]}>{currentItem.feedback.name}</Text>
+                </View>
+              ) : null}
 
-            <View style={s.subActionRow}>
-              {patchResult.mode === "one_tap" && !editing ? (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Edit and accept"
-                  onPress={startEditing}
-                  style={s.textActionBtn}
-                >
-                  <Text style={{ color: c.primary, fontSize: 13, fontWeight: "600" }}>
-                    Edit before accepting
-                  </Text>
-                </Pressable>
-              ) : editing ? (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Cancel edit"
-                  onPress={() => setEditing(false)}
-                  style={s.textActionBtn}
-                >
-                  <Text style={{ color: c.text2, fontSize: 13, fontWeight: "600" }}>
-                    Cancel edit
-                  </Text>
-                </Pressable>
-              ) : (
-                <View />
-              )}
+              {currentItem.feedback.has_email ? (
+                <View style={s.contactRow}>
+                  {contactEmail ? (
+                    <Text style={[s.metaValue, { color: c.text }]}>{`Email: ${contactEmail}`}</Text>
+                  ) : (
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel="Contact sender"
+                      disabled={contactLoading}
+                      onPress={() => void handleContactSender()}
+                      style={[s.linkBtn, { borderColor: c.border }]}
+                    >
+                      <Text style={{ color: c.primary, fontSize: 13, fontWeight: "600" }}>
+                        {contactLoading ? "Loading email…" : "Contact sender"}
+                      </Text>
+                    </Pressable>
+                  )}
+                </View>
+              ) : null}
 
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel="Skip"
-                disabled={submitting || queue.length <= 1}
-                onPress={() => advanceQueue(false)}
-                style={s.textActionBtn}
-              >
-                <Text
-                  style={{
-                    color: queue.length > 1 ? c.text2 : c.text3,
-                    fontSize: 13,
-                    fontWeight: "600",
-                  }}
+              {patchResult.mode === "needs_refresh" ? (
+                <View
+                  style={[
+                    s.notice,
+                    { backgroundColor: c.warnSoft, borderColor: c.warn, marginTop: 12 },
+                  ]}
                 >
-                  Skip ›
+                  <View style={s.f1}>
+                    <Text style={{ color: c.text, fontSize: 13 }}>{patchResult.message}</Text>
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel="Refresh dictionary"
+                      disabled={refreshingSnapshot}
+                      onPress={() => void handleRefreshSnapshot()}
+                      style={[s.secondaryBtn, { borderColor: c.primary, marginTop: 10 }]}
+                    >
+                      <Text style={{ color: c.primary, fontSize: 14, fontWeight: "600" }}>
+                        {refreshingSnapshot ? "Refreshing…" : "Refresh dictionary"}
+                      </Text>
+                    </Pressable>
+                  </View>
+                </View>
+              ) : null}
+
+              {(patchResult.mode === "one_tap" || patchResult.mode === "one_tap_new_word") &&
+              !editing ? (
+                <View
+                  style={[s.diffTable, { borderColor: c.hairline, backgroundColor: c.surface2 }]}
+                >
+                  <Text style={[s.diffHeader, { color: c.text2 }]}>Before / After</Text>
+                  {patchResult.diffs.map((d) => (
+                    <View key={d.path} style={[s.diffRow, { borderTopColor: c.hairline }]}>
+                      <Text style={[s.diffField, { color: c.text3 }]}>{d.field}</Text>
+                      <Text
+                        style={[
+                          s.diffBefore,
+                          { color: c.danger, lineHeight: theme.devanagariLineHeight(15) },
+                        ]}
+                      >
+                        {d.before}
+                      </Text>
+                      <Text
+                        style={[
+                          s.diffAfter,
+                          { color: c.ok, lineHeight: theme.devanagariLineHeight(15) },
+                        ]}
+                      >
+                        {d.after}
+                      </Text>
+                    </View>
+                  ))}
+                </View>
+              ) : null}
+
+              {patchResult.mode === "one_tap" &&
+              patchResult.unchangedTranslit !== null &&
+              !editing ? (
+                <Text style={{ color: c.text2, fontSize: 12 }}>
+                  {`Transliteration (unchanged): ${patchResult.unchangedTranslit} — tap “Edit before accepting” if it needs updating`}
                 </Text>
-              </Pressable>
+              ) : null}
+
+              {patchResult.mode === "edit_required" && !editing ? (
+                <View style={[s.infoBox, { backgroundColor: c.surface2, borderColor: c.hairline }]}>
+                  <Text style={{ color: c.text2, fontSize: 13 }}>{patchResult.reason}</Text>
+                </View>
+              ) : null}
+
+              {editing && editDraft ? (
+                <View style={[s.editorBox, { borderColor: c.hairline }]}>
+                  <Text style={[s.metaLabel, { color: c.text3 }]}>Formal Hindi (Devanagari)</Text>
+                  <TextInput
+                    accessibilityLabel="Formal Hindi Devanagari"
+                    value={editDraft.formalDeva}
+                    onChangeText={(t) => setEditDraft({ ...editDraft, formalDeva: t })}
+                    style={[
+                      s.input,
+                      { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
+                    ]}
+                  />
+
+                  <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>
+                    Transliteration
+                  </Text>
+                  <TextInput
+                    accessibilityLabel="Formal Hindi transliteration"
+                    value={editDraft.formalTranslit}
+                    onChangeText={(t) => setEditDraft({ ...editDraft, formalTranslit: t })}
+                    style={[
+                      s.input,
+                      { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
+                    ]}
+                  />
+
+                  {editDraft.isNoun ? (
+                    <>
+                      <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>Gender</Text>
+                      <View style={s.genderRow}>
+                        {GENDER_OPTIONS.map((g) => {
+                          const selected = editDraft.gender === g.value;
+                          return (
+                            <Pressable
+                              key={g.value}
+                              accessibilityRole="button"
+                              accessibilityLabel={`Gender ${g.label}`}
+                              accessibilityState={{ selected }}
+                              onPress={() => setEditDraft({ ...editDraft, gender: g.value })}
+                              style={[
+                                s.genderChip,
+                                {
+                                  borderColor: selected ? c.primary : c.fieldBorder,
+                                  backgroundColor: selected ? c.primarySoft : c.bg,
+                                },
+                              ]}
+                            >
+                              <Text style={{ color: selected ? c.primary : c.text2, fontSize: 13 }}>
+                                {g.label}
+                              </Text>
+                            </Pressable>
+                          );
+                        })}
+                      </View>
+                    </>
+                  ) : null}
+
+                  <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>English gloss</Text>
+                  <TextInput
+                    accessibilityLabel="English gloss"
+                    value={editDraft.englishGloss}
+                    onChangeText={(t) => setEditDraft({ ...editDraft, englishGloss: t })}
+                    style={[
+                      s.input,
+                      { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
+                    ]}
+                  />
+
+                  <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>
+                    Example (Devanagari)
+                  </Text>
+                  <TextInput
+                    accessibilityLabel="Example sentence Devanagari"
+                    value={editDraft.exampleDeva}
+                    onChangeText={(t) => setEditDraft({ ...editDraft, exampleDeva: t })}
+                    style={[
+                      s.input,
+                      { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
+                    ]}
+                  />
+
+                  <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>
+                    Example transliteration
+                  </Text>
+                  <TextInput
+                    accessibilityLabel="Example sentence transliteration"
+                    value={editDraft.exampleTranslit}
+                    onChangeText={(t) => setEditDraft({ ...editDraft, exampleTranslit: t })}
+                    style={[
+                      s.input,
+                      { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
+                    ]}
+                  />
+
+                  <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>
+                    Example (English)
+                  </Text>
+                  <TextInput
+                    accessibilityLabel="Example sentence English"
+                    value={editDraft.exampleEnglish}
+                    onChangeText={(t) => setEditDraft({ ...editDraft, exampleEnglish: t })}
+                    style={[
+                      s.input,
+                      { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
+                    ]}
+                  />
+
+                  <Text style={[s.metaLabel, { color: c.text3, marginTop: 8 }]}>Usage note</Text>
+                  <TextInput
+                    accessibilityLabel="Usage note"
+                    value={editDraft.usageNote}
+                    onChangeText={(t) => setEditDraft({ ...editDraft, usageNote: t })}
+                    style={[
+                      s.input,
+                      { color: c.text, borderColor: c.fieldBorder, backgroundColor: c.bg },
+                    ]}
+                  />
+
+                  {editedLint && !editedLint.ok ? (
+                    <View
+                      style={[
+                        s.notice,
+                        { backgroundColor: c.warnSoft, borderColor: c.danger, marginTop: 8 },
+                      ]}
+                    >
+                      <Text style={{ color: c.danger, fontSize: 12 }}>
+                        {editedLint.errors.map((e) => e.message).join(" · ")}
+                      </Text>
+                    </View>
+                  ) : null}
+                </View>
+              ) : null}
+
+              <View style={s.actionRow}>
+                {editing && editedPayload ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Save and accept"
+                    disabled={submitting || !editedLint?.ok}
+                    onPress={() => void handleAccept(editedPayload)}
+                    style={[
+                      s.primaryBtn,
+                      { backgroundColor: editedLint?.ok ? c.primary : c.text3 },
+                    ]}
+                  >
+                    <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>
+                      {submitting ? "Saving…" : "Save & accept"}
+                    </Text>
+                  </Pressable>
+                ) : patchResult.mode === "one_tap" || patchResult.mode === "one_tap_new_word" ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Accept"
+                    disabled={submitting}
+                    onPress={() => void handleAccept()}
+                    style={[s.primaryBtn, { backgroundColor: c.primary }]}
+                  >
+                    <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>
+                      {submitting
+                        ? "Accepting…"
+                        : patchResult.mode === "one_tap_new_word"
+                          ? "Accept & queue word"
+                          : "Accept"}
+                    </Text>
+                  </Pressable>
+                ) : patchResult.mode === "edit_required" ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Edit and accept"
+                    disabled={submitting}
+                    onPress={startEditing}
+                    style={[s.primaryBtn, { backgroundColor: c.primary }]}
+                  >
+                    <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>Edit and accept</Text>
+                  </Pressable>
+                ) : null}
+
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel="Reject"
+                  disabled={submitting}
+                  onPress={() => void handleReject()}
+                  style={[s.rejectBtn, { borderColor: c.danger }]}
+                >
+                  <Text style={[s.rejectBtnText, { color: c.danger }]}>Reject</Text>
+                </Pressable>
+              </View>
+
+              <View style={s.subActionRow}>
+                {patchResult.mode === "one_tap" && !editing ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Edit and accept"
+                    onPress={startEditing}
+                    style={s.textActionBtn}
+                  >
+                    <Text style={{ color: c.primary, fontSize: 13, fontWeight: "600" }}>
+                      Edit before accepting
+                    </Text>
+                  </Pressable>
+                ) : editing ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Cancel edit"
+                    onPress={() => setEditing(false)}
+                    style={s.textActionBtn}
+                  >
+                    <Text style={{ color: c.text2, fontSize: 13, fontWeight: "600" }}>
+                      Cancel edit
+                    </Text>
+                  </Pressable>
+                ) : (
+                  <View />
+                )}
+
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel="Skip"
+                  disabled={submitting || queue.length <= 1}
+                  onPress={() => advanceQueue(false)}
+                  style={s.textActionBtn}
+                >
+                  <Text
+                    style={{
+                      color: queue.length > 1 ? c.text2 : c.text3,
+                      fontSize: 13,
+                      fontWeight: "600",
+                    }}
+                  >
+                    Skip ›
+                  </Text>
+                </Pressable>
+              </View>
             </View>
-          </View>
-        </ScrollView>
+          </ScrollView>
+        </KeyboardAvoidingView>
       )}
 
       {toast ? (

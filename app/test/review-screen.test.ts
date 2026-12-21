@@ -85,6 +85,7 @@ vi.mock("react-native", () => {
   };
   return {
     Alert: { alert: vi.fn() },
+    KeyboardAvoidingView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
     Linking: { openSettings: vi.fn(async () => {}), sendIntent: vi.fn(async () => {}) },
     Modal: (p: { visible?: boolean; children?: ReactNode }) =>
       p.visible ? createElement("div", { "data-modal": "true" }, p.children) : null,
