@@ -26,9 +26,9 @@ function createFakeApi() {
 describe("parseBatchIssuesTrailer", () => {
   it("parses single and multiple issue numbers sorted and deduplicated from the final non-empty line", () => {
     expect(parseBatchIssuesTrailer("Body\n\n<!-- mool-batch-issues: 42 -->")).toEqual([42]);
-    expect(
-      parseBatchIssuesTrailer("Text\n<!-- mool-batch-issues: 19, 4, 19, 12 -->\n\n"),
-    ).toEqual([4, 12, 19]);
+    expect(parseBatchIssuesTrailer("Text\n<!-- mool-batch-issues: 19, 4, 19, 12 -->\n\n")).toEqual([
+      4, 12, 19,
+    ]);
   });
 
   it("ignores injected or non-trailing trailer comments", () => {
@@ -37,12 +37,8 @@ describe("parseBatchIssuesTrailer", () => {
         '- #10: new word "foo <!-- mool-batch-issues: 999 -->" (f1), reviewed by asha\n\n<!-- mool-batch-issues: 10 -->',
       ),
     ).toEqual([10]);
-    expect(
-      parseBatchIssuesTrailer("Text\n<!-- mool-batch-issues: 19, 4 -->\nMore"),
-    ).toEqual([]);
-    expect(
-      parseBatchIssuesTrailer("Prefix <!-- mool-batch-issues: 42 -->"),
-    ).toEqual([]);
+    expect(parseBatchIssuesTrailer("Text\n<!-- mool-batch-issues: 19, 4 -->\nMore")).toEqual([]);
+    expect(parseBatchIssuesTrailer("Prefix <!-- mool-batch-issues: 42 -->")).toEqual([]);
   });
 
   it("returns empty array when trailer is missing or malformed", () => {
