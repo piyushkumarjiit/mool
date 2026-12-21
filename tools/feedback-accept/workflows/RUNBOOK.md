@@ -25,7 +25,7 @@ Copy `accept.yml` and `close-redact.yml` into the private `mool-feedback` reposi
 ## Rulesets on `piyushkumarjiit/mool`
 
 1. **Ruleset 1 (`ci-required`, bypass list EMPTY):** Requires `ci.yml` (`make check` + `verify-review-gate`). Mool Bot cannot bypass CI.
-2. **Ruleset 2 (`review-required`, bypass list = Mool Bot App only):** Requires 1 approving review + CODEOWNERS for humans; Mool Bot opens and auto-merges verified feedback PRs (1 entry + optional 1 new `credits.json` key, or `tools/seed/requested-words.txt` only).
+2. **Ruleset 2 (`review-required`, bypass list = Mool Bot App only):** Requires 1 approving review + CODEOWNERS for humans; Mool Bot opens and auto-merges verified feedback PRs (`verify-review-gate` limits them to 1-50 `data/entries/*.json` files and/or `tools/seed/requested-words.txt`, plus optional new `data/credits.json` keys that each match a `reader_feedback` provenance `source_ref` in the PR).
 
 ## Repository Settings on `piyushkumarjiit/mool`
 

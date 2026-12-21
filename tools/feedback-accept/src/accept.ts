@@ -19,7 +19,7 @@ import {
 } from "@mool/schema";
 
 export const DEFAULT_BOT_LOGIN = "mool-bot[bot]";
-const MAX_AGE_MS = 15 * 60_000;
+export const DEFAULT_MAX_AGE_MS = 15 * 60_000;
 const MAX_SKEW_MS = 2 * 60_000;
 const MAX_HEADWORD_LEN = 100;
 const HEADWORD_SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -41,6 +41,7 @@ export interface AcceptInput {
   credits?: unknown;
   requestedWordsText?: string;
   nowMs?: number;
+  maxAgeMs?: number;
 }
 interface AcceptOkBase {
   ok: true;
@@ -113,6 +114,41 @@ function decodeRelayInert(s: string): string {
   return out;
 }
 
+export function checkLabelActor(actor: string, botLogin = DEFAULT_BOT_LOGIN): { ok: true } | Fail {
+  if (actor.toLowerCase() !== botLogin.toLowerCase()) {
+    return fail("actor", `Label actor must be ${botLogin}`);
+  }
+  return { ok: true };
+}
+
+export function isMeaningChange(base: EntryPayload, next: EntryPayload): boolean {
+  if (normalizeNfcString(base.headword) !== normalizeNfcString(next.headword)) return true;
+  if (base.senses.length !== next.senses.length) return true;
+  for (let i = 0; i < base.senses.length; i++) {
+    const s = base.senses[i]!;
+    const t = next.senses[i]!;
+    if (
+      s.sense_id !== t.sense_id ||
+      s.pos !== t.pos ||
+      normalizeNfcString(s.english_gloss).trim() !== normalizeNfcString(t.english_gloss).trim() ||
+      normalizeNfcString(s.formal_hindi.devanagari).trim() !==
+        normalizeNfcString(t.formal_hindi.devanagari).trim() ||
+      s.alt_formal_hindi.length !== t.alt_formal_hindi.length
+    ) {
+      return true;
+    }
+    for (let j = 0; j < s.alt_formal_hindi.length; j++) {
+      if (
+        normalizeNfcString(s.alt_formal_hindi[j]!.devanagari).trim() !==
+        normalizeNfcString(t.alt_formal_hindi[j]!.devanagari).trim()
+      ) {
+        return true;
+      }
+    }
+  }
+  return false;
+}
+
 export function verifyAttestedComment(o: {
   actor: string;
   botLogin?: string | undefined;
@@ -120,10 +156,11 @@ export function verifyAttestedComment(o: {
   comments: IssueComment[];
   secret: string;
   nowMs: number;
+  maxAgeMs?: number | undefined;
 }): { ok: true; value: MoolAcceptAttestedV1 } | Fail {
+  const actorCheck = checkLabelActor(o.actor, o.botLogin);
+  if (!actorCheck.ok) return actorCheck;
   const bot = (o.botLogin ?? DEFAULT_BOT_LOGIN).toLowerCase();
-  if (o.actor.toLowerCase() !== bot)
-    return fail("actor", `Label actor must be ${o.botLogin ?? DEFAULT_BOT_LOGIN}`);
   if (!o.secret) return fail("secret", "Missing RELAY_ATTEST_SECRET");
   const parseJson = (s: string): Record<string, unknown> | null => {
     try {
@@ -152,7 +189,8 @@ export function verifyAttestedComment(o: {
   if (v.value.issue_number !== o.issueNumber)
     return fail("issue_number", "Attestation issue_number mismatch");
   const age = o.nowMs - Date.parse(v.value.attested_at);
-  if (age > MAX_AGE_MS || age < -MAX_SKEW_MS)
+  const maxAgeMs = o.maxAgeMs ?? DEFAULT_MAX_AGE_MS;
+  if (age > maxAgeMs || age < -MAX_SKEW_MS)
     return fail("expired", "Attestation timestamp outside allowed window");
   return { ok: true, value: v.value };
 }
@@ -308,6 +346,7 @@ export function processAccept(input: AcceptInput): AcceptResult {
     comments: input.comments,
     secret: input.attestSecret,
     nowMs,
+    maxAgeMs: input.maxAgeMs,
   });
   if (!ver.ok) return reject(ver);
   const env = ver.value;

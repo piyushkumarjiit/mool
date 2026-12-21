@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import { registerHooks } from "node:module";
+import process from "node:process";
 
 registerHooks({
   resolve(specifier, context, nextResolve) {
@@ -20,5 +21,10 @@ registerHooks({
   },
 });
 
-const { main } = await import("../src/accept.ts");
-main();
+if (process.argv.includes("--batch")) {
+  const { mainBatch } = await import("../src/batch.ts");
+  mainBatch();
+} else {
+  const { main } = await import("../src/accept.ts");
+  main();
+}

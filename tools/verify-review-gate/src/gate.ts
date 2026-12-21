@@ -165,27 +165,57 @@ function checkRegistry(
   }
 }
 
-function checkBotScope(input: GateInput, usesReaderFeedback: boolean, out: GateViolation[]): void {
+const ENTRY_FILE_RE = /^data\/entries\/.+\.json$/;
+const REQUESTED_WORDS_FILE = "tools/seed/requested-words.txt";
+const CREDITS_FILE = "data/credits.json";
+const MAX_BOT_ENTRIES = 50;
+
+function checkBotScope(
+  input: GateInput,
+  usesReaderFeedback: boolean,
+  referencedFeedbackIds: Set<string>,
+  out: GateViolation[],
+): void {
   if (!isBotLogin(input) && !usesReaderFeedback) return;
   const files = input.changedFiles;
-  const hasCredits = files.includes("data/credits.json");
-  const isNewWord = files.length === 1 && files[0] === "tools/seed/requested-words.txt";
-  const isEntry =
-    files.filter((f) => /^data\/entries\/.+\.json$/.test(f)).length === 1 &&
-    files.length === (hasCredits ? 2 : 1);
-  if (!isNewWord && !isEntry) {
+  const hasCredits = files.includes(CREDITS_FILE);
+  const hasRequestedWords = files.includes(REQUESTED_WORDS_FILE);
+  const entryFiles = files.filter((f) => ENTRY_FILE_RE.test(f));
+  const invalidFiles = files.filter(
+    (f) => !ENTRY_FILE_RE.test(f) && f !== CREDITS_FILE && f !== REQUESTED_WORDS_FILE,
+  );
+  if (invalidFiles.length > 0) {
+    out.push({
+      rule: "F2",
+      path: invalidFiles[0]!,
+      message:
+        "Bot/reader_feedback PR may only touch data/entries/*.json (1..50), optional data/credits.json, and optional tools/seed/requested-words.txt",
+    });
+  } else if (entryFiles.length > MAX_BOT_ENTRIES) {
+    out.push({
+      rule: "F2",
+      path: entryFiles[MAX_BOT_ENTRIES] ?? "PR",
+      message: `Bot/reader_feedback PR may touch at most ${MAX_BOT_ENTRIES} entries`,
+    });
+  } else if (entryFiles.length === 0 && !hasRequestedWords) {
     out.push({
       rule: "F2",
       path: files[0] ?? "PR",
       message:
-        "Bot/reader_feedback PR may only touch 1 entry (+ optional credits.json) or requested-words.txt",
+        "Bot/reader_feedback PR must touch at least 1 entry or tools/seed/requested-words.txt",
+    });
+  } else if (hasCredits && entryFiles.length === 0) {
+    out.push({
+      rule: "F2",
+      path: CREDITS_FILE,
+      message: "Bot/reader_feedback PR cannot touch data/credits.json without an entry",
     });
   }
   if (!hasCredits) return;
   if (input.headCredits === undefined) {
     out.push({
       rule: "F2",
-      path: "data/credits.json",
+      path: CREDITS_FILE,
       message: "Bot PR cannot delete credits.json",
     });
     return;
@@ -193,25 +223,31 @@ function checkBotScope(input: GateInput, usesReaderFeedback: boolean, out: GateV
   const bRes = validateCreditsRegistry(input.baseCredits ?? { schema_version: 1, credits: {} });
   const hRes = validateCreditsRegistry(input.headCredits);
   if (!bRes.ok || !hRes.ok) {
-    out.push({ rule: "F1", path: "data/credits.json", message: "Invalid credits.json schema" });
+    out.push({ rule: "F1", path: CREDITS_FILE, message: "Invalid credits.json schema" });
     return;
   }
   const [bMap, hMap] = [bRes.value.credits, hRes.value.credits];
   const mutated = Object.entries(bMap).some(
     ([k, v]) => !(k in hMap) || canonicalJson(hMap[k]) !== canonicalJson(v),
   );
-  if (mutated)
+  if (mutated) {
     out.push({
       rule: "F2",
-      path: "data/credits.json",
+      path: CREDITS_FILE,
       message: "Bot PR cannot edit/delete existing credit key",
     });
-  else if (Object.keys(hMap).filter((k) => !(k in bMap)).length > 1)
+    return;
+  }
+  const unreferenced = Object.keys(hMap).filter(
+    (k) => !(k in bMap) && !referencedFeedbackIds.has(k),
+  );
+  if (unreferenced.length > 0) {
     out.push({
       rule: "F2",
-      path: "data/credits.json",
-      message: "Bot PR may add at most 1 new credit key",
+      path: CREDITS_FILE,
+      message: `Bot PR cannot add unreferenced credit key '${unreferenced[0]}'`,
     });
+  }
 }
 
 function checkActiveAuthor(
@@ -463,6 +499,7 @@ export function verifyReviewGate(input: GateInput): GateResult {
   const claimedDraftKeys = new Set<string>();
   const seenIds = new Set<string>();
   const seenNorms = new Set<string>();
+  const referencedFeedbackIds = new Set<string>();
   let usesReaderFeedback = false;
   for (const [path, rawHead] of Object.entries(input.headEntries)) {
     if (rawHead !== null && typeof rawHead === "object" && "draft_meta" in rawHead) {
@@ -492,8 +529,14 @@ export function verifyReviewGate(input: GateInput): GateResult {
     if (
       head.published_revision.self_approval_basis === "reader_feedback" &&
       (!base || canonicalJson(head.published_revision) !== canonicalJson(base.published_revision))
-    )
+    ) {
       usesReaderFeedback = true;
+      for (const p of head.published_revision.provenance) {
+        if (p.source_type === "reader_feedback") {
+          referencedFeedbackIds.add(p.source_ref);
+        }
+      }
+    }
     checkTransition(path, head, base, experts, input, claimedDraftKeys, out);
     const expectedPath = `data/entries/${head.headword_norm}.json`;
     if (path !== expectedPath)
@@ -505,7 +548,7 @@ export function verifyReviewGate(input: GateInput): GateResult {
       out.push({ rule: "F1", path, message: `Duplicate headword_norm '${head.headword_norm}'` });
     else seenNorms.add(head.headword_norm);
   }
-  checkBotScope(input, usesReaderFeedback, out);
+  checkBotScope(input, usesReaderFeedback, referencedFeedbackIds, out);
 
   return { ok: out.length === 0, violations: out };
 }

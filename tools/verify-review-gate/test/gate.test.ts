@@ -657,4 +657,181 @@ describe("runCli", () => {
       rmSync(dir, { recursive: true, force: true });
     }
   });
+
+  it("allows multi-entry bot batch PRs (1..50 entries + provenance-matched credits + requested-words.txt) and enforces bounds", () => {
+    const bot = "mool-bot[bot]";
+    const makePair = (idx: number) => {
+      const norm = `word-${idx}`;
+      const path = `data/entries/${norm}.json`;
+      const id = `01J00000000000000000000${String(idx).padStart(3, "0")}`;
+      const rev1Id = `01J00000000000000000001${String(idx).padStart(3, "0")}`;
+      const rev2Id = `01J00000000000000000002${String(idx).padStart(3, "0")}`;
+      const base = structuredClone(baseEntry);
+      base.entry_id = id;
+      base.headword = norm;
+      base.headword_norm = norm;
+      const payload = { ...structuredClone(base.published_revision.payload), headword: norm };
+      const sha = computePayloadSha256(payload);
+      base.published_revision = {
+        ...structuredClone(base.published_revision),
+        revision_id: rev1Id,
+        revision_number: 1,
+        parent_revision_id: null,
+        content_sha256: sha,
+        author_type: "ai_seed",
+        author_handle: null,
+        author_model: "m@draft-v3",
+        reviewer_handle: null,
+        reviewed_at: null,
+        self_approval_basis: null,
+        review_status: "ai_draft",
+        provenance: [
+          { source_type: "ai_seed", source_ref: "m@draft-v3", licence_spdx: "CC-BY-SA-4.0" },
+        ],
+        payload,
+      };
+      const head = structuredClone(base);
+      head.revision_history = [
+        { ...structuredClone(base.published_revision), review_status: "superseded" },
+      ];
+      head.published_revision = {
+        ...structuredClone(base.published_revision),
+        revision_id: rev2Id,
+        revision_number: 2,
+        parent_revision_id: rev1Id,
+        content_sha256: sha,
+        author_type: "human",
+        author_handle: null,
+        author_model: null,
+        reviewer_handle: "rev_user",
+        reviewed_at: "2026-12-01T00:00:00Z",
+        self_approval_basis: "reader_feedback",
+        review_status: "approved",
+        provenance: [
+          {
+            source_type: "reader_feedback",
+            source_ref: `feedback:fb_${idx}`,
+            licence_spdx: "CC-BY-SA-4.0",
+          },
+        ],
+      };
+      return { path, base, head, fbId: `feedback:fb_${idx}` };
+    };
+
+    const p1 = makePair(1);
+    const p2 = makePair(2);
+    // Mixed batch PR: 2 entries + provenance-matched credits + requested-words.txt
+    expect(
+      check({
+        baseEntries: { [p1.path]: p1.base, [p2.path]: p2.base },
+        headEntries: { [p1.path]: p1.head, [p2.path]: p2.head },
+        prAuthorLogin: bot,
+        changedFiles: [p1.path, p2.path, "data/credits.json", "tools/seed/requested-words.txt"],
+        baseCredits: { schema_version: 1, credits: {} },
+        headCredits: {
+          schema_version: 1,
+          credits: {
+            [p1.fbId]: { name: "Asha", status: "active" },
+            [p2.fbId]: { name: "Ravi", status: "active" },
+          },
+        },
+      }).ok,
+    ).toBe(true);
+
+    // requested-words.txt alone is allowed
+    expect(
+      check({
+        baseEntries: {},
+        headEntries: {},
+        prAuthorLogin: bot,
+        changedFiles: ["tools/seed/requested-words.txt"],
+      }).ok,
+    ).toBe(true);
+
+    // Unreferenced credit key rejected (F2)
+    expect(
+      hasRule(
+        {
+          baseEntries: { [p1.path]: p1.base },
+          headEntries: { [p1.path]: p1.head },
+          prAuthorLogin: bot,
+          changedFiles: [p1.path, "data/credits.json"],
+          baseCredits: { schema_version: 1, credits: {} },
+          headCredits: {
+            schema_version: 1,
+            credits: { "feedback:unreferenced": { name: "Nobody", status: "active" } },
+          },
+        },
+        "F2",
+      ),
+    ).toBe(true);
+
+    // Existing credit mutation rejected (F2)
+    expect(
+      hasRule(
+        {
+          baseEntries: { [p1.path]: p1.base },
+          headEntries: { [p1.path]: p1.head },
+          prAuthorLogin: bot,
+          changedFiles: [p1.path, "data/credits.json"],
+          baseCredits: {
+            schema_version: 1,
+            credits: { "feedback:existing": { name: "Old", status: "active" } },
+          },
+          headCredits: {
+            schema_version: 1,
+            credits: { "feedback:existing": { name: "Tampered", status: "active" } },
+          },
+        },
+        "F2",
+      ),
+    ).toBe(true);
+
+    // F6 stale parent rejected in multi-entry bot PR
+    const staleP2 = structuredClone(p2.head);
+    staleP2.published_revision.parent_revision_id = "01J00000000000000000000999";
+    expect(
+      hasRule(
+        {
+          baseEntries: { [p1.path]: p1.base, [p2.path]: p2.base },
+          headEntries: { [p1.path]: p1.head, [p2.path]: staleP2 },
+          prAuthorLogin: bot,
+          changedFiles: [p1.path, p2.path],
+        },
+        "F6",
+      ),
+    ).toBe(true);
+
+    // 50 entries allowed, 51 entries rejected (F2)
+    const base50: Record<string, unknown> = {};
+    const head50: Record<string, unknown> = {};
+    const files50: string[] = [];
+    for (let i = 1; i <= 50; i++) {
+      const pair = makePair(i);
+      base50[pair.path] = pair.base;
+      head50[pair.path] = pair.head;
+      files50.push(pair.path);
+    }
+    expect(
+      check({
+        baseEntries: base50,
+        headEntries: head50,
+        prAuthorLogin: bot,
+        changedFiles: files50,
+      }).ok,
+    ).toBe(true);
+
+    const p51 = makePair(51);
+    expect(
+      hasRule(
+        {
+          baseEntries: { ...base50, [p51.path]: p51.base },
+          headEntries: { ...head50, [p51.path]: p51.head },
+          prAuthorLogin: bot,
+          changedFiles: [...files50, p51.path],
+        },
+        "F2",
+      ),
+    ).toBe(true);
+  });
 });
