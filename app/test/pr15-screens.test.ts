@@ -1,6 +1,7 @@
 import { createElement, type ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import fixture from "../assets/snapshot/fixture.json" with { type: "json" };
 import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
 
 const slots: unknown[] = [];
@@ -241,7 +242,9 @@ describe("PR 15 Settings & About", () => {
     pressables.find((p) => p.text.startsWith("Check for updates"))?.onPress?.();
     await flush();
     expect(fetchSpy).toHaveBeenCalledTimes(1);
-    expect(render(createElement(SettingsScreen, { store }))).toContain("Up to date (version 1).");
+    expect(render(createElement(SettingsScreen, { store }))).toContain(
+      `Up to date (version ${fixture.version}).`,
+    );
 
     fetchSpy.mockRejectedValueOnce(new TypeError("Network request failed"));
     pressables.find((p) => p.text.startsWith("Check for updates"))?.onPress?.();

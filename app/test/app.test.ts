@@ -1,6 +1,7 @@
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
+import fixture from "../assets/snapshot/fixture.json" with { type: "json" };
 import { SnapshotProvider, useSnapshot } from "../src/snapshot/SnapshotContext.js";
 import { loadBundledSnapshot, parseSnapshotJsonl } from "../src/snapshot/loader.js";
 import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
@@ -71,7 +72,7 @@ describe("theme tokens (section 8.1)", () => {
 describe("snapshot loader", () => {
   it("hydrates the bundled fixture and returns expected headwords for English and Hindi queries offline", () => {
     const { version, entries, index } = loadBundledSnapshot();
-    expect(version).toBe(1);
+    expect(version).toBe(fixture.version);
     expect(entries.length).toBeGreaterThanOrEqual(2);
     expect(index.size).toBe(entries.length);
 

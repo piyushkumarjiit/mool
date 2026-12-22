@@ -40,7 +40,7 @@ beforeEach(() => {
 let cachedLines: string[] | null = null;
 let cachedHospIdx = -1;
 
-function buildV2Payload(overrideUsageNote = "Updated in v2.") {
+function buildV2Payload(overrideUsageNote = "Updated in v2.", targetVersion = 2) {
   if (!cachedLines) {
     cachedLines = decodeSnapshotFixture(fixture).trim().split("\n");
     cachedHospIdx = cachedLines.findIndex((l) => (JSON.parse(l) as Entry).headword === "hospital");
@@ -58,12 +58,11 @@ function buildV2Payload(overrideUsageNote = "Updated in v2.") {
   const sha = createHash("sha256").update(gz).digest("hex");
   const manifest: SnapshotManifest = {
     schema_version: 1,
-    latest_version: 2,
+    latest_version: targetVersion,
     published_at: "2026-12-11T12:00:00Z",
     entry_count: lines.length,
     snapshot: {
-      jsonl_gz_url:
-        "https://github.com/piyushkumarjiit/mool/releases/download/data-v2/dictionary-v2.jsonl.gz",
+      jsonl_gz_url: `https://github.com/piyushkumarjiit/mool/releases/download/data-v${targetVersion}/dictionary-v${targetVersion}.jsonl.gz`,
       jsonl_gz_sha256: sha,
       jsonl_gz_bytes: gz.byteLength,
     },
@@ -299,13 +298,14 @@ describe("OTA sync (PR 16)", () => {
 
   it("overlapping provider checks run one at a time after hydrating the stored snapshot", async () => {
     const storage = new MemoryStorage();
-    const { gz, manifest } = buildV2Payload();
+    const nextVersion = fixture.version + 1;
+    const { gz, manifest } = buildV2Payload("Updated in next.", nextVersion);
     const seed = vi.fn(async (url: string | URL | Request) =>
       String(url) === DEFAULT_MANIFEST_URL
         ? jsonRes(manifest, 200, '"etag-v2"')
         : new Response(gz, { status: 200 }),
     ) as unknown as typeof fetch;
-    await checkForSnapshotUpdate({ storage, fetchFn: seed, currentVersion: 1 });
+    await checkForSnapshotUpdate({ storage, fetchFn: seed, currentVersion: fixture.version });
     await storage.removeItem("mool:snapshot:lastCheckAt:v1");
 
     const fetchFn = vi.fn(async (url: string | URL | Request, init?: RequestInit) => {
@@ -325,8 +325,8 @@ describe("OTA sync (PR 16)", () => {
     );
 
     const [due, forced] = await Promise.all([ctx!.checkForUpdatesIfDue(), ctx!.checkForUpdates()]);
-    expect(due).toEqual({ status: "up-to-date", version: 2, notModified: true });
-    expect(forced).toEqual({ status: "up-to-date", version: 2, notModified: true });
+    expect(due).toEqual({ status: "up-to-date", version: nextVersion, notModified: true });
+    expect(forced).toEqual({ status: "up-to-date", version: nextVersion, notModified: true });
     expect(fetchFn).toHaveBeenCalledTimes(2);
     expect(fetchFn).not.toHaveBeenCalledWith(manifest.snapshot.jsonl_gz_url, expect.anything());
   });
