@@ -146,9 +146,12 @@ describe("snapshot fast-path", () => {
 
   it("does not parse or index a stored snapshot that is not newer than minVersion", async () => {
     const firstLine = `${decodeSnapshotFixture(fixture).trim().split("\n")[0]}\n`;
-    files.set(ACTIVE_FILE, JSON.stringify({ version: 1, jsonl: firstLine, entryCount: 1 }));
+    files.set(
+      ACTIVE_FILE,
+      JSON.stringify({ version: fixture.version, jsonl: firstLine, entryCount: 1 }),
+    );
 
-    const res = await loadStoredSnapshot({ minVersion: 1 });
+    const res = await loadStoredSnapshot({ minVersion: fixture.version });
     expect(res).toBeNull();
     expect(spies.validateEntryCalls).toBe(0);
     expect(spies.createSearchIndexCalls).toBe(0);
@@ -167,7 +170,7 @@ describe("snapshot fast-path", () => {
     );
     const indexCallsBeforeSync = spies.createSearchIndexCalls;
     const syncRes = await ctx!.checkForUpdatesIfDue();
-    expect(syncRes).toEqual({ status: "up-to-date", version: 1, notModified: true });
+    expect(syncRes).toEqual({ status: "up-to-date", version: fixture.version, notModified: true });
     expect(spies.createSearchIndexCalls).toBe(indexCallsBeforeSync);
   });
 });
