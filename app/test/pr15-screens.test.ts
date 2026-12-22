@@ -24,16 +24,25 @@ vi.mock("react", async (importOriginal) => {
   };
 });
 
-const { pushMock, backMock, openSettingsMock, sendIntentMock, platform, voicesMock, alertMock } =
-  vi.hoisted(() => ({
-    pushMock: vi.fn(),
-    backMock: vi.fn(),
-    openSettingsMock: vi.fn(async () => {}),
-    sendIntentMock: vi.fn<(action: string) => Promise<void>>(async () => {}),
-    platform: { OS: "android" as "android" | "ios" },
-    voicesMock: vi.fn(async () => [{ identifier: "hi", name: "Lekha", language: "hi-IN" }]),
-    alertMock: vi.fn(),
-  }));
+const {
+  pushMock,
+  backMock,
+  openSettingsMock,
+  openUrlMock,
+  sendIntentMock,
+  platform,
+  voicesMock,
+  alertMock,
+} = vi.hoisted(() => ({
+  pushMock: vi.fn(),
+  backMock: vi.fn(),
+  openSettingsMock: vi.fn(async () => {}),
+  openUrlMock: vi.fn(async () => true),
+  sendIntentMock: vi.fn<(action: string) => Promise<void>>(async () => {}),
+  platform: { OS: "android" as "android" | "ios" },
+  voicesMock: vi.fn(async () => [{ identifier: "hi", name: "Lekha", language: "hi-IN" }]),
+  alertMock: vi.fn(),
+}));
 const pressables: Array<{ label: string; text: string; onPress?: (() => void) | undefined }> = [];
 const inputs: Array<{
   label: string;
@@ -54,7 +63,7 @@ vi.mock("@react-native-async-storage/async-storage", () => ({
 vi.mock("expo-file-system", () => import("./fakeFileSystem.js"));
 vi.mock("react-native", () => ({
   Alert: { alert: alertMock },
-  Linking: { openSettings: openSettingsMock, sendIntent: sendIntentMock },
+  Linking: { openSettings: openSettingsMock, openURL: openUrlMock, sendIntent: sendIntentMock },
   Platform: platform,
   StyleSheet: { create: <T>(x: T) => x },
   useColorScheme: () => "light",
@@ -118,6 +127,7 @@ describe("PR 15 Settings & About", () => {
     voicesMock.mockResolvedValue([{ identifier: "hi", name: "Lekha", language: "hi-IN" }]);
     platform.OS = "android";
     openSettingsMock.mockClear();
+    openUrlMock.mockClear();
     sendIntentMock.mockReset();
     sendIntentMock.mockResolvedValue(undefined);
   });
@@ -272,5 +282,18 @@ describe("PR 15 Settings & About", () => {
     pressables.find((p) => p.text.startsWith("About Mool"))?.onPress?.();
     const recollapsed = render(createElement(SettingsScreen, { store }));
     expect(recollapsed).not.toContain("Commission for Scientific and Technical Terminology");
+  });
+
+  it("displays dynamic app version, opens Privacy policy URL, and omits Fill from my phone", () => {
+    const store = createLocalStore(new MemoryStorage());
+    const html = render(createElement(SettingsScreen, { store }));
+    expect(html).toContain("v0.1.0 · open source");
+    expect(html).not.toContain("Fill from my phone");
+    expect(html).toContain("Privacy policy");
+
+    pressables.find((p) => p.text.startsWith("Privacy policy"))?.onPress?.();
+    expect(openUrlMock).toHaveBeenCalledWith(
+      "https://github.com/piyushkumarjiit/mool/blob/main/PRIVACY.md",
+    );
   });
 });

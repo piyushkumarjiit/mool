@@ -400,4 +400,16 @@ describe("Word page (PR 14)", () => {
     expect(s2Html).toContain("FORMAL HINDI");
     expect(s2Html).not.toContain("CSTT STANDARD");
   });
+
+  it("resets senseIdx to 0 when navigating from a multi-sense entry on sense 2 to another entry", () => {
+    const store = createLocalStore(new MemoryStorage());
+    extraMultiSense = true;
+    render(createElement(WordScreen, { entryId: ID_MULTI, store }));
+    press("Sense 2: verb");
+    expect(render(createElement(WordScreen, { entryId: ID_MULTI, store }))).toContain("भरोसा करना");
+    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    const nextHtml = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    expect(nextHtml).toContain("Suggest a fix for hospital, sense 1");
+    expect(nextHtml).not.toContain("Suggest a fix for hospital, sense 2");
+  });
 });

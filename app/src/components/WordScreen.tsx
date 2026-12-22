@@ -61,6 +61,11 @@ export function WordScreen({
   );
   const senses = entry ? sortSenses(entry) : [];
   const [senseIdx, setSenseIdx] = useState(0);
+  const [prevEntryId, setPrevEntryId] = useState(entry?.entry_id);
+  if (prevEntryId !== entry?.entry_id) {
+    setPrevEntryId(entry?.entry_id);
+    setSenseIdx(0);
+  }
   const [saved, setSaved] = useState(false);
   const [showTip, setShowTip] = useState(false);
   const [ttsAvailable, setTtsAvailable] = useState(false);
