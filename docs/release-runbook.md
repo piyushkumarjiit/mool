@@ -31,6 +31,18 @@ eas build --profile preview --platform android
 - Install on a test device with `adb install -r <path-to-apk>` and verify first launch works 100% offline with all bundled words searchable.
 - Every subsequent APK update must be signed with the same release keystore so Android allows in-place upgrades.
 
+### Google Play closed test & production (`.aab`)
+
+`app/eas.json` configures the `production` profile with `android.buildType: "app-bundle"`:
+
+```bash
+cd app
+eas build --profile production --platform android
+eas submit --platform android
+```
+
+Upload the resulting `.aab` to Google Play Console (closed test track first if the Play account requires the 14-day / 12-tester closed-test gate, then production).
+
 ## 3. iOS TestFlight (`$99/yr` Apple Developer Program)
 
 `app/app.json` sets `ios.bundleIdentifier: "org.mool.dictionary"`, `ios.buildNumber`, and `ios.infoPlist.ITSAppUsesNonExemptEncryption: false` (Mool uses only standard HTTPS/TLS and OS secure storage).
@@ -41,7 +53,7 @@ eas build --profile production --platform ios
 eas submit --platform ios
 ```
 
-Increment `ios.buildNumber` and `android.versionCode` in `app/app.json` for each new store build.
+Increment `ios.buildNumber` and `android.versionCode` in `app/app.json` for each new store build. When bumping the user-facing version, change `expo.version` in `app/app.json` and `version` in `app/package.json` together: Settings displays the `app/package.json` version. Before each App Store submission, verify that the built iOS archive's `PrivacyInfo.xcprivacy` covers Apple Required Reason APIs for current dependencies (such as `@react-native-async-storage/async-storage` for `UserDefaults` and `expo-file-system` / `react-native` for file timestamps, whether bundled by those dependencies or declared via `ios.privacyManifests` in `app/app.json`) as well as any newly added native dependencies.
 
 ## 4. Store privacy labels (must match `PRIVACY.md`)
 

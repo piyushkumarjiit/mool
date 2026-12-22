@@ -1,6 +1,6 @@
 import { useFocusEffect, useRouter } from "expo-router";
 import * as Speech from "expo-speech";
-import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useState, type ReactNode } from "react";
 import {
   Alert,
   Linking,
@@ -13,6 +13,7 @@ import {
   TextInput,
   View,
 } from "react-native";
+import appPkg from "../../package.json";
 import {
   loadReviewerSession,
   signOutReviewer,
@@ -30,6 +31,8 @@ import {
 import { usePreferences } from "../theme/PreferencesContext";
 import type { MoolTheme, ThemePreference } from "../theme/tokens";
 import { ReviewerSignInModal } from "./ReviewerSignInModal";
+
+const PRIVACY_POLICY_URL = "https://github.com/piyushkumarjiit/mool/blob/main/PRIVACY.md";
 
 const THEME_OPTIONS: readonly { value: ThemePreference; label: string }[] = [
   { value: "system", label: "System" },
@@ -104,7 +107,6 @@ export function SettingsScreen({
   const [reviewerSession, setReviewerSession] = useState<ReviewerSession | null>(null);
   const [signInOpen, setSignInOpen] = useState(false);
   const [accessEndedNotice, setAccessEndedNotice] = useState(false);
-  const nameRef = useRef<{ focus: () => void } | null>(null);
 
   useFocusEffect(
     useCallback(() => {
@@ -208,7 +210,7 @@ export function SettingsScreen({
           Settings
         </Text>
       </View>
-      <ScrollView contentContainerStyle={s.content}>
+      <ScrollView contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
         <Text style={[s.sec, { color: c.text2 }]}>Appearance</Text>
         <View
           accessibilityLabel="Theme"
@@ -328,9 +330,6 @@ export function SettingsScreen({
           <View style={s.field}>
             <Text style={[s.rt, { color: c.text }]}>Name</Text>
             <TextInput
-              ref={(r) => {
-                nameRef.current = r;
-              }}
               value={name}
               onChangeText={(v) => updateProfile(v, email)}
               placeholder="Shown as credit if a change is accepted"
@@ -358,13 +357,6 @@ export function SettingsScreen({
               style={[s.input, { color: c.text, borderColor: c.fieldBorder }]}
             />
           </View>
-          <Row
-            c={c}
-            top
-            tone="primary"
-            title="Fill from my phone"
-            onPress={() => nameRef.current?.focus()}
-          />
           {(name.length > 0 || email.length > 0) && (
             <Row
               c={c}
@@ -449,7 +441,7 @@ export function SettingsScreen({
           <Row
             c={c}
             title="About Mool & attribution"
-            sub="v0.1 · open source"
+            sub={`v${appPkg.version} · open source`}
             onPress={() => setAboutOpen((open) => !open)}
             accessibilityState={{ expanded: aboutOpen }}
             end={<Text style={{ color: c.text3, fontSize: 18 }}>{aboutOpen ? "⌄" : "›"}</Text>}
@@ -472,6 +464,14 @@ export function SettingsScreen({
             </View>
           )}
           <Row c={c} top title="Licences" sub="CC BY-SA 4.0 · Apache-2.0" />
+          <Row
+            c={c}
+            top
+            title="Privacy policy"
+            sub="How Mool handles your data"
+            end={chevron}
+            onPress={() => void Linking.openURL(PRIVACY_POLICY_URL).catch(() => {})}
+          />
           {!reviewerSession ? (
             <Row
               c={c}

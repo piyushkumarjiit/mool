@@ -2,7 +2,7 @@ import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { useEffect, useState } from "react";
-import { ActivityIndicator, AppState, View } from "react-native";
+import { ActivityIndicator, AppState, useColorScheme, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import boldFont from "../../assets/fonts/NotoSansDevanagari-Bold.ttf";
 import regularFont from "../../assets/fonts/NotoSansDevanagari-Regular.ttf";
@@ -11,7 +11,7 @@ import { flushFeedbackQueue } from "../feedback/feedbackApi";
 import { SnapshotProvider, useSnapshot } from "../snapshot/SnapshotContext";
 import { preloadBundledSnapshot } from "../snapshot/loader";
 import { PreferencesProvider, usePreferences } from "../theme/PreferencesContext";
-import { FONT_FAMILIES } from "../theme/tokens";
+import { DARK_COLORS, FONT_FAMILIES, LIGHT_COLORS } from "../theme/tokens";
 
 function RootStack() {
   const { theme, hydrated } = usePreferences();
@@ -50,6 +50,9 @@ function RootStack() {
 }
 
 export default function RootLayout() {
+  const colorScheme = useColorScheme();
+  const loadingBg = colorScheme === "dark" ? DARK_COLORS.bg : LIGHT_COLORS.bg;
+  const indicatorColor = colorScheme === "dark" ? DARK_COLORS.primary : LIGHT_COLORS.primary;
   const [fontsLoaded, fontError] = useFonts({
     [FONT_FAMILIES.regular]: regularFont,
     [FONT_FAMILIES.semiBold]: semiBoldFont,
@@ -70,9 +73,14 @@ export default function RootLayout() {
     return (
       <View
         accessibilityLabel="Loading dictionary"
-        style={{ flex: 1, alignItems: "center", justifyContent: "center" }}
+        style={{
+          flex: 1,
+          alignItems: "center",
+          justifyContent: "center",
+          backgroundColor: loadingBg,
+        }}
       >
-        <ActivityIndicator size="large" />
+        <ActivityIndicator size="large" color={indicatorColor} />
       </View>
     );
   }
