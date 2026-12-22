@@ -53,7 +53,7 @@ eas build --profile production --platform ios
 eas submit --platform ios
 ```
 
-Increment `ios.buildNumber` and `android.versionCode` in `app/app.json` for each new store build. Before each App Store submission, verify that the built iOS archive's `PrivacyInfo.xcprivacy` covers Apple Required Reason APIs for current dependencies (such as `@react-native-async-storage/async-storage` for `UserDefaults` and `expo-file-system` / `react-native` for file timestamps, whether bundled by those dependencies or declared via `ios.privacyManifests` in `app/app.json`) as well as any newly added native dependencies.
+Increment `ios.buildNumber` and `android.versionCode` in `app/app.json` for each new store build. When bumping the user-facing version, change `expo.version` in `app/app.json` and `version` in `app/package.json` together: Settings displays the `app/package.json` version. Before each App Store submission, verify that the built iOS archive's `PrivacyInfo.xcprivacy` covers Apple Required Reason APIs for current dependencies (such as `@react-native-async-storage/async-storage` for `UserDefaults` and `expo-file-system` / `react-native` for file timestamps, whether bundled by those dependencies or declared via `ios.privacyManifests` in `app/app.json`) as well as any newly added native dependencies.
 
 ## 4. Store privacy labels (must match `PRIVACY.md`)
 
