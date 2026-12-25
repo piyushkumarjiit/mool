@@ -647,4 +647,54 @@ describe("PR 20a UI screens", () => {
       "https://github.com/piyushkumarjiit/mool/actions/workflows/add-reviewer.yml",
     );
   });
+
+  it("SettingsScreen asks for confirmation before signing out (admin vs reviewer copy)", async () => {
+    for (const session of [ADMIN_SESSION, REVIEWER_SESSION]) {
+      resetFakeSecureStore();
+      alertMock.mockClear();
+      resetHooks();
+      await saveReviewerSession(session);
+      const fetchFn = vi.fn(async (input: URL | RequestInfo) => {
+        const url = typeof input === "string" ? input : String(input);
+        if (url.endsWith("/v1/auth/me")) return jsonRes(session, 200);
+        return jsonRes({ ok: true }, 200);
+      }) as unknown as typeof fetch;
+
+      renderSettings(fetchFn);
+      await flush();
+      renderSettings(fetchFn);
+
+      pressables.find((p) => p.text.includes("Sign out of reviewing"))?.onPress?.();
+
+      expect(alertMock).toHaveBeenCalledTimes(1);
+      const [title, message, buttons] = alertMock.mock.calls[0] as [
+        string,
+        string,
+        Array<{ text: string; style?: string; onPress?: () => void }>,
+      ];
+      expect(title).toBe("Sign out of reviewing?");
+      if (session.role === "admin") {
+        expect(message).toContain("admin token");
+      } else {
+        expect(message).toContain("invite code");
+      }
+      expect(
+        (fetchFn as unknown as ReturnType<typeof vi.fn>).mock.calls.some(([u]) =>
+          String(u).endsWith("/v1/auth/logout"),
+        ),
+      ).toBe(false);
+
+      const confirmBtn = buttons.find((b) => b.style === "destructive" && b.text === "Sign out");
+      expect(confirmBtn).toBeDefined();
+      confirmBtn?.onPress?.();
+      await flush();
+
+      expect(
+        (fetchFn as unknown as ReturnType<typeof vi.fn>).mock.calls.some(([u]) =>
+          String(u).endsWith("/v1/auth/logout"),
+        ),
+      ).toBe(true);
+      expect(await loadReviewerSession()).toBeNull();
+    }
+  });
 });
