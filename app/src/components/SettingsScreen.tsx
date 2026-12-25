@@ -15,6 +15,7 @@ import {
 } from "react-native";
 import appPkg from "../../package.json";
 import {
+  consumeAccessEndedNoticePending,
   loadReviewerSession,
   signOutReviewer,
   verifyReviewerSession,
@@ -111,6 +112,9 @@ export function SettingsScreen({
   useFocusEffect(
     useCallback(() => {
       let active = true;
+      if (consumeAccessEndedNoticePending()) {
+        setAccessEndedNotice(true);
+      }
       void loadReviewerSession().then((cached) => {
         if (active && cached) setReviewerSession(cached);
       });
@@ -429,7 +433,20 @@ export function SettingsScreen({
                 tone="danger"
                 title="Sign out of reviewing"
                 onPress={() => {
-                  void signOutReviewer(relayOpts).then(() => setReviewerSession(null));
+                  const msg =
+                    reviewerSession.role === "admin"
+                      ? "This revokes this device’s admin token. If this is your only enrolled admin device, you will need a new bootstrap secret or CLI recovery to sign back in."
+                      : "This revokes reviewing access on this phone. You will need a new invite code to sign back in.";
+                  Alert.alert("Sign out of reviewing?", msg, [
+                    { text: "Cancel", style: "cancel" },
+                    {
+                      text: "Sign out",
+                      style: "destructive",
+                      onPress: () => {
+                        void signOutReviewer(relayOpts).then(() => setReviewerSession(null));
+                      },
+                    },
+                  ]);
                 }}
               />
             </View>

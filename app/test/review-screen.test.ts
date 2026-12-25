@@ -1028,4 +1028,107 @@ describe("ReviewScreen & SettingsScreen (PR 20b)", () => {
     expect(html).toContain("load the review queue");
     expect(html).not.toContain("All caught up");
   });
+
+  it("shows access-ended notice in SettingsScreen after ReviewScreen bounces back on 401/403 and clears once", async () => {
+    await saveReviewerSession(TEST_SESSION);
+    const fetch401 = vi.fn(
+      async () => new Response(JSON.stringify({ error: "Unauthorized" }), { status: 401 }),
+    );
+    renderReview({
+      initialSession: TEST_SESSION,
+      relayOpts: { relayUrl: "https://relay.test", fetchFn: fetch401 },
+    });
+    await flush();
+    expect(backMock).toHaveBeenCalled();
+    expect(getFakeSecureStoreSnapshot()[REVIEWER_SESSION_KEY]).toBeUndefined();
+
+    resetHooks();
+    const html1 = renderSettings();
+    await flush();
+    const html1After = renderSettings();
+    expect(html1 + html1After).toContain("Reviewer access has ended.");
+
+    resetHooks();
+    const html2 = renderSettings();
+    await flush();
+    const html2After = renderSettings();
+    expect(html2 + html2After).not.toContain("Reviewer access has ended.");
+  });
+
+  it("edit_required card renders target sense context before tapping Edit", async () => {
+    const fetchFn = vi.fn(async (input: URL | RequestInfo) => {
+      const url = typeof input === "string" ? input : String(input);
+      if (url.endsWith("/v1/review/queue")) {
+        return new Response(
+          JSON.stringify({
+            items: [
+              {
+                issue_number: 11,
+                created_at: "2026-12-15T00:00:00Z",
+                feedback: sampleFeedback({
+                  reason: "better_word",
+                  fix: "ग्रंथ",
+                }),
+              },
+            ],
+          }),
+          { status: 200 },
+        );
+      }
+      return new Response(JSON.stringify({ ok: true }), { status: 200 });
+    });
+    const props = {
+      initialSession: TEST_SESSION,
+      relayOpts: { relayUrl: "https://relay.test", fetchFn },
+    };
+    renderReview(props);
+    await flush();
+    const html = renderReview(props);
+    expect(html).toContain("s1 · noun");
+    expect(html).toContain("a bound volume");
+    expect(html).toContain("पुस्तका");
+  });
+
+  it("disables Save and accept when unchanged and shows non-blocking lint warnings when changed", async () => {
+    const fetchFn = vi.fn(async (input: URL | RequestInfo) => {
+      const url = typeof input === "string" ? input : String(input);
+      if (url.endsWith("/v1/review/queue")) {
+        return new Response(
+          JSON.stringify({
+            items: [
+              {
+                issue_number: 12,
+                created_at: "2026-12-15T00:00:00Z",
+                feedback: sampleFeedback({
+                  reason: "better_word",
+                  fix: "ग्रंथ",
+                }),
+              },
+            ],
+          }),
+          { status: 200 },
+        );
+      }
+      return new Response(JSON.stringify({ ok: true }), { status: 200 });
+    });
+    const props = {
+      initialSession: TEST_SESSION,
+      relayOpts: { relayUrl: "https://relay.test", fetchFn },
+    };
+    renderReview(props);
+    await flush();
+    renderReview(props);
+
+    pressables.find((p) => p.label === "Edit and accept")?.onPress?.();
+    const unchangedHtml = renderReview(props);
+    expect(unchangedHtml).toContain("Make a change to enable Save");
+    expect(pressables.find((p) => p.label === "Save and accept")?.disabled).toBe(true);
+
+    // Change formal Devanagari to a valid word that does not appear in the example sentence,
+    // triggering a non-blocking stem-check warning while enabling Save & accept.
+    textInputs.find((t) => t.label === "Formal Hindi Devanagari")?.onChangeText?.("पुस्तक");
+    const changedHtml = renderReview(props);
+    expect(changedHtml).toContain("Example does not contain formal stem");
+    expect(pressables.find((p) => p.label === "Save and accept")?.disabled).toBe(false);
+  });
 });

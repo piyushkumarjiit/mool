@@ -1,5 +1,10 @@
 import type { MoolAcceptV1 } from "@mool/schema";
-import { clearReviewerSession, DEFAULT_RELAY_URL, type RelayClientOptions } from "./reviewerAuth";
+import {
+  clearReviewerSession,
+  DEFAULT_RELAY_URL,
+  markAccessEndedNoticePending,
+  type RelayClientOptions,
+} from "./reviewerAuth";
 
 export type FeedbackReason =
   "wrong_word" | "spelling" | "gender" | "example" | "better_word" | "new_word" | "other";
@@ -133,6 +138,7 @@ export async function fetchReviewQueue(
 
   if (res.status === 401 || res.status === 403) {
     await clearReviewerSession();
+    markAccessEndedNoticePending();
     return { ok: false, kind: "revoked", message: REVOKED_MSG };
   }
   if (res.status === 429) {
@@ -175,6 +181,7 @@ export async function submitReviewAccept(
 
   if (res.status === 401 || res.status === 403) {
     await clearReviewerSession();
+    markAccessEndedNoticePending();
     return { ok: false, kind: "revoked", message: REVOKED_MSG };
   }
   if (res.status === 409) {
@@ -231,6 +238,7 @@ export async function submitReviewReject(
 
   if (res.status === 401 || res.status === 403) {
     await clearReviewerSession();
+    markAccessEndedNoticePending();
     return { ok: false, kind: "revoked", message: REVOKED_MSG };
   }
   if (res.status === 409) {
@@ -274,6 +282,7 @@ export async function fetchFeedbackContact(
 
   if (res.status === 401 || res.status === 403) {
     await clearReviewerSession();
+    markAccessEndedNoticePending();
     return { ok: false, kind: "revoked", message: REVOKED_MSG };
   }
   if (res.status === 404) {

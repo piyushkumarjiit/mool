@@ -173,6 +173,20 @@ export async function clearReviewerSession(): Promise<void> {
   await SecureStore.deleteItemAsync(REVIEWER_SESSION_KEY);
 }
 
+let accessEndedNoticePending = false;
+
+/** Flag that a 401/403 ended reviewer access so Settings can surface the notice after navigation. */
+export function markAccessEndedNoticePending(): void {
+  accessEndedNoticePending = true;
+}
+
+/** Read and clear the pending access-ended notice flag. */
+export function consumeAccessEndedNoticePending(): boolean {
+  const pending = accessEndedNoticePending;
+  accessEndedNoticePending = false;
+  return pending;
+}
+
 async function safeJson(res: Response): Promise<Record<string, unknown> | null> {
   try {
     const data: unknown = await res.json();

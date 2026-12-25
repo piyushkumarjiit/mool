@@ -1,5 +1,6 @@
 import { lintPayload } from "@mool/lint";
 import {
+  computePayloadSha256,
   normalizeNfc,
   normalizeNfcString,
   type Entry,
@@ -361,6 +362,17 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
       : null;
 
   const editedLint = editedPayload ? lintPayload(editedPayload) : null;
+  const baseForEdit =
+    patchResult && (patchResult.mode === "one_tap" || patchResult.mode === "edit_required")
+      ? patchResult.mode === "one_tap"
+        ? (currentEntry?.published_revision.payload ?? null)
+        : patchResult.basePayload
+      : null;
+  const hasEditChanges = Boolean(
+    editedPayload &&
+    baseForEdit &&
+    computePayloadSha256(editedPayload) !== computePayloadSha256(baseForEdit),
+  );
 
   return (
     <View style={[s.screen, { backgroundColor: c.bg }]}>
@@ -549,7 +561,18 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
 
               {patchResult.mode === "edit_required" && !editing ? (
                 <View style={[s.infoBox, { backgroundColor: c.surface2, borderColor: c.hairline }]}>
-                  <Text style={{ color: c.text2, fontSize: 13 }}>{patchResult.reason}</Text>
+                  <Text style={{ color: c.text3, fontSize: 11, fontWeight: "600" }}>
+                    {`${patchResult.sense.sense_id} · ${patchResult.sense.pos}`}
+                  </Text>
+                  <Text style={{ color: c.text, fontSize: 14, marginTop: 2 }}>
+                    {patchResult.sense.english_gloss}
+                  </Text>
+                  <Text style={{ color: c.text2, fontSize: 13, marginTop: 2 }}>
+                    {`${patchResult.sense.formal_hindi.devanagari} (${patchResult.sense.formal_hindi.transliteration_simple}${patchResult.sense.formal_hindi.gender ? ` · ${patchResult.sense.formal_hindi.gender}` : ""})`}
+                  </Text>
+                  <Text style={{ color: c.text2, fontSize: 13, marginTop: 6 }}>
+                    {patchResult.reason}
+                  </Text>
                 </View>
               ) : null}
 
@@ -683,6 +706,25 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
                       </Text>
                     </View>
                   ) : null}
+
+                  {editedLint?.ok && editedLint.warnings.length > 0 ? (
+                    <View
+                      style={[
+                        s.notice,
+                        { backgroundColor: c.warnSoft, borderColor: c.warn, marginTop: 8 },
+                      ]}
+                    >
+                      <Text style={{ color: c.text2, fontSize: 12 }}>
+                        {editedLint.warnings.map((w) => w.message).join(" · ")}
+                      </Text>
+                    </View>
+                  ) : null}
+
+                  {editedLint?.ok && !hasEditChanges ? (
+                    <Text style={{ color: c.text2, fontSize: 12, marginTop: 8 }}>
+                      Make a change to enable Save &amp; accept.
+                    </Text>
+                  ) : null}
                 </View>
               ) : null}
 
@@ -691,11 +733,13 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
                   <Pressable
                     accessibilityRole="button"
                     accessibilityLabel="Save and accept"
-                    disabled={submitting || !editedLint?.ok}
+                    disabled={submitting || !editedLint?.ok || !hasEditChanges}
                     onPress={() => void handleAccept(editedPayload)}
                     style={[
                       s.primaryBtn,
-                      { backgroundColor: editedLint?.ok ? c.primary : c.text3 },
+                      {
+                        backgroundColor: editedLint?.ok && hasEditChanges ? c.primary : c.text3,
+                      },
                     ]}
                   >
                     <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>
