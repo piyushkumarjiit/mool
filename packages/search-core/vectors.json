@@ -124,6 +124,13 @@
     { "name": "nfc_variant_nfc_query", "query": "\u0958लम", "expected": ["pen"] },
     { "name": "empty_query", "query": "", "expected": [] },
     { "name": "whitespace_query", "query": "   \t\n ", "expected": [] },
-    { "name": "no_result", "query": "zzzzqqqq", "expected": [] }
+    { "name": "no_result", "query": "zzzzqqqq", "expected": [] },
+    { "name": "hindi_nukta_left_out", "query": "कलम", "expected": ["pen"] },
+    { "name": "hindi_plural_oblique", "query": "अस्पतालों", "expected": ["hospital"] },
+    { "name": "hindi_verb_form", "query": "चलता", "expected": ["walk"] },
+    { "name": "hindi_first_letters", "query": "चिकि", "expected": ["hospital"] },
+    { "name": "hindi_roman_short_vowel", "query": "aspatal", "expected": ["hospital"] },
+    { "name": "hindi_unknown_word", "query": "छिपकली", "expected": [] },
+    { "name": "hindi_no_english_typo_guess", "query": "अब", "expected": [] }
   ]
 }
