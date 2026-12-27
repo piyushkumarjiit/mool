@@ -50,9 +50,7 @@ const toRomanKey = (s: string): string => foldRoman(normalizeQuery(s));
 
 /** Words too common inside Hindi phrases to say which phrase was meant. */
 const PHRASE_STOP = new Set([
-  ..."करना होना देना लेना का की के को से में पर ने है हुआ रूप वाला ही भी"
-    .split(" ")
-    .map(toDevanagariKey),
+  ..."करना होना देना लेना का की के को से में पर ने है हुआ रूप वाला ही भी".split(" ").map(toDevanagariKey),
   ..."karna hona dena lena ka ki ke ko se men me par ne hai hua rup vala hi bhi"
     .split(" ")
     .map(toRomanKey),
