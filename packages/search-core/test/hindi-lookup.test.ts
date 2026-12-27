@@ -150,6 +150,7 @@ describe("Hindi to English lookup", () => {
     ]);
     expect(phrases.search("मन की")).toEqual([]);
     expect(phrases.search("kuch bhi")).toEqual([]);
+    expect(phrases.search("bhi")).toEqual([]);
   });
   it("folds Roman keys separately from Devanagari keys for shared strings", () => {
     const loan = createSearchIndex([entry("cashpoint", 5, [{ formal: ["ATM", "ATM"] }])]);

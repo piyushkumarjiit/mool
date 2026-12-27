@@ -57,8 +57,6 @@ const PHRASE_STOP = new Set([
     .split(" ")
     .map(toRomanKey),
 ]);
-const ROMAN_HELPER_RE = /^(?:karna|hona|dena|lena|ka|ki|ke|ko)$/;
-
 const TOKEN_SPLIT_RE = /[\s,.;:!?()[\]"'/|।-]+/;
 
 /** Normalize query or headword with Latin diacritic folding, Unicode NFC, and case-folding. */
@@ -216,7 +214,9 @@ export function createSearchIndex(entries: readonly Entry[]): SearchIndex {
             if (!PHRASE_STOP.has(tok)) addToMap(phraseMap, tok, ref);
           }
         }
-        for (const tok of romanTokens(roman)) tokKeys.add(tok);
+        for (const tok of romanTokens(roman)) {
+          if (!PHRASE_STOP.has(romanKey(tok))) tokKeys.add(tok);
+        }
       };
       add(0, sense.formal_hindi.devanagari, sense.formal_hindi.transliteration_simple);
       for (const f of sense.alt_formal_hindi) add(1, f.devanagari, f.transliteration_simple);
@@ -401,7 +401,6 @@ export function createSearchIndex(entries: readonly Entry[]): SearchIndex {
       if (qTokens.length > 1 && !qTokens.every(isKnownEnglish)) pushPhrases();
       const counts = new Map<IndexedEntry, number>();
       for (const tok of new Set(qTokens)) {
-        if (qTokens.length > 1 && ROMAN_HELPER_RE.test(tok)) continue;
         for (const item of tokenMap.get(tok) ?? []) {
           if (!seen.has(item)) counts.set(item, (counts.get(item) ?? 0) + 1);
         }
