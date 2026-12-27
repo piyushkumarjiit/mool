@@ -72,6 +72,12 @@ export function runBenchmark(size: number, iterations = 200): { p50: number; p95
     "term42",
     "wrod1_1",
     "zzzzqqqq",
+    "शब",
+    `शब्दों${Math.floor(size / 3)}`,
+    `शब्द${Math.floor(size / 3)}x9`,
+    "shab",
+    `shabdon${Math.floor(size / 4)}`,
+    "shabdkoshon",
   ];
   // Warmup
   for (const q of queries) index.search(q);

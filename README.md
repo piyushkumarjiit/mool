@@ -1,8 +1,8 @@
 # mool
 
-English to Hindi common word lookup
+English ↔ Hindi common word lookup
 
-Offline-first English to Hindi dictionary app with AI-drafted seed entries refined by human reviewers.
+Offline-first English to Hindi dictionary app with AI-drafted seed entries refined by human reviewers. Search in English, or type a Hindi word in Devanagari or roman letters to find the English words it translates.
 
 ## Licensing
 

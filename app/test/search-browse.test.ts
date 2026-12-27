@@ -218,6 +218,46 @@ describe("Search & browse screens (PR 13)", () => {
     expect(getReverseSubtitle(entry, "neer")).toBe("नीर neer");
   });
 
+  it("shows the dictionary's own Hindi form for spelling variants and inflected words", () => {
+    const market = render(createElement(SearchScreen, { initialQuery: "बाजार" }));
+    expect(market).toContain("From Hindi you may hear");
+    expect(market).toContain('<span lang="hi-IN">बाज़ार</span>');
+    const boys = render(createElement(SearchScreen, { initialQuery: "लड़कों" }));
+    expect(boys).toContain('<span lang="hi-IN">लड़का</span> ladka');
+  });
+
+  it("labels near matches as similar and shows roman Hindi beside English results", () => {
+    const typing = render(createElement(SearchScreen, { initialQuery: "चिकि" }));
+    expect(typing).toContain("Similar Hindi words");
+    expect(typing).not.toContain("From Hindi you may hear");
+    const mixed = render(createElement(SearchScreen, { initialQuery: "pani" }));
+    expect(mixed).toContain("Return opens ");
+    expect(mixed).toContain('<span lang="hi-IN">पानी</span> paani');
+    const romanPhrase = render(createElement(SearchScreen, { initialQuery: "hona zaroorat" }));
+    expect(romanPhrase).toContain("Similar Hindi words");
+    expect(romanPhrase).toContain("Type English, Hindi in देवनागरी, or Hindi in roman letters.");
+    expect(romanPhrase).not.toContain("Return opens ");
+    const romanExact = render(createElement(SearchScreen, { initialQuery: "aavashyakta" }));
+    expect(romanExact).toContain("From Hindi you may hear");
+    expect(romanExact).not.toContain("Similar Hindi words");
+  });
+
+  it("shows the no-result state for Hindi that is not in the dictionary", () => {
+    const html = render(createElement(SearchScreen, { initialQuery: "छिपकली" }));
+    expect(html).toContain("No entry for “छिपकली”");
+  });
+
+  it("opens the word on the sense the Hindi search matched", () => {
+    render(createElement(SearchScreen, { initialQuery: "पानी" }));
+    lastInput?.onSubmitEditing?.();
+    const { params } = pushMock.mock.calls[0]![0] as { params: { id: string; sense: string } };
+    expect(params.sense).toBe("s1");
+    routeParams = { id: params.id, sense: "s2" };
+    expect(render(createElement(WordPlaceholderScreen))).toContain("a serving or glass of");
+    routeParams = { id: params.id, sense: "nope" };
+    expect(render(createElement(WordPlaceholderScreen))).toContain("the clear liquid that falls");
+  });
+
   it("rotates the Word of the day by local date across active entries", () => {
     const entries = loadBundledSnapshot().entries;
     const hospital = entries.find((e) => e.headword === "hospital")!;
