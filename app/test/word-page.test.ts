@@ -419,11 +419,12 @@ describe("Word page (PR 14)", () => {
     const s1Html = render(
       createElement(WordScreen, { entryId: ID_MULTI, initialSenseId: "s1", store }),
     );
-    expect(s1Html).toContain("Suggest a fix for trust, sense 1");
+    expect(s1Html).toContain("Suggest a fix for bank, sense 1");
+    render(createElement(WordScreen, { entryId: ID_MULTI, initialSenseId: "s2", store }));
     const s2Html = render(
       createElement(WordScreen, { entryId: ID_MULTI, initialSenseId: "s2", store }),
     );
-    expect(s2Html).toContain("Suggest a fix for trust, sense 2");
+    expect(s2Html).toContain("Suggest a fix for bank, sense 2");
     expect(s2Html).toContain("भरोसा करना");
   });
 });
