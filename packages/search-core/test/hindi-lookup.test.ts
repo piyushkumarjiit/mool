@@ -143,4 +143,16 @@ describe("Hindi to English lookup", () => {
     expect(top("samas")).toEqual(["problem", "prefix"]);
     expect(top("vidy")).toEqual(["school", "prefix"]);
   });
+  it("ignores folded Devanagari and Roman stop words in phrase matching", () => {
+    const phrases = createSearchIndex([
+      entry("kindness", 5, [{ formal: ["दया की भावना", "daya ki bhavna"] }]),
+      entry("anyone", 6, [{ formal: ["कोई भी", "koi bhi"] }]),
+    ]);
+    expect(phrases.search("मन की")).toEqual([]);
+    expect(phrases.search("kuch bhi")).toEqual([]);
+  });
+  it("folds Roman keys separately from Devanagari keys for shared strings", () => {
+    const loan = createSearchIndex([entry("cashpoint", 5, [{ formal: ["ATM", "ATM"] }])]);
+    expect(loan.search("atm").map((h) => h.entry.headword)).toEqual(["cashpoint"]);
+  });
 });

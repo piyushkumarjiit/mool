@@ -45,13 +45,18 @@ const PROTECTED_ENGLISH = 3;
 /** Shortest key tried for near spellings (one edit) and for roman first letters. */
 const MIN_NEAR = 5;
 const MIN_ROMAN_PREFIX = 3;
+const toDevanagariKey = (s: string): string => looseDevanagari(foldDevanagari(s));
+const toRomanKey = (s: string): string => foldRoman(normalizeQuery(s));
+
 /** Words too common inside Hindi phrases to say which phrase was meant. */
-const PHRASE_STOP = new Set(
-  (
-    "करना होना देना लेना का की के को से में पर ने है हुआ रूप वाला ही भी " +
-    "karna hona dena lena ka ki ke ko se men me par ne hai hua rup vala hi bi"
-  ).split(" "),
-);
+const PHRASE_STOP = new Set([
+  ..."करना होना देना लेना का की के को से में पर ने है हुआ रूप वाला ही भी"
+    .split(" ")
+    .map(toDevanagariKey),
+  ..."karna hona dena lena ka ki ke ko se men me par ne hai hua rup vala hi bhi"
+    .split(" ")
+    .map(toRomanKey),
+]);
 const ROMAN_HELPER_RE = /^(?:karna|hona|dena|lena|ka|ki|ke|ko)$/;
 
 const TOKEN_SPLIT_RE = /[\s,.;:!?()[\]"'/|।-]+/;
@@ -171,10 +176,11 @@ export function createSearchIndex(entries: readonly Entry[]): SearchIndex {
   const phraseMap = new Map<string, Ref[]>();
   const glossWords = new Set<string>();
   // The same Hindi forms recur across senses and entries, so each is folded once per build.
-  const keyCache = new Map<string, string>();
+  const devanagariKeyCache = new Map<string, string>();
+  const romanKeyCache = new Map<string, string>();
   const tokenCache = new Map<string, string[]>();
-  const devanagariKey = memo(keyCache, (s) => looseDevanagari(foldDevanagari(s)));
-  const romanKey = memo(keyCache, (s) => foldRoman(normalizeQuery(s)));
+  const devanagariKey = memo(devanagariKeyCache, toDevanagariKey);
+  const romanKey = memo(romanKeyCache, toRomanKey);
   const romanTokens = memo(tokenCache, tokenize);
   const tokenMap = new Map<string, IndexedEntry[]>();
   const sortedHeadwords: IndexedEntry[] = [];
@@ -230,7 +236,8 @@ export function createSearchIndex(entries: readonly Entry[]): SearchIndex {
   for (const list of hindiMap.values()) list.sort(compareRef);
   for (const list of phraseMap.values()) list.sort(compareRef);
   const hindiKeys = [...hindiMap.keys()].sort();
-  keyCache.clear();
+  devanagariKeyCache.clear();
+  romanKeyCache.clear();
   tokenCache.clear();
   for (const list of tokenMap.values()) list.sort(compareRank);
 
