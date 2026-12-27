@@ -10,3 +10,7 @@ appId: org.mool.dictionary
 - inputText: "water"
 - assertVisible: "Clear search"
 - takeScreenshot: "artifacts/device-tests/search-typing"
+- tapOn: "Clear search"
+- tapOn: "Search English or Hindi"
+- inputText: "बाजार"
+- assertVisible: "market"

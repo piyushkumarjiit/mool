@@ -48,9 +48,12 @@ function isSenseAttestedBy(
 /** Word screen: M2 TTS, M3 chips, M7 chrome, copy/toast/haptic, M9 a11y, M10 tip, CSTT eyebrow. */
 export function WordScreen({
   entryId,
+  initialSenseId,
   store = localStore,
 }: {
   entryId?: string | undefined;
+  /** Sense to open on, e.g. the one a Hindi search matched. Unknown ids open the first sense. */
+  initialSenseId?: string | undefined;
   store?: LocalStore;
 }) {
   const router = useRouter();
@@ -60,11 +63,17 @@ export function WordScreen({
     (item) => item.entry_id === entryId && !item.is_archived,
   );
   const senses = entry ? sortSenses(entry) : [];
-  const [senseIdx, setSenseIdx] = useState(0);
+  const startIdx = Math.max(
+    0,
+    senses.findIndex((item) => item.sense_id === initialSenseId),
+  );
+  const [senseIdx, setSenseIdx] = useState(startIdx);
   const [prevEntryId, setPrevEntryId] = useState(entry?.entry_id);
-  if (prevEntryId !== entry?.entry_id) {
+  const [prevInitialSenseId, setPrevInitialSenseId] = useState(initialSenseId);
+  if (prevEntryId !== entry?.entry_id || prevInitialSenseId !== initialSenseId) {
     setPrevEntryId(entry?.entry_id);
-    setSenseIdx(0);
+    setPrevInitialSenseId(initialSenseId);
+    setSenseIdx(startIdx);
   }
   const [saved, setSaved] = useState(false);
   const [showTip, setShowTip] = useState(false);

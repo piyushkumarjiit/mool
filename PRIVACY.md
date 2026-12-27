@@ -1,6 +1,6 @@
 # Mool Privacy Policy
 
-Mool is an offline-first English → Hindi dictionary with no reader account, no ads, no analytics, and no tracking.
+Mool is an offline-first English ↔ Hindi dictionary with no reader account, no ads, no analytics, and no tracking.
 
 ## What stays on your phone
 
