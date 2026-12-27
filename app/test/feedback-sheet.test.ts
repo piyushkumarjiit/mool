@@ -404,6 +404,21 @@ describe("FeedbackSheet", () => {
     expect(sentHtml).toContain("Received");
   });
 
+  it("uses language-neutral copy on the suggest-a-word sheet", () => {
+    const store = createLocalStore(new MemoryStorage());
+    const html = renderSheet({
+      visible: true,
+      mode: "new_word",
+      initialHeadword: "छिपकली",
+      onClose: () => {},
+      clientOpts: { store },
+    });
+    expect(html).toContain("Requesting a word to add to Mool");
+    expect(html).not.toContain("Requesting an English word");
+    expect(html).toContain(">Word<");
+    expect(html).not.toContain("English word");
+  });
+
   it("loads saved profile and respects the Send anonymously toggle", async () => {
     const store = createLocalStore(new MemoryStorage());
     await store.setProfile({ name: "Asha Verma", email: "asha@example.com" });

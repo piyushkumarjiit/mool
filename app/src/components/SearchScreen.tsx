@@ -3,6 +3,7 @@ import { Suspense, lazy, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import {
   getReverseSubtitle,
+  isLooseHindiMatch,
   pickWordOfTheDay,
   resolveSearchState,
   splitMatchedPrefix,
@@ -30,7 +31,8 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
   const state = resolveSearchState(query, hits);
   const wotd = pickWordOfTheDay(entries);
   const wotdSense = wotd?.published_revision.payload.senses[0];
-  const openWord = (id: string) => router.push({ pathname: "/word/[id]", params: { id } });
+  const openWord = (id: string, sense?: string) =>
+    router.push({ pathname: "/word/[id]", params: sense ? { id, sense } : { id } });
   const box = [s.box, { backgroundColor: c.surface, borderColor: c.hairline }];
   const hi = (sz: number) => ({
     color: c.hindi,
@@ -49,7 +51,7 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
             </Text>
           </View>
           <Text style={[s.b7, { color: c.text, fontSize: 18 }]}>Mool</Text>
-          <Text style={{ color: c.text2, fontSize: 13 }}>English → Hindi</Text>
+          <Text style={{ color: c.text2, fontSize: 13 }}>English ↔ Hindi</Text>
         </View>
       )}
       <View
@@ -67,7 +69,9 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
         <TextInput
           value={query}
           onChangeText={setQuery}
-          onSubmitEditing={() => hits[0] && openWord(hits[0].entry.entry_id)}
+          onSubmitEditing={() =>
+            hits[0] && openWord(hits[0].entry.entry_id, hits[0].hindi?.senseId)
+          }
           placeholder="Search English or Hindi"
           placeholderTextColor={c.text3}
           returnKeyType="search"
@@ -144,21 +148,23 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
         {(state === "typing" || state === "reverse") && (
           <>
             {state === "reverse" && (
-              <Text style={[s.sec, { color: c.text2 }]}>From Hindi you may hear</Text>
+              <Text style={[s.sec, { color: c.text2 }]}>
+                {isLooseHindiMatch(hits) ? "Similar Hindi words" : "From Hindi you may hear"}
+              </Text>
             )}
             <View style={box}>
               {hits.map((hit, idx) => {
                 const { prefix, rest } = splitMatchedPrefix(hit.entry.headword, query);
-                const sub =
-                  state === "reverse"
-                    ? getReverseSubtitle(hit.entry, query, showTransliteration)
-                    : null;
+                const heard = hit.hindi?.devanagari ?? "";
+                const sub = heard
+                  ? getReverseSubtitle(hit.entry, heard, showTransliteration)
+                  : null;
                 const hiWord =
                   hit.entry.published_revision.payload.senses[0]?.formal_hindi.devanagari ?? "";
                 return (
                   <Pressable
                     key={hit.entry.entry_id}
-                    onPress={() => openWord(hit.entry.entry_id)}
+                    onPress={() => openWord(hit.entry.entry_id, hit.hindi?.senseId)}
                     style={[
                       s.lr,
                       idx > 0 && { borderTopWidth: 1, borderTopColor: c.hairline },
@@ -171,10 +177,13 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
                         {rest}
                       </Text>
                       {sub && (
-                        <Text style={{ color: c.text2, fontSize: 13, marginTop: 2 }}>{sub}</Text>
+                        <Text style={{ color: c.text2, fontSize: 13, marginTop: 2 }}>
+                          <Text accessibilityLanguage="hi-IN">{heard}</Text>
+                          {sub.slice(heard.length)}
+                        </Text>
                       )}
                     </View>
-                    <Text accessibilityLanguage="hi-IN" style={hi(17)}>
+                    <Text accessibilityLanguage="hi-IN" style={[hi(17), s.rh]}>
                       {hiWord}
                     </Text>
                   </Pressable>
@@ -268,6 +277,7 @@ const s = StyleSheet.create({
     gap: 12,
   },
   rm: { flex: 1, minWidth: 0 },
+  rh: { flexShrink: 1, maxWidth: "48%", textAlign: "right" },
   rt: { fontSize: 16, fontWeight: "600" },
   empty: { alignItems: "center", padding: 20, gap: 12 },
   btn: {

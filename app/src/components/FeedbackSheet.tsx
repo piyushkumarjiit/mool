@@ -430,7 +430,7 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
                   </>
                 ) : (
                   <Text style={{ fontSize: 13, color: c.text2 }}>
-                    Requesting an English word to add to Mool
+                    Requesting a word to add to Mool
                   </Text>
                 )}
               </View>
@@ -533,7 +533,7 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
                       cap: "none",
                       count: true,
                       err: errors.headword,
-                      label: "English word",
+                      label: "Word",
                       max: MAX.headword,
                       ph: "e.g. stethoscope",
                       val: headword,

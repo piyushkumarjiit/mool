@@ -16,6 +16,12 @@ export function resolveSearchState(query: string, hits: readonly SearchHit[]): S
   return "typing";
 }
 
+/** True when the best hit is only near the typed Hindi, not the same word or a form of it. */
+export function isLooseHindiMatch(hits: readonly SearchHit[]): boolean {
+  const kind = hits[0]?.hindi?.kind;
+  return kind === "close" || kind === "prefix" || kind === "phrase";
+}
+
 /** Split a headword into matched prefix and remainder for bold prefix highlighting. */
 export function splitMatchedPrefix(
   headword: string,
@@ -35,19 +41,30 @@ export function getReverseSubtitle(
   showTransliteration = true,
 ): string | null {
   const q = query.trim().normalize("NFC").toLowerCase();
+  return (
+    findReverseSubtitle(entry, (form) => form === q, showTransliteration) ??
+    findReverseSubtitle(entry, (form) => form.includes(q), showTransliteration)
+  );
+}
+
+function findReverseSubtitle(
+  entry: Entry,
+  matches: (form: string) => boolean,
+  showTransliteration: boolean,
+): string | null {
   for (const sense of entry.published_revision.payload.senses) {
     for (const ah of sense.also_heard) {
       if (
-        ah.devanagari.normalize("NFC").toLowerCase().includes(q) ||
-        ah.roman.toLowerCase().includes(q)
+        matches(ah.devanagari.normalize("NFC").toLowerCase()) ||
+        matches(ah.roman.toLowerCase())
       ) {
         return `${ah.devanagari}${showTransliteration ? ` ${ah.roman}` : ""}${ah.note ? ` · ${ah.note}` : ""}`;
       }
     }
     for (const fh of [sense.formal_hindi, ...sense.alt_formal_hindi]) {
       if (
-        fh.devanagari.normalize("NFC").toLowerCase().includes(q) ||
-        fh.transliteration_simple.toLowerCase().includes(q)
+        matches(fh.devanagari.normalize("NFC").toLowerCase()) ||
+        matches(fh.transliteration_simple.toLowerCase())
       ) {
         return `${fh.devanagari}${showTransliteration ? ` ${fh.transliteration_simple}` : ""}`;
       }
