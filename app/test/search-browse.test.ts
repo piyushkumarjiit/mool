@@ -233,6 +233,10 @@ describe("Search & browse screens (PR 13)", () => {
     const mixed = render(createElement(SearchScreen, { initialQuery: "pani" }));
     expect(mixed).toContain("Return opens ");
     expect(mixed).toContain('<span lang="hi-IN">पानी</span> paani');
+    const romanPhrase = render(createElement(SearchScreen, { initialQuery: "aavashyakta" }));
+    expect(romanPhrase).toContain("Similar Hindi words");
+    expect(romanPhrase).toContain("Type English, Hindi in देवनागरी, or Hindi in roman letters.");
+    expect(romanPhrase).not.toContain("Return opens ");
   });
 
   it("shows the no-result state for Hindi that is not in the dictionary", () => {

@@ -69,8 +69,10 @@ export function WordScreen({
   );
   const [senseIdx, setSenseIdx] = useState(startIdx);
   const [prevEntryId, setPrevEntryId] = useState(entry?.entry_id);
-  if (prevEntryId !== entry?.entry_id) {
+  const [prevInitialSenseId, setPrevInitialSenseId] = useState(initialSenseId);
+  if (prevEntryId !== entry?.entry_id || prevInitialSenseId !== initialSenseId) {
     setPrevEntryId(entry?.entry_id);
+    setPrevInitialSenseId(initialSenseId);
     setSenseIdx(startIdx);
   }
   const [saved, setSaved] = useState(false);

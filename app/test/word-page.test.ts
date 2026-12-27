@@ -412,4 +412,18 @@ describe("Word page (PR 14)", () => {
     expect(nextHtml).toContain("Suggest a fix for hospital, sense 1");
     expect(nextHtml).not.toContain("Suggest a fix for hospital, sense 2");
   });
+
+  it("resets senseIdx when initialSenseId changes for the same entryId", () => {
+    const store = createLocalStore(new MemoryStorage());
+    extraMultiSense = true;
+    const s1Html = render(
+      createElement(WordScreen, { entryId: ID_MULTI, initialSenseId: "s1", store }),
+    );
+    expect(s1Html).toContain("Suggest a fix for trust, sense 1");
+    const s2Html = render(
+      createElement(WordScreen, { entryId: ID_MULTI, initialSenseId: "s2", store }),
+    );
+    expect(s2Html).toContain("Suggest a fix for trust, sense 2");
+    expect(s2Html).toContain("भरोसा करना");
+  });
 });

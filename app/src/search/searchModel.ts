@@ -12,7 +12,13 @@ export function resolveSearchState(query: string, hits: readonly SearchHit[]): S
   const trimmed = query.trim();
   if (!trimmed) return "idle";
   if (hits.length === 0) return "no-result";
-  if (hits[0]?.matchType === "reverse" || /[\u0900-\u097F]/.test(trimmed)) return "reverse";
+  if (
+    hits[0]?.matchType === "reverse" ||
+    Boolean(hits[0]?.hindi) ||
+    /[\u0900-\u097F]/.test(trimmed)
+  ) {
+    return "reverse";
+  }
   return "typing";
 }
 
