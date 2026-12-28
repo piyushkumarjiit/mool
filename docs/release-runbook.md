@@ -64,3 +64,46 @@ Increment `ios.buildNumber` and `android.versionCode` in `app/app.json` for each
 - Reviewer invites: the invite code and platform sent to the Mool relay, and the revocable device token, reviewer handle, display name, and role kept in `expo-secure-store`.
 
 Re-read `PRIVACY.md` before every store submission; if it has changed, update the store declarations to match.
+
+## 5. Pull a word
+
+To remove a wrong or offensive word from the published dictionary quickly, archive it with `entry-fix`:
+
+```bash
+node tools/review-ui/bin/entry-fix.mjs withdraw <word> --reviewer <handle> --reason "<reason>"
+```
+
+Open a PR with the updated `data/entries/<word>.json` file. Once the owner merges it, `publish-snapshot.yml` automatically builds and publishes a new snapshot without the archived word.
+
+To put a withdrawn word back later:
+
+```bash
+node tools/review-ui/bin/entry-fix.mjs restore <word> --revision <revision-id> --reviewer <handle> [--reviewed]
+```
+
+If the chosen revision was an `ai_draft`, the schema cannot return it to draft; restoring it marks the AI text as **approved** in `--reviewer`'s name, so `--reviewed` is required.
+
+## 6. Undo a word release
+
+Phones only accept a higher snapshot `latest_version`, so undoing a bad release means publishing an earlier `data-vN` tag's `data/entries/` under a new version number:
+
+1. Disable `accept-batch.yml` in `mool-feedback`:
+   ```bash
+   gh workflow disable accept-batch.yml -R piyushkumarjiit/mool-feedback
+   ```
+2. Run the snapshot workflow from `main` with `data_ref` pointing at the last good `data-vN` tag. Never choose a release that was itself an undo; its notes name the original tag, use that one:
+   ```bash
+   gh workflow run publish-snapshot.yml -R piyushkumarjiit/mool --ref main -f data_ref=data-vN -f dry_run=false
+   ```
+3. Check that `latest-data/manifest.json` shows the new `latest_version` and the expected `entry_count`.
+4. Keep `accept-batch` disabled and merge no `data/**` PR until a repair PR on `main` brings every changed word back (revert revisions; withdraw words that were added). Drafts that the bad release approved can only return as approved (requiring `--reviewed` in `entry-fix restore`), or must be fixed one by one. Merging anything else first republishes the bad words.
+
+## 7. Urgent app fix
+
+If one word triggers the fault, withdraw it (section 5) and skip the stores. Because `expo-updates` is absent, every code fix must go through the stores:
+
+1. **Stop the spread.** Play: Production → Manage rollout → **Halt rollout**. App Store: **Pause Phased Release**. Neither returns people who already updated to the old version; they need the fix.
+2. **Fix** with a test that fails first, and merge.
+3. **Raise numbers** in `app/app.json`: `android.versionCode` +1, `ios.buildNumber` +1, and `expo.version` together with `version` in `app/package.json` (section 3).
+4. **Refresh the built-in words** (section 1), run `make check`, then `eas build` and `eas submit` with the `production` profile for each platform.
+5. **Roll out:** crash fixes to everyone at once. Normal updates: Play 20%, then 100% after a quiet day; App Store phased release.
