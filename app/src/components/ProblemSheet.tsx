@@ -52,8 +52,7 @@ const STATUS_COPY: Record<
     title: "Saved for later",
     pill: "Saved · Queued",
     bannerTitle: "Saved to send later.",
-    bannerBody:
-      "Your problem report is saved on this phone and will send automatically later.",
+    bannerBody: "Your problem report is saved on this phone and will send automatically later.",
   },
 };
 

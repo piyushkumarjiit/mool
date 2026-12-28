@@ -369,7 +369,9 @@ describe("ProblemSheet and SettingsScreen Report a problem", () => {
 
   it("shows non-offline saved copy when saving for later after a server error", async () => {
     const store = createLocalStore(new MemoryStorage());
-    fetchMock.mockImplementation(async () => new Response(JSON.stringify({ error: "boom" }), { status: 500 }));
+    fetchMock.mockImplementation(
+      async () => new Response(JSON.stringify({ error: "boom" }), { status: 500 }),
+    );
 
     const props: ProblemSheetProps = {
       visible: true,
