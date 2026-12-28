@@ -35,7 +35,6 @@ wrangler deploy --config relay/wrangler.toml
 ```
 
 - Ensure the `app-problem` label exists in `piyushkumarjiit/mool-feedback` before deploying, and never deploy a relay older than this commit (older relays reject `app_problem` with `400`).
-- Emergency off switch for `POST /v1/feedback`: remove `CLOSE_HOOK_SECRET` (`wrangler secret delete CLOSE_HOOK_SECRET --config relay/wrangler.toml`) so feedback submissions return `503`; restore the same value with `wrangler secret put CLOSE_HOOK_SECRET --config relay/wrangler.toml` to re-enable.
 
 ### 3.1 Prerequisite — Admin in `data/experts.json`
 
