@@ -16,6 +16,17 @@ if [[ ! "$DATA_REF" =~ ^data-v[1-9][0-9]*$ ]]; then
   exit 1
 fi
 
+if [ -z "${DATA_REF_NOTES+x}" ]; then
+  echo "error: DATA_REF_NOTES must be set when DATA_REF is non-empty" >&2
+  exit 1
+fi
+
+if [[ "$DATA_REF_NOTES" =~ Restored\ data/entries\ from\ ([^[:space:]]+) ]]; then
+  orig_tag="${BASH_REMATCH[1]%.}"
+  echo "error: ${DATA_REF} was itself a restore from ${orig_tag}; use ${orig_tag} instead" >&2
+  exit 1
+fi
+
 if ! git merge-base --is-ancestor "refs/tags/${DATA_REF}" HEAD 2>/dev/null; then
   echo "error: refs/tags/${DATA_REF} is not an ancestor of HEAD" >&2
   exit 1

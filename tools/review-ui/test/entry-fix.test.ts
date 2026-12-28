@@ -247,6 +247,30 @@ describe("entry-fix", () => {
     );
   });
 
+  it("refuses restoring the withdrawal revision of an ai_draft without --reviewed and leaves file unchanged", () => {
+    const { rootDir } = setupRepo();
+
+    const withdrawn = withdrawEntry({
+      rootDir,
+      word: "abandon",
+      reviewer: "admin_user",
+      reason: "Pulled draft",
+      nowIso: "2026-12-28T10:00:00.000Z",
+    });
+    const draftPath = join(rootDir, "data", "entries", "abandon.json");
+    const beforeRestore = readFileSync(draftPath, "utf8");
+
+    expect(() =>
+      restoreEntry({
+        rootDir,
+        word: "abandon",
+        revisionId: withdrawn.entry.published_revision.revision_id,
+        reviewer: "admin_user",
+      }),
+    ).toThrow(/--reviewed/);
+    expect(readFileSync(draftPath, "utf8")).toBe(beforeRestore);
+  });
+
   it("returns error and writes no file for unknown word or unknown revision", () => {
     const { rootDir } = setupRepo();
     const errSpy = vi.spyOn(console, "error").mockImplementation(() => {});

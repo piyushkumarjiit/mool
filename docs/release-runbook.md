@@ -91,7 +91,7 @@ Phones only accept a higher snapshot `latest_version`, so undoing a bad release 
    ```bash
    gh workflow disable accept-batch.yml -R piyushkumarjiit/mool-feedback
    ```
-2. Run the snapshot workflow from `main` with `data_ref` pointing at the last good `data-vN` tag:
+2. Run the snapshot workflow from `main` with `data_ref` pointing at the last good `data-vN` tag. Never choose a release that was itself an undo; its notes name the original tag, use that one:
    ```bash
    gh workflow run publish-snapshot.yml -R piyushkumarjiit/mool --ref main -f data_ref=data-vN -f dry_run=false
    ```

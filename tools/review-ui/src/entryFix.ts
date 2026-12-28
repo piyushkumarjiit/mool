@@ -152,9 +152,13 @@ export function restoreEntry(opts: {
   const chosen = allRevisions.find((r) => r.revision_id === revisionId);
   if (!chosen) throw new Error(`Unknown revision '${revisionId}' for word '${opts.word}'`);
 
+  const unreviewedAiHashes = new Set(
+    allRevisions
+      .filter((r) => r.author_type === "ai_seed" && r.reviewer_handle === null)
+      .map((r) => r.content_sha256),
+  );
   const wasAiDraft =
-    chosen.review_status === "ai_draft" ||
-    (chosen.author_type === "ai_seed" && chosen.reviewer_handle === null);
+    chosen.review_status === "ai_draft" || unreviewedAiHashes.has(chosen.content_sha256);
 
   if (wasAiDraft && !opts.reviewed) {
     throw new Error(

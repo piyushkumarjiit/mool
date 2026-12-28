@@ -45,10 +45,14 @@ function makeGitRepo(): string {
   return dir;
 }
 
-function runScript(cwd: string, envOverrides: Record<string, string>) {
+function runScript(cwd: string, envOverrides: Record<string, string | undefined>) {
+  const env = { ...process.env, ...envOverrides };
+  for (const [k, v] of Object.entries(envOverrides)) {
+    if (v === undefined) delete env[k];
+  }
   return spawnSync("bash", [SCRIPT_PATH], {
     cwd,
-    env: { ...process.env, ...envOverrides },
+    env,
     encoding: "utf8",
   });
 }
@@ -93,9 +97,37 @@ describe("restore-data-ref.sh", () => {
     expect(readFileSync(join(repo, "data", "entries", "water.json"), "utf8")).toContain('"v":2');
   });
 
+  it("refuses when DATA_REF_NOTES is unset", () => {
+    const repo = makeGitRepo();
+    const res = runScript(repo, {
+      DATA_REF: "data-v1",
+      GITHUB_REF: "refs/heads/main",
+      DATA_REF_NOTES: undefined,
+    });
+    expect(res.status).not.toBe(0);
+    expect(readFileSync(join(repo, "data", "entries", "water.json"), "utf8")).toContain('"v":2');
+  });
+
+  it("refuses an undo release and names the original tag", () => {
+    const repo = makeGitRepo();
+    const res = runScript(repo, {
+      DATA_REF: "data-v1",
+      GITHUB_REF: "refs/heads/main",
+      DATA_REF_NOTES:
+        "Automated dictionary snapshot v6 from commit abc123. Restored data/entries from data-v4.",
+    });
+    expect(res.status).not.toBe(0);
+    expect(res.stderr).toContain("data-v4");
+    expect(readFileSync(join(repo, "data", "entries", "water.json"), "utf8")).toContain('"v":2');
+  });
+
   it("restores data/entries from the tag, removes entries added after it, and leaves other files untouched", () => {
     const repo = makeGitRepo();
-    const res = runScript(repo, { DATA_REF: "data-v1", GITHUB_REF: "refs/heads/main" });
+    const res = runScript(repo, {
+      DATA_REF: "data-v1",
+      GITHUB_REF: "refs/heads/main",
+      DATA_REF_NOTES: "Automated dictionary snapshot v1 from commit abc123.",
+    });
     expect(res.status).toBe(0);
 
     expect(readFileSync(join(repo, "data", "entries", "water.json"), "utf8")).toContain('"v":1');

@@ -41,7 +41,14 @@ jobs:
         env:
           DATA_REF: ${{ inputs.data_ref }}
           GITHUB_REF: ${{ github.ref }}
-        run: bash tools/snapshot/bin/restore-data-ref.sh
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ -n "$DATA_REF" ]; then
+            DATA_REF_NOTES="$(gh release view "$DATA_REF" --json body --jq .body)"
+            export DATA_REF_NOTES
+          fi
+          bash tools/snapshot/bin/restore-data-ref.sh
       - id: build
         run: |
           set -euo pipefail
