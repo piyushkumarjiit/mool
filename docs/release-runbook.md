@@ -61,6 +61,7 @@ Increment `ios.buildNumber` and `android.versionCode` in `app/app.json` for each
 
 - Dictionary update checks (`manifest.json`) and snapshot downloads from GitHub Releases, with no personal identifiers.
 - Feedback submissions: entry ID, headword, sense ID, reason, optional fix text, app/snapshot version, platform, and optional name/email (unless anonymous).
+- Problem reports: the message, app/snapshot version, platform, and random report number (`client_ref`), with no name or email (optional, for app functionality, no tracking).
 - Reviewer invites: the invite code and platform sent to the Mool relay, and the revocable device token, reviewer handle, display name, and role kept in `expo-secure-store`.
 
 Re-read `PRIVACY.md` before every store submission; if it has changed, update the store declarations to match.

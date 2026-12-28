@@ -1,6 +1,6 @@
 import { useFocusEffect, useRouter } from "expo-router";
 import * as Speech from "expo-speech";
-import { useCallback, useEffect, useState, type ReactNode } from "react";
+import { lazy, Suspense, useCallback, useEffect, useState, type ReactNode } from "react";
 import {
   Alert,
   Linking,
@@ -32,6 +32,10 @@ import {
 import { usePreferences } from "../theme/PreferencesContext";
 import type { MoolTheme, ThemePreference } from "../theme/tokens";
 import { ReviewerSignInModal } from "./ReviewerSignInModal";
+
+const ProblemSheet = lazy(() =>
+  import("./ProblemSheet").then((m) => ({ default: m.ProblemSheet })),
+);
 
 const PRIVACY_POLICY_URL = "https://github.com/piyushkumarjiit/mool/blob/main/PRIVACY.md";
 
@@ -107,6 +111,7 @@ export function SettingsScreen({
   const [email, setEmail] = useState("");
   const [reviewerSession, setReviewerSession] = useState<ReviewerSession | null>(null);
   const [signInOpen, setSignInOpen] = useState(false);
+  const [problemOpen, setProblemOpen] = useState(false);
   const [accessEndedNotice, setAccessEndedNotice] = useState(false);
 
   useFocusEffect(
@@ -484,6 +489,14 @@ export function SettingsScreen({
           <Row
             c={c}
             top
+            title="Report a problem"
+            sub="Tell us if something in the app isn’t working"
+            onPress={() => setProblemOpen(true)}
+            end={chevron}
+          />
+          <Row
+            c={c}
+            top
             title="Privacy policy"
             sub="How Mool handles your data"
             end={chevron}
@@ -504,6 +517,15 @@ export function SettingsScreen({
           No account. No ads. No tracking.
         </Text>
       </ScrollView>
+      {problemOpen ? (
+        <Suspense fallback={null}>
+          <ProblemSheet
+            visible={problemOpen}
+            onClose={() => setProblemOpen(false)}
+            clientOpts={relayOpts ? { ...relayOpts, store } : { store }}
+          />
+        </Suspense>
+      ) : null}
       {signInOpen ? (
         <ReviewerSignInModal
           visible={signInOpen}

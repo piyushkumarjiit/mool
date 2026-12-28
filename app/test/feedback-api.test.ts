@@ -309,4 +309,60 @@ describe("feedbackApi", () => {
     expect(remaining).toHaveLength(1);
     expect(remaining[0]?.payload.headword).toBe("third-stays");
   });
+
+  it("allows up to 500 chars and no ids for app_problem while keeping 300-char limit for word fixes", () => {
+    expect(
+      validateFeedbackDraft({
+        headword: "Mool app",
+        reason: "app_problem",
+        fix: "x".repeat(500),
+        snapshot: 4,
+      }),
+    ).toEqual([]);
+
+    expect(
+      validateFeedbackDraft({
+        headword: "Mool app",
+        reason: "app_problem",
+        fix: "x".repeat(501),
+        snapshot: 4,
+      }),
+    ).toContain("Details must be 500 characters or fewer.");
+
+    expect(
+      validateFeedbackDraft({
+        headword: "Mool app",
+        reason: "app_problem",
+        fix: "   ",
+        snapshot: 4,
+      }),
+    ).toContain("Please describe what went wrong.");
+
+    expect(
+      validateFeedbackDraft({
+        entry_id: "water",
+        headword: "water",
+        sense_id: "s1",
+        reason: "spelling",
+        fix: "x".repeat(301),
+        snapshot: 4,
+      }),
+    ).toContain("Details must be 300 characters or fewer.");
+
+    const payload = buildFeedbackPayload({
+      entry_id: "water",
+      headword: "ignored",
+      sense_id: "s1",
+      reason: "app_problem",
+      fix: "Crash on search",
+      name: "Asha",
+      email: "asha@example.com",
+      snapshot: 4,
+    });
+    expect(payload.headword).toBe("Mool app");
+    expect(payload.entry_id).toBeNull();
+    expect(payload.sense_id).toBeNull();
+    expect(payload.name).toBeNull();
+    expect(payload.email).toBeNull();
+  });
 });

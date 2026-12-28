@@ -29,7 +29,7 @@ import { isValidProfileEmail, isValidProfileName, localStore } from "../store/lo
 import { usePreferences } from "../theme/PreferencesContext";
 import { FONT_FAMILIES, RADII, SPACING, devanagariLineHeight } from "../theme/tokens";
 
-type FixReason = Exclude<FeedbackReason, "new_word">;
+type FixReason = Exclude<FeedbackReason, "new_word" | "app_problem">;
 type FieldErrors = Partial<Record<"headword" | "fix" | "name" | "email", string | undefined>>;
 
 const FIX_REASONS: ReadonlyArray<{ value: FixReason; label: string; ph: string }> = [
