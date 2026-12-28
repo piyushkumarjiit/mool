@@ -383,4 +383,79 @@ describe("relay feedback core", () => {
     expect(fetchMock).not.toHaveBeenCalled();
     expect(s.prepare("SELECT COUNT(*) AS n FROM idempotency_keys").get()).toEqual({ n: 0 });
   });
+
+  it("accepts app_problem reports with app-problem label only and rejects invalid ones", async () => {
+    const { db, s } = d1();
+    const { client, calls } = gh();
+    const deps = {
+      db,
+      github: client,
+      ipHashSalt: SALT,
+      closeHookSecret: "k",
+      nowSec: () => NOW,
+      generateId: () => "prob-1",
+    };
+    const problem = (ov: Record<string, unknown> = {}) => ({
+      v: 1,
+      headword: "Mool app",
+      reason: "app_problem",
+      fix: "a".repeat(500),
+      app: "1.0",
+      snapshot: 12,
+      platform: "ios",
+      client_ref: ref(50),
+      ...ov,
+    });
+
+    const ok = await handleFeedbackPost(post(problem()), deps);
+    expect(ok.status).toBe(202);
+    expect(await ok.json()).toEqual({ id: "feedback:prob-1" });
+    const issue = JSON.parse(calls.find((c) => c.url.endsWith("/issues"))!.body) as {
+      title: string;
+      labels: string[];
+      body: string;
+    };
+    expect(issue.title).toBe("[app_problem] ios 1.0");
+    expect(issue.labels).toEqual(["app-problem"]);
+    expect(JSON.parse(issue.body)).toMatchObject({
+      reason: "app_problem",
+      headword: "Mool app",
+      entry_id: null,
+      sense_id: null,
+      name: null,
+      has_email: false,
+    });
+    expect(s.prepare("SELECT COUNT(*) AS n FROM contact_emails").get()).toEqual({ n: 0 });
+
+    const bads: Array<Record<string, unknown>> = [
+      { entry_id: "01J1" },
+      { sense_id: "s1" },
+      { name: "Ravi" },
+      { email: "r@e.com" },
+      { headword: "hospital" },
+      { headword: "Mool app " },
+      { fix: "" },
+      { fix: "   " },
+      { fix: null },
+      { fix: "a".repeat(501) },
+      { os: "ios 18" },
+    ];
+    for (const bad of bads) {
+      const res = await handleFeedbackPost(post(problem({ client_ref: ref(51), ...bad })), deps);
+      expect(res.status).toBe(400);
+    }
+
+    const wordTooLong = await handleFeedbackPost(
+      post(base({ client_ref: ref(52), fix: "a".repeat(301) })),
+      deps,
+    );
+    expect(wordTooLong.status).toBe(400);
+  });
+
+  it("refuses unknown os key on word feedback", async () => {
+    const deps = { db: d1().db, github: gh().client, ipHashSalt: SALT, closeHookSecret: "k" };
+    const res = await handleFeedbackPost(post(base({ os: "ios" })), deps);
+    expect(res.status).toBe(400);
+    expect(await res.json()).toEqual({ error: "os" });
+  });
 });
