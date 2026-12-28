@@ -115,6 +115,8 @@ export function generateClientRef(): string {
   ].join("-");
 }
 
+export const APP_PROBLEM_MAX_FIX = 500;
+
 /** Validate a feedback draft before building or sending a payload. */
 export function validateFeedbackDraft(draft: FeedbackDraft): string[] {
   const errors: string[] = [];
@@ -128,7 +130,7 @@ export function validateFeedbackDraft(draft: FeedbackDraft): string[] {
       errors.push("Missing word sense reference.");
     }
   }
-  const maxFix = isAppProblem ? 500 : 300;
+  const maxFix = isAppProblem ? APP_PROBLEM_MAX_FIX : 300;
   const fix = normalizeOpt(draft.fix);
   if (fix && fix.length > maxFix) {
     errors.push(`Details must be ${maxFix} characters or fewer.`);

@@ -13,6 +13,7 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import {
+  APP_PROBLEM_MAX_FIX,
   buildFeedbackPayload,
   generateClientRef,
   saveFeedbackForLater,
@@ -28,7 +29,34 @@ import { RADII, SPACING } from "../theme/tokens";
 
 export const SUPPORT_EMAIL = "";
 
-const MAX_FIX = 500;
+type ViewState = "form" | "sent" | "offline" | "saved";
+
+const STATUS_COPY: Record<
+  Exclude<ViewState, "form">,
+  { title: string; pill: string; bannerTitle: string; bannerBody: string }
+> = {
+  sent: {
+    title: "Report sent",
+    pill: "Received",
+    bannerTitle: "Thank you for helping improve Mool.",
+    bannerBody:
+      "Your problem report has been sent. Reports are reviewed to help fix bugs in future app updates.",
+  },
+  offline: {
+    title: "Saved for later",
+    pill: "Offline · Queued",
+    bannerTitle: "You’re offline right now.",
+    bannerBody:
+      "Your problem report is saved on this phone and will send automatically next time you’re online.",
+  },
+  saved: {
+    title: "Saved for later",
+    pill: "Saved · Queued",
+    bannerTitle: "Saved to send later.",
+    bannerBody:
+      "Your problem report is saved on this phone and will send automatically later.",
+  },
+};
 
 export type ProblemSheetProps = {
   visible: boolean;
@@ -62,7 +90,7 @@ export function ProblemSheet({
     canSave?: boolean;
   } | null>(null);
   const [submitting, setSubmitting] = useState(false);
-  const [viewState, setViewState] = useState<"form" | "sent" | "offline">("form");
+  const [viewState, setViewState] = useState<ViewState>("form");
   const [kbdVisible, setKbdVisible] = useState(false);
   const sessionRef = useRef(0);
   const clientRef = useRef("");
@@ -120,25 +148,12 @@ export function ProblemSheet({
   });
 
   const validate = (draft: FeedbackDraft): boolean => {
-    const f = fix.normalize("NFC").trim();
-    if (!f) {
-      setError("Please describe what went wrong.");
-      return false;
-    }
-    if (f.length > MAX_FIX) {
-      setError("Details must be 500 characters or fewer.");
+    const draftErrs = validateFeedbackDraft(draft);
+    if (draftErrs.length > 0) {
+      setError(draftErrs[0]);
       return false;
     }
     setError(undefined);
-    const draftErrs = validateFeedbackDraft(draft);
-    if (draftErrs.length > 0) {
-      setBanner({
-        tone: "danger",
-        title: "Check your report details",
-        body: draftErrs[0] ?? "Invalid report.",
-      });
-      return false;
-    }
     return true;
   };
 
@@ -195,7 +210,7 @@ export function ProblemSheet({
     try {
       await saveFeedbackForLater(draft, clientOpts);
       if (sessionRef.current !== sessionId) return;
-      setViewState("offline");
+      setViewState("saved");
     } catch {
       if (sessionRef.current !== sessionId) return;
       setBanner({
@@ -215,13 +230,10 @@ export function ProblemSheet({
     : "Please don't include names, phone numbers or other private details. We can't reply here.";
 
   const isSent = viewState === "sent";
+  const statusCopy = viewState === "form" ? null : STATUS_COPY[viewState];
   const toneColor = isSent ? c.ok : c.warn;
   const toneBg = isSent ? c.okSoft : c.warnSoft;
-  const title = isSent
-    ? "Report sent"
-    : viewState === "offline"
-      ? "Saved for later"
-      : "Report a problem";
+  const title = statusCopy ? statusCopy.title : "Report a problem";
   const submitLabel = submitting ? "Sending…" : banner?.canSave ? "Try again" : "Send report";
 
   const previewRows: ReadonlyArray<{ label: string; value: string }> = [
@@ -265,11 +277,11 @@ export function ProblemSheet({
             keyboardShouldPersistTaps="handled"
             contentContainerStyle={s.scroll}
           >
-            {viewState !== "form" ? (
+            {statusCopy ? (
               <View style={s.gapMd}>
                 <View style={[s.statusPill, { backgroundColor: toneBg }]}>
                   <Text style={{ fontSize: 12, fontWeight: "700", color: toneColor }}>
-                    {isSent ? "Received" : "Offline · Queued"}
+                    {statusCopy.pill}
                   </Text>
                 </View>
                 <View
@@ -277,13 +289,9 @@ export function ProblemSheet({
                   style={[s.banner, { backgroundColor: toneBg, borderColor: toneColor }]}
                 >
                   <Text style={[s.bannerTitle, { color: toneColor }]}>
-                    {isSent ? "Thank you for helping improve Mool." : "You’re offline right now."}
+                    {statusCopy.bannerTitle}
                   </Text>
-                  <Text style={[s.bannerBody, { color: c.text }]}>
-                    {isSent
-                      ? "Your problem report has been sent. Reports are reviewed to help fix bugs in future app updates."
-                      : "Your problem report is saved on this phone and will send automatically next time you’re online."}
-                  </Text>
+                  <Text style={[s.bannerBody, { color: c.text }]}>{statusCopy.bannerBody}</Text>
                 </View>
                 {!isSent ? (
                   <Text style={[s.note, { color: c.text3 }]}>
@@ -317,12 +325,12 @@ export function ProblemSheet({
                   <View style={s.row}>
                     <Text style={[s.lbl, { color: c.text2 }]}>What went wrong? (required)</Text>
                     <Text style={[s.cnt, { color: c.text3 }]}>
-                      {fix.length} / {MAX_FIX}
+                      {fix.length} / {APP_PROBLEM_MAX_FIX}
                     </Text>
                   </View>
                   <TextInput
                     accessibilityLabel="What went wrong"
-                    maxLength={MAX_FIX}
+                    maxLength={APP_PROBLEM_MAX_FIX}
                     multiline
                     onChangeText={(v) => {
                       setFix(v);

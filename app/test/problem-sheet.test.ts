@@ -366,4 +366,57 @@ describe("ProblemSheet and SettingsScreen Report a problem", () => {
       "Please don&#x27;t include names, phone numbers or other private details. We can&#x27;t reply here; write to support@example.com for a reply.",
     );
   });
+
+  it("shows non-offline saved copy when saving for later after a server error", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    fetchMock.mockImplementation(async () => new Response(JSON.stringify({ error: "boom" }), { status: 500 }));
+
+    const props: ProblemSheetProps = {
+      visible: true,
+      onClose: () => {},
+      snapshotVersion: 42,
+      clientOpts: { store, fetchFn: fetchMock, relayUrl: "https://relay.test" },
+    };
+
+    renderProblemSheet(props);
+    inputs.find((i) => i.label === "What went wrong")?.onChangeText?.("Server error test");
+    renderProblemSheet(props);
+    pressables.find((p) => p.label === "Send report")?.onPress?.();
+    await flushMicrotasks();
+
+    const errHtml = renderProblemSheet(props);
+    expect(errHtml).toContain("Save to send later");
+
+    pressables.find((p) => p.label === "Save to send later")?.onPress?.();
+    await flushMicrotasks();
+
+    const savedHtml = renderProblemSheet(props);
+    expect(savedHtml).toContain("Saved for later");
+    expect(savedHtml).toContain("Saved · Queued");
+    expect(savedHtml).toContain("Saved to send later.");
+    expect(savedHtml).not.toContain("Offline · Queued");
+    expect(savedHtml).not.toContain("You’re offline right now.");
+    expect(await store.getFeedbackQueue()).toHaveLength(1);
+  });
+
+  it("blocks messages over 500 characters via shared validation without calling fetch", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    fetchMock.mockImplementation(async () => new Response("{}", { status: 202 }));
+
+    const props: ProblemSheetProps = {
+      visible: true,
+      onClose: () => {},
+      clientOpts: { store, fetchFn: fetchMock, relayUrl: "https://relay.test" },
+    };
+
+    renderProblemSheet(props);
+    inputs.find((i) => i.label === "What went wrong")?.onChangeText?.("a".repeat(501));
+    renderProblemSheet(props);
+    pressables.find((p) => p.label === "Send report")?.onPress?.();
+    await flushMicrotasks();
+
+    expect(fetchMock).not.toHaveBeenCalled();
+    const errHtml = renderProblemSheet(props);
+    expect(errHtml).toContain("Details must be 500 characters or fewer.");
+  });
 });
