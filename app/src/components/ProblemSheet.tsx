@@ -21,7 +21,6 @@ import {
   validateFeedbackDraft,
   type FeedbackClientOptions,
   type FeedbackDraft,
-  type SubmitFeedbackResult,
 } from "../feedback/feedbackApi";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { usePreferences } from "../theme/PreferencesContext";
@@ -61,7 +60,6 @@ const STATUS_COPY: Record<
 export type ProblemSheetProps = {
   visible: boolean;
   onClose: () => void;
-  onSubmitted?: (result: SubmitFeedbackResult) => void;
   clientOpts?: FeedbackClientOptions;
   snapshotVersion?: number;
   supportEmail?: string;
@@ -71,7 +69,6 @@ export type ProblemSheetProps = {
 export function ProblemSheet({
   visible,
   onClose,
-  onSubmitted,
   clientOpts,
   snapshotVersion,
   supportEmail = SUPPORT_EMAIL,
@@ -169,7 +166,6 @@ export function ProblemSheet({
       if (sessionRef.current !== sessionId) return;
       if (res.ok || res.kind === "offline") {
         setViewState(res.ok ? "sent" : "offline");
-        onSubmitted?.(res);
       } else if (res.kind === "rate_limited") {
         const wait = res.retryAfterSec
           ? ` Please wait about ${res.retryAfterSec}s before sending another.`
