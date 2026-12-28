@@ -1,3 +1,3 @@
-type: feature
+type: added
 
-Add a "Report a problem" sheet in Settings so users can send short app-problem reports without personal contact details, and update `PRIVACY.md` and `docs/release-runbook.md` to match.
+You can now send a short written report about a problem with the app from "Report a problem" in Settings. The app shows exactly what will be sent before you send it and never asks for your name or email. If you are offline, the report is saved and sent automatically later.
