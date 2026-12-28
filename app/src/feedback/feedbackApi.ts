@@ -118,45 +118,53 @@ export function generateClientRef(): string {
 /** Validate a feedback draft before building or sending a payload. */
 export function validateFeedbackDraft(draft: FeedbackDraft): string[] {
   const errors: string[] = [];
-  const headword = draft.headword.normalize("NFC").trim();
+  const isAppProblem = draft.reason === "app_problem";
+  const headword = isAppProblem ? "Mool app" : draft.headword.normalize("NFC").trim();
   if (headword.length === 0 || headword.length > 100) {
     errors.push("Word must be between 1 and 100 characters.");
   }
-  if (draft.reason !== "new_word") {
+  if (draft.reason !== "new_word" && !isAppProblem) {
     if (!normalizeOpt(draft.entry_id) || !normalizeOpt(draft.sense_id)) {
       errors.push("Missing word sense reference.");
     }
   }
+  const maxFix = isAppProblem ? 500 : 300;
   const fix = normalizeOpt(draft.fix);
-  if (fix && fix.length > 300) {
-    errors.push("Details must be 300 characters or fewer.");
+  if (fix && fix.length > maxFix) {
+    errors.push(`Details must be ${maxFix} characters or fewer.`);
   }
   if (draft.reason === "other" && !fix) {
     errors.push("Please describe what needs fixing.");
   }
-  const name = normalizeOpt(draft.name);
-  if (name && !isValidProfileName(name)) {
-    errors.push("Name must be 50 characters or fewer and cannot contain links.");
+  if (isAppProblem && !fix) {
+    errors.push("Please describe what went wrong.");
   }
-  const email = normalizeOpt(draft.email);
-  if (email && !isValidProfileEmail(email)) {
-    errors.push("Enter a valid email address (254 characters or fewer).");
+  if (!isAppProblem) {
+    const name = normalizeOpt(draft.name);
+    if (name && !isValidProfileName(name)) {
+      errors.push("Name must be 50 characters or fewer and cannot contain links.");
+    }
+    const email = normalizeOpt(draft.email);
+    if (email && !isValidProfileEmail(email)) {
+      errors.push("Enter a valid email address (254 characters or fewer).");
+    }
   }
   return errors;
 }
 
 /** Build a normalized `POST /v1/feedback` payload from a user draft. */
 export function buildFeedbackPayload(draft: FeedbackDraft): FeedbackPayload {
-  const isNew = draft.reason === "new_word";
+  const isAppProblem = draft.reason === "app_problem";
+  const noIds = draft.reason === "new_word" || isAppProblem;
   return {
     v: 1,
-    entry_id: isNew ? null : normalizeOpt(draft.entry_id),
-    headword: draft.headword.normalize("NFC").trim(),
-    sense_id: isNew ? null : normalizeOpt(draft.sense_id),
+    entry_id: noIds ? null : normalizeOpt(draft.entry_id),
+    headword: isAppProblem ? "Mool app" : draft.headword.normalize("NFC").trim(),
+    sense_id: noIds ? null : normalizeOpt(draft.sense_id),
     reason: draft.reason,
     fix: normalizeOpt(draft.fix),
-    name: normalizeOpt(draft.name),
-    email: normalizeOpt(draft.email),
+    name: isAppProblem ? null : normalizeOpt(draft.name),
+    email: isAppProblem ? null : normalizeOpt(draft.email),
     app: draft.app ?? appPkg.version,
     snapshot: draft.snapshot,
     platform: draft.platform ?? (Platform.OS === "ios" ? "ios" : "android"),

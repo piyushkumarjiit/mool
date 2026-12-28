@@ -22,7 +22,14 @@ const MAX_RECENTS = 50;
 const MAX_FEEDBACK_QUEUE = 20;
 
 export type FeedbackReason =
-  "wrong_word" | "spelling" | "gender" | "example" | "better_word" | "new_word" | "other";
+  | "wrong_word"
+  | "spelling"
+  | "gender"
+  | "example"
+  | "better_word"
+  | "new_word"
+  | "other"
+  | "app_problem";
 
 export interface FeedbackPayload {
   v: 1;
