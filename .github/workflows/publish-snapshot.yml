@@ -10,6 +10,11 @@ on:
         description: "Build snapshot artifacts without publishing a GitHub Release"
         type: boolean
         default: true
+      data_ref:
+        description: "Optional data-vN tag to restore data/entries from (main only)"
+        type: string
+        required: false
+        default: ""
 
 concurrency:
   group: publish-snapshot
@@ -32,6 +37,11 @@ jobs:
           node-version: "22"
           cache: "npm"
       - run: npm ci
+      - name: Restore data/entries from data_ref
+        env:
+          DATA_REF: ${{ inputs.data_ref }}
+          GITHUB_REF: ${{ github.ref }}
+        run: bash tools/snapshot/bin/restore-data-ref.sh
       - id: build
         run: |
           set -euo pipefail
@@ -45,8 +55,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           NEXT_VERSION: ${{ steps.build.outputs.next_version }}
+          DATA_REF: ${{ inputs.data_ref }}
         run: |
           set -euo pipefail
-          gh release create "data-v${NEXT_VERSION}" dist/snapshot/* --title "Dictionary snapshot v${NEXT_VERSION}" --notes "Automated dictionary snapshot v${NEXT_VERSION}."
+          notes="Automated dictionary snapshot v${NEXT_VERSION} from commit ${GITHUB_SHA}."
+          if [ -n "${DATA_REF}" ]; then
+            notes="${notes} Restored data/entries from ${DATA_REF}."
+          fi
+          gh release create "data-v${NEXT_VERSION}" dist/snapshot/* --target "$GITHUB_SHA" --title "Dictionary snapshot v${NEXT_VERSION}" --notes "$notes"
           gh release view latest-data >/dev/null 2>&1 || gh release create latest-data --title "Latest dictionary snapshot" --notes "Rolling mirror of the latest dictionary snapshot."
           gh release upload latest-data dist/snapshot/* --clobber
