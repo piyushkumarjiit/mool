@@ -67,5 +67,6 @@ appId: com.caldvik.mool
 - scrollUntilVisible:
     element: "Save and accept"
     direction: DOWN
+    centerElement: true
 - assertVisible: "Save and accept"
 - takeScreenshot: "artifacts/device-tests/review-edit-usage-note"
