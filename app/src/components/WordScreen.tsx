@@ -315,7 +315,6 @@ export function WordScreen({
             {hindiRow(sense.formal_hindi, 28, true, [
               `${entry.entry_id}:${sense.sense_id}`,
               entry.entry_id,
-              sense.formal_hindi.devanagari,
             ])}
           </View>
 
@@ -323,11 +322,7 @@ export function WordScreen({
             <View style={card}>
               <Text style={[s.sec, { color: c.text2 }]}>Also formal</Text>
               {sense.alt_formal_hindi.map((alt, altIdx) =>
-                hindiRow(alt, 20, false, [
-                  `${entry.entry_id}:${sense.sense_id}:alt:${altIdx}`,
-                  `${entry.entry_id}:${sense.sense_id}:${alt.devanagari}`,
-                  alt.devanagari,
-                ]),
+                hindiRow(alt, 20, false, [`${entry.entry_id}:${sense.sense_id}:alt:${altIdx}`]),
               )}
             </View>
           )}

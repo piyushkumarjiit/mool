@@ -14,6 +14,8 @@ import {
   View,
 } from "react-native";
 import appPkg from "../../package.json";
+import { BUNDLED_CLIPS } from "../audio/clipRegistry";
+import { getVoiceClipPolicy } from "../audio/voiceConfig";
 import {
   consumeAccessEndedNoticePending,
   loadReviewerSession,
@@ -188,6 +190,8 @@ export function SettingsScreen({
     !isValidProfileEmail(email) && "Enter a valid email address or leave it blank.",
   ].filter((e): e is string => Boolean(e));
 
+  const showVoiceClipsSetting =
+    getVoiceClipPolicy() !== "none" && Object.keys(BUNDLED_CLIPS).length > 0;
   const box = [s.box, { backgroundColor: c.surface, borderColor: c.hairline }];
   const div = { borderTopWidth: 1, borderTopColor: c.hairline };
   const chevron = <Text style={{ color: c.text3, fontSize: 18 }}>›</Text>;
@@ -261,19 +265,21 @@ export function SettingsScreen({
             }
           />
           <Row c={c} top title="Text size" sub="Follows your phone’s text size" />
-          <Row
-            c={c}
-            top
-            title="Natural voice clips"
-            sub="Play recorded Hindi clips when available"
-            end={
-              <Switch
-                accessibilityLabel="Natural voice clips"
-                value={useVoiceClips}
-                onValueChange={setUseVoiceClips}
-              />
-            }
-          />
+          {showVoiceClipsSetting && (
+            <Row
+              c={c}
+              top
+              title="Natural voice clips"
+              sub="Play recorded Hindi clips when available"
+              end={
+                <Switch
+                  accessibilityLabel="Natural voice clips"
+                  value={useVoiceClips}
+                  onValueChange={setUseVoiceClips}
+                />
+              }
+            />
+          )}
           <Row
             c={c}
             top

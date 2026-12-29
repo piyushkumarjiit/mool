@@ -10,7 +10,7 @@ import {
 } from "node:fs";
 import { basename, extname, join, relative, resolve } from "node:path";
 
-const SUPPORTED_EXTS = [".m4a", ".opus", ".aac", ".mp3", ".ogg", ".wav"] as const;
+const SUPPORTED_EXTS = [".m4a", ".aac", ".mp3"] as const;
 const SAFE_ID_RE = /^[0-9A-Za-z._:-]{1,128}$/;
 
 export interface BuildClipBundleOptions {

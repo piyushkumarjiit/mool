@@ -45,19 +45,21 @@ describe("tools/audio-pack", () => {
     const outRegistryFile = join(root, "app/src/audio/clipRegistry.ts");
     mkdirSync(clipsDir, { recursive: true });
     writeFileSync(join(clipsDir, "water.m4a"), "fake-m4a-data");
-    writeFileSync(join(clipsDir, "hospital.opus"), "fake-opus-data");
-    writeFileSync(idsFile, "water\nhospital\nmissing_word\n");
+    writeFileSync(join(clipsDir, "hospital.mp3"), "fake-mp3-data");
+    writeFileSync(join(clipsDir, "ignored.opus"), "fake-opus-data");
+    writeFileSync(idsFile, "water\nhospital\nignored\nmissing_word\n");
 
     const res = buildClipBundle({ clipsDir, idsFile, outAssetsDir, outRegistryFile });
     expect(res.bundledIds).toEqual(["water", "hospital"]);
-    expect(res.missingIds).toEqual(["missing_word"]);
-    expect(res.totalBytes).toBe("fake-m4a-data".length + "fake-opus-data".length);
+    expect(res.missingIds).toEqual(["ignored", "missing_word"]);
+    expect(res.totalBytes).toBe("fake-m4a-data".length + "fake-mp3-data".length);
     expect(existsSync(join(outAssetsDir, "water.m4a"))).toBe(true);
-    expect(existsSync(join(outAssetsDir, "hospital.opus"))).toBe(true);
+    expect(existsSync(join(outAssetsDir, "hospital.mp3"))).toBe(true);
+    expect(existsSync(join(outAssetsDir, "ignored.opus"))).toBe(false);
 
     const reg = readFileSync(outRegistryFile, "utf8");
     expect(reg).toContain('"water": require("../../assets/audio/water.m4a")');
-    expect(reg).toContain('"hospital": require("../../assets/audio/hospital.opus")');
+    expect(reg).toContain('"hospital": require("../../assets/audio/hospital.mp3")');
   });
 
   it("sanitizes colon-containing ids to portable asset filenames without collisions", () => {
