@@ -96,8 +96,10 @@ export function SettingsScreen({
     theme,
     themePreference,
     showTransliteration,
+    useVoiceClips,
     setThemePreference,
     setShowTransliteration,
+    setUseVoiceClips,
   } = usePreferences();
   const c = theme.colors;
   const router = useRouter();
@@ -259,6 +261,19 @@ export function SettingsScreen({
             }
           />
           <Row c={c} top title="Text size" sub="Follows your phone’s text size" />
+          <Row
+            c={c}
+            top
+            title="Natural voice clips"
+            sub="Play recorded Hindi clips when available"
+            end={
+              <Switch
+                accessibilityLabel="Natural voice clips"
+                value={useVoiceClips}
+                onValueChange={setUseVoiceClips}
+              />
+            }
+          />
           <Row
             c={c}
             top

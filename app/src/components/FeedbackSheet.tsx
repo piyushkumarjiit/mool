@@ -46,6 +46,11 @@ const FIX_REASONS: ReadonlyArray<{ value: FixReason; label: string; ph: string }
     label: "Better everyday word",
     ph: "Suggest a more common everyday Hindi word",
   },
+  {
+    value: "pronunciation",
+    label: "Pronunciation",
+    ph: "Describe what sounded wrong",
+  },
   { value: "other", label: "Other feedback", ph: "Describe what you noticed" },
 ];
 

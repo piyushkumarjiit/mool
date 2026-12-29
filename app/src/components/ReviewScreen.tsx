@@ -47,6 +47,7 @@ const REASON_LABELS: Record<string, string> = {
   gender: "Gender fix",
   example: "Example sentence",
   better_word: "Better everyday word",
+  pronunciation: "Pronunciation",
   new_word: "New word request",
   other: "Other feedback",
 };
