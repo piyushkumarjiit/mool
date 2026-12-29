@@ -190,7 +190,7 @@ export function SettingsScreen({
       return () => {
         active = false;
       };
-    }, [relayOpts]),
+    }, [relayOpts, store]),
   );
 
   useEffect(() => {
@@ -732,7 +732,10 @@ export function SettingsScreen({
         <Suspense fallback={null}>
           <ProblemSheet
             visible={problemOpen}
-            onClose={() => setProblemOpen(false)}
+            onClose={() => {
+              setProblemOpen(false);
+              void store.getFeedbackQueue().then(setFeedbackQueue);
+            }}
             clientOpts={relayOpts ? { ...relayOpts, store } : { store }}
           />
         </Suspense>

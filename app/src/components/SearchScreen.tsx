@@ -1,8 +1,8 @@
 import type { Entry } from "@mool/schema";
 import * as Haptics from "expo-haptics";
-import { useRouter } from "expo-router";
+import { useFocusEffect, useRouter } from "expo-router";
 import * as Speech from "expo-speech";
-import { Suspense, lazy, useEffect, useRef, useState } from "react";
+import { Suspense, lazy, useCallback, useRef, useState } from "react";
 import { Pressable, ScrollView, Share, StyleSheet, Text, TextInput, View } from "react-native";
 import {
   formatShareMessage,
@@ -50,25 +50,27 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
   const wotd = pickWordOfTheDay(entries);
   const wotdSense = wotd?.published_revision.payload.senses[0];
 
-  useEffect(() => {
-    let active = true;
-    wotdSavedTouchedRef.current = false;
-    void store.getRecents().then((ids) => active && setRecentIds(ids));
-    if (wotd) {
-      void store
-        .isSaved(wotd.entry_id)
-        .then((v) => active && !wotdSavedTouchedRef.current && setWotdSaved(v));
-    }
-    return () => {
-      active = false;
-    };
-  }, [store, wotd?.entry_id]);
+  useFocusEffect(
+    useCallback(() => {
+      let active = true;
+      wotdSavedTouchedRef.current = false;
+      void store.getRecents().then((ids) => active && setRecentIds(ids));
+      if (wotd) {
+        void store
+          .isSaved(wotd.entry_id)
+          .then((v) => active && !wotdSavedTouchedRef.current && setWotdSaved(v));
+      }
+      return () => {
+        active = false;
+      };
+    }, [store, wotd?.entry_id]),
+  );
 
   const byId = new Map(entries.filter((e) => !e.is_archived).map((e) => [e.entry_id, e]));
   const recentEntries = recentIds
-    .slice(0, 5)
     .map((id) => byId.get(id))
-    .filter((e): e is Entry => Boolean(e));
+    .filter((e): e is Entry => Boolean(e))
+    .slice(0, 5);
 
   const openWord = (id: string, sense?: string) =>
     router.push({ pathname: "/word/[id]", params: sense ? { id, sense } : { id } });

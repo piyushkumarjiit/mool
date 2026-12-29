@@ -50,6 +50,7 @@ function textOf(node: ReactNode): string {
 vi.mock("expo-router", () => ({
   useRouter: () => ({ push: pushMock, back: vi.fn() }),
   useLocalSearchParams: () => ({}),
+  useFocusEffect: (effect: () => unknown) => effect(),
 }));
 vi.mock("expo-clipboard", () => ({ setStringAsync: async () => true }));
 vi.mock("expo-haptics", () => ({

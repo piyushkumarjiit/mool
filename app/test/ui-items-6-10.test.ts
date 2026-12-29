@@ -5,6 +5,8 @@ import { loadBundledSnapshot } from "../src/snapshot/loader.js";
 import { createLocalStore, MemoryStorage, type FeedbackPayload } from "../src/store/localStore.js";
 import { scaleHindiSize } from "../src/theme/tokens.js";
 
+const focusEffects: Array<() => unknown> = [];
+let runUseEffect = true;
 const slots: unknown[] = [];
 let cursor = 0;
 vi.mock("react", async (importOriginal) => {
@@ -21,7 +23,7 @@ vi.mock("react", async (importOriginal) => {
       ];
     },
     useEffect: (effect: () => unknown) => {
-      effect();
+      if (runUseEffect) effect();
     },
   };
 });
@@ -51,7 +53,10 @@ vi.mock("expo-haptics", () => ({
 }));
 vi.mock("expo-router", () => ({
   useRouter: () => ({ push: pushMock, back: backMock }),
-  useFocusEffect: (effect: () => unknown) => effect(),
+  useFocusEffect: (effect: () => unknown) => {
+    focusEffects.push(effect);
+    return effect();
+  },
 }));
 vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
@@ -70,6 +75,8 @@ vi.mock("react-native", () => ({
     }),
   },
   Linking: { openSettings: vi.fn(), openURL: vi.fn(), sendIntent: vi.fn() },
+  Modal: (p: { visible?: boolean; children?: ReactNode }) =>
+    p.visible ? createElement("div", { "data-modal": "true" }, p.children) : null,
   PanResponder: { create: () => ({ panHandlers: {} }) },
   Platform: { OS: "android" },
   Share: { share: shareMock },
@@ -304,5 +311,75 @@ describe("UI ease-of-use items 6-10", () => {
     pressables.find((p) => p.label === "Send queued feedback now")?.onPress?.();
     await flush();
     expect(await store.getFeedbackQueue()).toEqual([]);
+  });
+
+  it("SearchScreen refreshes recents and WOTD saved state on focus and slices after filtering missing IDs", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    await store.addRecent(entries[0]!.entry_id);
+    await store.addRecent(entries[1]!.entry_id);
+    await store.addRecent("missing-archived-id");
+    await store.addRecent(entries[2]!.entry_id);
+    await store.addRecent(entries[3]!.entry_id);
+    await store.addRecent(entries[4]!.entry_id);
+
+    runUseEffect = false;
+    try {
+      focusEffects.length = 0;
+      renderWith(store, createElement(SearchScreen, { store }));
+      await flush();
+      renderWith(store, createElement(SearchScreen, { store }));
+
+      const chipPressables = pressables.filter((p) => p.label.startsWith("Open recent word "));
+      expect(chipPressables).toHaveLength(5);
+
+      await store.clearRecents();
+      await store.saveWord(entries[0]!.entry_id);
+      const latestFocus = focusEffects[focusEffects.length - 1];
+      expect(latestFocus).toBeDefined();
+      latestFocus?.();
+      await flush();
+      const refocusedHtml = renderWith(store, createElement(SearchScreen, { store }));
+      expect(refocusedHtml).not.toContain("See all");
+    } finally {
+      runUseEffect = true;
+    }
+  });
+
+  it("SettingsScreen refreshes Queued feedback when ProblemSheet closes", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    renderWith(store, createElement(SettingsScreen, { store }));
+    await flush();
+    expect(renderWith(store, createElement(SettingsScreen, { store }))).not.toContain(
+      "Queued feedback",
+    );
+
+    pressables.find((p) => p.label.startsWith("Report a problem"))?.onPress?.();
+    renderWith(store, createElement(SettingsScreen, { store }));
+    await flush();
+    renderWith(store, createElement(SettingsScreen, { store }));
+
+    await store.enqueueFeedback({
+      payload: {
+        v: 1,
+        entry_id: "problem-report",
+        headword: "Report a problem",
+        sense_id: "problem",
+        reason: "other",
+        fix: "Audio issue",
+        name: null,
+        email: null,
+        app: "0.1.0",
+        snapshot: 1,
+        platform: "android",
+        client_ref: "22222222-2222-4222-8222-222222222222",
+      },
+      queuedAt: 1_700_000_000_001,
+    });
+
+    pressables.find((p) => p.label === "Close")?.onPress?.();
+    await flush();
+    const afterClose = renderWith(store, createElement(SettingsScreen, { store }));
+    expect(afterClose).toContain("Queued feedback");
+    expect(afterClose).toContain("1 pending");
   });
 });
