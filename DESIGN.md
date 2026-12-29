@@ -91,7 +91,7 @@ Mool pairs the OS system sans-serif for Latin UI copy with bundled **Noto Sans D
 
 - **Font family:** Dedicated Hindi `<Text>` elements use `FONT_FAMILIES.regular` (`NotoSansDevanagari-Regular`), `FONT_FAMILIES.semiBold` (`NotoSansDevanagari-SemiBold`), or `FONT_FAMILIES.bold` (`NotoSansDevanagari-Bold`) from `app/src/theme/tokens.ts`.
 - **Line height for conjuncts & matras:** Dedicated Hindi `<Text>` elements compute line height with `devanagariLineHeight(fontSize)` (`DEVANAGARI_LINE_HEIGHT_RATIO = 1.55`, rounded to 2 decimal places). The `1.55` ratio prevents clipping of upper matras (`ि`, `ी`, `ै`, `ो`), shirorekha, nukta, and vertically stacked conjuncts (e.g., `क्ष`, `त्र`, `ज्ञ`, `द्व`, `श्र`).
-- **Android font padding:** `includeFontPadding: true` is set on every Hindi `<Text>` in `WordScreen` and on the `SavedRecentScreen` list rows so tall glyphs are never clipped; `SearchScreen` and `all-words` Hindi text leave it at the platform default.
+- **Android font padding:** `includeFontPadding: true` is set on every Hindi `<Text>` in `WordScreen` and on the Hindi list text in `SearchScreen`, `SavedRecentScreen`, and `all-words` so tall glyphs are never clipped.
 - **Minimum Devanagari sizes:**
   - `28px` (`lineHeight: 43.4px`, Bold `700`): Primary word answer (`WordScreen` formal Hindi).
   - `28px` (`lineHeight: 43.4px`, SemiBold `600`): Word of the Day (`SearchScreen`).
