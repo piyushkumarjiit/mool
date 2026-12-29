@@ -28,6 +28,11 @@ export function isLooseHindiMatch(hits: readonly SearchHit[]): boolean {
   return kind === "close" || kind === "prefix" || kind === "phrase";
 }
 
+/** True when any search hit is an exact match (headword or matched Hindi). */
+export function hasExactMatch(hits: readonly SearchHit[]): boolean {
+  return hits.some((hit) => hit.matchType === "exact" || hit.hindi?.kind === "exact");
+}
+
 /** Split a headword into matched prefix and remainder for bold prefix highlighting. */
 export function splitMatchedPrefix(
   headword: string,

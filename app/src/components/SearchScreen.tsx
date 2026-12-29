@@ -3,6 +3,7 @@ import { Suspense, lazy, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import {
   getReverseSubtitle,
+  hasExactMatch,
   isLooseHindiMatch,
   pickWordOfTheDay,
   resolveSearchState,
@@ -195,6 +196,20 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
                 ? "Type English, Hindi in देवनागरी, or Hindi in roman letters."
                 : `Return opens ${hits[0]?.entry.headword ?? ""}.`}
             </Text>
+            {!hasExactMatch(hits) && (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel={`Can’t find it? Suggest “${query.trim()}”`}
+                onPress={() => setFeedbackOpen(true)}
+                style={[...box, s.lr]}
+              >
+                <Text style={{ color: c.text2, fontSize: 14, flex: 1 }}>
+                  Can’t find it?{" "}
+                  <Text style={[s.b6, { color: c.primary }]}>{`Suggest “${query.trim()}”`}</Text>
+                </Text>
+                <Text style={[s.b6, { color: c.text3, fontSize: 20 }]}>›</Text>
+              </Pressable>
+            )}
           </>
         )}
         {state === "no-result" && (
