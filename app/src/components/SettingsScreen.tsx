@@ -470,6 +470,7 @@ export function SettingsScreen({
           />
           {aboutOpen && (
             <View style={[s.aboutPanel, div]}>
+              <Text style={[s.aboutText, { color: c.text2 }]}>Mool by Caldvik</Text>
               <Text style={[s.aboutText, { color: c.text2 }]}>
                 Initial entries are AI-drafted and checked automatically for Devanagari formatting
                 and grammar rules. Corrections are reviewed by invited family reviewers and update

@@ -41,3 +41,11 @@ export function assertKeyboardBounds(opts: {
   inputBounds: Bounds;
   ctaBounds: Bounds | null;
 };
+export function waitForKeyboardBounds<R, T>(opts: {
+  read: () => R;
+  check: (reading: R) => T;
+  now: () => number;
+  sleep: (ms: number) => void;
+  timeoutMs?: number;
+  intervalMs?: number;
+}): { ok: boolean; reading: R; result?: T; error?: unknown };

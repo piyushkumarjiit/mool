@@ -199,6 +199,31 @@ export function assertKeyboardBounds({
   };
 }
 
+/**
+ * Re-read the screen until `check` passes or `timeoutMs` elapses, so the keyboard
+ * and any scroll animation can settle. Returns `{ ok, reading, result | error }`
+ * for the last reading taken.
+ */
+export function waitForKeyboardBounds({
+  read,
+  check,
+  now,
+  sleep,
+  timeoutMs = 10000,
+  intervalMs = 500,
+}) {
+  const deadline = now() + timeoutMs;
+  for (;;) {
+    const reading = read();
+    try {
+      return { ok: true, reading, result: check(reading) };
+    } catch (error) {
+      if (now() >= deadline) return { ok: false, reading, error };
+    }
+    sleep(intervalMs);
+  }
+}
+
 function parseCliArgs(argv) {
   const opts = {
     flow: "unknown",
@@ -224,8 +249,7 @@ function adb(args) {
   return execFileSync("adb", args, { encoding: "utf8", maxBuffer: 10 * 1024 * 1024 });
 }
 
-function main() {
-  const opts = parseCliArgs(process.argv.slice(2));
+function readScreen() {
   const wmSize = parseWmSize(adb(["shell", "wm", "size"]));
   const displaysDump = adb(["shell", "dumpsys", "window", "displays"]);
   let insets = parseWindowInsets(displaysDump);
@@ -236,45 +260,63 @@ function main() {
   const rawXml = adb(["exec-out", "uiautomator", "dump", "/dev/tty"]);
   const xmlStart = rawXml.indexOf("<?xml");
   const xml = xmlStart >= 0 ? rawXml.slice(xmlStart) : rawXml;
-  const nodes = parseUiNodes(xml);
+  return { wmSize, insets, xml, nodes: parseUiNodes(xml) };
+}
 
-  try {
-    const result = assertKeyboardBounds({
-      screenHeight: wmSize.height,
-      ime: insets.ime,
-      statusBottom: insets.statusBottom,
-      nodes,
-      inputLabel: opts.input,
-      ctaLabel: opts.cta,
-      requireCta: opts.requireCta,
-    });
+function sleepSync(ms) {
+  Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+}
+
+function main() {
+  const opts = parseCliArgs(process.argv.slice(2));
+  const outcome = waitForKeyboardBounds({
+    read: readScreen,
+    check: ({ wmSize, insets, nodes }) =>
+      assertKeyboardBounds({
+        screenHeight: wmSize.height,
+        ime: insets.ime,
+        statusBottom: insets.statusBottom,
+        nodes,
+        inputLabel: opts.input,
+        ctaLabel: opts.cta,
+        requireCta: opts.requireCta,
+      }),
+    now: () => Date.now(),
+    sleep: sleepSync,
+  });
+
+  if (outcome.ok) {
+    const { result } = outcome;
     console.log(
       `[check-keyboard-bounds] PASS ${opts.flow}/${opts.step}: imeTop=${result.imeTop} input=${JSON.stringify(result.inputBounds)}${result.ctaBounds ? ` cta=${JSON.stringify(result.ctaBounds)}` : ""}`,
     );
-  } catch (err) {
-    mkdirSync(opts.artifactsDir, { recursive: true });
-    const base = `${opts.flow}-${opts.step}-failure`;
-    writeFileSync(join(opts.artifactsDir, `${base}.xml`), xml);
-    writeFileSync(
-      join(opts.artifactsDir, `${base}.json`),
-      JSON.stringify(
-        {
-          error: err instanceof Error ? err.message : String(err),
-          screenHeight: wmSize.height,
-          ime: insets.ime,
-          statusBottom: insets.statusBottom,
-          inputLabel: opts.input,
-          ctaLabel: opts.cta,
-        },
-        null,
-        2,
-      ),
-    );
-    console.error(
-      `[check-keyboard-bounds] FAIL ${opts.flow}/${opts.step}: ${err instanceof Error ? err.message : String(err)}`,
-    );
-    process.exit(1);
+    return;
   }
+
+  const { error: err, reading } = outcome;
+  const { wmSize, insets, xml } = reading;
+  mkdirSync(opts.artifactsDir, { recursive: true });
+  const base = `${opts.flow}-${opts.step}-failure`;
+  writeFileSync(join(opts.artifactsDir, `${base}.xml`), xml);
+  writeFileSync(
+    join(opts.artifactsDir, `${base}.json`),
+    JSON.stringify(
+      {
+        error: err instanceof Error ? err.message : String(err),
+        screenHeight: wmSize.height,
+        ime: insets.ime,
+        statusBottom: insets.statusBottom,
+        inputLabel: opts.input,
+        ctaLabel: opts.cta,
+      },
+      null,
+      2,
+    ),
+  );
+  console.error(
+    `[check-keyboard-bounds] FAIL ${opts.flow}/${opts.step}: ${err instanceof Error ? err.message : String(err)}`,
+  );
+  process.exit(1);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

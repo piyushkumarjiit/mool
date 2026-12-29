@@ -5,6 +5,7 @@ import {
   parseUiNodes,
   parseWindowInsets,
   parseWmSize,
+  waitForKeyboardBounds,
 } from "./check-keyboard-bounds.mjs";
 import { createMockRelayServer } from "./mock-relay.mjs";
 
@@ -151,5 +152,73 @@ describe("mock-relay", () => {
     } finally {
       await new Promise((resolve) => server.close(resolve));
     }
+  });
+});
+
+describe("waitForKeyboardBounds", () => {
+  // A fake clock: sleep advances time, so the 10 s limit with 500 ms polls is deterministic.
+  function fakeClock() {
+    let t = 0;
+    return { now: () => t, sleep: (ms: number) => (t += ms) };
+  }
+  const sheetXml = (ctaTop: number, ctaBottom: number) => `<hierarchy>
+      <node class="android.widget.EditText" content-desc="Usage note" focused="true" bounds="[42,772][1038,993]" />
+      <node class="android.view.ViewGroup" content-desc="Save and accept" text="Save and accept" focused="false" bounds="[42,${ctaTop}][1038,${ctaBottom}]" />
+    </hierarchy>`;
+  const check = (xml: string) =>
+    assertKeyboardBounds({
+      screenHeight: 2400,
+      ime: { visible: true, top: 1517, bottom: 2400 },
+      statusBottom: 72,
+      nodes: parseUiNodes(xml),
+      inputLabel: "Usage note",
+      ctaLabel: "Save and accept",
+      requireCta: true,
+    });
+
+  it("passes on a later reading once the scroll settles", () => {
+    const readings = [sheetXml(1441, 1558), sheetXml(1380, 1497), sheetXml(1334, 1451)];
+    let calls = 0;
+    const outcome = waitForKeyboardBounds({
+      read: () => readings[Math.min(calls++, readings.length - 1)] as string,
+      check,
+      ...fakeClock(),
+    });
+    expect(outcome.ok).toBe(true);
+    expect(calls).toBe(2);
+    expect(outcome.result?.ctaBounds?.bottom).toBe(1497);
+  });
+
+  it("fails with the last error after the time limit", () => {
+    const clock = fakeClock();
+    let calls = 0;
+    const outcome = waitForKeyboardBounds({
+      read: () => {
+        calls += 1;
+        return `reading-${calls}`;
+      },
+      check: (r: string) => {
+        throw new Error(`bad ${r}`);
+      },
+      ...clock,
+    });
+    expect(outcome.ok).toBe(false);
+    // 0 ms, then every 500 ms through 10 000 ms inclusive.
+    expect(calls).toBe(21);
+    expect(clock.now()).toBe(10000);
+    expect(outcome.reading).toBe("reading-21");
+    expect((outcome.error as Error).message).toBe("bad reading-21");
+  });
+
+  it("never passes when the CTA stays covered by the keyboard", () => {
+    const outcome = waitForKeyboardBounds({
+      read: () => sheetXml(1441, 1558),
+      check,
+      ...fakeClock(),
+    });
+    expect(outcome.ok).toBe(false);
+    expect((outcome.error as Error).message).toMatch(
+      /Save and accept.*covered by IME top \(1517\)/,
+    );
   });
 });

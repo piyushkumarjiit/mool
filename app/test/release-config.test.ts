@@ -85,10 +85,10 @@ describe("PR 21 bundled snapshot & release configuration", () => {
         android: { package: string; versionCode: number };
       };
     };
-    expect(appJson.expo.ios.bundleIdentifier).toBe("org.mool.dictionary");
+    expect(appJson.expo.ios.bundleIdentifier).toBe("com.caldvik.mool");
     expect(Number(appJson.expo.ios.buildNumber)).toBeGreaterThanOrEqual(1);
     expect(appJson.expo.ios.infoPlist.ITSAppUsesNonExemptEncryption).toBe(false);
-    expect(appJson.expo.android.package).toBe("org.mool.dictionary");
+    expect(appJson.expo.android.package).toBe("com.caldvik.mool");
     expect(appJson.expo.android.versionCode).toBeGreaterThanOrEqual(1);
 
     const easJson = JSON.parse(readFileSync(resolve(APP_ROOT, "eas.json"), "utf8")) as {

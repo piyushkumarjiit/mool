@@ -1,4 +1,4 @@
-appId: org.mool.dictionary
+appId: com.caldvik.mool
 ---
 - launchApp:
     clearState: true
@@ -67,5 +67,6 @@ appId: org.mool.dictionary
 - scrollUntilVisible:
     element: "Save and accept"
     direction: DOWN
+    centerElement: true
 - assertVisible: "Save and accept"
 - takeScreenshot: "artifacts/device-tests/review-edit-usage-note"
