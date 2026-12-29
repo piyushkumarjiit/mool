@@ -427,4 +427,26 @@ describe("Word page (PR 14)", () => {
     expect(s2Html).toContain("Suggest a fix for bank, sense 2");
     expect(s2Html).toContain("भरोसा करना");
   });
+
+  it("renders 44px Play and Copy buttons on Also heard rows and speaks/copies their Devanagari", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    await flush();
+    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    const playBtn = pressables.find((p) => p.label === "Play अस्पताल");
+    const copyBtn = pressables.find((p) => p.label === "Copy अस्पताल");
+    expect(playBtn).toBeDefined();
+    expect(copyBtn).toBeDefined();
+    for (const btn of [playBtn, copyBtn]) {
+      const styles = (Array.isArray(btn?.style) ? btn.style : [btn?.style]).filter(
+        Boolean,
+      ) as Array<{ minWidth?: number; minHeight?: number }>;
+      expect(styles.some((st) => (st.minWidth ?? 0) >= 44 && (st.minHeight ?? 0) >= 44)).toBe(true);
+    }
+    press("Play अस्पताल");
+    expect(speakMock).toHaveBeenCalledWith("अस्पताल", { language: "hi-IN" });
+    press("Copy अस्पताल");
+    await flush();
+    expect(setStringMock).toHaveBeenCalledWith("अस्पताल");
+  });
 });

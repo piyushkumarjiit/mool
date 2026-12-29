@@ -566,7 +566,7 @@ const s = StyleSheet.create({
     padding: 12,
     gap: 8,
   },
-  dismissBtn: { minWidth: 32, minHeight: 32, alignItems: "center", justifyContent: "center" },
+  dismissBtn: { minWidth: 44, minHeight: 44, alignItems: "center", justifyContent: "center" },
   aboutPanel: { padding: 14, gap: 8 },
   aboutText: { fontSize: 13, lineHeight: 19 },
 });

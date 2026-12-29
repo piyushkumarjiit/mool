@@ -40,6 +40,7 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
     fontFamily: theme.fonts.semiBold,
     fontSize: sz,
     lineHeight: theme.devanagariLineHeight(sz),
+    includeFontPadding: true,
   });
 
   return (
@@ -63,7 +64,12 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
         ]}
       >
         {state !== "idle" && (
-          <Pressable accessibilityLabel="Back" onPress={() => setQuery("")} style={s.ib}>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Back"
+            onPress={() => setQuery("")}
+            style={s.ib}
+          >
             <Text style={[s.b6, { color: c.text, fontSize: 16 }]}>←</Text>
           </Pressable>
         )}
@@ -82,11 +88,21 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
           style={[s.f1, { color: c.text, fontSize: 16, paddingVertical: 8 }]}
         />
         {query.length > 0 && (
-          <Pressable accessibilityLabel="Clear search" onPress={() => setQuery("")} style={s.ib}>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Clear search"
+            onPress={() => setQuery("")}
+            style={s.ib}
+          >
             <Text style={[s.b6, { color: c.text2, fontSize: 16 }]}>✕</Text>
           </Pressable>
         )}
       </View>
+      {state === "idle" && (
+        <Text style={{ color: c.text2, fontSize: 13, paddingHorizontal: 16, marginBottom: 4 }}>
+          Type English, Hindi in देवनागरी, or Hindi in roman letters.
+        </Text>
+      )}
       <ScrollView contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
         {state === "idle" && (
           <>
@@ -177,11 +193,17 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
                         {prefix ? <Text style={{ fontWeight: "800" }}>{prefix}</Text> : null}
                         {rest}
                       </Text>
-                      {sub && (
+                      {sub ? (
                         <Text style={{ color: c.text2, fontSize: 13, marginTop: 2 }}>
                           <Text accessibilityLanguage="hi-IN">{heard}</Text>
                           {sub.slice(heard.length)}
                         </Text>
+                      ) : (
+                        hit.matchType === "fuzzy" && (
+                          <Text style={{ color: c.text2, fontSize: 13, marginTop: 2 }}>
+                            Closest match
+                          </Text>
+                        )
                       )}
                     </View>
                     <Text accessibilityLanguage="hi-IN" style={[hi(17), s.rh]}>
@@ -279,7 +301,7 @@ const s = StyleSheet.create({
     paddingHorizontal: 12,
     minHeight: 46,
   },
-  ib: { padding: 6 },
+  ib: { minWidth: 44, minHeight: 44, alignItems: "center", justifyContent: "center" },
   content: { padding: 16, gap: 12 },
   sec: { fontSize: 13, fontWeight: "600", marginTop: 4 },
   box: { borderWidth: 1, borderRadius: 12, overflow: "hidden" },
