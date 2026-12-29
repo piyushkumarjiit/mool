@@ -16,6 +16,7 @@ import {
 import appPkg from "../../package.json";
 import { BUNDLED_CLIPS } from "../audio/clipRegistry";
 import { getVoiceClipPolicy } from "../audio/voiceConfig";
+import { flushFeedbackQueue } from "../feedback/feedbackApi";
 import {
   consumeAccessEndedNoticePending,
   loadReviewerSession,
@@ -29,10 +30,19 @@ import {
   isValidProfileEmail,
   isValidProfileName,
   localStore,
+  type FeedbackReason,
   type LocalStore,
+  type QueuedFeedbackItem,
 } from "../store/localStore";
 import { usePreferences } from "../theme/PreferencesContext";
-import type { MoolTheme, ThemePreference } from "../theme/tokens";
+import {
+  devanagariLineHeight,
+  FONT_FAMILIES,
+  HINDI_TEXT_SCALES,
+  type HindiTextSize,
+  type MoolTheme,
+  type ThemePreference,
+} from "../theme/tokens";
 import { ReviewerSignInModal } from "./ReviewerSignInModal";
 
 const ProblemSheet = lazy(() =>
@@ -46,6 +56,36 @@ const THEME_OPTIONS: readonly { value: ThemePreference; label: string }[] = [
   { value: "light", label: "Light" },
   { value: "dark", label: "Dark" },
 ];
+
+const HINDI_SIZE_OPTIONS: readonly { value: HindiTextSize; label: string }[] = [
+  { value: "normal", label: "Normal" },
+  { value: "large", label: "Large" },
+  { value: "extra_large", label: "Extra Large" },
+];
+
+const FEEDBACK_REASON_LABELS: Record<FeedbackReason, string> = {
+  wrong_word: "Wrong Hindi word",
+  spelling: "Spelling fix",
+  gender: "Gender fix",
+  example: "Example sentence",
+  better_word: "Better word",
+  new_word: "Suggest new word",
+  other: "Other",
+  app_problem: "App problem",
+};
+
+function formatQueuedAt(ts: number): string {
+  try {
+    return new Date(ts).toLocaleString(undefined, {
+      month: "short",
+      day: "numeric",
+      hour: "numeric",
+      minute: "2-digit",
+    });
+  } catch {
+    return "";
+  }
+}
 
 type RowProps = {
   title: string;
@@ -97,12 +137,17 @@ export function SettingsScreen({
   const {
     theme,
     themePreference,
+    hindiTextSize = "normal",
+    hindiScale,
     showTransliteration,
     useVoiceClips,
     setThemePreference,
+    setHindiTextSize,
     setShowTransliteration,
     setUseVoiceClips,
   } = usePreferences();
+  const safeHindiScale = hindiScale ?? HINDI_TEXT_SCALES[hindiTextSize] ?? 1;
+  const fonts = theme.fonts ?? FONT_FAMILIES;
   const c = theme.colors;
   const router = useRouter();
   const { version, entries, checkForUpdates } = useSnapshot();
@@ -117,10 +162,14 @@ export function SettingsScreen({
   const [signInOpen, setSignInOpen] = useState(false);
   const [problemOpen, setProblemOpen] = useState(false);
   const [accessEndedNotice, setAccessEndedNotice] = useState(false);
+  const [feedbackQueue, setFeedbackQueue] = useState<QueuedFeedbackItem[]>([]);
+  const [sendingQueue, setSendingQueue] = useState(false);
+  const [queueStatus, setQueueStatus] = useState<string | null>(null);
 
   useFocusEffect(
     useCallback(() => {
       let active = true;
+      void store.getFeedbackQueue().then((q) => active && setFeedbackQueue(q));
       if (consumeAccessEndedNoticePending()) {
         setAccessEndedNotice(true);
       }
@@ -196,6 +245,34 @@ export function SettingsScreen({
   const div = { borderTopWidth: 1, borderTopColor: c.hairline };
   const chevron = <Text style={{ color: c.text3, fontSize: 18 }}>›</Text>;
   const isIOS = Platform.OS === "ios";
+  const previewPx = Math.round(28 * safeHindiScale);
+  const onSendQueueNow = () => {
+    if (sendingQueue) return;
+    setSendingQueue(true);
+    setQueueStatus("Sending…");
+    void flushFeedbackQueue(relayOpts ? { ...relayOpts, store } : { store })
+      .then(async (res) => {
+        setFeedbackQueue(await store.getFeedbackQueue());
+        if (res.remaining === 0) setQueueStatus(null);
+        else setQueueStatus("Still offline — couldn’t send queued feedback.");
+      })
+      .catch(() => setQueueStatus("Couldn’t send queued feedback."))
+      .finally(() => setSendingQueue(false));
+  };
+  const onClearQueue = () => {
+    Alert.alert("Clear queued feedback?", "This removes unsent feedback from this phone.", [
+      { text: "Cancel", style: "cancel" },
+      {
+        text: "Clear",
+        style: "destructive",
+        onPress: () => {
+          setFeedbackQueue([]);
+          setQueueStatus(null);
+          void store.clearFeedbackQueue();
+        },
+      },
+    ]);
+  };
   const onOpenVoiceSettings = () => {
     if (Platform.OS === "android")
       void Linking.sendIntent("com.android.settings.TTS_SETTINGS").catch(() =>
@@ -264,7 +341,62 @@ export function SettingsScreen({
               />
             }
           />
-          <Row c={c} top title="Text size" sub="Follows your phone’s text size" />
+          <View style={[s.rowCol, div]}>
+            <View>
+              <Text style={[s.rt, { color: c.text }]}>Hindi text size</Text>
+              <Text style={[s.sub, { color: c.text2 }]}>
+                Adjusts Devanagari script size across Mool
+              </Text>
+            </View>
+            <View
+              accessibilityLabel="Hindi text size"
+              style={[s.segFull, { borderColor: c.fieldBorder, backgroundColor: c.surface }]}
+            >
+              {HINDI_SIZE_OPTIONS.map(({ value, label }) => {
+                const selected = hindiTextSize === value;
+                return (
+                  <Pressable
+                    key={value}
+                    accessibilityRole="button"
+                    accessibilityLabel={label}
+                    accessibilityState={{ selected }}
+                    onPress={() => setHindiTextSize(value)}
+                    style={[s.segBtn, s.f1, selected && { backgroundColor: c.primarySoft }]}
+                  >
+                    <Text
+                      style={[
+                        s.rt,
+                        {
+                          color: selected ? c.primary : c.text2,
+                          fontSize: 13,
+                          textAlign: "center",
+                        },
+                      ]}
+                    >
+                      {label}
+                    </Text>
+                  </Pressable>
+                );
+              })}
+            </View>
+            <View style={[s.previewWell, { backgroundColor: c.surface2 }]}>
+              <Text
+                accessibilityLanguage="hi-IN"
+                style={{
+                  fontFamily: fonts.bold,
+                  color: c.hindi,
+                  fontSize: previewPx,
+                  lineHeight: (theme.devanagariLineHeight ?? devanagariLineHeight)(previewPx),
+                  includeFontPadding: true,
+                }}
+              >
+                चिकित्सालय
+              </Text>
+              <Text style={{ fontSize: 12, color: c.text2 }}>
+                {`${previewPx}px (${safeHindiScale.toFixed(1)}×)`}
+              </Text>
+            </View>
+          </View>
           {showVoiceClipsSetting && (
             <Row
               c={c}
@@ -535,6 +667,63 @@ export function SettingsScreen({
             />
           ) : null}
         </View>
+        {feedbackQueue.length > 0 && (
+          <View style={box}>
+            <View style={s.row}>
+              <View style={s.f1}>
+                <Text style={[s.rt, { color: c.text }]}>Queued feedback</Text>
+                <Text style={[s.sub, { color: c.text2 }]}>
+                  {`${feedbackQueue.length} ${feedbackQueue.length === 1 ? "item" : "items"} waiting for connection`}
+                </Text>
+              </View>
+              <View style={[s.pill, { backgroundColor: c.warnSoft }]}>
+                <Text style={[s.pillText, { color: c.warn }]}>
+                  {`${feedbackQueue.length} pending`}
+                </Text>
+              </View>
+            </View>
+            {feedbackQueue.map((item) => (
+              <View key={item.payload.client_ref} style={[s.fbRow, div]}>
+                <View style={s.fbTop}>
+                  <Text style={[s.fbTitle, { color: c.text }]}>
+                    {`“${item.payload.headword}” · ${FEEDBACK_REASON_LABELS[item.payload.reason] ?? item.payload.reason}`}
+                  </Text>
+                  <View style={[s.pill, { backgroundColor: c.warnSoft }]}>
+                    <Text style={[s.pillText, { color: c.warn }]}>Pending</Text>
+                  </View>
+                </View>
+                <Text style={{ fontSize: 12, color: c.text2 }}>
+                  {`Queued offline · ${formatQueuedAt(item.queuedAt)}`}
+                </Text>
+              </View>
+            ))}
+            <View style={[s.fbActionsRow, div]}>
+              <View style={s.fbActions}>
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel="Send queued feedback now"
+                  onPress={onSendQueueNow}
+                  style={s.linkBtn}
+                >
+                  <Text style={[s.rt, { color: c.primary, fontSize: 13 }]}>
+                    {sendingQueue ? "Sending…" : "Send now"}
+                  </Text>
+                </Pressable>
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel="Clear queued feedback"
+                  onPress={onClearQueue}
+                  style={s.linkBtn}
+                >
+                  <Text style={[s.rt, { color: c.danger, fontSize: 13 }]}>Clear queue</Text>
+                </Pressable>
+              </View>
+              {queueStatus ? (
+                <Text style={{ fontSize: 12, color: c.text2 }}>{queueStatus}</Text>
+              ) : null}
+            </View>
+          </View>
+        )}
         <Text style={{ color: c.text2, fontSize: 13, textAlign: "center", marginTop: 6 }}>
           No account. No ads. No tracking.
         </Text>
@@ -572,8 +761,27 @@ const s = StyleSheet.create({
   sec: { fontSize: 13, fontWeight: "600", marginTop: 6 },
   box: { borderWidth: 1, borderRadius: 12, overflow: "hidden" },
   seg: { flexDirection: "row", borderWidth: 1, borderRadius: 10, alignSelf: "flex-start" },
+  segFull: { flexDirection: "row", borderWidth: 1, borderRadius: 10, overflow: "hidden" },
   segBtn: { paddingHorizontal: 14, paddingVertical: 8 },
   row: { flexDirection: "row", alignItems: "center", padding: 14, minHeight: 48, gap: 12 },
+  rowCol: { padding: 14, gap: 8 },
+  previewWell: {
+    borderRadius: 10,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 10,
+  },
+  pill: { paddingHorizontal: 8, paddingVertical: 3, borderRadius: 999 },
+  pillText: { fontSize: 11, fontWeight: "700" },
+  fbRow: { paddingHorizontal: 14, paddingVertical: 12, gap: 4 },
+  fbTop: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", gap: 8 },
+  fbTitle: { fontSize: 14, fontWeight: "700", flex: 1 },
+  fbActionsRow: { paddingHorizontal: 14, paddingVertical: 10, gap: 6 },
+  fbActions: { flexDirection: "row", gap: 16 },
+  linkBtn: { minHeight: 36, justifyContent: "center" },
   rt: { fontSize: 15, fontWeight: "600" },
   sub: { fontSize: 13, marginTop: 2 },
   field: { padding: 14, gap: 6 },

@@ -299,7 +299,7 @@ describe("PR 15c Theme & show roman transliteration", () => {
     expect(wordOff).not.toContain(senseWithAll.also_heard[0]!.roman);
     pressables.find((p) => p.label.startsWith("Share "))?.onPress?.();
     expect(shareMock).toHaveBeenCalledWith({
-      message: `${entryWithAll.headword} — ${senseWithAll.formal_hindi.devanagari}`,
+      message: `${entryWithAll.headword} — ${senseWithAll.formal_hindi.devanagari}\n${senseWithAll.english_gloss}\nExample: ${senseWithAll.example.hindi_devanagari} — ${senseWithAll.example.english}`,
     });
 
     // Saved screen

@@ -1,4 +1,4 @@
-import type { Entry } from "@mool/schema";
+import type { Entry, Sense } from "@mool/schema";
 import type { SearchHit } from "@mool/search-core";
 
 export type SearchViewState = "idle" | "typing" | "reverse" | "no-result";
@@ -112,4 +112,21 @@ export function pickWordOfTheDay(
   if (active.length === 0) return undefined;
   const day = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86_400_000;
   return active[day % active.length];
+}
+
+/** Format a dictionary entry and sense for the native Share sheet. */
+export function formatShareMessage(
+  entry: Entry,
+  sense: Sense,
+  showTransliteration: boolean,
+): string {
+  const header = showTransliteration
+    ? `${entry.headword} — ${sense.formal_hindi.devanagari} (${sense.formal_hindi.transliteration_simple})`
+    : `${entry.headword} — ${sense.formal_hindi.devanagari}`;
+  const lines = [header];
+  if (sense.english_gloss) lines.push(sense.english_gloss);
+  if (sense.example?.hindi_devanagari) {
+    lines.push(`Example: ${sense.example.hindi_devanagari} — ${sense.example.english}`);
+  }
+  return lines.join("\n");
 }

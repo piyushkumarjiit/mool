@@ -1,5 +1,17 @@
 export type ThemeMode = "light" | "dark";
 export type ThemePreference = "system" | ThemeMode;
+export type HindiTextSize = "normal" | "large" | "extra_large";
+
+export const HINDI_TEXT_SCALES: Record<HindiTextSize, number> = {
+  normal: 1,
+  large: 1.2,
+  extra_large: 1.4,
+};
+
+/** Scale a base Devanagari font size by the user's Hindi text-size preference. */
+export function scaleHindiSize(baseSize: number, size: HindiTextSize): number {
+  return Math.round(baseSize * HINDI_TEXT_SCALES[size]);
+}
 
 export interface ThemeColors {
   bg: string;
