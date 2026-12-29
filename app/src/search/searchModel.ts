@@ -28,6 +28,19 @@ export function isLooseHindiMatch(hits: readonly SearchHit[]): boolean {
   return kind === "close" || kind === "prefix" || kind === "phrase";
 }
 
+/** True when any search hit is an exact match for the trimmed query (headword or matched Hindi). */
+export function hasExactMatch(query: string, hits: readonly SearchHit[]): boolean {
+  const q = query.trim().normalize("NFC").toLowerCase();
+  if (!q) return false;
+  return hits.some(
+    (hit) =>
+      hit.entry.headword.trim().normalize("NFC").toLowerCase() === q ||
+      hit.hindi?.kind === "exact" ||
+      hit.hindi?.devanagari.trim().normalize("NFC").toLowerCase() === q ||
+      hit.hindi?.roman.trim().normalize("NFC").toLowerCase() === q,
+  );
+}
+
 /** Split a headword into matched prefix and remainder for bold prefix highlighting. */
 export function splitMatchedPrefix(
   headword: string,
