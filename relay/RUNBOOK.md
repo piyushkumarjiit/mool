@@ -34,7 +34,7 @@ done
 wrangler deploy --config relay/wrangler.toml
 ```
 
-- Ensure the `app-problem` label exists in `piyushkumarjiit/mool-feedback` before deploying, and never deploy a relay older than this commit (older relays reject `app_problem` with `400`).
+- Ensure the `app-problem` and `reason:pronunciation` labels exist in `piyushkumarjiit/mool-feedback` before deploying, deploy the relay before releasing any app build that sends `reason: "pronunciation"` (so offline-queued reports are not dropped with `400`), and never deploy a relay older than this commit (older relays reject `app_problem` and `reason: "pronunciation"` with `400`).
 
 ### 3.1 Prerequisite — Admin in `data/experts.json`
 

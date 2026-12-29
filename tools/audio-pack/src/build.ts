@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import {
   copyFileSync,
   existsSync,
@@ -146,6 +147,20 @@ function formatRegistry(entries: Array<{ id: string; importPath: string }>): str
   ].join("\n");
 }
 
+function toSafeAssetStem(id: string, usedStems: Set<string>): string {
+  const base = id.replace(/[^0-9A-Za-z._-]/g, "_");
+  let stem = base;
+  if (stem !== id || usedStems.has(stem)) {
+    const hash = createHash("sha256").update(id).digest("hex").slice(0, 8);
+    stem = `${base}-${hash}`;
+  }
+  while (usedStems.has(stem)) {
+    stem = `${stem}_`;
+  }
+  usedStems.add(stem);
+  return stem;
+}
+
 /**
  * Copy clips matching `idsFile` from `clipsDir` into `outAssetsDir` as individual assets
  * and generate `outRegistryFile` with static `require(...)` references (no on-device zip/unpack).
@@ -165,6 +180,7 @@ export function buildClipBundle(opts: BuildClipBundleOptions): BuildClipBundleRe
   const bundledIds: string[] = [];
   const missingIds: string[] = [];
   const registryEntries: Array<{ id: string; importPath: string }> = [];
+  const usedStems = new Set<string>();
   let totalBytes = 0;
 
   const regDir = resolve(outRegistryFile, "..");
@@ -175,7 +191,7 @@ export function buildClipBundle(opts: BuildClipBundleOptions): BuildClipBundleRe
       continue;
     }
     const ext = extname(src).toLowerCase();
-    const destName = `${id}${ext}`;
+    const destName = `${toSafeAssetStem(id, usedStems)}${ext}`;
     const dest = join(outAssetsDir, destName);
     copyFileSync(src, dest);
     totalBytes += statSync(dest).size;

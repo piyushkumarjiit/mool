@@ -1,4 +1,12 @@
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import {
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
@@ -50,6 +58,31 @@ describe("tools/audio-pack", () => {
     const reg = readFileSync(outRegistryFile, "utf8");
     expect(reg).toContain('"water": require("../../assets/audio/water.m4a")');
     expect(reg).toContain('"hospital": require("../../assets/audio/hospital.opus")');
+  });
+
+  it("sanitizes colon-containing ids to portable asset filenames without collisions", () => {
+    const root = makeTempDir();
+    const clipsDir = join(root, "clips");
+    const idsFile = join(root, "ids.txt");
+    const outAssetsDir = join(root, "app/assets/audio");
+    const outRegistryFile = join(root, "app/src/audio/clipRegistry.ts");
+    mkdirSync(clipsDir, { recursive: true });
+    writeFileSync(join(clipsDir, "water:s1.m4a"), "colon-clip");
+    writeFileSync(join(clipsDir, "water:s1:alt:0.m4a"), "alt-clip");
+    writeFileSync(join(clipsDir, "water_s1.m4a"), "underscore-clip");
+    writeFileSync(idsFile, "water:s1\nwater:s1:alt:0\nwater_s1\n");
+
+    const res = buildClipBundle({ clipsDir, idsFile, outAssetsDir, outRegistryFile });
+    expect(res.bundledIds).toEqual(["water:s1", "water:s1:alt:0", "water_s1"]);
+    const assetFiles = readdirSync(outAssetsDir).sort();
+    expect(assetFiles).toHaveLength(3);
+    expect(assetFiles.every((name) => !name.includes(":"))).toBe(true);
+    expect(assetFiles).toContain("water_s1.m4a");
+
+    const reg = readFileSync(outRegistryFile, "utf8");
+    expect(reg).toContain('"water:s1": require("../../assets/audio/water_s1-');
+    expect(reg).toContain('"water:s1:alt:0": require("../../assets/audio/water_s1_alt_0-');
+    expect(reg).toContain('"water_s1": require("../../assets/audio/water_s1.m4a")');
   });
 
   it("generates an empty registry when zero clips are present", () => {

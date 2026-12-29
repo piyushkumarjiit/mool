@@ -44,11 +44,13 @@ function getEligibleClip({
   return resolveBundledClip(clipKeys, clips ?? BUNDLED_CLIPS);
 }
 
-/** Return true when either an eligible bundled clip or phone TTS is available. */
+/** Return true when either an eligible bundled clip (with a registered player) or phone TTS is available. */
 export function canPlayPronunciation(
-  opts: Omit<PronunciationOptions, "text" | "clipPlayer" | "speakFn">,
+  opts: Omit<PronunciationOptions, "text" | "speakFn">,
 ): boolean {
-  return Boolean(opts.ttsAvailable) || getEligibleClip(opts) !== null;
+  if (opts.ttsAvailable) return true;
+  const player = opts.clipPlayer === undefined ? defaultClipPlayer : opts.clipPlayer;
+  return player !== null && getEligibleClip(opts) !== null;
 }
 
 /**

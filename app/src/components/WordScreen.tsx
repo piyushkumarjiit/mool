@@ -322,8 +322,9 @@ export function WordScreen({
           {sense.alt_formal_hindi.length > 0 && (
             <View style={card}>
               <Text style={[s.sec, { color: c.text2 }]}>Also formal</Text>
-              {sense.alt_formal_hindi.map((alt) =>
+              {sense.alt_formal_hindi.map((alt, altIdx) =>
                 hindiRow(alt, 20, false, [
+                  `${entry.entry_id}:${sense.sense_id}:alt:${altIdx}`,
                   `${entry.entry_id}:${sense.sense_id}:${alt.devanagari}`,
                   alt.devanagari,
                 ]),

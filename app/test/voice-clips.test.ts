@@ -10,7 +10,11 @@ vi.mock("expo-speech", () => ({
 }));
 
 import { resolveBundledClip } from "../src/audio/clipRegistry.js";
-import { canPlayPronunciation, playPronunciation } from "../src/audio/pronunciation.js";
+import {
+  canPlayPronunciation,
+  playPronunciation,
+  setDefaultClipPlayer,
+} from "../src/audio/pronunciation.js";
 import { getVoiceClipPolicy, isEntryClipEligible } from "../src/audio/voiceConfig.js";
 import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
 
@@ -109,7 +113,35 @@ describe("voice clip config, eligibility, and fallback", () => {
         clips,
         ttsAvailable: false,
       }),
+    ).toBe(false);
+
+    expect(
+      canPlayPronunciation({
+        entry: approved,
+        clipKeys: ["water:s1"],
+        useVoiceClips: true,
+        policy: "reviewed",
+        clips,
+        clipPlayer: { play },
+        ttsAvailable: false,
+      }),
     ).toBe(true);
+
+    setDefaultClipPlayer({ play });
+    try {
+      expect(
+        canPlayPronunciation({
+          entry: approved,
+          clipKeys: ["water:s1"],
+          useVoiceClips: true,
+          policy: "reviewed",
+          clips,
+          ttsAvailable: false,
+        }),
+      ).toBe(true);
+    } finally {
+      setDefaultClipPlayer(null);
+    }
 
     // Approved + clips enabled -> plays clip without calling TTS.
     const r1 = await playPronunciation({
