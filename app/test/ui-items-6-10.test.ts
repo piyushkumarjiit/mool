@@ -61,6 +61,9 @@ vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
 }));
 vi.mock("expo-file-system", () => import("./fakeFileSystem.js"));
+vi.mock("react-native-safe-area-context", () => ({
+  useSafeAreaInsets: () => ({ top: 0, right: 0, bottom: 0, left: 0 }),
+}));
 vi.mock("react-native", () => ({
   Alert: { alert: alertMock },
   Animated: {
@@ -73,6 +76,11 @@ vi.mock("react-native", () => ({
       start: (cb?: (r: { finished: boolean }) => void) => cb?.({ finished: true }),
     }),
   },
+  Keyboard: {
+    addListener: () => ({ remove: () => {} }),
+    dismiss: () => {},
+  },
+  KeyboardAvoidingView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   Linking: { openSettings: vi.fn(), openURL: vi.fn(), sendIntent: vi.fn() },
   Modal: (p: { visible?: boolean; children?: ReactNode }) =>
     p.visible ? createElement("div", { "data-modal": "true" }, p.children) : null,
@@ -348,10 +356,14 @@ describe("UI ease-of-use items 6-10", () => {
       "Queued feedback",
     );
 
-    pressables.find((p) => p.label.startsWith("Report a problem"))?.onPress?.();
+    pressables.find((p) => (p.label || p.text).startsWith("Report a problem"))?.onPress?.();
+    // ProblemSheet is React.lazy; wait (bounded) for its chunk to resolve and the sheet to render.
+    for (let i = 0; i < 100 && !pressables.some((p) => p.label === "Close"); i++) {
+      renderWith(store, createElement(SettingsScreen, { store }));
+      await new Promise((r) => setTimeout(r, 10));
+    }
     renderWith(store, createElement(SettingsScreen, { store }));
-    await flush();
-    renderWith(store, createElement(SettingsScreen, { store }));
+    expect(pressables.some((p) => p.label === "Close")).toBe(true);
 
     await store.enqueueFeedback({
       payload: {
