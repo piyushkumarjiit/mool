@@ -135,7 +135,7 @@ const s = StyleSheet.create({
     gap: 12,
   },
   backBtn: { minWidth: 44, minHeight: 44, alignItems: "center", justifyContent: "center" },
-  indexScroll: { flexGrow: 0 },
+  indexScroll: { flexGrow: 0, flexShrink: 0 },
   indexBar: { flexGrow: 1, justifyContent: "center", alignItems: "center", paddingHorizontal: 2 },
   indexItem: { minWidth: 44, minHeight: 44, alignItems: "center", justifyContent: "center" },
 });
