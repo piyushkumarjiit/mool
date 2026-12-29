@@ -45,7 +45,7 @@ Upload the resulting `.aab` to Google Play Console (closed test track first if t
 
 ## 3. iOS TestFlight (`$99/yr` Apple Developer Program)
 
-`app/app.json` sets `ios.bundleIdentifier: "org.mool.dictionary"`, `ios.buildNumber`, and `ios.infoPlist.ITSAppUsesNonExemptEncryption: false` (Mool uses only standard HTTPS/TLS and OS secure storage).
+`app/app.json` sets `ios.bundleIdentifier: "com.caldvik.mool"`, `ios.buildNumber`, and `ios.infoPlist.ITSAppUsesNonExemptEncryption: false` (Mool uses only standard HTTPS/TLS and OS secure storage).
 
 ```bash
 cd app
