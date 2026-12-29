@@ -196,7 +196,7 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
                 ? "Type English, Hindi in देवनागरी, or Hindi in roman letters."
                 : `Return opens ${hits[0]?.entry.headword ?? ""}.`}
             </Text>
-            {!hasExactMatch(query, hits) && (
+            {!hasExactMatch(hits) && (
               <Pressable
                 accessibilityRole="button"
                 accessibilityLabel={`Can’t find it? Suggest “${query.trim()}”`}

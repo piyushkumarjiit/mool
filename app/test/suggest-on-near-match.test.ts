@@ -108,9 +108,30 @@ vi.mock("../src/snapshot/loader.js", async (importOriginal) => {
           },
         },
       };
+      const cafeEntry = {
+        ...base,
+        entry_id: "01CAFE00000000000000000000",
+        headword: "café",
+        headword_norm: "cafe",
+        published_revision: {
+          ...base.published_revision,
+          payload: {
+            ...base.published_revision.payload,
+            headword: "café",
+            senses: [
+              {
+                ...base.published_revision.payload.senses[0]!,
+                english_gloss: "coffeehouse",
+                also_heard: [],
+                alt_formal_hindi: [],
+              },
+            ],
+          },
+        },
+      };
       return {
         ...snap,
-        entries: [...snap.entries, miniEntry],
+        entries: [...snap.entries, miniEntry, cafeEntry],
       };
     },
   };
@@ -172,6 +193,12 @@ describe("SearchScreen suggest row on near matches", () => {
     expect(html.indexOf("water")).toBeLessThan(html.indexOf("Can’t find it?"));
   });
 
+  it("hides quiet suggest row for an exact diacritic-folded English headword (cafe -> café)", () => {
+    const html = render(createElement(SearchScreen, { initialQuery: "cafe" }));
+    expect(html).toContain("café");
+    expect(html).not.toContain("Can’t find it?");
+  });
+
   it("hides quiet suggest row for an exact English headword regardless of case and whitespace", () => {
     const html = render(createElement(SearchScreen, { initialQuery: "  WATER  " }));
     expect(html).toContain("water");
@@ -211,7 +238,7 @@ describe("SearchScreen suggest row on near matches", () => {
     expect(html).not.toContain("Can’t find it?");
   });
 
-  it("hasExactMatch returns false for empty query", () => {
-    expect(hasExactMatch("   ", [])).toBe(false);
+  it("hasExactMatch returns false for empty hits", () => {
+    expect(hasExactMatch([])).toBe(false);
   });
 });
