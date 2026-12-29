@@ -3,7 +3,6 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { loadBundledSnapshot } from "../src/snapshot/loader.js";
 import { createLocalStore, MemoryStorage, type FeedbackPayload } from "../src/store/localStore.js";
-import { scaleHindiSize } from "../src/theme/tokens.js";
 
 const focusEffects: Array<() => unknown> = [];
 let runUseEffect = true;
@@ -237,10 +236,6 @@ describe("UI ease-of-use items 6-10", () => {
   });
 
   it("Item 8: Hindi text size scales Devanagari and persists in localStore", async () => {
-    expect(scaleHindiSize(28, "normal")).toBe(28);
-    expect(scaleHindiSize(28, "large")).toBe(34);
-    expect(scaleHindiSize(28, "extra_large")).toBe(39);
-
     const store = createLocalStore(new MemoryStorage());
     expect(await store.getHindiTextSize()).toBe("normal");
     await store.setHindiTextSize("large");

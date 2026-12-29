@@ -8,11 +8,6 @@ export const HINDI_TEXT_SCALES: Record<HindiTextSize, number> = {
   extra_large: 1.4,
 };
 
-/** Scale a base Devanagari font size by the user's Hindi text-size preference. */
-export function scaleHindiSize(baseSize: number, size: HindiTextSize): number {
-  return Math.round(baseSize * HINDI_TEXT_SCALES[size]);
-}
-
 export interface ThemeColors {
   bg: string;
   surface: string;
