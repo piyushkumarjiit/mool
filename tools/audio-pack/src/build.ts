@@ -8,7 +8,7 @@ import {
   statSync,
   writeFileSync,
 } from "node:fs";
-import { basename, extname, join, posix, relative, resolve } from "node:path";
+import { basename, extname, join, relative, resolve } from "node:path";
 
 const SUPPORTED_EXTS = [".m4a", ".opus", ".aac", ".mp3", ".ogg", ".wav"] as const;
 const SAFE_ID_RE = /^[0-9A-Za-z._:-]{1,128}$/;
@@ -198,7 +198,7 @@ export function buildClipBundle(opts: BuildClipBundleOptions): BuildClipBundleRe
     bundledIds.push(id);
 
     const rel = relative(regDir, dest).split("\\").join("/");
-    const importPath = rel.startsWith(".") ? rel : posix.join(".", rel);
+    const importPath = rel.startsWith("./") || rel.startsWith("../") ? rel : `./${rel}`;
     registryEntries.push({ id, importPath });
   }
 

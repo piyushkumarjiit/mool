@@ -85,6 +85,21 @@ describe("tools/audio-pack", () => {
     expect(reg).toContain('"water_s1": require("../../assets/audio/water_s1.m4a")');
   });
 
+  it("uses ./ relative require path when assets are under the registry directory", () => {
+    const root = makeTempDir();
+    const clipsDir = join(root, "clips");
+    const idsFile = join(root, "ids.txt");
+    const outAssetsDir = join(root, "app/src/audio/clips");
+    const outRegistryFile = join(root, "app/src/audio/clipRegistry.ts");
+    mkdirSync(clipsDir, { recursive: true });
+    writeFileSync(join(clipsDir, "water.m4a"), "fake-m4a-data");
+    writeFileSync(idsFile, "water\n");
+
+    buildClipBundle({ clipsDir, idsFile, outAssetsDir, outRegistryFile });
+    const reg = readFileSync(outRegistryFile, "utf8");
+    expect(reg).toContain('"water": require("./clips/water.m4a")');
+  });
+
   it("generates an empty registry when zero clips are present", () => {
     const root = makeTempDir();
     const clipsDir = join(root, "clips");
