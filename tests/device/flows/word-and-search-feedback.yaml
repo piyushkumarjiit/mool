@@ -30,6 +30,9 @@ appId: com.caldvik.mool
 - extendedWaitUntil:
     visible: "Suggest “xyzzy”"
     timeout: 10000
+# Close the search keyboard first (tap outside the field) so its hide does not race
+# the sheet field's keyboard and leave "Hindi / note" focused with no keyboard.
+- tapOn: "No entry for “xyzzy”"
 - tapOn: "Suggest “xyzzy”"
 - assertVisible: "Suggest a new word"
 - scrollUntilVisible:
