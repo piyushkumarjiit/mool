@@ -1,5 +1,6 @@
 import { createElement, type ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
+import { createSearchIndex } from "@mool/search-core";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { FeedbackSheetProps } from "../src/components/FeedbackSheet.js";
 import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
@@ -129,9 +130,11 @@ vi.mock("../src/snapshot/loader.js", async (importOriginal) => {
           },
         },
       };
+      const entries = [...snap.entries, miniEntry, cafeEntry];
       return {
         ...snap,
-        entries: [...snap.entries, miniEntry, cafeEntry],
+        entries,
+        index: createSearchIndex(entries),
       };
     },
   };
