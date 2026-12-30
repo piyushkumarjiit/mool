@@ -331,17 +331,23 @@ export function WordScreen({
             <View style={card}>
               <Text style={[s.sec, { color: c.text2 }]}>Also heard</Text>
               {sense.also_heard.map((item) => (
-                <View key={item.devanagari} style={{ marginTop: 6, gap: 2 }}>
-                  <Text accessibilityLanguage="hi-IN" style={hi(20)}>
-                    {item.devanagari}
-                  </Text>
-                  <Text style={{ color: c.text2, fontSize: 14 }}>
-                    {showTransliteration ? `${item.roman} · ` : ""}
-                    {item.kind === "english_loan" ? "English loan" : "Everyday"}
-                  </Text>
-                  {item.note ? (
-                    <Text style={{ color: c.text2, fontSize: 13 }}>{item.note}</Text>
-                  ) : null}
+                <View key={item.devanagari} style={s.answerRow}>
+                  <View style={[s.wordCol, { gap: 2 }]}>
+                    <Text accessibilityLanguage="hi-IN" style={hi(20)}>
+                      {item.devanagari}
+                    </Text>
+                    <Text style={{ color: c.text2, fontSize: 14 }}>
+                      {showTransliteration ? `${item.roman} · ` : ""}
+                      {item.kind === "english_loan" ? "English loan" : "Everyday"}
+                    </Text>
+                    {item.note ? (
+                      <Text style={{ color: c.text2, fontSize: 13 }}>{item.note}</Text>
+                    ) : null}
+                  </View>
+                  <View style={s.row}>
+                    {speakBtn(item.devanagari)}
+                    {copyBtn(item.devanagari, `Copy ${item.devanagari}`)}
+                  </View>
                 </View>
               ))}
             </View>

@@ -1,7 +1,7 @@
 import type { Entry } from "@mool/schema";
 import { useRouter } from "expo-router";
 import { useRef } from "react";
-import { Pressable, SectionList, StyleSheet, Text, View } from "react-native";
+import { Pressable, ScrollView, SectionList, StyleSheet, Text, View } from "react-native";
 import { buildAllWordsSections, type WordSection } from "../search/searchModel";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { usePreferences } from "../theme/PreferencesContext";
@@ -24,12 +24,18 @@ export default function AllWordsScreen() {
     fontFamily: theme.fonts.semiBold,
     fontSize: 17,
     lineHeight: theme.devanagariLineHeight(17),
+    includeFontPadding: true,
   };
 
   return (
     <View style={[s.f1, { backgroundColor: c.bg }]}>
       <View style={[s.appbar, { borderBottomColor: c.hairline }]}>
-        <Pressable accessibilityLabel="Back" onPress={() => router.back()} style={{ padding: 6 }}>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="Back"
+          onPress={() => router.back()}
+          style={s.backBtn}
+        >
           <Text style={{ color: c.text, fontSize: 18, fontWeight: "600" }}>←</Text>
         </Pressable>
         <Text accessibilityRole="header" style={{ color: c.text, fontSize: 18, fontWeight: "700" }}>
@@ -94,18 +100,24 @@ export default function AllWordsScreen() {
             </Pressable>
           )}
         />
-        <View accessibilityLabel="Section index" style={s.indexBar}>
+        <ScrollView
+          accessibilityLabel="Section index"
+          showsVerticalScrollIndicator={false}
+          style={s.indexScroll}
+          contentContainerStyle={s.indexBar}
+        >
           {sections.map((sec, sectionIndex) => (
             <Pressable
               key={sec.title}
+              accessibilityRole="button"
               accessibilityLabel={`Jump to ${sec.title}`}
               onPress={() => jumpTo(sectionIndex)}
-              style={{ paddingHorizontal: 4, paddingVertical: 2 }}
+              style={s.indexItem}
             >
               <Text style={{ color: c.primary, fontSize: 11, fontWeight: "700" }}>{sec.title}</Text>
             </Pressable>
           ))}
-        </View>
+        </ScrollView>
       </View>
     </View>
   );
@@ -122,5 +134,8 @@ const s = StyleSheet.create({
     borderBottomWidth: 1,
     gap: 12,
   },
-  indexBar: { justifyContent: "center", alignItems: "center", paddingHorizontal: 6, gap: 2 },
+  backBtn: { minWidth: 44, minHeight: 44, alignItems: "center", justifyContent: "center" },
+  indexScroll: { flexGrow: 0, flexShrink: 0 },
+  indexBar: { flexGrow: 1, justifyContent: "center", alignItems: "center", paddingHorizontal: 2 },
+  indexItem: { minWidth: 44, minHeight: 44, alignItems: "center", justifyContent: "center" },
 });

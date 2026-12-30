@@ -175,7 +175,12 @@ function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: Local
     <View style={[s.f1, { backgroundColor: c.bg }]}>
       <View style={[s.hdr, !isSaved && { borderBottomWidth: 1, borderBottomColor: c.hairline }]}>
         {!isSaved && (
-          <Pressable accessibilityLabel="Back" onPress={() => router.back()} style={s.back}>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Back"
+            onPress={() => router.back()}
+            style={s.back}
+          >
             <Text style={[s.b6, { color: c.text, fontSize: 18 }]}>←</Text>
           </Pressable>
         )}
@@ -305,7 +310,7 @@ const s = StyleSheet.create({
   b6: { fontWeight: "600" },
   b7: { fontWeight: "700" },
   hdr: { flexDirection: "row", alignItems: "center", padding: 16, paddingBottom: 8, gap: 8 },
-  back: { padding: 4 },
+  back: { minWidth: 44, minHeight: 44, alignItems: "center", justifyContent: "center" },
   sub: { fontSize: 13, paddingHorizontal: 16, paddingBottom: 6 },
   ctrl: { paddingHorizontal: 16, paddingVertical: 6, gap: 8 },
   input: { borderWidth: 1, borderRadius: 10, paddingHorizontal: 12, minHeight: 40, fontSize: 15 },

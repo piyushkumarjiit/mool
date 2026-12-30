@@ -6,7 +6,7 @@ const pushMock = vi.fn();
 const backMock = vi.fn();
 let routeParams: Record<string, string> = {};
 let lastInput: { onSubmitEditing?: () => void } | null = null;
-const pressables: Array<{ label: string; onPress?: () => void }> = [];
+const pressables: Array<{ label: string; onPress?: () => void; style?: unknown }> = [];
 const scrollViewProps: Array<{ keyboardShouldPersistTaps?: string }> = [];
 
 function textOf(node: ReactNode): string {
@@ -47,10 +47,16 @@ vi.mock("react-native", () => ({
     lastInput = p;
     return createElement("input", { value: p.value, placeholder: p.placeholder, readOnly: true });
   },
-  Pressable: (p: { children?: ReactNode; accessibilityLabel?: string; onPress?: () => void }) => {
+  Pressable: (p: {
+    children?: ReactNode;
+    accessibilityLabel?: string;
+    onPress?: () => void;
+    style?: unknown;
+  }) => {
     pressables.push({
       label: p.accessibilityLabel ?? textOf(p.children),
       ...(p.onPress ? { onPress: p.onPress } : {}),
+      ...(p.style ? { style: p.style } : {}),
     });
     return createElement("button", { "aria-label": p.accessibilityLabel }, p.children);
   },
@@ -293,5 +299,38 @@ describe("Search & browse screens (PR 13)", () => {
     expect(html).toContain("आवश्यकता होना");
     expect(html).not.toContain("The formal word for everyday");
     expect(html).not.toContain("ज़रूरत होना");
+  });
+
+  it("shows the Roman-Hindi and Devanagari search hint on the idle SearchScreen", () => {
+    const html = render(createElement(SearchScreen));
+    expect(html).toContain("Type English, Hindi in देवनागरी, or Hindi in roman letters.");
+  });
+
+  it("labels fuzzy English hits as Closest match and omits the label on exact/prefix hits", () => {
+    const fuzzyHtml = render(createElement(SearchScreen, { initialQuery: "hospitl" }));
+    expect(fuzzyHtml).toContain("hospital");
+    expect(fuzzyHtml).toContain("Closest match");
+
+    const exactHtml = render(createElement(SearchScreen, { initialQuery: "hospital" }));
+    expect(exactHtml).toContain("hospital");
+    expect(exactHtml).not.toContain("Closest match");
+  });
+
+  it("uses at least 44x44 touch targets on SearchScreen and AllWordsScreen icon buttons", () => {
+    const has44 = (style: unknown) => {
+      const list = (Array.isArray(style) ? style : [style]).filter(Boolean) as Array<{
+        minWidth?: number;
+        minHeight?: number;
+      }>;
+      return list.some((st) => (st.minWidth ?? 0) >= 44 && (st.minHeight ?? 0) >= 44);
+    };
+    render(createElement(SearchScreen, { initialQuery: "water" }));
+    expect(has44(pressables.find((p) => p.label === "Back")?.style)).toBe(true);
+    expect(has44(pressables.find((p) => p.label === "Clear search")?.style)).toBe(true);
+
+    pressables.length = 0;
+    render(createElement(AllWordsScreen));
+    expect(has44(pressables.find((p) => p.label === "Back")?.style)).toBe(true);
+    expect(has44(pressables.find((p) => p.label === "Jump to H")?.style)).toBe(true);
   });
 });
