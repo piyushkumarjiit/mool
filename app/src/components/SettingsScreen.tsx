@@ -170,7 +170,11 @@ export function SettingsScreen({
   useFocusEffect(
     useCallback(() => {
       let active = true;
-      void store.getFeedbackQueue().then((q) => active && setFeedbackQueue(q));
+      void store.getFeedbackQueue().then((q) => {
+        if (!active) return;
+        setFeedbackQueue(q);
+        setQueueStatus(null);
+      });
       if (consumeAccessEndedNoticePending()) {
         setAccessEndedNotice(true);
       }
@@ -253,20 +257,23 @@ export function SettingsScreen({
     setQueueStatus("Sending…");
     void flushFeedbackQueue(relayOpts ? { ...relayOpts, store } : { store })
       .then(async (res) => {
-        setFeedbackQueue(await store.getFeedbackQueue());
-        if (res.remaining === 0) setQueueStatus(null);
+        const q = await store.getFeedbackQueue();
+        setFeedbackQueue(q);
+        if (q.length === 0 || res.remaining === 0) setQueueStatus(null);
         else setQueueStatus("Still offline — couldn’t send queued feedback.");
       })
       .catch(() => setQueueStatus("Couldn’t send queued feedback."))
       .finally(() => setSendingQueue(false));
   };
   const onClearQueue = () => {
+    if (sendingQueue) return;
     Alert.alert("Clear queued feedback?", "This removes unsent feedback from this phone.", [
       { text: "Cancel", style: "cancel" },
       {
         text: "Clear",
         style: "destructive",
         onPress: () => {
+          if (sendingQueue) return;
           setFeedbackQueue([]);
           setQueueStatus(null);
           void store.clearFeedbackQueue();
@@ -389,6 +396,7 @@ export function SettingsScreen({
                   fontSize: previewPx,
                   lineHeight: (theme.devanagariLineHeight ?? devanagariLineHeight)(previewPx),
                   includeFontPadding: true,
+                  flexShrink: 1,
                 }}
               >
                 चिकित्सालय
@@ -717,8 +725,10 @@ export function SettingsScreen({
                 <Pressable
                   accessibilityRole="button"
                   accessibilityLabel="Clear queued feedback"
+                  accessibilityState={{ disabled: sendingQueue }}
+                  disabled={sendingQueue}
                   onPress={onClearQueue}
-                  style={s.linkBtn}
+                  style={[s.linkBtn, sendingQueue && { opacity: 0.4 }]}
                 >
                   <Text style={[s.rt, { color: c.danger, fontSize: 13 }]}>Clear queue</Text>
                 </Pressable>
@@ -739,7 +749,10 @@ export function SettingsScreen({
             visible={problemOpen}
             onClose={() => {
               setProblemOpen(false);
-              void store.getFeedbackQueue().then(setFeedbackQueue);
+              void store.getFeedbackQueue().then((q) => {
+                setFeedbackQueue(q);
+                setQueueStatus(null);
+              });
             }}
             clientOpts={relayOpts ? { ...relayOpts, store } : { store }}
           />
@@ -778,6 +791,7 @@ const s = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 10,
     flexDirection: "row",
+    flexWrap: "wrap",
     alignItems: "center",
     justifyContent: "space-between",
     gap: 10,

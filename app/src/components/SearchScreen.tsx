@@ -191,15 +191,7 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
                       >
                         <Text style={{ color: c.text, fontSize: 14 }}>{entry.headword}</Text>
                         {hiWord ? (
-                          <Text
-                            accessibilityLanguage="hi-IN"
-                            style={{
-                              color: c.hindi,
-                              fontFamily: theme.fonts.semiBold,
-                              fontSize: 14,
-                              lineHeight: theme.devanagariLineHeight(14),
-                            }}
-                          >
+                          <Text accessibilityLanguage="hi-IN" style={hi(14)}>
                             {hiWord}
                           </Text>
                         ) : null}

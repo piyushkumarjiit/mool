@@ -35,7 +35,12 @@ const { pushMock, backMock, alertMock, voicesMock, flushQueueMock } = vi.hoisted
   flushQueueMock: vi.fn(async () => ({ sent: 1, dropped: 0, remaining: 0 })),
 }));
 
-const pressables: Array<{ label: string; text: string; onPress?: (() => void) | undefined }> = [];
+const pressables: Array<{
+  label: string;
+  text: string;
+  disabled?: boolean | undefined;
+  onPress?: (() => void) | undefined;
+}> = [];
 const inputs: Array<{
   label: string;
   value?: string | undefined;
@@ -147,11 +152,25 @@ vi.mock("react-native", () => ({
       readOnly: true,
     });
   },
-  Pressable: (p: { children?: ReactNode; accessibilityLabel?: string; onPress?: () => void }) => {
+  Pressable: (p: {
+    children?: ReactNode;
+    accessibilityLabel?: string;
+    disabled?: boolean;
+    onPress?: () => void;
+  }) => {
     const html = renderToStaticMarkup(createElement("span", null, p.children));
     const text = html.replace(/<[^>]+>/g, "");
-    pressables.push({ label: p.accessibilityLabel ?? "", text, onPress: p.onPress });
-    return createElement("button", { "aria-label": p.accessibilityLabel || text }, p.children);
+    pressables.push({
+      label: p.accessibilityLabel ?? "",
+      text,
+      disabled: p.disabled,
+      onPress: p.onPress,
+    });
+    return createElement(
+      "button",
+      { "aria-label": p.accessibilityLabel || text, disabled: p.disabled },
+      p.children,
+    );
   },
 }));
 
@@ -309,5 +328,70 @@ describe("UI ease-of-use items 8 and 10", () => {
     buttons.find((b) => b.text === "Clear")?.onPress?.();
     await flush();
     expect(await store.getFeedbackQueue()).toEqual([]);
+  });
+
+  it("Item 8: SearchScreen scales recent chip Devanagari text with Hindi text size", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    const entries = loadBundledSnapshot().entries.filter((e) => !e.is_archived);
+    const entry = entries[0]!;
+    const devanagari = entry.published_revision.payload.senses[0]!.formal_hindi.devanagari;
+    await store.recordRecent(entry.entry_id);
+    await store.setHindiTextSize("extra_large");
+
+    renderWith(store, createElement(SearchScreen, { store }));
+    await flush();
+    const html = renderWith(store, createElement(SearchScreen, { store }));
+    expect(html).toContain(`data-font-size="20" data-lang="hi-IN">${devanagari}`);
+  });
+
+  it("Item 10: SettingsScreen guards Clear queue while sending and clears queueStatus on focus", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    await store.enqueueFeedback({
+      queuedAt: Date.now(),
+      payload: {
+        v: 1,
+        client_ref: "ref-2",
+        entry_id: "ent-1",
+        headword: "hospital",
+        sense_id: "s1",
+        reason: "spelling",
+        fix: null,
+        name: null,
+        email: null,
+        app: "0.1.0",
+        snapshot: 1,
+        platform: "android",
+      },
+    });
+
+    let resolveFlush!: (v: { sent: number; dropped: number; remaining: number }) => void;
+    flushQueueMock.mockImplementationOnce(
+      () =>
+        new Promise((r) => {
+          resolveFlush = r;
+        }),
+    );
+
+    renderWith(store, createElement(SettingsScreen, { store }));
+    await flush();
+    renderWith(store, createElement(SettingsScreen, { store }));
+
+    pressables.find((p) => p.label === "Send queued feedback now")?.onPress?.();
+    const sendingHtml = renderWith(store, createElement(SettingsScreen, { store }));
+    expect(sendingHtml).toContain("Sending…");
+    const clearWhileSending = pressables.find((p) => p.label === "Clear queued feedback");
+    expect(clearWhileSending?.disabled).toBe(true);
+    clearWhileSending?.onPress?.();
+    expect(alertMock).not.toHaveBeenCalled();
+
+    resolveFlush({ sent: 0, dropped: 0, remaining: 1 });
+    await flush();
+    const offlineHtml = renderWith(store, createElement(SettingsScreen, { store }));
+    expect(offlineHtml).toContain("Still offline — couldn’t send queued feedback.");
+
+    focusEffects.at(-1)?.();
+    await flush();
+    const refocusedHtml = renderWith(store, createElement(SettingsScreen, { store }));
+    expect(refocusedHtml).not.toContain("Still offline — couldn’t send queued feedback.");
   });
 });
