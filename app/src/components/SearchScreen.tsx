@@ -1,7 +1,11 @@
-import { useRouter } from "expo-router";
-import { Suspense, lazy, useState } from "react";
-import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
+import type { Entry } from "@mool/schema";
+import * as Haptics from "expo-haptics";
+import { useFocusEffect, useRouter } from "expo-router";
+import * as Speech from "expo-speech";
+import { Suspense, lazy, useCallback, useRef, useState } from "react";
+import { Pressable, ScrollView, Share, StyleSheet, Text, TextInput, View } from "react-native";
 import {
+  formatShareMessage,
   getReverseSubtitle,
   hasExactMatch,
   isLooseHindiMatch,
@@ -10,6 +14,7 @@ import {
   splitMatchedPrefix,
 } from "../search/searchModel";
 import { useSnapshot } from "../snapshot/SnapshotContext";
+import { localStore, type LocalStore } from "../store/localStore";
 import { usePreferences } from "../theme/PreferencesContext";
 
 const FeedbackSheet = lazy(() =>
@@ -18,22 +23,57 @@ const FeedbackSheet = lazy(() =>
 
 export interface SearchScreenProps {
   initialQuery?: string;
+  store?: LocalStore;
 }
 
 /** Search tab: M4 idle, typing, reverse Hindi search, and M11 no-result states. */
-export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
+export function SearchScreen({ initialQuery = "", store = localStore }: SearchScreenProps) {
   const router = useRouter();
   const { theme, showTransliteration } = usePreferences();
   const { entries, index } = useSnapshot();
   const [query, setQuery] = useState(initialQuery);
+  const [recentIds, setRecentIds] = useState<string[]>([]);
+  const [wotdSaved, setWotdSaved] = useState(false);
   const [feedbackOpen, setFeedbackOpen] = useState(false);
+  const wotdSavedTouchedRef = useRef(false);
   const c = theme.colors;
   const hits = query.trim() ? index.search(query) : [];
   const state = resolveSearchState(query, hits);
   const wotd = pickWordOfTheDay(entries);
   const wotdSense = wotd?.published_revision.payload.senses[0];
+
+  useFocusEffect(
+    useCallback(() => {
+      let active = true;
+      wotdSavedTouchedRef.current = false;
+      void store.getRecents().then((ids) => active && setRecentIds(ids));
+      if (wotd) {
+        void store
+          .isSaved(wotd.entry_id)
+          .then((v) => active && !wotdSavedTouchedRef.current && setWotdSaved(v));
+      }
+      return () => {
+        active = false;
+      };
+    }, [store, wotd?.entry_id]),
+  );
+
+  const byId = new Map(entries.filter((e) => !e.is_archived).map((e) => [e.entry_id, e]));
+  const recentEntries = recentIds
+    .map((id) => byId.get(id))
+    .filter((e): e is Entry => Boolean(e))
+    .slice(0, 5);
+
   const openWord = (id: string, sense?: string) =>
     router.push({ pathname: "/word/[id]", params: sense ? { id, sense } : { id } });
+  const toggleWotdSave = () => {
+    if (!wotd) return;
+    const next = !wotdSaved;
+    wotdSavedTouchedRef.current = true;
+    setWotdSaved(next);
+    void (next ? store.saveWord(wotd.entry_id) : store.removeSavedWord(wotd.entry_id));
+    void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
+  };
   const box = [s.box, { backgroundColor: c.surface, borderColor: c.hairline }];
   const hi = (sz: number) => ({
     color: c.hindi,
@@ -106,6 +146,54 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
       <ScrollView contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
         {state === "idle" && (
           <>
+            {recentEntries.length > 0 && (
+              <>
+                <View style={s.secRow}>
+                  <Text style={[s.sec, { color: c.text2, marginTop: 0 }]}>Recent</Text>
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="See all recent words"
+                    onPress={() => router.push("/recent")}
+                    style={s.secLinkBtn}
+                  >
+                    <Text style={[s.b6, { color: c.primary, fontSize: 13 }]}>See all</Text>
+                  </Pressable>
+                </View>
+                <View style={s.chips}>
+                  {recentEntries.map((entry) => {
+                    const hiWord =
+                      entry.published_revision.payload.senses[0]?.formal_hindi.devanagari ?? "";
+                    return (
+                      <Pressable
+                        key={entry.entry_id}
+                        accessibilityRole="button"
+                        accessibilityLabel={`Open recent word ${entry.headword}`}
+                        onPress={() => openWord(entry.entry_id)}
+                        style={[
+                          s.recentChip,
+                          { backgroundColor: c.surface, borderColor: c.hairline },
+                        ]}
+                      >
+                        <Text style={{ color: c.text, fontSize: 14 }}>{entry.headword}</Text>
+                        {hiWord ? (
+                          <Text
+                            accessibilityLanguage="hi-IN"
+                            style={{
+                              color: c.hindi,
+                              fontFamily: theme.fonts.semiBold,
+                              fontSize: 14,
+                              lineHeight: theme.devanagariLineHeight(14),
+                            }}
+                          >
+                            {hiWord}
+                          </Text>
+                        ) : null}
+                      </Pressable>
+                    );
+                  })}
+                </View>
+              </>
+            )}
             {wotd && wotdSense && (
               <>
                 <Text style={[s.sec, { color: c.text2 }]}>Word of the day</Text>
@@ -130,12 +218,65 @@ export function SearchScreen({ initialQuery = "" }: SearchScreenProps) {
                       .
                     </Text>
                   )}
-                  <Pressable
-                    onPress={() => openWord(wotd.entry_id)}
-                    style={{ marginTop: 10, alignSelf: "flex-start" }}
-                  >
-                    <Text style={[s.b6, { color: c.primary, fontSize: 14 }]}>Open entry</Text>
-                  </Pressable>
+                  <View style={[s.wotdActions, { borderTopColor: c.hairline }]}>
+                    <View style={s.wotdActionGroup}>
+                      <Pressable
+                        accessibilityRole="button"
+                        accessibilityLabel={`Speak ${wotdSense.formal_hindi.devanagari}`}
+                        onPress={() =>
+                          Speech.speak(wotdSense.formal_hindi.devanagari, { language: "hi-IN" })
+                        }
+                        style={[
+                          s.wotdChipBtn,
+                          { backgroundColor: c.surface2, borderColor: c.border },
+                        ]}
+                      >
+                        <Text style={[s.b6, { color: c.text, fontSize: 13 }]}>🔊 Speak</Text>
+                      </Pressable>
+                      <Pressable
+                        accessibilityRole="button"
+                        accessibilityLabel={wotdSaved ? "Remove from saved" : "Save word"}
+                        accessibilityState={{ selected: wotdSaved }}
+                        onPress={toggleWotdSave}
+                        style={[
+                          s.wotdChipBtn,
+                          {
+                            backgroundColor: wotdSaved ? c.primarySoft : c.surface2,
+                            borderColor: wotdSaved ? c.primary : c.border,
+                          },
+                        ]}
+                      >
+                        <Text
+                          style={[s.b6, { color: wotdSaved ? c.primary : c.text, fontSize: 13 }]}
+                        >
+                          {wotdSaved ? "★ Saved" : "☆ Save"}
+                        </Text>
+                      </Pressable>
+                      <Pressable
+                        accessibilityRole="button"
+                        accessibilityLabel={`Share ${wotd.headword}`}
+                        onPress={() =>
+                          void Share.share({
+                            message: formatShareMessage(wotd, wotdSense, showTransliteration),
+                          }).catch(() => {})
+                        }
+                        style={[
+                          s.wotdChipBtn,
+                          { backgroundColor: c.surface2, borderColor: c.border },
+                        ]}
+                      >
+                        <Text style={[s.b6, { color: c.text, fontSize: 13 }]}>Share</Text>
+                      </Pressable>
+                    </View>
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel={`Open ${wotd.headword}`}
+                      onPress={() => openWord(wotd.entry_id)}
+                      style={s.wotdOpenBtn}
+                    >
+                      <Text style={[s.b6, { color: c.primary, fontSize: 14 }]}>Open ›</Text>
+                    </Pressable>
+                  </View>
                 </View>
               </>
             )}
@@ -304,6 +445,45 @@ const s = StyleSheet.create({
   ib: { minWidth: 44, minHeight: 44, alignItems: "center", justifyContent: "center" },
   content: { padding: 16, gap: 12 },
   sec: { fontSize: 13, fontWeight: "600", marginTop: 4 },
+  secRow: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    marginTop: 2,
+  },
+  secLinkBtn: { minHeight: 36, justifyContent: "center", paddingHorizontal: 4 },
+  chips: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
+  recentChip: {
+    minHeight: 36,
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderRadius: 999,
+    borderWidth: 1,
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 6,
+  },
+  wotdActions: {
+    marginTop: 12,
+    paddingTop: 12,
+    borderTopWidth: 1,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 8,
+    flexWrap: "wrap",
+  },
+  wotdActionGroup: { flexDirection: "row", gap: 8, flexWrap: "wrap" },
+  wotdChipBtn: {
+    minHeight: 36,
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderRadius: 8,
+    borderWidth: 1,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  wotdOpenBtn: { minHeight: 36, justifyContent: "center", paddingHorizontal: 4 },
   box: { borderWidth: 1, borderRadius: 12, overflow: "hidden" },
   lr: {
     flexDirection: "row",

@@ -50,6 +50,7 @@ vi.mock("expo-speech", () => ({
 vi.mock("expo-router", () => ({
   useRouter: () => ({ push: pushMock, back: vi.fn() }),
   useLocalSearchParams: () => routeParams,
+  useFocusEffect: (effect: () => unknown) => effect(),
 }));
 vi.mock("expo-clipboard", () => ({ setStringAsync: setStringMock }));
 vi.mock("expo-haptics", () => ({

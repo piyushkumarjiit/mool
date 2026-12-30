@@ -15,6 +15,7 @@ import {
   type TextStyle,
 } from "react-native";
 import { canPlayPronunciation, playPronunciation } from "../audio/pronunciation";
+import { formatShareMessage } from "../search/searchModel";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { localStore, type LocalStore } from "../store/localStore";
 import { usePreferences } from "../theme/PreferencesContext";
@@ -222,9 +223,7 @@ export function WordScreen({
               accessibilityLabel={`Share ${entry.headword}`}
               onPress={() =>
                 void Share.share({
-                  message: showTransliteration
-                    ? `${entry.headword} — ${sense.formal_hindi.devanagari} (${sense.formal_hindi.transliteration_simple})`
-                    : `${entry.headword} — ${sense.formal_hindi.devanagari}`,
+                  message: formatShareMessage(entry, sense, showTransliteration),
                 }).catch(() => {})
               }
               style={[s.btn, s.px10]}

@@ -208,7 +208,7 @@ describe("PR 15b Saved, Recent, and N3 gestures", () => {
     render(createElement(RecentScreen, { store }));
     await flush();
     render(createElement(RecentScreen, { store }));
-    pressables[1]?.onAccessibilityAction?.({ nativeEvent: { actionName: "remove" } });
+    pressables[2]?.onAccessibilityAction?.({ nativeEvent: { actionName: "remove" } });
     await flush();
     expect(await store.getRecents()).toEqual([]);
 

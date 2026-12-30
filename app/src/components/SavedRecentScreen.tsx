@@ -2,6 +2,7 @@ import type { Entry } from "@mool/schema";
 import { useFocusEffect, useRouter } from "expo-router";
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
+  Alert,
   Animated,
   PanResponder,
   Pressable,
@@ -32,6 +33,7 @@ function SwipeRow({
   entry,
   theme,
   showTransliteration,
+  showRemoveButton,
   removeLabel,
   top,
   onPress,
@@ -40,6 +42,7 @@ function SwipeRow({
   entry: Entry;
   theme: MoolTheme;
   showTransliteration: boolean;
+  showRemoveButton: boolean;
   removeLabel: string;
   top: boolean;
   onPress: () => void;
@@ -72,26 +75,38 @@ function SwipeRow({
         <Text style={[s.b7, { color: c.onPrimary, fontSize: 13 }]}>Remove</Text>
       </View>
       <Animated.View style={{ transform: [{ translateX: tx }] }} {...pan.panHandlers}>
-        <Pressable
-          onPress={onPress}
-          accessibilityActions={[{ name: "remove", label: removeLabel }]}
-          onAccessibilityAction={(e) =>
-            e.nativeEvent.actionName === "remove" && removeRef.current()
-          }
-          style={[s.row, { backgroundColor: c.surface }]}
-        >
-          <View style={s.f1}>
-            <Text style={[s.b6, { color: c.text, fontSize: 16 }]}>{entry.headword}</Text>
-            {showTransliteration && f?.transliteration_simple ? (
-              <Text style={{ color: c.text2, fontSize: 13, fontStyle: "italic" }}>
-                {f.transliteration_simple}
-              </Text>
-            ) : null}
-          </View>
-          <Text accessibilityLanguage="hi-IN" style={hiStyle(c.hindi, theme)}>
-            {f?.devanagari ?? ""}
-          </Text>
-        </Pressable>
+        <View style={[s.row, { backgroundColor: c.surface }]}>
+          <Pressable
+            onPress={onPress}
+            accessibilityActions={[{ name: "remove", label: removeLabel }]}
+            onAccessibilityAction={(e) =>
+              e.nativeEvent.actionName === "remove" && removeRef.current()
+            }
+            style={s.rowMain}
+          >
+            <View style={s.f1}>
+              <Text style={[s.b6, { color: c.text, fontSize: 16 }]}>{entry.headword}</Text>
+              {showTransliteration && f?.transliteration_simple ? (
+                <Text style={{ color: c.text2, fontSize: 13, fontStyle: "italic" }}>
+                  {f.transliteration_simple}
+                </Text>
+              ) : null}
+            </View>
+            <Text accessibilityLanguage="hi-IN" style={hiStyle(c.hindi, theme)}>
+              {f?.devanagari ?? ""}
+            </Text>
+          </Pressable>
+          {showRemoveButton && (
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={removeLabel}
+              onPress={() => removeRef.current()}
+              style={s.removeBtn}
+            >
+              <Text style={[s.b6, { color: c.text3, fontSize: 16 }]}>✕</Text>
+            </Pressable>
+          )}
+        </View>
       </Animated.View>
     </View>
   );
@@ -138,7 +153,7 @@ function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: Local
 
   const byId = new Map(entries.filter((e) => !e.is_archived).map((e) => [e.entry_id, e]));
   const items = ids.map((id) => byId.get(id)).filter((e): e is Entry => Boolean(e));
-  const visible = isSaved ? items.filter((e) => matches(e, filter)) : [...items];
+  const visible = items.filter((e) => matches(e, filter));
   if (isSaved && sort === "az") visible.sort((a, b) => a.headword.localeCompare(b.headword));
   const resetTimer = () => timerRef.current && clearTimeout(timerRef.current);
   const remove = (entry: Entry) => {
@@ -147,6 +162,22 @@ function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: Local
     setUndo({ entry, index: ids.indexOf(entry.entry_id) });
     resetTimer();
     timerRef.current = setTimeout(() => setUndo(null), 4000);
+  };
+  const clearAllRecents = () => {
+    Alert.alert("Clear recent words?", "This removes recent words from this phone.", [
+      { text: "Cancel", style: "cancel" },
+      {
+        text: "Clear",
+        style: "destructive",
+        onPress: () => {
+          setIds([]);
+          setFilter("");
+          setUndo(null);
+          resetTimer();
+          void store.clearRecents();
+        },
+      },
+    ]);
   };
   const restore = () => {
     if (!undo) return;
@@ -171,37 +202,54 @@ function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: Local
       ? "Words you open appear here automatically. Works offline."
       : "Turn on Keep search history in Settings to record words you open.";
 
+  const recentSubtitle =
+    items.length > 0
+      ? `Stored on this phone · works offline · ${items.length} ${items.length === 1 ? "word" : "words"}`
+      : "Stored on this phone · works offline";
+
   return (
     <View style={[s.f1, { backgroundColor: c.bg }]}>
       <View style={[s.hdr, !isSaved && { borderBottomWidth: 1, borderBottomColor: c.hairline }]}>
-        {!isSaved && (
+        <View style={s.hdrLeft}>
+          {!isSaved && (
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel="Back"
+              onPress={() => router.back()}
+              style={s.back}
+            >
+              <Text style={[s.b6, { color: c.text, fontSize: 18 }]}>←</Text>
+            </Pressable>
+          )}
+          <Text
+            accessibilityRole="header"
+            style={[s.b7, { color: c.text, fontSize: isSaved ? 28 : 18 }]}
+          >
+            {isSaved ? "Saved" : "Recent"}
+          </Text>
+        </View>
+        {!isSaved && items.length > 0 && (
           <Pressable
             accessibilityRole="button"
-            accessibilityLabel="Back"
-            onPress={() => router.back()}
-            style={s.back}
+            accessibilityLabel="Clear recent words"
+            onPress={clearAllRecents}
+            style={s.clearBtn}
           >
-            <Text style={[s.b6, { color: c.text, fontSize: 18 }]}>←</Text>
+            <Text style={[s.b6, { color: c.danger, fontSize: 14 }]}>Clear</Text>
           </Pressable>
         )}
-        <Text
-          accessibilityRole="header"
-          style={[s.b7, { color: c.text, fontSize: isSaved ? 28 : 18 }]}
-        >
-          {isSaved ? "Saved" : "Recent"}
-        </Text>
       </View>
       <Text style={[s.sub, { color: c.text2 }]}>
-        {isSaved ? "Saved on this phone · works offline" : "Stored on this phone · works offline"}
+        {isSaved ? "Saved on this phone · works offline" : recentSubtitle}
       </Text>
-      {isSaved && items.length > 0 && (
+      {items.length > 0 && (
         <View style={s.ctrl}>
           <TextInput
             value={filter}
             onChangeText={setFilter}
-            placeholder="Filter saved words"
+            placeholder={isSaved ? "Filter saved words" : "Filter recent words"}
             placeholderTextColor={c.text3}
-            accessibilityLabel="Filter saved words"
+            accessibilityLabel={isSaved ? "Filter saved words" : "Filter recent words"}
             autoCapitalize="none"
             autoCorrect={false}
             style={[
@@ -209,26 +257,28 @@ function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: Local
               { color: c.text, backgroundColor: c.surface, borderColor: c.fieldBorder },
             ]}
           />
-          <View style={[s.seg, { borderColor: c.fieldBorder, backgroundColor: c.surface }]}>
-            {(
-              [
-                ["recent", "Recent"],
-                ["az", "A–Z"],
-              ] as const
-            ).map(([m, label]) => (
-              <Pressable
-                key={m}
-                accessibilityRole="button"
-                accessibilityState={{ selected: sort === m }}
-                onPress={() => setSort(m)}
-                style={[s.segBtn, sort === m && { backgroundColor: c.primarySoft }]}
-              >
-                <Text style={[s.b6, { color: sort === m ? c.primary : c.text2, fontSize: 13 }]}>
-                  {label}
-                </Text>
-              </Pressable>
-            ))}
-          </View>
+          {isSaved && (
+            <View style={[s.seg, { borderColor: c.fieldBorder, backgroundColor: c.surface }]}>
+              {(
+                [
+                  ["recent", "Recent"],
+                  ["az", "A–Z"],
+                ] as const
+              ).map(([m, label]) => (
+                <Pressable
+                  key={m}
+                  accessibilityRole="button"
+                  accessibilityState={{ selected: sort === m }}
+                  onPress={() => setSort(m)}
+                  style={[s.segBtn, sort === m && { backgroundColor: c.primarySoft }]}
+                >
+                  <Text style={[s.b6, { color: sort === m ? c.primary : c.text2, fontSize: 13 }]}>
+                    {label}
+                  </Text>
+                </Pressable>
+              ))}
+            </View>
+          )}
         </View>
       )}
       <ScrollView contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
@@ -250,7 +300,7 @@ function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: Local
         ) : visible.length === 0 ? (
           <View style={s.empty}>
             <Text style={[s.b7, { color: c.text, fontSize: 18, textAlign: "center" }]}>
-              {`No saved words match “${filter.trim()}”`}
+              {`No ${isSaved ? "saved" : "recent"} words match “${filter.trim()}”`}
             </Text>
           </View>
         ) : (
@@ -261,8 +311,9 @@ function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: Local
                 entry={entry}
                 theme={theme}
                 showTransliteration={showTransliteration}
-                top={idx > 0}
+                showRemoveButton={!isSaved}
                 removeLabel={`Remove ${entry.headword} from ${mode}`}
+                top={idx > 0}
                 onPress={() =>
                   router.push({ pathname: "/word/[id]", params: { id: entry.entry_id } })
                 }
@@ -309,8 +360,31 @@ const s = StyleSheet.create({
   f1: { flex: 1 },
   b6: { fontWeight: "600" },
   b7: { fontWeight: "700" },
-  hdr: { flexDirection: "row", alignItems: "center", padding: 16, paddingBottom: 8, gap: 8 },
-  back: { minWidth: 44, minHeight: 44, alignItems: "center", justifyContent: "center" },
+  hdr: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    padding: 16,
+    paddingBottom: 8,
+    gap: 8,
+  },
+  hdrLeft: { flexDirection: "row", alignItems: "center", gap: 8, flex: 1, minWidth: 0 },
+  back: {
+    minWidth: 44,
+    minHeight: 44,
+    alignItems: "center",
+    justifyContent: "center",
+    borderRadius: 8,
+  },
+  clearBtn: { minHeight: 44, paddingHorizontal: 10, justifyContent: "center", borderRadius: 8 },
+  removeBtn: {
+    minWidth: 44,
+    minHeight: 44,
+    alignItems: "center",
+    justifyContent: "center",
+    borderRadius: 8,
+    marginRight: -6,
+  },
   sub: { fontSize: 13, paddingHorizontal: 16, paddingBottom: 6 },
   ctrl: { paddingHorizontal: 16, paddingVertical: 6, gap: 8 },
   input: { borderWidth: 1, borderRadius: 10, paddingHorizontal: 12, minHeight: 40, fontSize: 15 },
@@ -326,7 +400,21 @@ const s = StyleSheet.create({
     justifyContent: "center",
     paddingHorizontal: 18,
   },
-  row: { flexDirection: "row", alignItems: "center", padding: 14, minHeight: 48, gap: 12 },
+  row: {
+    flexDirection: "row",
+    alignItems: "center",
+    paddingHorizontal: 14,
+    minHeight: 48,
+    gap: 12,
+  },
+  rowMain: {
+    flex: 1,
+    minWidth: 0,
+    flexDirection: "row",
+    alignItems: "center",
+    paddingVertical: 14,
+    gap: 12,
+  },
   empty: { alignItems: "center", padding: 24, gap: 10 },
   es: { fontSize: 14, textAlign: "center", lineHeight: 20 },
   btn: { paddingHorizontal: 20, minHeight: 46, borderRadius: 12, justifyContent: "center" },
