@@ -81,6 +81,9 @@ vi.mock("expo-router", () => ({
   useRouter: () => ({ push: pushMock, back: backMock }),
   useFocusEffect: (effect: () => unknown) => effect(),
 }));
+vi.mock("react-native-safe-area-context", () => ({
+  useSafeAreaInsets: () => ({ top: 0, right: 0, bottom: 0, left: 0 }),
+}));
 vi.mock("react-native", () => {
   const textOf = (node: ReactNode): string => {
     if (node == null || typeof node === "boolean") return "";

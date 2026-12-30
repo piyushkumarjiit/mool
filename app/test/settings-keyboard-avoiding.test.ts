@@ -18,13 +18,25 @@ vi.mock("expo-router", () => ({
   useFocusEffect: vi.fn(),
 }));
 vi.mock("react-native-safe-area-context", () => ({
-  useSafeAreaInsets: () => ({ top: 0, right: 0, bottom: 0, left: 0 }),
+  useSafeAreaInsets: () => ({ top: 47, right: 0, bottom: 0, left: 0 }),
 }));
 
 vi.mock("react-native", () => ({
   Alert: { alert: vi.fn() },
-  KeyboardAvoidingView: (p: { behavior?: string; children?: ReactNode }) =>
-    createElement("section", { "data-kav": "true", "data-behavior": p.behavior }, p.children),
+  KeyboardAvoidingView: (p: {
+    behavior?: string;
+    keyboardVerticalOffset?: number;
+    children?: ReactNode;
+  }) =>
+    createElement(
+      "section",
+      {
+        "data-kav": "true",
+        "data-behavior": p.behavior,
+        "data-keyboard-vertical-offset": p.keyboardVerticalOffset,
+      },
+      p.children,
+    ),
   Linking: { openSettings: vi.fn(), openURL: vi.fn(), sendIntent: vi.fn() },
   Platform: platformRef,
   Pressable: (p: { accessibilityLabel?: string; children?: ReactNode }) =>
@@ -85,7 +97,9 @@ describe("SettingsScreen KeyboardAvoidingView wrapper", () => {
 
   it("wraps ScrollView in KeyboardAvoidingView with platform-appropriate behavior", () => {
     const androidHtml = renderToStaticMarkup(createElement(SettingsScreen, {}));
-    const kavStart = androidHtml.indexOf('<section data-kav="true" data-behavior="height">');
+    const kavStart = androidHtml.indexOf(
+      '<section data-kav="true" data-behavior="height" data-keyboard-vertical-offset="47">',
+    );
     const kavEnd = androidHtml.lastIndexOf("</section>");
     const scrollStart = androidHtml.indexOf('<main data-scroll="true">');
     const scrollEnd = androidHtml.indexOf("</main>");
@@ -99,6 +113,8 @@ describe("SettingsScreen KeyboardAvoidingView wrapper", () => {
 
     platformRef.OS = "ios";
     const iosHtml = renderToStaticMarkup(createElement(SettingsScreen, {}));
-    expect(iosHtml).toContain('<section data-kav="true" data-behavior="padding">');
+    expect(iosHtml).toContain(
+      '<section data-kav="true" data-behavior="padding" data-keyboard-vertical-offset="47">',
+    );
   });
 });

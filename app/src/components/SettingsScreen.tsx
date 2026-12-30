@@ -14,6 +14,7 @@ import {
   TextInput,
   View,
 } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import appPkg from "../../package.json";
 import { BUNDLED_CLIPS } from "../audio/clipRegistry";
 import { getVoiceClipPolicy } from "../audio/voiceConfig";
@@ -152,6 +153,7 @@ export function SettingsScreen({
   const fonts = theme.fonts ?? FONT_FAMILIES;
   const c = theme.colors;
   const router = useRouter();
+  const insets = useSafeAreaInsets();
   const { version, entries, checkForUpdates } = useSnapshot();
   const [updateStatus, setUpdateStatus] = useState<string | null>(null);
   const [checkingUpdate, setCheckingUpdate] = useState(false);
@@ -311,7 +313,11 @@ export function SettingsScreen({
           Settings
         </Text>
       </View>
-      <KeyboardAvoidingView behavior={isIOS ? "padding" : "height"} style={s.f1}>
+      <KeyboardAvoidingView
+        behavior={isIOS ? "padding" : "height"}
+        keyboardVerticalOffset={insets.top}
+        style={s.f1}
+      >
         <ScrollView contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
           <Text style={[s.sec, { color: c.text2 }]}>Appearance</Text>
           <View
