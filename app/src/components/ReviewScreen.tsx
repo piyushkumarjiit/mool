@@ -740,6 +740,52 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
                   ) : null}
                 </View>
               ) : null}
+
+              <View style={s.subActionRow}>
+                {patchResult.mode === "one_tap" && !editing ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Edit and accept"
+                    onPress={startEditing}
+                    style={s.textActionBtn}
+                  >
+                    <Text style={{ color: c.primary, fontSize: 13, fontWeight: "600" }}>
+                      Edit before accepting
+                    </Text>
+                  </Pressable>
+                ) : editing ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Cancel edit"
+                    onPress={() => setEditing(false)}
+                    style={s.textActionBtn}
+                  >
+                    <Text style={{ color: c.text2, fontSize: 13, fontWeight: "600" }}>
+                      Cancel edit
+                    </Text>
+                  </Pressable>
+                ) : (
+                  <View />
+                )}
+
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel="Skip"
+                  disabled={submitting || queue.length <= 1}
+                  onPress={() => advanceQueue(false)}
+                  style={s.textActionBtn}
+                >
+                  <Text
+                    style={{
+                      color: queue.length > 1 ? c.text2 : c.text3,
+                      fontSize: 13,
+                      fontWeight: "600",
+                    }}
+                  >
+                    Skip ›
+                  </Text>
+                </Pressable>
+              </View>
             </View>
           </ScrollView>
 
@@ -807,52 +853,6 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
                 style={[s.rejectBtn, { borderColor: c.danger }]}
               >
                 <Text style={[s.rejectBtnText, { color: c.danger }]}>Reject</Text>
-              </Pressable>
-            </View>
-
-            <View style={s.subActionRow}>
-              {patchResult.mode === "one_tap" && !editing ? (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Edit and accept"
-                  onPress={startEditing}
-                  style={s.textActionBtn}
-                >
-                  <Text style={{ color: c.primary, fontSize: 13, fontWeight: "600" }}>
-                    Edit before accepting
-                  </Text>
-                </Pressable>
-              ) : editing ? (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Cancel edit"
-                  onPress={() => setEditing(false)}
-                  style={s.textActionBtn}
-                >
-                  <Text style={{ color: c.text2, fontSize: 13, fontWeight: "600" }}>
-                    Cancel edit
-                  </Text>
-                </Pressable>
-              ) : (
-                <View />
-              )}
-
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel="Skip"
-                disabled={submitting || queue.length <= 1}
-                onPress={() => advanceQueue(false)}
-                style={s.textActionBtn}
-              >
-                <Text
-                  style={{
-                    color: queue.length > 1 ? c.text2 : c.text3,
-                    fontSize: 13,
-                    fontWeight: "600",
-                  }}
-                >
-                  Skip ›
-                </Text>
               </Pressable>
             </View>
           </View>
@@ -934,7 +934,6 @@ const s = StyleSheet.create({
     paddingHorizontal: SPACING.lg,
     paddingTop: SPACING.md,
     paddingBottom: SPACING.lg,
-    gap: SPACING.xs,
   },
   actionRow: { flexDirection: "row", gap: 10 },
   primaryBtn: {
