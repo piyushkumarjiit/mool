@@ -5,7 +5,7 @@ Mool is an offline-first English ↔ Hindi dictionary with no reader account, no
 ## What stays on your phone
 
 - **Saved words** and **search history (Recent)** never leave your device.
-- **Settings and reading preferences** (theme, transliteration, history toggle) stay on your device.
+- **Settings and reading preferences** (theme, transliteration, natural voice clips, history toggle) stay on your device.
 - **Your optional profile** (`name` and `email`) is stored only on your phone, never overwritten by dictionary updates, and can be cleared at any time with **Clear profile** in Settings or by uninstalling the app.
 
 ## What leaves your phone, and when

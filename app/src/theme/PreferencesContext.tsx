@@ -7,9 +7,11 @@ export interface PreferencesValue {
   theme: MoolTheme;
   themePreference: ThemePreference;
   showTransliteration: boolean;
+  useVoiceClips: boolean;
   hydrated: boolean;
   setThemePreference: (pref: ThemePreference) => void;
   setShowTransliteration: (show: boolean) => void;
+  setUseVoiceClips: (enabled: boolean) => void;
 }
 
 const PreferencesContext = createContext<PreferencesValue | null>(null);
@@ -25,15 +27,21 @@ export function PreferencesProvider({
   const sys = useColorScheme();
   const [themePreference, setThemePrefState] = useState<ThemePreference>("system");
   const [showTransliteration, setShowTranslitState] = useState(true);
+  const [useVoiceClips, setUseVoiceClipsState] = useState(true);
   const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
     let active = true;
-    void Promise.all([store.getThemePreference(), store.getShowTransliteration()])
-      .then(([p, s]) => {
+    void Promise.all([
+      store.getThemePreference(),
+      store.getShowTransliteration(),
+      store.getUseVoiceClips(),
+    ])
+      .then(([p, s, v]) => {
         if (!active) return;
         setThemePrefState(p);
         setShowTranslitState(s);
+        setUseVoiceClipsState(v);
       })
       .catch(() => {})
       .finally(() => {
@@ -48,6 +56,7 @@ export function PreferencesProvider({
     theme: getTheme(resolveThemeMode(themePreference, sys)),
     themePreference,
     showTransliteration,
+    useVoiceClips,
     hydrated,
     setThemePreference: (pref) => {
       setThemePrefState(pref);
@@ -56,6 +65,10 @@ export function PreferencesProvider({
     setShowTransliteration: (show) => {
       setShowTranslitState(show);
       store.setShowTransliteration(show).catch(() => {});
+    },
+    setUseVoiceClips: (enabled) => {
+      setUseVoiceClipsState(enabled);
+      store.setUseVoiceClips(enabled).catch(() => {});
     },
   };
 
@@ -73,8 +86,10 @@ export function usePreferences(): PreferencesValue {
     theme: getTheme(resolveThemeMode("system", sys)),
     themePreference: "system",
     showTransliteration: true,
+    useVoiceClips: true,
     hydrated: true,
     setThemePreference: noop,
     setShowTransliteration: noop,
+    setUseVoiceClips: noop,
   };
 }

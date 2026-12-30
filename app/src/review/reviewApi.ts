@@ -7,7 +7,14 @@ import {
 } from "./reviewerAuth";
 
 export type FeedbackReason =
-  "wrong_word" | "spelling" | "gender" | "example" | "better_word" | "new_word" | "other";
+  | "wrong_word"
+  | "spelling"
+  | "gender"
+  | "example"
+  | "better_word"
+  | "pronunciation"
+  | "new_word"
+  | "other";
 
 export interface ReviewFeedbackPayload {
   v: 1;
@@ -88,6 +95,7 @@ function isFeedbackReason(v: unknown): v is FeedbackReason {
     v === "gender" ||
     v === "example" ||
     v === "better_word" ||
+    v === "pronunciation" ||
     v === "new_word" ||
     v === "other"
   );

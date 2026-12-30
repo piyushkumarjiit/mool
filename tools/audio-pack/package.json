@@ -1,0 +1,15 @@
+{
+  "name": "@mool/audio-pack",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "mool-audio-pack": "./bin/audio-pack.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  }
+}

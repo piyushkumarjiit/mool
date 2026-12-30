@@ -3,7 +3,9 @@ import type { MoolBotClient } from "./github.js";
 
 const MAX_BYTES = 4096;
 const REASONS = new Set(
-  "wrong_word,spelling,gender,example,better_word,new_word,other,app_problem".split(","),
+  "wrong_word,spelling,gender,example,better_word,pronunciation,new_word,other,app_problem".split(
+    ",",
+  ),
 );
 const KEYS = new Set(
   "v,entry_id,headword,sense_id,reason,fix,name,email,app,snapshot,platform,client_ref".split(","),

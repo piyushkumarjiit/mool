@@ -14,6 +14,7 @@ import {
   View,
   type TextStyle,
 } from "react-native";
+import { canPlayPronunciation, playPronunciation } from "../audio/pronunciation";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { localStore, type LocalStore } from "../store/localStore";
 import { usePreferences } from "../theme/PreferencesContext";
@@ -57,7 +58,7 @@ export function WordScreen({
   store?: LocalStore;
 }) {
   const router = useRouter();
-  const { theme, showTransliteration } = usePreferences();
+  const { theme, showTransliteration, useVoiceClips } = usePreferences();
   const c = theme.colors;
   const entry = useSnapshot().entries.find(
     (item) => item.entry_id === entryId && !item.is_archived,
@@ -157,12 +158,14 @@ export function WordScreen({
     isSenseAttestedBy(entry.published_revision.provenance, "cstt", sense.sense_id),
   );
   const card = [s.card, { backgroundColor: c.surface, borderColor: c.hairline }];
-  const speakBtn = (text: string) =>
-    ttsAvailable ? (
+  const speakBtn = (text: string, clipKeys?: readonly string[]) =>
+    canPlayPronunciation({ entry, clipKeys, useVoiceClips, ttsAvailable }) ? (
       <Pressable
         accessibilityRole="button"
         accessibilityLabel={`Play ${text}`}
-        onPress={() => Speech.speak(text, { language: "hi-IN" })}
+        onPress={() =>
+          void playPronunciation({ text, entry, clipKeys, useVoiceClips, ttsAvailable })
+        }
         style={[s.btn, s.copyBtn, { borderColor: c.fieldBorder, backgroundColor: c.surface2 }]}
       >
         <Text style={[s.b6, { color: c.primary, fontSize: 15 }]}>🔊</Text>
@@ -178,7 +181,7 @@ export function WordScreen({
       <Text style={[s.b6, { color: c.primary, fontSize: 13 }]}>Copy</Text>
     </Pressable>
   );
-  const hindiRow = (item: FormalHindi, sz: number, bold = false) => {
+  const hindiRow = (item: FormalHindi, sz: number, bold = false, clipKeys?: readonly string[]) => {
     const meta = [
       showTransliteration ? item.transliteration_simple : "",
       item.gender ? GENDER[item.gender] : "",
@@ -194,7 +197,7 @@ export function WordScreen({
           {meta ? <Text style={[s.it, { color: c.text2 }]}>{meta}</Text> : null}
         </View>
         <View style={s.row}>
-          {speakBtn(item.devanagari)}
+          {speakBtn(item.devanagari, clipKeys)}
           {copyBtn(item.devanagari, `Copy ${item.devanagari}`)}
         </View>
       </View>
@@ -309,13 +312,18 @@ export function WordScreen({
             <Text style={[s.eyebrow, { color: c.text2 }]}>
               {isCsttAttested ? "FORMAL HINDI · CSTT STANDARD" : "FORMAL HINDI"}
             </Text>
-            {hindiRow(sense.formal_hindi, 28, true)}
+            {hindiRow(sense.formal_hindi, 28, true, [
+              `${entry.entry_id}:${sense.sense_id}`,
+              entry.entry_id,
+            ])}
           </View>
 
           {sense.alt_formal_hindi.length > 0 && (
             <View style={card}>
               <Text style={[s.sec, { color: c.text2 }]}>Also formal</Text>
-              {sense.alt_formal_hindi.map((alt) => hindiRow(alt, 20))}
+              {sense.alt_formal_hindi.map((alt, altIdx) =>
+                hindiRow(alt, 20, false, [`${entry.entry_id}:${sense.sense_id}:alt:${altIdx}`]),
+              )}
             </View>
           )}
 
@@ -353,7 +361,9 @@ export function WordScreen({
               {sense.example.english}
             </Text>
             <View style={[s.row, { marginTop: 10, alignSelf: "flex-start" }]}>
-              {speakBtn(sense.example.hindi_devanagari)}
+              {speakBtn(sense.example.hindi_devanagari, [
+                `${entry.entry_id}:${sense.sense_id}:example`,
+              ])}
               {copyBtn(sense.example.hindi_devanagari, "Copy example")}
             </View>
           </View>

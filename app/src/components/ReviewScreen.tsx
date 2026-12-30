@@ -19,6 +19,7 @@ import {
   TextInput,
   View,
 } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { buildMoolAcceptV1, mapFeedbackToPatch, type PatchMapResult } from "../review/patchMapper";
 import {
   fetchFeedbackContact,
@@ -47,6 +48,7 @@ const REASON_LABELS: Record<string, string> = {
   gender: "Gender fix",
   example: "Example sentence",
   better_word: "Better everyday word",
+  pronunciation: "Pronunciation",
   new_word: "New word request",
   other: "Other feedback",
 };
@@ -109,6 +111,7 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
   const { theme } = usePreferences();
   const c = theme.colors;
   const router = useRouter();
+  const insets = useSafeAreaInsets();
   const { entries, version: snapshotVersion, checkForUpdates } = useSnapshot();
 
   const [session, setSession] = useState<ReviewerSession | null>(initialSession ?? null);
@@ -428,7 +431,13 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
           </View>
         )
       ) : (
-        <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : "height"} style={s.f1}>
+        <KeyboardAvoidingView
+          behavior={Platform.OS === "ios" ? "padding" : "height"}
+          // The root stack pads every screen by insets.top, so this view's frame is
+          // offset from the screen-space keyboard frame by that much.
+          keyboardVerticalOffset={insets.top}
+          style={s.f1}
+        >
           <ScrollView contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
             {errorMsg ? (
               <View

@@ -43,7 +43,12 @@ const {
   a11yActionHandlers,
   checkForUpdatesMock,
   snapshotEntriesRef,
+  kavProps,
 } = vi.hoisted(() => ({
+  kavProps: [] as Array<{
+    behavior?: string | undefined;
+    keyboardVerticalOffset?: number | undefined;
+  }>,
   a11yActionHandlers: [] as Array<(e: { nativeEvent: { actionName: string } }) => void>,
   textInputs: [] as Array<{ label: string; onChangeText?: ((t: string) => void) | undefined }>,
   pushMock: vi.fn(),
@@ -85,7 +90,14 @@ vi.mock("react-native", () => {
   };
   return {
     Alert: { alert: vi.fn() },
-    KeyboardAvoidingView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
+    KeyboardAvoidingView: (p: {
+      behavior?: string;
+      keyboardVerticalOffset?: number;
+      children?: ReactNode;
+    }) => {
+      kavProps.push({ behavior: p.behavior, keyboardVerticalOffset: p.keyboardVerticalOffset });
+      return createElement("div", null, p.children);
+    },
     Linking: { openSettings: vi.fn(async () => {}), sendIntent: vi.fn(async () => {}) },
     Modal: (p: { visible?: boolean; children?: ReactNode }) =>
       p.visible ? createElement("div", { "data-modal": "true" }, p.children) : null,
@@ -149,6 +161,11 @@ vi.mock("react-native", () => {
     },
   };
 });
+
+// Status-bar inset used by the root stack's `paddingTop: insets.top` (128px on the CI emulator).
+vi.mock("react-native-safe-area-context", () => ({
+  useSafeAreaInsets: () => ({ top: 128, right: 0, bottom: 0, left: 0 }),
+}));
 
 vi.mock("../src/theme/PreferencesContext.js", () => ({
   usePreferences: () => ({
@@ -1130,5 +1147,42 @@ describe("ReviewScreen & SettingsScreen (PR 20b)", () => {
     const changedHtml = renderReview(props);
     expect(changedHtml).toContain("Example does not contain formal stem");
     expect(pressables.find((p) => p.label === "Save and accept")?.disabled).toBe(false);
+  });
+  it("offsets the edit form's keyboard avoidance by the root stack's top inset", async () => {
+    // RN KeyboardAvoidingView compares its parent-relative frame with the screen-space
+    // keyboard frame; keyboardVerticalOffset must be the parent's distance from the screen
+    // top, which the root stack sets to insets.top. Without it, Save and accept stays
+    // hidden under the keyboard by the status-bar height.
+    const fetchFn = vi.fn(async (input: URL | RequestInfo) => {
+      const url = typeof input === "string" ? input : String(input);
+      if (url.endsWith("/v1/review/queue")) {
+        return new Response(
+          JSON.stringify({
+            items: [
+              {
+                issue_number: 12,
+                created_at: "2026-12-15T00:00:00Z",
+                feedback: sampleFeedback({ reason: "better_word", fix: "ग्रंथ" }),
+              },
+            ],
+          }),
+          { status: 200 },
+        );
+      }
+      return new Response(JSON.stringify({ ok: true }), { status: 200 });
+    });
+    const props = {
+      initialSession: TEST_SESSION,
+      relayOpts: { relayUrl: "https://relay.test", fetchFn },
+    };
+    renderReview(props);
+    await flush();
+    renderReview(props);
+    pressables.find((p) => p.label === "Edit and accept")?.onPress?.();
+    kavProps.length = 0;
+    renderReview(props);
+
+    expect(pressables.some((p) => p.label === "Save and accept")).toBe(true);
+    expect(kavProps.at(-1)?.keyboardVerticalOffset).toBe(128);
   });
 });
