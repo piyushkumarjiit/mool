@@ -71,6 +71,7 @@ vi.mock("react-native", () => ({
   Platform: { OS: "android" },
   Share: { share: vi.fn(async () => ({ action: "sharedAction" })) },
   View: (p: { children?: ReactNode }) => createElement("div", null, p.children),
+  KeyboardAvoidingView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   Switch: () => createElement("input", { type: "checkbox", readOnly: true }),
   Text: (p: { children?: ReactNode }) => createElement("span", null, p.children),

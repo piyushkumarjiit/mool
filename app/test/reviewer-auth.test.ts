@@ -124,6 +124,7 @@ vi.mock("react-native", () => {
         p.children,
       );
     },
+    KeyboardAvoidingView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
     ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
     Share: { share: shareMock },
     StyleSheet: {
