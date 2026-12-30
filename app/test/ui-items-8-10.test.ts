@@ -113,6 +113,7 @@ vi.mock("react-native", () => ({
   },
   useColorScheme: () => "light",
   View: (p: { children?: ReactNode }) => createElement("div", null, p.children),
+  KeyboardAvoidingView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   Text: (p: { children?: ReactNode; style?: unknown; accessibilityLanguage?: string }) => {
     const flat = Array.isArray(p.style)

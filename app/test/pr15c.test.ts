@@ -66,6 +66,9 @@ vi.mock("expo-router", () => ({
 vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
 }));
+vi.mock("react-native-safe-area-context", () => ({
+  useSafeAreaInsets: () => ({ top: 0, right: 0, bottom: 0, left: 0 }),
+}));
 vi.mock("react-native", () => {
   const flatBg = (style: unknown): string | undefined => {
     const arr = Array.isArray(style) ? style.flat(Infinity) : [style];
@@ -101,6 +104,7 @@ vi.mock("react-native", () => {
     StyleSheet: { create: <T>(x: T) => x },
     useColorScheme: () => colorScheme.current,
     View: box,
+    KeyboardAvoidingView: box,
     ScrollView: box,
     Text: (p: { children?: ReactNode }) => createElement("span", null, p.children),
     TextInput: (p: { accessibilityLabel?: string; value?: string }) =>

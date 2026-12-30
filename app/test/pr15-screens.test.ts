@@ -62,6 +62,9 @@ vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
 }));
 vi.mock("expo-file-system", () => import("./fakeFileSystem.js"));
+vi.mock("react-native-safe-area-context", () => ({
+  useSafeAreaInsets: () => ({ top: 0, right: 0, bottom: 0, left: 0 }),
+}));
 vi.mock("react-native", () => ({
   Alert: { alert: alertMock },
   Linking: { openSettings: openSettingsMock, openURL: openUrlMock, sendIntent: sendIntentMock },
@@ -69,6 +72,7 @@ vi.mock("react-native", () => ({
   StyleSheet: { create: <T>(x: T) => x },
   useColorScheme: () => "light",
   View: (p: { children?: ReactNode }) => createElement("div", null, p.children),
+  KeyboardAvoidingView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   Text: (p: { children?: ReactNode }) => createElement("span", null, p.children),
   Switch: (p: { accessibilityLabel?: string; value?: boolean }) =>

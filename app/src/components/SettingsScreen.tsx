@@ -3,6 +3,7 @@ import * as Speech from "expo-speech";
 import { lazy, Suspense, useCallback, useEffect, useState, type ReactNode } from "react";
 import {
   Alert,
+  KeyboardAvoidingView,
   Linking,
   Platform,
   Pressable,
@@ -13,6 +14,7 @@ import {
   TextInput,
   View,
 } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import appPkg from "../../package.json";
 import { BUNDLED_CLIPS } from "../audio/clipRegistry";
 import { getVoiceClipPolicy } from "../audio/voiceConfig";
@@ -151,6 +153,7 @@ export function SettingsScreen({
   const fonts = theme.fonts ?? FONT_FAMILIES;
   const c = theme.colors;
   const router = useRouter();
+  const insets = useSafeAreaInsets();
   const { version, entries, checkForUpdates } = useSnapshot();
   const [updateStatus, setUpdateStatus] = useState<string | null>(null);
   const [checkingUpdate, setCheckingUpdate] = useState(false);
@@ -310,439 +313,445 @@ export function SettingsScreen({
           Settings
         </Text>
       </View>
-      <ScrollView contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
-        <Text style={[s.sec, { color: c.text2 }]}>Appearance</Text>
-        <View
-          accessibilityLabel="Theme"
-          style={[s.seg, { borderColor: c.fieldBorder, backgroundColor: c.surface }]}
-        >
-          {THEME_OPTIONS.map(({ value, label }) => {
-            const selected = themePreference === value;
-            return (
-              <Pressable
-                key={value}
-                accessibilityRole="button"
-                accessibilityLabel={label}
-                accessibilityState={{ selected }}
-                onPress={() => setThemePreference(value)}
-                style={[s.segBtn, selected && { backgroundColor: c.primarySoft }]}
-              >
-                <Text style={[s.rt, { color: selected ? c.primary : c.text2, fontSize: 13 }]}>
-                  {label}
-                </Text>
-              </Pressable>
-            );
-          })}
-        </View>
-
-        <Text style={[s.sec, { color: c.text2 }]}>Reading</Text>
-        <View style={box}>
-          <Row
-            c={c}
-            title="Show roman transliteration"
-            sub="e.g. chikitsaalay under चिकित्सालय"
-            end={
-              <Switch
-                accessibilityLabel="Show roman transliteration"
-                value={showTransliteration}
-                onValueChange={setShowTransliteration}
-              />
-            }
-          />
-          <View style={[s.rowCol, div]}>
-            <View>
-              <Text style={[s.rt, { color: c.text }]}>Hindi text size</Text>
-              <Text style={[s.sub, { color: c.text2 }]}>
-                Adjusts Devanagari script size across Mool
-              </Text>
-            </View>
-            <View
-              accessibilityLabel="Hindi text size"
-              style={[s.segFull, { borderColor: c.fieldBorder, backgroundColor: c.surface }]}
-            >
-              {HINDI_SIZE_OPTIONS.map(({ value, label }) => {
-                const selected = hindiTextSize === value;
-                return (
-                  <Pressable
-                    key={value}
-                    accessibilityRole="button"
-                    accessibilityLabel={label}
-                    accessibilityState={{ selected }}
-                    onPress={() => setHindiTextSize(value)}
-                    style={[s.segBtn, s.f1, selected && { backgroundColor: c.primarySoft }]}
-                  >
-                    <Text
-                      style={[
-                        s.rt,
-                        {
-                          color: selected ? c.primary : c.text2,
-                          fontSize: 13,
-                          textAlign: "center",
-                        },
-                      ]}
-                    >
-                      {label}
-                    </Text>
-                  </Pressable>
-                );
-              })}
-            </View>
-            <View style={[s.previewWell, { backgroundColor: c.surface2 }]}>
-              <Text
-                accessibilityLanguage="hi-IN"
-                style={{
-                  fontFamily: fonts.bold,
-                  color: c.hindi,
-                  fontSize: previewPx,
-                  lineHeight: (theme.devanagariLineHeight ?? devanagariLineHeight)(previewPx),
-                  includeFontPadding: true,
-                  flexShrink: 1,
-                }}
-              >
-                चिकित्सालय
-              </Text>
-              <Text style={{ fontSize: 12, color: c.text2 }}>
-                {`${previewPx}px (${safeHindiScale.toFixed(1)}×)`}
-              </Text>
-            </View>
+      <KeyboardAvoidingView
+        behavior={isIOS ? "padding" : "height"}
+        keyboardVerticalOffset={insets.top}
+        style={s.f1}
+      >
+        <ScrollView contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
+          <Text style={[s.sec, { color: c.text2 }]}>Appearance</Text>
+          <View
+            accessibilityLabel="Theme"
+            style={[s.seg, { borderColor: c.fieldBorder, backgroundColor: c.surface }]}
+          >
+            {THEME_OPTIONS.map(({ value, label }) => {
+              const selected = themePreference === value;
+              return (
+                <Pressable
+                  key={value}
+                  accessibilityRole="button"
+                  accessibilityLabel={label}
+                  accessibilityState={{ selected }}
+                  onPress={() => setThemePreference(value)}
+                  style={[s.segBtn, selected && { backgroundColor: c.primarySoft }]}
+                >
+                  <Text style={[s.rt, { color: selected ? c.primary : c.text2, fontSize: 13 }]}>
+                    {label}
+                  </Text>
+                </Pressable>
+              );
+            })}
           </View>
-          {showVoiceClipsSetting && (
+
+          <Text style={[s.sec, { color: c.text2 }]}>Reading</Text>
+          <View style={box}>
             <Row
               c={c}
-              top
-              title="Natural voice clips"
-              sub="Play recorded Hindi clips when available"
+              title="Show roman transliteration"
+              sub="e.g. chikitsaalay under चिकित्सालय"
               end={
                 <Switch
-                  accessibilityLabel="Natural voice clips"
-                  value={useVoiceClips}
-                  onValueChange={setUseVoiceClips}
+                  accessibilityLabel="Show roman transliteration"
+                  value={showTransliteration}
+                  onValueChange={setShowTransliteration}
                 />
               }
             />
-          )}
-          <Row
-            c={c}
-            top
-            title="Hindi voice"
-            sub={
-              isIOS
-                ? "Add one in Settings › Accessibility › Spoken Content › Voices"
-                : "Uses your phone’s Hindi voice · works offline"
-            }
-            onPress={onOpenVoiceSettings}
-            end={chevron}
-          />
-        </View>
-        {voiceNotice && (
-          <Pressable
-            accessibilityLiveRegion="polite"
-            onPress={onOpenVoiceSettings}
-            style={[s.notice, { backgroundColor: c.warnSoft, borderColor: c.warn }]}
-          >
-            <Text style={{ color: c.text, fontSize: 13 }}>
-              {isIOS
-                ? "Hindi voice: not installed — open Settings › Accessibility › Spoken Content"
-                : "Hindi voice: not installed — open phone settings"}
-            </Text>
-          </Pressable>
-        )}
-
-        <Text style={[s.sec, { color: c.text2 }]}>Dictionary</Text>
-        <View style={box}>
-          <Row
-            c={c}
-            title={`Version ${version} · ${entries.length} words`}
-            sub="Offline dictionary ready. Everything works offline."
-          />
-          <Row
-            c={c}
-            top
-            tone="primary"
-            title="Check for updates"
-            sub={updateStatus ?? "Checks GitHub Releases for new words"}
-            onPress={onCheckUpdates}
-          />
-        </View>
-
-        <Text style={[s.sec, { color: c.text2 }]}>History &amp; saved words</Text>
-        <View style={box}>
-          <Row
-            c={c}
-            title="Keep search history"
-            end={
-              <Switch
-                accessibilityLabel="Keep search history"
-                value={keepHistory}
-                onValueChange={(v) => (setKeepHistory(v), void store.setKeepHistory(v))}
+            <View style={[s.rowCol, div]}>
+              <View>
+                <Text style={[s.rt, { color: c.text }]}>Hindi text size</Text>
+                <Text style={[s.sub, { color: c.text2 }]}>
+                  Adjusts Devanagari script size across Mool
+                </Text>
+              </View>
+              <View
+                accessibilityLabel="Hindi text size"
+                style={[s.segFull, { borderColor: c.fieldBorder, backgroundColor: c.surface }]}
+              >
+                {HINDI_SIZE_OPTIONS.map(({ value, label }) => {
+                  const selected = hindiTextSize === value;
+                  return (
+                    <Pressable
+                      key={value}
+                      accessibilityRole="button"
+                      accessibilityLabel={label}
+                      accessibilityState={{ selected }}
+                      onPress={() => setHindiTextSize(value)}
+                      style={[s.segBtn, s.f1, selected && { backgroundColor: c.primarySoft }]}
+                    >
+                      <Text
+                        style={[
+                          s.rt,
+                          {
+                            color: selected ? c.primary : c.text2,
+                            fontSize: 13,
+                            textAlign: "center",
+                          },
+                        ]}
+                      >
+                        {label}
+                      </Text>
+                    </Pressable>
+                  );
+                })}
+              </View>
+              <View style={[s.previewWell, { backgroundColor: c.surface2 }]}>
+                <Text
+                  accessibilityLanguage="hi-IN"
+                  style={{
+                    fontFamily: fonts.bold,
+                    color: c.hindi,
+                    fontSize: previewPx,
+                    lineHeight: (theme.devanagariLineHeight ?? devanagariLineHeight)(previewPx),
+                    includeFontPadding: true,
+                    flexShrink: 1,
+                  }}
+                >
+                  चिकित्सालय
+                </Text>
+                <Text style={{ fontSize: 12, color: c.text2 }}>
+                  {`${previewPx}px (${safeHindiScale.toFixed(1)}×)`}
+                </Text>
+              </View>
+            </View>
+            {showVoiceClipsSetting && (
+              <Row
+                c={c}
+                top
+                title="Natural voice clips"
+                sub="Play recorded Hindi clips when available"
+                end={
+                  <Switch
+                    accessibilityLabel="Natural voice clips"
+                    value={useVoiceClips}
+                    onValueChange={setUseVoiceClips}
+                  />
+                }
               />
-            }
-          />
-          <Row
-            c={c}
-            top
-            tone="danger"
-            title="Clear search history"
-            onPress={() =>
-              Alert.alert(
-                "Clear search history?",
-                "This removes recent searches from this phone.",
-                [
-                  { text: "Cancel", style: "cancel" },
-                  {
-                    text: "Clear",
-                    style: "destructive",
-                    onPress: () => void store.clearRecents(),
-                  },
-                ],
-              )
-            }
-          />
-        </View>
+            )}
+            <Row
+              c={c}
+              top
+              title="Hindi voice"
+              sub={
+                isIOS
+                  ? "Add one in Settings › Accessibility › Spoken Content › Voices"
+                  : "Uses your phone’s Hindi voice · works offline"
+              }
+              onPress={onOpenVoiceSettings}
+              end={chevron}
+            />
+          </View>
+          {voiceNotice && (
+            <Pressable
+              accessibilityLiveRegion="polite"
+              onPress={onOpenVoiceSettings}
+              style={[s.notice, { backgroundColor: c.warnSoft, borderColor: c.warn }]}
+            >
+              <Text style={{ color: c.text, fontSize: 13 }}>
+                {isIOS
+                  ? "Hindi voice: not installed — open Settings › Accessibility › Spoken Content"
+                  : "Hindi voice: not installed — open phone settings"}
+              </Text>
+            </Pressable>
+          )}
 
-        <Text style={[s.sec, { color: c.text2 }]}>Your profile (optional)</Text>
-        <View style={box}>
-          <View style={s.field}>
-            <Text style={[s.rt, { color: c.text }]}>Name</Text>
-            <TextInput
-              value={name}
-              onChangeText={(v) => updateProfile(v, email)}
-              placeholder="Shown as credit if a change is accepted"
-              placeholderTextColor={c.text3}
-              textContentType="name"
-              autoComplete="name"
-              maxLength={50}
-              accessibilityLabel="Name"
-              style={[s.input, { color: c.text, borderColor: c.fieldBorder }]}
+          <Text style={[s.sec, { color: c.text2 }]}>Dictionary</Text>
+          <View style={box}>
+            <Row
+              c={c}
+              title={`Version ${version} · ${entries.length} words`}
+              sub="Offline dictionary ready. Everything works offline."
+            />
+            <Row
+              c={c}
+              top
+              tone="primary"
+              title="Check for updates"
+              sub={updateStatus ?? "Checks GitHub Releases for new words"}
+              onPress={onCheckUpdates}
             />
           </View>
-          <View style={[s.field, div]}>
-            <Text style={[s.rt, { color: c.text }]}>Email</Text>
-            <TextInput
-              value={email}
-              onChangeText={(v) => updateProfile(name, v)}
-              placeholder="Never published"
-              placeholderTextColor={c.text3}
-              textContentType="emailAddress"
-              autoComplete="email"
-              keyboardType="email-address"
-              autoCapitalize="none"
-              maxLength={254}
-              accessibilityLabel="Email"
-              style={[s.input, { color: c.text, borderColor: c.fieldBorder }]}
+
+          <Text style={[s.sec, { color: c.text2 }]}>History &amp; saved words</Text>
+          <View style={box}>
+            <Row
+              c={c}
+              title="Keep search history"
+              end={
+                <Switch
+                  accessibilityLabel="Keep search history"
+                  value={keepHistory}
+                  onValueChange={(v) => (setKeepHistory(v), void store.setKeepHistory(v))}
+                />
+              }
             />
-          </View>
-          {(name.length > 0 || email.length > 0) && (
             <Row
               c={c}
               top
               tone="danger"
-              title="Clear profile"
-              onPress={() => (setName(""), setEmail(""), void store.clearProfile())}
+              title="Clear search history"
+              onPress={() =>
+                Alert.alert(
+                  "Clear search history?",
+                  "This removes recent searches from this phone.",
+                  [
+                    { text: "Cancel", style: "cancel" },
+                    {
+                      text: "Clear",
+                      style: "destructive",
+                      onPress: () => void store.clearRecents(),
+                    },
+                  ],
+                )
+              }
             />
-          )}
-        </View>
-        {profileErrs.map((e) => (
-          <Text key={e} style={{ color: c.danger, fontSize: 13 }}>
-            {e}
-          </Text>
-        ))}
-        <Text style={{ color: c.text2, fontSize: 13 }}>
-          Stays on this phone. Sent only with feedback you choose to send.
-        </Text>
-
-        {accessEndedNotice && !reviewerSession ? (
-          <View
-            accessibilityLiveRegion="polite"
-            style={[s.noticeRow, { backgroundColor: c.warnSoft, borderColor: c.warn }]}
-          >
-            <Text style={[s.f1, { color: c.text, fontSize: 13 }]}>
-              <Text style={{ fontWeight: "700" }}>Reviewer access has ended. </Text>
-              Your device token was cleared. Ask an admin for a new invite code to sign in again.
-            </Text>
-            <Pressable
-              accessibilityRole="button"
-              accessibilityLabel="Dismiss notice"
-              onPress={() => setAccessEndedNotice(false)}
-              style={s.dismissBtn}
-            >
-              <Text style={{ color: c.text2, fontSize: 16 }}>✕</Text>
-            </Pressable>
           </View>
-        ) : null}
 
-        {reviewerSession ? (
-          <>
-            <Text style={[s.sec, { color: c.text2 }]}>Reviewer</Text>
-            <View style={box}>
-              <Row
-                c={c}
-                title={`Signed in as ${reviewerSession.display_name}`}
-                sub={`@${reviewerSession.handle} · ${reviewerSession.role === "admin" ? "Admin" : "Reviewer"}`}
+          <Text style={[s.sec, { color: c.text2 }]}>Your profile (optional)</Text>
+          <View style={box}>
+            <View style={s.field}>
+              <Text style={[s.rt, { color: c.text }]}>Name</Text>
+              <TextInput
+                value={name}
+                onChangeText={(v) => updateProfile(v, email)}
+                placeholder="Shown as credit if a change is accepted"
+                placeholderTextColor={c.text3}
+                textContentType="name"
+                autoComplete="name"
+                maxLength={50}
+                accessibilityLabel="Name"
+                style={[s.input, { color: c.text, borderColor: c.fieldBorder }]}
               />
-              <Row
-                c={c}
-                top
-                title="Review feedback"
-                sub="Approve or edit reader suggestions"
-                onPress={() => router.push("/review")}
-                end={chevron}
+            </View>
+            <View style={[s.field, div]}>
+              <Text style={[s.rt, { color: c.text }]}>Email</Text>
+              <TextInput
+                value={email}
+                onChangeText={(v) => updateProfile(name, v)}
+                placeholder="Never published"
+                placeholderTextColor={c.text3}
+                textContentType="emailAddress"
+                autoComplete="email"
+                keyboardType="email-address"
+                autoCapitalize="none"
+                maxLength={254}
+                accessibilityLabel="Email"
+                style={[s.input, { color: c.text, borderColor: c.fieldBorder }]}
               />
-              {reviewerSession.role === "admin" ? (
-                <Row
-                  c={c}
-                  top
-                  title="Manage reviewers"
-                  sub="Invite codes & enrolled devices"
-                  onPress={() => router.push("/manage-reviewers")}
-                  end={chevron}
-                />
-              ) : null}
+            </View>
+            {(name.length > 0 || email.length > 0) && (
               <Row
                 c={c}
                 top
                 tone="danger"
-                title="Sign out of reviewing"
-                onPress={() => {
-                  const msg =
-                    reviewerSession.role === "admin"
-                      ? "This revokes this device’s admin token. If this is your only enrolled admin device, you will need a new bootstrap secret or CLI recovery to sign back in."
-                      : "This revokes reviewing access on this phone. You will need a new invite code to sign back in.";
-                  Alert.alert("Sign out of reviewing?", msg, [
-                    { text: "Cancel", style: "cancel" },
-                    {
-                      text: "Sign out",
-                      style: "destructive",
-                      onPress: () => {
-                        void signOutReviewer(relayOpts).then(() => setReviewerSession(null));
-                      },
-                    },
-                  ]);
-                }}
+                title="Clear profile"
+                onPress={() => (setName(""), setEmail(""), void store.clearProfile())}
               />
-            </View>
-          </>
-        ) : null}
+            )}
+          </View>
+          {profileErrs.map((e) => (
+            <Text key={e} style={{ color: c.danger, fontSize: 13 }}>
+              {e}
+            </Text>
+          ))}
+          <Text style={{ color: c.text2, fontSize: 13 }}>
+            Stays on this phone. Sent only with feedback you choose to send.
+          </Text>
 
-        <Text style={[s.sec, { color: c.text2 }]}>About</Text>
-        <View style={box}>
-          <Row
-            c={c}
-            title="About Mool & attribution"
-            sub={`v${appPkg.version} · open source`}
-            onPress={() => setAboutOpen((open) => !open)}
-            accessibilityState={{ expanded: aboutOpen }}
-            end={<Text style={{ color: c.text3, fontSize: 18 }}>{aboutOpen ? "⌄" : "›"}</Text>}
-          />
-          {aboutOpen && (
-            <View style={[s.aboutPanel, div]}>
-              <Text style={[s.aboutText, { color: c.text2 }]}>Mool by Caldvik</Text>
-              <Text style={[s.aboutText, { color: c.text2 }]}>
-                Initial entries are AI-drafted and checked automatically for Devanagari formatting
-                and grammar rules. Corrections are reviewed by invited family reviewers and update
-                automatically.
+          {accessEndedNotice && !reviewerSession ? (
+            <View
+              accessibilityLiveRegion="polite"
+              style={[s.noticeRow, { backgroundColor: c.warnSoft, borderColor: c.warn }]}
+            >
+              <Text style={[s.f1, { color: c.text, fontSize: 13 }]}>
+                <Text style={{ fontWeight: "700" }}>Reviewer access has ended. </Text>
+                Your device token was cleared. Ask an admin for a new invite code to sign in again.
               </Text>
-              <Text style={[s.aboutText, { color: c.text2 }]}>
-                With heartfelt thanks to the Commission for Scientific and Technical Terminology
-                (CSTT), Ministry of Education, Government of India, and the Center for Indian
-                Language Technology (CFILT), IIT Bombay (Hindi WordNet / IndoWordNet), for their
-                generous blessing to use their terminology as reference helpers to promote accurate
-                Hindi. Neither institution endorses Mool’s entries. Also built with Wiktionary /
-                Kaikki.org and NGSL / wordfreq (CC BY-SA 4.0).
-              </Text>
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="Dismiss notice"
+                onPress={() => setAccessEndedNotice(false)}
+                style={s.dismissBtn}
+              >
+                <Text style={{ color: c.text2, fontSize: 16 }}>✕</Text>
+              </Pressable>
             </View>
-          )}
-          <Row c={c} top title="Licences" sub="CC BY-SA 4.0 · Apache-2.0" />
-          <Row
-            c={c}
-            top
-            title="Report a problem"
-            sub="Tell us if something in the app isn’t working"
-            onPress={() => setProblemOpen(true)}
-            end={chevron}
-          />
-          <Row
-            c={c}
-            top
-            title="Privacy policy"
-            sub="How Mool handles your data"
-            end={chevron}
-            onPress={() => void Linking.openURL(PRIVACY_POLICY_URL).catch(() => {})}
-          />
-          {!reviewerSession ? (
+          ) : null}
+
+          {reviewerSession ? (
+            <>
+              <Text style={[s.sec, { color: c.text2 }]}>Reviewer</Text>
+              <View style={box}>
+                <Row
+                  c={c}
+                  title={`Signed in as ${reviewerSession.display_name}`}
+                  sub={`@${reviewerSession.handle} · ${reviewerSession.role === "admin" ? "Admin" : "Reviewer"}`}
+                />
+                <Row
+                  c={c}
+                  top
+                  title="Review feedback"
+                  sub="Approve or edit reader suggestions"
+                  onPress={() => router.push("/review")}
+                  end={chevron}
+                />
+                {reviewerSession.role === "admin" ? (
+                  <Row
+                    c={c}
+                    top
+                    title="Manage reviewers"
+                    sub="Invite codes & enrolled devices"
+                    onPress={() => router.push("/manage-reviewers")}
+                    end={chevron}
+                  />
+                ) : null}
+                <Row
+                  c={c}
+                  top
+                  tone="danger"
+                  title="Sign out of reviewing"
+                  onPress={() => {
+                    const msg =
+                      reviewerSession.role === "admin"
+                        ? "This revokes this device’s admin token. If this is your only enrolled admin device, you will need a new bootstrap secret or CLI recovery to sign back in."
+                        : "This revokes reviewing access on this phone. You will need a new invite code to sign back in.";
+                    Alert.alert("Sign out of reviewing?", msg, [
+                      { text: "Cancel", style: "cancel" },
+                      {
+                        text: "Sign out",
+                        style: "destructive",
+                        onPress: () => {
+                          void signOutReviewer(relayOpts).then(() => setReviewerSession(null));
+                        },
+                      },
+                    ]);
+                  }}
+                />
+              </View>
+            </>
+          ) : null}
+
+          <Text style={[s.sec, { color: c.text2 }]}>About</Text>
+          <View style={box}>
+            <Row
+              c={c}
+              title="About Mool & attribution"
+              sub={`v${appPkg.version} · open source`}
+              onPress={() => setAboutOpen((open) => !open)}
+              accessibilityState={{ expanded: aboutOpen }}
+              end={<Text style={{ color: c.text3, fontSize: 18 }}>{aboutOpen ? "⌄" : "›"}</Text>}
+            />
+            {aboutOpen && (
+              <View style={[s.aboutPanel, div]}>
+                <Text style={[s.aboutText, { color: c.text2 }]}>Mool by Caldvik</Text>
+                <Text style={[s.aboutText, { color: c.text2 }]}>
+                  Initial entries are AI-drafted and checked automatically for Devanagari formatting
+                  and grammar rules. Corrections are reviewed by invited family reviewers and update
+                  automatically.
+                </Text>
+                <Text style={[s.aboutText, { color: c.text2 }]}>
+                  With heartfelt thanks to the Commission for Scientific and Technical Terminology
+                  (CSTT), Ministry of Education, Government of India, and the Center for Indian
+                  Language Technology (CFILT), IIT Bombay (Hindi WordNet / IndoWordNet), for their
+                  generous blessing to use their terminology as reference helpers to promote
+                  accurate Hindi. Neither institution endorses Mool’s entries. Also built with
+                  Wiktionary / Kaikki.org and NGSL / wordfreq (CC BY-SA 4.0).
+                </Text>
+              </View>
+            )}
+            <Row c={c} top title="Licences" sub="CC BY-SA 4.0 · Apache-2.0" />
             <Row
               c={c}
               top
-              title="Reviewer sign-in"
-              sub="Have an invite code?"
-              onPress={() => setSignInOpen(true)}
+              title="Report a problem"
+              sub="Tell us if something in the app isn’t working"
+              onPress={() => setProblemOpen(true)}
               end={chevron}
             />
-          ) : null}
-        </View>
-        {feedbackQueue.length > 0 && (
-          <View style={box}>
-            <View style={s.row}>
-              <View style={s.f1}>
-                <Text style={[s.rt, { color: c.text }]}>Queued feedback</Text>
-                <Text style={[s.sub, { color: c.text2 }]}>
-                  {`${feedbackQueue.length} ${feedbackQueue.length === 1 ? "item" : "items"} waiting for connection`}
-                </Text>
-              </View>
-              <View style={[s.pill, { backgroundColor: c.warnSoft }]}>
-                <Text style={[s.pillText, { color: c.warn }]}>
-                  {`${feedbackQueue.length} pending`}
-                </Text>
-              </View>
-            </View>
-            {feedbackQueue.map((item) => (
-              <View key={item.payload.client_ref} style={[s.fbRow, div]}>
-                <View style={s.fbTop}>
-                  <Text style={[s.fbTitle, { color: c.text }]}>
-                    {`“${item.payload.headword}” · ${FEEDBACK_REASON_LABELS[item.payload.reason] ?? item.payload.reason}`}
-                  </Text>
-                  <View style={[s.pill, { backgroundColor: c.warnSoft }]}>
-                    <Text style={[s.pillText, { color: c.warn }]}>Pending</Text>
-                  </View>
-                </View>
-                <Text style={{ fontSize: 12, color: c.text2 }}>
-                  {`Queued offline · ${formatQueuedAt(item.queuedAt)}`}
-                </Text>
-              </View>
-            ))}
-            <View style={[s.fbActionsRow, div]}>
-              <View style={s.fbActions}>
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Send queued feedback now"
-                  onPress={onSendQueueNow}
-                  style={s.linkBtn}
-                >
-                  <Text style={[s.rt, { color: c.primary, fontSize: 13 }]}>
-                    {sendingQueue ? "Sending…" : "Send now"}
-                  </Text>
-                </Pressable>
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Clear queued feedback"
-                  accessibilityState={{ disabled: sendingQueue }}
-                  disabled={sendingQueue}
-                  onPress={onClearQueue}
-                  style={[s.linkBtn, sendingQueue && { opacity: 0.4 }]}
-                >
-                  <Text style={[s.rt, { color: c.danger, fontSize: 13 }]}>Clear queue</Text>
-                </Pressable>
-              </View>
-              {queueStatus ? (
-                <Text style={{ fontSize: 12, color: c.text2 }}>{queueStatus}</Text>
-              ) : null}
-            </View>
+            <Row
+              c={c}
+              top
+              title="Privacy policy"
+              sub="How Mool handles your data"
+              end={chevron}
+              onPress={() => void Linking.openURL(PRIVACY_POLICY_URL).catch(() => {})}
+            />
+            {!reviewerSession ? (
+              <Row
+                c={c}
+                top
+                title="Reviewer sign-in"
+                sub="Have an invite code?"
+                onPress={() => setSignInOpen(true)}
+                end={chevron}
+              />
+            ) : null}
           </View>
-        )}
-        <Text style={{ color: c.text2, fontSize: 13, textAlign: "center", marginTop: 6 }}>
-          No account. No ads. No tracking.
-        </Text>
-      </ScrollView>
+          {feedbackQueue.length > 0 && (
+            <View style={box}>
+              <View style={s.row}>
+                <View style={s.f1}>
+                  <Text style={[s.rt, { color: c.text }]}>Queued feedback</Text>
+                  <Text style={[s.sub, { color: c.text2 }]}>
+                    {`${feedbackQueue.length} ${feedbackQueue.length === 1 ? "item" : "items"} waiting for connection`}
+                  </Text>
+                </View>
+                <View style={[s.pill, { backgroundColor: c.warnSoft }]}>
+                  <Text style={[s.pillText, { color: c.warn }]}>
+                    {`${feedbackQueue.length} pending`}
+                  </Text>
+                </View>
+              </View>
+              {feedbackQueue.map((item) => (
+                <View key={item.payload.client_ref} style={[s.fbRow, div]}>
+                  <View style={s.fbTop}>
+                    <Text style={[s.fbTitle, { color: c.text }]}>
+                      {`“${item.payload.headword}” · ${FEEDBACK_REASON_LABELS[item.payload.reason] ?? item.payload.reason}`}
+                    </Text>
+                    <View style={[s.pill, { backgroundColor: c.warnSoft }]}>
+                      <Text style={[s.pillText, { color: c.warn }]}>Pending</Text>
+                    </View>
+                  </View>
+                  <Text style={{ fontSize: 12, color: c.text2 }}>
+                    {`Queued offline · ${formatQueuedAt(item.queuedAt)}`}
+                  </Text>
+                </View>
+              ))}
+              <View style={[s.fbActionsRow, div]}>
+                <View style={s.fbActions}>
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Send queued feedback now"
+                    onPress={onSendQueueNow}
+                    style={s.linkBtn}
+                  >
+                    <Text style={[s.rt, { color: c.primary, fontSize: 13 }]}>
+                      {sendingQueue ? "Sending…" : "Send now"}
+                    </Text>
+                  </Pressable>
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Clear queued feedback"
+                    accessibilityState={{ disabled: sendingQueue }}
+                    disabled={sendingQueue}
+                    onPress={onClearQueue}
+                    style={[s.linkBtn, sendingQueue && { opacity: 0.4 }]}
+                  >
+                    <Text style={[s.rt, { color: c.danger, fontSize: 13 }]}>Clear queue</Text>
+                  </Pressable>
+                </View>
+                {queueStatus ? (
+                  <Text style={{ fontSize: 12, color: c.text2 }}>{queueStatus}</Text>
+                ) : null}
+              </View>
+            </View>
+          )}
+          <Text style={{ color: c.text2, fontSize: 13, textAlign: "center", marginTop: 6 }}>
+            No account. No ads. No tracking.
+          </Text>
+        </ScrollView>
+      </KeyboardAvoidingView>
       {problemOpen ? (
         <Suspense fallback={null}>
           <ProblemSheet
