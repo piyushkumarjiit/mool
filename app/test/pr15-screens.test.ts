@@ -69,6 +69,7 @@ vi.mock("react-native", () => ({
   StyleSheet: { create: <T>(x: T) => x },
   useColorScheme: () => "light",
   View: (p: { children?: ReactNode }) => createElement("div", null, p.children),
+  KeyboardAvoidingView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   Text: (p: { children?: ReactNode }) => createElement("span", null, p.children),
   Switch: (p: { accessibilityLabel?: string; value?: boolean }) =>
