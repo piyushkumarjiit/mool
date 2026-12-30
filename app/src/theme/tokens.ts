@@ -1,5 +1,12 @@
 export type ThemeMode = "light" | "dark";
 export type ThemePreference = "system" | ThemeMode;
+export type HindiTextSize = "normal" | "large" | "extra_large";
+
+export const HINDI_TEXT_SCALES: Record<HindiTextSize, number> = {
+  normal: 1,
+  large: 1.2,
+  extra_large: 1.4,
+};
 
 export interface ThemeColors {
   bg: string;

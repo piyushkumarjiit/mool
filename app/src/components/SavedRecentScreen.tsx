@@ -15,7 +15,7 @@ import {
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { localStore, type LocalStore } from "../store/localStore";
 import { usePreferences } from "../theme/PreferencesContext";
-import type { MoolTheme } from "../theme/tokens";
+import { FONT_FAMILIES, type MoolTheme } from "../theme/tokens";
 
 type SortMode = "recent" | "az";
 
@@ -32,6 +32,7 @@ function matches(entry: Entry, query: string): boolean {
 function SwipeRow({
   entry,
   theme,
+  hindiScale,
   showTransliteration,
   showRemoveButton,
   removeLabel,
@@ -41,6 +42,7 @@ function SwipeRow({
 }: {
   entry: Entry;
   theme: MoolTheme;
+  hindiScale: number;
   showTransliteration: boolean;
   showRemoveButton: boolean;
   removeLabel: string;
@@ -92,7 +94,7 @@ function SwipeRow({
                 </Text>
               ) : null}
             </View>
-            <Text accessibilityLanguage="hi-IN" style={hiStyle(c.hindi, theme)}>
+            <Text accessibilityLanguage="hi-IN" style={hiStyle(c.hindi, theme, hindiScale)}>
               {f?.devanagari ?? ""}
             </Text>
           </Pressable>
@@ -112,18 +114,21 @@ function SwipeRow({
   );
 }
 
-const hiStyle = (color: string, t: MoolTheme) => ({
-  color,
-  fontFamily: t.fonts.semiBold,
-  fontSize: 17,
-  lineHeight: t.devanagariLineHeight(17),
-  includeFontPadding: true,
-});
+const hiStyle = (color: string, t: MoolTheme, scale: number) => {
+  const sz = Math.round(17 * scale);
+  return {
+    color,
+    fontFamily: (t.fonts ?? FONT_FAMILIES).semiBold,
+    fontSize: sz,
+    lineHeight: t.devanagariLineHeight(sz),
+    includeFontPadding: true,
+  };
+};
 
 /** Shared Saved/Recent list with N3 filter, sort, deferred swipe-to-remove, Undo, and M10 states. */
 function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: LocalStore }) {
   const router = useRouter();
-  const { theme, showTransliteration } = usePreferences();
+  const { theme, showTransliteration, hindiScale = 1 } = usePreferences();
   const c = theme.colors;
   const { entries } = useSnapshot();
   const isSaved = mode === "saved";
@@ -310,6 +315,7 @@ function LocalWordList({ mode, store }: { mode: "saved" | "recent"; store: Local
                 key={entry.entry_id}
                 entry={entry}
                 theme={theme}
+                hindiScale={hindiScale}
                 showTransliteration={showTransliteration}
                 showRemoveButton={!isSaved}
                 removeLabel={`Remove ${entry.headword} from ${mode}`}

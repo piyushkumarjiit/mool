@@ -1,5 +1,5 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import type { ThemePreference } from "../theme/tokens";
+import type { HindiTextSize, ThemePreference } from "../theme/tokens";
 
 export interface KeyValueStorage {
   getItem(key: string): Promise<string | null>;
@@ -11,6 +11,7 @@ const KEYS = {
   saved: "mool:saved:v1",
   recents: "mool:recents:v1",
   theme: "mool:theme:v1",
+  hindiTextSize: "mool:hindiTextSize:v1",
   showTransliteration: "mool:showTransliteration:v1",
   legendTipSeen: "mool:legendTipSeen:v1",
   hindiVoiceNoticeSeen: "mool:hindiVoiceNoticeSeen:v1",
@@ -157,6 +158,8 @@ export interface LocalStore {
   clearProfile(): Promise<void>;
   getThemePreference(): Promise<ThemePreference>;
   setThemePreference(pref: ThemePreference): Promise<void>;
+  getHindiTextSize(): Promise<HindiTextSize>;
+  setHindiTextSize(size: HindiTextSize): Promise<void>;
   getShowTransliteration(): Promise<boolean>;
   setShowTransliteration(show: boolean): Promise<void>;
   getUseVoiceClips(): Promise<boolean>;
@@ -232,6 +235,11 @@ export function createLocalStore(storage: KeyValueStorage = AsyncStorage): Local
       return raw === "light" || raw === "dark" || raw === "system" ? raw : "system";
     },
     setThemePreference: (pref) => storage.setItem(KEYS.theme, pref),
+    getHindiTextSize: async () => {
+      const raw = await storage.getItem(KEYS.hindiTextSize);
+      return raw === "normal" || raw === "large" || raw === "extra_large" ? raw : "normal";
+    },
+    setHindiTextSize: (size) => storage.setItem(KEYS.hindiTextSize, size),
     getShowTransliteration: async () => (await storage.getItem(KEYS.showTransliteration)) !== "0",
     setShowTransliteration: (show) => storage.setItem(KEYS.showTransliteration, show ? "1" : "0"),
     getUseVoiceClips: async () => (await storage.getItem(KEYS.useVoiceClips)) !== "0",
