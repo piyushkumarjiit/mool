@@ -1,6 +1,7 @@
 import { createElement, type ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
+import { pickWordOfTheDay } from "../src/search/searchModel.js";
 import { loadBundledSnapshot } from "../src/snapshot/loader.js";
 import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
 
@@ -249,19 +250,21 @@ describe("UI ease-of-use items 6, 7, 9", () => {
       focusEffects.length = 0;
       renderWith(store, createElement(SearchScreen, { store }));
       await flush();
-      renderWith(store, createElement(SearchScreen, { store }));
+      const initialHtml = renderWith(store, createElement(SearchScreen, { store }));
+      expect(initialHtml).toContain("☆ Save");
 
       const chipPressables = pressables.filter((p) => p.label.startsWith("Open recent word "));
       expect(chipPressables).toHaveLength(5);
 
       await store.clearRecents();
-      await store.saveWord(entries[0]!.entry_id);
+      await store.saveWord(pickWordOfTheDay(loadBundledSnapshot().entries)!.entry_id);
       const latestFocus = focusEffects[focusEffects.length - 1];
       expect(latestFocus).toBeDefined();
       latestFocus?.();
       await flush();
       const refocusedHtml = renderWith(store, createElement(SearchScreen, { store }));
       expect(refocusedHtml).not.toContain("See all");
+      expect(refocusedHtml).toContain("★ Saved");
     } finally {
       runUseEffect = true;
     }
