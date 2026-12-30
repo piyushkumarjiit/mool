@@ -16,6 +16,7 @@ import {
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { localStore, type LocalStore } from "../store/localStore";
 import { usePreferences } from "../theme/PreferencesContext";
+import { FONT_FAMILIES } from "../theme/tokens";
 
 const FeedbackSheet = lazy(() =>
   import("./FeedbackSheet").then((m) => ({ default: m.FeedbackSheet })),
@@ -26,19 +27,26 @@ export interface SearchScreenProps {
   store?: LocalStore;
 }
 
+const PAGE_SIZE = 20;
+
 /** Search tab: M4 idle, typing, reverse Hindi search, and M11 no-result states. */
 export function SearchScreen({ initialQuery = "", store = localStore }: SearchScreenProps) {
   const router = useRouter();
-  const { theme, showTransliteration } = usePreferences();
+  const { theme, showTransliteration, hindiScale = 1 } = usePreferences();
+  const fonts = theme.fonts ?? FONT_FAMILIES;
   const { entries, index } = useSnapshot();
   const [query, setQuery] = useState(initialQuery);
   const [recentIds, setRecentIds] = useState<string[]>([]);
   const [wotdSaved, setWotdSaved] = useState(false);
+  const [visibleLimit, setVisibleLimit] = useState(PAGE_SIZE);
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const wotdSavedTouchedRef = useRef(false);
   const c = theme.colors;
-  const hits = query.trim() ? index.search(query) : [];
-  const state = resolveSearchState(query, hits);
+  const allHits = query.trim()
+    ? index.search(query, { limit: Math.max(entries.length, PAGE_SIZE) })
+    : [];
+  const hits = allHits.slice(0, visibleLimit);
+  const state = resolveSearchState(query, allHits);
   const wotd = pickWordOfTheDay(entries);
   const wotdSense = wotd?.published_revision.payload.senses[0];
 
@@ -74,14 +82,21 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
     void (next ? store.saveWord(wotd.entry_id) : store.removeSavedWord(wotd.entry_id));
     void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
   };
+  const onChangeQuery = (next: string) => {
+    setQuery(next);
+    setVisibleLimit(PAGE_SIZE);
+  };
   const box = [s.box, { backgroundColor: c.surface, borderColor: c.hairline }];
-  const hi = (sz: number) => ({
-    color: c.hindi,
-    fontFamily: theme.fonts.semiBold,
-    fontSize: sz,
-    lineHeight: theme.devanagariLineHeight(sz),
-    includeFontPadding: true,
-  });
+  const hi = (sz: number) => {
+    const scaled = Math.round(sz * hindiScale);
+    return {
+      color: c.hindi,
+      fontFamily: fonts.semiBold,
+      fontSize: scaled,
+      lineHeight: theme.devanagariLineHeight(scaled),
+      includeFontPadding: true,
+    };
+  };
 
   return (
     <View style={[s.f1, { backgroundColor: c.bg }]}>
@@ -115,7 +130,7 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
         )}
         <TextInput
           value={query}
-          onChangeText={setQuery}
+          onChangeText={onChangeQuery}
           onSubmitEditing={() =>
             hits[0] && openWord(hits[0].entry.entry_id, hits[0].hindi?.senseId)
           }
@@ -353,8 +368,24 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
                   </Pressable>
                 );
               })}
+              {allHits.length > hits.length && (
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={`Show more (${allHits.length - hits.length} remaining)`}
+                  onPress={() => setVisibleLimit((n) => n + PAGE_SIZE)}
+                  style={[
+                    s.showMoreBtn,
+                    { borderTopColor: c.hairline, backgroundColor: c.surface },
+                  ]}
+                >
+                  <Text style={[s.b6, { color: c.primary, fontSize: 14 }]}>
+                    {`Show more (${allHits.length - hits.length} remaining)`}
+                  </Text>
+                </Pressable>
+              )}
             </View>
             <Text style={{ color: c.text2, fontSize: 13, marginTop: 4 }}>
+              {allHits.length > PAGE_SIZE ? `Showing ${hits.length} of ${allHits.length} · ` : ""}
               {state === "reverse"
                 ? "Type English, Hindi in देवनागरी, or Hindi in roman letters."
                 : `Return opens ${hits[0]?.entry.headword ?? ""}.`}
@@ -484,6 +515,13 @@ const s = StyleSheet.create({
     justifyContent: "center",
   },
   wotdOpenBtn: { minHeight: 36, justifyContent: "center", paddingHorizontal: 4 },
+  showMoreBtn: {
+    minHeight: 44,
+    borderTopWidth: 1,
+    alignItems: "center",
+    justifyContent: "center",
+    paddingHorizontal: 14,
+  },
   box: { borderWidth: 1, borderRadius: 12, overflow: "hidden" },
   lr: {
     flexDirection: "row",

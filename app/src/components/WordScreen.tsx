@@ -19,6 +19,7 @@ import { formatShareMessage } from "../search/searchModel";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { localStore, type LocalStore } from "../store/localStore";
 import { usePreferences } from "../theme/PreferencesContext";
+import { FONT_FAMILIES } from "../theme/tokens";
 
 const FeedbackSheet = lazy(() =>
   import("./FeedbackSheet").then((m) => ({ default: m.FeedbackSheet })),
@@ -59,7 +60,8 @@ export function WordScreen({
   store?: LocalStore;
 }) {
   const router = useRouter();
-  const { theme, showTransliteration, useVoiceClips } = usePreferences();
+  const { theme, showTransliteration, useVoiceClips, hindiScale = 1 } = usePreferences();
+  const fonts = theme.fonts ?? FONT_FAMILIES;
   const c = theme.colors;
   const entry = useSnapshot().entries.find(
     (item) => item.entry_id === entryId && !item.is_archived,
@@ -121,13 +123,16 @@ export function WordScreen({
     };
   }, [entry?.entry_id, store]);
 
-  const hi = (sz: number, bold = false): TextStyle => ({
-    color: c.hindi,
-    fontFamily: bold ? theme.fonts.bold : theme.fonts.semiBold,
-    fontSize: sz,
-    lineHeight: theme.devanagariLineHeight(sz),
-    includeFontPadding: true,
-  });
+  const hi = (sz: number, bold = false): TextStyle => {
+    const scaled = Math.round(sz * hindiScale);
+    return {
+      color: c.hindi,
+      fontFamily: bold ? fonts.bold : fonts.semiBold,
+      fontSize: scaled,
+      lineHeight: theme.devanagariLineHeight(scaled),
+      includeFontPadding: true,
+    };
+  };
 
   const copy = (text: string) => {
     Clipboard.setStringAsync(text)
