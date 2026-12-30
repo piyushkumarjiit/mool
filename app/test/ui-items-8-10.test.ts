@@ -335,7 +335,7 @@ describe("UI ease-of-use items 8 and 10", () => {
     const entries = loadBundledSnapshot().entries.filter((e) => !e.is_archived);
     const entry = entries[0]!;
     const devanagari = entry.published_revision.payload.senses[0]!.formal_hindi.devanagari;
-    await store.recordRecent(entry.entry_id);
+    await store.addRecent(entry.entry_id);
     await store.setHindiTextSize("extra_large");
 
     renderWith(store, createElement(SearchScreen, { store }));
