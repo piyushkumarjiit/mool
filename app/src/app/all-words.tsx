@@ -5,12 +5,11 @@ import { Pressable, ScrollView, SectionList, StyleSheet, Text, View } from "reac
 import { buildAllWordsSections, type WordSection } from "../search/searchModel";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { usePreferences } from "../theme/PreferencesContext";
-import { FONT_FAMILIES } from "../theme/tokens";
 
 /** All words, A–Z screen with alphabetical section index from the offline snapshot. */
 export default function AllWordsScreen() {
   const router = useRouter();
-  const { theme, hindiScale = 1 } = usePreferences();
+  const { theme } = usePreferences();
   const c = theme.colors;
   const sections = buildAllWordsSections(useSnapshot().entries);
   const total = sections.reduce((sum, sec) => sum + sec.data.length, 0);
@@ -20,12 +19,11 @@ export default function AllWordsScreen() {
     pendingJump.current = sectionIndex;
     listRef.current?.scrollToLocation({ sectionIndex, itemIndex: 0, animated: false });
   };
-  const hiSize = Math.round(17 * hindiScale);
   const hiStyle = {
     color: c.hindi,
-    fontFamily: (theme.fonts ?? FONT_FAMILIES).semiBold,
-    fontSize: hiSize,
-    lineHeight: theme.devanagariLineHeight(hiSize),
+    fontFamily: theme.fonts.semiBold,
+    fontSize: 17,
+    lineHeight: theme.devanagariLineHeight(17),
     includeFontPadding: true,
   };
 

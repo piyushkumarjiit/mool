@@ -438,11 +438,7 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
           keyboardVerticalOffset={insets.top}
           style={s.f1}
         >
-          <ScrollView
-            style={s.f1}
-            contentContainerStyle={s.content}
-            keyboardShouldPersistTaps="handled"
-          >
+          <ScrollView contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
             {errorMsg ? (
               <View
                 accessibilityLiveRegion="polite"
@@ -740,113 +736,111 @@ export function ReviewScreen({ initialSession, relayOpts }: ReviewScreenProps) {
                   ) : null}
                 </View>
               ) : null}
+
+              <View style={s.actionRow}>
+                {editing && editedPayload ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Save and accept"
+                    disabled={submitting || !editedLint?.ok || !hasEditChanges}
+                    onPress={() => void handleAccept(editedPayload)}
+                    style={[
+                      s.primaryBtn,
+                      {
+                        backgroundColor: editedLint?.ok && hasEditChanges ? c.primary : c.text3,
+                      },
+                    ]}
+                  >
+                    <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>
+                      {submitting ? "Saving…" : "Save & accept"}
+                    </Text>
+                  </Pressable>
+                ) : patchResult.mode === "one_tap" || patchResult.mode === "one_tap_new_word" ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Accept"
+                    disabled={submitting}
+                    onPress={() => void handleAccept()}
+                    style={[s.primaryBtn, { backgroundColor: c.primary }]}
+                  >
+                    <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>
+                      {submitting
+                        ? "Accepting…"
+                        : patchResult.mode === "one_tap_new_word"
+                          ? "Accept & queue word"
+                          : "Accept"}
+                    </Text>
+                  </Pressable>
+                ) : patchResult.mode === "edit_required" ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Edit and accept"
+                    disabled={submitting}
+                    onPress={startEditing}
+                    style={[s.primaryBtn, { backgroundColor: c.primary }]}
+                  >
+                    <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>Edit and accept</Text>
+                  </Pressable>
+                ) : null}
+
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel="Reject"
+                  disabled={submitting}
+                  onPress={() => void handleReject()}
+                  style={[s.rejectBtn, { borderColor: c.danger }]}
+                >
+                  <Text style={[s.rejectBtnText, { color: c.danger }]}>Reject</Text>
+                </Pressable>
+              </View>
+
+              <View style={s.subActionRow}>
+                {patchResult.mode === "one_tap" && !editing ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Edit and accept"
+                    onPress={startEditing}
+                    style={s.textActionBtn}
+                  >
+                    <Text style={{ color: c.primary, fontSize: 13, fontWeight: "600" }}>
+                      Edit before accepting
+                    </Text>
+                  </Pressable>
+                ) : editing ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Cancel edit"
+                    onPress={() => setEditing(false)}
+                    style={s.textActionBtn}
+                  >
+                    <Text style={{ color: c.text2, fontSize: 13, fontWeight: "600" }}>
+                      Cancel edit
+                    </Text>
+                  </Pressable>
+                ) : (
+                  <View />
+                )}
+
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel="Skip"
+                  disabled={submitting || queue.length <= 1}
+                  onPress={() => advanceQueue(false)}
+                  style={s.textActionBtn}
+                >
+                  <Text
+                    style={{
+                      color: queue.length > 1 ? c.text2 : c.text3,
+                      fontSize: 13,
+                      fontWeight: "600",
+                    }}
+                  >
+                    Skip ›
+                  </Text>
+                </Pressable>
+              </View>
             </View>
           </ScrollView>
-
-          <View style={[s.footer, { backgroundColor: c.surface, borderTopColor: c.hairline }]}>
-            <View style={s.actionRow}>
-              {editing && editedPayload ? (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Save and accept"
-                  disabled={submitting || !editedLint?.ok || !hasEditChanges}
-                  onPress={() => void handleAccept(editedPayload)}
-                  style={[
-                    s.primaryBtn,
-                    {
-                      backgroundColor: editedLint?.ok && hasEditChanges ? c.primary : c.text3,
-                    },
-                  ]}
-                >
-                  <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>
-                    {submitting ? "Saving…" : "Save & accept"}
-                  </Text>
-                </Pressable>
-              ) : patchResult.mode === "one_tap" || patchResult.mode === "one_tap_new_word" ? (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Accept"
-                  disabled={submitting}
-                  onPress={() => void handleAccept()}
-                  style={[s.primaryBtn, { backgroundColor: c.primary }]}
-                >
-                  <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>
-                    {submitting
-                      ? "Accepting…"
-                      : patchResult.mode === "one_tap_new_word"
-                        ? "Accept & queue word"
-                        : "Accept"}
-                  </Text>
-                </Pressable>
-              ) : patchResult.mode === "edit_required" ? (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Edit and accept"
-                  disabled={submitting}
-                  onPress={startEditing}
-                  style={[s.primaryBtn, { backgroundColor: c.primary }]}
-                >
-                  <Text style={[s.primaryBtnText, { color: c.onPrimary }]}>Edit and accept</Text>
-                </Pressable>
-              ) : null}
-
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel="Reject"
-                disabled={submitting}
-                onPress={() => void handleReject()}
-                style={[s.rejectBtn, { borderColor: c.danger }]}
-              >
-                <Text style={[s.rejectBtnText, { color: c.danger }]}>Reject</Text>
-              </Pressable>
-            </View>
-
-            <View style={s.subActionRow}>
-              {patchResult.mode === "one_tap" && !editing ? (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Edit and accept"
-                  onPress={startEditing}
-                  style={s.textActionBtn}
-                >
-                  <Text style={{ color: c.primary, fontSize: 13, fontWeight: "600" }}>
-                    Edit before accepting
-                  </Text>
-                </Pressable>
-              ) : editing ? (
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Cancel edit"
-                  onPress={() => setEditing(false)}
-                  style={s.textActionBtn}
-                >
-                  <Text style={{ color: c.text2, fontSize: 13, fontWeight: "600" }}>
-                    Cancel edit
-                  </Text>
-                </Pressable>
-              ) : (
-                <View />
-              )}
-
-              <Pressable
-                accessibilityRole="button"
-                accessibilityLabel="Skip"
-                disabled={submitting || queue.length <= 1}
-                onPress={() => advanceQueue(false)}
-                style={s.textActionBtn}
-              >
-                <Text
-                  style={{
-                    color: queue.length > 1 ? c.text2 : c.text3,
-                    fontSize: 13,
-                    fontWeight: "600",
-                  }}
-                >
-                  Skip ›
-                </Text>
-              </Pressable>
-            </View>
-          </View>
         </KeyboardAvoidingView>
       )}
 
@@ -920,14 +914,7 @@ const s = StyleSheet.create({
     fontSize: 15,
     marginTop: 4,
   },
-  footer: {
-    borderTopWidth: StyleSheet.hairlineWidth,
-    paddingHorizontal: SPACING.lg,
-    paddingTop: SPACING.md,
-    paddingBottom: SPACING.lg,
-    gap: SPACING.xs,
-  },
-  actionRow: { flexDirection: "row", gap: 10 },
+  actionRow: { flexDirection: "row", gap: 10, marginTop: 4 },
   primaryBtn: {
     flex: 1,
     minHeight: 52,
