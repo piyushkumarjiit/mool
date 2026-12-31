@@ -1,0 +1,63 @@
+appId: com.caldvik.mool
+---
+# Offline screenshot capture flow (docs/screenshots/).
+# Requires Android emulator in Demo Mode (see report / release docs); untried in headless CI without emulator.
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Word of the day"
+    timeout: 30000
+- assertVisible: "Word of the day"
+- takeScreenshot: "docs/screenshots/01-search-home"
+
+# 02: Word detail (hospital) with legend tip dismissed; bookmark for Saved tab shot.
+- tapOn: "Search English or Hindi"
+- inputText: "hospital"
+- tapOn: "चिकित्सालय"
+- extendedWaitUntil:
+    visible: "Dismiss tip"
+    timeout: 10000
+- tapOn: "Dismiss tip"
+- assertVisible: "चिकित्सालय"
+- assertVisible: "रुग्णालय"
+- takeScreenshot: "docs/screenshots/02-word-detail"
+- tapOn: "Save word"
+- tapOn: "Back"
+
+# 03: Reverse Hindi search (बाज़ार -> market); bookmark market for Saved tab shot.
+- tapOn: "Clear search"
+- tapOn: "Search English or Hindi"
+- inputText: "बाज़ार"
+- extendedWaitUntil:
+    visible: "market"
+    timeout: 10000
+- hideKeyboard
+- takeScreenshot: "docs/screenshots/03-hindi-search"
+- tapOn: "market"
+- tapOn: "Save word"
+- tapOn: "Back"
+
+# 04: Multi-sense word detail (water); bookmark water for Saved tab shot.
+- tapOn: "Clear search"
+- tapOn: "Search English or Hindi"
+- inputText: "water"
+- tapOn: "जल"
+- assertVisible: "Sense 1: noun"
+- assertVisible: "Sense 2: noun"
+- takeScreenshot: "docs/screenshots/04-word-detail-multi-sense"
+- tapOn: "Save word"
+- tapOn: "Back"
+
+# 05: Saved tab with 3 bookmarked words (hospital, market, water).
+- tapOn: "Saved"
+- assertVisible: "hospital"
+- assertVisible: "market"
+- assertVisible: "water"
+- takeScreenshot: "docs/screenshots/05-saved-words"
+
+# 06: Settings tab in Dark theme (profile fields left blank).
+- tapOn: "Settings"
+- assertVisible: "Appearance"
+- tapOn: "Dark"
+- assertVisible: "चिकित्सालय"
+- takeScreenshot: "docs/screenshots/06-settings-dark"
