@@ -63,7 +63,10 @@ function RootLayoutGate() {
   useEffect(() => {
     void preloadBundledSnapshot({ lazyIndex: true }).then(
       () => setSnapshotReady(true),
-      (err: Error) => setSnapshotError(err),
+      (err: Error) => {
+        void SplashScreen.hideAsync().catch(() => {});
+        setSnapshotError(err);
+      },
     );
   }, []);
 

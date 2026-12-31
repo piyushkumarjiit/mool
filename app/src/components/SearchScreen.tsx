@@ -52,7 +52,9 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
     : [];
   const hits = allHits.slice(0, visibleLimit);
   const state = resolveSearchState(query, allHits);
-  const wotd = useMemo(() => pickWordOfTheDay(entries), [entries]);
+  const today = new Date();
+  const dayKey = today.toDateString();
+  const wotd = useMemo(() => pickWordOfTheDay(entries, today), [entries, dayKey]);
   const wotdSense = wotd?.published_revision.payload.senses[0];
   const wotdClipKeys =
     wotd && wotdSense ? [`${wotd.entry_id}:${wotdSense.sense_id}`, wotd.entry_id] : undefined;
