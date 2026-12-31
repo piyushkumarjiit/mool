@@ -435,13 +435,3 @@ export function createSearchIndex(entries: readonly Entry[]): SearchIndex {
     },
   };
 }
-
-/** Hydrate a SearchIndex from snapshot JSONL content. */
-export function createSearchIndexFromJsonl(jsonl: string): SearchIndex {
-  const entries: Entry[] = [];
-  for (const line of jsonl.split("\n")) {
-    const trimmed = line.trim();
-    if (trimmed) entries.push(JSON.parse(trimmed) as Entry);
-  }
-  return createSearchIndex(entries);
-}

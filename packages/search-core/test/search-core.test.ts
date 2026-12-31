@@ -1,12 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { Entry } from "@mool/schema";
 import { validEntry } from "../../schema/test/fixtures.js";
-import {
-  createSearchIndex,
-  createSearchIndexFromJsonl,
-  damerauLevenshtein,
-  normalizeQuery,
-} from "../src/index.js";
+import { createSearchIndex, damerauLevenshtein, normalizeQuery } from "../src/index.js";
 import vectors from "../vectors.json" with { type: "json" };
 
 function toEntry(raw: (typeof vectors.entries)[number], idx: number): Entry {
@@ -56,18 +51,17 @@ describe("search-core vectors", () => {
     });
   }
 
-  it("hydrates from JSONL and skips archived entries", () => {
+  it("excludes archived entries from the live search index", () => {
     const archived: Entry = {
       ...entries[0]!,
       headword: "archived",
       headword_norm: "archived",
       is_archived: true,
     };
-    const jsonl = [...entries, archived].map((e) => JSON.stringify(e)).join("\n") + "\n\n";
-    const jsonlIndex = createSearchIndexFromJsonl(jsonl);
-    expect(jsonlIndex.size).toBe(entries.length);
-    expect(jsonlIndex.search("archived")).toEqual([]);
-    expect(jsonlIndex.search("hospital")[0]?.matchType).toBe("exact");
+    const liveIndex = createSearchIndex([...entries, archived]);
+    expect(liveIndex.size).toBe(entries.length);
+    expect(liveIndex.search("archived")).toEqual([]);
+    expect(liveIndex.search("hospital")[0]?.matchType).toBe("exact");
   });
 
   it("respects limit option and normalizes NFC", () => {
