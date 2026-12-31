@@ -33,4 +33,19 @@ describe("preloadBundledSnapshot", () => {
     expect(snapshot.index.size).toBe(mergedCount);
     expect(snapshot.index.search("hospital")[0]?.entry.headword).toBe("hospital");
   });
+
+  it("defers createSearchIndex during preload when lazyIndex is true, then builds on first search", async () => {
+    vi.resetModules();
+    createSearchIndex.calls = 0;
+    const { preloadBundledSnapshot: freshPreload } = await import("../src/snapshot/loader.js");
+    const mergedCount = readdirSync(DATA_ENTRIES).filter((f) => f.endsWith(".json")).length;
+
+    const snapshot = await freshPreload({ lazyIndex: true });
+    expect(createSearchIndex.calls).toBe(0);
+    expect(snapshot.entries).toHaveLength(mergedCount);
+    expect(snapshot.index.size).toBe(mergedCount);
+
+    expect(snapshot.index.search("hospital")[0]?.entry.headword).toBe("hospital");
+    expect(createSearchIndex.calls).toBe(1);
+  });
 });

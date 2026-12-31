@@ -1,6 +1,6 @@
 import { gunzipSync, strFromU8 } from "fflate";
 import { validateEntry, type Entry } from "@mool/schema";
-import { createSearchIndex, type SearchIndex } from "@mool/search-core";
+import { createLazySearchIndex, createSearchIndex, type SearchIndex } from "@mool/search-core";
 import bundledFixture from "../../assets/snapshot/fixture.json";
 
 export interface BundledSnapshotFixture {
@@ -17,6 +17,9 @@ export interface BundledSnapshot {
 }
 
 function decodeBase64(b64: string): Uint8Array {
+  if (typeof Buffer !== "undefined") {
+    return new Uint8Array(Buffer.from(b64, "base64"));
+  }
   const bin = atob(b64);
   const bytes = new Uint8Array(bin.length);
   for (let i = 0; i < bin.length; i++) {
@@ -59,25 +62,37 @@ export function parseSnapshotJsonl(jsonl: string, opts: { validate?: boolean } =
 
 let cachedBundledSnapshot: BundledSnapshot | null = null;
 
+export interface LoadSnapshotOptions {
+  /** Defer `createSearchIndex` until first query or background `warm()`. */
+  lazyIndex?: boolean;
+}
+
 /** Load and hydrate the bundled offline fixture snapshot (already validated at build time). */
-export function loadBundledSnapshot(): BundledSnapshot {
-  if (cachedBundledSnapshot) return cachedBundledSnapshot;
+export function loadBundledSnapshot(opts: LoadSnapshotOptions = {}): BundledSnapshot {
+  if (cachedBundledSnapshot) {
+    if (!opts.lazyIndex && "warm" in cachedBundledSnapshot.index) {
+      (cachedBundledSnapshot.index as { warm(): void }).warm();
+    }
+    return cachedBundledSnapshot;
+  }
   const fixture = bundledFixture as BundledSnapshotFixture;
   const entries = parseSnapshotJsonl(decodeSnapshotFixture(fixture), { validate: false });
   cachedBundledSnapshot = {
     version: fixture.version,
     entries,
-    index: createSearchIndex(entries),
+    index: opts.lazyIndex
+      ? createLazySearchIndex(entries, createSearchIndex)
+      : createSearchIndex(entries),
   };
   return cachedBundledSnapshot;
 }
 
 /** Decode the bundled snapshot on a later macrotask so the first frame renders before the work. */
-export function preloadBundledSnapshot(): Promise<BundledSnapshot> {
+export function preloadBundledSnapshot(opts: LoadSnapshotOptions = {}): Promise<BundledSnapshot> {
   return new Promise((resolve, reject) => {
     setTimeout(() => {
       try {
-        resolve(loadBundledSnapshot());
+        resolve(loadBundledSnapshot(opts));
       } catch (err) {
         reject(err instanceof Error ? err : new Error(String(err)));
       }

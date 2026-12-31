@@ -1,8 +1,9 @@
 import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
+import * as SplashScreen from "expo-splash-screen";
 import { StatusBar } from "expo-status-bar";
 import { useEffect, useState } from "react";
-import { ActivityIndicator, AppState, useColorScheme, View } from "react-native";
+import { AppState } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import boldFont from "../../assets/fonts/NotoSansDevanagari-Bold.ttf";
 import regularFont from "../../assets/fonts/NotoSansDevanagari-Regular.ttf";
@@ -11,10 +12,12 @@ import { flushFeedbackQueue } from "../feedback/feedbackApi";
 import { SnapshotProvider, useSnapshot } from "../snapshot/SnapshotContext";
 import { preloadBundledSnapshot } from "../snapshot/loader";
 import { PreferencesProvider, usePreferences } from "../theme/PreferencesContext";
-import { DARK_COLORS, FONT_FAMILIES, LIGHT_COLORS } from "../theme/tokens";
+import { FONT_FAMILIES } from "../theme/tokens";
+
+void SplashScreen.preventAutoHideAsync().catch(() => {});
 
 function RootStack() {
-  const { theme, hydrated } = usePreferences();
+  const { theme } = usePreferences();
   const { checkForUpdatesIfDue } = useSnapshot();
   const insets = useSafeAreaInsets();
   useEffect(() => {
@@ -28,7 +31,6 @@ function RootStack() {
     });
     return () => sub.remove();
   }, [checkForUpdatesIfDue]);
-  if (!hydrated) return null;
   return (
     <>
       <StatusBar style={theme.mode === "dark" ? "light" : "dark"} />
@@ -49,10 +51,8 @@ function RootStack() {
   );
 }
 
-export default function RootLayout() {
-  const colorScheme = useColorScheme();
-  const loadingBg = colorScheme === "dark" ? DARK_COLORS.bg : LIGHT_COLORS.bg;
-  const indicatorColor = colorScheme === "dark" ? DARK_COLORS.primary : LIGHT_COLORS.primary;
+function RootLayoutGate() {
+  const { hydrated } = usePreferences();
   const [fontsLoaded, fontError] = useFonts({
     [FONT_FAMILIES.regular]: regularFont,
     [FONT_FAMILIES.semiBold]: semiBoldFont,
@@ -61,35 +61,33 @@ export default function RootLayout() {
   const [snapshotReady, setSnapshotReady] = useState(false);
   const [snapshotError, setSnapshotError] = useState<Error | null>(null);
   useEffect(() => {
-    void preloadBundledSnapshot().then(
+    void preloadBundledSnapshot({ lazyIndex: true }).then(
       () => setSnapshotReady(true),
       (err: Error) => setSnapshotError(err),
     );
   }, []);
 
+  const ready = (fontsLoaded || Boolean(fontError)) && snapshotReady && hydrated;
+  useEffect(() => {
+    if (ready) {
+      void SplashScreen.hideAsync().catch(() => {});
+    }
+  }, [ready]);
+
   if (snapshotError) throw snapshotError;
-  if (!fontsLoaded && !fontError) return null;
-  if (!snapshotReady) {
-    return (
-      <View
-        accessibilityLabel="Loading dictionary"
-        style={{
-          flex: 1,
-          alignItems: "center",
-          justifyContent: "center",
-          backgroundColor: loadingBg,
-        }}
-      >
-        <ActivityIndicator size="large" color={indicatorColor} />
-      </View>
-    );
-  }
+  if (!ready) return null;
 
   return (
-    <SnapshotProvider>
-      <PreferencesProvider>
-        <RootStack />
-      </PreferencesProvider>
+    <SnapshotProvider lazyIndex>
+      <RootStack />
     </SnapshotProvider>
+  );
+}
+
+export default function RootLayout() {
+  return (
+    <PreferencesProvider>
+      <RootLayoutGate />
+    </PreferencesProvider>
   );
 }

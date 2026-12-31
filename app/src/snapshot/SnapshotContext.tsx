@@ -1,4 +1,13 @@
-import { createContext, useCallback, useContext, useRef, useState, type ReactNode } from "react";
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
+import type { LazySearchIndex } from "@mool/search-core";
 import type { KeyValueStorage } from "../store/localStore";
 import { loadBundledSnapshot, type BundledSnapshot } from "./loader";
 import { checkForSnapshotUpdate, loadStoredSnapshot, type SyncResult } from "./otaSync";
@@ -14,15 +23,31 @@ export interface SnapshotProviderProps {
   children: ReactNode;
   storage?: KeyValueStorage;
   fetchFn?: typeof fetch;
+  /** Defer building the search index until after the first frame renders. */
+  lazyIndex?: boolean;
 }
 
 /** Hydrates the bundled snapshot immediately and swaps in verified OTA updates atomically. */
-export function SnapshotProvider({ children, storage, fetchFn }: SnapshotProviderProps) {
-  const [snapshot, setSnapshot] = useState(loadBundledSnapshot);
+export function SnapshotProvider({
+  children,
+  storage,
+  fetchFn,
+  lazyIndex = false,
+}: SnapshotProviderProps) {
+  const [snapshot, setSnapshot] = useState(() => loadBundledSnapshot({ lazyIndex }));
   const versionRef = useRef(snapshot.version);
   versionRef.current = snapshot.version;
   const hydratedRef = useRef(false);
   const queueRef = useRef<Promise<unknown>>(Promise.resolve());
+
+  useEffect(() => {
+    const idx = snapshot.index;
+    if (!lazyIndex || !("warm" in idx)) return;
+    const timer = setTimeout(() => {
+      (idx as LazySearchIndex).warm();
+    }, 0);
+    return () => clearTimeout(timer);
+  }, [snapshot.index, lazyIndex]);
 
   const syncOnce = useCallback(
     async (force: boolean): Promise<SyncResult> => {
