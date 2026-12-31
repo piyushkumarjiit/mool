@@ -1,7 +1,7 @@
 import type { Entry } from "@mool/schema";
 import * as Haptics from "expo-haptics";
 import { useFocusEffect, useRouter } from "expo-router";
-import { Suspense, lazy, useCallback, useRef, useState } from "react";
+import { Suspense, lazy, useCallback, useMemo, useRef, useState } from "react";
 import { Pressable, ScrollView, Share, StyleSheet, Text, TextInput, View } from "react-native";
 import {
   canPlayPronunciation,
@@ -52,7 +52,9 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
     : [];
   const hits = allHits.slice(0, visibleLimit);
   const state = resolveSearchState(query, allHits);
-  const wotd = pickWordOfTheDay(entries);
+  const today = new Date();
+  const dayKey = today.toDateString();
+  const wotd = useMemo(() => pickWordOfTheDay(entries, today), [entries, dayKey]);
   const wotdSense = wotd?.published_revision.payload.senses[0];
   const wotdClipKeys =
     wotd && wotdSense ? [`${wotd.entry_id}:${wotdSense.sense_id}`, wotd.entry_id] : undefined;
@@ -77,7 +79,10 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
     }, [store, wotd?.entry_id]),
   );
 
-  const byId = new Map(entries.filter((e) => !e.is_archived).map((e) => [e.entry_id, e]));
+  const byId = useMemo(
+    () => new Map(entries.filter((e) => !e.is_archived).map((e) => [e.entry_id, e])),
+    [entries],
+  );
   const recentEntries = recentIds
     .map((id) => byId.get(id))
     .filter((e): e is Entry => Boolean(e))

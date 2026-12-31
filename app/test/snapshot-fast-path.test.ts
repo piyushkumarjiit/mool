@@ -4,6 +4,7 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import fixture from "../assets/snapshot/fixture.json" with { type: "json" };
+import { createLazySearchIndex, createSearchIndex, normalizeQuery } from "@mool/search-core";
 import {
   decodeSnapshotFixture,
   loadBundledSnapshot,
@@ -172,5 +173,27 @@ describe("snapshot fast-path", () => {
     const syncRes = await ctx!.checkForUpdatesIfDue();
     expect(syncRes).toEqual({ status: "up-to-date", version: fixture.version, notModified: true });
     expect(spies.createSearchIndexCalls).toBe(indexCallsBeforeSync);
+  });
+
+  it("createLazySearchIndex defers createSearchIndex until search() or warm() and only builds once", () => {
+    const firstLine = `${decodeSnapshotFixture(fixture).trim().split("\n")[0]}\n`;
+    const entries = parseSnapshotJsonl(firstLine, { validate: false });
+
+    const lazy = createLazySearchIndex(entries, createSearchIndex);
+    expect(lazy.size).toBe(entries.length);
+    expect(spies.createSearchIndexCalls).toBe(0);
+
+    const hits = lazy.search(entries[0]!.headword);
+    expect(hits[0]?.entry.headword).toBe(entries[0]!.headword);
+    expect(spies.createSearchIndexCalls).toBe(1);
+
+    lazy.warm();
+    expect(spies.createSearchIndexCalls).toBe(1);
+  });
+
+  it("normalizeQuery matches ASCII and diacritic inputs", () => {
+    expect(normalizeQuery("  Hospital ")).toBe("hospital");
+    expect(normalizeQuery("Café")).toBe("cafe");
+    expect(normalizeQuery("चिकित्सालय")).toBe("चिकित्सालय");
   });
 });

@@ -31,6 +31,11 @@ export interface SearchIndex {
   search(query: string, options?: SearchOptions): SearchHit[];
 }
 
+export interface LazySearchIndex extends SearchIndex {
+  /** Build the underlying search index ahead of the first query if not already built. */
+  warm(): void;
+}
+
 interface IndexedEntry {
   entry: Entry;
   headwordNorm: string;
@@ -59,8 +64,9 @@ const TOKEN_SPLIT_RE = /[\s,.;:!?()[\]"'/|।-]+/;
 
 /** Normalize query or headword with Latin diacritic folding, Unicode NFC, and case-folding. */
 export function normalizeQuery(input: string): string {
-  return input
-    .trim()
+  const trimmed = input.trim();
+  if (!/[^\t\n\r -~]/.test(trimmed)) return trimmed.toLowerCase();
+  return trimmed
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .normalize("NFC")
@@ -432,6 +438,41 @@ export function createSearchIndex(entries: readonly Entry[]): SearchIndex {
         }
       }
       return hits;
+    },
+  };
+}
+
+/**
+ * Defer building the full search index until the first `search()` call or `warm()`.
+ * Lets the first UI frame render immediately after parsing entries.
+ */
+export function createLazySearchIndex(
+  entries: readonly Entry[],
+  buildIndex: (entries: readonly Entry[]) => SearchIndex = createSearchIndex,
+): LazySearchIndex {
+  let inner: SearchIndex | null = null;
+  let activeCount: number | null = null;
+  const ensure = (): SearchIndex => {
+    if (!inner) inner = buildIndex(entries);
+    return inner;
+  };
+  return {
+    get size(): number {
+      if (inner) return inner.size;
+      if (activeCount === null) {
+        let count = 0;
+        for (const e of entries) {
+          if (!e.is_archived) count++;
+        }
+        activeCount = count;
+      }
+      return activeCount;
+    },
+    warm(): void {
+      ensure();
+    },
+    search(query: string, options?: SearchOptions): SearchHit[] {
+      return ensure().search(query, options);
     },
   };
 }
