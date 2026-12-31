@@ -13,5 +13,7 @@ export default defineConfig({
   test: {
     include: ["**/*.test.ts", "**/*.test.tsx"],
     exclude: ["node_modules", "dist", "build", "coverage"],
+    // Snapshot decode/index tests take ~3s alone and exceed the 5s default under full parallel load.
+    testTimeout: 20_000,
   },
 });
