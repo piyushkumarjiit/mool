@@ -95,8 +95,8 @@ export function createMockRelayServer({ log = () => {} } = {}) {
       return sendJson(res, 200, {
         device_token: "mock-admin-token",
         device_id: "mock-admin-1",
-        handle: "piyush",
-        display_name: "Piyush",
+        handle: "kiran",
+        display_name: "Kiran",
         role: "admin",
       });
     }
@@ -123,13 +123,13 @@ export function createMockRelayServer({ log = () => {} } = {}) {
       return sendJson(res, 200, {
         reviewers: [
           {
-            handle: "piyush",
-            display_name: "Piyush",
+            handle: "kiran",
+            display_name: "Kiran",
             role: "admin",
             devices: [
               {
                 id: "mock-admin-1",
-                reviewer_handle: "piyush",
+                reviewer_handle: "kiran",
                 role: "admin",
                 platform: "android",
                 label: "Mock Android",

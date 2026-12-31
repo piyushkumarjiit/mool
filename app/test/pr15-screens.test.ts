@@ -268,7 +268,7 @@ describe("PR 15 Settings & About", () => {
     );
   });
 
-  it("toggles inline About Mool & attribution panel with CSTT, IIT Bombay, and Wiktionary credits while keeping Licences static", () => {
+  it("toggles inline About Mool & attribution panel with CSTT, IIT Bombay, and Wiktionary credits", () => {
     const store = createLocalStore(new MemoryStorage());
     const collapsed = render(createElement(SettingsScreen, { store }));
     expect(collapsed).toContain("About Mool &amp; attribution");
@@ -277,7 +277,7 @@ describe("PR 15 Settings & About", () => {
     expect(collapsed).not.toContain("Mool by Caldvik");
     expect(collapsed).not.toContain("Commission for Scientific and Technical Terminology");
     expect(collapsed).not.toContain("Initial entries are AI-drafted");
-    expect(pressables.some((p) => p.text.startsWith("Licences"))).toBe(false);
+    expect(pressables.some((p) => p.text.startsWith("Licences"))).toBe(true);
 
     pressables.find((p) => p.text.startsWith("About Mool"))?.onPress?.();
     const expanded = render(createElement(SettingsScreen, { store }));
@@ -293,6 +293,26 @@ describe("PR 15 Settings & About", () => {
     expect(recollapsed).not.toContain("Commission for Scientific and Technical Terminology");
   });
 
+  it("toggles inline Licences panel with Apache-2.0 / NOTICE info and opens licence URLs", () => {
+    const store = createLocalStore(new MemoryStorage());
+    const collapsed = render(createElement(SettingsScreen, { store }));
+    expect(collapsed).not.toContain("View CC BY-SA 4.0 licence");
+    expect(collapsed).not.toContain("NOTICE in the repository");
+
+    pressables.find((p) => p.text.startsWith("Licences"))?.onPress?.();
+    const expanded = render(createElement(SettingsScreen, { store }));
+    expect(expanded).toContain("Apache License, Version 2.0");
+    expect(expanded).toContain("NOTICE in the repository");
+    expect(expanded).toContain("View CC BY-SA 4.0 licence");
+    expect(expanded).toContain("View Apache-2.0 licence");
+
+    pressables.find((p) => p.text === "View CC BY-SA 4.0 licence")?.onPress?.();
+    expect(openUrlMock).toHaveBeenCalledWith("https://creativecommons.org/licenses/by-sa/4.0/");
+
+    pressables.find((p) => p.text === "View Apache-2.0 licence")?.onPress?.();
+    expect(openUrlMock).toHaveBeenCalledWith("https://www.apache.org/licenses/LICENSE-2.0");
+  });
+
   it("displays dynamic app version, opens Privacy policy URL, and omits Fill from my phone", () => {
     const store = createLocalStore(new MemoryStorage());
     const html = render(createElement(SettingsScreen, { store }));
@@ -301,8 +321,6 @@ describe("PR 15 Settings & About", () => {
     expect(html).toContain("Privacy policy");
 
     pressables.find((p) => p.text.startsWith("Privacy policy"))?.onPress?.();
-    expect(openUrlMock).toHaveBeenCalledWith(
-      "https://github.com/piyushkumarjiit/mool/blob/main/PRIVACY.md",
-    );
+    expect(openUrlMock).toHaveBeenCalledWith("https://caldvik.com/products/mool/privacy");
   });
 });

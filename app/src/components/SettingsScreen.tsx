@@ -51,7 +51,9 @@ const ProblemSheet = lazy(() =>
   import("./ProblemSheet").then((m) => ({ default: m.ProblemSheet })),
 );
 
-const PRIVACY_POLICY_URL = "https://github.com/piyushkumarjiit/mool/blob/main/PRIVACY.md";
+const PRIVACY_POLICY_URL = "https://caldvik.com/products/mool/privacy";
+const CC_BY_SA_URL = "https://creativecommons.org/licenses/by-sa/4.0/";
+const APACHE_2_URL = "https://www.apache.org/licenses/LICENSE-2.0";
 
 const THEME_OPTIONS: readonly { value: ThemePreference; label: string }[] = [
   { value: "system", label: "System" },
@@ -160,6 +162,7 @@ export function SettingsScreen({
   const [keepHistory, setKeepHistory] = useState(true);
   const [voiceNotice, setVoiceNotice] = useState(false);
   const [aboutOpen, setAboutOpen] = useState(false);
+  const [licencesOpen, setLicencesOpen] = useState(false);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [reviewerSession, setReviewerSession] = useState<ReviewerSession | null>(null);
@@ -647,7 +650,7 @@ export function SettingsScreen({
                 <Text style={[s.aboutText, { color: c.text2 }]}>Mool by Caldvik</Text>
                 <Text style={[s.aboutText, { color: c.text2 }]}>
                   Initial entries are AI-drafted and checked automatically for Devanagari formatting
-                  and grammar rules. Corrections are reviewed by invited family reviewers and update
+                  and grammar rules. Corrections are reviewed by invited reviewers and update
                   automatically.
                 </Text>
                 <Text style={[s.aboutText, { color: c.text2 }]}>
@@ -660,7 +663,41 @@ export function SettingsScreen({
                 </Text>
               </View>
             )}
-            <Row c={c} top title="Licences" sub="CC BY-SA 4.0 · Apache-2.0" />
+            <Row
+              c={c}
+              top
+              title="Licences"
+              sub="CC BY-SA 4.0 · Apache-2.0"
+              onPress={() => setLicencesOpen((open) => !open)}
+              accessibilityState={{ expanded: licencesOpen }}
+              end={<Text style={{ color: c.text3, fontSize: 18 }}>{licencesOpen ? "⌄" : "›"}</Text>}
+            />
+            {licencesOpen && (
+              <View style={[s.aboutPanel, div]}>
+                <Text style={[s.aboutText, { color: c.text2 }]}>
+                  Dictionary data and bundled snapshots are licensed under the Creative Commons
+                  Attribution-ShareAlike 4.0 International Public License (CC BY-SA 4.0).
+                </Text>
+                <Text style={[s.aboutText, { color: c.text2 }]}>
+                  App source code is licensed under the Apache License, Version 2.0 (see LICENSE and
+                  NOTICE in the repository).
+                </Text>
+                <Pressable
+                  accessibilityRole="link"
+                  onPress={() => void Linking.openURL(CC_BY_SA_URL).catch(() => {})}
+                  style={s.linkBtn}
+                >
+                  <Text style={[s.rt, { color: c.primary }]}>View CC BY-SA 4.0 licence</Text>
+                </Pressable>
+                <Pressable
+                  accessibilityRole="link"
+                  onPress={() => void Linking.openURL(APACHE_2_URL).catch(() => {})}
+                  style={s.linkBtn}
+                >
+                  <Text style={[s.rt, { color: c.primary }]}>View Apache-2.0 licence</Text>
+                </Pressable>
+              </View>
+            )}
             <Row
               c={c}
               top

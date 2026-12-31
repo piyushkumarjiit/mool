@@ -262,7 +262,7 @@ export function ReviewerSignInModal({
                         setIsInputError(false);
                       }
                     }}
-                    placeholder="e.g. piyush"
+                    placeholder="e.g. admin-handle"
                     placeholderTextColor={c.text3}
                     autoCapitalize="none"
                     autoCorrect={false}
