@@ -106,14 +106,10 @@ describe("PR 21 bundled snapshot & release configuration", () => {
         entry.NSPrivacyAccessedAPITypeReasons,
       ]),
     );
-    expect(apiTypes.get("NSPrivacyAccessedAPICategoryUserDefaults")).toContain("CA92.1");
-    expect(apiTypes.get("NSPrivacyAccessedAPICategoryFileTimestamp")).toEqual(
-      expect.arrayContaining(["C617.1", "0A2A.1", "3B52.1"]),
-    );
-    expect(apiTypes.get("NSPrivacyAccessedAPICategoryDiskSpace")).toEqual(
-      expect.arrayContaining(["E174.1", "85F4.1"]),
-    );
-    expect(apiTypes.get("NSPrivacyAccessedAPICategorySystemBootTime")).toContain("35F9.1");
+    expect(apiTypes.get("NSPrivacyAccessedAPICategoryUserDefaults")).toEqual(["CA92.1"]);
+    expect(apiTypes.get("NSPrivacyAccessedAPICategoryFileTimestamp")).toEqual(["C617.1"]);
+    expect(apiTypes.get("NSPrivacyAccessedAPICategoryDiskSpace")).toEqual(["E174.1"]);
+    expect(apiTypes.get("NSPrivacyAccessedAPICategorySystemBootTime")).toEqual(["35F9.1"]);
     expect(appJson.expo.android.package).toBe("com.caldvik.mool");
     expect(appJson.expo.android.versionCode).toBeGreaterThanOrEqual(1);
 
