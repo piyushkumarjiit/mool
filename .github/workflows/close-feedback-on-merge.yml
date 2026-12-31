@@ -11,6 +11,7 @@ jobs:
   close-or-rollback:
     if: github.event.pull_request.user.login == (vars.MOOL_BOT_LOGIN || 'mool-bot[bot]')
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     env:
       MOOL_BOT_LOGIN: ${{ vars.MOOL_BOT_LOGIN || 'mool-bot[bot]' }}
       MOOL_FEEDBACK_REPO: ${{ vars.MOOL_FEEDBACK_REPO || format('{0}/mool-feedback', github.repository_owner) }}
