@@ -24,16 +24,18 @@ vi.mock("react", async (importOriginal) => {
     useRef: (init: unknown) => (slots[cursor++] ??= { current: init }) as { current: unknown },
     useCallback: <T extends (...args: never[]) => unknown>(fn: T) => fn,
     useEffect: (effect: () => unknown) => {
-      effect();
+      const cleanup = effect();
+      if (typeof cleanup === "function") cleanups.push(cleanup as () => void);
     },
   };
 });
 
-const { speakMock, voicesMock } = vi.hoisted(() => ({
+const { speakMock, voicesMock, cleanups } = vi.hoisted(() => ({
   speakMock: vi.fn(),
   voicesMock: vi.fn<() => Promise<Array<{ identifier: string; name: string; language: string }>>>(
     async () => [],
   ),
+  cleanups: [] as Array<() => void>,
 }));
 
 const voiceClipsState = vi.hoisted(() => ({
@@ -70,7 +72,10 @@ vi.mock("expo-haptics", () => ({
 }));
 vi.mock("expo-router", () => ({
   useRouter: () => ({ push: vi.fn(), back: vi.fn() }),
-  useFocusEffect: (effect: () => unknown) => effect(),
+  useFocusEffect: (effect: () => unknown) => {
+    const cleanup = effect();
+    if (typeof cleanup === "function") cleanups.push(cleanup as () => void);
+  },
 }));
 vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
@@ -101,7 +106,14 @@ import { PreferencesProvider } from "../src/theme/PreferencesContext.js";
 
 const flush = () => new Promise((resolve) => setTimeout(resolve, 0));
 
+function runCleanups() {
+  while (cleanups.length > 0) {
+    cleanups.pop()?.();
+  }
+}
+
 function renderSearch(store: ReturnType<typeof createLocalStore>): string {
+  runCleanups();
   cursor = 0;
   pressables.length = 0;
   return renderToStaticMarkup(
@@ -130,6 +142,7 @@ describe("Word of the Day Speak path", () => {
   });
 
   afterEach(() => {
+    runCleanups();
     setDefaultClipPlayer(null);
     vi.useRealTimers();
   });
