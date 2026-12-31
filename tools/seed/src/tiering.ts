@@ -291,19 +291,6 @@ export function kaikkiHints(
   });
 }
 
-export function extractKaikkiHints(
-  seedWords: SeedWordEntry[],
-  kaikkiJsonl: string | Iterable<string>,
-): KaikkiHint[] {
-  return kaikkiHints(
-    seedWords,
-    indexKaikki(
-      seedWords.map((w) => w.headword_norm),
-      kaikkiJsonl,
-    ),
-  );
-}
-
 export function toJsonl(rows: readonly unknown[]): string {
   return rows.length === 0 ? "" : rows.map((r) => JSON.stringify(r)).join("\n") + "\n";
 }

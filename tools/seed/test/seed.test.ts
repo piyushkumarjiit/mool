@@ -13,7 +13,8 @@ import {
 } from "../src/licence.js";
 import {
   buildSeedList,
-  extractKaikkiHints,
+  indexKaikki,
+  kaikkiHints,
   parseFrequencyList,
   parseWordList,
   toJsonl,
@@ -110,7 +111,7 @@ describe("tools/seed", () => {
     expect(res.find((w) => w.headword_norm === "custom-term")?.freq_rank).toBeNull();
   });
 
-  it("extracts Kaikki hints with source_ref and NFC Hindi candidates", () => {
+  it("kaikkiHints emits source_ref and NFC Hindi candidates", () => {
     const seed = buildSeedList({
       curated: ["water", "receipt"],
       stoplist: [],
@@ -118,15 +119,19 @@ describe("tools/seed", () => {
       branch: "wordfreq",
     });
     const k =
-      '{"word":"water","lang_code":"en","senses":[{"glosses":["Clear liquid"]}],"translations":[{"lang_code":"hi","word":"पानी"},{"lang_code":"fr","word":"eau"}]}';
-    expect(extractKaikkiHints(seed, k)).toEqual([
+      '{"word":"water","lang_code":"en","senses":[{"glosses":["Clear liquid"]}],"translations":[{"lang_code":"hi","word":"\u0958\u0932\u092e"},{"lang_code":"fr","word":"eau"}]}';
+    const index = indexKaikki(
+      seed.map((w) => w.headword_norm),
+      k,
+    );
+    expect(kaikkiHints(seed, index)).toEqual([
       {
         headword: "water",
         headword_norm: "water",
         source_ref: "https://en.wiktionary.org/wiki/water",
         licence_spdx: "CC-BY-SA-4.0",
         glosses: ["Clear liquid"],
-        hindi_candidates: ["पानी"],
+        hindi_candidates: ["\u0915\u093c\u0932\u092e"],
       },
     ]);
   });
