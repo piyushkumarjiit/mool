@@ -56,6 +56,10 @@ npm run test:device               # Maestro flows on an Android emulator (see te
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the editorial workflow and Contributor Terms v1.
 
+## Support
+
+For support or feedback, email [mool@caldvik.com](mailto:mool@caldvik.com).
+
 ## Acknowledgements
 
 With heartfelt thanks to the Commission for Scientific and Technical Terminology (CSTT), Ministry of Education, Government of India, and the Center for Indian Language Technology (CFILT), IIT Bombay (Hindi WordNet / IndoWordNet), for their generous blessing to use their resources as reference helpers. See [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md) for full acknowledgements and upstream resources.

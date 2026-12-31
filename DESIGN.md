@@ -199,7 +199,7 @@ Spacing tokens are defined in `SPACING` (`app/src/theme/tokens.ts`).
 
 - **Screen baseline & orientation:** Portrait phone-first (`"orientation": "portrait"` in `app/app.json`, baseline `360×800` dp viewport).
 - **Screen gutters & rhythm:** Standard screen padding is `16px` (`lg`), vertical gap between cards/sections is `12px` (`md`, or `10px` in dense settings lists), and bottom scroll padding is `48px`–`72px` when floating toasts or undo bars may appear.
-- **Tablet & narrow-screen adaptation:** `app/app.json` sets `"ios": { "supportsTablet": true }`. Avoid fixed horizontal pixel widths for text columns: use `flex: 1`, `minWidth: 0`, and `flexWrap: "wrap"` on chip rows and answer rows (`wordCol: { flexShrink: 1, minWidth: 160 }`) so layouts neither overflow `320px`–`360px` phones nor break on tablets.
+- **Tablet & narrow-screen adaptation:** `app/app.json` sets `"ios": { "supportsTablet": false }` (iPhone-only for 1.0), but Android tablets remain supported. Avoid fixed horizontal pixel widths for text columns: use `flex: 1`, `minWidth: 0`, and `flexWrap: "wrap"` on chip rows and answer rows (`wordCol: { flexShrink: 1, minWidth: 160 }`) so layouts neither overflow `320px`–`360px` phones nor break on tablets.
 
 ```yaml
 spacing:

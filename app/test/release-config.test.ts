@@ -78,16 +78,38 @@ describe("PR 21 bundled snapshot & release configuration", () => {
       expo: {
         version: string;
         ios: {
+          supportsTablet: boolean;
           bundleIdentifier: string;
           buildNumber: string;
           infoPlist: { ITSAppUsesNonExemptEncryption: boolean };
+          privacyManifests: {
+            NSPrivacyTracking: boolean;
+            NSPrivacyTrackingDomains: string[];
+            NSPrivacyAccessedAPITypes: {
+              NSPrivacyAccessedAPIType: string;
+              NSPrivacyAccessedAPITypeReasons: string[];
+            }[];
+          };
         };
         android: { package: string; versionCode: number };
       };
     };
+    expect(appJson.expo.ios.supportsTablet).toBe(false);
     expect(appJson.expo.ios.bundleIdentifier).toBe("com.caldvik.mool");
     expect(Number(appJson.expo.ios.buildNumber)).toBeGreaterThanOrEqual(1);
     expect(appJson.expo.ios.infoPlist.ITSAppUsesNonExemptEncryption).toBe(false);
+    expect(appJson.expo.ios.privacyManifests.NSPrivacyTracking).toBe(false);
+    expect(appJson.expo.ios.privacyManifests.NSPrivacyTrackingDomains).toEqual([]);
+    const apiTypes = new Map(
+      appJson.expo.ios.privacyManifests.NSPrivacyAccessedAPITypes.map((entry) => [
+        entry.NSPrivacyAccessedAPIType,
+        entry.NSPrivacyAccessedAPITypeReasons,
+      ]),
+    );
+    expect(apiTypes.get("NSPrivacyAccessedAPICategoryUserDefaults")).toEqual(["CA92.1"]);
+    expect(apiTypes.get("NSPrivacyAccessedAPICategoryFileTimestamp")).toEqual(["C617.1"]);
+    expect(apiTypes.get("NSPrivacyAccessedAPICategoryDiskSpace")).toEqual(["E174.1"]);
+    expect(apiTypes.get("NSPrivacyAccessedAPICategorySystemBootTime")).toEqual(["35F9.1"]);
     expect(appJson.expo.android.package).toBe("com.caldvik.mool");
     expect(appJson.expo.android.versionCode).toBeGreaterThanOrEqual(1);
 
