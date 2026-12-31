@@ -61,8 +61,6 @@ With heartfelt thanks to the Commission for Scientific and Technical Terminology
 
 ## Licensing
 
-Copyright © 2026 Caldvik LLC.
-
 - **Code:** Apache License, Version 2.0 ([LICENSE](LICENSE))
 - **Dictionary data:** Creative Commons Attribution-ShareAlike 4.0 International ([LICENCE-DATA.txt](LICENCE-DATA.txt))
 - See [NOTICE](NOTICE) for attribution notices.
