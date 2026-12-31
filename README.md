@@ -6,7 +6,18 @@ Look up accurate, standard Hindi words alongside the everyday words people actua
 
 ## Screenshots
 
-Screenshots will be added to `docs/screenshots/` in a follow-up PR (captured offline with [tests/device/flows/capture-screenshots.yaml](tests/device/flows/capture-screenshots.yaml)).
+<p>
+  <img src="docs/screenshots/01-search-home.png" alt="Search home with Word of the day" width="200">
+  <img src="docs/screenshots/02-word-detail.png" alt="Word detail: hospital" width="200">
+  <img src="docs/screenshots/03-hindi-search.png" alt="Reverse Hindi search" width="200">
+</p>
+<p>
+  <img src="docs/screenshots/04-word-detail-multi-sense.png" alt="Multi-sense word detail: water" width="200">
+  <img src="docs/screenshots/05-saved-words.png" alt="Saved words" width="200">
+  <img src="docs/screenshots/06-settings-dark.png" alt="Settings in dark theme" width="200">
+</p>
+
+Captured offline on a Pixel 6 emulator (API 34, 1080x2400, Android demo mode) with [tests/device/flows/capture-screenshots.yaml](tests/device/flows/capture-screenshots.yaml).
 
 ## Download
 
