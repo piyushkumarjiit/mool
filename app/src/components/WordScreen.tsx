@@ -2,7 +2,6 @@ import type { Entry, FormalHindi, ProvenanceItem, Sense, SourceType } from "@moo
 import * as Clipboard from "expo-clipboard";
 import * as Haptics from "expo-haptics";
 import { useRouter } from "expo-router";
-import * as Speech from "expo-speech";
 import { Suspense, lazy, useEffect, useRef, useState } from "react";
 import {
   AccessibilityInfo,
@@ -14,7 +13,11 @@ import {
   View,
   type TextStyle,
 } from "react-native";
-import { canPlayPronunciation, playPronunciation } from "../audio/pronunciation";
+import {
+  canPlayPronunciation,
+  playPronunciation,
+  probeHindiTtsAvailability,
+} from "../audio/pronunciation";
 import { formatShareMessage } from "../search/searchModel";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { localStore, type LocalStore } from "../store/localStore";
@@ -26,7 +29,6 @@ const FeedbackSheet = lazy(() =>
 );
 
 const GENDER: Record<string, string> = { m: "masculine", f: "feminine", mf: "m/f" };
-const VOICE_RETRY_MS = 1500;
 const sortSenses = (e: Entry): Sense[] =>
   [...e.published_revision.payload.senses].sort((a, b) => a.sense_order - b.sense_order);
 
@@ -98,27 +100,12 @@ export function WordScreen({
       void store.addRecent(entry.entry_id);
     }
     void store.hasSeenLegendTip().then((seen) => active && setShowTip(!seen));
-    let retryTimer: ReturnType<typeof setTimeout> | null = null;
-    const probeVoices = (retried: boolean) => {
-      Speech.getAvailableVoicesAsync().then(
-        (voices) => {
-          if (!active) return;
-          const hasHindi = voices.some((v) => v.language.toLowerCase().startsWith("hi"));
-          setTtsAvailable(hasHindi);
-          if (hasHindi) return;
-          if (voices.length === 0 && !retried) {
-            retryTimer = setTimeout(() => probeVoices(true), VOICE_RETRY_MS);
-          }
-        },
-        () => {
-          if (active) setTtsAvailable(false);
-        },
-      );
-    };
-    probeVoices(false);
+    const cancelVoiceProbe = probeHindiTtsAvailability(
+      (available) => active && setTtsAvailable(available),
+    );
     return () => {
       active = false;
-      if (retryTimer) clearTimeout(retryTimer);
+      cancelVoiceProbe();
       if (timerRef.current) clearTimeout(timerRef.current);
     };
   }, [entry?.entry_id, store]);
