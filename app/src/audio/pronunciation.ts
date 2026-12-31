@@ -21,6 +21,42 @@ export interface PronunciationOptions {
 
 export type PronunciationOutcome = "clip" | "tts" | "none";
 
+const VOICE_RETRY_MS = 1500;
+
+/**
+ * Probe `expo-speech` for an installed Hindi voice, retrying once after `retryMs`
+ * if the initial list is empty (Android TTS engines can report `[]` on first query).
+ * Returns a cleanup function that cancels any pending retry and ignores late results.
+ */
+export function probeHindiTtsAvailability(
+  onResult: (available: boolean) => void,
+  retryMs = VOICE_RETRY_MS,
+): () => void {
+  let active = true;
+  let retryTimer: ReturnType<typeof setTimeout> | null = null;
+  const probe = (retried: boolean) => {
+    Speech.getAvailableVoicesAsync().then(
+      (voices) => {
+        if (!active) return;
+        const hasHindi = voices.some((v) => v.language.toLowerCase().startsWith("hi"));
+        onResult(hasHindi);
+        if (hasHindi) return;
+        if (voices.length === 0 && !retried) {
+          retryTimer = setTimeout(() => probe(true), retryMs);
+        }
+      },
+      () => {
+        if (active) onResult(false);
+      },
+    );
+  };
+  probe(false);
+  return () => {
+    active = false;
+    if (retryTimer) clearTimeout(retryTimer);
+  };
+}
+
 let defaultClipPlayer: ClipPlayer | null = null;
 
 /** Register or clear the runtime player used for bundled pronunciation clips. */

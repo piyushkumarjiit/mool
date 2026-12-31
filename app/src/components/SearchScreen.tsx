@@ -1,9 +1,13 @@
 import type { Entry } from "@mool/schema";
 import * as Haptics from "expo-haptics";
 import { useFocusEffect, useRouter } from "expo-router";
-import * as Speech from "expo-speech";
 import { Suspense, lazy, useCallback, useRef, useState } from "react";
 import { Pressable, ScrollView, Share, StyleSheet, Text, TextInput, View } from "react-native";
+import {
+  canPlayPronunciation,
+  playPronunciation,
+  probeHindiTtsAvailability,
+} from "../audio/pronunciation";
 import {
   formatShareMessage,
   getReverseSubtitle,
@@ -32,12 +36,13 @@ const PAGE_SIZE = 20;
 /** Search tab: M4 idle, typing, reverse Hindi search, and M11 no-result states. */
 export function SearchScreen({ initialQuery = "", store = localStore }: SearchScreenProps) {
   const router = useRouter();
-  const { theme, showTransliteration, hindiScale = 1 } = usePreferences();
+  const { theme, showTransliteration, useVoiceClips, hindiScale = 1 } = usePreferences();
   const fonts = theme.fonts ?? FONT_FAMILIES;
   const { entries, index } = useSnapshot();
   const [query, setQuery] = useState(initialQuery);
   const [recentIds, setRecentIds] = useState<string[]>([]);
   const [wotdSaved, setWotdSaved] = useState(false);
+  const [ttsAvailable, setTtsAvailable] = useState(false);
   const [visibleLimit, setVisibleLimit] = useState(PAGE_SIZE);
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const wotdSavedTouchedRef = useRef(false);
@@ -49,6 +54,8 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
   const state = resolveSearchState(query, allHits);
   const wotd = pickWordOfTheDay(entries);
   const wotdSense = wotd?.published_revision.payload.senses[0];
+  const wotdClipKeys =
+    wotd && wotdSense ? [`${wotd.entry_id}:${wotdSense.sense_id}`, wotd.entry_id] : undefined;
 
   useFocusEffect(
     useCallback(() => {
@@ -60,8 +67,12 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
           .isSaved(wotd.entry_id)
           .then((v) => active && !wotdSavedTouchedRef.current && setWotdSaved(v));
       }
+      const cancelVoiceProbe = probeHindiTtsAvailability(
+        (available) => active && setTtsAvailable(available),
+      );
       return () => {
         active = false;
+        cancelVoiceProbe();
       };
     }, [store, wotd?.entry_id]),
   );
@@ -227,19 +238,32 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
                   )}
                   <View style={[s.wotdActions, { borderTopColor: c.hairline }]}>
                     <View style={s.wotdActionGroup}>
-                      <Pressable
-                        accessibilityRole="button"
-                        accessibilityLabel={`Speak ${wotdSense.formal_hindi.devanagari}`}
-                        onPress={() =>
-                          Speech.speak(wotdSense.formal_hindi.devanagari, { language: "hi-IN" })
-                        }
-                        style={[
-                          s.wotdChipBtn,
-                          { backgroundColor: c.surface2, borderColor: c.border },
-                        ]}
-                      >
-                        <Text style={[s.b6, { color: c.text, fontSize: 13 }]}>🔊 Speak</Text>
-                      </Pressable>
+                      {canPlayPronunciation({
+                        entry: wotd,
+                        clipKeys: wotdClipKeys,
+                        useVoiceClips,
+                        ttsAvailable,
+                      }) && (
+                        <Pressable
+                          accessibilityRole="button"
+                          accessibilityLabel={`Speak ${wotdSense.formal_hindi.devanagari}`}
+                          onPress={() =>
+                            void playPronunciation({
+                              text: wotdSense.formal_hindi.devanagari,
+                              entry: wotd,
+                              clipKeys: wotdClipKeys,
+                              useVoiceClips,
+                              ttsAvailable,
+                            })
+                          }
+                          style={[
+                            s.wotdChipBtn,
+                            { backgroundColor: c.surface2, borderColor: c.border },
+                          ]}
+                        >
+                          <Text style={[s.b6, { color: c.text, fontSize: 13 }]}>🔊 Speak</Text>
+                        </Pressable>
+                      )}
                       <Pressable
                         accessibilityRole="button"
                         accessibilityLabel={wotdSaved ? "Remove from saved" : "Save word"}
