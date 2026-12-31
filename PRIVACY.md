@@ -23,3 +23,7 @@ Mool is an offline-first English ↔ Hindi dictionary with no reader account, no
 ## Never collected
 
 Mool never automatically collects saved words, search history, device or advertising IDs, location, crash reports, or usage analytics. Problem reports are sent only when you write and send one. Google Play and Apple may show us crash statistics from people who chose to share diagnostics in their phone's settings. Mool itself does not send them.
+
+## Contact
+
+For support or privacy questions, email [mool@caldvik.com](mailto:mool@caldvik.com).
