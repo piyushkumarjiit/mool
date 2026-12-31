@@ -49,6 +49,7 @@ npm run test:device               # Maestro flows on an Android emulator (see te
 - `npm run review` — launch the local editorial review UI
 - `npm run experts -- list` — add, update, or list reviewers in `data/experts.json`
 - `npm run bench` — `@mool/search-core` p95 latency benchmark on 3k/30k entries (fails if ≥ 50 ms)
+- `node tools/audio-pack/bin/audio-pack.mjs --clips-dir <dir> --ids <file>` — bundle the listed `.m4a`/`.aac`/`.mp3` voice clips into `app/assets/audio` and `app/src/audio/clipRegistry.ts`; `expo.extra.voiceClips` in `app/app.json` controls which entries play them: `"reviewed"` (default, approved entries only), `"all"`, or `"none"` (clips off and the Settings toggle hidden). Words without an eligible clip use the phone's Hindi text-to-speech.
 - [docs/release-runbook.md](docs/release-runbook.md) — refresh `app/assets/snapshot/fixture.json` and build releases
 
 ## Contributing
