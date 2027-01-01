@@ -49,7 +49,6 @@ import {
   playPronunciation,
   probeHindiTtsAvailability,
   probeHindiTtsStatus,
-  refreshHindiTtsStatus,
   resetHindiTtsCache,
   setDefaultClipPlayer,
   stopPronunciation,
@@ -407,13 +406,6 @@ describe("pronunciation stop, speech callbacks, and tri-state Hindi TTS cache", 
     expect(getCachedHindiTtsStatus()).toBe("available");
     expect(seenA).toEqual(["unavailable", "available"]);
     expect(seenB).toEqual(["available"]);
-
-    // Manual refresh updates cache without resetting to unknown.
-    speechMocks.getAvailableVoicesAsync.mockResolvedValueOnce([{ language: "en-US" }]);
-    refreshHindiTtsStatus(100);
-    expect(getCachedHindiTtsStatus()).toBe("available");
-    await vi.advanceTimersByTimeAsync(0);
-    expect(getCachedHindiTtsStatus()).toBe("unavailable");
 
     // Unsubscribing all listeners detaches AppState subscription.
     unsubA();

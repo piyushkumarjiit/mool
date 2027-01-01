@@ -199,11 +199,6 @@ export function subscribeHindiTtsStatus(
   };
 }
 
-/** Trigger an immediate session probe refresh without clearing the current cached status. */
-export function refreshHindiTtsStatus(retryMs = VOICE_RETRY_MS): void {
-  startSessionProbe(retryMs);
-}
-
 /**
  * Clear the session-cached Hindi TTS status, cancel any in-flight probe, and
  * detach listeners. Intended for unit tests so sequential cases stay isolated.
