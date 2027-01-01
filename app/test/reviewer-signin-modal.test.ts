@@ -81,6 +81,15 @@ vi.mock("react-native", () => {
     return "";
   };
   return {
+    AccessibilityInfo: {
+      isReduceMotionEnabled: async () => false,
+      addEventListener: () => ({ remove: () => {} }),
+    },
+    AppState: { addEventListener: () => ({ remove: () => {} }) },
+    BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+    Image: (p: { accessibilityLabel?: string }) =>
+      createElement("img", { alt: p.accessibilityLabel ?? "" }),
+    PixelRatio: { getFontScale: () => 1 },
     Keyboard: {
       addListener: (eventName: string, cb: KeyboardListener) => {
         let set = keyboardListeners.get(eventName);

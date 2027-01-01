@@ -17,6 +17,8 @@ export default function TabsLayout() {
     <NativeTabs
       backgroundColor={theme.colors.surface}
       tintColor={theme.colors.primary}
+      indicatorColor={theme.colors.primarySoft}
+      rippleColor={theme.colors.primarySoft}
       iconColor={{ default: theme.colors.text3, selected: theme.colors.primary }}
       labelStyle={{
         default: { color: theme.colors.text3 },

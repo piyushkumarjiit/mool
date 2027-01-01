@@ -53,7 +53,10 @@ const inputs: Array<{
   autoComplete?: string | undefined;
 }> = [];
 
-vi.mock("expo-speech", () => ({ getAvailableVoicesAsync: voicesMock }));
+vi.mock("expo-speech", () => ({
+  getAvailableVoicesAsync: voicesMock,
+  stop: vi.fn(async () => {}),
+}));
 vi.mock("expo-router", () => ({
   useRouter: () => ({ push: pushMock, back: backMock }),
   useFocusEffect: (effect: () => unknown) => effect(),
@@ -66,7 +69,16 @@ vi.mock("react-native-safe-area-context", () => ({
   useSafeAreaInsets: () => ({ top: 0, right: 0, bottom: 0, left: 0 }),
 }));
 vi.mock("react-native", () => ({
+  AccessibilityInfo: {
+    isReduceMotionEnabled: async () => false,
+    addEventListener: () => ({ remove: () => {} }),
+  },
   Alert: { alert: alertMock },
+  AppState: { addEventListener: () => ({ remove: () => {} }) },
+  BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+  Image: (p: { accessibilityLabel?: string }) =>
+    createElement("img", { alt: p.accessibilityLabel ?? "" }),
+  PixelRatio: { getFontScale: () => 1 },
   Linking: { openSettings: openSettingsMock, openURL: openUrlMock, sendIntent: sendIntentMock },
   Platform: platform,
   StyleSheet: { create: <T>(x: T) => x },

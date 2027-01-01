@@ -9,6 +9,7 @@ const { platformRef } = vi.hoisted(() => ({
 
 vi.mock("expo-speech", () => ({
   speak: vi.fn(),
+  stop: vi.fn(async () => {}),
   getAvailableVoicesAsync: vi.fn(async () => [
     { identifier: "hi", name: "Lekha", language: "hi-IN" },
   ]),
@@ -22,7 +23,16 @@ vi.mock("react-native-safe-area-context", () => ({
 }));
 
 vi.mock("react-native", () => ({
+  AccessibilityInfo: {
+    isReduceMotionEnabled: async () => false,
+    addEventListener: () => ({ remove: () => {} }),
+  },
   Alert: { alert: vi.fn() },
+  AppState: { addEventListener: () => ({ remove: () => {} }) },
+  BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+  Image: (p: { accessibilityLabel?: string }) =>
+    createElement("img", { alt: p.accessibilityLabel ?? "" }),
+  PixelRatio: { getFontScale: () => 1 },
   KeyboardAvoidingView: (p: {
     behavior?: string;
     keyboardVerticalOffset?: number;

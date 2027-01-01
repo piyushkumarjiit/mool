@@ -1,7 +1,11 @@
-Material Symbols Outlined tab bar icons (`search`, `bookmark`, `settings`)
-Source: https://github.com/google/material-design-icons (symbols/web/*/materialsymbolsoutlined/*_24px.svg)
+Material Symbols Outlined / Material Icons (`search`, `bookmark`, `bookmark-filled`, `settings`, `volume`, `voice-off`, `stop`, `copy`, `share`, `back`, `close`, `chevron-right`, `expand-more`, `history`, `book`, `edit`, `refresh`, `info`)
+Source: https://github.com/google/material-design-icons
 License: Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
 
 Rendered as monochrome black (#000000) RGBA PNGs with transparent backgrounds
-at 1x (24x24), 2x (48x48), and 3x (72x72) so Android NativeTabs tints them via
-iconColor.
+at 1x (24x24), 2x (48x48), and 3x (72x72) so Android NativeTabs and <Icon />
+tint them via iconColor / tintColor.
+
+Note: `bookmark.png` is the outlined bookmark glyph used by the Saved tab bar
+and `<Icon name="bookmark-outline" />`; `bookmark-filled.png` is the filled
+bookmark glyph used by `<Icon name="bookmark" />`.

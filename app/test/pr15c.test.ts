@@ -53,7 +53,11 @@ const { pushMock, backMock, shareMock, voicesMock, colorScheme, pressables, swit
   }),
 );
 
-vi.mock("expo-speech", () => ({ getAvailableVoicesAsync: voicesMock, speak: vi.fn() }));
+vi.mock("expo-speech", () => ({
+  getAvailableVoicesAsync: voicesMock,
+  speak: vi.fn(),
+  stop: vi.fn(async () => {}),
+}));
 vi.mock("expo-clipboard", () => ({ setStringAsync: vi.fn(async () => true) }));
 vi.mock("expo-haptics", () => ({
   ImpactFeedbackStyle: { Light: "light" },
@@ -81,7 +85,16 @@ vi.mock("react-native", () => {
   const box = (p: { children?: ReactNode; style?: unknown }) =>
     createElement("div", { "data-bg": flatBg(p.style) }, p.children);
   return {
-    AccessibilityInfo: { announceForAccessibility: vi.fn() },
+    AccessibilityInfo: {
+      announceForAccessibility: vi.fn(),
+      isReduceMotionEnabled: async () => false,
+      addEventListener: () => ({ remove: () => {} }),
+    },
+    AppState: { addEventListener: () => ({ remove: () => {} }) },
+    BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+    Image: (p: { accessibilityLabel?: string }) =>
+      createElement("img", { alt: p.accessibilityLabel ?? "" }),
+    PixelRatio: { getFontScale: () => 1 },
     Alert: { alert: vi.fn() },
     Animated: {
       Value: class {

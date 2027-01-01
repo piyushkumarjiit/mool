@@ -49,6 +49,15 @@ vi.mock("expo-router", () => ({
 }));
 
 vi.mock("react-native", () => ({
+  AccessibilityInfo: {
+    isReduceMotionEnabled: async () => false,
+    addEventListener: () => ({ remove: () => {} }),
+  },
+  AppState: { addEventListener: () => ({ remove: () => {} }) },
+  BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+  Image: (p: { accessibilityLabel?: string }) =>
+    createElement("img", { alt: p.accessibilityLabel ?? "" }),
+  PixelRatio: { getFontScale: () => 1 },
   KeyboardAvoidingView: (p: { children?: ReactNode }) =>
     createElement("section", { "data-kav": "true" }, p.children),
   Platform: { OS: "android" },

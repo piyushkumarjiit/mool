@@ -30,6 +30,7 @@ vi.mock("expo-haptics", () => ({
 }));
 vi.mock("expo-speech", () => ({
   speak: vi.fn(),
+  stop: vi.fn(async () => {}),
   getAvailableVoicesAsync: async () => [],
 }));
 vi.mock("@react-native-async-storage/async-storage", () => ({
@@ -37,6 +38,15 @@ vi.mock("@react-native-async-storage/async-storage", () => ({
 }));
 
 vi.mock("react-native", () => ({
+  AccessibilityInfo: {
+    isReduceMotionEnabled: async () => false,
+    addEventListener: () => ({ remove: () => {} }),
+  },
+  AppState: { addEventListener: () => ({ remove: () => {} }) },
+  BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+  Image: (p: { accessibilityLabel?: string }) =>
+    createElement("img", { alt: p.accessibilityLabel ?? "" }),
+  PixelRatio: { getFontScale: () => 1 },
   View: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   ScrollView: (p: { children?: ReactNode; keyboardShouldPersistTaps?: string }) => {
     scrollViewProps.push(p);

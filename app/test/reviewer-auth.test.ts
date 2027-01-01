@@ -75,6 +75,7 @@ vi.mock("@react-native-async-storage/async-storage", () => ({
 vi.mock("expo-speech", () => ({
   getAvailableVoicesAsync: async () => [{ identifier: "hi", name: "Lekha", language: "hi-IN" }],
   speak: vi.fn(),
+  stop: vi.fn(async () => {}),
 }));
 vi.mock("expo-clipboard", () => ({ setStringAsync: clipboardMock }));
 vi.mock("expo-router", () => ({
@@ -95,7 +96,16 @@ vi.mock("react-native", () => {
     return "";
   };
   return {
+    AccessibilityInfo: {
+      isReduceMotionEnabled: async () => false,
+      addEventListener: () => ({ remove: () => {} }),
+    },
     Alert: { alert: alertMock },
+    AppState: { addEventListener: () => ({ remove: () => {} }) },
+    BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+    Image: (p: { accessibilityLabel?: string }) =>
+      createElement("img", { alt: p.accessibilityLabel ?? "" }),
+    PixelRatio: { getFontScale: () => 1 },
     Keyboard: {
       addListener: () => ({ remove: () => {} }),
       dismiss: vi.fn(),

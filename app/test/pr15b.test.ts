@@ -48,6 +48,15 @@ vi.mock("@react-native-async-storage/async-storage", () => ({
 vi.mock("react-native", () => {
   const box = (p: { children?: ReactNode }) => createElement("div", null, p.children);
   return {
+    AccessibilityInfo: {
+      isReduceMotionEnabled: async () => false,
+      addEventListener: () => ({ remove: () => {} }),
+    },
+    AppState: { addEventListener: () => ({ remove: () => {} }) },
+    BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+    Image: (p: { accessibilityLabel?: string }) =>
+      createElement("img", { alt: p.accessibilityLabel ?? "" }),
+    PixelRatio: { getFontScale: () => 1 },
     Animated: {
       Value: class {
         v: number;

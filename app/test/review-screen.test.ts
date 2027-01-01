@@ -73,6 +73,7 @@ vi.mock("@react-native-async-storage/async-storage", () => ({
 vi.mock("expo-speech", () => ({
   getAvailableVoicesAsync: async () => [],
   speak: vi.fn(),
+  stop: vi.fn(async () => {}),
 }));
 vi.mock("expo-router", () => ({
   useRouter: () => ({ push: pushMock, back: backMock }),
@@ -89,7 +90,16 @@ vi.mock("react-native", () => {
     return "";
   };
   return {
+    AccessibilityInfo: {
+      isReduceMotionEnabled: async () => false,
+      addEventListener: () => ({ remove: () => {} }),
+    },
     Alert: { alert: vi.fn() },
+    AppState: { addEventListener: () => ({ remove: () => {} }) },
+    BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+    Image: (p: { accessibilityLabel?: string }) =>
+      createElement("img", { alt: p.accessibilityLabel ?? "" }),
+    PixelRatio: { getFontScale: () => 1 },
     KeyboardAvoidingView: (p: {
       behavior?: string;
       keyboardVerticalOffset?: number;
