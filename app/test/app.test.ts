@@ -158,8 +158,8 @@ describe("typography and font-scale tokens (G11 / F03)", () => {
     expect(TYPOGRAPHY.hindiWotd).toEqual({
       fontFamily: FONT_FAMILIES.bold,
       fontSize: 38,
-      fontWeight: "700",
       lineHeight: 58.9,
+      includeFontPadding: true,
     });
     expect(TYPOGRAPHY.hindiDisplay.fontSize).toBe(28);
     expect(TYPOGRAPHY.hindiDisplay.lineHeight).toBe(43.4);
@@ -169,8 +169,8 @@ describe("typography and font-scale tokens (G11 / F03)", () => {
     expect(TYPOGRAPHY.hindiRecentChip).toEqual({
       fontFamily: FONT_FAMILIES.semiBold,
       fontSize: 15,
-      fontWeight: "600",
       lineHeight: 23.25,
+      includeFontPadding: true,
     });
     expect(TYPOGRAPHY.eyebrow.letterSpacing).toBe(0.8);
   });
@@ -179,7 +179,7 @@ describe("typography and font-scale tokens (G11 / F03)", () => {
     expect(hindiTextStyle(15, { scale: HINDI_TEXT_SCALES.extra_large })).toEqual({
       fontFamily: FONT_FAMILIES.semiBold,
       fontSize: 21,
-      lineHeight: devanagariLineHeight(21),
+      lineHeight: 32.55,
       includeFontPadding: true,
     });
     expect(hindiTextStyle(28, { weight: "bold", color: LIGHT_COLORS.hindi })).toEqual({
