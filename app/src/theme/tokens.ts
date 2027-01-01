@@ -90,6 +90,142 @@ export function devanagariLineHeight(fontSize: number): number {
   return Math.round(fontSize * DEVANAGARI_LINE_HEIGHT_RATIO * 100) / 100;
 }
 
+/** Font-scale caps (F03 / WCAG 1.4.4): apply maxFontSizeMultiplier ONLY to fixed chrome. */
+export const MAX_FONT_SCALE = {
+  /** Applied only to the मू header tile and all-words A–Z index rail. */
+  fixedChrome: 1.25,
+  /** Never cap reader-facing Devanagari, glosses, sense chips, or eyebrows. */
+  readerText: undefined,
+} as const;
+
+export type DevanagariWeight = keyof typeof FONT_FAMILIES;
+
+export interface HindiTextStyleOptions {
+  scale?: number;
+  weight?: DevanagariWeight;
+  color?: string;
+}
+
+/** Build a scaled Devanagari text style with Noto Sans Devanagari and 1.55 line height. */
+export function hindiTextStyle(
+  baseSize: number,
+  { scale = 1, weight = "semiBold", color }: HindiTextStyleOptions = {},
+) {
+  const fontSize = Math.round(baseSize * scale);
+  const style: {
+    fontFamily: (typeof FONT_FAMILIES)[DevanagariWeight];
+    fontSize: number;
+    lineHeight: number;
+    includeFontPadding: true;
+    color?: string;
+  } = {
+    fontFamily: FONT_FAMILIES[weight],
+    fontSize,
+    lineHeight: devanagariLineHeight(fontSize),
+    includeFontPadding: true,
+  };
+  if (color !== undefined) style.color = color;
+  return style;
+}
+
+/** Shared typography scale aligned 1:1 with DESIGN.md. */
+export const TYPOGRAPHY = {
+  headwordDisplay: {
+    fontSize: 32,
+    fontWeight: "700",
+    lineHeight: 38.4,
+    letterSpacing: -0.3,
+  },
+  screenTitle: {
+    fontSize: 28,
+    fontWeight: "700",
+    lineHeight: 33.6,
+  },
+  headerTitle: {
+    fontSize: 18,
+    fontWeight: "700",
+    lineHeight: 23.4,
+  },
+  hindiWotd: {
+    fontFamily: FONT_FAMILIES.bold,
+    fontSize: 38,
+    fontWeight: "700",
+    lineHeight: devanagariLineHeight(38),
+  },
+  hindiDisplay: {
+    fontFamily: FONT_FAMILIES.bold,
+    fontSize: 28,
+    fontWeight: "700",
+    lineHeight: devanagariLineHeight(28),
+  },
+  hindiSecondary: {
+    fontFamily: FONT_FAMILIES.semiBold,
+    fontSize: 20,
+    fontWeight: "600",
+    lineHeight: devanagariLineHeight(20),
+  },
+  hindiExample: {
+    fontFamily: FONT_FAMILIES.semiBold,
+    fontSize: 18,
+    fontWeight: "600",
+    lineHeight: devanagariLineHeight(18),
+  },
+  hindiList: {
+    fontFamily: FONT_FAMILIES.semiBold,
+    fontSize: 17,
+    fontWeight: "600",
+    lineHeight: devanagariLineHeight(17),
+  },
+  hindiRecentChip: {
+    fontFamily: FONT_FAMILIES.semiBold,
+    fontSize: 15,
+    fontWeight: "600",
+    lineHeight: devanagariLineHeight(15),
+  },
+  hindiDiff: {
+    fontSize: 15,
+    lineHeight: devanagariLineHeight(15),
+  },
+  bodyLg: {
+    fontSize: 16,
+    fontWeight: "400",
+    lineHeight: 23.2,
+  },
+  bodyMd: {
+    fontSize: 15,
+    fontWeight: "400",
+    lineHeight: 21,
+  },
+  bodySm: {
+    fontSize: 14,
+    fontWeight: "400",
+    lineHeight: 20.02,
+  },
+  caption: {
+    fontSize: 13,
+    fontWeight: "400",
+    lineHeight: 18.2,
+  },
+  labelXs: {
+    fontSize: 12,
+    fontWeight: "600",
+    lineHeight: 16.8,
+  },
+  eyebrow: {
+    fontSize: 11,
+    fontWeight: "600",
+    lineHeight: 14.3,
+    letterSpacing: 0.8,
+  },
+  inviteCode: {
+    fontFamily: "monospace",
+    fontSize: 18,
+    fontWeight: "700",
+    lineHeight: 23.4,
+    letterSpacing: 1,
+  },
+} as const;
+
 export interface MoolTheme {
   mode: ThemeMode;
   colors: ThemeColors;

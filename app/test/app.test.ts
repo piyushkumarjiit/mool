@@ -8,9 +8,14 @@ import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
 import {
   DARK_COLORS,
   DEVANAGARI_LINE_HEIGHT_RATIO,
+  FONT_FAMILIES,
+  HINDI_TEXT_SCALES,
   LIGHT_COLORS,
+  MAX_FONT_SCALE,
+  TYPOGRAPHY,
   devanagariLineHeight,
   getTheme,
+  hindiTextStyle,
   resolveThemeMode,
   type ThemeColors,
 } from "../src/theme/tokens.js";
@@ -139,6 +144,53 @@ describe("localStore", () => {
     expect(await store.getThemePreference()).toBe("system");
     await store.setThemePreference("dark");
     expect(await store.getThemePreference()).toBe("dark");
+  });
+});
+
+describe("typography and font-scale tokens (G11 / F03)", () => {
+  it("matches approved DESIGN.md typography scale and Devanagari line heights", () => {
+    expect(TYPOGRAPHY.headwordDisplay).toEqual({
+      fontSize: 32,
+      fontWeight: "700",
+      lineHeight: 38.4,
+      letterSpacing: -0.3,
+    });
+    expect(TYPOGRAPHY.hindiWotd).toEqual({
+      fontFamily: FONT_FAMILIES.bold,
+      fontSize: 38,
+      fontWeight: "700",
+      lineHeight: 58.9,
+    });
+    expect(TYPOGRAPHY.hindiDisplay.fontSize).toBe(28);
+    expect(TYPOGRAPHY.hindiDisplay.lineHeight).toBe(43.4);
+    expect(TYPOGRAPHY.hindiSecondary.fontSize).toBe(20);
+    expect(TYPOGRAPHY.hindiExample.fontSize).toBe(18);
+    expect(TYPOGRAPHY.hindiList.fontSize).toBe(17);
+    expect(TYPOGRAPHY.hindiRecentChip).toEqual({
+      fontFamily: FONT_FAMILIES.semiBold,
+      fontSize: 15,
+      fontWeight: "600",
+      lineHeight: 23.25,
+    });
+    expect(TYPOGRAPHY.eyebrow.letterSpacing).toBe(0.8);
+  });
+
+  it("scales Devanagari text via hindiTextStyle and keeps reader text uncapped", () => {
+    expect(hindiTextStyle(15, { scale: HINDI_TEXT_SCALES.extra_large })).toEqual({
+      fontFamily: FONT_FAMILIES.semiBold,
+      fontSize: 21,
+      lineHeight: devanagariLineHeight(21),
+      includeFontPadding: true,
+    });
+    expect(hindiTextStyle(28, { weight: "bold", color: LIGHT_COLORS.hindi })).toEqual({
+      fontFamily: FONT_FAMILIES.bold,
+      fontSize: 28,
+      lineHeight: 43.4,
+      includeFontPadding: true,
+      color: LIGHT_COLORS.hindi,
+    });
+    expect(MAX_FONT_SCALE.fixedChrome).toBe(1.25);
+    expect(MAX_FONT_SCALE.readerText).toBeUndefined();
   });
 });
 
