@@ -30,6 +30,7 @@ export interface PronunciationOptions extends SpeechCallbacks {
   clipPlayer?: ClipPlayer | null;
   ttsAvailable?: boolean;
   speakFn?: (text: string, opts: SpeechSpeakOptions) => void;
+  shouldContinue?: (() => boolean) | undefined;
 }
 
 export type PronunciationOutcome = "clip" | "tts" | "none";
@@ -38,16 +39,10 @@ export type HindiTtsStatus = "unknown" | "available" | "unavailable";
 
 const VOICE_RETRY_MS = 1500;
 
-/**
- * Probe `expo-speech` for an installed Hindi voice, retrying once after `retryMs`
- * if the initial list is empty (Android TTS engines can report `[]` on first query).
- * Stays `"unknown"` until a Hindi voice is found, a non-empty list has no Hindi voice,
- * or the post-retry query is still empty. Probe errors remain `"unknown"`.
- * Returns a cleanup function that cancels any pending retry and ignores late results.
- */
-export function probeHindiTtsStatus(
+function runHindiTtsProbe(
   onResult: (status: Exclude<HindiTtsStatus, "unknown">) => void,
   retryMs = VOICE_RETRY_MS,
+  onError?: () => void,
 ): () => void {
   let active = true;
   let retryTimer: ReturnType<typeof setTimeout> | null = null;
@@ -56,6 +51,7 @@ export function probeHindiTtsStatus(
     try {
       voicesPromise = Speech.getAvailableVoicesAsync();
     } catch {
+      if (active) onError?.();
       return;
     }
     voicesPromise.then(
@@ -74,6 +70,7 @@ export function probeHindiTtsStatus(
       },
       () => {
         // Leave voice status unknown on probe errors so the UI does not flash unavailable.
+        if (active) onError?.();
       },
     );
   };
@@ -82,6 +79,20 @@ export function probeHindiTtsStatus(
     active = false;
     if (retryTimer) clearTimeout(retryTimer);
   };
+}
+
+/**
+ * Probe `expo-speech` for an installed Hindi voice, retrying once after `retryMs`
+ * if the initial list is empty (Android TTS engines can report `[]` on first query).
+ * Stays `"unknown"` until a Hindi voice is found, a non-empty list has no Hindi voice,
+ * or the post-retry query is still empty. Probe errors remain `"unknown"`.
+ * Returns a cleanup function that cancels any pending retry and ignores late results.
+ */
+export function probeHindiTtsStatus(
+  onResult: (status: Exclude<HindiTtsStatus, "unknown">) => void,
+  retryMs = VOICE_RETRY_MS,
+): () => void {
+  return runHindiTtsProbe(onResult, retryMs);
 }
 
 /**
@@ -117,16 +128,24 @@ function startSessionProbe(retryMs = VOICE_RETRY_MS): void {
   }
   const generation = ++activeProbeGeneration;
   let settled = false;
-  const cancel = probeHindiTtsStatus((nextStatus) => {
-    if (generation !== activeProbeGeneration) return;
-    settled = true;
-    activeProbeCancel = null;
-    hasProbedSession = true;
-    if (cachedHindiTtsStatus !== nextStatus) {
-      cachedHindiTtsStatus = nextStatus;
-      notifyVoiceStatusListeners(nextStatus);
-    }
-  }, retryMs);
+  const cancel = runHindiTtsProbe(
+    (nextStatus) => {
+      if (generation !== activeProbeGeneration) return;
+      settled = true;
+      activeProbeCancel = null;
+      hasProbedSession = true;
+      if (cachedHindiTtsStatus !== nextStatus) {
+        cachedHindiTtsStatus = nextStatus;
+        notifyVoiceStatusListeners(nextStatus);
+      }
+    },
+    retryMs,
+    () => {
+      if (generation !== activeProbeGeneration) return;
+      settled = true;
+      activeProbeCancel = null;
+    },
+  );
   if (!settled && generation === activeProbeGeneration) {
     activeProbeCancel = cancel;
   }
@@ -134,10 +153,9 @@ function startSessionProbe(retryMs = VOICE_RETRY_MS): void {
 
 function ensureAppStateListener(retryMs = VOICE_RETRY_MS): void {
   if (appStateSubscription) return;
-  const addListener = AppState?.addEventListener;
-  if (typeof addListener !== "function") return;
-  lastAppState = AppState?.currentState;
-  const subscription = addListener("change", (nextState: string) => {
+  if (typeof AppState?.addEventListener !== "function") return;
+  lastAppState = AppState.currentState;
+  const subscription = AppState.addEventListener("change", (nextState: string) => {
     const cameFromInactive = lastAppState !== "active";
     lastAppState = nextState;
     if (nextState === "active" && cameFromInactive && voiceStatusListeners.size > 0) {
@@ -229,7 +247,7 @@ function getEligibleClip({
 export function canPlayPronunciation(
   opts: Omit<
     PronunciationOptions,
-    "text" | "speakFn" | "onStart" | "onDone" | "onStopped" | "onError"
+    "text" | "speakFn" | "shouldContinue" | "onStart" | "onDone" | "onStopped" | "onError"
   >,
 ): boolean {
   if (opts.ttsAvailable) return true;
@@ -253,6 +271,7 @@ export async function playPronunciation(opts: PronunciationOptions): Promise<Pro
       // Fall back to phone TTS if bundled clip playback fails.
     }
   }
+  if (opts.shouldContinue && !opts.shouldContinue()) return "none";
   if (opts.ttsAvailable) {
     const speechOpts: SpeechSpeakOptions = { language: "hi-IN" };
     if (opts.onStart) speechOpts.onStart = opts.onStart;

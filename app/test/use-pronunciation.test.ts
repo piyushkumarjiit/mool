@@ -397,6 +397,64 @@ describe("usePronunciation hook", () => {
     expect(renderHook({ clipPlayer }).activeKey).toBeNull();
     expect(speechMocks.speak).not.toHaveBeenCalled();
   });
+
+  it("does not fall back to TTS when stopped while a bundled clip is playing", async () => {
+    vi.useFakeTimers();
+    speechMocks.getAvailableVoicesAsync.mockResolvedValue([{ language: "hi-IN" }]);
+    const deferred: {
+      resolve: ((played: boolean) => void) | null;
+      reject: ((err: unknown) => void) | null;
+    } = { resolve: null, reject: null };
+    const playClip = vi.fn(
+      () =>
+        new Promise<boolean>((resolve, reject) => {
+          deferred.resolve = resolve;
+          deferred.reject = reject;
+        }),
+    );
+    const clipPlayer = { play: playClip, stop: vi.fn(async () => {}) };
+
+    renderHook({ clipPlayer });
+    await vi.advanceTimersByTimeAsync(0);
+    let hook = renderHook({ clipPlayer });
+    expect(hook.ttsAvailable).toBe(true);
+
+    // Case 1: stop() while clip is pending, then clip resolves false.
+    const p1 = hook.play({
+      key: "formal",
+      text: "जल",
+      entry: makeApprovedEntry("water"),
+      clipKeys: ["water:s1"],
+      useVoiceClips: true,
+      policy: "reviewed",
+      clips: { "water:s1": 77 },
+    });
+    await hook.stop();
+    deferred.resolve?.(false);
+    await p1;
+    hook = renderHook({ clipPlayer });
+    expect(speechMocks.speak).not.toHaveBeenCalled();
+    expect(hook.status).toBe("idle");
+    expect(hook.activeKey).toBeNull();
+
+    // Case 2: stop() while clip is pending, then clip rejects.
+    const p2 = hook.play({
+      key: "formal",
+      text: "जल",
+      entry: makeApprovedEntry("water"),
+      clipKeys: ["water:s1"],
+      useVoiceClips: true,
+      policy: "reviewed",
+      clips: { "water:s1": 77 },
+    });
+    await hook.stop();
+    deferred.reject?.(new Error("aborted"));
+    await p2;
+    hook = renderHook({ clipPlayer });
+    expect(speechMocks.speak).not.toHaveBeenCalled();
+    expect(hook.status).toBe("idle");
+    expect(hook.activeKey).toBeNull();
+  });
 });
 
 describe("openVoiceSettings", () => {

@@ -22,17 +22,25 @@ vi.mock("expo-speech", () => ({
   stop: speechMocks.stop,
   getAvailableVoicesAsync: speechMocks.getAvailableVoicesAsync,
 }));
-vi.mock("react-native", () => ({
-  AppState: {
+vi.mock("react-native", () => {
+  const appState = {
     get currentState() {
       return appStateMocks.currentState;
     },
-    addEventListener: vi.fn((_event: string, listener: (state: string) => void) => {
+    addEventListener: vi.fn(function (
+      this: unknown,
+      _event: string,
+      listener: (state: string) => void,
+    ) {
+      if (this !== appState) {
+        throw new TypeError("AppState.addEventListener requires AppState receiver");
+      }
       appStateMocks.listeners.push(listener);
       return { remove: appStateMocks.remove };
     }),
-  },
-}));
+  };
+  return { AppState: appState };
+});
 
 import { resolveBundledClip } from "../src/audio/clipRegistry.js";
 import {
@@ -428,5 +436,39 @@ describe("pronunciation stop, speech callbacks, and tri-state Hindi TTS cache", 
     deferred.resolve?.([{ language: "hi-IN" }]);
     await vi.advanceTimersByTimeAsync(0);
     expect(getCachedHindiTtsStatus()).toBe("unknown");
+  });
+
+  it("clears activeProbeCancel on probe rejection or sync throw so subsequent subscribers retry", async () => {
+    vi.useFakeTimers();
+    const seenA: HindiTtsStatus[] = [];
+    const seenB: HindiTtsStatus[] = [];
+
+    speechMocks.getAvailableVoicesAsync.mockRejectedValueOnce(new Error("tts error"));
+    const unsubA = subscribeHindiTtsStatus((s) => seenA.push(s), 100);
+    await vi.advanceTimersByTimeAsync(0);
+    expect(getCachedHindiTtsStatus()).toBe("unknown");
+    expect(seenA).toEqual([]);
+
+    // Sync throw on next subscribe also leaves cache unknown without wedging future probes.
+    speechMocks.getAvailableVoicesAsync.mockImplementationOnce(() => {
+      throw new Error("sync failure");
+    });
+    const unsubB = subscribeHindiTtsStatus((s) => seenB.push(s), 100);
+    await vi.advanceTimersByTimeAsync(0);
+    expect(getCachedHindiTtsStatus()).toBe("unknown");
+
+    // Subsequent subscriber after errors can still probe and resolve.
+    speechMocks.getAvailableVoicesAsync.mockResolvedValueOnce([{ language: "hi-IN" }]);
+    const seenC: HindiTtsStatus[] = [];
+    const unsubC = subscribeHindiTtsStatus((s) => seenC.push(s), 100);
+    await vi.advanceTimersByTimeAsync(0);
+    expect(getCachedHindiTtsStatus()).toBe("available");
+    expect(seenA).toEqual(["available"]);
+    expect(seenB).toEqual(["available"]);
+    expect(seenC).toEqual(["available"]);
+
+    unsubA();
+    unsubB();
+    unsubC();
   });
 });

@@ -28,7 +28,14 @@ export interface UsePronunciationOptions {
 
 export interface PronunciationPlayRequest extends Omit<
   PronunciationOptions,
-  "ttsAvailable" | "speakFn" | "clipPlayer" | "onStart" | "onDone" | "onStopped" | "onError"
+  | "ttsAvailable"
+  | "speakFn"
+  | "shouldContinue"
+  | "clipPlayer"
+  | "onStart"
+  | "onDone"
+  | "onStopped"
+  | "onError"
 > {
   /** Stable identifier for the tapped control (e.g. `"wotd"`, `"formal"`, `"alt:0"`). */
   key: string;
@@ -165,6 +172,7 @@ export function usePronunciation(opts: UsePronunciationOptions = {}): UsePronunc
         ...(req.clips !== undefined ? { clips: req.clips } : {}),
         ...(player !== undefined ? { clipPlayer: player } : {}),
         ...(speakFnRef.current !== undefined ? { speakFn: speakFnRef.current } : {}),
+        shouldContinue: isCurrent,
         ttsAvailable,
         onStart: () => {
           if (!isCurrent()) return;
