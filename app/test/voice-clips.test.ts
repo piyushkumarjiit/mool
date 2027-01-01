@@ -1,19 +1,52 @@
 import type { Entry } from "@mool/schema";
-import { describe, expect, it, vi } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
+
+const speechMocks = vi.hoisted(() => ({
+  speak: vi.fn(),
+  stop: vi.fn(async () => {}),
+  getAvailableVoicesAsync: vi.fn(
+    async (): Promise<Array<{ identifier?: string; name?: string; language: string }>> => [],
+  ),
+}));
+const appStateMocks = vi.hoisted(() => ({
+  currentState: "active",
+  listeners: [] as Array<(state: string) => void>,
+  remove: vi.fn(),
+}));
 
 vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
 }));
 vi.mock("expo-speech", () => ({
-  speak: vi.fn(),
-  getAvailableVoicesAsync: vi.fn(async () => []),
+  speak: speechMocks.speak,
+  stop: speechMocks.stop,
+  getAvailableVoicesAsync: speechMocks.getAvailableVoicesAsync,
+}));
+vi.mock("react-native", () => ({
+  AppState: {
+    get currentState() {
+      return appStateMocks.currentState;
+    },
+    addEventListener: vi.fn((_event: string, listener: (state: string) => void) => {
+      appStateMocks.listeners.push(listener);
+      return { remove: appStateMocks.remove };
+    }),
+  },
 }));
 
 import { resolveBundledClip } from "../src/audio/clipRegistry.js";
 import {
   canPlayPronunciation,
+  getCachedHindiTtsStatus,
   playPronunciation,
+  probeHindiTtsAvailability,
+  probeHindiTtsStatus,
+  refreshHindiTtsStatus,
+  resetHindiTtsCache,
   setDefaultClipPlayer,
+  stopPronunciation,
+  subscribeHindiTtsStatus,
+  type HindiTtsStatus,
 } from "../src/audio/pronunciation.js";
 import { getVoiceClipPolicy, isEntryClipEligible } from "../src/audio/voiceConfig.js";
 import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
@@ -214,5 +247,186 @@ describe("voice clip config, eligibility, and fallback", () => {
     expect(await store.getUseVoiceClips()).toBe(false);
     await store.setUseVoiceClips(true);
     expect(await store.getUseVoiceClips()).toBe(true);
+  });
+});
+
+describe("pronunciation stop, speech callbacks, and tri-state Hindi TTS cache", () => {
+  afterEach(() => {
+    resetHindiTtsCache();
+    setDefaultClipPlayer(null);
+    speechMocks.speak.mockReset();
+    speechMocks.stop.mockReset();
+    speechMocks.stop.mockResolvedValue(undefined);
+    speechMocks.getAvailableVoicesAsync.mockReset();
+    speechMocks.getAvailableVoicesAsync.mockResolvedValue([]);
+    appStateMocks.currentState = "active";
+    appStateMocks.listeners.length = 0;
+    appStateMocks.remove.mockReset();
+    vi.useRealTimers();
+  });
+
+  it("attaches expo-speech lifecycle callbacks only when explicitly provided", async () => {
+    const speakFn = vi.fn();
+    await playPronunciation({
+      text: "जल",
+      useVoiceClips: false,
+      ttsAvailable: true,
+      speakFn,
+    });
+    expect(speakFn).toHaveBeenCalledWith("जल", { language: "hi-IN" });
+    expect(Object.keys(speakFn.mock.calls[0]?.[1] ?? {})).toEqual(["language"]);
+
+    speakFn.mockClear();
+    const onStart = vi.fn();
+    const onDone = vi.fn();
+    const onStopped = vi.fn();
+    const onError = vi.fn();
+    await playPronunciation({
+      text: "जल",
+      useVoiceClips: false,
+      ttsAvailable: true,
+      speakFn,
+      onStart,
+      onDone,
+      onStopped,
+      onError,
+    });
+    expect(speakFn).toHaveBeenCalledWith("जल", {
+      language: "hi-IN",
+      onStart,
+      onDone,
+      onStopped,
+      onError,
+    });
+  });
+
+  it("stopPronunciation stops clip player and Speech.stop even when clip stop fails", async () => {
+    const stopClip = vi.fn(async () => {
+      throw new Error("clip stop failed");
+    });
+    setDefaultClipPlayer({ play: vi.fn(async () => true), stop: stopClip });
+    await stopPronunciation();
+    expect(stopClip).toHaveBeenCalledTimes(1);
+    expect(speechMocks.stop).toHaveBeenCalledTimes(1);
+
+    const explicitStop = vi.fn(async () => {});
+    speechMocks.stop.mockRejectedValueOnce(new Error("speech stop failed"));
+    await expect(
+      stopPronunciation({ play: vi.fn(async () => true), stop: explicitStop }),
+    ).resolves.toBeUndefined();
+    expect(explicitStop).toHaveBeenCalledTimes(1);
+    expect(stopClip).toHaveBeenCalledTimes(1);
+    expect(speechMocks.stop).toHaveBeenCalledTimes(2);
+  });
+
+  it("keeps voice status unknown on initial empty list and probe errors (no unavailable flash)", async () => {
+    vi.useFakeTimers();
+    const statuses: HindiTtsStatus[] = [];
+    const legacyResults: boolean[] = [];
+
+    speechMocks.getAvailableVoicesAsync
+      .mockResolvedValueOnce([])
+      .mockResolvedValueOnce([{ language: "hi-IN" }]);
+    const cancel1 = probeHindiTtsStatus((s) => statuses.push(s), 100);
+    await vi.advanceTimersByTimeAsync(0);
+    // Must not emit "unavailable" before the retry completes.
+    expect(statuses).toEqual([]);
+    await vi.advanceTimersByTimeAsync(100);
+    expect(statuses).toEqual(["available"]);
+    cancel1();
+
+    // Post-retry empty list emits "unavailable" once.
+    statuses.length = 0;
+    speechMocks.getAvailableVoicesAsync.mockResolvedValueOnce([]).mockResolvedValueOnce([]);
+    const cancel2 = probeHindiTtsAvailability((ok) => legacyResults.push(ok), 100);
+    await vi.advanceTimersByTimeAsync(0);
+    expect(legacyResults).toEqual([]);
+    await vi.advanceTimersByTimeAsync(100);
+    expect(legacyResults).toEqual([false]);
+    cancel2();
+
+    // Non-empty mismatch emits "unavailable" immediately without retrying.
+    statuses.length = 0;
+    speechMocks.getAvailableVoicesAsync.mockResolvedValueOnce([{ language: "en-US" }]);
+    const cancel3 = probeHindiTtsStatus((s) => statuses.push(s), 100);
+    await vi.advanceTimersByTimeAsync(0);
+    expect(statuses).toEqual(["unavailable"]);
+    cancel3();
+
+    // Probe rejection stays unknown and never emits "unavailable".
+    statuses.length = 0;
+    speechMocks.getAvailableVoicesAsync.mockRejectedValueOnce(new Error("tts error"));
+    const cancel4 = probeHindiTtsStatus((s) => statuses.push(s), 100);
+    await vi.advanceTimersByTimeAsync(500);
+    expect(statuses).toEqual([]);
+    cancel4();
+
+    // Synchronous throw stays unknown.
+    statuses.length = 0;
+    speechMocks.getAvailableVoicesAsync.mockImplementationOnce(() => {
+      throw new Error("sync failure");
+    });
+    const cancel5 = probeHindiTtsStatus((s) => statuses.push(s), 100);
+    await vi.advanceTimersByTimeAsync(500);
+    expect(statuses).toEqual([]);
+    cancel5();
+  });
+
+  it("caches tri-state status across subscribers, resets cleanly, and re-probes on AppState active", async () => {
+    vi.useFakeTimers();
+    expect(getCachedHindiTtsStatus()).toBe("unknown");
+
+    speechMocks.getAvailableVoicesAsync.mockResolvedValueOnce([{ language: "en-US" }]);
+    const seenA: HindiTtsStatus[] = [];
+    const seenB: HindiTtsStatus[] = [];
+    const unsubA = subscribeHindiTtsStatus((s) => seenA.push(s), 100);
+    await vi.advanceTimersByTimeAsync(0);
+    expect(getCachedHindiTtsStatus()).toBe("unavailable");
+    expect(seenA).toEqual(["unavailable"]);
+    expect(speechMocks.getAvailableVoicesAsync).toHaveBeenCalledTimes(1);
+
+    // Second subscriber reuses session cache without re-probing.
+    const unsubB = subscribeHindiTtsStatus((s) => seenB.push(s), 100);
+    await vi.advanceTimersByTimeAsync(0);
+    expect(speechMocks.getAvailableVoicesAsync).toHaveBeenCalledTimes(1);
+    expect(seenB).toEqual([]);
+
+    // Returning from OS settings (background -> active) re-probes and picks up Hindi voice.
+    speechMocks.getAvailableVoicesAsync.mockResolvedValueOnce([{ language: "hi-IN" }]);
+    for (const listener of appStateMocks.listeners) listener("background");
+    for (const listener of appStateMocks.listeners) listener("active");
+    await vi.advanceTimersByTimeAsync(0);
+    expect(getCachedHindiTtsStatus()).toBe("available");
+    expect(seenA).toEqual(["unavailable", "available"]);
+    expect(seenB).toEqual(["available"]);
+
+    // Manual refresh updates cache without resetting to unknown.
+    speechMocks.getAvailableVoicesAsync.mockResolvedValueOnce([{ language: "en-US" }]);
+    refreshHindiTtsStatus(100);
+    expect(getCachedHindiTtsStatus()).toBe("available");
+    await vi.advanceTimersByTimeAsync(0);
+    expect(getCachedHindiTtsStatus()).toBe("unavailable");
+
+    // Unsubscribing all listeners detaches AppState subscription.
+    unsubA();
+    unsubB();
+    expect(appStateMocks.remove).toHaveBeenCalledTimes(1);
+
+    // Reset clears cached status and ignores stale in-flight probe results.
+    const deferred: { resolve: ((v: Array<{ language: string }>) => void) | null } = {
+      resolve: null,
+    };
+    speechMocks.getAvailableVoicesAsync.mockImplementationOnce(
+      () =>
+        new Promise((resolve) => {
+          deferred.resolve = resolve;
+        }),
+    );
+    subscribeHindiTtsStatus(() => {}, 100);
+    resetHindiTtsCache();
+    expect(getCachedHindiTtsStatus()).toBe("unknown");
+    deferred.resolve?.([{ language: "hi-IN" }]);
+    await vi.advanceTimersByTimeAsync(0);
+    expect(getCachedHindiTtsStatus()).toBe("unknown");
   });
 });
