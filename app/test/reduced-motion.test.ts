@@ -67,7 +67,10 @@ describe("useReducedMotion (G14)", () => {
     hookState.listeners.clear();
     hookState.removeMock = vi.fn();
     hookState.isReduceMotionEnabled = async () => false;
-    hookState.addEventListener = (_event, listener) => {
+    hookState.addEventListener = (event, listener) => {
+      if (event !== "reduceMotionChanged") {
+        throw new Error(`Unexpected AccessibilityInfo event: ${event}`);
+      }
       hookState.listeners.add(listener);
       return {
         remove: () => {
@@ -114,6 +117,23 @@ describe("useReducedMotion (G14)", () => {
     resolveQuery?.(true);
     await tick();
     expect(useReducedMotion()).toBe(false);
+  });
+
+  it("does not let initial query overwrite a newer reduceMotionChanged event", async () => {
+    let resolveQuery: ((v: boolean) => void) | undefined;
+    hookState.isReduceMotionEnabled = () =>
+      new Promise<boolean>((resolve) => {
+        resolveQuery = resolve;
+      });
+    expect(useReducedMotion()).toBe(false);
+    flushEffects();
+
+    for (const listener of hookState.listeners) listener(true);
+    expect(useReducedMotion()).toBe(true);
+
+    resolveQuery?.(false);
+    await tick();
+    expect(useReducedMotion()).toBe(true);
   });
 
   it("stays false when AccessibilityInfo APIs are missing or reject", async () => {

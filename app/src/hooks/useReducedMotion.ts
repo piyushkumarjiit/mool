@@ -10,27 +10,27 @@ export function useReducedMotion(): boolean {
 
   useEffect(() => {
     let active = true;
+    let receivedEvent = false;
 
-    const query = AccessibilityInfo?.isReduceMotionEnabled;
-    if (typeof query === "function") {
-      Promise.resolve(query())
+    const subscription =
+      typeof AccessibilityInfo?.addEventListener === "function"
+        ? AccessibilityInfo.addEventListener("reduceMotionChanged", (enabled) => {
+            if (active && typeof enabled === "boolean") {
+              receivedEvent = true;
+              setReducedMotion(enabled);
+            }
+          })
+        : undefined;
+
+    if (typeof AccessibilityInfo?.isReduceMotionEnabled === "function") {
+      Promise.resolve(AccessibilityInfo.isReduceMotionEnabled())
         .then((enabled) => {
-          if (active && typeof enabled === "boolean") {
+          if (active && !receivedEvent && typeof enabled === "boolean") {
             setReducedMotion(enabled);
           }
         })
         .catch(() => {});
     }
-
-    const addListener = AccessibilityInfo?.addEventListener;
-    const subscription =
-      typeof addListener === "function"
-        ? addListener("reduceMotionChanged", (enabled) => {
-            if (active && typeof enabled === "boolean") {
-              setReducedMotion(enabled);
-            }
-          })
-        : undefined;
 
     return () => {
       active = false;
