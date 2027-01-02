@@ -1,7 +1,11 @@
 import { createElement, type ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { setDefaultClipPlayer, type ClipPlayer } from "../src/audio/pronunciation.js";
+import {
+  resetHindiTtsCache,
+  setDefaultClipPlayer,
+  type ClipPlayer,
+} from "../src/audio/pronunciation.js";
 import { pickWordOfTheDay } from "../src/search/searchModel.js";
 import { loadBundledSnapshot } from "../src/snapshot/loader.js";
 import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
@@ -30,13 +34,18 @@ vi.mock("react", async (importOriginal) => {
   };
 });
 
-const { speakMock, voicesMock, cleanups } = vi.hoisted(() => ({
-  speakMock: vi.fn(),
-  voicesMock: vi.fn<() => Promise<Array<{ identifier: string; name: string; language: string }>>>(
-    async () => [],
-  ),
-  cleanups: [] as Array<() => void>,
-}));
+const { speakMock, stopMock, voicesMock, cleanups, sendIntentMock, openSettingsMock } = vi.hoisted(
+  () => ({
+    speakMock: vi.fn(),
+    stopMock: vi.fn(async () => {}),
+    voicesMock: vi.fn<() => Promise<Array<{ identifier: string; name: string; language: string }>>>(
+      async () => [],
+    ),
+    cleanups: [] as Array<() => void>,
+    sendIntentMock: vi.fn(async () => {}),
+    openSettingsMock: vi.fn(async () => {}),
+  }),
+);
 
 const voiceClipsState = vi.hoisted(() => ({
   clips: {} as Record<string, number>,
@@ -67,7 +76,7 @@ const pressables: Array<{ label: string; onPress?: (() => void) | undefined }> =
 
 vi.mock("expo-speech", () => ({
   speak: speakMock,
-  stop: vi.fn(async () => {}),
+  stop: stopMock,
   getAvailableVoicesAsync: voicesMock,
 }));
 vi.mock("expo-haptics", () => ({
@@ -108,6 +117,8 @@ vi.mock("react-native", () => ({
     pressables.push({ label: p.accessibilityLabel ?? "", onPress: p.onPress });
     return createElement("button", { "aria-label": p.accessibilityLabel }, p.children);
   },
+  Linking: { sendIntent: sendIntentMock, openSettings: openSettingsMock },
+  Platform: { OS: "android" },
   Share: { share: vi.fn(async () => ({ action: "sharedAction" })) },
   StyleSheet: { create: <T extends Record<string, unknown>>(s: T) => s },
   useColorScheme: () => "light",
@@ -143,10 +154,14 @@ function renderSearch(store: ReturnType<typeof createLocalStore>): string {
 
 describe("Word of the Day Speak path", () => {
   beforeEach(() => {
+    resetHindiTtsCache();
     slots.length = 0;
     cursor = 0;
     pressables.length = 0;
     speakMock.mockReset();
+    stopMock.mockReset();
+    sendIntentMock.mockReset();
+    openSettingsMock.mockReset();
     voicesMock.mockReset();
     voicesMock.mockResolvedValue([]);
     voiceClipsState.clips = {};
@@ -182,14 +197,18 @@ describe("Word of the Day Speak path", () => {
     await vi.advanceTimersByTimeAsync(2000);
     expect(voicesMock).toHaveBeenCalledTimes(2);
     const html = renderSearch(store);
-    expect(html).toContain("🔊 Speak");
+    expect(pressables.some((p) => p.label.startsWith("Speak "))).toBe(true);
+    expect(html).toContain("Speak");
     const speakBtn = pressables.find((p) => p.label.startsWith("Speak "));
     expect(speakBtn).toBeDefined();
     speakBtn?.onPress?.();
     expect(speakMock).toHaveBeenCalledOnce();
     const wotd = pickWordOfTheDay(loadBundledSnapshot().entries)!;
     const expectedText = wotd.published_revision.payload.senses[0]!.formal_hindi.devanagari;
-    expect(speakMock).toHaveBeenCalledWith(expectedText, { language: "hi-IN" });
+    expect(speakMock).toHaveBeenCalledWith(
+      expectedText,
+      expect.objectContaining({ language: "hi-IN" }),
+    );
   });
 
   it("plays an eligible bundled voice clip via playPronunciation even when TTS is unavailable", async () => {
@@ -204,10 +223,38 @@ describe("Word of the Day Speak path", () => {
     renderSearch(store);
     await flush();
     const html = renderSearch(store);
-    expect(html).toContain("🔊 Speak");
+    expect(pressables.some((p) => p.label.startsWith("Speak "))).toBe(true);
+    expect(html).toContain("Speak");
     pressables.find((p) => p.label.startsWith("Speak "))?.onPress?.();
     await flush();
     expect(playMock).toHaveBeenCalledWith(42);
     expect(speakMock).not.toHaveBeenCalled();
+  });
+
+  it("shows Set up Hindi voice button when unavailable and toggles Speak/Stop on re-tap", async () => {
+    voicesMock.mockResolvedValue([{ identifier: "en", name: "Sam", language: "en-US" }]);
+    const store = createLocalStore(new MemoryStorage());
+    renderSearch(store);
+    await flush();
+    const unavailableHtml = renderSearch(store);
+    expect(unavailableHtml).toContain("Voice");
+    const setupBtn = pressables.find((p) => p.label === "Set up Hindi voice");
+    expect(setupBtn).toBeDefined();
+    setupBtn?.onPress?.();
+    await flush();
+    expect(sendIntentMock).toHaveBeenCalledWith("com.android.settings.TTS_SETTINGS");
+
+    resetHindiTtsCache();
+    slots.length = 0;
+    voicesMock.mockResolvedValue([{ identifier: "hi", name: "Lekha", language: "hi-IN" }]);
+    renderSearch(store);
+    await flush();
+    renderSearch(store);
+    pressables.find((p) => p.label.startsWith("Speak "))?.onPress?.();
+    const playingHtml = renderSearch(store);
+    expect(playingHtml).toContain("Stop");
+    pressables.find((p) => p.label.startsWith("Speak "))?.onPress?.();
+    await flush();
+    expect(stopMock).toHaveBeenCalled();
   });
 });
