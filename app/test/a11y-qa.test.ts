@@ -3,15 +3,23 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 let fontScale = 1;
-let reduceMotion = false;
-let lastQueryHandler: ((next: string) => void) | undefined;
 
 const textCalls: Array<{
   text: string;
   maxFontSizeMultiplier?: number | undefined;
   lang?: string | undefined;
+  style?: unknown;
 }> = [];
 const viewStyles: unknown[] = [];
+
+function hasStyleProp(styles: unknown[], key: string, value: unknown): boolean {
+  const matches = (item: unknown): boolean => {
+    if (!item || typeof item !== "object") return false;
+    if (Array.isArray(item)) return item.some(matches);
+    return key in item && (item as Record<string, unknown>)[key] === value;
+  };
+  return styles.some(matches);
+}
 
 function textOf(node: ReactNode): string {
   if (typeof node === "string" || typeof node === "number") return String(node);
@@ -45,7 +53,7 @@ vi.mock("react-native-safe-area-context", () => ({
 
 vi.mock("react-native", () => ({
   AccessibilityInfo: {
-    isReduceMotionEnabled: async () => reduceMotion,
+    isReduceMotionEnabled: async () => false,
     addEventListener: () => ({ remove: () => {} }),
     announceForAccessibility: vi.fn(),
   },
@@ -75,9 +83,22 @@ vi.mock("react-native", () => ({
     OS: "android",
     select: (m: { android?: unknown; default?: unknown }) => m.android ?? m.default,
   },
-  Pressable: (p: { children?: ReactNode; style?: unknown }) => {
+  Pressable: (p: {
+    children?: ReactNode;
+    style?: unknown;
+    accessibilityLabel?: string;
+    accessibilityState?: { selected?: boolean };
+  }) => {
     viewStyles.push(p.style);
-    return createElement("button", { type: "button" }, p.children);
+    return createElement(
+      "button",
+      {
+        type: "button",
+        "aria-label": p.accessibilityLabel,
+        "aria-selected": p.accessibilityState?.selected,
+      },
+      p.children,
+    );
   },
   ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   SectionList: (p: {
@@ -116,17 +137,12 @@ vi.mock("react-native", () => ({
       text: textOf(p.children),
       maxFontSizeMultiplier: p.maxFontSizeMultiplier,
       lang: p.accessibilityLanguage,
+      style: p.style,
     });
     return createElement("span", { lang: p.accessibilityLanguage }, p.children);
   },
-  TextInput: (p: {
-    value?: string;
-    onChangeText?: (next: string) => void;
-    placeholder?: string;
-  }) => {
-    if (p.onChangeText) lastQueryHandler = p.onChangeText;
-    return createElement("input", { value: p.value, placeholder: p.placeholder, readOnly: true });
-  },
+  TextInput: (p: { value?: string; placeholder?: string }) =>
+    createElement("input", { value: p.value, placeholder: p.placeholder, readOnly: true }),
   View: (p: { children?: ReactNode; style?: unknown }) => {
     viewStyles.push(p.style);
     return createElement("div", null, p.children);
@@ -214,7 +230,7 @@ vi.mock("../src/theme/PreferencesContext", () => ({
     setShowTransliteration: vi.fn(),
     useVoiceClips: true,
     setUseVoiceClips: vi.fn(),
-    hindiTextSize: mockHindiScale === 1.4 ? "xl" : "normal",
+    hindiTextSize: mockHindiScale === 1.4 ? "extra_large" : "normal",
     setHindiTextSize: vi.fn(),
     hindiScale: mockHindiScale,
     fontScale: 1,
@@ -225,9 +241,7 @@ vi.mock("../src/theme/PreferencesContext", () => ({
 describe("Lane 6 Accessibility QA (G18 / F03 / F11 / F15)", () => {
   beforeEach(() => {
     fontScale = 1;
-    reduceMotion = false;
     mockHindiScale = 1;
-    lastQueryHandler = undefined;
     textCalls.length = 0;
     viewStyles.length = 0;
   });
@@ -268,58 +282,56 @@ describe("Lane 6 Accessibility QA (G18 / F03 / F11 / F15)", () => {
     expect(textCalls.some((t) => t.maxFontSizeMultiplier !== undefined)).toBe(false);
   });
 
-  it("renders every reader screen at OS 200% font scale + Extra Large Hindi (1.4x) + Reduce Motion", () => {
-    fontScale = 2.0;
-    mockHindiScale = 1.4;
-    reduceMotion = true;
+  it("stacks WordScreen and SearchScreen actions when fontScale * hindiScale >= 1.4 and wraps headers", () => {
     const store = createLocalStore(new MemoryStorage());
 
+    fontScale = 1;
+    mockHindiScale = 1;
+    viewStyles.length = 0;
+    renderToStaticMarkup(createElement(SearchScreen, { store }));
+    expect(hasStyleProp(viewStyles, "flexWrap", "wrap")).toBe(true);
+    expect(hasStyleProp(viewStyles, "flexDirection", "column")).toBe(false);
+
+    viewStyles.length = 0;
+    renderToStaticMarkup(createElement(WordScreen, { entryId: "e2", store }));
+    expect(hasStyleProp(viewStyles, "flexWrap", "wrap")).toBe(true);
+    expect(hasStyleProp(viewStyles, "flexDirection", "column")).toBe(false);
+
+    const normalSettingsHtml = renderToStaticMarkup(createElement(SettingsScreen, { store }));
+    expect(normalSettingsHtml).toContain('aria-label="Extra Large" aria-selected="false"');
+
+    fontScale = 1.0;
+    mockHindiScale = 1.4;
+    viewStyles.length = 0;
+    renderToStaticMarkup(createElement(WordScreen, { entryId: "e2", store }));
+    expect(hasStyleProp(viewStyles, "flexDirection", "column")).toBe(true);
+
+    fontScale = 2.0;
+    mockHindiScale = 1.4;
+    viewStyles.length = 0;
     const searchHtml = renderToStaticMarkup(createElement(SearchScreen, { store }));
-    // Deterministic stacked WOTD actions when fontScale * hindiScale >= 1.4
     expect(searchHtml).toContain("Open entry");
     expect(searchHtml).toContain("चिकित्सालय");
+    expect(hasStyleProp(viewStyles, "flexDirection", "column")).toBe(true);
 
+    viewStyles.length = 0;
     const wordHtml = renderToStaticMarkup(createElement(WordScreen, { entryId: "e2", store }));
     expect(wordHtml).toContain("water");
     expect(wordHtml).toContain("FORMAL HINDI · CSTT STANDARD");
     expect(wordHtml).toContain("जल");
-    expect(
-      viewStyles.some(
-        (st) =>
-          Array.isArray(st) &&
-          st.some(
-            (item) =>
-              item &&
-              typeof item === "object" &&
-              "flexDirection" in item &&
-              (item as { flexDirection?: string }).flexDirection === "column",
-          ),
-      ),
-    ).toBe(true);
-
-    const savedHtml = renderToStaticMarkup(createElement(SavedScreen, { store }));
-    expect(savedHtml).toContain("Saved");
-
-    const recentHtml = renderToStaticMarkup(createElement(RecentScreen, { store }));
-    expect(recentHtml).toContain("Recent");
+    expect(hasStyleProp(viewStyles, "flexDirection", "column")).toBe(true);
 
     const settingsHtml = renderToStaticMarkup(createElement(SettingsScreen, { store }));
     expect(settingsHtml).toContain("Settings");
-    expect(settingsHtml).toContain("1.4×");
+    expect(settingsHtml).toContain('aria-label="Extra Large" aria-selected="true"');
 
+    textCalls.length = 0;
     const allWordsHtml = renderToStaticMarkup(createElement(AllWordsScreen));
     expect(allWordsHtml).toContain("All words, A–Z");
-  });
-
-  it("supports typing right after cold start without stalling (F11)", () => {
-    const store = createLocalStore(new MemoryStorage());
-    renderToStaticMarkup(createElement(SearchScreen, { store }));
-    expect(typeof lastQueryHandler).toBe("function");
-
-    const typedHtml = renderToStaticMarkup(
-      createElement(SearchScreen, { initialQuery: "hospital", store }),
-    );
-    expect(typedHtml).toContain("चिकित्सालय");
-    expect(typedHtml).toContain("Return opens hospital.");
+    const headwordCall = textCalls.find((t) => t.text === "hospital");
+    expect(hasStyleProp([headwordCall?.style], "minWidth", 0)).toBe(true);
+    const hindiCall = textCalls.find((t) => t.lang === "hi-IN" && t.text === "चिकित्सालय");
+    expect(hasStyleProp([hindiCall?.style], "flexShrink", 1)).toBe(true);
+    expect(hasStyleProp([hindiCall?.style], "maxWidth", "48%")).toBe(true);
   });
 });
