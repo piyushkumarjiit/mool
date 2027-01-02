@@ -44,7 +44,12 @@ const {
   voicesMock: vi.fn(async () => [{ identifier: "hi", name: "Lekha", language: "hi-IN" }]),
   alertMock: vi.fn(),
 }));
-const pressables: Array<{ label: string; text: string; onPress?: (() => void) | undefined }> = [];
+const pressables: Array<{
+  label: string;
+  text: string;
+  role?: string | undefined;
+  onPress?: (() => void) | undefined;
+}> = [];
 const inputs: Array<{
   label: string;
   value?: string | undefined;
@@ -115,11 +120,25 @@ vi.mock("react-native", () => ({
       readOnly: true,
     });
   },
-  Pressable: (p: { children?: ReactNode; accessibilityLabel?: string; onPress?: () => void }) => {
+  Pressable: (p: {
+    children?: ReactNode;
+    accessibilityLabel?: string;
+    accessibilityRole?: string;
+    onPress?: () => void;
+  }) => {
     const html = renderToStaticMarkup(createElement("span", null, p.children));
     const text = html.replace(/<[^>]+>/g, "");
-    pressables.push({ label: p.accessibilityLabel ?? "", text, onPress: p.onPress });
-    return createElement("button", { "aria-label": p.accessibilityLabel || text }, p.children);
+    pressables.push({
+      label: p.accessibilityLabel ?? "",
+      text,
+      role: p.accessibilityRole,
+      onPress: p.onPress,
+    });
+    return createElement(
+      "button",
+      { "aria-label": p.accessibilityLabel || text, "data-role": p.accessibilityRole },
+      p.children,
+    );
   },
 }));
 
@@ -354,7 +373,8 @@ describe("PR 15 Settings & About", () => {
       expect(html).toContain(`data-role="header">${heading}</span>`);
     }
     for (const tab of ["System", "Light", "Dark", "Normal", "Large", "Extra Large"]) {
-      expect(html).toContain(`aria-label="${tab}"`);
+      expect(html).toContain(`aria-label="${tab}" data-role="tab"`);
+      expect(pressables.find((p) => p.label === tab)?.role).toBe("tab");
     }
 
     pressables.find((p) => p.text.startsWith("About Mool"))?.onPress?.();
