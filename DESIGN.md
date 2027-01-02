@@ -101,9 +101,9 @@ Mool pairs the OS system sans-serif for Latin UI copy with bundled **Noto Sans D
   - `15px` (`lineHeight: 23.25px`, SemiBold): Recent search chip Devanagari preview (`SearchScreen`, raised from `14px`).
   - `15px` (`lineHeight: 23.25px`, system font, weight `400` before / `600` after): Compact reviewer diff cells (`ReviewScreen`). Smallest standalone Devanagari text element in the app.
 - **Approved exceptions (shipped as-is):**
-  - The in-app header mark `मू` (`app/src/components/SearchScreen.tsx:41-43`) is a `16px` `NotoSansDevanagari-Bold` `<Text>` in `onPrimary` on a `primary` tile, with no `lineHeight` (no `devanagariLineHeight`) and no `accessibilityLanguage`.
+  - The in-app header mark `मू` (`app/src/components/SearchScreen.tsx:144-149`) is a `16px` `NotoSansDevanagari-Bold` `<Text>` in `onPrimary` on a `primary` tile, with no `lineHeight` (no `devanagariLineHeight`) and no `accessibilityLanguage`.
   - Reviewer diff cells (`ReviewScreen` `diffBefore` / `diffAfter`, `app/src/components/ReviewScreen.tsx:509-524`, styles at `:827-828`) show mixed-script field values at `15px` with `devanagariLineHeight(15)` but no `fontFamily` (system font) and no `accessibilityLanguage`.
-  - The Word of the Day card (`SearchScreen`, `app/src/components/SearchScreen.tsx:98-104`) renders the inline also-heard word inside a `13px` `text2` system-font sentence ("The formal word for everyday …") with no Noto family and no Devanagari line height; the inline span sets `accessibilityLanguage="hi-IN"`.
+  - The Word of the Day card (`SearchScreen`, `app/src/components/SearchScreen.tsx:297-304`) renders the inline also-heard word inside a `13px` `text2` system-font sentence ("The formal word for everyday …") with no Noto family and no Devanagari line height; the inline span sets `accessibilityLanguage="hi-IN"`.
 - **Screen reader language:** Set `accessibilityLanguage="hi-IN"` on dedicated Devanagari `<Text>` elements and inline Devanagari spans (header mark and reviewer diff cells excepted).
 
 ```yaml
