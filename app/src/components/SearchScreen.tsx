@@ -103,10 +103,10 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
     () => new Map(entries.filter((e) => !e.is_archived).map((e) => [e.entry_id, e])),
     [entries],
   );
-  const recentEntries = recentIds
+  const allRecentEntries = recentIds
     .map((id) => byId.get(id))
-    .filter((e): e is Entry => Boolean(e))
-    .slice(0, 5);
+    .filter((e): e is Entry => Boolean(e));
+  const recentEntries = allRecentEntries.slice(0, 5);
 
   const openWord = (id: string, sense?: string) =>
     router.push({ pathname: "/word/[id]", params: sense ? { id, sense } : { id } });
@@ -474,7 +474,7 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
                   <View style={s.rm}>
                     <Text style={[s.rt, { color: c.text }]}>Recent words</Text>
                     <Text style={[TYPOGRAPHY.caption, { color: c.text2, marginTop: 2 }]}>
-                      {recentIds.length} {recentIds.length === 1 ? "word" : "words"} on this phone
+                      {allRecentEntries.length} {allRecentEntries.length === 1 ? "word" : "words"} on this phone
                     </Text>
                   </View>
                   <Icon name="chevron-right" size={20} color={c.text3} />

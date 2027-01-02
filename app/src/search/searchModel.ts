@@ -87,13 +87,12 @@ export function getReverseMatchInfo(
     (item) => item.devanagari.normalize("NFC") === target,
   );
   if (altMatch) {
-    const deduplicate = altMatch.devanagari.normalize("NFC") === formalNorm;
     return {
       formalDevanagari,
       registerLabel: "Other formal",
-      matchedDevanagari: deduplicate ? "" : altMatch.devanagari,
+      matchedDevanagari: altMatch.devanagari,
       matchedSuffix:
-        !deduplicate && showTransliteration && altMatch.transliteration_simple
+        showTransliteration && altMatch.transliteration_simple
           ? ` ${altMatch.transliteration_simple}`
           : "",
     };
@@ -103,22 +102,19 @@ export function getReverseMatchInfo(
     (item) => item.devanagari.normalize("NFC") === target,
   );
   if (heardMatch) {
-    const deduplicate = heardMatch.devanagari.normalize("NFC") === formalNorm;
     return {
       formalDevanagari,
       registerLabel: heardMatch.kind === "english_loan" ? "English loan" : "Everyday",
-      matchedDevanagari: deduplicate ? "" : heardMatch.devanagari,
-      matchedSuffix:
-        !deduplicate && showTransliteration && heardMatch.roman ? ` ${heardMatch.roman}` : "",
+      matchedDevanagari: heardMatch.devanagari,
+      matchedSuffix: showTransliteration && heardMatch.roman ? ` ${heardMatch.roman}` : "",
     };
   }
 
-  const deduplicate = target === formalNorm;
   return {
     formalDevanagari,
     registerLabel: "Everyday",
-    matchedDevanagari: deduplicate ? "" : hindi.devanagari,
-    matchedSuffix: !deduplicate && showTransliteration && hindi.roman ? ` ${hindi.roman}` : "",
+    matchedDevanagari: hindi.devanagari,
+    matchedSuffix: showTransliteration && hindi.roman ? ` ${hindi.roman}` : "",
   };
 }
 
