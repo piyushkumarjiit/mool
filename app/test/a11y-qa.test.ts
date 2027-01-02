@@ -330,8 +330,7 @@ describe("Lane 6 Accessibility QA (G18 / F03 / F11 / F15)", () => {
     viewCalls.length = 0;
     renderToStaticMarkup(createElement(WordScreen, { entryId: "e2", store }));
     const topbarView = viewCalls.find(
-      (v) =>
-        v.directLabels.includes("Back") && v.text.includes("Share") && v.text.includes("Save"),
+      (v) => v.directLabels.includes("Back") && v.text.includes("Share") && v.text.includes("Save"),
     );
     expect(topbarView).toBeDefined();
     expect(hasStyleProp([topbarView?.style], "flexWrap", "wrap")).toBe(true);
