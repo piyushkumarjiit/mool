@@ -59,6 +59,7 @@ vi.mock("expo-haptics", () => ({
 }));
 vi.mock("expo-speech", () => ({
   speak: vi.fn(),
+  stop: vi.fn(async () => {}),
   getAvailableVoicesAsync: async () => [],
 }));
 vi.mock("@react-native-async-storage/async-storage", () => ({
@@ -68,8 +69,17 @@ vi.mock("react-native-safe-area-context", () => ({
   useSafeAreaInsets: () => ({ top: 0, right: 0, bottom: 0, left: 0 }),
 }));
 vi.mock("react-native", () => ({
-  AccessibilityInfo: { announceForAccessibility: vi.fn() },
+  AccessibilityInfo: {
+    announceForAccessibility: vi.fn(),
+    isReduceMotionEnabled: async () => false,
+    addEventListener: () => ({ remove: () => {} }),
+  },
   Alert: { alert: vi.fn() },
+  AppState: { addEventListener: () => ({ remove: () => {} }) },
+  BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+  Image: (p: { accessibilityLabel?: string }) =>
+    createElement("img", { alt: p.accessibilityLabel ?? "" }),
+  PixelRatio: { getFontScale: () => 1 },
   Linking: { openSettings: vi.fn(), sendIntent: vi.fn() },
   Platform: { OS: "android" },
   Share: { share: vi.fn(async () => ({ action: "sharedAction" })) },

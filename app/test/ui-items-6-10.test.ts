@@ -46,7 +46,11 @@ const inputs: Array<{
   onChangeText?: ((t: string) => void) | undefined;
 }> = [];
 
-vi.mock("expo-speech", () => ({ speak: speakMock, getAvailableVoicesAsync: voicesMock }));
+vi.mock("expo-speech", () => ({
+  speak: speakMock,
+  stop: vi.fn(async () => {}),
+  getAvailableVoicesAsync: voicesMock,
+}));
 vi.mock("expo-haptics", () => ({
   impactAsync: vi.fn(async () => {}),
   ImpactFeedbackStyle: { Light: "light" },
@@ -66,7 +70,16 @@ vi.mock("react-native-safe-area-context", () => ({
   useSafeAreaInsets: () => ({ top: 0, right: 0, bottom: 0, left: 0 }),
 }));
 vi.mock("react-native", () => ({
+  AccessibilityInfo: {
+    isReduceMotionEnabled: async () => false,
+    addEventListener: () => ({ remove: () => {} }),
+  },
   Alert: { alert: alertMock },
+  AppState: { addEventListener: () => ({ remove: () => {} }) },
+  BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+  Image: (p: { accessibilityLabel?: string }) =>
+    createElement("img", { alt: p.accessibilityLabel ?? "" }),
+  PixelRatio: { getFontScale: () => 1 },
   Animated: {
     Value: class {
       setValue() {}

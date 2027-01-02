@@ -65,7 +65,11 @@ vi.mock("../src/audio/voiceConfig.js", async (importOriginal) => {
 
 const pressables: Array<{ label: string; onPress?: (() => void) | undefined }> = [];
 
-vi.mock("expo-speech", () => ({ speak: speakMock, getAvailableVoicesAsync: voicesMock }));
+vi.mock("expo-speech", () => ({
+  speak: speakMock,
+  stop: vi.fn(async () => {}),
+  getAvailableVoicesAsync: voicesMock,
+}));
 vi.mock("expo-haptics", () => ({
   impactAsync: vi.fn(async () => {}),
   ImpactFeedbackStyle: { Light: "light" },
@@ -86,6 +90,15 @@ vi.mock("react-native-safe-area-context", () => ({
   useSafeAreaInsets: () => ({ top: 0, bottom: 0, left: 0, right: 0 }),
 }));
 vi.mock("react-native", () => ({
+  AccessibilityInfo: {
+    isReduceMotionEnabled: async () => false,
+    addEventListener: () => ({ remove: () => {} }),
+  },
+  AppState: { addEventListener: () => ({ remove: () => {} }) },
+  BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+  Image: (p: { accessibilityLabel?: string }) =>
+    createElement("img", { alt: p.accessibilityLabel ?? "" }),
+  PixelRatio: { getFontScale: () => 1 },
   View: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   Text: (p: { children?: ReactNode }) => createElement("span", null, p.children),

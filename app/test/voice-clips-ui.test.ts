@@ -31,6 +31,7 @@ vi.mock("expo-speech", () => ({
     { identifier: "hi", name: "Lekha", language: "hi-IN" },
   ]),
   speak: vi.fn(),
+  stop: vi.fn(async () => {}),
 }));
 vi.mock("expo-router", () => ({
   useRouter: () => ({ push: vi.fn(), back: vi.fn() }),
@@ -45,7 +46,16 @@ vi.mock("react-native-safe-area-context", () => ({
   useSafeAreaInsets: () => ({ top: 0, bottom: 0, left: 0, right: 0 }),
 }));
 vi.mock("react-native", () => ({
+  AccessibilityInfo: {
+    isReduceMotionEnabled: async () => false,
+    addEventListener: () => ({ remove: () => {} }),
+  },
   Alert: { alert: vi.fn() },
+  AppState: { addEventListener: () => ({ remove: () => {} }) },
+  BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+  Image: (p: { accessibilityLabel?: string }) =>
+    createElement("img", { alt: p.accessibilityLabel ?? "" }),
+  PixelRatio: { getFontScale: () => 1 },
   Keyboard: { addListener: () => ({ remove: vi.fn() }), dismiss: vi.fn() },
   KeyboardAvoidingView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   Linking: { openSettings: vi.fn(), openURL: vi.fn(), sendIntent: vi.fn() },

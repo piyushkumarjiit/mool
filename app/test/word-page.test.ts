@@ -44,6 +44,7 @@ let extraMultiSense = false;
 
 vi.mock("expo-speech", () => ({
   speak: speakMock,
+  stop: vi.fn(async () => {}),
   getAvailableVoicesAsync: voicesMock,
 }));
 
@@ -61,7 +62,16 @@ vi.mock("@react-native-async-storage/async-storage", () => ({
   default: { getItem: async () => null, setItem: async () => {}, removeItem: async () => {} },
 }));
 vi.mock("react-native", () => ({
-  AccessibilityInfo: { announceForAccessibility: announceMock },
+  AccessibilityInfo: {
+    announceForAccessibility: announceMock,
+    isReduceMotionEnabled: async () => false,
+    addEventListener: () => ({ remove: () => {} }),
+  },
+  AppState: { addEventListener: () => ({ remove: () => {} }) },
+  BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+  Image: (p: { accessibilityLabel?: string }) =>
+    createElement("img", { alt: p.accessibilityLabel ?? "" }),
+  PixelRatio: { getFontScale: () => 1 },
   View: (p: { children?: ReactNode; accessibilityLiveRegion?: string }) =>
     createElement("div", { "aria-live": p.accessibilityLiveRegion }, p.children),
   ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),

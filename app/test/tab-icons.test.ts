@@ -10,7 +10,16 @@ interface CapturedIconProps {
   drawable?: unknown;
 }
 
+interface CapturedNativeTabsProps {
+  backgroundColor?: unknown;
+  tintColor?: unknown;
+  indicatorColor?: unknown;
+  rippleColor?: unknown;
+  children?: ReactNode;
+}
+
 const capturedIcons: CapturedIconProps[] = [];
+const capturedNativeTabs: CapturedNativeTabsProps[] = [];
 
 vi.mock("../src/theme/PreferencesContext.js", () => ({
   usePreferences: () => ({ theme: getTheme("light") }),
@@ -26,7 +35,10 @@ vi.mock("expo-router/native-tabs", () => {
     Label: (p: { children?: ReactNode }) => createElement("span", null, p.children),
   });
   const NativeTabs = Object.assign(
-    (p: { children?: ReactNode }) => createElement("nav", null, p.children),
+    (p: CapturedNativeTabsProps) => {
+      capturedNativeTabs.push(p);
+      return createElement("nav", null, p.children);
+    },
     { Trigger },
   );
   return { NativeTabs };
@@ -37,6 +49,7 @@ import TabsLayout from "../src/app/(tabs)/_layout.js";
 describe("TabsLayout icons", () => {
   beforeEach(() => {
     capturedIcons.length = 0;
+    capturedNativeTabs.length = 0;
   });
 
   it("avoids md icons (which crash Android without expo-symbols) and provides src assets with sf for iOS", () => {
@@ -47,5 +60,13 @@ describe("TabsLayout icons", () => {
       expect(icon.src).toBeDefined();
       expect(icon.sf).toBeDefined();
     }
+  });
+
+  it("themes the Android active indicator pill and ripple with primarySoft", () => {
+    const light = getTheme("light");
+    renderToStaticMarkup(createElement(TabsLayout));
+    expect(capturedNativeTabs).toHaveLength(1);
+    expect(capturedNativeTabs[0]?.indicatorColor).toBe(light.colors.primarySoft);
+    expect(capturedNativeTabs[0]?.rippleColor).toBe(light.colors.primarySoft);
   });
 });

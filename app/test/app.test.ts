@@ -141,3 +141,68 @@ describe("localStore", () => {
     expect(await store.getThemePreference()).toBe("dark");
   });
 });
+
+function relativeLuminance(hex: string): number {
+  const clean = hex.replace("#", "");
+  const channel = (offset: number): number => {
+    const srgb = parseInt(clean.slice(offset, offset + 2), 16) / 255;
+    return srgb <= 0.04045 ? srgb / 12.92 : ((srgb + 0.055) / 1.055) ** 2.4;
+  };
+  return 0.2126 * channel(0) + 0.7152 * channel(2) + 0.0722 * channel(4);
+}
+
+function contrastRatio(fgHex: string, bgHex: string): number {
+  const l1 = relativeLuminance(fgHex);
+  const l2 = relativeLuminance(bgHex);
+  const lighter = Math.max(l1, l2);
+  const darker = Math.min(l1, l2);
+  return (lighter + 0.05) / (darker + 0.05);
+}
+
+describe("WCAG 2.1 contrast (F10)", () => {
+  const modes = [
+    ["light", LIGHT_COLORS],
+    ["dark", DARK_COLORS],
+  ] as const;
+  const allSurfaces = ["bg", "surface", "surface2", "primarySoft", "hindiSoft"] as const;
+  const tonalFills = ["surface2", "primarySoft", "hindiSoft"] as const;
+  const safeForegrounds = ["text", "text2", "primary", "hindi"] as const;
+
+  for (const [modeName, colors] of modes) {
+    it(`meets WCAG AA >= 4.5:1 for primary reader pairs in ${modeName} mode`, () => {
+      for (const fg of safeForegrounds) {
+        for (const bg of allSurfaces) {
+          expect(
+            contrastRatio(colors[fg], colors[bg]),
+            `${modeName} ${fg} on ${bg}`,
+          ).toBeGreaterThanOrEqual(4.5);
+        }
+      }
+      for (const bg of ["bg", "surface"] as const) {
+        expect(
+          contrastRatio(colors.text3, colors[bg]),
+          `${modeName} text3 on ${bg}`,
+        ).toBeGreaterThanOrEqual(4.5);
+        expect(
+          contrastRatio(colors.danger, colors[bg]),
+          `${modeName} danger on ${bg}`,
+        ).toBeGreaterThanOrEqual(4.5);
+        expect(
+          contrastRatio(colors.fieldBorder, colors[bg]),
+          `${modeName} fieldBorder on ${bg}`,
+        ).toBeGreaterThanOrEqual(3);
+      }
+      expect(contrastRatio(colors.onPrimary, colors.primary)).toBeGreaterThanOrEqual(4.5);
+      expect(contrastRatio(colors.warn, colors.warnSoft)).toBeGreaterThanOrEqual(4.5);
+      expect(contrastRatio(colors.ok, colors.okSoft)).toBeGreaterThanOrEqual(4.5);
+    });
+
+    it(`documents text3 failing 4.5:1 on tonal fills in ${modeName} mode`, () => {
+      for (const bg of tonalFills) {
+        expect(contrastRatio(colors.text3, colors[bg]), `${modeName} text3 on ${bg}`).toBeLessThan(
+          4.5,
+        );
+      }
+    });
+  }
+});
