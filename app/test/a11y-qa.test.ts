@@ -1,6 +1,6 @@
 import { createElement, type ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 let fontScale = 1;
 
@@ -261,10 +261,16 @@ vi.mock("../src/theme/PreferencesContext", () => ({
 
 describe("Lane 6 Accessibility QA (G18 / F03 / F11 / F15)", () => {
   beforeEach(() => {
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date(2027, 0, 2, 12, 0, 0));
     fontScale = 1;
     mockHindiScale = 1;
     textCalls.length = 0;
     viewCalls.length = 0;
+  });
+
+  afterEach(() => {
+    vi.useRealTimers();
   });
 
   it("applies maxFontSizeMultiplier ONLY to मू logo tile and A–Z index letters (G18/F03)", () => {
