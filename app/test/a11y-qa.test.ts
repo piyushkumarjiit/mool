@@ -10,7 +10,20 @@ const textCalls: Array<{
   lang?: string | undefined;
   style?: unknown;
 }> = [];
-const viewStyles: unknown[] = [];
+const viewCalls: Array<{
+  style: unknown;
+  text: string;
+  directLabels: string[];
+}> = [];
+
+function directLabelsOf(node: ReactNode): string[] {
+  if (Array.isArray(node)) return node.flatMap(directLabelsOf);
+  if (node && typeof node === "object" && "props" in node) {
+    const label = (node as { props?: { accessibilityLabel?: unknown } }).props?.accessibilityLabel;
+    return typeof label === "string" ? [label] : [];
+  }
+  return [];
+}
 
 function hasStyleProp(styles: unknown[], key: string, value: unknown): boolean {
   const matches = (item: unknown): boolean => {
@@ -89,7 +102,11 @@ vi.mock("react-native", () => ({
     accessibilityLabel?: string;
     accessibilityState?: { selected?: boolean };
   }) => {
-    viewStyles.push(p.style);
+    viewCalls.push({
+      style: p.style,
+      text: textOf(p.children),
+      directLabels: directLabelsOf(p.children),
+    });
     return createElement(
       "button",
       {
@@ -144,7 +161,11 @@ vi.mock("react-native", () => ({
   TextInput: (p: { value?: string; placeholder?: string }) =>
     createElement("input", { value: p.value, placeholder: p.placeholder, readOnly: true }),
   View: (p: { children?: ReactNode; style?: unknown }) => {
-    viewStyles.push(p.style);
+    viewCalls.push({
+      style: p.style,
+      text: textOf(p.children),
+      directLabels: directLabelsOf(p.children),
+    });
     return createElement("div", null, p.children);
   },
 }));
@@ -243,7 +264,7 @@ describe("Lane 6 Accessibility QA (G18 / F03 / F11 / F15)", () => {
     fontScale = 1;
     mockHindiScale = 1;
     textCalls.length = 0;
-    viewStyles.length = 0;
+    viewCalls.length = 0;
   });
 
   it("applies maxFontSizeMultiplier ONLY to मू logo tile and A–Z index letters (G18/F03)", () => {
@@ -287,39 +308,81 @@ describe("Lane 6 Accessibility QA (G18 / F03 / F11 / F15)", () => {
 
     fontScale = 1;
     mockHindiScale = 1;
-    viewStyles.length = 0;
+    viewCalls.length = 0;
     renderToStaticMarkup(createElement(SearchScreen, { store }));
-    expect(hasStyleProp(viewStyles, "flexWrap", "wrap")).toBe(true);
-    expect(hasStyleProp(viewStyles, "flexDirection", "column")).toBe(false);
+    const appbarView = viewCalls.find(
+      (v) =>
+        v.text.includes("Mool") &&
+        v.text.includes("English ↔ Hindi") &&
+        !v.text.includes("Word of the day"),
+    );
+    expect(appbarView).toBeDefined();
+    expect(hasStyleProp([appbarView?.style], "flexWrap", "wrap")).toBe(true);
+    expect(
+      hasStyleProp(
+        viewCalls.map((v) => v.style),
+        "flexDirection",
+        "column",
+      ),
+    ).toBe(false);
 
-    viewStyles.length = 0;
+    viewCalls.length = 0;
     renderToStaticMarkup(createElement(WordScreen, { entryId: "e2", store }));
-    expect(hasStyleProp(viewStyles, "flexWrap", "wrap")).toBe(true);
-    expect(hasStyleProp(viewStyles, "flexDirection", "column")).toBe(false);
+    const topbarView = viewCalls.find(
+      (v) =>
+        v.directLabels.includes("Back") && v.text.includes("Share") && v.text.includes("Save"),
+    );
+    expect(topbarView).toBeDefined();
+    expect(hasStyleProp([topbarView?.style], "flexWrap", "wrap")).toBe(true);
+    expect(
+      hasStyleProp(
+        viewCalls.map((v) => v.style),
+        "flexDirection",
+        "column",
+      ),
+    ).toBe(false);
 
     const normalSettingsHtml = renderToStaticMarkup(createElement(SettingsScreen, { store }));
     expect(normalSettingsHtml).toContain('aria-label="Extra Large" aria-selected="false"');
 
     fontScale = 1.0;
     mockHindiScale = 1.4;
-    viewStyles.length = 0;
+    viewCalls.length = 0;
     renderToStaticMarkup(createElement(WordScreen, { entryId: "e2", store }));
-    expect(hasStyleProp(viewStyles, "flexDirection", "column")).toBe(true);
+    expect(
+      hasStyleProp(
+        viewCalls.map((v) => v.style),
+        "flexDirection",
+        "column",
+      ),
+    ).toBe(true);
 
     fontScale = 2.0;
     mockHindiScale = 1.4;
-    viewStyles.length = 0;
+    viewCalls.length = 0;
     const searchHtml = renderToStaticMarkup(createElement(SearchScreen, { store }));
     expect(searchHtml).toContain("Open entry");
     expect(searchHtml).toContain("चिकित्सालय");
-    expect(hasStyleProp(viewStyles, "flexDirection", "column")).toBe(true);
+    expect(
+      hasStyleProp(
+        viewCalls.map((v) => v.style),
+        "flexDirection",
+        "column",
+      ),
+    ).toBe(true);
 
-    viewStyles.length = 0;
+    viewCalls.length = 0;
     const wordHtml = renderToStaticMarkup(createElement(WordScreen, { entryId: "e2", store }));
     expect(wordHtml).toContain("water");
     expect(wordHtml).toContain("FORMAL HINDI · CSTT STANDARD");
     expect(wordHtml).toContain("जल");
-    expect(hasStyleProp(viewStyles, "flexDirection", "column")).toBe(true);
+    expect(
+      hasStyleProp(
+        viewCalls.map((v) => v.style),
+        "flexDirection",
+        "column",
+      ),
+    ).toBe(true);
 
     const settingsHtml = renderToStaticMarkup(createElement(SettingsScreen, { store }));
     expect(settingsHtml).toContain("Settings");
