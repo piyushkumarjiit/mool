@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import type { Entry } from "@mool/schema";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
@@ -42,7 +43,7 @@ vi.mock("react-native", () => {
   return { AppState: appState };
 });
 
-import { resolveBundledClip } from "../src/audio/clipRegistry.js";
+import { BUNDLED_CLIPS, resolveBundledClip } from "../src/audio/clipRegistry.js";
 import {
   canPlayPronunciation,
   getCachedHindiTtsStatus,
@@ -462,5 +463,24 @@ describe("pronunciation stop, speech callbacks, and tri-state Hindi TTS cache", 
     unsubA();
     unsubB();
     unsubC();
+  });
+});
+
+describe("populated bundled clip registry", () => {
+  it("bundles all 13,079 formal Hindi pronunciation clips with existing .m4a assets", () => {
+    const keys = Object.keys(BUNDLED_CLIPS);
+    expect(keys.length).toBe(13079);
+
+    const sampleKey = "BDBE0D64B82445F66DE4C56071:s1";
+    const resolved = resolveBundledClip(["missing-id", sampleKey]);
+    expect(resolved).toBe(BUNDLED_CLIPS[sampleKey]);
+    expect(typeof resolved).toBe("string");
+    expect(String(resolved).endsWith(".m4a")).toBe(true);
+
+    for (const key of keys) {
+      const asset = BUNDLED_CLIPS[key];
+      expect(typeof asset).toBe("string");
+      expect(existsSync(String(asset))).toBe(true);
+    }
   });
 });
