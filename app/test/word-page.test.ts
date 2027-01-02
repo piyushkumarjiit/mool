@@ -24,27 +24,46 @@ vi.mock("react", async (importOriginal) => {
   };
 });
 
-const { pushMock, setStringMock, impactMock, announceMock, speakMock, voicesMock } = vi.hoisted(
-  () => ({
-    pushMock: vi.fn(),
-    setStringMock: vi.fn<(text: string) => Promise<boolean>>(async () => true),
-    impactMock: vi.fn(async () => {}),
-    announceMock: vi.fn(),
-    speakMock: vi.fn(),
-    voicesMock: vi.fn(async () => [
-      { identifier: "hi-in", name: "Lekha", quality: "Default", language: "hi-IN" },
-    ]),
-  }),
-);
+const {
+  pushMock,
+  setStringMock,
+  impactMock,
+  announceMock,
+  speakMock,
+  stopMock,
+  voicesMock,
+  sendIntentMock,
+  openSettingsMock,
+} = vi.hoisted(() => ({
+  pushMock: vi.fn(),
+  setStringMock: vi.fn<(text: string) => Promise<boolean>>(async () => true),
+  impactMock: vi.fn(async () => {}),
+  announceMock: vi.fn(),
+  speakMock: vi.fn(),
+  stopMock: vi.fn(async () => {}),
+  voicesMock: vi.fn(async () => [
+    { identifier: "hi-in", name: "Lekha", quality: "Default", language: "hi-IN" },
+  ]),
+  sendIntentMock: vi.fn(async () => {}),
+  openSettingsMock: vi.fn(async () => {}),
+}));
 const pressables: Array<{ label: string; onPress?: (() => void) | undefined; style?: unknown }> =
   [];
 let routeParams: Record<string, string> = {};
 let lastInput: { onSubmitEditing?: () => void } | null = null;
 let extraMultiSense = false;
+let fontScale = 1;
+
+const flatStyle = (st: unknown): Record<string, unknown> =>
+  Array.isArray(st)
+    ? Object.assign({}, ...st.map(flatStyle))
+    : st && typeof st === "object"
+      ? (st as Record<string, unknown>)
+      : {};
 
 vi.mock("expo-speech", () => ({
   speak: speakMock,
-  stop: vi.fn(async () => {}),
+  stop: stopMock,
   getAvailableVoicesAsync: voicesMock,
 }));
 
@@ -71,9 +90,21 @@ vi.mock("react-native", () => ({
   BackHandler: { addEventListener: () => ({ remove: () => {} }) },
   Image: (p: { accessibilityLabel?: string }) =>
     createElement("img", { alt: p.accessibilityLabel ?? "" }),
-  PixelRatio: { getFontScale: () => 1 },
-  View: (p: { children?: ReactNode; accessibilityLiveRegion?: string }) =>
-    createElement("div", { "aria-live": p.accessibilityLiveRegion }, p.children),
+  Linking: { sendIntent: sendIntentMock, openSettings: openSettingsMock },
+  PixelRatio: { getFontScale: () => fontScale },
+  Platform: { OS: "android" },
+  View: (p: { children?: ReactNode; accessibilityLiveRegion?: string; style?: unknown }) => {
+    const st = flatStyle(p.style);
+    return createElement(
+      "div",
+      {
+        "aria-live": p.accessibilityLiveRegion,
+        "data-flex-dir": typeof st.flexDirection === "string" ? st.flexDirection : undefined,
+        "data-max-width": typeof st.maxWidth === "number" ? String(st.maxWidth) : undefined,
+      },
+      p.children,
+    );
+  },
   ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   Text: (p: { children?: ReactNode; accessibilityLanguage?: string; accessibilityRole?: string }) =>
     createElement("span", { lang: p.accessibilityLanguage, role: p.accessibilityRole }, p.children),
@@ -163,6 +194,7 @@ vi.mock("../src/snapshot/loader.js", async (importOriginal) => {
 });
 
 import WordRoute from "../src/app/word/[id].js";
+import { resetHindiTtsCache } from "../src/audio/pronunciation.js";
 import { SearchScreen } from "../src/components/SearchScreen.js";
 import { WordScreen } from "../src/components/WordScreen.js";
 import { SnapshotProvider } from "../src/snapshot/SnapshotContext.js";
@@ -181,6 +213,7 @@ describe("Word page (PR 14)", () => {
   beforeEach(() => {
     slots.length = 0;
     cursor = 0;
+    resetHindiTtsCache();
     vi.clearAllMocks();
     voicesMock.mockResolvedValue([
       { identifier: "hi-in", name: "Lekha", quality: "Default", language: "hi-IN" },
@@ -188,6 +221,7 @@ describe("Word page (PR 14)", () => {
     routeParams = {};
     lastInput = null;
     extraMultiSense = false;
+    fontScale = 1;
   });
   afterEach(() => {
     vi.useRealTimers();
@@ -240,7 +274,9 @@ describe("Word page (PR 14)", () => {
     press("Save word");
     await flush();
     expect(await store.isSaved(ID_HOSP)).toBe(true);
-    expect(render(createElement(WordScreen, { entryId: ID_HOSP, store }))).toContain("Saved ★");
+    const savedHtml = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    expect(pressables.some((p) => p.label === "Remove from saved")).toBe(true);
+    expect(savedHtml).toContain("Saved");
 
     press("Remove from saved");
     await flush();
@@ -293,7 +329,9 @@ describe("Word page (PR 14)", () => {
     press("Save word");
     await flush();
     expect(await store.isSaved(ID_HOSP)).toBe(true);
-    expect(render(createElement(WordScreen, { entryId: ID_HOSP, store }))).toContain("Saved ★");
+    const savedHtml = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    expect(pressables.some((p) => p.label === "Remove from saved")).toBe(true);
+    expect(savedHtml).toContain("Saved");
   });
 
   it("announces a successful copy and gives no confirmation when the clipboard write fails", async () => {
@@ -335,11 +373,26 @@ describe("Word page (PR 14)", () => {
       expect(styles.some((st) => (st.minWidth ?? 0) >= 44 && (st.minHeight ?? 0) >= 44)).toBe(true);
     }
     press("Play अधिकोष");
+    await flush();
     press("Play बैंक");
+    await flush();
     press(`Play ${exampleText}`);
-    expect(speakMock).toHaveBeenNthCalledWith(1, "अधिकोष", { language: "hi-IN" });
-    expect(speakMock).toHaveBeenNthCalledWith(2, "बैंक", { language: "hi-IN" });
-    expect(speakMock).toHaveBeenNthCalledWith(3, exampleText, { language: "hi-IN" });
+    await flush();
+    expect(speakMock).toHaveBeenNthCalledWith(
+      1,
+      "अधिकोष",
+      expect.objectContaining({ language: "hi-IN" }),
+    );
+    expect(speakMock).toHaveBeenNthCalledWith(
+      2,
+      "बैंक",
+      expect.objectContaining({ language: "hi-IN" }),
+    );
+    expect(speakMock).toHaveBeenNthCalledWith(
+      3,
+      exampleText,
+      expect.objectContaining({ language: "hi-IN" }),
+    );
   });
 
   it("hides Play buttons without showing the Settings-owned Hindi voice notice", async () => {
@@ -455,9 +508,69 @@ describe("Word page (PR 14)", () => {
       expect(styles.some((st) => (st.minWidth ?? 0) >= 44 && (st.minHeight ?? 0) >= 44)).toBe(true);
     }
     press("Play अस्पताल");
-    expect(speakMock).toHaveBeenCalledWith("अस्पताल", { language: "hi-IN" });
+    expect(speakMock).toHaveBeenCalledWith(
+      "अस्पताल",
+      expect.objectContaining({ language: "hi-IN" }),
+    );
     press("Copy अस्पताल");
     await flush();
     expect(setStringMock).toHaveBeenCalledWith("अस्पताल");
+  });
+
+  it("uses renamed register headings with header roles and wraps content in ContentColumn", async () => {
+    extraMultiSense = true;
+    const store = createLocalStore(new MemoryStorage());
+    const html = render(createElement(WordScreen, { entryId: ID_MULTI, store }));
+    expect(html).toContain('data-max-width="640"');
+    expect(html).toContain('role="header">FORMAL HINDI · CSTT STANDARD</span>');
+    expect(html).toContain('role="header">Other formal words</span>');
+    expect(html).toContain('role="header">Example</span>');
+    expect(html).not.toContain(">Also formal<");
+
+    slots.length = 0;
+    const hospHtml = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    expect(hospHtml).toContain('role="header">Everyday Hindi</span>');
+    expect(hospHtml).not.toContain(">Also heard<");
+  });
+
+  it("shows Set up Hindi voice only on the primary slot when unavailable and opens settings", async () => {
+    voicesMock.mockResolvedValue([
+      { identifier: "en", name: "Sam", quality: "Default", language: "en-US" },
+    ]);
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    await flush();
+    render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    const setupButtons = pressables.filter((p) => p.label === "Set up Hindi voice");
+    expect(setupButtons).toHaveLength(1);
+    press("Set up Hindi voice");
+    await flush();
+    expect(sendIntentMock).toHaveBeenCalledWith("com.android.settings.TTS_SETTINGS");
+  });
+
+  it("toggles play/stop on re-tap", async () => {
+    extraMultiSense = true;
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(WordScreen, { entryId: ID_MULTI, store }));
+    await flush();
+    render(createElement(WordScreen, { entryId: ID_MULTI, store }));
+
+    press("Play अधिकोष");
+    const playingHtml = render(createElement(WordScreen, { entryId: ID_MULTI, store }));
+    expect(pressables.some((p) => p.label === "Stop अधिकोष")).toBe(true);
+    expect(playingHtml).toContain('aria-label="Stop अधिकोष"');
+
+    press("Stop अधिकोष");
+    await flush();
+    expect(stopMock).toHaveBeenCalledTimes(1);
+    render(createElement(WordScreen, { entryId: ID_MULTI, store }));
+    expect(pressables.some((p) => p.label === "Play अधिकोष")).toBe(true);
+  });
+
+  it("stacks action rows deterministically when OS fontScale >= 1.4", () => {
+    fontScale = 2;
+    const store = createLocalStore(new MemoryStorage());
+    const html = render(createElement(WordScreen, { entryId: ID_HOSP, store }));
+    expect(html).toContain('data-flex-dir="column"');
   });
 });
