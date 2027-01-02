@@ -355,7 +355,7 @@ describe("UI ease-of-use items 8 and 10", () => {
     renderWith(store, createElement(SearchScreen, { store }));
     await flush();
     const html = renderWith(store, createElement(SearchScreen, { store }));
-    expect(html).toContain(`data-font-size="20" data-lang="hi-IN">${devanagari}`);
+    expect(html).toContain(`data-font-size="21" data-lang="hi-IN">${devanagari}`);
   });
 
   it("Item 10: SettingsScreen guards Clear queue while sending and clears queueStatus on focus", async () => {

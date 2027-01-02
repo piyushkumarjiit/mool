@@ -1,5 +1,5 @@
 import type { Entry, Sense } from "@mool/schema";
-import type { SearchHit } from "@mool/search-core";
+import type { HindiMatch, SearchHit } from "@mool/search-core";
 
 export type SearchViewState = "idle" | "typing" | "reverse" | "no-result";
 export interface WordSection {
@@ -43,6 +43,83 @@ export function splitMatchedPrefix(
     return { prefix: headword.slice(0, q.length), rest: headword.slice(q.length) };
   }
   return { prefix: "", rest: headword };
+}
+
+export interface ReverseMatchInfo {
+  /** Formal Hindi Devanagari of the matched sense (or first sense fallback) for the right-hand column. */
+  formalDevanagari: string;
+  /** Register label of the matched Hindi form. */
+  registerLabel: "Formal" | "Other formal" | "Everyday" | "English loan";
+  /** Matched Devanagari form for the subtitle, or "" when it matches formalDevanagari. */
+  matchedDevanagari: string;
+  /** Transliteration suffix following matchedDevanagari, or "" when deduplicated or hidden. */
+  matchedSuffix: string;
+}
+
+/**
+ * Resolve the matched sense's formal Hindi and register metadata for a reverse
+ * Hindi search hit, deduplicating when the matched form equals the formal word.
+ */
+export function getReverseMatchInfo(
+  entry: Entry,
+  hindi: HindiMatch | undefined,
+  showTransliteration = true,
+): ReverseMatchInfo | null {
+  const senses = entry.published_revision.payload.senses;
+  const matchedSense =
+    (hindi?.senseId ? senses.find((s) => s.sense_id === hindi.senseId) : undefined) ?? senses[0];
+  if (!hindi || !matchedSense) return null;
+
+  const formalDevanagari = matchedSense.formal_hindi.devanagari;
+  const formalNorm = formalDevanagari.normalize("NFC");
+  const target = hindi.devanagari.normalize("NFC");
+
+  if (formalNorm === target) {
+    return {
+      formalDevanagari,
+      registerLabel: "Formal",
+      matchedDevanagari: "",
+      matchedSuffix: "",
+    };
+  }
+
+  const altMatch = matchedSense.alt_formal_hindi.find(
+    (item) => item.devanagari.normalize("NFC") === target,
+  );
+  if (altMatch) {
+    const deduplicate = altMatch.devanagari.normalize("NFC") === formalNorm;
+    return {
+      formalDevanagari,
+      registerLabel: "Other formal",
+      matchedDevanagari: deduplicate ? "" : altMatch.devanagari,
+      matchedSuffix:
+        !deduplicate && showTransliteration && altMatch.transliteration_simple
+          ? ` ${altMatch.transliteration_simple}`
+          : "",
+    };
+  }
+
+  const heardMatch = matchedSense.also_heard.find(
+    (item) => item.devanagari.normalize("NFC") === target,
+  );
+  if (heardMatch) {
+    const deduplicate = heardMatch.devanagari.normalize("NFC") === formalNorm;
+    return {
+      formalDevanagari,
+      registerLabel: heardMatch.kind === "english_loan" ? "English loan" : "Everyday",
+      matchedDevanagari: deduplicate ? "" : heardMatch.devanagari,
+      matchedSuffix:
+        !deduplicate && showTransliteration && heardMatch.roman ? ` ${heardMatch.roman}` : "",
+    };
+  }
+
+  const deduplicate = target === formalNorm;
+  return {
+    formalDevanagari,
+    registerLabel: "Everyday",
+    matchedDevanagari: deduplicate ? "" : hindi.devanagari,
+    matchedSuffix: !deduplicate && showTransliteration && hindi.roman ? ` ${hindi.roman}` : "",
+  };
 }
 
 /** Return a reverse-lookup subtitle (heard Hindi or formal Hindi) for a hit. */
