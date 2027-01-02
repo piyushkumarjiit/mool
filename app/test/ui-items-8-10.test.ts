@@ -261,7 +261,7 @@ describe("UI ease-of-use items 8 and 10", () => {
       createElement(WordScreen, { entryId: entry.entry_id, store: normalStore }),
     );
     expect(normalHtml).toContain(`data-font-size="28" data-lang="hi-IN">${devanagari}`);
-    expect(normalHtml).toContain(`data-font-size="28">${entry.headword}`);
+    expect(normalHtml).toContain(`data-font-size="32">${entry.headword}`);
 
     slots.length = 0;
     const xlStore = createLocalStore(new MemoryStorage());
@@ -273,7 +273,7 @@ describe("UI ease-of-use items 8 and 10", () => {
       createElement(WordScreen, { entryId: entry.entry_id, store: xlStore }),
     );
     expect(xlHtml).toContain(`data-font-size="39" data-lang="hi-IN">${devanagari}`);
-    expect(xlHtml).toContain(`data-font-size="28">${entry.headword}`);
+    expect(xlHtml).toContain(`data-font-size="32">${entry.headword}`);
   });
 
   it("Item 10: SearchScreen paginates results in steps of 20 with Show more", async () => {
