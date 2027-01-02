@@ -310,12 +310,7 @@ describe("Lane 6 Accessibility QA (G18 / F03 / F11 / F15)", () => {
     mockHindiScale = 1;
     viewCalls.length = 0;
     renderToStaticMarkup(createElement(SearchScreen, { store }));
-    const appbarView = viewCalls.find(
-      (v) =>
-        v.text.includes("Mool") &&
-        v.text.includes("English ↔ Hindi") &&
-        !v.text.includes("Word of the day"),
-    );
+    const appbarView = viewCalls.find((v) => v.text === "मूMoolEnglish ↔ Hindi");
     expect(appbarView).toBeDefined();
     expect(hasStyleProp([appbarView?.style], "flexWrap", "wrap")).toBe(true);
     expect(
