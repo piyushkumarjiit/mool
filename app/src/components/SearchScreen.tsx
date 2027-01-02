@@ -474,7 +474,8 @@ export function SearchScreen({ initialQuery = "", store = localStore }: SearchSc
                   <View style={s.rm}>
                     <Text style={[s.rt, { color: c.text }]}>Recent words</Text>
                     <Text style={[TYPOGRAPHY.caption, { color: c.text2, marginTop: 2 }]}>
-                      {allRecentEntries.length} {allRecentEntries.length === 1 ? "word" : "words"} on this phone
+                      {allRecentEntries.length} {allRecentEntries.length === 1 ? "word" : "words"}{" "}
+                      on this phone
                     </Text>
                   </View>
                   <Icon name="chevron-right" size={20} color={c.text3} />
