@@ -289,7 +289,7 @@ export function WordScreen({
                 style={[s.btn, s.topbarAction]}
               >
                 <Icon name="share" size={18} color={c.text} />
-                <Text style={[s.b6, TYPOGRAPHY.bodyMd, { color: c.text }]}>Share</Text>
+                <Text style={[TYPOGRAPHY.bodyMd, s.b6, { color: c.text }]}>Share</Text>
               </Pressable>
               <Pressable
                 accessibilityRole="button"
@@ -303,7 +303,7 @@ export function WordScreen({
                   size={18}
                   color={saved ? c.primary : c.text}
                 />
-                <Text style={[s.b6, TYPOGRAPHY.bodyMd, { color: saved ? c.primary : c.text }]}>
+                <Text style={[TYPOGRAPHY.bodyMd, s.b6, { color: saved ? c.primary : c.text }]}>
                   {saved ? "Saved" : "Save"}
                 </Text>
               </Pressable>
@@ -410,7 +410,7 @@ export function WordScreen({
               <View style={[s.section, { borderTopColor: c.hairline }]}>
                 <Text
                   accessibilityRole="header"
-                  style={[s.sec, TYPOGRAPHY.caption, { color: c.text2 }]}
+                  style={[TYPOGRAPHY.caption, s.sec, { color: c.text2 }]}
                 >
                   Other formal words
                 </Text>
@@ -431,7 +431,7 @@ export function WordScreen({
               <View style={[s.section, { borderTopColor: c.hairline }]}>
                 <Text
                   accessibilityRole="header"
-                  style={[s.sec, TYPOGRAPHY.caption, { color: c.text2 }]}
+                  style={[TYPOGRAPHY.caption, s.sec, { color: c.text2 }]}
                 >
                   Everyday Hindi
                 </Text>
@@ -471,7 +471,7 @@ export function WordScreen({
             <View style={[s.section, { borderTopColor: c.hairline }]}>
               <Text
                 accessibilityRole="header"
-                style={[s.sec, TYPOGRAPHY.caption, { color: c.text2 }]}
+                style={[TYPOGRAPHY.caption, s.sec, { color: c.text2 }]}
               >
                 Example
               </Text>
@@ -508,7 +508,7 @@ export function WordScreen({
               <View style={[s.section, { borderTopColor: c.hairline }]}>
                 <Text
                   accessibilityRole="header"
-                  style={[s.sec, TYPOGRAPHY.caption, { color: c.text2 }]}
+                  style={[TYPOGRAPHY.caption, s.sec, { color: c.text2 }]}
                 >
                   Usage note
                 </Text>
@@ -525,7 +525,7 @@ export function WordScreen({
               style={[card, s.feedbackCard]}
             >
               <View style={s.feedbackText}>
-                <Text style={[s.b6, TYPOGRAPHY.bodyMd, { color: c.text }]}>Suggest a fix</Text>
+                <Text style={[TYPOGRAPHY.bodyMd, s.b6, { color: c.text }]}>Suggest a fix</Text>
                 <Text style={[TYPOGRAPHY.caption, { color: c.text2, marginTop: 2 }]}>
                   Wrong word, spelling, gender, or example
                 </Text>
