@@ -28,6 +28,7 @@ import { useSnapshot } from "../snapshot/SnapshotContext";
 import { isValidProfileEmail, isValidProfileName, localStore } from "../store/localStore";
 import { usePreferences } from "../theme/PreferencesContext";
 import { FONT_FAMILIES, RADII, SPACING, devanagariLineHeight } from "../theme/tokens";
+import { Icon } from "./Icon";
 
 type FixReason = Exclude<FeedbackReason, "new_word" | "app_problem">;
 type FieldErrors = Partial<Record<"headword" | "fix" | "name" | "email", string | undefined>>;
@@ -407,7 +408,7 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
                 onPress={onClose}
                 style={[s.closeBtn, { backgroundColor: c.surface2 }]}
               >
-                <Text style={{ fontSize: 15, fontWeight: "600", color: c.text2 }}>✕</Text>
+                <Icon name="close" size={18} color={c.text2} />
               </Pressable>
             </View>
             {viewState === "form" && (
@@ -593,6 +594,14 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
                         <Text style={{ fontSize: 13, color: c.text }}>Send anonymously</Text>
                         <Switch
                           accessibilityLabel="Send anonymously"
+                          trackColor={{ false: c.border, true: c.primarySoft }}
+                          thumbColor={
+                            Platform.OS === "android"
+                              ? contact.anonymous
+                                ? c.primary
+                                : c.surface
+                              : undefined
+                          }
                           onValueChange={(v) => setContact((p) => ({ ...p, anonymous: v }))}
                           value={contact.anonymous}
                         />
@@ -615,9 +624,11 @@ export function FeedbackSheet(props: FeedbackSheetProps) {
                             : "Not set in Settings · sending anonymously"}
                         </Text>
                       </View>
-                      <Text style={{ fontSize: 18, fontWeight: "600", color: c.text3 }}>
-                        {contact.expanded ? "⌄" : "›"}
-                      </Text>
+                      <Icon
+                        name={contact.expanded ? "expand-more" : "chevron-right"}
+                        size={20}
+                        color={c.text2}
+                      />
                     </Pressable>
                   )}
 

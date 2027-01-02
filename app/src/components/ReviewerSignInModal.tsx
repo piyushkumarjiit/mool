@@ -18,6 +18,7 @@ import {
   type ReviewerSession,
 } from "../review/reviewerAuth";
 import { usePreferences } from "../theme/PreferencesContext";
+import { Icon } from "./Icon";
 
 export interface ReviewerSignInModalProps {
   visible: boolean;
@@ -173,7 +174,7 @@ export function ReviewerSignInModal({
                 onPress={onClose}
                 style={s.closeBtn}
               >
-                <Text style={{ color: c.text2, fontSize: 18 }}>✕</Text>
+                <Icon name="close" size={18} color={c.text2} />
               </Pressable>
             </View>
 

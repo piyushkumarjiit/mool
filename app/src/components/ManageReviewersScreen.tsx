@@ -30,6 +30,7 @@ import {
   type ReviewerSession,
 } from "../review/reviewerAuth";
 import { usePreferences } from "../theme/PreferencesContext";
+import { Icon } from "./Icon";
 
 export const ADD_REVIEWER_WORKFLOW_URL =
   "https://github.com/piyushkumarjiit/mool/actions/workflows/add-reviewer.yml";
@@ -187,7 +188,7 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
           onPress={() => router.back()}
           style={s.backBtn}
         >
-          <Text style={[s.backTxt, { color: c.text }]}>←</Text>
+          <Icon name="back" size={20} color={c.text} />
         </Pressable>
         <Text accessibilityRole="header" style={[s.hdrTitle, { color: c.text }]}>
           Manage reviewers
@@ -223,7 +224,7 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
                 onPress={() => setActionError(null)}
                 style={s.dismissBtn}
               >
-                <Text style={{ color: c.text2, fontSize: 16 }}>✕</Text>
+                <Icon name="close" size={18} color={c.text2} />
               </Pressable>
             </View>
           ) : null}
@@ -421,7 +422,7 @@ export function ManageReviewersScreen({ initialSession, relayOpts }: ManageRevie
                   onPress={() => setCreatedInvite(null)}
                   style={s.dismissBtn}
                 >
-                  <Text style={{ color: c.text2, fontSize: 18 }}>✕</Text>
+                  <Icon name="close" size={18} color={c.text2} />
                 </Pressable>
               </View>
               <Text style={[s.sheetSub, { color: c.text2 }]}>

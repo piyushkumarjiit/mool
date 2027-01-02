@@ -86,7 +86,8 @@ vi.mock("react-native", () => ({
   View: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   KeyboardAvoidingView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
   ScrollView: (p: { children?: ReactNode }) => createElement("div", null, p.children),
-  Text: (p: { children?: ReactNode }) => createElement("span", null, p.children),
+  Text: (p: { children?: ReactNode; accessibilityRole?: string }) =>
+    createElement("span", { "data-role": p.accessibilityRole }, p.children),
   Switch: (p: { accessibilityLabel?: string; value?: boolean }) =>
     createElement("input", {
       type: "checkbox",
@@ -334,5 +335,32 @@ describe("PR 15 Settings & About", () => {
 
     pressables.find((p) => p.text.startsWith("Privacy policy"))?.onPress?.();
     expect(openUrlMock).toHaveBeenCalledWith("https://caldvik.com/products/mool/privacy");
+  });
+
+  it("exposes header roles, tab roles, and CSTT attestation explanation in Settings", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    render(createElement(SettingsScreen, { store }));
+    await flush();
+    const html = render(createElement(SettingsScreen, { store }));
+    for (const heading of [
+      "Settings",
+      "Appearance",
+      "Reading",
+      "Dictionary",
+      "History &amp; saved words",
+      "Your profile (optional)",
+      "About",
+    ]) {
+      expect(html).toContain(`data-role="header">${heading}</span>`);
+    }
+    for (const tab of ["System", "Light", "Dark", "Normal", "Large", "Extra Large"]) {
+      expect(html).toContain(`aria-label="${tab}"`);
+    }
+
+    pressables.find((p) => p.text.startsWith("About Mool"))?.onPress?.();
+    const expanded = render(createElement(SettingsScreen, { store }));
+    expect(expanded).toContain(
+      "Words marked CSTT standard are attested by the Commission for Scientific and Technical Terminology.",
+    );
   });
 });

@@ -24,18 +24,25 @@ vi.mock("react", async (importOriginal) => {
 });
 
 type PanConfig = { onPanResponderRelease?: (e: unknown, g: { dx: number; dy: number }) => void };
-const { pushMock, backMock, timingDone, pans, pressables, inputs } = vi.hoisted(() => ({
+const { pushMock, backMock, impactMock, timingDone, pans, pressables, inputs } = vi.hoisted(() => ({
   pushMock: vi.fn(),
   backMock: vi.fn(),
+  impactMock: vi.fn(async () => {}),
   timingDone: [] as Array<(r: { finished: boolean }) => void>,
   pans: [] as PanConfig[],
   pressables: [] as Array<{
     label: string;
     text: string;
+    role?: string | undefined;
     onPress?: (() => void) | undefined;
     onAccessibilityAction?: ((e: { nativeEvent: { actionName: string } }) => void) | undefined;
   }>,
   inputs: [] as Array<{ label: string; onChangeText?: ((t: string) => void) | undefined }>,
+}));
+
+vi.mock("expo-haptics", () => ({
+  ImpactFeedbackStyle: { Light: "light" },
+  impactAsync: impactMock,
 }));
 
 vi.mock("expo-router", () => ({
@@ -90,6 +97,7 @@ vi.mock("react-native", () => {
     Pressable: (p: {
       children?: ReactNode;
       accessibilityLabel?: string;
+      accessibilityRole?: string;
       onPress?: () => void;
       onAccessibilityAction?: (e: { nativeEvent: { actionName: string } }) => void;
     }) => {
@@ -100,10 +108,15 @@ vi.mock("react-native", () => {
       pressables.push({
         label: p.accessibilityLabel ?? "",
         text,
+        role: p.accessibilityRole,
         onPress: p.onPress,
         onAccessibilityAction: p.onAccessibilityAction,
       });
-      return createElement("button", { "aria-label": p.accessibilityLabel || text }, p.children);
+      return createElement(
+        "button",
+        { "aria-label": p.accessibilityLabel || text, "data-role": p.accessibilityRole },
+        p.children,
+      );
     },
   };
 });
@@ -225,5 +238,43 @@ describe("PR 15b Saved, Recent, and N3 gestures", () => {
     pressables.find((p) => p.label.startsWith("Undo remove"))?.onPress?.();
     await flush();
     expect(await store.getRecents()).toEqual([e0!.entry_id]);
+  });
+
+  it("Saved shows word count in subtitle, filtered count, and tab/button roles", async () => {
+    const store = createLocalStore(new MemoryStorage());
+    await store.saveWord(e0!.entry_id);
+    await store.saveWord(e1!.entry_id);
+    render(createElement(SavedScreen, { store }));
+    await flush();
+    const html = render(createElement(SavedScreen, { store }));
+    expect(html).toContain("Saved on this phone · works offline · 2 words");
+    expect(pressables.some((p) => p.text === "Recent" && p.role === "tab")).toBe(true);
+    expect(pressables.some((p) => p.text === "A–Z" && p.role === "tab")).toBe(true);
+    expect(pressables.some((p) => p.label.startsWith(e0!.headword) && p.role === "button")).toBe(
+      true,
+    );
+
+    inputs.find((i) => i.label === "Filter saved words")?.onChangeText?.(e0!.headword);
+    const filteredHtml = render(createElement(SavedScreen, { store }));
+    expect(filteredHtml).toContain("Showing 1 of 2");
+  });
+
+  it("triggers light haptics on remove and undo in Saved", async () => {
+    impactMock.mockClear();
+    const store = createLocalStore(new MemoryStorage());
+    await store.saveWord(e0!.entry_id);
+    render(createElement(SavedScreen, { store }));
+    await flush();
+    render(createElement(SavedScreen, { store }));
+
+    pans[0]!.onPanResponderRelease?.({}, { dx: -120, dy: 0 });
+    timingDone.shift()?.({ finished: true });
+    await flush();
+    expect(impactMock).toHaveBeenCalledTimes(1);
+
+    render(createElement(SavedScreen, { store }));
+    pressables.find((p) => p.label.startsWith("Undo remove"))?.onPress?.();
+    await flush();
+    expect(impactMock).toHaveBeenCalledTimes(2);
   });
 });

@@ -2,6 +2,8 @@ import type { Entry } from "@mool/schema";
 import { useRouter } from "expo-router";
 import { useRef } from "react";
 import { Pressable, ScrollView, SectionList, StyleSheet, Text, View } from "react-native";
+import { ContentColumn } from "../components/ContentColumn";
+import { Icon } from "../components/Icon";
 import { buildAllWordsSections, type WordSection } from "../search/searchModel";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { usePreferences } from "../theme/PreferencesContext";
@@ -31,96 +33,118 @@ export default function AllWordsScreen() {
 
   return (
     <View style={[s.f1, { backgroundColor: c.bg }]}>
-      <View style={[s.appbar, { borderBottomColor: c.hairline }]}>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel="Back"
-          onPress={() => router.back()}
-          style={s.backBtn}
-        >
-          <Text style={{ color: c.text, fontSize: 18, fontWeight: "600" }}>←</Text>
-        </Pressable>
-        <Text accessibilityRole="header" style={{ color: c.text, fontSize: 18, fontWeight: "700" }}>
-          All words, A–Z
-        </Text>
-      </View>
-      <Text
-        style={{
-          color: c.text2,
-          fontSize: 13,
-          paddingHorizontal: 16,
-          paddingTop: 10,
-          paddingBottom: 4,
-        }}
-      >
-        {total} words, A–Z.
-      </Text>
-      <View style={[s.f1, { flexDirection: "row" }]}>
-        <SectionList
-          ref={listRef}
-          sections={sections}
-          keyExtractor={(item) => item.entry_id}
-          contentContainerStyle={{ paddingBottom: 24 }}
-          onScrollToIndexFailed={({ index, averageItemLength }) => {
-            const sectionIndex = pendingJump.current;
-            pendingJump.current = null;
-            listRef.current
-              ?.getScrollResponder()
-              ?.scrollTo({ y: index * averageItemLength, animated: false });
-            if (sectionIndex === null) return;
-            setTimeout(
-              () =>
-                listRef.current?.scrollToLocation({ sectionIndex, itemIndex: 0, animated: false }),
-              50,
-            );
+      <ContentColumn style={s.f1}>
+        <View style={[s.appbar, { borderBottomColor: c.hairline }]}>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel="Back"
+            onPress={() => router.back()}
+            style={s.backBtn}
+          >
+            <Icon name="back" size={20} color={c.text} />
+          </Pressable>
+          <Text
+            accessibilityRole="header"
+            style={{ color: c.text, fontSize: 18, fontWeight: "700" }}
+          >
+            All words, A–Z
+          </Text>
+        </View>
+        <Text
+          style={{
+            color: c.text2,
+            fontSize: 13,
+            paddingHorizontal: 16,
+            paddingTop: 10,
+            paddingBottom: 4,
           }}
-          renderSectionHeader={({ section }) => (
-            <Text
-              style={{
-                backgroundColor: c.bg,
-                color: c.text2,
-                fontSize: 13,
-                fontWeight: "700",
-                paddingHorizontal: 16,
-                paddingVertical: 6,
-              }}
-            >
-              {section.title}
-            </Text>
-          )}
-          renderItem={({ item }) => (
-            <Pressable
-              onPress={() => router.push({ pathname: "/word/[id]", params: { id: item.entry_id } })}
-              style={[s.row, { backgroundColor: c.surface, borderBottomColor: c.hairline }]}
-            >
-              <Text style={{ color: c.text, fontSize: 16, fontWeight: "600", flex: 1 }}>
-                {item.headword}
-              </Text>
-              <Text accessibilityLanguage="hi-IN" style={hiStyle}>
-                {item.published_revision.payload.senses[0]?.formal_hindi.devanagari ?? ""}
-              </Text>
-            </Pressable>
-          )}
-        />
-        <ScrollView
-          accessibilityLabel="Section index"
-          showsVerticalScrollIndicator={false}
-          style={s.indexScroll}
-          contentContainerStyle={s.indexBar}
         >
-          {sections.map((sec, sectionIndex) => (
-            <Pressable
-              key={sec.title}
-              accessibilityRole="button"
-              accessibilityLabel={`Jump to ${sec.title}`}
-              onPress={() => jumpTo(sectionIndex)}
-              style={s.indexItem}
-            >
-              <Text style={{ color: c.primary, fontSize: 11, fontWeight: "700" }}>{sec.title}</Text>
-            </Pressable>
-          ))}
-        </ScrollView>
-      </View>
+          {total} words, A–Z.
+        </Text>
+        <View style={[s.f1, { flexDirection: "row" }]}>
+          <SectionList
+            ref={listRef}
+            sections={sections}
+            keyExtractor={(item) => item.entry_id}
+            contentContainerStyle={{ paddingBottom: 24 }}
+            onScrollToIndexFailed={({ index, averageItemLength }) => {
+              const sectionIndex = pendingJump.current;
+              pendingJump.current = null;
+              listRef.current
+                ?.getScrollResponder()
+                ?.scrollTo({ y: index * averageItemLength, animated: false });
+              if (sectionIndex === null) return;
+              setTimeout(
+                () =>
+                  listRef.current?.scrollToLocation({
+                    sectionIndex,
+                    itemIndex: 0,
+                    animated: false,
+                  }),
+                50,
+              );
+            }}
+            renderSectionHeader={({ section }) => (
+              <Text
+                style={{
+                  backgroundColor: c.bg,
+                  color: c.text2,
+                  fontSize: 13,
+                  fontWeight: "700",
+                  paddingHorizontal: 16,
+                  paddingVertical: 6,
+                }}
+              >
+                {section.title}
+              </Text>
+            )}
+            renderItem={({ item }) => {
+              const hindi =
+                item.published_revision.payload.senses[0]?.formal_hindi.devanagari ?? "";
+              return (
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={hindi ? `${item.headword}, ${hindi}` : item.headword}
+                  onPress={() =>
+                    router.push({ pathname: "/word/[id]", params: { id: item.entry_id } })
+                  }
+                  style={[s.row, { backgroundColor: c.surface, borderBottomColor: c.hairline }]}
+                >
+                  <Text style={{ color: c.text, fontSize: 16, fontWeight: "600", flex: 1 }}>
+                    {item.headword}
+                  </Text>
+                  <Text accessibilityLanguage="hi-IN" style={hiStyle}>
+                    {hindi}
+                  </Text>
+                </Pressable>
+              );
+            }}
+          />
+          <ScrollView
+            accessibilityLabel="Section index"
+            showsVerticalScrollIndicator={false}
+            style={s.indexScroll}
+            contentContainerStyle={s.indexBar}
+          >
+            {sections.map((sec, sectionIndex) => (
+              <Pressable
+                key={sec.title}
+                accessibilityRole="button"
+                accessibilityLabel={`Jump to ${sec.title}`}
+                onPress={() => jumpTo(sectionIndex)}
+                style={s.indexItem}
+              >
+                <Text
+                  maxFontSizeMultiplier={1.25}
+                  style={{ color: c.primary, fontSize: 11, fontWeight: "700" }}
+                >
+                  {sec.title}
+                </Text>
+              </Pressable>
+            ))}
+          </ScrollView>
+        </View>
+      </ContentColumn>
     </View>
   );
 }
