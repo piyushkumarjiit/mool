@@ -101,7 +101,7 @@ jobs:
             RELAY_PID=$!
             trap 'kill "$RELAY_PID" 2>/dev/null || true' EXIT
             # Per-flow retries and failure diagnostics (screenshot, hierarchy, Maestro debug output) are handled in run-flows.mjs.
-            node tests/device/run-flows.mjs || { adb exec-out screencap -p > artifacts/device-tests/failure-screencap.png || true; adb logcat -d -t 200 > artifacts/device-tests/failure-logcat.txt || true; exit 1; }
+            node tests/device/run-flows.mjs || { [ -s artifacts/device-tests/failure-screencap.png ] || adb exec-out screencap -p > artifacts/device-tests/failure-screencap.png || true; adb logcat -d -t 200 > artifacts/device-tests/failure-logcat.txt || true; exit 1; }
 
       - name: Upload device test artifacts
         if: always()
