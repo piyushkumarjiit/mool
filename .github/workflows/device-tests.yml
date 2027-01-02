@@ -100,8 +100,8 @@ jobs:
             node tests/device/mock-relay.mjs > artifacts/device-tests/mock-relay.log 2>&1 &
             RELAY_PID=$!
             trap 'kill "$RELAY_PID" 2>/dev/null || true' EXIT
-            # Retry once for transient emulator/ADB flakiness; never skips any flow or assertion.
-            node tests/device/run-flows.mjs || (sleep 5 && node tests/device/run-flows.mjs) || { adb exec-out screencap -p > artifacts/device-tests/failure-screencap.png || true; adb logcat -d -t 200 > artifacts/device-tests/failure-logcat.txt || true; exit 1; }
+            # Per-flow retries and failure diagnostics (screenshot, hierarchy, Maestro debug output) are handled in run-flows.mjs.
+            node tests/device/run-flows.mjs || { adb exec-out screencap -p > artifacts/device-tests/failure-screencap.png || true; adb logcat -d -t 200 > artifacts/device-tests/failure-logcat.txt || true; exit 1; }
 
       - name: Upload device test artifacts
         if: always()
