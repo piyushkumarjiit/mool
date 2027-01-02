@@ -6,6 +6,8 @@ appId: com.caldvik.mool
     visible: "Settings"
     timeout: 30000
 - tapOn: "Settings"
+- waitForAnimationToEnd:
+    timeout: 5000
 - scrollUntilVisible:
     element: "Reviewer sign-in"
     direction: DOWN
@@ -15,6 +17,7 @@ appId: com.caldvik.mool
 - tapOn: "Admin setup"
 - tapOn: "e.g. admin-handle"
 - inputText: "kiran"
+- hideKeyboard
 - scrollUntilVisible:
     element: "Paste ADMIN_BOOTSTRAP_SECRET"
     direction: DOWN
