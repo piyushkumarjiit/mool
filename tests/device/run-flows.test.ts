@@ -3,7 +3,10 @@ import { parseUiNodes } from "./check-keyboard-bounds.mjs";
 import {
   APP_ID,
   captureFailureDiagnostics,
+  ensureImeVisible,
+  findInputTapTarget,
   findSystemDialogDismissTarget,
+  isImeShown,
   relaunchCleanApp,
   runFlowWithRetry,
 } from "./run-flows.mjs";
@@ -62,6 +65,7 @@ describe("runFlowWithRetry", () => {
       log: (msg: string) => logs.push(msg),
       dismiss: vi.fn(),
       relaunch,
+      ensureIme: vi.fn(() => ({ attempts: 1, target: { x: 500, y: 360 } })),
       captureDiagnostics,
     });
 
@@ -118,6 +122,7 @@ describe("runFlowWithRetry", () => {
       log: (msg: string) => logs.push(msg),
       dismiss: vi.fn(),
       relaunch,
+      ensureIme: vi.fn(() => ({ attempts: 1, target: { x: 500, y: 360 } })),
       captureDiagnostics,
     });
 
@@ -188,6 +193,7 @@ describe("runFlowWithRetry", () => {
         log: vi.fn(),
         dismiss: vi.fn(),
         relaunch,
+        ensureIme: vi.fn(() => ({ attempts: 1, target: { x: 500, y: 360 } })),
         captureDiagnostics,
       }),
     ).toThrow("CTA covered by IME");
@@ -239,5 +245,218 @@ describe("relaunchCleanApp and captureFailureDiagnostics", () => {
     expect(written.get("/tmp/artifacts/failure-review-edit-attempt-2-logcat.txt")).toBe(
       "01-01 00:00:00.000 I/Test: line",
     );
+  });
+});
+
+describe("ensureImeVisible before check-keyboard-bounds", () => {
+  const hindiNoteHierarchy = `UI hierchary dumped to: /dev/tty
+<?xml version="1.0" encoding="UTF-8"?>
+<hierarchy rotation="0">
+  <node text="" content-desc="Hindi / note" class="android.widget.EditText" focused="false" bounds="[48,900][1032,1020]" />
+  <node text="Send feedback" content-desc="Send feedback" class="android.view.ViewGroup" focused="false" bounds="[48,1100][1032,1220]" />
+</hierarchy>`;
+
+  it("parses mInputShown from dumpsys input_method", () => {
+    expect(isImeShown("mShowRequested=true mInputShown=true")).toBe(true);
+    expect(isImeShown("mShowRequested=false mInputShown=false")).toBe(false);
+    expect(isImeShown("")).toBe(false);
+    expect(isImeShown(null)).toBe(false);
+  });
+
+  it("finds center coordinates of the target input node", () => {
+    const nodes = parseUiNodes(hindiNoteHierarchy);
+    expect(findInputTapTarget(nodes, "Hindi / note")).toEqual({ x: 540, y: 960 });
+    expect(findInputTapTarget(nodes, "Missing")).toBeNull();
+  });
+
+  it("taps the target input and polls until mInputShown=true", () => {
+    const adbCalls: string[][] = [];
+    let dumpsysPolls = 0;
+    let time = 0;
+
+    const res = ensureImeVisible(
+      { flow: "feedback-sheet", step: "hindi-note", input: "Hindi / note" },
+      {
+        maxAttempts: 3,
+        pollTimeoutMs: 1000,
+        pollIntervalMs: 250,
+        now: () => time,
+        sleep: (ms: number) => {
+          time += ms;
+        },
+        log: vi.fn(),
+        exec: (_cmd: string, args: string[]) => {
+          adbCalls.push(args);
+          if (args[1] === "uiautomator") return hindiNoteHierarchy;
+          if (args[1] === "dumpsys" && args[2] === "input_method") {
+            dumpsysPolls += 1;
+            return dumpsysPolls >= 2 ? "mInputShown=true" : "mInputShown=false";
+          }
+          return "";
+        },
+      },
+    );
+
+    expect(res).toEqual({ attempts: 1, target: { x: 540, y: 960 } });
+    expect(adbCalls).toContainEqual(["shell", "input", "tap", "540", "960"]);
+    expect(dumpsysPolls).toBe(2);
+  });
+
+  it("retries the focus tap a bounded number of times until IME becomes visible", () => {
+    let tapCount = 0;
+    let time = 0;
+    const logs: string[] = [];
+
+    const res = ensureImeVisible(
+      { flow: "word-and-search-feedback", step: "hindi-note", input: "Hindi / note" },
+      {
+        maxAttempts: 3,
+        pollTimeoutMs: 500,
+        pollIntervalMs: 250,
+        now: () => time,
+        sleep: (ms: number) => {
+          time += ms;
+        },
+        log: (msg: string) => logs.push(msg),
+        exec: (_cmd: string, args: string[]) => {
+          if (args[1] === "uiautomator") return hindiNoteHierarchy;
+          if (args[1] === "input" && args[2] === "tap") {
+            tapCount += 1;
+            return "";
+          }
+          if (args[1] === "dumpsys" && args[2] === "input_method") {
+            return tapCount >= 2 ? "mInputShown=true" : "mInputShown=false";
+          }
+          return "";
+        },
+      },
+    );
+
+    expect(res.attempts).toBe(2);
+    expect(tapCount).toBe(2);
+    expect(logs.some((l) => l.includes("retrying focus tap"))).toBe(true);
+  });
+
+  it("fails with a clear message if IME never becomes visible after bounded retries", () => {
+    let tapCount = 0;
+    let time = 0;
+
+    expect(() =>
+      ensureImeVisible(
+        { flow: "feedback-sheet", step: "hindi-note", input: "Hindi / note" },
+        {
+          maxAttempts: 2,
+          pollTimeoutMs: 500,
+          pollIntervalMs: 250,
+          now: () => time,
+          sleep: (ms: number) => {
+            time += ms;
+          },
+          log: vi.fn(),
+          exec: (_cmd: string, args: string[]) => {
+            if (args[1] === "uiautomator") return hindiNoteHierarchy;
+            if (args[1] === "input" && args[2] === "tap") {
+              tapCount += 1;
+              return "";
+            }
+            if (args[1] === "dumpsys" && args[2] === "input_method") {
+              return "mInputShown=false";
+            }
+            return "";
+          },
+        },
+      ),
+    ).toThrow(
+      /did not become visible.*feedback-sheet\/hindi-note.*2 focus tap\(s\).*"Hindi \/ note"/,
+    );
+
+    expect(tapCount).toBe(2);
+  });
+
+  it("fails with a clear message if target input cannot be found", () => {
+    let time = 0;
+    expect(() =>
+      ensureImeVisible(
+        { flow: "feedback-sheet", step: "hindi-note", input: "Hindi / note" },
+        {
+          maxAttempts: 2,
+          pollIntervalMs: 100,
+          now: () => time,
+          sleep: (ms: number) => {
+            time += ms;
+          },
+          log: vi.fn(),
+          exec: (_cmd: string, args: string[]) => {
+            if (args[1] === "uiautomator") return '<?xml version="1.0"?><hierarchy />';
+            return "";
+          },
+        },
+      ),
+    ).toThrow(/Could not find input "Hindi \/ note" for feedback-sheet\/hindi-note/);
+  });
+
+  it("runs ensureIme before check-keyboard-bounds and captures diagnostics if ensureIme fails", () => {
+    const order: string[] = [];
+    const captureDiagnostics = vi.fn();
+
+    runFlowWithRetry(
+      {
+        file: "feedback-sheet.yaml",
+        flow: "feedback-sheet",
+        step: "hindi-note",
+        input: "Hindi / note",
+      },
+      {
+        artifactsDir: "/tmp/artifacts",
+        flowsDir: "/tmp/flows",
+        checker: "/tmp/check.mjs",
+        exec: (cmd: string) => {
+          order.push(cmd);
+          return "";
+        },
+        mkdir: vi.fn(),
+        rm: vi.fn(),
+        log: vi.fn(),
+        dismiss: vi.fn(),
+        relaunch: vi.fn(),
+        ensureIme: () => {
+          order.push("ensureIme");
+          return { attempts: 1, target: { x: 540, y: 960 } };
+        },
+        captureDiagnostics,
+      },
+    );
+
+    expect(order).toEqual(["maestro", "ensureIme", process.execPath]);
+    expect(captureDiagnostics).not.toHaveBeenCalled();
+
+    const failDiagnostics = vi.fn();
+    expect(() =>
+      runFlowWithRetry(
+        {
+          file: "feedback-sheet.yaml",
+          flow: "feedback-sheet",
+          step: "hindi-note",
+          input: "Hindi / note",
+        },
+        {
+          artifactsDir: "/tmp/artifacts",
+          flowsDir: "/tmp/flows",
+          checker: "/tmp/check.mjs",
+          exec: () => "",
+          mkdir: vi.fn(),
+          rm: vi.fn(),
+          log: vi.fn(),
+          dismiss: vi.fn(),
+          relaunch: vi.fn(),
+          ensureIme: () => {
+            throw new Error("[ensure-ime] Soft keyboard (IME) did not become visible");
+          },
+          captureDiagnostics: failDiagnostics,
+        },
+      ),
+    ).toThrow(/did not become visible/);
+
+    expect(failDiagnostics).toHaveBeenCalledTimes(1);
   });
 });
