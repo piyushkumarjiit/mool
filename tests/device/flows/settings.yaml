@@ -6,13 +6,14 @@ appId: com.caldvik.mool
     visible: "Settings"
     timeout: 30000
 - tapOn: "Settings"
+# Scroll to the "About" header below the profile block instead of centering the Name field:
+# centering depends on exact row heights, while a fully visible "About" keeps the Email field
+# and profile note between the Name field and the bottom tab bar, so the tap cannot hit a tab.
 - waitForAnimationToEnd:
     timeout: 5000
 - scrollUntilVisible:
-    element: "Shown as credit if a change is accepted"
+    element: "About"
     direction: DOWN
-    # Center the field so the tap cannot land on the bottom tab bar (Saved sits at the same x).
-    centerElement: true
 - tapOn: "Shown as credit if a change is accepted"
 - inputText: "Asha"
 - takeScreenshot: "artifacts/device-tests/settings-name"

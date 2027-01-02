@@ -25,6 +25,7 @@ import {
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { usePreferences } from "../theme/PreferencesContext";
 import { RADII, SPACING } from "../theme/tokens";
+import { Icon } from "./Icon";
 
 export const SUPPORT_EMAIL = "";
 
@@ -262,7 +263,7 @@ export function ProblemSheet({
                 onPress={onClose}
                 style={[s.closeBtn, { backgroundColor: c.surface2 }]}
               >
-                <Text style={{ fontSize: 15, fontWeight: "600", color: c.text2 }}>✕</Text>
+                <Icon name="close" size={18} color={c.text2} />
               </Pressable>
             </View>
           </View>
