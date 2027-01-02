@@ -6,6 +6,8 @@ appId: com.caldvik.mool
     visible: "Settings"
     timeout: 30000
 - tapOn: "Settings"
+- waitForAnimationToEnd:
+    timeout: 5000
 - scrollUntilVisible:
     element: "Reviewer sign-in"
     direction: DOWN
@@ -64,6 +66,8 @@ appId: com.caldvik.mool
     centerElement: true
 - tapOn: "Usage note"
 - inputText: " Everyday word."
+- waitForAnimationToEnd:
+    timeout: 2000
 - scrollUntilVisible:
     element: "Save and accept"
     direction: DOWN

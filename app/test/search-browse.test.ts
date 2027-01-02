@@ -6,8 +6,23 @@ const pushMock = vi.fn();
 const backMock = vi.fn();
 let routeParams: Record<string, string> = {};
 let lastInput: { onSubmitEditing?: () => void } | null = null;
-const pressables: Array<{ label: string; onPress?: () => void; style?: unknown }> = [];
-const scrollViewProps: Array<{ keyboardShouldPersistTaps?: string }> = [];
+let fontScale = 1;
+const backListeners: Array<() => boolean> = [];
+const pressables: Array<{
+  label: string;
+  role?: string | undefined;
+  onPress?: () => void;
+  style?: unknown;
+}> = [];
+const scrollViewProps: Array<{
+  keyboardShouldPersistTaps?: string;
+  keyboardDismissMode?: string;
+}> = [];
+const textProps: Array<{
+  role?: string | undefined;
+  maxFontSizeMultiplier?: number | undefined;
+  text: string;
+}> = [];
 
 function textOf(node: ReactNode): string {
   if (typeof node === "string" || typeof node === "number") return String(node);
@@ -43,17 +58,37 @@ vi.mock("react-native", () => ({
     addEventListener: () => ({ remove: () => {} }),
   },
   AppState: { addEventListener: () => ({ remove: () => {} }) },
-  BackHandler: { addEventListener: () => ({ remove: () => {} }) },
+  BackHandler: {
+    addEventListener: (_event: string, cb: () => boolean) => {
+      backListeners.push(cb);
+      return { remove: () => {} };
+    },
+  },
   Image: (p: { accessibilityLabel?: string }) =>
     createElement("img", { alt: p.accessibilityLabel ?? "" }),
-  PixelRatio: { getFontScale: () => 1 },
+  PixelRatio: { getFontScale: () => fontScale },
   View: (p: { children?: ReactNode }) => createElement("div", null, p.children),
-  ScrollView: (p: { children?: ReactNode; keyboardShouldPersistTaps?: string }) => {
+  ScrollView: (p: {
+    children?: ReactNode;
+    keyboardShouldPersistTaps?: string;
+    keyboardDismissMode?: string;
+  }) => {
     scrollViewProps.push(p);
     return createElement("div", null, p.children);
   },
-  Text: (p: { children?: ReactNode; accessibilityLanguage?: string }) =>
-    createElement("span", { lang: p.accessibilityLanguage }, p.children),
+  Text: (p: {
+    children?: ReactNode;
+    accessibilityLanguage?: string;
+    accessibilityRole?: string;
+    maxFontSizeMultiplier?: number;
+  }) => {
+    textProps.push({
+      role: p.accessibilityRole,
+      maxFontSizeMultiplier: p.maxFontSizeMultiplier,
+      text: textOf(p.children),
+    });
+    return createElement("span", { lang: p.accessibilityLanguage }, p.children);
+  },
   TextInput: (p: { value?: string; placeholder?: string; onSubmitEditing?: () => void }) => {
     lastInput = p;
     return createElement("input", { value: p.value, placeholder: p.placeholder, readOnly: true });
@@ -61,11 +96,13 @@ vi.mock("react-native", () => ({
   Pressable: (p: {
     children?: ReactNode;
     accessibilityLabel?: string;
+    accessibilityRole?: string;
     onPress?: () => void;
     style?: unknown;
   }) => {
     pressables.push({
       label: p.accessibilityLabel ?? textOf(p.children),
+      role: p.accessibilityRole,
       ...(p.onPress ? { onPress: p.onPress } : {}),
       ...(p.style ? { style: p.style } : {}),
     });
@@ -125,7 +162,11 @@ vi.mock("../src/snapshot/loader.js", async (importOriginal) => {
 import AllWordsScreen from "../src/app/all-words.js";
 import WordPlaceholderScreen from "../src/app/word/[id].js";
 import { SearchScreen } from "../src/components/SearchScreen.js";
-import { getReverseSubtitle, pickWordOfTheDay } from "../src/search/searchModel.js";
+import {
+  getReverseMatchInfo,
+  getReverseSubtitle,
+  pickWordOfTheDay,
+} from "../src/search/searchModel.js";
 import { SnapshotProvider } from "../src/snapshot/SnapshotContext.js";
 import { loadBundledSnapshot } from "../src/snapshot/loader.js";
 
@@ -138,9 +179,12 @@ describe("Search & browse screens (PR 13)", () => {
     backMock.mockReset();
     routeParams = {};
     stripAlsoHeard = false;
+    fontScale = 1;
+    backListeners.length = 0;
     lastInput = null;
     pressables.length = 0;
     scrollViewProps.length = 0;
+    textProps.length = 0;
   });
 
   it("lets a result tap open the word while the soft keyboard is up", () => {
@@ -181,11 +225,11 @@ describe("Search & browse screens (PR 13)", () => {
 
   it("renders M4 reverse Hindi search state for Devanagari queries", () => {
     const hospitalHtml = render(createElement(SearchScreen, { initialQuery: "अस्पताल" }));
-    expect(hospitalHtml).toContain("From Hindi you may hear");
+    expect(hospitalHtml).toContain("Matches for अस्पताल");
     expect(hospitalHtml).toContain("hospital");
     expect(hospitalHtml).toContain("चिकित्सालय");
     const waterHtml = render(createElement(SearchScreen, { initialQuery: "जल" }));
-    expect(waterHtml).toContain("From Hindi you may hear");
+    expect(waterHtml).toContain("Matches for जल");
     expect(waterHtml).toContain("water");
   });
 
@@ -237,7 +281,7 @@ describe("Search & browse screens (PR 13)", () => {
 
   it("shows the dictionary's own Hindi form for spelling variants and inflected words", () => {
     const market = render(createElement(SearchScreen, { initialQuery: "बाजार" }));
-    expect(market).toContain("From Hindi you may hear");
+    expect(market).toContain("Matches for बाजार");
     expect(market).toContain('<span lang="hi-IN">बाज़ार</span>');
     const boys = render(createElement(SearchScreen, { initialQuery: "लड़कों" }));
     expect(boys).toContain('<span lang="hi-IN">लड़का</span> ladka');
@@ -246,16 +290,15 @@ describe("Search & browse screens (PR 13)", () => {
   it("labels near matches as similar and shows roman Hindi beside English results", () => {
     const typing = render(createElement(SearchScreen, { initialQuery: "चिकि" }));
     expect(typing).toContain("Similar Hindi words");
-    expect(typing).not.toContain("From Hindi you may hear");
+    expect(typing).not.toContain("Matches for चिकि");
     const mixed = render(createElement(SearchScreen, { initialQuery: "pani" }));
     expect(mixed).toContain("Return opens ");
     expect(mixed).toContain('<span lang="hi-IN">पानी</span> paani');
     const romanPhrase = render(createElement(SearchScreen, { initialQuery: "hona zaroorat" }));
     expect(romanPhrase).toContain("Similar Hindi words");
-    expect(romanPhrase).toContain("Type English, Hindi in देवनागरी, or Hindi in roman letters.");
     expect(romanPhrase).not.toContain("Return opens ");
     const romanExact = render(createElement(SearchScreen, { initialQuery: "aavashyakta" }));
-    expect(romanExact).toContain("From Hindi you may hear");
+    expect(romanExact).toContain("Matches for aavashyakta");
     expect(romanExact).not.toContain("Similar Hindi words");
   });
 
@@ -343,5 +386,89 @@ describe("Search & browse screens (PR 13)", () => {
     render(createElement(AllWordsScreen));
     expect(has44(pressables.find((p) => p.label === "Back")?.style)).toBe(true);
     expect(has44(pressables.find((p) => p.label === "Jump to H")?.style)).toBe(true);
+  });
+
+  it("resolves reverse match register and matched-sense formal Hindi via getReverseMatchInfo", () => {
+    const entries = loadBundledSnapshot().entries;
+    const market = entries.find((e) => e.headword === "market")!;
+    const place = entries.find((e) => e.headword === "place")!;
+    const hospital = entries.find((e) => e.headword === "hospital")!;
+
+    expect(
+      getReverseMatchInfo(market, {
+        kind: "spelling",
+        devanagari: "बाज़ार",
+        roman: "bazaar",
+        senseId: "s1",
+      }),
+    ).toEqual({
+      formalDevanagari: "बाज़ार",
+      registerLabel: "Formal",
+      matchedDevanagari: "",
+      matchedSuffix: "",
+    });
+
+    expect(
+      getReverseMatchInfo(place, {
+        kind: "exact",
+        devanagari: "बाज़ार",
+        roman: "bazaar",
+        senseId: "s2",
+      }),
+    ).toEqual({
+      formalDevanagari: "चौक",
+      registerLabel: "Other formal",
+      matchedDevanagari: "बाज़ार",
+      matchedSuffix: " bazaar",
+    });
+
+    expect(
+      getReverseMatchInfo(hospital, {
+        kind: "exact",
+        devanagari: "अस्पताल",
+        roman: "aspatal",
+        senseId: "s1",
+      }),
+    ).toEqual({
+      formalDevanagari: "चिकित्सालय",
+      registerLabel: "Everyday",
+      matchedDevanagari: "अस्पताल",
+      matchedSuffix: " aspatal",
+    });
+
+    const reversePlaceHtml = render(createElement(SearchScreen, { initialQuery: "बाज़ार" }));
+    expect(reversePlaceHtml).toContain("Matches for बाज़ार · ");
+    expect(reversePlaceHtml).toContain("Other formal");
+    expect(reversePlaceHtml).toContain("चौक");
+    expect(reversePlaceHtml).not.toContain(
+      "Type English, Hindi in देवनागरी, or Hindi in roman letters.",
+    );
+  });
+
+  it("adds header/button roles, composed row labels, dismisses keyboard on drag, and handles Android Back", () => {
+    render(createElement(SearchScreen));
+    const headers = textProps.filter((t) => t.role === "header").map((t) => t.text);
+    expect(headers).toContain("Word of the day");
+    expect(headers).toContain("Browse");
+    expect(textProps.find((t) => t.text === "मू")?.maxFontSizeMultiplier).toBe(1.25);
+    expect(pressables.find((p) => p.label.includes("All words, A–Z"))?.role).toBe("button");
+    expect(pressables.find((p) => p.label.includes("Recent words"))?.role).toBe("button");
+
+    pressables.length = 0;
+    scrollViewProps.length = 0;
+    render(createElement(SearchScreen, { initialQuery: "बाज़ार" }));
+    expect(scrollViewProps[0]?.keyboardDismissMode).toBe("on-drag");
+    const marketRow = pressables.find((p) => p.label.startsWith("market, "));
+    expect(marketRow?.role).toBe("button");
+    expect(marketRow?.label).toBe("market, Formal, बाज़ार");
+    expect(backListeners.length).toBeGreaterThan(1);
+    expect(backListeners[0]?.()).toBe(false);
+    expect(backListeners[backListeners.length - 1]?.()).toBe(true);
+  });
+
+  it("stacks WotD actions deterministically at >=1.4x combined font scale", () => {
+    fontScale = 2;
+    const html = render(createElement(SearchScreen));
+    expect(html).toContain("Open entry");
   });
 });

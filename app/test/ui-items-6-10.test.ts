@@ -1,6 +1,7 @@
 import { createElement, type ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
+import { resetHindiTtsCache } from "../src/audio/pronunciation.js";
 import { pickWordOfTheDay } from "../src/search/searchModel.js";
 import { loadBundledSnapshot } from "../src/snapshot/loader.js";
 import { createLocalStore, MemoryStorage } from "../src/store/localStore.js";
@@ -160,6 +161,7 @@ const entries = loadBundledSnapshot().entries.slice(0, 7);
 
 describe("UI ease-of-use items 6, 7, 9", () => {
   beforeEach(() => {
+    resetHindiTtsCache();
     slots.length = 0;
     pushMock.mockReset();
     backMock.mockReset();
@@ -230,10 +232,13 @@ describe("UI ease-of-use items 6, 7, 9", () => {
     expect(pushMock).toHaveBeenCalledWith("/recent");
 
     // Item 7: WOTD quick actions
-    expect(html).toContain("🔊 Speak");
-    expect(html).toContain("☆ Save");
+    expect(pressables.some((p) => p.label.startsWith("Speak "))).toBe(true);
+    expect(html).toContain("Speak");
+    expect(pressables.some((p) => p.label === "Save word")).toBe(true);
+    expect(html).toContain("Save");
     expect(html).toContain("Share");
-    expect(html).toContain("Open ›");
+    expect(pressables.some((p) => p.label.startsWith("Open "))).toBe(true);
+    expect(html).toContain("Open");
 
     pressables.find((p) => p.label.startsWith("Speak "))?.onPress?.();
     expect(speakMock).toHaveBeenCalledOnce();
@@ -241,7 +246,8 @@ describe("UI ease-of-use items 6, 7, 9", () => {
     pressables.find((p) => p.label === "Save word")?.onPress?.();
     await flush();
     const savedHtml = renderWith(store, createElement(SearchScreen, { store }));
-    expect(savedHtml).toContain("★ Saved");
+    expect(pressables.some((p) => p.label === "Remove from saved")).toBe(true);
+    expect(savedHtml).toContain("Saved");
 
     pressables.find((p) => p.label.startsWith("Share "))?.onPress?.();
     expect(shareMock).toHaveBeenCalledOnce();
@@ -263,8 +269,8 @@ describe("UI ease-of-use items 6, 7, 9", () => {
       focusEffects.length = 0;
       renderWith(store, createElement(SearchScreen, { store }));
       await flush();
-      const initialHtml = renderWith(store, createElement(SearchScreen, { store }));
-      expect(initialHtml).toContain("☆ Save");
+      renderWith(store, createElement(SearchScreen, { store }));
+      expect(pressables.some((p) => p.label === "Save word")).toBe(true);
 
       const chipPressables = pressables.filter((p) => p.label.startsWith("Open recent word "));
       expect(chipPressables).toHaveLength(5);
@@ -277,7 +283,7 @@ describe("UI ease-of-use items 6, 7, 9", () => {
       await flush();
       const refocusedHtml = renderWith(store, createElement(SearchScreen, { store }));
       expect(refocusedHtml).not.toContain("See all");
-      expect(refocusedHtml).toContain("★ Saved");
+      expect(pressables.some((p) => p.label === "Remove from saved")).toBe(true);
     } finally {
       runUseEffect = true;
     }

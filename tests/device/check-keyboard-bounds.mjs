@@ -129,6 +129,17 @@ function matchesLabel(node, label) {
   return node.contentDesc === label || node.text === label;
 }
 
+/** Find the target input node in a parsed UI hierarchy, matching label and preferring focused EditText. */
+export function findInputNode(nodes, inputLabel) {
+  const focusedNodes = nodes.filter((n) => n.focused);
+  return inputLabel
+    ? (focusedNodes.find((n) => matchesLabel(n, inputLabel)) ??
+        nodes.find((n) => matchesLabel(n, inputLabel) && /EditText/i.test(n.className)) ??
+        nodes.find((n) => matchesLabel(n, inputLabel)) ??
+        null)
+    : (focusedNodes.find((n) => /EditText/i.test(n.className)) ?? focusedNodes[0] ?? null);
+}
+
 /**
  * Verify that the soft keyboard is visible and neither the focused input nor
  * the optional primary CTA is occluded by the IME or pushed above the status bar.
@@ -148,12 +159,7 @@ export function assertKeyboardBounds({
     );
   }
 
-  const focusedNodes = nodes.filter((n) => n.focused);
-  const inputNode = inputLabel
-    ? (focusedNodes.find((n) => matchesLabel(n, inputLabel)) ??
-      nodes.find((n) => matchesLabel(n, inputLabel) && /EditText/i.test(n.className)) ??
-      nodes.find((n) => matchesLabel(n, inputLabel)))
-    : (focusedNodes.find((n) => /EditText/i.test(n.className)) ?? focusedNodes[0]);
+  const inputNode = findInputNode(nodes, inputLabel);
 
   if (!inputNode) {
     throw new Error(

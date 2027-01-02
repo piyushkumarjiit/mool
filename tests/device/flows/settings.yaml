@@ -6,6 +6,8 @@ appId: com.caldvik.mool
     visible: "Settings"
     timeout: 30000
 - tapOn: "Settings"
+- waitForAnimationToEnd:
+    timeout: 5000
 - scrollUntilVisible:
     element: "Shown as credit if a change is accepted"
     direction: DOWN
