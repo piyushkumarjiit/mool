@@ -650,7 +650,13 @@ const s = StyleSheet.create({
   b6: { fontWeight: "600" },
   b7: { fontWeight: "700" },
   row: { flexDirection: "row", alignItems: "center" },
-  appbar: { gap: 8, paddingHorizontal: 16, paddingTop: 14, paddingBottom: 6 },
+  appbar: {
+    gap: 8,
+    paddingHorizontal: 16,
+    paddingTop: 14,
+    paddingBottom: 6,
+    flexWrap: "wrap",
+  },
   logo: { width: 28, height: 28, borderRadius: 8, alignItems: "center", justifyContent: "center" },
   bar: {
     margin: 16,
@@ -681,11 +687,13 @@ const s = StyleSheet.create({
   chips: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
   recentChip: {
     minHeight: 44,
+    maxWidth: "100%",
     paddingHorizontal: 12,
     paddingVertical: 8,
     borderRadius: 999,
     borderWidth: 1,
     flexDirection: "row",
+    flexWrap: "wrap",
     alignItems: "center",
     gap: 6,
   },

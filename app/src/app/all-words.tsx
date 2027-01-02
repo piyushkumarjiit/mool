@@ -7,7 +7,7 @@ import { Icon } from "../components/Icon";
 import { buildAllWordsSections, type WordSection } from "../search/searchModel";
 import { useSnapshot } from "../snapshot/SnapshotContext";
 import { usePreferences } from "../theme/PreferencesContext";
-import { FONT_FAMILIES } from "../theme/tokens";
+import { FONT_FAMILIES, MAX_FONT_SCALE } from "../theme/tokens";
 
 /** All words, A–Z screen with alphabetical section index from the offline snapshot. */
 export default function AllWordsScreen() {
@@ -110,10 +110,12 @@ export default function AllWordsScreen() {
                   }
                   style={[s.row, { backgroundColor: c.surface, borderBottomColor: c.hairline }]}
                 >
-                  <Text style={{ color: c.text, fontSize: 16, fontWeight: "600", flex: 1 }}>
+                  <Text
+                    style={{ color: c.text, fontSize: 16, fontWeight: "600", flex: 1, minWidth: 0 }}
+                  >
                     {item.headword}
                   </Text>
-                  <Text accessibilityLanguage="hi-IN" style={hiStyle}>
+                  <Text accessibilityLanguage="hi-IN" style={[hiStyle, s.rh]}>
                     {hindi}
                   </Text>
                 </Pressable>
@@ -135,7 +137,7 @@ export default function AllWordsScreen() {
                 style={s.indexItem}
               >
                 <Text
-                  maxFontSizeMultiplier={1.25}
+                  maxFontSizeMultiplier={MAX_FONT_SCALE.fixedChrome}
                   style={{ color: c.primary, fontSize: 11, fontWeight: "700" }}
                 >
                   {sec.title}
@@ -160,6 +162,7 @@ const s = StyleSheet.create({
     borderBottomWidth: 1,
     gap: 12,
   },
+  rh: { flexShrink: 1, maxWidth: "48%", textAlign: "right" },
   backBtn: { minWidth: 44, minHeight: 44, alignItems: "center", justifyContent: "center" },
   indexScroll: { flexGrow: 0, flexShrink: 0 },
   indexBar: { flexGrow: 1, justifyContent: "center", alignItems: "center", paddingHorizontal: 2 },

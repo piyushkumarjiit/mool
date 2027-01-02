@@ -108,7 +108,7 @@ function SwipeRow({
             }
             style={s.rowMain}
           >
-            <View style={s.f1}>
+            <View style={[s.f1, s.minW0]}>
               <Text style={[s.b6, { color: c.text, fontSize: 16 }]}>{entry.headword}</Text>
               {showTransliteration && f?.transliteration_simple ? (
                 <Text style={{ color: c.text2, fontSize: 13, fontStyle: "italic" }}>
@@ -116,7 +116,7 @@ function SwipeRow({
                 </Text>
               ) : null}
             </View>
-            <Text accessibilityLanguage="hi-IN" style={hiStyle(c.hindi, theme, hindiScale)}>
+            <Text accessibilityLanguage="hi-IN" style={[hiStyle(c.hindi, theme, hindiScale), s.rh]}>
               {f?.devanagari ?? ""}
             </Text>
           </Pressable>
@@ -406,6 +406,8 @@ export const RecentScreen = ({ store = localStore }: { store?: LocalStore }) => 
 
 const s = StyleSheet.create({
   f1: { flex: 1 },
+  minW0: { minWidth: 0 },
+  rh: { flexShrink: 1, maxWidth: "48%", textAlign: "right" },
   b6: { fontWeight: "600" },
   b7: { fontWeight: "700" },
   hdr: {
