@@ -15,5 +15,16 @@ appId: com.caldvik.mool
 - inputText: "बाजार"
 - assertVisible: "market"
 - hideKeyboard
-- pressKey: back
+# hideKeyboard sends Back; if the IME was already closed, that Back reached the
+# app's handler and cleared the query. Only press Back again if the query remains.
+- runFlow:
+    when:
+      visible: "Clear search"
+    commands:
+      - pressKey: back
+- assertNotVisible: "Clear search"
 - assertVisible: "Word of the day"
+# End with the search input focused and the IME open for check-keyboard-bounds.
+- tapOn: "Search English or Hindi"
+- inputText: "बाजार"
+- assertVisible: "market"
