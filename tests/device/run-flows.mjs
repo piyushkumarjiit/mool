@@ -5,13 +5,16 @@ import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import process from "node:process";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { parseUiNodes } from "./check-keyboard-bounds.mjs";
+import { findInputNode, parseUiNodes } from "./check-keyboard-bounds.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const FLOWS_DIR = resolve(HERE, "flows");
 const CHECKER = resolve(HERE, "check-keyboard-bounds.mjs");
 export const APP_ID = "com.caldvik.mool";
 export const MAX_FLOW_ATTEMPTS = 3;
+export const MAX_IME_TAP_ATTEMPTS = 3;
+export const IME_POLL_TIMEOUT_MS = 4000;
+export const IME_POLL_INTERVAL_MS = 250;
 const ARTIFACTS_DIR = "artifacts/device-tests";
 
 const FLOW_CHECKS = [
@@ -181,6 +184,87 @@ export function captureFailureDiagnostics(
   }
 }
 
+/** Return true when `dumpsys input_method` reports the soft keyboard is shown (`mInputShown=true`). */
+export function isImeShown(dumpsysInputMethodOutput) {
+  if (!dumpsysInputMethodOutput) return false;
+  return /\bmInputShown=true\b/i.test(dumpsysInputMethodOutput);
+}
+
+/** Find the center coordinates { x, y } of the target input node, or null if not present. */
+export function findInputTapTarget(nodes, inputLabel) {
+  const node = findInputNode(nodes, inputLabel);
+  if (!node) return null;
+  return {
+    x: Math.round((node.bounds.left + node.bounds.right) / 2),
+    y: Math.round((node.bounds.top + node.bounds.bottom) / 2),
+  };
+}
+
+function sleepSync(ms) {
+  if (ms <= 0) return;
+  Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+}
+
+/**
+ * Tap the target input and wait until `dumpsys input_method` reports `mInputShown=true`,
+ * retrying the focus tap up to `maxAttempts` times. Throws a clear error if the input
+ * cannot be found or the soft keyboard never becomes visible.
+ */
+export function ensureImeVisible(
+  { flow, step = "step", input },
+  {
+    maxAttempts = MAX_IME_TAP_ATTEMPTS,
+    pollTimeoutMs = IME_POLL_TIMEOUT_MS,
+    pollIntervalMs = IME_POLL_INTERVAL_MS,
+    exec = execFileSync,
+    now = () => Date.now(),
+    sleep = sleepSync,
+    log = console.log,
+  } = {},
+) {
+  for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+    const rawXml = tryAdb(["exec-out", "uiautomator", "dump", "/dev/tty"], exec);
+    const xmlStart = rawXml ? rawXml.indexOf("<?xml") : -1;
+    const xml = rawXml ? (xmlStart >= 0 ? rawXml.slice(xmlStart) : rawXml) : "";
+    const target = xml ? findInputTapTarget(parseUiNodes(xml), input) : null;
+
+    if (!target) {
+      if (attempt < maxAttempts) {
+        log(
+          `[run-flows] Could not find input "${input}" for ${flow}/${step} (attempt ${attempt}/${maxAttempts}); retrying hierarchy dump.`,
+        );
+        sleep(pollIntervalMs);
+        continue;
+      }
+      throw new Error(
+        `[ensure-ime] Could not find input "${input}" for ${flow}/${step} in UI hierarchy before check-keyboard-bounds.`,
+      );
+    }
+
+    tryAdb(["shell", "input", "tap", String(target.x), String(target.y)], exec);
+
+    const deadline = now() + pollTimeoutMs;
+    for (;;) {
+      const dump = tryAdb(["shell", "dumpsys", "input_method"], exec);
+      if (isImeShown(dump)) {
+        return { attempts: attempt, target };
+      }
+      if (now() >= deadline) break;
+      sleep(pollIntervalMs);
+    }
+
+    if (attempt < maxAttempts) {
+      log(
+        `[run-flows] Soft keyboard (IME) not yet visible for ${flow}/${step} after tapping "${input}" (attempt ${attempt}/${maxAttempts}); retrying focus tap.`,
+      );
+    }
+  }
+
+  throw new Error(
+    `[ensure-ime] Soft keyboard (IME) did not become visible for ${flow}/${step} after ${maxAttempts} focus tap(s) on "${input}".`,
+  );
+}
+
 /** Force-stop the app and clear any system dialogs before a retry attempt. */
 export function relaunchCleanApp({ exec = execFileSync, dismiss = dismissSystemDialogs } = {}) {
   tryAdb(["shell", "am", "force-stop", APP_ID], exec);
@@ -201,6 +285,7 @@ export function runFlowWithRetry(
     log = console.log,
     dismiss = dismissSystemDialogs,
     relaunch = relaunchCleanApp,
+    ensureIme = ensureImeVisible,
     captureDiagnostics = captureFailureDiagnostics,
   } = {},
 ) {
@@ -248,6 +333,7 @@ export function runFlowWithRetry(
       if (spec.cta) args.push("--cta", spec.cta);
       if (spec.requireCta) args.push("--require-cta");
       try {
+        ensureIme(spec, { exec, log });
         exec(process.execPath, args, { stdio: "inherit" });
       } catch (error) {
         captureDiagnostics(spec.flow, attempt, { artifactsDir, exec, mkdir });

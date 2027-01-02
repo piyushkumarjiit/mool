@@ -26,6 +26,7 @@ export function parseWindowInsets(dumpsysOutput: string): {
   statusBottom: number;
 };
 export function parseUiNodes(xml: string): UiNode[];
+export function findInputNode(nodes: UiNode[], inputLabel?: string): UiNode | null;
 export function assertKeyboardBounds(opts: {
   screenHeight: number;
   ime: ImeInfo | null;
